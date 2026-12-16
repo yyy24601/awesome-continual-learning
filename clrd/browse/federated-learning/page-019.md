@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GRAFFL: Gradient-free Federated Learning of a Bayesian Generative Model](https://arxiv.org/abs/1910.08489) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators. 2020-06-15](https://arxiv.org/abs/2006.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Heterogeneity-Aware Federated Learning](https://arxiv.org/abs/2006.06983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [How To Backdoor Federated Learning. 2018-07-02. AISTATS 2020](https://arxiv.org/abs/1807.00459) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hyper-Sphere Quantization: Communication-Efficient SGD for Federated Learning. 2019-11-12](https://arxiv.org/abs/1911.04655) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [iDLG: Improved Deep Leakage from Gradients. 2020-01-08](https://arxiv.org/abs/2001.02610) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Information-Theoretic Bounds on the Generalization Error and Privacy Leakage in Federated Learning. 2020-05-05](https://arxiv.org/abs/2005.02503) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Intermittent Pulling with Local Compensation for Communication-Efficient Federated Learning. 2020-01-22](https://arxiv.org/abs/2001.08277) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Inverting Gradients - How easy is it to break privacy in federated learning? 2020-03-31](https://arxiv.org/abs/2003.14053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LDP-Fed: Federated Learning with Local Differential Privacy. EdgeSys 2020. 2020-04-01](https://arxiv.org/abs/2006.03637) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Detect Malicious Clients for Robust Federated Learning. 2020-02-01](https://arxiv.org/abs/2002.00211) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learn to Forget: User-Level Memorization Elimination in Federated Learning. 2020-03-24](https://arxiv.org/abs/2003.10933) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

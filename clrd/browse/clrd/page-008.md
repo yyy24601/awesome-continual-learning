@@ -4,11 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Posterior meta-replay for continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/761b42cfff120aac30045f7a110d0256-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Powerpropagation: A sparsity inducing weight reparameterisation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/f1e709e6aef16ba2f0cd6c7e4f52b9b6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Rainbow memory: Continual learning with a memory of diverse samples](https://openaccess.thecvf.com/content/CVPR2021/html/Bang_Rainbow_Memory_Continual_Learning_With_a_Memory_of_Diverse_Samples_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [RECALL: Replay-based Continual Learning in Semantic Segmentation](https://openaccess.thecvf.com/content/ICCV2021/html/Maracani_RECALL_Replay-Based_Continual_Learning_in_Semantic_Segmentation_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Rectification-based Knowledge Retention for Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Singh_Rectification-Based_Knowledge_Retention_for_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rehearsal revealed: The limits and merits of revisiting samples in continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Verwimp_Rehearsal_Revealed_The_Limits_and_Merits_of_Revisiting_Samples_in_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Representational continuity for unsupervised continual learning](https://arxiv.org/abs/2110.06976) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [RMM: Reinforced Memory Management for Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/1cbcaa5abbb6b70f378a3a03d0c26386-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +199,8 @@
 | [Reconciling meta-learning and continual learning with online mixtures of tasks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/7a9a322cbe0d06a98667fdc5160dc6f8-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reconciling $λ$-Returns with Experience Replay](https://proceedings.neurips.cc/paper_files/paper/2019/hash/9f396fe44e7c05c16873b05ec425cbad-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Scalable recollections for continual lifelong learning](https://arxiv.org/abs/1711.06761) | 2019 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Self-supervised GAN: Analysis and Improvement with Multi-class Minimax Game](https://proceedings.neurips.cc/paper_files/paper/2019/hash/d04cb95ba2bea9fd2f0daa8945d70f11-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Superposition of Many Models into One](https://proceedings.neurips.cc/paper_files/paper/2019/hash/4c7a167bb329bd92580a99ce422d6fa6-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Task-Free Continual Learning](https://arxiv.org/abs/1812.03596) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Uncertainty-based continual learning with adaptive regularization](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2c3ddf4bf13852db711dd1901fb517fa-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

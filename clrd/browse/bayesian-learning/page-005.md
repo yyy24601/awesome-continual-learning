@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Variational Inference for Bayesian Mixture Models](https://arxiv.org/abs/2502.12684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowVAT: Normalizing Flow Variational Inference with Affine-Invariant Tempering](https://arxiv.org/abs/2505.10466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequentist Asymptotics of Variational Laplace](https://arxiv.org/abs/2507.17697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From ANN to BNN: Inferring Reionization Parameters using Uncertainty-aware Emulators of 21-cm Summaries](https://doi.org/10.1088/1475-7516/2025/12/055) | 2025 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Deep Additive Kernel Learning to Last-Layer Bayesian Neural Networks via Induced Prior Approximation](https://arxiv.org/abs/2502.10540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Overfitting to Reliability: Introducing the Hierarchical Approximate Bayesian Neural Network](https://arxiv.org/abs/2512.13111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Tail Universality to Bernstein-von Mises: A Unified Statistical Theory of Semi-Implicit Variational Inference](https://arxiv.org/abs/2512.06107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-waveform variational inference with full common-image gathers and diffusion network](https://arxiv.org/abs/2504.15289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Process Tilted Nonparametric Density Estimation using Fisher Divergence Score Matching](https://arxiv.org/abs/2504.03485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Variational Inference with Non-Gaussian Factors for State Estimation: A UWB Localization Case Study](https://doi.org/10.1109/lra.2026.3653370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,7 +180,7 @@
 | [Symptom-Driven Personalized Proton Pump Inhibitors Therapy Using Bayesian Neural Networks and Model Predictive Control](https://arxiv.org/abs/2507.09685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Latent Variable Structural Causal Model for Causal Discovery under External Interferences](https://doi.org/10.1016/j.neucom.2025.130281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal speckle enables probabilistic weights for uncertainty-aware photonic AI](https://arxiv.org/abs/2512.02217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tensor State Space-based Dynamic Multilayer Network Modeling](https://arxiv.org/abs/2506.02413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensor State Space-based Dynamic Multilayer Network Modeling](https://doi.org/10.1080/24725854.2026.2779196) | 2025 | IISE Transactions | — | — | Metadata verified | metadata_api |
 | [The day-ahead scenario generation method for new energy based on an improved conditional generative diffusion model](https://doi.org/10.13335/j.1000-3673.pst.2024.1399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Illusion of Fit: Spatially Resolved Assessment of Constitutive Model Validity in Elastography and Physics-Based Inverse Problems](https://arxiv.org/abs/2502.07415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The inference of Fokker-Planck equations via transport maps](https://arxiv.org/abs/2507.15091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [U-GIFT: Uncertainty-Guided Firewall for Toxic Speech in Few-Shot Scenario](https://arxiv.org/abs/2501.00907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultrasonic Medical Tissue Imaging Using Probabilistic Inversion: Leveraging Variational Inference for Speed Reconstruction and Uncertainty Quantification](https://arxiv.org/abs/2501.07348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Stochastic Optimization for Gaussian Processes on Finite Dimensional RKHS](https://arxiv.org/abs/2508.20588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Autonomous Vehicles: Predicting the Road Ahead](https://arxiv.org/abs/2510.22680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware data assimilation through variational inference](https://arxiv.org/abs/2510.17268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Estimation for Trust Attribution to Speed-of-Sound Reconstruction with Variational Networks](https://arxiv.org/abs/2504.11307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Modeling for Multi-Objective RTA Interception with Distillation Acceleration](https://arxiv.org/abs/2511.05582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty of Network Topology with Applications to Out-of-Distribution Detection](https://arxiv.org/abs/2511.18813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Preserving QBNNs: Multi-Level Quantization of SVI-Based Bayesian Neural Networks for Image Classification](https://arxiv.org/abs/2512.10602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty quantification for mixed membership in multilayer networks with degree heterogeneity using Gaussian variational inference](https://arxiv.org/abs/2512.08146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

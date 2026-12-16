@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sophon: A Procedural Diagnostic for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2611.14838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Prior-Driven Selective Adaptation for Efficient Diffusion Model Finetuning](https://arxiv.org/abs/2607.20913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPACE-LoRA: Allocating Activation-Subspace Protection for Continual Learning](https://arxiv.org/abs/2609.34453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spanning the Visual Analogy Space with a Weight Basis of LoRAs](https://arxiv.org/abs/2602.15727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPARE: Self-distillation for PARameter-Efficient Removal](https://arxiv.org/abs/2602.07058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking](https://arxiv.org/abs/2603.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [When PCOS Meets Eating Disorders: An Explainable AI Approach to Detecting the Hidden Triple Burden](https://doi.org/10.1109/ichi69079.2026.00059) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When pre-training hurts LoRA fine-tuning: a dynamical analysis via single-index models](https://arxiv.org/abs/2602.02855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2608.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When the Merge Coefficient Stops Mattering: Proximity Regularized Merging for Continual LoRA Adaptation](https://arxiv.org/abs/2609.32332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When the Next Step Is Not One Step: Distribution-Aware Execution Modeling for Concurrent Go Programs](https://arxiv.org/abs/2606.17508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

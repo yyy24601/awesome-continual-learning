@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FUSED: Forensic-Semantic Mixture-of-Experts for AI Inpainting Detection and Localization](https://arxiv.org/abs/2608.28302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gamma approximation and Poisson--Gaussian invariance principle on Poisson chaos](https://arxiv.org/abs/2609.02136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](https://doi.org/10.5220/0015002100004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative IQP Circuit Learning with Physics-Informed Latent Initialization](https://arxiv.org/abs/2607.28866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry-Based Neural-Network Prediction of Electron Localization Function Topology in Dense Hydrogen](https://doi.org/10.1002/chem.202600030) | 2026 | Chemistry – A European Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -53,6 +55,7 @@
 | [Leveraging Kernel Symmetry for Joint Compression and Error Mitigation in Edge Model Transfer](https://doi.org/10.1109/widspsu69342.2026.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lift, Associate, and Fuse: A Decision-Centric Framework for 2D-to-3D Foundation Model Transfer](https://arxiv.org/abs/2608.20659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Generator Networks for Nonlinear Partial Differential Equations](https://arxiv.org/abs/2603.29264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Term Full-Scale Validation of Virtual Sensing for Fatigue Damage Estimation and Structural Decision Support in Offshore Wind Turbines](https://doi.org/10.5194/wes-2026-244) | 2026 | Wind Energy Science Discussions | — | — | Metadata verified | metadata_api |
 | [Look Only Where You Plan for Real-Time End-to-End Urban Driving](https://arxiv.org/abs/2611.10264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adaptation Reduces Catastrophic Forgetting in Sequential Transformer Encoder Fine-Tuning: Controlled Empirical Evidence and Frozen-Backbone Representation Probes](https://arxiv.org/abs/2603.27707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LWM-CDE: A Representation Space for Wireless Data Reasoning and Transferability](https://arxiv.org/abs/2605.24077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,6 +79,7 @@
 | [Monitoring Agentic Systems Before They&#x27;re Reliable](https://arxiv.org/abs/2606.02494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal intelligence for fungal biodiversity discovery and ecological forecasting](https://doi.org/10.47264/idea.nasij/7.1.15) | 2026 | Natural and Applied Sciences International Journal (NASIJ) | — | — | Metadata verified | metadata_api |
 | [Multi-Source Transfer Weighted Learning with Random Forest for Cross-Project Software Defect Prediction](https://doi.org/10.58482/ijeresm.v5i3.10) | 2026 | International Journal of Emerging Research in Engineering Science and Management | — | — | Metadata verified | metadata_api |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MUUNRiver-Bench: Diagnosing Relation-Dependent Music Retrieval with Multimodal Instructions](https://arxiv.org/abs/2609.16090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,6 +119,7 @@
 | [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](https://arxiv.org/abs/2612.14277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Atomic-Resolution Electron Phase Imaging without Probe Calibration via Ptychography-Supervised Learning](https://arxiv.org/abs/2609.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Localisation of Dorsal Anatomical Regions on Dairy Cows in Commercial Rotary Parlours from RGB-D](https://arxiv.org/abs/2610.32174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving](https://doi.org/10.22105/scfa.v3i4.116) | 2026 | Soft Computing Fusion with Applications | — | — | Metadata verified | metadata_api |
 | [Replication package for DMTO: task similarity and community partitioning for edge task offloading](https://doi.org/10.17632/9d6yvs9g5x) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Representation-Aligned Auxiliary Supervision for Language Model Adaptation](https://arxiv.org/abs/2610.04098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation space evaluation of feature extractors for model transferability in fine-grained recognition](https://doi.org/10.1007/s11760-026-05474-4) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Understanding Automatic Mixing: A Subtask-Oriented Analysis of Two-Stage Mixing System](https://arxiv.org/abs/2609.02835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Cross-Modal Contributions in Continual Vision-Language Models: A Theoretical Perspective](https://arxiv.org/abs/2606.14883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model](https://doi.org/10.1145/3848000.3850177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models](https://arxiv.org/abs/2608.13453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Refusal Circuits Across LLMs: Cross-Model Transfer via Trajectory Replay and Concept-Basis Reconstruction](https://arxiv.org/abs/2601.16034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UR-JEPA: Uniform Rectifiability as a Regularizer for Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2606.01443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Feature Compression for Model-Specific Representations](https://arxiv.org/abs/2604.06644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

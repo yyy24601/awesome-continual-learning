@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SpurCon: Weighted Supervised Contrastive Learning for Mitigating Spurious Cues in Medical Imaging](https://arxiv.org/abs/2608.17598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQLoom: Set-Contrastive Learning of Syntactic, Semantic, and Logical Dependencies for Text-to-SQL](https://arxiv.org/abs/2611.03298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages](https://arxiv.org/abs/2608.08235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSL-R1: Self-Supervised Visual Reinforcement Post-Training for Multimodal Large Language Models](https://doi.org/10.1145/3767308.3836276) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Stabilizing Neural-to-Image Retrieval with Frequency-Domain Priors and Adaptive Supervision](https://arxiv.org/abs/2611.24163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&amp;E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing](https://arxiv.org/abs/2608.03023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StarCLR: Contrastive Learning Representation for Astronomical Light Curves](https://doi.org/10.3847/1538-4357/ae64ef) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation](https://arxiv.org/abs/2605.18765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State-Assisted Guidance for Efficient Visual Reinforcement Learning](https://arxiv.org/abs/2612.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +79,8 @@
 | [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning](https://doi.org/10.1007/978-3-032-18474-0_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The evolution of AI from image interpretation toward scientific inference in nanoparticle electron microscopy](https://doi.org/10.1002/aidi.70174) | 2026 | Advanced Intelligent Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review](https://doi.org/10.61710/n3qvb250) | 2026 | AlKadhim Journal for Computer Science | — | — | Metadata verified | metadata_api |
+| [The Hierarchical Data Hypothesis: Testing Coarse-to-Fine Organization in Data Distributions](https://arxiv.org/abs/2612.20107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Observer Effect in World Models: Invasive Adaptation Corrupts Latent Physics](https://arxiv.org/abs/2602.12218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Platonic Defense: Backdoor Defense for Self-Supervised Encoders in the Era of Large Scale Pre-training](https://arxiv.org/abs/2606.29451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Natural Language Understanding in Multimodal Video-Based Dengue Diagnosis](https://arxiv.org/abs/2608.12677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGGT-$Ω$](https://arxiv.org/abs/2605.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning](https://arxiv.org/abs/2604.13425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport](https://doi.org/10.1007/s00138-026-01956-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViCLSR: A Supervised Contrastive Learning Framework with Natural Language Inference for Natural Language Understanding Tasks](https://doi.org/10.1007/s13042-026-03186-2) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VID-AD: A Dataset for Image-Level Logical Anomaly Detection under Vision-Induced Distraction](https://arxiv.org/abs/2603.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding](https://arxiv.org/abs/2607.14935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video Understanding: Through A Temporal Lens](https://arxiv.org/abs/2602.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViMoWear: Visual Motion-Guided sEMG-IMU Representation Learning for Subject-Independent Thumb Gesture Recognition](https://arxiv.org/abs/2609.27595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VINO: Video-driven Invariance for Non-contextual Objects via Structural Prior Guided De-contextualization](https://arxiv.org/abs/2603.07222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Virtual Category-Guided Continual Generalized Category Discovery](https://arxiv.org/abs/2607.04984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

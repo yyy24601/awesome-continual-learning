@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [STRADAViT: Self-Supervised Domain Adaptation of Vision Transformer Backbones for Radio Astronomy](https://doi.org/10.1016/j.ascom.2026.101213) | 2027 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Lifelong Aerial Autonomy: Geometric Memory Management for Continual Visual Place Recognition in Dynamic Environments](https://doi.org/10.1016/j.isprsjprs.2026.11.045) | 2027 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [0.5%&gt;100%: Bidirectional Reciprocal Learning for Referring Image Segmentation](https://arxiv.org/abs/2609.24510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Backpropagation-Free Feedback-Hebbian Network for Continual Learning Dynamics](https://arxiv.org/abs/2601.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Bellman Optimality Equation for Plasticity](https://arxiv.org/abs/2609.10776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Ability Transfer and Recovery via Modularized Parameters Localization](https://arxiv.org/abs/2601.09398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution](https://arxiv.org/abs/2610.18355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Causal Language Modeling Detour Improves Encoder Continued Pretraining](https://arxiv.org/abs/2605.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AccentCL: Robust Accent Classification with Incremental Expansion](https://arxiv.org/abs/2610.07426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments](https://arxiv.org/abs/2603.03198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing](https://arxiv.org/abs/2605.14948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution](https://arxiv.org/abs/2605.08887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -11,9 +21,11 @@
 | [ACLArena: Agent Continue Learning in Multi-stage Post-training](https://arxiv.org/abs/2609.23989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AC-MASAC: An Attentive Curriculum Learning Framework for Heterogeneous UAV Swarm Coordination](https://arxiv.org/abs/2602.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Comparative Empirical Study of Catastrophic Forgetting Mitigation in Sequential Task Adaptation for Continual Natural Language Processing Systems](https://arxiv.org/abs/2603.18641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware](https://arxiv.org/abs/2612.14934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Continual Learning Framework for Adaptive Control of Modular Soft Robots](https://arxiv.org/abs/2607.06740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ACORN-IDS: Adaptive Continual Novelty Detection for Intrusion Detection Systems](https://arxiv.org/abs/2602.07291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AcquisitionSynthesis: Targeted Data Generation using Acquisition Functions](https://arxiv.org/abs/2605.13149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Activation Functions and Normalization in Deep Continual Learning](https://arxiv.org/abs/2612.10707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ActiveMem: Dynamic Latent Memory Trees for Long-Horizon Agents](https://arxiv.org/abs/2609.33244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Active perception and disentangled representations allow continual, episodic zero and few-shot learning](https://arxiv.org/abs/2602.19355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -25,6 +37,7 @@
 | [Adapting AI Weather Foundation Models to a Changing Climate](https://arxiv.org/abs/2611.27605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting Qwen3 to Tajik from 0.6B to 8B: Lower Text Loss Did Not Mean Better Understanding](https://arxiv.org/abs/2611.06062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting to Change: A Comparison of Continual and Transfer Learning for Modeling Building Thermal Dynamics under Concept Drifts](https://doi.org/10.1016/j.enbuild.2025.116868) | 2026 | Energy and Buildings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Digital Twin of Sheet Metal Forming via Proper Orthogonal Decomposition-Based Koopman Operator with Model Predictive Control](https://doi.org/10.1016/j.jmsy.2026.04.004) | 2026 | Journal of Manufacturing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive few-shot learning for robust part quality classification in two-photon lithography](https://arxiv.org/abs/2601.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access](https://arxiv.org/abs/2611.24067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -82,6 +95,7 @@
 | [A Low-Cost IoT Device for Environmental Monitoring and Embedded Solar Forecasting with On-Device Incremental Learning](https://doi.org/10.3390/electronics15173911) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning](https://arxiv.org/abs/2607.15094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Always Learning, Always Mixing: Efficient and Simple Data Mixing All the Time](https://arxiv.org/abs/2605.15220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Mahalanobis Margin Bound on Task Confusion in Pretrained Class-Incremental Learning: From Infeasibility to Exponential Attenuation](https://arxiv.org/abs/2612.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)](https://arxiv.org/abs/2611.14397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching](https://arxiv.org/abs/2611.23229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Mode-wise Adaptive Observer for Autonomous Switched Nonlinear Systems](https://arxiv.org/abs/2608.18251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -128,6 +142,7 @@
 | [A Sovereign, Indic-First, Reasoning Model](https://arxiv.org/abs/2610.15371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Spectral Perspective on Catastrophic Forgetting](https://arxiv.org/abs/2611.38717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems](https://doi.org/10.1007/978-3-032-45236-8_34) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Astrocyte Biocomputing: Astrocytic Contributions to Neural Network Computation](https://arxiv.org/abs/2611.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -140,6 +155,7 @@
 | [Athena: Synergizing Data Prefetching and Off-Chip Prediction via Online Reinforcement Learning](https://doi.org/10.1109/hpca68181.2026.11408449) | 2026 | IEEE International Symposium on High Performance Computer Architecture (HPCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Thermodynamic Theory of Learning Part II: History-Dependent Reachability and Continual Learning](https://arxiv.org/abs/2602.07950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ATLAS: Adaptive Topological Learning with Abstract Successors for Continual Learning](https://arxiv.org/abs/2608.04334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots](https://arxiv.org/abs/2603.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling](https://arxiv.org/abs/2611.08752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Attractor Patch Networks: Reducing Catastrophic Forgetting with Routed Low-Rank Patch Experts](https://arxiv.org/abs/2602.06993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -179,6 +195,7 @@
 | [Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Benchmarking World Models for Continual Learning on Compositional Tasks](https://arxiv.org/abs/2609.22055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Dimensionality: Domain Shift and Catastrophic Forgetting in Single- vs. Multi-Vector Retrieval](https://arxiv.org/abs/2603.29519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Domain Alignment: Restoring Class Discrimination in Open-Set Test-Time Adaptation](https://arxiv.org/abs/2611.38440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.31903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -187,20 +204,3 @@
 | [Beyond Parameter Finetuning: Test-Time Representation Refinement for Node Classification](https://arxiv.org/abs/2601.21615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Parameter Protection: Fisher-Shaped EWC for Replay-Free Continual Learning](https://arxiv.org/abs/2610.37145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond P-Values: Importing Quantitative Finance&#x27;s Risk and Regret Metrics for AI in Learning Health Systems](https://arxiv.org/abs/2601.01116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs](https://arxiv.org/abs/2601.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Routing: Calibrated Class Evidence from Frozen Features for Rehearsal-Free Domain-Incremental Learning](https://arxiv.org/abs/2612.00925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2608.01437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Single-Model Optimization: Preserving Plasticity in Continual Reinforcement Learning](https://arxiv.org/abs/2604.15414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages](https://arxiv.org/abs/2603.12658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Storage: State as a Runtime Control Problem in Parallel and Distributed Systems](https://arxiv.org/abs/2607.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Surface Alignment: Mitigating Catastrophic Forgetting in Graph LLMs with Structured Process Supervision](https://doi.org/10.1007/978-981-92-8140-4_12) | 2026 | Communications in Computer and Information Science | — | — | Metadata verified | metadata_api |
-| [Beyond Tasks: A Vision for Reproducing an Animal-like Behavioral Substrate Using Modern Robot Learning Techniques](https://arxiv.org/abs/2609.33165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond the greenwash: do LLMs&#x27; ecologically sound decisions hold up under pressure?](https://arxiv.org/abs/2610.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bi-CRCL: Bidirectional Conservative-Radical Complementary Learning with Pre-trained Foundation Models for Class-incremental Medical Image Analysis](https://arxiv.org/abs/2603.23729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bidirectional Semantic Complementary Tool Retrieval for Remote Sensing Agents](https://doi.org/10.1109/jstars.2026.3742354) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BidirLM: From Text to Omnimodal Bidirectional Encoders by Adapting and Composing Causal LLMs](https://arxiv.org/abs/2604.02045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BID-LoRA: A Parameter-Efficient Framework for Continual Learning and Unlearning](https://arxiv.org/abs/2604.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bifurcation curve detection with deflation for multiparametric PDEs](https://arxiv.org/abs/2602.12940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bilinear Optimization Divergence: Diagnosing Factor-Constrained LoRA Continual Learning](https://arxiv.org/abs/2609.23594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Binding-Specific Relearning Savings for Test-Time Continual Learning](https://arxiv.org/abs/2610.22381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bioformer-RetroMAE: retrieval-oriented pretraining of a compact biomedical language model for literature search](https://arxiv.org/abs/2611.19862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

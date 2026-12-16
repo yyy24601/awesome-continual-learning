@@ -72,6 +72,7 @@
 | [A Better Metric Will Not Save You: What You Compare Beats How You Compare It](https://arxiv.org/abs/2610.13476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ablate and Rescue: A Causal Analysis of Residual Stream Hyper-Connections](https://arxiv.org/abs/2603.14833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Absolute values and tensor powers of irreducible characters](https://arxiv.org/abs/2603.23614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Abstract Supplement: Biomarkers.](https://doi.org/10.1002/alz71966_002227) | 2026 | PubMed | — | — | Metadata verified | metadata_api |
 | [Active Visual Semantics: A large-scale MEG and eye-tracking dataset for understanding visual intelligence in action](https://arxiv.org/abs/2609.01055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptable Regularized CCA Tests for Independence of High-Dimensional Random Vectors](https://arxiv.org/abs/2607.10500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptation-efficient modulation-format recognition in THz-band fiber-wireless integrated systems via microwave-to-THz cross-band transfer learning](https://doi.org/10.1364/oe.614483) | 2026 | Optics Express | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do VLAs Understand and Adapt to the Objects They Handle, or Simply Replay Learned Behaviors?](https://arxiv.org/abs/2610.06078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DynaCalKV: Key-Value Cache Compression via Head Grouping and Adaptive Rank Allocation](https://arxiv.org/abs/2607.24331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The many-body Blaschke-Santaló type inequality via optimal transport](https://arxiv.org/abs/2606.30579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport](https://arxiv.org/abs/2612.10410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Monge-Kantorovich tangent bundle to a measure](https://arxiv.org/abs/2609.29401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Monge Optimal Transport Barycenter Problem with Adaptive Features](https://arxiv.org/abs/2611.34494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Null Energy Condition through the Lens of Optimal Transport: Smooth and Non-Smooth Spacetimes](https://arxiv.org/abs/2609.16942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Observable Wasserstein Distance](https://arxiv.org/abs/2605.09916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The optimal isoperimetric inequality for varifolds](https://arxiv.org/abs/2609.24716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The optimal rate of convergence in mean field control via recoupled shadow flows](https://arxiv.org/abs/2607.11062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +119,7 @@
 | [Unraveling the Brown Dwarf Desert: Four New Discoveries and a Unifying, Period-Coded Picture](https://doi.org/10.1051/0004-6361/202558244) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised domain adaptation for radioisotope identification in gamma spectroscopy](https://doi.org/10.1016/j.nima.2026.171643) | 2026 | Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Domain Adaptation for Subject-Specific sEMG-Based Knee Joint Moment Estimation Under Muscle Fatigue](https://doi.org/10.3390/bios16120726) | 2026 | Biosensors | — | — | Metadata verified | metadata_api |
 | [Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment](https://arxiv.org/abs/2608.29635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Neuronal Matching with Spontaneous Neuronal Activity](https://doi.org/10.64898/2026.12.07.771768) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [UOT-Gap: A Variational Principle for the Modality Gap in Vision-Language Models via Unbalanced Optimal Transport](https://arxiv.org/abs/2609.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BVI-Mamba: Video Enhancement Using a Visual State-Space Model for Low-Light and Underwater Environments](https://doi.org/10.1117/12.3053998) | 2025 | Machine Learning from Challenging Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://doi.org/10.1109/lra.2025.3615532) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Person Pose Estimation Evaluation Using Optimal Transportation and Improved Pose Matching](https://doi.org/10.23919/mva65244.2025.11175085) | 2025 | 19th International Conference on Machine Vision and Applications (MVA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Privacy-Preserving Screening for Record Linkage](https://doi.org/10.1109/icde65448.2025.00280) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RepSFNet : A Single Fusion Network with Structural Reparameterization for Crowd Counting](https://doi.org/10.1109/avss65446.2025.11149882) | 2025 | IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Align Your Intents: Offline Imitation Learning via Optimal Transport](https://arxiv.org/abs/2402.13037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

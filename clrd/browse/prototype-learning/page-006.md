@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Segment-level Metric Learning for Few-shot Bioacoustic Event Detection](https://arxiv.org/abs/2207.07773) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simpler is Better: off-the-shelf Continual Learning Through Pretrained Backbones](https://arxiv.org/abs/2205.01586) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Skin Lesion Recognition with Class-Hierarchy Regularized Hyperbolic Embeddings](https://arxiv.org/abs/2209.05842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supervised Contrastive Prototype Learning: Augmentation Free Robust Neural Network](https://arxiv.org/abs/2211.14424) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tackling Online One-Class Incremental Learning by Removing Negative Contrasts](https://arxiv.org/abs/2203.13307) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XADLiME: eXplainable Alzheimer&#x27;s Disease Likelihood Map Estimation via Clinically-guided Prototype Learning](https://arxiv.org/abs/2207.13223) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aerial Scene Understanding in The Wild: Multi-Scene Recognition via Prototype-based Memory Networks](https://doi.org/10.1016/j.isprsjprs.2021.04.006) | 2021 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Location-Sensitive Local Prototype Network for Few-Shot Medical Image Segmentation](https://doi.org/10.1109/isbi48211.2021.9434008) | 2021 | IEEE 18th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Attentive Prototypes for Source-free Unsupervised Domain Adaptive 3D Object Detection](https://arxiv.org/abs/2111.15656) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

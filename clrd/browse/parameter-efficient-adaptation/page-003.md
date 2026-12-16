@@ -75,6 +75,7 @@
 | [Complexity-Aware Surgical Video Reasoning Segmentation with Digital Twin and Context Memory](https://arxiv.org/abs/2610.28776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Trinity: Exploring Sparsity, Quantization, and Low-Rank Approximations for LLM Compression](https://arxiv.org/abs/2608.24070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compress Then Adapt? No, Do It Together via Task-aware Union of Subspaces](https://arxiv.org/abs/2605.02829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Confine to the Task, Anchor the Rest: Concept-Guided Retention Regularizer for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2610.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Resolving and Sharpness-Aware Minimization for Generalized Knowledge Editing with Multiple Updates](https://arxiv.org/abs/2602.03696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistency-Preserving Concept Erasure via Unsafe-Safe Pairing and Directional Fisher-Weighted Adaptation](https://arxiv.org/abs/2602.05339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Efficient Fine-Tuning Methods for Portuguese Question Answering: A Comparative Study of PEFT on BERTimbau and Exploratory Evaluation of Generative LLMs](https://arxiv.org/abs/2603.21418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework](https://arxiv.org/abs/2605.04079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-View 3D Object Detection by Dynamic Token Selection and Fine-Tuning](https://doi.org/10.1109/access.2026.3747583) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs](https://arxiv.org/abs/2607.02158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

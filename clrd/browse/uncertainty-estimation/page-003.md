@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection](https://arxiv.org/abs/2611.36264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,9 +186,11 @@
 | [ConfidenceBench: Evaluating Confidence Calibration in Large Language Models](https://arxiv.org/abs/2607.20526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration Across Spam-Email Detector Families](https://doi.org/10.5281/zenodo.24858835) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Confidence Calibration Across Tiling Configurations in Sliced Object Detection](https://arxiv.org/abs/2612.01706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Confidence Calibration for Multimodal LLMs: An Empirical Study through Medical VQA](https://arxiv.org/abs/2606.19950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration in Large Language Models](https://arxiv.org/abs/2605.23909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration of Deep Learning Systems](https://arxiv.org/abs/2608.12100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Calibration of Large Language Models in Kazakh: code, spelling variants and model predictions](https://doi.org/10.5281/zenodo.25181025) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Confidence calibration of one-shot object detectors using base class temperature transfer](https://doi.org/10.1038/s41598-026-83130-0) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Confidence Calibration under Ambiguous Ground Truth](https://arxiv.org/abs/2603.22879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence-Gated Robot Autonomy: When Does Uncertainty Actually Help?](https://arxiv.org/abs/2605.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Conflict Forecasting via Conformal Prediction for Markov Processes](https://arxiv.org/abs/2604.25139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConformaDecompose: Explaining Uncertainty via Calibration Localization](https://arxiv.org/abs/2604.27149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Adversarial Generative Ensemble](https://doi.org/10.1007/978-981-96-6579-2_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Agent Error Attribution](https://arxiv.org/abs/2605.06788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Blindness: A Note on $A$-Cryptic change-points](https://arxiv.org/abs/2601.01147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference](https://arxiv.org/abs/2611.37574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal calibration and look-elsewhere effect in anomaly detection for new-physics searches](https://arxiv.org/abs/2606.13780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

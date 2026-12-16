@@ -4,12 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Does Vision-Language Pretraining Granularity Matter? A Controlled Evaluation of Vision-Language Objectives Across Chest X-Ray Interpretation Tasks](https://arxiv.org/abs/2609.31985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations](https://arxiv.org/abs/2606.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptive and Scalable Dense Retrieval for Content-Based Recommendation](https://arxiv.org/abs/2602.00899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptive Deep Joint Source-Channel Coding for Image Classification](https://arxiv.org/abs/2607.28907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Aware Hierarchical Contrastive Learning for Semi-Supervised Generalization Fault Diagnosis](https://arxiv.org/abs/2604.20928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation](https://arxiv.org/abs/2611.28712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Specific Self-Supervised Representation Learning for Retinal Fundus Classification](https://arxiv.org/abs/2608.26686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DomusFM: A Foundation Model for Event-Based Behavioral Monitoring in Smart-Homes](https://arxiv.org/abs/2602.01910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Fill Every Dimension: Spectral Anisotropic Anti-Collapse for Unknown-K Self-Supervised Clustering](https://doi.org/10.5281/zenodo.25184076) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Do Reasoning Models Enhance Embedding Models?](https://arxiv.org/abs/2601.21192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DQE-CIR: Distinctive Query Embeddings through Learnable Attribute Weights and Target Relative Negative Sampling in Composed Image Retrieval](https://arxiv.org/abs/2603.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DREAM: Deep-Reparametrization of Adaptive Regularization Maps for Fast Zero-Shot Self-Supervised Learning](https://arxiv.org/abs/2609.04019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,6 +26,7 @@
 | [DualGeo: A Dual-View Framework for Worldwide Image Geo-localization](https://arxiv.org/abs/2604.25533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training](https://arxiv.org/abs/2612.06730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Phase Cross-Modal Contrastive Learning for CMR-Guided ECG Representations for Cardiovascular Disease Assessment](https://doi.org/10.1117/12.3086069) | 2026 | Medical Imaging : Image Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-stream GAN-based hybrid model for accurate car damage detection and depth estimation](https://doi.org/10.1080/02533839.2026.2761281) | 2026 | Journal of the Chinese Institute of Engineers | — | — | Metadata verified | metadata_api |
 | [DuTri: Dual-Branch Modeling with Triadic Factorization for Multimodal Multi-Scenario Recommendation](https://arxiv.org/abs/2610.36836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,6 +61,7 @@
 | [Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection](https://arxiv.org/abs/2611.09521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emerging Flexible Designs for Geospatial Multimodal Foundation Models](https://doi.org/10.1145/3828541) | 2026 | ACM Transactions on Spatial Algorithms and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Emotion Collider: Dual Hyperbolic Mirror Manifolds for Sentiment Recovery via Anti Emotion Reflection](https://arxiv.org/abs/2602.16161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmoWatch: Investigating the Impact of Sleep Physiology on In-the-Wild Affect Prediction](https://doi.org/10.1145/3857996) | 2026 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | — | — | Metadata verified | metadata_api |
 | [Empowering Power Outage Prediction with Spatially Aware Hybrid Graph Neural Networks and Contrastive Learning](https://arxiv.org/abs/2604.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling self-supervised learned primal dual with Noise2Inverse](https://doi.org/10.3934/ammc.2026009) | 2026 | Applied Mathematics for Modern Challenges | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enabling Versatile Human Sensing through Wi-Fi Beamforming Feedback](https://arxiv.org/abs/2611.16185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +122,7 @@
 | [Fast Neural Combinatorial Optimization via Parallel Oracles](https://arxiv.org/abs/2611.35767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Rates for Semi-Supervised Learning via Data-Augmentation Graph Regularization](https://arxiv.org/abs/2607.07513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FATE: Frame-Level Audio-Visual Temporal Embedding](https://arxiv.org/abs/2608.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fault-data-free cross-condition fault diagnosis of train bearings via physics-mechanism guided diffusion generation and physics-aware self-supervised encoding](https://doi.org/10.1088/1361-6501/aece2a) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [FeaTok: Feature-Loss Tokenization for Image Generation](https://arxiv.org/abs/2610.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-level Site Leakage Reduction for Cross-Hospital Chest X-ray Transfer via Self-Supervised Learning](https://arxiv.org/abs/2604.00263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Lottery? A Bifurcation Theory of Concept Emergence](https://arxiv.org/abs/2605.24057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [GhostPoint: Self-Supervised Representation Learning by Hallucinating Occluded LiDAR Structure](https://arxiv.org/abs/2608.14428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GigaHeart: a cardiac-specific CT foundation model for heart sizing](https://doi.org/10.1038/s41467-026-79583-6) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data](https://arxiv.org/abs/2611.02476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLAD: Global-Local Adaptive Detector for Robust Speech Deepfake Detection](https://arxiv.org/abs/2609.35411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLaS-JEPA: Gaussian-Regularized Speech SSL without Engineered Prediction Targets](https://arxiv.org/abs/2609.37798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations](https://arxiv.org/abs/2606.03180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global Time-Aware Conditioning (GTC): A Mechanism for Time-Aware Pediatric Sleep Representation Learning](https://arxiv.org/abs/2610.26618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GloPath: An Entity-Centric Foundation Model for Glomerular Lesion Assessment and Clinicopathological Insights](https://doi.org/10.1002/advs.202520580) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GMN4AD: Graph Matching Network for Alzheimer&#x27;s Disease Diagnosis with Test-Time Domain Adaptation using Multi-centered Structure Magnetic Resonance Imaging](https://arxiv.org/abs/2606.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -149,6 +149,7 @@
 | [A Statistical Perspective on Knowledge Distillation: Foundations, Classical Methods, and Large Language Model Extensions](https://doi.org/10.1146/annurev-statistics-043025-102547) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Study on Hidden Layer Distillation for Large Language Model Pre-Training](https://arxiv.org/abs/2605.11513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Study on the Integration of Case Studies from the Lightweight Visual Inspection Competition into Practical Training](https://doi.org/10.70088/wpccmg98) | 2026 | Education Insights | — | — | Metadata verified | metadata_api |
+| [A Survey on Model Compression for Transformer-Based Large Language Models](https://doi.org/10.1109/tetci.2026.3663489) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [Asymptotic Optimism for Tensor Regression Models with Applications to Neural Network Compression](https://arxiv.org/abs/2603.26048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AsymTalker: Identity-Consistent Long-Term Talking Head Generation via Asymmetric Distillation](https://arxiv.org/abs/2605.02948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention-Only White-Box Transformer via LeJEPA-Based Self-Supervised Pretraining](https://arxiv.org/abs/2608.04213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [C2E: Boosting Ego-Only 3D Object Detection via Multi-Teacher Contrastive Knowledge Distillation](https://arxiv.org/abs/2607.01827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cached LLM Probability Retrieval for Speech Recognition](https://arxiv.org/abs/2608.16023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

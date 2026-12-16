@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs](https://arxiv.org/abs/2607.02158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Self-Supervised Adaptation of 3D Abdominal Vision-Language Model for Institution-Specific HCC Classification via Full Fine-Tuning and PEFT](https://arxiv.org/abs/2611.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings](https://arxiv.org/abs/2608.23563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Metagenomes via Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.07352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -23,6 +24,7 @@
 | [EPnG: Adaptive Expert Prune-and-Grow for Parameter-Efficient MoE Fine-tuning](https://doi.org/10.1145/3812836.3814761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Fine-Tuned and Base Language Models in Maternal and Vaccination Healthcare for African Settings](https://arxiv.org/abs/2609.22110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Parameter-Efficient Fine-Tuning of Large Language Models for Fake News Detection Across Balanced and Imbalanced Datasets](https://doi.org/10.35377/saucis...2003053) | 2026 | Sakarya University Journal of Computer and Information Sciences | — | — | Metadata verified | metadata_api |
 | [Evaluating QLoRA Fine-Tuning of Llama 3.2-3B for Medical Question Answering](https://doi.org/10.7759/s44389-025-00090-8) | 2026 | Cureus Journal of Computer Science | — | — | Metadata verified | metadata_api |
 | [EventFace: Event-Based Face Recognition via Structure-Driven Spatiotemporal Modeling](https://arxiv.org/abs/2604.06782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Events as Triggers for Behavioral Diversity in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.12388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,6 +183,7 @@
 | [Graph-Enhanced LLM for SWAN-ISAC](https://arxiv.org/abs/2604.10256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRASP LoRA: GRPO Guided Adapter Sparsity Policy for Cross Lingual Transfer](https://arxiv.org/abs/2601.06702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRIT -- Geometry-Aware PEFT with K-FACPreconditioning, Fisher-Guided Reprojection, andDynamic Rank Adaptation](https://arxiv.org/abs/2601.00231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grounded-WaterRS: Mismatched-Task Post-Training for Water Body Segmentation in Remote Sensing Imagery](https://doi.org/10.3390/jmse14242436) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Group-Sparse Regularized CP Decomposition for Incomplete Tensors with Recovery Error Bounds](https://arxiv.org/abs/2611.41103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement](https://arxiv.org/abs/2611.09358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GT-PCQA: Geometry-Texture Decoupled Point Cloud Quality Assessment with MLLM](https://doi.org/10.1109/icme66108.2026.11791955) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [High-Dimensional Theory of LoRA Fine-Tuning in a Solvable Attention Model](https://arxiv.org/abs/2606.05899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Probability Generalization Analysis of LoRA Training by SGD](https://arxiv.org/abs/2612.06649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2601.07507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hijacking a Trusted LLM in Real-World Quantized Deployments Only Requires a Disguised Adapter](https://arxiv.org/abs/2611.14978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiP-LoRA: Budgeted Spectral Plasticity for Robust Low-Rank Adaptation](https://arxiv.org/abs/2604.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty-Aware Autonomous Vehicles: Predicting the Road Ahead](https://arxiv.org/abs/2510.22680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware data assimilation through variational inference](https://arxiv.org/abs/2510.17268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Estimation for Trust Attribution to Speed-of-Sound Reconstruction with Variational Networks](https://arxiv.org/abs/2504.11307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Modeling for Multi-Objective RTA Interception with Distillation Acceleration](https://arxiv.org/abs/2511.05582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty of Network Topology with Applications to Out-of-Distribution Detection](https://arxiv.org/abs/2511.18813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Preserving QBNNs: Multi-Level Quantization of SVI-Based Bayesian Neural Networks for Image Classification](https://arxiv.org/abs/2512.10602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty quantification for mixed membership in multilayer networks with degree heterogeneity using Gaussian variational inference](https://arxiv.org/abs/2512.08146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification of neural network models of evolving processes via Langevin sampling](https://arxiv.org/abs/2504.14854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding the Trade-offs in Accuracy and Uncertainty Quantification: Architecture and Inference Choices in Bayesian Neural Networks](https://arxiv.org/abs/2503.11808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unicorn: A Universal and Collaborative Reinforcement Learning Approach Towards Generalizable Network-Wide Traffic Signal Control](https://arxiv.org/abs/2503.11488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Incorporating uncertainty quantification into travel mode choice modeling: a Bayesian neural network (BNN) approach and an uncertainty-guided active survey framework](https://arxiv.org/abs/2406.10948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrated Near Field Sensing and Communications Using Unitary Approximate Message Passing Based Matrix Factorization](https://arxiv.org/abs/2406.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [jaxspec : a fast and robust Python library for X-ray spectral fitting](https://doi.org/10.1051/0004-6361/202451736) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Joint Bayesian Parameter and Model Order Estimation for Low-Rank Probability Mass Tensors](https://arxiv.org/abs/2410.06329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J-PLUS: Bayesian object classification with a strum of BANNJOS](https://doi.org/10.1051/0004-6361/202450503) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [J-UBIK: The JAX-accelerated Universal Bayesian Imaging Kit](https://arxiv.org/abs/2409.10381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lasso regularization for mixture experiments with noise variables](https://arxiv.org/abs/2406.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent mixed-effect models for high-dimensional longitudinal data](https://arxiv.org/abs/2409.11008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LazyDINO: Fast, scalable, and efficiently amortized Bayesian inversion via structure-exploiting and surrogate-driven measure transport](https://arxiv.org/abs/2411.12726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learned harmonic mean estimation of the Bayesian evidence with normalizing flows](https://doi.org/10.33232/001c.146026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Distillation Loss Functions of Speech VAE for Unified Reconstruction, Understanding, and Generation](https://arxiv.org/abs/2604.12383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Effectiveness of Pretraining for Graph Combinatorial Optimization](https://arxiv.org/abs/2607.19072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Geometry of Multimodal Saturation: Riemannian VICReg](https://arxiv.org/abs/2610.06096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the modality gap and the contrastive loss in multi-modal representation learning](https://arxiv.org/abs/2607.10698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Properties of Feature Attribution for Supervised Contrastive Learning](https://arxiv.org/abs/2604.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Robustness of Audio Deepfake Detection under Audio Watermarking](https://arxiv.org/abs/2608.24159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of the Projector in Contrastive Self-Supervised Learning: Last-Layer Rank Dynamics Drive Representation Quality](https://arxiv.org/abs/2609.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering](https://arxiv.org/abs/2612.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Rethinking Text-Based Image Retrieval in Specific Domain](https://arxiv.org/abs/2608.10524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RetinoGene: Gene Prediction for Retinitis Pigmentosa Using Fundus Autofluorescence Images With Confidence-Based Referral](https://doi.org/10.5281/zenodo.25066980) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Retrieval-Based Cross-Domain Generalization in Optical Networks via Global Features](https://doi.org/10.1109/icton71309.2026.11705298) | 2026 | 26th International Conference on Transparent Optical Networks (ICTON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Retrieval-guided Twin Fusion with Similarity-aware Contrast for Molecule-Text Alignment](https://arxiv.org/abs/2608.16005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Retrieval Improvements Do Not Guarantee Better Answers: A Study of RAG for AI Policy QA](https://arxiv.org/abs/2603.24580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Retrospective macromolecular pool fraction mapping from conventional clinical MRI: a physics-guided self-supervised deep learning framework](https://arxiv.org/abs/2610.37213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points](https://arxiv.org/abs/2612.11579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REVEAL++: Differentiable Phenotypic Grouping for Vision-Language Retinal Modeling of Alzheimer&#x27;s Disease Risk](https://arxiv.org/abs/2606.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REVEAL: Multimodal Vision-Language Alignment of Retinal Morphometry and Clinical Risks for Incident AD and Dementia Prediction](https://arxiv.org/abs/2604.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

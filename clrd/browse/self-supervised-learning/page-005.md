@@ -155,6 +155,7 @@
 | [Deepfake Synthesis vs. Detection: An Uneven Contest](https://arxiv.org/abs/2602.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepInv: A Novel Self-supervised Learning Approach for Fast and Accurate Diffusion Inversion](https://arxiv.org/abs/2601.01487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Based Behavioral Drift Modeling for Continuous Biometric Authentication](https://arxiv.org/abs/2610.40398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning framework for leaf disease detection in precision agriculture utilizing self supervised deep learning approach](https://doi.org/10.3389/fpls.2026.1974829) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
 | [Deep learning-powered digital image forensics: techniques, challenges, and emerging trends](https://doi.org/10.1049/pbse031e_ch7) | 2026 | Unknown | — | — | Metadata verified | — |
 | [DeepWaveRL: Self-Supervised Full Waveform Inversion via Reinforcement Learning](https://arxiv.org/abs/2611.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deficit-Driven Stratified Acquisition for Building STRATA-S12: An Open SAR-Optical Corpus for Self-Supervised Learning](https://arxiv.org/abs/2610.17680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,6 +192,7 @@
 | [Disentangled Mode-Specific Representations for Tensor Time Series via Contrastive Learning](https://arxiv.org/abs/2602.23663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Sparse Representations for Concept-Separated Diffusion Unlearning](https://arxiv.org/abs/2605.12122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangle-then-Refine: LLM-Guided Decoupling and Structure-Aware Refinement for Graph Contrastive Learning](https://doi.org/10.1109/icme66108.2026.11791979) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Disentangling Différance: Emergent Aesthetic Realism in Representation Learning](https://doi.org/10.1017/chr.2026.10058) | 2026 | Computational Humanities Research | — | — | Metadata verified | metadata_api |
 | [Distance-Aware Joint Spatio-Temporal Graph Contrastive Learning for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2605.24066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distill, Diffuse, Segment: Unsupervised 3D Semantic Segmentation for Autonomous Driving Based on Multi-Level Distillation and Graph Diffusion](https://arxiv.org/abs/2605.08293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Vision Transformers for Distortion-Robust Representation Learning](https://arxiv.org/abs/2604.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Do Compact SSL Backbones Matter for Audio Deepfake Detection? A Controlled Study with RAPTOR](https://arxiv.org/abs/2603.06164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DocPC: Document-Level Visual Retrieval via Representative Page Composition](https://arxiv.org/abs/2608.25434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does a Shared Temperature Imply a Shared Angular Scale in Probabilistic Contrastive Learning?](https://arxiv.org/abs/2609.38784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Does Vision-Language Pretraining Granularity Matter? A Controlled Evaluation of Vision-Language Objectives Across Chest X-Ray Interpretation Tasks](https://arxiv.org/abs/2609.31985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations](https://arxiv.org/abs/2606.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

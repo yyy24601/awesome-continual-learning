@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TaPD: Temporal-adaptive Progressive Distillation for Observation-Adaptive Trajectory Forecasting in Autonomous Driving](https://arxiv.org/abs/2603.06231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery](https://arxiv.org/abs/2610.09074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target-Oriented Statistical Compression: Sufficiency, Reverse Martingales, and Sequential Monitoring](https://arxiv.org/abs/2605.26568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Aware Hybrid QUBO Optimization for Structured Neural Network Pruning](https://doi.org/10.1109/access.2026.3733819) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To prune, or not to prune: exploring the efficacy of pruning for model compression](https://arxiv.org/abs/1710.01878) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Shallow and Thin Networks for Acceleration via Knowledge Distillation with Conditional Adversarial Networks](https://arxiv.org/abs/1709.00513) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Binarized Neural Networks: Training Deep Neural Networks with Weights and Activations Constrained to +1 or -1](https://arxiv.org/abs/1602.02830) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rationale-Guided Knowledge Distillation for Cross-Lingual Stance Detection](https://arxiv.org/abs/2607.18693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReAD: Reinforcement-Guided Capability Distillation for Large Language Models](https://arxiv.org/abs/2605.11290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs](https://arxiv.org/abs/2605.03680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REALM: Retrospective Encoder Alignment for LFP Modeling](https://arxiv.org/abs/2605.14867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Talking with the Latents -- how to convert your LLM into an astronomer](https://arxiv.org/abs/2602.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling](https://arxiv.org/abs/2610.26025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAM: Task-Aware Memory Distillation for Efficient Spatiotemporal Prediction](https://arxiv.org/abs/2610.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TaPD: Temporal-adaptive Progressive Distillation for Observation-Adaptive Trajectory Forecasting in Autonomous Driving](https://arxiv.org/abs/2603.06231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DynaCalKV: Key-Value Cache Compression via Head Grouping and Adaptive Rank Allocation](https://arxiv.org/abs/2607.24331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaGuide: A Generalizable Dynamic Guidance Framework for Unsupervised Semantic Segmentation](https://arxiv.org/abs/2602.13020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamical Correlation of the Post-quench Non-thermal Equilibrium State](https://arxiv.org/abs/2601.06987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeMask-DG&#42;: Learning Domain-Invariant Graph Structures via Adversarial Edge Masking](https://arxiv.org/abs/2602.05571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +139,7 @@
 | [Navigating the Artificial Intelligence – Driven Classroom: Transforming Pedagogy, Assessment and Student Engagement](https://doi.org/10.65339/ijggsd.v1.i1.148) | 2026 | International Journal of Global Goals and Sustainable Development | — | — | Metadata verified | metadata_api |
 | [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Representation of Minimal Surfaces](https://arxiv.org/abs/2607.23437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neurodegeneration Contributes More to Cognitive Impairment Than Microvascular Injury in Middle‐aged Patients with Type 2 Diabetes](https://doi.org/10.1002/alz71966_001569) | 2026 | Alzheimer s &amp; Dementia | — | — | Metadata verified | metadata_api |
 | [Neuroscience-Inspired Analyses of Visual Interestingness in Multimodal Transformers](https://arxiv.org/abs/2605.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NFTDELTA: Detecting Permission Control Vulnerabilities in NFT Contracts through Multi-View Learning](https://arxiv.org/abs/2604.15118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Aware Misclassification Attack Detection in Collaborative DNN Inference](https://doi.org/10.1109/ccgrid68966.2026.00026) | 2026 | IEEE 26th International Symposium on Cluster, Cloud and Internet Computing (CCGrid) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -182,6 +184,7 @@
 | [Quantum entanglement provides a competitive advantage in adversarial games](https://arxiv.org/abs/2603.10289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Parameterized Self-Attention Network for Image Classification](https://arxiv.org/abs/2605.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Query Rewriting for Complex Object Segmentation in 4D Gaussian Representations](https://arxiv.org/abs/2609.02664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R and SPSS Syntax and Supplementary Materials for &quot;A Methodological Tutorial on Canonical Correlation Analysis&quot;](https://doi.org/10.5281/zenodo.25200632) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Readable, Faithful, Used: Three Dissociable Properties of Demographic Identity in a Language Model](https://arxiv.org/abs/2608.18768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reduced rank regression for neural communication: a tutorial for neuroscientists](https://doi.org/10.51628/001c.175442) | 2026 | Neurons, Behavior, Data analysis, and Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reducing the Gap Between Spatial and Space-Filling Curve Neighbors in 3D Point Cloud Segmentation](https://arxiv.org/abs/2610.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Rethinking Where to Edit: Task-Aware Localization for Instruction-Based Image Editing](https://doi.org/10.1145/3767308.3835797) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Visual Representation Enhancement of VLMs via Kernel Canonical Correlation Analysis](https://arxiv.org/abs/2610.02718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revolutionizing cardiovascular health: blockchain-enabled LSTM with self-attention for abnormality detection](https://doi.org/10.1515/jbcpp-2026-0246) | 2026 | Journal of Basic and Clinical Physiology and Pharmacology | — | — | Metadata verified | metadata_api |
-| [Riemannian optimization framework on the generalized quaternionic Stiefel Manifold](https://doi.org/10.1109/lcsys.2026.3706469) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Evaluation of Neural Encoding Models via ground-truth approximation](https://arxiv.org/abs/2604.14694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RPG-AE: Neuro-Symbolic Graph Autoencoders with Rare Pattern Mining for Provenance-Based Anomaly Detection](https://arxiv.org/abs/2602.02929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

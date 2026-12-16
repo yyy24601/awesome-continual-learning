@@ -61,6 +61,7 @@
 | [Adaptive Finite-Time Position-Force Control of Teleoperation Systems With Time-Varying Delays Using a Liquid State Machine Uncertainty Estimator](https://arxiv.org/abs/2608.29544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Geodesic Conformal Prediction for Egocentric Camera Pose Estimation](https://arxiv.org/abs/2605.00233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-Scale Forecasting and Gate-Localized Conformal Prediction for Multivariate Nonstationary Time Series](https://arxiv.org/abs/2607.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Quality-Stratified Radiograph Routing and Post-Hoc Probability Calibration for Frozen Musculoskeletal Fracture Recognition Networks](https://doi.org/10.5281/zenodo.25155298) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training](https://arxiv.org/abs/2609.21482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization](https://arxiv.org/abs/2608.02868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Sampling for Spatiotemporal Anomaly Monitoring in Wireless Sensor Networks](https://doi.org/10.1109/issc70693.2026.11792288) | 2026 | 36th Irish Signals and Systems Conference (ISSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -149,6 +150,7 @@
 | [A-PIKS: Active Learning for Physics-Informed Kernel Methods](https://arxiv.org/abs/2612.15598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A plug-and-play approach with fast uncertainty quantification for weak lensing mass mapping](https://doi.org/10.1051/0004-6361/202557652) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A population-scale multimodal atlas reveals the information boundaries of skin imaging](https://arxiv.org/abs/2612.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A posterior-predictive perspective on CMB and DESI consistency](https://arxiv.org/abs/2612.18978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Post-Processing Conformal Prediction Approach for Conditional Coverage via Pivotal Scores](https://arxiv.org/abs/2605.25852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate full-conformal multi-task regression with reproducing kernels](https://arxiv.org/abs/2607.00645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate full conformal prediction in an RKHS](https://arxiv.org/abs/2601.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://doi.org/10.1109/access.2026.3748381) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models](https://arxiv.org/abs/2605.08110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

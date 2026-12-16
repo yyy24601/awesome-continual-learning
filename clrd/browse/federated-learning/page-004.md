@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Van Trees Lower Bound for Fully Interactive Differentially Private Federated Learning](https://arxiv.org/abs/2605.19813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](https://arxiv.org/abs/2612.11932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BackDFL: A Unified Benchmark For Backdoor Attacks and Defenses In Decentralized Federated Learning](https://arxiv.org/abs/2608.21137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Decentralised Post-Training](https://arxiv.org/abs/2604.02372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoors Leave Structural Traces: FedMAST for Backdoor Detection and Containment in Federated Learning](https://arxiv.org/abs/2609.27760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Privacy-Quality-Efficiency in Federated Learning through Round-Based Interleaving of Protection Techniques](https://arxiv.org/abs/2603.05158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Allocation with Device Partitioning for Federated Learning over Industrial IoT networks](https://arxiv.org/abs/2605.30892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Battery-Aware Client Participation and Update Reuse for Federated Human Activity Recognition on a Raspberry Pi Testbed](https://doi.org/10.25394/pgs.35246170) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
@@ -36,6 +42,7 @@
 | [Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications](https://doi.org/10.18535/ijsrm/v14i08.ec03) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BlockGuard: Serverless Selective Homomorphic Encryption for Federated Learning](https://doi.org/10.1145/3861043.3861052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Multimodal Federated Learning via Chained Modality Optimization](https://arxiv.org/abs/2606.01856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking Down Barriers, Not Patient Privacy: The Potential of Federated Learning in Collaborative Vascular Surgery Research](https://doi.org/10.1016/j.ejvs.2026.02.002) | 2026 | European Journal of Vascular and Endovascular Surgery | — | — | Metadata verified | metadata_api |
 | [Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers](https://arxiv.org/abs/2611.09652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the $\sqrt{d}$ Communication Barrier in Federated Sampling with Adaptive Hamiltonian Monte Carlo](https://arxiv.org/abs/2611.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Compressed Communication and Local Steps via Spectral Method in Federated Learning](https://arxiv.org/abs/2610.23434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Democratizing Federated Learning with Blockchain and Multi-Task Peer Prediction](https://arxiv.org/abs/2603.28434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Democratizing LLM Training with the Edge: Challenges, Systems, and the Road Ahead](https://arxiv.org/abs/2610.32215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deployment Stage Feature Space Backdoor in Federated Learning](https://doi.org/10.5281/zenodo.24533948) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Design and Evaluation of an Energy-Aware Federated CNN–BiLSTM Framework for Privacy-Preserving Intrusion Detection in Multi-Cloud Environments](https://doi.org/10.21203/rs.3.rs-12059556/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Designing Sustainable Federated Learning as a Service using Neural Architecture Search](https://arxiv.org/abs/2608.14359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting and Mitigating Backdoor Attacks in OTA-FL Systems: A Two-Stage Robust Aggregation Scheme](https://arxiv.org/abs/2605.19253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Atypical Clients in Federated Learning via Representation-Level Divergence](https://doi.org/10.1109/flics70075.2026.11621891) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DeTox-Fed: Detecting Toxic Conversations in the Fediverse with Federated Graph Neural Networks](https://arxiv.org/abs/2605.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development and Design of FLKit: A Structured Onboarding Toolkit for Federated Learning in Health and Life Sciences](https://arxiv.org/abs/2606.23500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dude: Dual Distribution-Aware Context Prompt Learning For Large Vision-Language Model](https://arxiv.org/abs/2407.04489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Few-Shot Learning for Knowledge Graph Question Answering](https://arxiv.org/abs/2407.01409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEG-Reptile: An Automatized Reptile-Based Meta-Learning Library for BCIs](https://arxiv.org/abs/2412.19725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficacy of Synthetic Data as a Benchmark](https://arxiv.org/abs/2409.11968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Few-shot Learning for Multi-label Classification of Scientific Documents with Many Classes](https://arxiv.org/abs/2410.05770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models](https://arxiv.org/abs/2404.06209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey](https://arxiv.org/abs/2405.02358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Optimization with Neural ODE for Few-Shot Learning](https://arxiv.org/abs/2411.12259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Putting GPT-4o to the Sword: A Comprehensive Evaluation of Language, Vision, Speech, and Multimodal Proficiency](https://doi.org/10.3390/app14177782) | 2024 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Quantum Active Learning](https://doi.org/10.1103/c8q9-6vy7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Latent Diffusion Models](https://doi.org/10.1007/s42484-024-00224-6) | 2024 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RAGSys: Item-Cold-Start Recommender as RAG System](https://arxiv.org/abs/2405.17587) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reading ability detection using eye-tracking data with LSTM-based few-shot learning](https://arxiv.org/abs/2409.08798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

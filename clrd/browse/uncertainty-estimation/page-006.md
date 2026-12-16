@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Harnessing Floating Car Data, Traffic Camera Observations, and Network Flow Analysis for Traffic Volume Estimation](https://doi.org/10.1007/s44290-026-00657-x) | 2026 | Discover Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HeAD-CP: Heterophily-Aware Diffused Conformal Prediction Sets for Graph Neural Networks](https://doi.org/10.1109/mapr72750.2026.11685707) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hear Both Sides: Efficient Multi-Agent Debate via Diversity-Aware Message Retention](https://arxiv.org/abs/2603.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](https://arxiv.org/abs/2605.30834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&amp;E Histology](https://arxiv.org/abs/2607.20896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +139,7 @@
 | [Leverage-Weighted Conformal Prediction](https://arxiv.org/abs/2602.12693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Visual Signals for Robust Token-Level Uncertainty in Vision-Language Generation](https://arxiv.org/abs/2605.27136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiBaGS: Lightweight Boundary Gap Synthesis for Targeted Synthetic Data Selection](https://arxiv.org/abs/2605.11231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LightCyto-UQ: A Lightweight Framework with Cue-Guided Attention and Knowledge Distillation for Confidence-Calibrated Cervical Cytology Classification](https://doi.org/10.5281/zenodo.25207775) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [LightHarmony3D: Harmonizing Illumination and Shadows for Physically Based Object Insertion into Gaussian Splatting Scenes](https://arxiv.org/abs/2603.29209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linearised versus Nonlinear Estimates of Uncertainty in Full Waveform Inversion](https://arxiv.org/abs/2603.11711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM Agent Based Renewable Energy Forecasting Using Edge and IoT Data A Review of Solar Wind Weather and Grid Aware Decision Support](https://arxiv.org/abs/2605.25141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -151,6 +156,7 @@
 | [Local online conformal prediction for power load forecasting intervals](https://doi.org/10.1016/j.epsr.2026.113412) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
 | [Local Sensitivity Analysis for Kernel-Regularized ARX Predictors in Data-Driven Predictive Control](https://arxiv.org/abs/2604.05832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Logistic regression is not enough: The need for Bayesian nonparametric modelling for causal inference using observational data, exemplified by the &#x27;gateway&#x27; effect](https://arxiv.org/abs/2605.24847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logits Don&#x27;t Lie: Simple Supervision Rapidly Calibrates Reasoning Models](https://arxiv.org/abs/2612.18000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Long-Horizon Traffic Forecasting via Incident-Aware Conformal Spatio-Temporal Transformers](https://arxiv.org/abs/2603.16857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long-Memory Reservoir Computing for Data-Scarce Dengue Forecasting](https://arxiv.org/abs/2607.11272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lorentz Framework for Semantic Segmentation](https://arxiv.org/abs/2604.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures](https://arxiv.org/abs/2612.01905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monte Carlo conformal prediction for quantifying uncertainty in radio galaxy classification under ambiguous ground truth](https://doi.org/10.1093/rasti/rzag033) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Monte Carlo Dropout Uncertainty and Entropy-Thresholded Selective Prediction for Architecture-Agnostic Brain Tumor MRI Triage](https://arxiv.org/abs/2607.16317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo Tree Search for Execution-Guided Program Repair with Large Language Models](https://arxiv.org/abs/2602.00129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monthly Climatology of Soil Temperature (0.2 m) across Eurasia with Quantified Predictive Uncertainty](https://doi.org/10.6084/m9.figshare.35251555.v1) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
-| [More with LESS -- Local Scene Representations for Tactile Imaging](https://doi.org/10.15607/rss.2026.xxii.167) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology](https://arxiv.org/abs/2612.16184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

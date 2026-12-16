@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TB-AVA: Text as a Semantic Bridge for Audio-Visual Parameter Efficient Finetuning](https://arxiv.org/abs/2605.11572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teach Multimodal Recommendation Model to See via Personalized Visual Extraction and Adaptive Learning](https://arxiv.org/abs/2606.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Causal Observability: Separating Persistent Causal State from Perceptual Access](https://arxiv.org/abs/2612.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning](https://arxiv.org/abs/2603.02935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Contrastive Transformer for Financial Crime Detection: Self-Supervised Sequence Embeddings via Predictive Contrastive Coding](https://arxiv.org/abs/2605.21490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Hyperbolic Graph Representation Learning for Scale-Free Internet Routing and Delay Prediction](https://arxiv.org/abs/2605.28155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection](https://arxiv.org/abs/2611.40311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensorized Automata: Algebraically Informed Representation Learning for Sequential Decision Making](https://arxiv.org/abs/2611.21514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation](https://arxiv.org/abs/2603.12762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Selective Adaptation for Cross-Modal UAV Object Tracking with Token Shift](https://arxiv.org/abs/2611.15059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval](https://arxiv.org/abs/2603.12711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation](https://arxiv.org/abs/2604.08167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The 2nd EReL@MIR Workshop on Efficient Representation Learning for Multimodal Information Retrieval](https://arxiv.org/abs/2605.26941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [LatentTune: Efficient Tuning of High Dimensional Database Parameters via Latent Representation Learning](https://doi.org/10.1109/hipc66333.2025.00042) | 2025 | IEEE 32nd International Conference on High Performance Computing, Data, and Analytics (HiPC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Low-Dimensional Representation for O-RAN Testing via Transformer-ESN](https://doi.org/10.1109/mass66014.2025.00030) | 2025 | IEEE 22nd International Conference on Mobile Ad-Hoc and Smart Systems (MASS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://doi.org/10.1109/bibm66473.2025.11356892) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reconstruction Guided Few-shot Network For Remote Sensing Image Classification](https://doi.org/10.1109/ingarss67683.2025.11583904) | 2025 | IEEE India Geoscience and Remote Sensing Symposium (InGARSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://doi.org/10.1109/globecom59602.2025.11432573) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Square Superpixel Generation and Representation Learning via Granular Ball Computing](https://doi.org/10.1109/cisat66811.2025.11181937) | 2025 | 8th International Conference on Computer Information Science and Application Technology (CISAT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
-| [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bottleneck Transformers for Visual Recognition](https://arxiv.org/abs/2101.11605) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CPTR: Full Transformer Network for Image Captioning](https://arxiv.org/abs/2101.10804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Line Segment Detection Using Transformers without Edges](https://arxiv.org/abs/2101.01909) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions](https://arxiv.org/abs/2102.12122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

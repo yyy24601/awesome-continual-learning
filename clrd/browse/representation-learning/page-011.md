@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reconstruction Guided Few-shot Network For Remote Sensing Image Classification](https://doi.org/10.1109/ingarss67683.2025.11583904) | 2025 | IEEE India Geoscience and Remote Sensing Symposium (InGARSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://doi.org/10.1109/globecom59602.2025.11432573) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Square Superpixel Generation and Representation Learning via Granular Ball Computing](https://doi.org/10.1109/cisat66811.2025.11181937) | 2025 | 8th International Conference on Computer Information Science and Application Technology (CISAT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
+| [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bottleneck Transformers for Visual Recognition](https://arxiv.org/abs/2101.11605) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPTR: Full Transformer Network for Image Captioning](https://arxiv.org/abs/2101.10804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Line Segment Detection Using Transformers without Edges](https://arxiv.org/abs/2101.01909) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions](https://arxiv.org/abs/2102.12122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segmenting Transparent Object in the Wild with Transformer](https://arxiv.org/abs/2101.08461) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokens-to-Token ViT: Training Vision Transformers from Scratch on ImageNet](https://arxiv.org/abs/2101.11986) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrackFormer: Multi-Object Tracking with Transformers](https://arxiv.org/abs/2101.02702) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hijacking a Trusted LLM in Real-World Quantized Deployments Only Requires a Disguised Adapter](https://arxiv.org/abs/2611.14978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiP-LoRA: Budgeted Spectral Plasticity for Robust Low-Rank Adaptation](https://arxiv.org/abs/2604.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers](https://arxiv.org/abs/2611.35270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer](https://arxiv.org/abs/2611.27142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Far Can the Gemma 4 Speech Encoder Go Without Changing Its Weights? Saudi and Gulf Arabic Speech Recognition with a Frozen and an Adapter-Augmented Encoder](https://arxiv.org/abs/2610.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [MAS-Algorithm: A Workflow for Solving Algorithmic Programming Problems with a Multi-Agent System](https://arxiv.org/abs/2605.05949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask-Morph Graph U-Net: A Generalisable Mesh-Based Surrogate for Crashworthiness Field Prediction under Large Geometric Variation](https://arxiv.org/abs/2605.15231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask the Target: A Plug-and-Play Regularizer Against LoRA Forgetting](https://arxiv.org/abs/2605.29498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MatryoshkaLoRA: Learning Accurate Hierarchical Low-Rank Representations for LLM Fine-Tuning](https://arxiv.org/abs/2605.07850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAVEN-T: Reinforced Heterogeneous Distillation for Real-Time Multi-Agent Trajectory Prediction](https://arxiv.org/abs/2604.10169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Maximizing Capacity Utilization of LoRA Adapters for Mitigating the Learning-Forgetting Trade-off](https://arxiv.org/abs/2611.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

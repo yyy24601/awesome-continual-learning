@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dual-space posterior sampling for Bayesian inference in constrained inverse problems](https://arxiv.org/abs/2603.00393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DualStake: Dual-Path Confidence Calibration in Deep Research Agents](https://arxiv.org/abs/2609.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DualTCN: A Physics-Constrained Temporal Convolutional Network for 2 Time-Domain Marine CSEM Inversion](https://arxiv.org/abs/2605.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DVD: Discrete Voxel Diffusion for 3D Generation and Editing](https://arxiv.org/abs/2605.07971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://doi.org/10.1145/3767308.3836486) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Regime-Aware Conformal Calibration for Reliable Economic Forecast Intervals under Multiple Distribution Shifts](https://arxiv.org/abs/2608.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [GroupEnsemble: Efficient Uncertainty Estimation for DETR-based Object Detection](https://doi.org/10.1109/iv66570.2026.11623972) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hallucination Detection and Mitigation in Large Language Models](https://arxiv.org/abs/2601.09929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hamiltonian dynamics for stochastic reconstruction in emission tomography](https://doi.org/10.1088/1361-6560/aea1d7) | 2026 | Physics in Medicine &amp;amp; Biology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Harnessing Floating Car Data, Traffic Camera Observations, and Network Flow Analysis for Traffic Volume Estimation](https://doi.org/10.1007/s44290-026-00657-x) | 2026 | Discover Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HeAD-CP: Heterophily-Aware Diffused Conformal Prediction Sets for Graph Neural Networks](https://doi.org/10.1109/mapr72750.2026.11685707) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hear Both Sides: Efficient Multi-Agent Debate via Diversity-Aware Message Retention](https://arxiv.org/abs/2603.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

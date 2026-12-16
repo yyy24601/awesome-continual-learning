@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Retrieval-guided Twin Fusion with Similarity-aware Contrast for Molecule-Text Alignment](https://arxiv.org/abs/2608.16005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Retrieval Improvements Do Not Guarantee Better Answers: A Study of RAG for AI Policy QA](https://arxiv.org/abs/2603.24580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Retrospective macromolecular pool fraction mapping from conventional clinical MRI: a physics-guided self-supervised deep learning framework](https://arxiv.org/abs/2610.37213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points](https://arxiv.org/abs/2612.11579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REVEAL++: Differentiable Phenotypic Grouping for Vision-Language Retinal Modeling of Alzheimer&#x27;s Disease Risk](https://arxiv.org/abs/2606.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REVEAL: Multimodal Vision-Language Alignment of Retinal Morphometry and Clinical Risks for Incident AD and Dementia Prediction](https://arxiv.org/abs/2604.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference](https://arxiv.org/abs/2604.11496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Over-refusal in Safety-aligned Large Language Models: A Representation and Optimization Perspective](https://arxiv.org/abs/2610.39802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Triplet Contrastive Learning for 3D Shape Understanding](https://arxiv.org/abs/2610.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +83,7 @@
 | [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://arxiv.org/abs/2611.41910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification](https://arxiv.org/abs/2612.12803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-learned representation-guided latent diffusion model for breast cancer classification in deep ultraviolet whole surface images](https://doi.org/10.1109/isbi61048.2026.11516002) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-Supervised and Self-Explainable Pretraining for Watermark-Aware Medical Image Analysis](https://doi.org/10.25258/ijddt.16.83s.50) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [Self-Supervised Bio-Inspired Robotic Trajectory Planning with Obstacle Avoidance](https://arxiv.org/abs/2607.20743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Combinatorial Optimization with Constraints via Frank-Wolfe](https://arxiv.org/abs/2609.25728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Contrastive Learning for Cardiac MR Sequence Classification](https://arxiv.org/abs/2605.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings](https://arxiv.org/abs/2605.26900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spooftral: Can Voxtral Audio-Language Model Detect Speech Spoofing?](https://arxiv.org/abs/2609.28713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPORT: Structure-Aware Prototype Disentanglement for Incomplete Multi-View Clustering](https://arxiv.org/abs/2607.10413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpurCon: Weighted Supervised Contrastive Learning for Mitigating Spurious Cues in Medical Imaging](https://arxiv.org/abs/2608.17598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SQLoom: Set-Contrastive Learning of Syntactic, Semantic, and Logical Dependencies for Text-to-SQL](https://arxiv.org/abs/2611.03298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages](https://arxiv.org/abs/2608.08235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSL-R1: Self-Supervised Visual Reinforcement Post-Training for Multimodal Large Language Models](https://doi.org/10.1145/3767308.3836276) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Stabilizing Neural-to-Image Retrieval with Frequency-Domain Priors and Adaptive Supervision](https://arxiv.org/abs/2611.24163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&amp;E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing](https://arxiv.org/abs/2608.03023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

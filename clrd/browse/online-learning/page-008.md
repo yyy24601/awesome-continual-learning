@@ -4,6 +4,28 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Pricing and Allocation with Demand Learning and Fulfillment Cost](https://arxiv.org/abs/2501.18049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Prompt Selection for Program Synthesis](https://arxiv.org/abs/2501.05247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online regularization of Poincaré map of storage rings with Shannon entropy](https://doi.org/10.1103/physrevaccelbeams.28.034001) | 2025 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Online Structure Learning and Planning for Autonomous Robot Navigation using Active Inference](https://arxiv.org/abs/2510.09574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Regularity and Fairness of Combinatorial Multi-Armed Bandit](https://arxiv.org/abs/2509.12457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Tractability, Complexity, and Mixed-Integer Convex Programming Representability of Distributionally Favorable Optimization](https://doi.org/10.1007/s10107-025-02299-w) | 2025 | Mathematical Programming | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On Transportability for Structural Causal Bandits](https://arxiv.org/abs/2511.17953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Opportunities and Challenges in Harnessing Digital Technology for Effective Teaching and Learning](https://doi.org/10.3390/higheredu4010006) | 2025 | Trends in Higher Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimistic Feasible Search for Closed-Loop Fair Threshold Decision-Making](https://arxiv.org/abs/2512.22313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimistic Interior Point Methods for Sequential Hypothesis Testing by Betting](https://arxiv.org/abs/2502.07774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimistic Learning for Communication Networks](https://doi.org/10.1108/ftnet-02-2026-0082) | 2025 | Foundations and Trends® in Networking | — | — | Metadata verified | metadata_api |
+| [Optimistic Online Learning in Symmetric Cone Games](https://arxiv.org/abs/2504.03592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimized projection-free algorithms for online learning: construction and worst-case analysis](https://arxiv.org/abs/2506.05855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Decentralized Online Learning for Supervised Regression and Classification Problems](https://doi.org/10.70235/allora.0x20001) | 2025 | Allora Decentralized Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimizing Drivers&#x27; Discount Order Acceptance Strategies: A Policy-Improved Deep Deterministic Policy Gradient Framework](https://arxiv.org/abs/2507.11865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing loading of cold cesium atoms into a hollow-core fiber using machine learning](https://arxiv.org/abs/2507.11519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orbit-Aware Split Learning: Optimizing LEO Satellite Networks for Distributed Online Learning](https://doi.org/10.1109/icmlcn64995.2025.11140164) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Payload trajectory tracking control for aerial transportation systems with cable length online optimization](https://arxiv.org/abs/2510.23296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Performance is not All You Need: Sustainability Considerations for Algorithms](https://arxiv.org/abs/2509.00045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Performance Models for a Two-tiered Storage System](https://arxiv.org/abs/2503.08966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Federated Learning for Cellular VR: Online Learning and Dynamic Caching](https://arxiv.org/abs/2501.11745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Aware Robotic Palletization with Online Masking Inference](https://arxiv.org/abs/2502.13443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PINN vs LSTM: A Comparative Study for Steam Temperature Control in Heat Recovery Steam Generators](https://arxiv.org/abs/2512.04183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Playpen: An Environment for Exploring Learning Through Conversational Interaction](https://arxiv.org/abs/2504.08590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POSMAC: Powering Up In-Network AR/CG Traffic Classification with Online Learning](https://arxiv.org/abs/2502.00671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,25 +204,3 @@
 | [Balancing Forecast Accuracy and Switching Costs in Online Optimization of Energy Management Systems](https://arxiv.org/abs/2407.03368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balans: Multi-Armed Bandits-based Adaptive Large Neighborhood Search for Mixed-Integer Programming Problem](https://arxiv.org/abs/2412.14382) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barriers to Welfare Maximization with No-Regret Learning](https://arxiv.org/abs/2411.01720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BayesCNS: A Unified Bayesian Approach to Address Cold Start and Non-Stationarity in Search Systems at Scale](https://arxiv.org/abs/2410.02126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Collaborative Bandits with Thompson Sampling for Improved Outreach in Maternal Health Program](https://arxiv.org/abs/2410.21405) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Best-of-Both-Worlds Policy Optimization for CMDPs with Bandit Feedback](https://arxiv.org/abs/2410.02269) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Search Engines: Can Large Language Models Improve Curriculum Development?](https://doi.org/10.1007/978-3-031-72312-4_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bio-Inspired Compensatory Strategies for Damage to Flapping Robotic Propulsors](https://arxiv.org/abs/2402.01062) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bio-Inspired Mamba: Temporal Locality and Bioplausible Learning in Selective State Space Models](https://arxiv.org/abs/2409.11263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiRoDiff: Diffusion policies for bipedal robot locomotion on unseen terrains](https://arxiv.org/abs/2407.05424) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bounds on the price of feedback for mistake-bounded online learning](https://arxiv.org/abs/2401.05794) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BP(λ): Online Learning via Synthetic Gradients](https://arxiv.org/abs/2401.07044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Modality Gap in RGBT Tracking: Coupled Knowledge Distillation](https://arxiv.org/abs/2410.11586) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Defect Prediction Models by Online Learning Considering Defect Overlooking](https://arxiv.org/abs/2404.11033) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAdam: Confidence-Based Optimization for Online Learning](https://arxiv.org/abs/2411.19647) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can machine learning solve the challenge of adaptive learning and the individualization of learning paths? A field experiment in an online learning platform](https://arxiv.org/abs/2407.03118) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAREForMe: Contextual Multi-Armed Bandit Recommendation Framework for Mental Health](https://arxiv.org/abs/2401.15188) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CEEBERT: Cross-Domain Inference in Early Exit BERT](https://arxiv.org/abs/2405.15039) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CelluloTactix: Towards Empowering Collaborative Online Learning through Tangible Haptic Interaction with Cellulo Robots](https://arxiv.org/abs/2404.11876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Inventory Control of Critical Resources](https://arxiv.org/abs/2405.15105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CGD: Constraint-Guided Diffusion Policies for UAV Trajectory Planning](https://arxiv.org/abs/2405.01758) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closing the Implementation Gap in MC: Fully Chemical Synchronization and Detection for Cellular Receivers](https://arxiv.org/abs/2404.02765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COIN: Chance-Constrained Imitation Learning for Uncertainty-aware Adaptive Resource Oversubscription Policy](https://arxiv.org/abs/2401.07051) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combinatorial Logistic Bandits](https://arxiv.org/abs/2410.17075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computational bounds on randomized algorithms for online bin stretching](https://arxiv.org/abs/2405.19071) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Provably Robust Adaptation for Language-Empowered Foundation Models](https://arxiv.org/abs/2510.08659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QFFN-BERT: An Empirical Study of Depth, Performance, and Data Efficiency in Hybrid Quantum-Classical Transformers](https://doi.org/10.1109/access.2026.3709398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quadrant Segmentation VLM with Few-Shot Adaptation and OCT Learning-based Explainability Methods for Diabetic Retinopathy](https://arxiv.org/abs/2512.22197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Diffusion Models for Few-Shot Learning](https://doi.org/10.1109/icad65464.2025.11114033) | 2025 | IEEE International Conference on AI and Data Analytics (ICAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAG-Driven Data Quality Governance for Enterprise ERP Systems](https://arxiv.org/abs/2511.16700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing](https://arxiv.org/abs/2509.12168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Diversity Over Quantity: A Lesson From Few Shot Relation Classification](https://arxiv.org/abs/2412.05434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Few-Shot Learning Help LLM Performance in Code Synthesis?](https://arxiv.org/abs/2412.02906) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DrugLLM: Open Large Language Model for Few-shot Molecule Generation](https://arxiv.org/abs/2405.06690) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dude: Dual Distribution-Aware Context Prompt Learning For Large Vision-Language Model](https://arxiv.org/abs/2407.04489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Few-Shot Learning for Knowledge Graph Question Answering](https://arxiv.org/abs/2407.01409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEG-Reptile: An Automatized Reptile-Based Meta-Learning Library for BCIs](https://arxiv.org/abs/2412.19725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficacy of Synthetic Data as a Benchmark](https://arxiv.org/abs/2409.11968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

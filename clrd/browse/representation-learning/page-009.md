@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Generative Recommender Tokenizer: Recsys-Native Encoding and Semantic Quantization Beyond LLMs](https://arxiv.org/abs/2602.02338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Gradient Modulation in Multimodal Regression](https://arxiv.org/abs/2605.26513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Masking Policies for Federated Masked Image Modeling under Data Heterogeneity](https://arxiv.org/abs/2612.12804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Radar 3D Perception: Representation Learning from Raw Spectra](https://arxiv.org/abs/2611.12334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Video Human-Object Interaction: Set Prediction over Time for Unified Detection and Anticipation](https://arxiv.org/abs/2604.10397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REVEAL++: Differentiable Phenotypic Grouping for Vision-Language Retinal Modeling of Alzheimer&#x27;s Disease Risk](https://arxiv.org/abs/2606.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REVEAL: Multimodal Vision-Language Alignment of Retinal Morphometry and Clinical Risks for Incident AD and Dementia Prediction](https://arxiv.org/abs/2604.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Cross-Attention Mechanisms: Leveraging Beneficial Noise for Domain-Adaptive Learning](https://arxiv.org/abs/2603.17474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Forest Proximities via Sparse Leaf-Incidence Kernels](https://arxiv.org/abs/2601.02735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rewiring Brain-to-Vision Mapping: Hierarchical Embedding Alignment for Brain Decoding](https://arxiv.org/abs/2612.12339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RFPrompt: Prompt-Based Expert Adaptation of the Large Wireless Model for Modulation Classification](https://arxiv.org/abs/2605.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RGB-Pointmap Pretraining for Unified 3D Scene Understanding](https://arxiv.org/abs/2604.02546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [Task-Driven Kernel Flows: Label Rank Compression and Laplacian Spectral Filtering](https://arxiv.org/abs/2601.00276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Driven Prompt Learning: A Joint Framework for Multi-modal Cloud Removal and Segmentation](https://doi.org/10.1109/igarss60577.2026.11730342) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts](https://arxiv.org/abs/2605.07256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TB-AVA: Text as a Semantic Bridge for Audio-Visual Parameter Efficient Finetuning](https://arxiv.org/abs/2605.11572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teach Multimodal Recommendation Model to See via Personalized Visual Extraction and Adaptive Learning](https://arxiv.org/abs/2606.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Causal Observability: Separating Persistent Causal State from Perceptual Access](https://arxiv.org/abs/2612.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning](https://arxiv.org/abs/2603.02935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Contrastive Transformer for Financial Crime Detection: Self-Supervised Sequence Embeddings via Predictive Contrastive Coding](https://arxiv.org/abs/2605.21490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Hyperbolic Graph Representation Learning for Scale-Free Internet Routing and Delay Prediction](https://arxiv.org/abs/2605.28155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection](https://arxiv.org/abs/2611.40311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tensorized Automata: Algebraically Informed Representation Learning for Sequential Decision Making](https://arxiv.org/abs/2611.21514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation](https://arxiv.org/abs/2603.12762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Selective Adaptation for Cross-Modal UAV Object Tracking with Token Shift](https://arxiv.org/abs/2611.15059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

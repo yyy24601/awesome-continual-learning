@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Weight-Averaged Model-merging](https://arxiv.org/abs/2411.09263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retraining-Free Merging of Sparse MoE via Hierarchical Clustering](https://arxiv.org/abs/2410.08589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Revisiting Weight Averaging for Model Merging](https://arxiv.org/abs/2412.12153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReVLA: Reverting Visual Domain Limitation of Robotic Foundation Models](https://arxiv.org/abs/2409.15250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [LLM Merging Competition Technical Report: Efficient Model Merging with Strategic Model Selection, Merging, and Hyperparameter Optimization](https://openreview.net/attachment?id=Xl8uuaNj1X&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [LLM Merging Competition Technical Report for NeurIPS 2024: Efficiently Building Large Language Models through Merging](https://openreview.net/attachment?id=rJ1miae6PJ&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [lo-fi: distributed fine-tuning without communication](https://openreview.net/pdf?id=1U0aPkBVz0) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Lookaround Optimizer: 𝑘 steps around, 1 step average](https://openreview.net/pdf?id=k1Xy5zCNOJ) | 2023 (hint) | Unknown | — | — | Candidate | — |

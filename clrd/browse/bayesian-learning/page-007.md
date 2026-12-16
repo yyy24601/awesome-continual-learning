@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Joint Bayesian Parameter and Model Order Estimation for Low-Rank Probability Mass Tensors](https://arxiv.org/abs/2410.06329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [J-PLUS: Bayesian object classification with a strum of BANNJOS](https://doi.org/10.1051/0004-6361/202450503) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [J-UBIK: The JAX-accelerated Universal Bayesian Imaging Kit](https://arxiv.org/abs/2409.10381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lasso regularization for mixture experiments with noise variables](https://arxiv.org/abs/2406.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent mixed-effect models for high-dimensional longitudinal data](https://arxiv.org/abs/2409.11008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LazyDINO: Fast, scalable, and efficiently amortized Bayesian inversion via structure-exploiting and surrogate-driven measure transport](https://arxiv.org/abs/2411.12726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learned harmonic mean estimation of the Bayesian evidence with normalizing flows](https://doi.org/10.33232/001c.146026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Optimal Filters Using Variational Inference](https://arxiv.org/abs/2406.18066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Set Functions with Implicit Differentiation](https://arxiv.org/abs/2412.11239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Solutions of Stochastic Optimization Problems with Bayesian Neural Networks](https://arxiv.org/abs/2406.03082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

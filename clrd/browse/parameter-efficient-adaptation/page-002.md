@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Test-Time Adaptation for Height Completion via Self-Supervised ViT Features and Monocular Foundation Models](https://doi.org/10.1109/tgrs.2026.3747987) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Lightweight Adaptation of Speech Enhancement Models in Real-World Environments](https://doi.org/10.1109/icassp55912.2026.11462756) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/tgrs.2026.3757857) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalization Analysis of Transformers in Distribution Regression](https://doi.org/10.1162/neco_a_01726) | 2025 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -111,7 +112,6 @@
 | [A note on data-efficient finetuning of vision foundation models](https://arxiv.org/abs/2610.37510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any2Any: Efficient Cross-Embodiment Transfer for Humanoid Whole-Body Tracking](https://arxiv.org/abs/2605.23733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyStep-WAM: Budget-Aligned Distillation and Adaptive Inference for World Action Models](https://arxiv.org/abs/2609.33748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Approximate Muon with low-rank adapters](https://arxiv.org/abs/2608.14492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting](https://arxiv.org/abs/2611.03339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCA: Adapter-Residual Credit Assignment When Token Signals Degenerate](https://arxiv.org/abs/2606.00257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

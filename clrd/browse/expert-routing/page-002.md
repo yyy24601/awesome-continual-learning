@@ -69,6 +69,7 @@
 | [LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning](https://doi.org/10.1109/iros61738.2026.11777463) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning When to See and When to Feel: Adaptive Vision-Torque Fusion for Contact-Aware Manipulation](https://doi.org/10.1109/iros61738.2026.11776267) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LooperMuscle: Fast and Stable Learning of Humanoid Whole-Body Tracking via Structured Mixture-of-Experts](https://doi.org/10.1109/iros61738.2026.11776737) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud](https://doi.org/10.1145/3862593) | 2026 | ACM Transactions on Architecture and Code Optimization | A | — | Metadata verified | metadata_api |
 | [MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving](https://doi.org/10.1109/tmm.2026.3732956) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MoE-FFD: Mixture of Experts for Generalized and Parameter-Efficient Face Forgery Detection](https://doi.org/10.1109/tdsc.2025.3604443) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
 | [MoTE: Mixture of Task Experts for Multi-Task Video Understanding](https://doi.org/10.5244/c.40.343) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -126,6 +127,7 @@
 | [Revolutionizing Turn-by-Turn Navigation with Cloud-Edge Deep Learning](https://doi.org/10.1109/tits.2026.3662685) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Security-aware post-training quantization for Mixture-of-Experts large language models](https://doi.org/10.1016/j.patcog.2026.114286) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [SHAPE: Coalition-Aware Expert Pruning for Sparse Mixture-of-Experts LLMs](https://doi.org/10.1109/ijcnn69854.2026.11729139) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion](https://doi.org/10.1016/j.patcog.2026.115445) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [SURE: Synergistic Uncertainty-aware Reasoning for Multimodal Emotion Recognition in Conversations](https://doi.org/10.1109/icassp55912.2026.11464547) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Switchcodec: Adaptive residual-expert sparse quantization for high-fidelity neural audio coding](https://doi.org/10.1109/icassp55912.2026.11460918) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://doi.org/10.1109/tits.2026.3708215) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -180,6 +182,7 @@
 | [A Convex Formulation of the Multi-Commodity Dynamic Traffic Assignment](https://doi.org/10.1109/lcsys.2026.3708573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A coupled prediction-correction Hughes&#x27; model for congested crowd motion](https://arxiv.org/abs/2606.02899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action-Conditioned Sparse Mixture-of-Experts World Model for Predicting Microplate Observations in Robotic Chemistry](https://doi.org/10.26434/chemrxiv.15012244/v1) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference](https://arxiv.org/abs/2611.40668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active road noise control using networked mean-square learning and lightweight conditional compensation experts](https://arxiv.org/abs/2611.32040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Addressing Missing and Noisy Modalities in One Solution: Unified Modality-Quality Framework for Low-quality Multimodal Data](https://arxiv.org/abs/2603.02695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Declarative-Procedural Perspective on Expert Routing in Bilingual Mixture-of-Experts Language Models](https://arxiv.org/abs/2608.15102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving](https://arxiv.org/abs/2608.16947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Discrete-Event Simulation Framework for High-Bandwidth Flash](https://arxiv.org/abs/2612.04793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ADM-Fusion: Adaptive Deep Multi-Sensor Fusion for Robust Ego-Motion Estimation in Diverse Conditions](https://arxiv.org/abs/2606.25111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Admissible Perturbations in Piecewise-Smooth Computation](https://arxiv.org/abs/2611.35034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

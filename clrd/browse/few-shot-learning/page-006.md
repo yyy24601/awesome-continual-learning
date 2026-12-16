@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Empirical Evaluation of Concept Drift in ML-Based Android Malware Detection](https://arxiv.org/abs/2507.22772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Robust In-Context Memory and Rapid Task Adaptation in Transformers with Hebbian and Gradient-Based Plasticity](https://arxiv.org/abs/2510.21908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Urdu Intent Detection with Large Language Models and Prototype-Informed Predictive Pipelines](https://arxiv.org/abs/2505.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Early Alzheimer Disease Detection through Big Data and Ensemble Few-Shot Learning](https://arxiv.org/abs/2510.19282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Classification of Benchmark and Disaster Imagery with ABHFA-Net](https://arxiv.org/abs/2510.18326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing LLM Planning Capabilities through Intrinsic Self-Critique](https://arxiv.org/abs/2512.24103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing NER Performance in Low-Resource Pakistani Languages using Cross-Lingual Data Augmentation](https://arxiv.org/abs/2504.08792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [ProtoN: Prototype Node Graph Neural Network for Unconstrained Multi-Impression Ear Recognition](https://arxiv.org/abs/2508.04381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoTopic: Prototypical Network for Few-Shot Medical Topic Modeling](https://arxiv.org/abs/2510.13542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Contrastive Learning For Improved Few-Shot Audio Classification](https://doi.org/10.1109/mlsp62443.2025.11204215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Robust Adaptation for Language-Empowered Foundation Models](https://arxiv.org/abs/2510.08659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QFFN-BERT: An Empirical Study of Depth, Performance, and Data Efficiency in Hybrid Quantum-Classical Transformers](https://doi.org/10.1109/access.2026.3709398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quadrant Segmentation VLM with Few-Shot Adaptation and OCT Learning-based Explainability Methods for Diabetic Retinopathy](https://arxiv.org/abs/2512.22197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Diffusion Models for Few-Shot Learning](https://doi.org/10.1109/icad65464.2025.11114033) | 2025 | IEEE International Conference on AI and Data Analytics (ICAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

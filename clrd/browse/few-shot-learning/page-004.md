@@ -24,6 +24,7 @@
 | [Decompose, Compare, and Decide: Multimodal LLMs are Implicit Few-Shot Learners](https://arxiv.org/abs/2607.00125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled I/O-Dominant Pipelines for Large-Scale Whole-Slide Image Embedding Extraction](https://arxiv.org/abs/2608.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](https://doi.org/10.1016/j.ymssp.2026.114277) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep learning approaches for railway maintenance operations](https://doi.org/10.25405/ncl.35040190) | 2026 | Newcastle University research repository | — | — | Metadata verified | metadata_api |
 | [Deep Learning for Cross-Border Electricity Price Forecasting: A Comparative Study](https://doi.org/10.1109/access.2026.3727000) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DEFTS: Data-Efficient, Training-Free Few-Shot Learning for CLIP in the Text Subspace](https://arxiv.org/abs/2611.21993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Democratizing planetary-scale analysis: An ultra-lightweight Earth embedding database for accurate and flexible global land monitoring](https://doi.org/10.5194/essd-18-5375-2026) | 2026 | Earth System Science Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -123,6 +124,8 @@
 | [Language Model Enhanced Adaptive Designs for Power and Participant Welfare](https://arxiv.org/abs/2612.04836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Model Empowered Design of Fluid Antenna Systems: Challenges, Frameworks, and Case Studies for 6G](https://doi.org/10.1109/mwc.2025.3600949) | 2026 | IEEE Wireless Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lean 4 formalization of &quot;Demystification of Few-shot and One-shot Learning&quot; (arXiv:2104.12174)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2104.12174) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;One-Shot Learning for k-SAT&quot; (arXiv:2502.07135)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2502.07135) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation](https://arxiv.org/abs/2605.25012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs](https://arxiv.org/abs/2609.10333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Legal2LogicICL: Improving Generalization in Transforming Legal Cases to Logical Formulas via Diverse Few-Shot Learning](https://arxiv.org/abs/2604.11699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -159,7 +162,7 @@
 | [OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification](https://arxiv.org/abs/2612.18029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One-Shot Crowd Counting With Density Guidance For Scene Adaptation](https://arxiv.org/abs/2602.07955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Identification with Different Neural Network Approaches](https://doi.org/10.1007/978-3-031-46221-4_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-shot is Enough: Boosting SAM for Medical Image Segmentation through Structured Information Modeling](https://arxiv.org/abs/2611.29278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-shot is Enough: Boosting SAM for Medical Image Segmentation through Structured Information Modeling](https://arxiv.org/abs/2611.29278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One-Shot Learning for Double-Shot Latte Art: Adapting Cobot Pouring Skills with Dynamic Movement Primitives](https://arxiv.org/abs/2610.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Learning from Demonstration of Contact-Rich Robotic Manipulation by Identifying Physical Interactions](https://arxiv.org/abs/2608.24741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P3T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models](https://arxiv.org/abs/2604.15703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents](https://arxiv.org/abs/2605.17406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention](https://arxiv.org/abs/2610.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation](https://arxiv.org/abs/2602.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking the Good Enough Embedding for Easy Few-Shot Learning](https://arxiv.org/abs/2605.14145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Token-Level Policy Optimization for Multimodal Chain-of-Thought](https://arxiv.org/abs/2603.22847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

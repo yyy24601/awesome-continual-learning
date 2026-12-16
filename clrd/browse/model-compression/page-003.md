@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cached LLM Probability Retrieval for Speech Recognition](https://arxiv.org/abs/2608.16023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADENCE: Closing the Reasoning Gap via Coverage-Adaptive On-Policy Distillation](https://arxiv.org/abs/2607.16955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading](https://arxiv.org/abs/2610.40699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Caliber: Cross-Architecture Extraction-Cost Control for Score-Returning APIs](https://arxiv.org/abs/2608.01023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Does Compression Preserve Uncertainty? A Unified Benchmark for Quantized and Sparse LLMs via Conformal Prediction](https://arxiv.org/abs/2606.01850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks](https://arxiv.org/abs/2611.38228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Slightly Mean Somewhat? Measuring Vague Intensity Words in LLM Numeric Actions](https://arxiv.org/abs/2605.21827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do LLMs Share Human-Like Biases? Causal Reasoning Under Prior Knowledge, Irrelevant Context, and Varying Compute Budgets](https://arxiv.org/abs/2602.02983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

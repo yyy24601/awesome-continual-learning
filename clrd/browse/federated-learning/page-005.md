@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deployment Stage Feature Space Backdoor in Federated Learning](https://doi.org/10.5281/zenodo.24533948) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Design and Evaluation of an Energy-Aware Federated CNN–BiLSTM Framework for Privacy-Preserving Intrusion Detection in Multi-Cloud Environments](https://doi.org/10.21203/rs.3.rs-12059556/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Designing Sustainable Federated Learning as a Service using Neural Architecture Search](https://arxiv.org/abs/2608.14359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting and Mitigating Backdoor Attacks in OTA-FL Systems: A Two-Stage Robust Aggregation Scheme](https://arxiv.org/abs/2605.19253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Atypical Clients in Federated Learning via Representation-Level Divergence](https://doi.org/10.1109/flics70075.2026.11621891) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DeTox-Fed: Detecting Toxic Conversations in the Fediverse with Federated Graph Neural Networks](https://arxiv.org/abs/2605.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Development and Design of FLKit: A Structured Onboarding Toolkit for Federated Learning in Health and Life Sciences](https://arxiv.org/abs/2606.23500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development of an Effective Federated Learning-Based Defense System Against Phishing Attacks on Mobile Platforms](https://arxiv.org/abs/2611.28245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Device Association and Resource Allocation for Hierarchical Split Federated Learning in Space-Air-Ground Integrated Network](https://arxiv.org/abs/2601.13817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Device-Induced Mobility Heterogeneity and Its Impact on Federated Next-Location Prediction](https://arxiv.org/abs/2610.39791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,6 +86,7 @@
 | [ELSA: Efficient LLM-Centric Split Aggregation for Privacy-Aware Hierarchical Federated Learning over the Network Edge](https://arxiv.org/abs/2601.13824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Asymmetry as Attack Signal: Detecting and Defending Active Label Inference in Vertical Federated Learning](https://arxiv.org/abs/2610.14194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding-Based Federated Learning with Runtime Governance for Iron Deficiency Prediction](https://doi.org/10.1109/flics70075.2026.11621932) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Empowering UAV intelligence with multi-cell federated learning under wireless packet error](https://doi.org/10.1016/j.cja.2026.104213) | 2026 | Chinese Journal of Aeronautics | — | — | Metadata verified | metadata_api |
 | [EMS-FL: Federated Tuning of Mixture-of-Experts in Satellite-Terrestrial Networks via Expert-Driven Model Splitting](https://arxiv.org/abs/2602.19485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emulating Heterogeneous Client Execution in Federated Learning](https://arxiv.org/abs/2602.06498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Efficient Client Selection in FL-as-a-Service for Multi-Application based Society 5.0](https://arxiv.org/abs/2609.38626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Federated Art Chase: Privacy Leakage and Data Poisoning in Federated Fine-Tuning](https://arxiv.org/abs/2610.21547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Attack Campaign Detection via Contrastive Encoding of Threat Indicators in Gradient Updates](https://arxiv.org/abs/2609.04815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | 2026 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
-| [Federated Balanced Learning](https://arxiv.org/abs/2601.14042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification](https://doi.org/10.1109/avss69871.2026.11814860) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FederatedBytes: Tokenizer-Free, Byte-Level Small Language Models for Efficient Multimodal Federated Learning](https://arxiv.org/abs/2610.22906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Class Incremental Learning: A Pseudo Feature Based Approach Without Exemplars](https://doi.org/10.1007/978-981-96-0963-5_21) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Client Selection under Partial Visibility: A POMDP Approach with Spatio-Temporal Attention](https://arxiv.org/abs/2605.11752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Compositional Muon Optimizer for Matrix-Wise Models](https://arxiv.org/abs/2608.12710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Computing as Code (FCaC): Sovereignty-aware Systems by Design](https://doi.org/10.2139/ssrn.6354918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Concept-Based Models: Interpretable models with distributed supervision](https://arxiv.org/abs/2602.04093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

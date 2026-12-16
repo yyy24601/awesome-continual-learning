@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Video Representation Learning by Recognizing Temporal Transformations](https://arxiv.org/abs/2007.10730) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video Representation Learning with Visual Tempo Consistency](https://arxiv.org/abs/2006.15489) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visually Guided Self Supervised Learning of Speech Representations](https://arxiv.org/abs/2001.04316) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Should Not Be Contrastive in Contrastive Learning](https://arxiv.org/abs/2008.05659) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A critical analysis of self-supervision, or what we can learn from a single image](https://arxiv.org/abs/1904.13132) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Skill Networks: Unsupervised Robot Skill Learning from Video](https://arxiv.org/abs/1910.09430) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ClusterFit: Improving Generalization of Visual Representations](https://arxiv.org/abs/1912.03330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Connecting Touch and Vision via Cross-Modal Prediction](https://arxiv.org/abs/1906.06322) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Countering Noisy Labels By Learning From Auxiliary Clean Labels](https://arxiv.org/abs/1905.13305) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DynamoNet: Dynamic Action and Motion Network](https://arxiv.org/abs/1904.11407) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effectiveness of self-supervised pre-training for speech recognition](https://arxiv.org/abs/1911.03912) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Learning of Visual Representations from Uncurated Instructional Videos](https://arxiv.org/abs/1912.06430) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERNIE: Enhanced Language Representation with Informative Entities](https://arxiv.org/abs/1905.07129) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Grained Action Retrieval Through Multiple Parts-of-Speech Embeddings](https://arxiv.org/abs/1908.03477) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Pre-Training for Speech with Autoregressive Predictive Coding](https://arxiv.org/abs/1910.12607) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

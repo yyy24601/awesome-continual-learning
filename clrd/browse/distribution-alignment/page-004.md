@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convergence Rates for Distribution Matching with Sliced Optimal Transport](https://arxiv.org/abs/2602.10691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex extensions and optimal transport](https://hal.science/hal-05413245) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Convex Potential Learning for Optimal Transport Between Medical Images](https://arxiv.org/abs/2610.37844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex Relaxations for the Optimization of Markov Processes](https://arxiv.org/abs/2607.09423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,6 +113,7 @@
 | [DMGD: Train-Free Dataset Distillation with Semantic-Distribution Matching in Diffusion Models](https://arxiv.org/abs/2605.03877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?](https://arxiv.org/abs/2611.36326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check](https://arxiv.org/abs/2611.36030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain adaptation for EEG-based emotion recognition: a survey](https://doi.org/10.3389/fnins.2026.1977018) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
 | [Don&#x27;t Miss the Forest for the Trees: Zero-Shot Skeleton Action Recognition with Hyperbolic Hierarchical Semantic Prototypes](https://arxiv.org/abs/2611.31877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do We Really Need Multimodal Emotion Language Models Larger Than 1B Parameters?](https://doi.org/10.1145/3767308.3835072) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DQE-CIR: Distinctive Query Embeddings through Learnable Attribute Weights and Target Relative Negative Sampling in Composed Image Retrieval](https://arxiv.org/abs/2603.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +129,7 @@
 | [Dual-guided Hierarchical Edge Localization for Large-scale Optimal Transport Across Dimensions](https://arxiv.org/abs/2609.13010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Duality for a Martingale Transport Problem with Moment Constraints](https://arxiv.org/abs/2609.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Prototype-Conditioned Diffusion Model for Scalable Multi-Class Unsupervised Anomaly Detection in Large Category Spaces](https://arxiv.org/abs/2605.24402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Scale Anatomical Feature Alignment Network for Detecting Early-Stage Brainstem Abnormalities in MRI Scans](https://doi.org/10.65470/technexa.2026.030) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Vocabulary Language Model for Cross-Tokenizer Distillation](https://arxiv.org/abs/2609.33816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoCL: Dual-Path Online Continual Learning](https://arxiv.org/abs/2611.23598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Experimental demonstration of low-speckle computer-generated holography using fast optimal-transport initialization](https://doi.org/10.6084/m9.figshare.c.8848570) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explicitly Aligned Multi-View Breast Cancer Risk Prediction from Variable-Length Screening Histories](https://arxiv.org/abs/2610.16329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exponential convergence of Sinkhorn algorithm for entropy martingale optimal transport](https://arxiv.org/abs/2609.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exponential Convergence of the Sinkhorn Algorithm for the Schrödinger Bridge with Regime Switching](https://arxiv.org/abs/2607.19176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extension of coupling via the Projection of Optimal Transport](https://arxiv.org/abs/2603.27535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

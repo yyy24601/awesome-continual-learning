@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalisation Guarantees for Continual Learning with Orthogonal Gradient Descent](https://arxiv.org/abs/2006.11942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How do eyes and brain search a randomly structured uninformative scene? Exploiting a basic interplay of attention and memory](https://arxiv.org/abs/2004.02873) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving cross-lingual model transfer by chunking](https://arxiv.org/abs/2002.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Increasing Trustworthiness of Deep Neural Networks via Accuracy Monitoring](https://arxiv.org/abs/2007.01472) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interactive Human-Machine Learning Framework for Modelling of Ferroelectric-Dielectric Composites](https://doi.org/10.1039/c9tc06073a) | 2020 | Journal of Materials Chemistry C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Is This the Right Time to Post My Task? An Empirical Analysis on a Task Similarity Arrival in TopCoder](https://doi.org/10.1007/978-3-030-50017-7) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning Approaches For Motor Learning: A Short Review](https://doi.org/10.3389/fcomp.2020.00016) | 2020 | Frontiers in Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model reuse with reduced kernel mean embedding specification](https://arxiv.org/abs/2001.07135) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

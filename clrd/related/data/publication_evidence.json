@@ -118801,13 +118801,13 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-14T21:35:11.009109+00:00"
+      "utc": "2026-12-16T00:41:56.836159+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018.py?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-14T21:35:12.581617+00:00"
+      "utc": "2026-12-16T00:41:58.167889+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018?day=all": {
       "error": "ValueError",
@@ -118825,7 +118825,7 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-14T21:35:14.182015+00:00"
+      "utc": "2026-12-16T00:41:59.534344+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2019.py?day=all": {
       "error": "ValueError",

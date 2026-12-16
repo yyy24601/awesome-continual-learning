@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation](https://arxiv.org/abs/2609.16099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synchronous and Asynchronous Parallelism Approaches for Generalized Canonical Polyadic Tensor Decomposition with GenTen](https://arxiv.org/abs/2605.20353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SynPre-FL: Synthetic data-driven pretraining integrated Federated Learning training framework](https://arxiv.org/abs/2607.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tackling Privacy Heterogeneity in Differentially Private Federated Learning](https://arxiv.org/abs/2602.22633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tail-Latency-Aware Federated Learning with Pinching Antenna: Latency, Participation, and Placement](https://doi.org/10.3390/e28030341) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TALLOP: Joint Optimization of Local Training and Communication Compression for Time-Constrained Federated Learning](https://arxiv.org/abs/2610.22996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TallyTrain: Communication-Efficient Federated Distillation](https://arxiv.org/abs/2607.00173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data](https://arxiv.org/abs/2602.19271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming the Instability: A Robust Second-Order Optimizer for Federated Learning over Non-IID Data](https://arxiv.org/abs/2603.28316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity](https://arxiv.org/abs/2612.07996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)](https://arxiv.org/abs/2603.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Targeted Label-Flipping and Oversampling Attacks on Federated Conditional GANs](https://arxiv.org/abs/2608.09314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Anti-adversarial Learning: Desensitizing Prompts for Large Language Models](https://arxiv.org/abs/2505.01273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A performance analysis of VM-based Trusted Execution Environments for Confidential Federated Learning](https://doi.org/10.1109/pdp66500.2025.00035) | 2025 | 33rd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing (PDP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Post-Processing-Based Fair Federated Learning Framework](https://arxiv.org/abs/2501.15318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Privacy-Preserving Domain Adversarial Federated learning for multi-site brain functional connectivity analysis](https://arxiv.org/abs/2502.01885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Randomized Zeroth-Order Hierarchical Framework for Heterogeneous Federated Learning](https://doi.org/10.1109/cdc57313.2025.11312168) | 2025 | IEEE 64th Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Artificial Intelligence-Driven Clinical Decision Support Systems](https://arxiv.org/abs/2501.09628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Artificial Intelligence for Personalized Prediction of Alzheimer&#x27;s Disease Progression: A Survey of Methods, Data Challenges, and Future Directions](https://arxiv.org/abs/2504.21189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Selective Homomorphic Encryption Approach for Faster Privacy-Preserving Federated Learning](https://doi.org/10.1109/ccnc65079.2026.11366371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A State Alignment-Centric Approach to Federated System Identification: The FedAlign Framework](https://doi.org/10.1016/j.asoc.2025.113800) | 2025 | Applied Soft Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A study on performance limitations in Federated Learning](https://arxiv.org/abs/2501.03477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Learning-Based Intrusion Detection Systems for In-Vehicle Network](https://arxiv.org/abs/2505.11551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments](https://arxiv.org/abs/2502.16065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Federated Fine-tuning of Large Language Models](https://arxiv.org/abs/2503.12016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

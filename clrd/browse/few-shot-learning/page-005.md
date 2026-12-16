@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation](https://arxiv.org/abs/2602.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Good Enough Embedding for Easy Few-Shot Learning](https://arxiv.org/abs/2605.14145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Token-Level Policy Optimization for Multimodal Chain-of-Thought](https://arxiv.org/abs/2603.22847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning](https://arxiv.org/abs/2605.11659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Generalization with Adaptive Optimal Transport Priors for Decision-Focused Learning](https://arxiv.org/abs/2602.01427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Prototypical Networks for Few-Shot Sensor Fault Diagnosis](https://arxiv.org/abs/2609.12287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,6 +71,7 @@
 | [Your Model Already Knows Don&#x27;t Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models](https://arxiv.org/abs/2609.11310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot and Few-Shot Detection of Parkinson&#x27;s Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP](https://arxiv.org/abs/2612.05241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Stance Detection using Contextual Data Generation with LLMs](https://doi.org/10.1016/j.procs.2026.01.081) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [行为时间尺度突触可塑性(BTSP)——大脑&quot;单次学习&quot;的物理机制及其对情绪达尔文主义的支撑&#91;(BTSP) Support for Emotional Darwinism](https://doi.org/10.5281/zenodo.25042242) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [2D_3D Feature Fusion via Cross-Modal Latent Synthesis and Attention Guided Restoration for Industrial Anomaly Detection](https://doi.org/10.1109/dicta68720.2025.11302453) | 2025 | International Conference on Digital Image Computing: Techniques and Applications (DICTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Baseline for Self-state Identification and Classification in Mental Health Data: CLPsych 2025 Task](https://arxiv.org/abs/2504.14066) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ABounD: Adversarial Boundary-Driven Few-Shot Learning for Multi-Class Anomaly Detection](https://arxiv.org/abs/2511.22436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models](https://doi.org/10.1002/ail2.70010) | 2025 | Applied AI Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning](https://arxiv.org/abs/2501.09294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Masked Attention Transformer for Few-Shot Classification and Segmentation](https://doi.org/10.1007/978-3-032-12840-9_18) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empirical Evaluation of Concept Drift in ML-Based Android Malware Detection](https://arxiv.org/abs/2507.22772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling Robust In-Context Memory and Rapid Task Adaptation in Transformers with Hebbian and Gradient-Based Plasticity](https://arxiv.org/abs/2510.21908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Urdu Intent Detection with Large Language Models and Prototype-Informed Predictive Pipelines](https://arxiv.org/abs/2505.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Early Alzheimer Disease Detection through Big Data and Ensemble Few-Shot Learning](https://arxiv.org/abs/2510.19282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

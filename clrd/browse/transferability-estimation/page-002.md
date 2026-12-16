@@ -94,6 +94,7 @@
 | [Are Multilingual Models Actually Improving? Revisiting Cross-Lingual Transfer](https://arxiv.org/abs/2606.21954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Roadmap for MEG Foundation Models](https://arxiv.org/abs/2609.04461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence and biosecurity: capabilities, threat pathways, and defense-in-depth governance](https://arxiv.org/abs/2609.16213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial Intelligence, Machine Learning, Deep Learning, and Internet of Things for Crop Yield Prediction and Yield Gap Assessment: Advances, Applications, Challenges, and Future Perspectives](https://doi.org/10.9734/ajaar/2026/v26i12782) | 2026 | Asian Journal of Advances in Agricultural Research | — | — | Metadata verified | metadata_api |
 | [Asymptotic stability of the degree-one vortex in the abelian Yang-Mills-Higgs model](https://arxiv.org/abs/2608.10610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATHAAR: A Medieval Scientific Arabic Manuscript Dataset for Handwritten Text Recognition](https://arxiv.org/abs/2611.08091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +124,7 @@
 | [Building heterogeneous multistep workflows in automated microscopy: reward design and knowledge transfer for autonomous structure property discovery](https://arxiv.org/abs/2611.11609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAFE-AQI: Coverage-Aware Day-Ahead AQI Forecasting with Early Warning and Conformal Uncertainty in Bangladesh](https://arxiv.org/abs/2611.23815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAx-based agricultural machinery design in China and Uzbekistan: a comparative review](https://doi.org/10.35938/ay-2026-4-00015) | 2026 | Agroengineering Solutions | — | — | Metadata verified | metadata_api |
 | [CellPlex: Benchmarking Single-Cell Spatial Proteomics Prediction from H&amp;E](https://arxiv.org/abs/2611.02506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChangeT$^3$: Evaluating Vision Test-Time Training for Remote Sensing Change Detection](https://arxiv.org/abs/2610.15813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Datasets to Anticipate Unsupervised Domain Adaptation Performance for Radiographic Pneumonia Detection](https://arxiv.org/abs/2611.32360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Sample to Algorithm: Integrated GC-MS Workflows for Reproducible Foodomics and Food Authentication](https://doi.org/10.3390/separations13120372) | 2026 | Separations | — | — | Metadata verified | metadata_api |
 | [From Simulated Fluids to Living Tissue: Zero-Shot Foundation Model Transfer to Perturbed Embryos](https://arxiv.org/abs/2610.16236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Transferability to Generalization: Theory and Algorithms](https://research.manchester.ac.uk/en/studentTheses/8816c230-ea61-40cb-a53a-6f329d3f2b1b) | 2026 | Research Explorer (The University of Manchester) | — | — | Metadata verified | metadata_api |
-| [FUSED: Forensic-Semantic Mixture-of-Experts for AI Inpainting Detection and Localization](https://arxiv.org/abs/2608.28302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gamma approximation and Poisson--Gaussian invariance principle on Poisson chaos](https://arxiv.org/abs/2609.02136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

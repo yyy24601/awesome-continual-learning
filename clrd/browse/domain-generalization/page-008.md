@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Canopy to Ground via ForestGen3D: Learning Cross-Domain Generation of 3D Forest Structure from Aerial-to-Terrestrial LiDAR](https://arxiv.org/abs/2509.16346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Mathematical Reasoning to Code: Generalization of Process Reward Models in Test-Time Scaling](https://arxiv.org/abs/2506.00027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Narrow Unlearning to Emergent Misalignment: Causes, Consequences, and Containment in LLMs](https://arxiv.org/abs/2511.14017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From One Attack Domain to Another: Contrastive Transfer Learning with Siamese Networks for APT Detection](https://arxiv.org/abs/2511.20500) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Orthomosaics to Raw UAV Imagery: Enhancing Palm Detection and Crown-Center Localization](https://arxiv.org/abs/2509.12400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Physics to Foundation Models: A Review of AI-Driven Quantitative Remote Sensing Inversion](https://arxiv.org/abs/2507.09081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Physics to Machine Learning and Back: Part II - Learning and Observational Bias in PHM](https://arxiv.org/abs/2509.21207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Pixels to Posts: Retrieval-Augmented Fashion Captioning and Hashtag Generation](https://arxiv.org/abs/2511.19149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Retinal Pixels to Patients: Evolution of Deep Learning Research in Diabetic Retinopathy Screening](https://arxiv.org/abs/2511.11065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Stimuli to Minds: Enhancing Psychological Reasoning in LLMs via Bilateral Reinforcement Learning](https://arxiv.org/abs/2508.02458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frontier LLMs Still Struggle with Simple Reasoning Tasks](https://arxiv.org/abs/2507.07313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fully Automated SAM for Single-source Domain Generalization in Medical Image Segmentation](https://arxiv.org/abs/2507.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fusion of Modulation Spectrogram and SSL with Multi-head Attention for Fake Speech Detection](https://arxiv.org/abs/2508.01034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GDO:Gradual Domain Osmosis](https://arxiv.org/abs/2501.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable deep learning for photoplethysmography-based blood pressure estimation -- A Benchmarking Study](https://doi.org/10.1088/3049-477x/ae01a8) | 2025 | Machine Learning: Health | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -191,16 +204,3 @@
 | [Out-of-Distribution Generalization in Climate-Aware Yield Prediction with Earth Observation Data](https://arxiv.org/abs/2510.07350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization in the ARC-AGI Domain: Comparing Execution-Guided Neural Program Synthesis and Test-Time Fine-Tuning](https://arxiv.org/abs/2507.15877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization of In-Context Learning: A Low-Dimensional Subspace Perspective](https://arxiv.org/abs/2505.14808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization on Graphs via Progressive Inference](https://arxiv.org/abs/2503.02988) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy](https://arxiv.org/abs/2511.09737) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OV-COAST: Cost Aggregation with Optimal Transport for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2506.03706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PacTure: Efficient PBR Texture Generation on Packed Views with Visual Autoregressive Models](https://arxiv.org/abs/2505.22394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PA-FAS: Towards Interpretable and Generalizable Multimodal Face Anti-Spoofing via Path-Augmented Reinforcement Learning](https://arxiv.org/abs/2511.17927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAFT: Prompt-Agnostic Fine-Tuning](https://arxiv.org/abs/2502.12859) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAL-UI: Planning with Active Look-back for Vision-Based GUI Agents](https://arxiv.org/abs/2510.00413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pan-Cancer mitotic figures detection and domain generalization: MIDOG 2025 Challenge](https://arxiv.org/abs/2509.02585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Panoramic Out-of-Distribution Segmentation](https://arxiv.org/abs/2505.03539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient fine-tuning (PEFT) of Vision Foundation Models for Atypical Mitotic Figure Classification](https://arxiv.org/abs/2509.16935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PatchDSU: Uncertainty Modeling for Out of Distribution Generalization in Keyword Spotting](https://arxiv.org/abs/2508.03190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PatchEAD: Unifying Industrial Visual Prompting Frameworks for Patch-Exclusive Anomaly Detection](https://arxiv.org/abs/2509.25856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

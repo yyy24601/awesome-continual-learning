@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Projected Penalty-Gradient Tracking for Communication-Efficient Byzantine-Resilient Federated Learning](https://arxiv.org/abs/2611.22929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Projection-Based Federated Learning on Compact Submanifolds with Geometry-Independent Differential Privacy](https://arxiv.org/abs/2610.33712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProMoE-FL: Prototype-conditioned Mixture of Experts for Multimodal Federated Learning with Missing Modalities](https://arxiv.org/abs/2607.06633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PromptGate Client Adaptive Vision Language Gating for Open Set Federated Active Learning](https://arxiv.org/abs/2603.07163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PROSE: A Theory of Optimal Stopping with Perishable Evidence for Peer Selection in Intermittently Connected Decentralised Learning](https://arxiv.org/abs/2609.23845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Protocol Choices Matter More Than the Aggregation Algorithm: Federated Learning for In-Hospital Mortality Prediction in Care-Unit and Multi-Hospital Federations](https://arxiv.org/abs/2610.17265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProToken: Token-Level Attribution for Federated Large Language Models](https://arxiv.org/abs/2601.19672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-Regularized Federated Learning for Cross-Domain Aspect Sentiment Triplet Extraction](https://arxiv.org/abs/2604.09123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Provable Sparse Inversion and Token Relabel Enhanced One-shot Federated Learning with ViTs](https://arxiv.org/abs/2605.10748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRoVeFL: Private Robust and Verifiable Aggregation in Federated Learning](https://arxiv.org/abs/2607.06612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](https://doi.org/10.1145/3767308.3835121) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PTOPOFL: Topology-Guided Personalised Federated Learning with Persistent-Homology Client Descriptors](https://arxiv.org/abs/2603.04323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models](https://arxiv.org/abs/2611.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Surviving the Edge: Federated Learning under Networking and Resource Constraints](https://arxiv.org/abs/2605.03870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustainable Federated Fine-Tuning with LoRA: Environmental Impact and Performance Footprint](https://arxiv.org/abs/2611.16856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT](https://doi.org/10.1109/tce.2025.3634160) | 2026 | IEEE Transactions on Consumer Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation](https://arxiv.org/abs/2609.16099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synchronous and Asynchronous Parallelism Approaches for Generalized Canonical Polyadic Tensor Decomposition with GenTen](https://arxiv.org/abs/2605.20353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynPre-FL: Synthetic data-driven pretraining integrated Federated Learning training framework](https://arxiv.org/abs/2607.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tackling Privacy Heterogeneity in Differentially Private Federated Learning](https://arxiv.org/abs/2602.22633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tail-Latency-Aware Federated Learning with Pinching Antenna: Latency, Participation, and Placement](https://doi.org/10.3390/e28030341) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TALLOP: Joint Optimization of Local Training and Communication Compression for Time-Constrained Federated Learning](https://arxiv.org/abs/2610.22996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TallyTrain: Communication-Efficient Federated Distillation](https://arxiv.org/abs/2607.00173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data](https://arxiv.org/abs/2602.19271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming the Instability: A Robust Second-Order Optimizer for Federated Learning over Non-IID Data](https://arxiv.org/abs/2603.28316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

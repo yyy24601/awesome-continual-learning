@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scalable and Differentially Private Distributed Aggregation in the Shuffled Model](https://arxiv.org/abs/1906.08320) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scheduling Policies for Federated Learning in Wireless Networks](https://arxiv.org/abs/1908.06287) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Secure and Efficient Federated Transfer Learning](https://arxiv.org/abs/1910.13271) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SecureBoost: A Lossless Federated Learning Framework](https://arxiv.org/abs/1901.08755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Secure Distributed On-Device Learning Networks With Byzantine Adversaries](https://arxiv.org/abs/1906.00887) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) Secure Federated Submodel Learning](https://arxiv.org/abs/1911.02254) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SecureGBM: Secure Multi-Party Gradient Boosting](https://arxiv.org/abs/1911.11997) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised audio representation learning for mobile devices](https://arxiv.org/abs/1905.11796) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Channel-Based Federated Learning for Medical Data Privacy Preserving](https://arxiv.org/abs/1910.11160) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Substra: a framework for privacy-preserving, traceable and collaborative Machine Learning](https://arxiv.org/abs/1910.11567) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Non-IID Data Quagmire of Decentralized Machine Learning](https://arxiv.org/abs/1910.00189) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [The Tradeoff Between Privacy and Accuracy in Anomaly Detection Using Federated XGBoost](https://arxiv.org/abs/1907.07157) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Gradient Estimation for Federated Learning over Massive MIMO Communication Systems](https://arxiv.org/abs/2003.08059) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gradient Sparification for Asynchronous Distributed Training. 2019-10-24](https://arxiv.org/abs/1910.10929) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gradient Statistics Aware Power Control for Over-the-Air Federated Learning. 2020-05-04](https://arxiv.org/abs/2003.02089) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [GRAFFL: Gradient-free Federated Learning of a Bayesian Generative Model](https://arxiv.org/abs/1910.08489) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators. 2020-06-15](https://arxiv.org/abs/2006.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Heterogeneity-Aware Federated Learning](https://arxiv.org/abs/2006.06983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [How To Backdoor Federated Learning. 2018-07-02. AISTATS 2020](https://arxiv.org/abs/1807.00459) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hyper-Sphere Quantization: Communication-Efficient SGD for Federated Learning. 2019-11-12](https://arxiv.org/abs/1911.04655) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [iDLG: Improved Deep Leakage from Gradients. 2020-01-08](https://arxiv.org/abs/2001.02610) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Information-Theoretic Bounds on the Generalization Error and Privacy Leakage in Federated Learning. 2020-05-05](https://arxiv.org/abs/2005.02503) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Intermittent Pulling with Local Compensation for Communication-Efficient Federated Learning. 2020-01-22](https://arxiv.org/abs/2001.08277) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Inverting Gradients - How easy is it to break privacy in federated learning? 2020-03-31](https://arxiv.org/abs/2003.14053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

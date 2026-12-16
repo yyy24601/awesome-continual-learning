@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RF-Based Macronutrient Estimation in Liquid Foods via Composition-Aware Multi-Task Learning](https://arxiv.org/abs/2611.19052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multi-Source Covid-19 Detection in CT Images](https://arxiv.org/abs/2604.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multi-Task Learning for Principal Component Analysis](https://arxiv.org/abs/2609.20733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation](https://arxiv.org/abs/2603.15469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RxnNano:Training Compact LLMs for Chemical Reaction and Retrosynthesis Prediction via Hierarchical Curriculum Learning](https://arxiv.org/abs/2603.02215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scene-Conditioned Relation Routing for urban cellular activity forecasting](https://doi.org/10.1109/smc63593.2026.11788770) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [scMTNI: Leveraging cellular trajectory and context to infer dynamic GRNs from single-cell multi-omics data](https://arxiv.org/abs/2607.01508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Second-order Methods for Multiobjective Composite Optimization: Preconditioning Strategies, Subspace Variants and Inexact Solutions](https://arxiv.org/abs/2606.26792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SeerGuard: A Safety Framework for Mobile GUI Agents via World Model Prediction](https://doi.org/10.1145/3767308.3835406) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SEIS: Subspace-based Equivariance and Invariance Scores for Neural Representations](https://arxiv.org/abs/2602.04054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Alignment across Ancient Egyptian Language Stages via Normalization-Aware Multitask Learning](https://doi.org/10.63317/3v9kjvq9f3qp) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Semantic Aware Feature Extraction for Enhanced 3D Reconstruction](https://arxiv.org/abs/2603.13556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic representation and cross modal deep learning for building energy prediction and design optimization](https://doi.org/10.1007/s44163-026-02929-y) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [Semimage: HSV-Based Semantic Image Encoding for Disentangled Text Representation](https://doi.org/10.1109/icwr69602.2026.11513363) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semi-Supervised Multi-Task Learning for Interpretable Quality As- sessment of Fundus Images](https://doi.org/10.1016/j.bspc.2025.109167) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/abs/2608.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared Representation for 3D Pose Estimation, Action Classification, and Progress Prediction from Tactile Signals](https://arxiv.org/abs/2603.25906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [DiagrammaticLearning: A Graphical Language for Compositional Training Regimes](https://arxiv.org/abs/2501.01515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffeomorphic Temporal Alignment Nets for Time-series Joint Alignment and Averaging](https://arxiv.org/abs/2502.06591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difficulty-Controllable Cloze Question Distractor Generation](https://arxiv.org/abs/2511.01526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dimension-reduced Optimization of Multi-zone Thermostatically Controlled Loads](https://arxiv.org/abs/2505.00585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIMT25@ICDAR2025: HW-TSC&#x27;s End-to-End Document Image Machine Translation System Leveraging Large Vision-Language Model](https://arxiv.org/abs/2504.17315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Direct Preference Optimization-Enhanced Multi-Guided Diffusion Model for Traffic Scenario Generation](https://arxiv.org/abs/2502.12178) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangled Interleaving Variational Encoding](https://arxiv.org/abs/2501.08710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional encoding for Gaussian process regression with qualitative inputs](https://arxiv.org/abs/2506.04813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Divide and Merge: Motion and Semantic Learning in End-to-End Autonomous Driving](https://arxiv.org/abs/2502.07631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DivMerge: A divergence-based model merging method for multi-tasking](https://arxiv.org/abs/2509.02108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Agnostic Causal-Aware Audio Transformer for Infant Cry Classification](https://doi.org/10.1109/ic2ie67206.2025.11283358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DT4ECG: A Dual-Task Learning Framework for ECG-Based Human Identity Recognition and Human Activity Detection](https://arxiv.org/abs/2502.11023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Prompt Fusion for Multi-Task and Cross-Domain Adaptation in LLMs](https://arxiv.org/abs/2509.18113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DySTAN: Joint Modeling of Sedentary Activity and Social Context from Smartphone Sensors](https://arxiv.org/abs/2512.02025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Each Rank Could be an Expert: Single-Ranked Mixture of Experts LoRA for Multi-Task Learning](https://arxiv.org/abs/2501.15103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Multi-Task Learning for Biomedical Named Entity Recognition](https://arxiv.org/abs/2507.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and Scalable Estimation of Distributional Treatment Effects with Multi-Task Neural Networks](https://arxiv.org/abs/2507.07738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

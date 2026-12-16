@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2407.06504) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resonant inelastic X-ray scattering in the topological semimetal FeSi](https://doi.org/10.1103/physrevb.110.245137) | 2024 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Map Relations for Unsupervised Non-Rigid Shape Matching](https://doi.org/10.1109/3dv62453.2024.00128) | 2024 | International Conference on 3D Vision (3DV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RIGID: A Training-free and Model-Agnostic Framework for Robust AI-Generated Image Detection](https://arxiv.org/abs/2405.20112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RisingBALLER: A player is a token, a match is a sentence, A path towards a foundational model for football players data analytics](https://arxiv.org/abs/2410.00943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

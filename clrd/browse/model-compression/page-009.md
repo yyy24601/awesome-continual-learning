@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Binarized Neural Networks: Training Deep Neural Networks with Weights and Activations Constrained to +1 or -1](https://arxiv.org/abs/1602.02830) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Model Compression: Distilling Knowledge from Noisy Teachers](https://arxiv.org/abs/1610.09650) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Energy-Efficient Convolutional Neural Networks using Energy-Aware Pruning](https://arxiv.org/abs/1611.05128) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://arxiv.org/abs/1602.01528) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

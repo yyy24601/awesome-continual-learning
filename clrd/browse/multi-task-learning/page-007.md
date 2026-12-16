@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VISAT: Benchmarking Adversarial and Distribution Shift Robustness in Traffic Sign Recognition with Visual Attributes](https://arxiv.org/abs/2510.26833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weakly Supervised Multimodal Temporal Forgery Localization via Multitask Learning](https://arxiv.org/abs/2508.02179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeakSupCon: Weakly Supervised Contrastive Learning for Encoder Pre-training](https://arxiv.org/abs/2503.04165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wearable and Ultra-Low-Power Fusion of EMG and A-Mode US for Hand-Wrist Kinematic Tracking](https://arxiv.org/abs/2510.02000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeedSense: Multi-Task Learning for Weed Segmentation, Height Estimation, and Growth Stage Classification](https://arxiv.org/abs/2508.14486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weight Weaving: Parameter Pooling for Data-Free Model Merging](https://arxiv.org/abs/2510.13921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Can We Learn from Inter-Annotator Variability in Skin Lesion Segmentation?](https://arxiv.org/abs/2508.09381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does the Speaker Embedding Encode?](https://arxiv.org/abs/2512.18286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Life Paths Cross: Extracting Human Interactions in Time and Space from Wikipedia](https://arxiv.org/abs/2510.00019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole Slide Concepts: A Supervised Foundation Model For Pathological Images](https://arxiv.org/abs/2507.05742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whom to Respond To? A Transformer-Based Model for Multi-Party Social Robot Interaction](https://arxiv.org/abs/2507.10960) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WirelessGPT: A Generative Pre-trained Multi-task Learning Framework for Wireless Communication](https://arxiv.org/abs/2502.06877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World Model for AI Autonomous Navigation in Mechanical Thrombectomy](https://doi.org/10.1007/978-3-032-05114-1_65) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [xMTF: A Formula-Free Model for Reinforcement-Learning-Based Multi-Task Fusion in Recommender Systems](https://arxiv.org/abs/2504.05669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XMusic: Towards a Generalized and Controllable Symbolic Music Generation Framework](https://arxiv.org/abs/2501.08809) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XY-Tokenizer: Mitigating the Semantic-Acoustic Conflict in Low-Bitrate Speech Codecs](https://arxiv.org/abs/2506.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Only Train Once: Differentiable Subset Selection for Omics Data](https://arxiv.org/abs/2512.17678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [GR-2: A Generative Video-Language-Action Model with Web-Scale Knowledge for Robot Manipulation](https://arxiv.org/abs/2410.06158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting](https://doi.org/10.1145/3637528.3671585) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Granite-Function Calling Model: Introducing Function Calling Abilities via Multi-task Learning of Granular Tasks](https://arxiv.org/abs/2407.00121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphERE: Jointly Multiple Event-Event Relation Extraction via Graph-Enhanced Event Embeddings](https://arxiv.org/abs/2403.12523) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks for Surfactant Multi-Property Prediction](https://doi.org/10.1016/j.colsurfa.2024.134133) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraSAME: Injecting Token-Level Structural Information to Pretrained Language Models via Graph-guided Self-Attention Mechanism](https://arxiv.org/abs/2404.06911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HeMeNet: Heterogeneous Multichannel Equivariant Network for Protein Multitask Learning](https://arxiv.org/abs/2404.01693) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Conditional Multi-Task Learning for Streamflow Modeling](https://arxiv.org/abs/2410.14137) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Structure Sharing Empowers Multi-task Heterogeneous GNNs for Customer Expansion](https://doi.org/10.1145/3711896.3737234) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HoME: Hierarchy of Multi-Gate Experts for Multi-Task Learning at Kuaishou](https://arxiv.org/abs/2408.05430) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How does Multi-Task Training Affect Transformer In-Context Capabilities? Investigations with Function Classes](https://arxiv.org/abs/2404.03558) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HRNet: Differentially Private Hierarchical and Multi-Resolution Network for Human Mobility Data Synthesization](https://arxiv.org/abs/2405.08043) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HSEmotion Team at the 7th ABAW Challenge: Multi-Task Learning and Compound Facial Expression Recognition](https://arxiv.org/abs/2407.13184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HTR-JAND: Handwritten Text Recognition with Joint Attention Network and Knowledge Distillation](https://arxiv.org/abs/2412.18524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Detection in Realistic Through-the-Wall Environments using Raw Radar ADC Data and Parametric Neural Networks](https://arxiv.org/abs/2403.15468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Insights Driven Latent Space for Different Driving Perspectives: A Unified Encoder for Efficient Multi-Task Inference](https://arxiv.org/abs/2409.10095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperLoader: Integrating Hypernetwork-Based LoRA and Adapter Layers into Multi-Task Transformers for Sequence Labelling](https://arxiv.org/abs/2407.01411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

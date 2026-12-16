@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [S3Net: Innovating Stereo Matching and Semantic Segmentation with a Single-Branch Semantic Stereo Network in Satellite Epipolar Imagery](https://doi.org/10.1109/igarss53475.2024.10640492) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Multitask Learning Using Gradient-based Estimation of Task Affinity](https://doi.org/10.1145/3637528.3671835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Training of Trustworthy and Energy-Efficient Predictive Graph Foundation Models for Atomistic Materials Modeling: A Case Study with HydraGNN](https://doi.org/10.1007/s11227-025-07029-9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Manipulation Learning with Visual Kinematic Chain Prediction](https://arxiv.org/abs/2406.07837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Schema-Aware Multi-Task Learning for Complex Text-to-SQL](https://arxiv.org/abs/2403.09706) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sebastian, Basti, Wastl?! Recognizing Named Entities in Bavarian Dialectal Data](https://arxiv.org/abs/2403.12749) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SeBot: Structural Entropy Guided Multi-View Contrastive Learning for Social Bot Detection](https://arxiv.org/abs/2405.11225) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Embeddings for Detecting Individual Symptoms of Depression](https://arxiv.org/abs/2406.17229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning for Medical Image Data with Anatomy-Oriented Imaging Planes](https://doi.org/10.1016/j.media.2024.103151) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Multimodal Speech Representations for the Assessment of Schizophrenia Symptoms](https://arxiv.org/abs/2409.09733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantics-Oriented Multitask Learning for DeepFake Detection: A Joint Embedding Approach](https://arxiv.org/abs/2408.16305) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Multi-Task Learning Based Framework for Power System Security Assessment](https://arxiv.org/abs/2407.08886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SEQ+MD: Learning Multi-Task as a SEQuence with Multi-Distribution Data](https://arxiv.org/abs/2408.13357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention](https://doi.org/10.1145/3626772.3657829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEvenLLM: Benchmarking, Eliciting, and Enhancing Abilities of Large Language Models in Cyber Threat Intelligence](https://arxiv.org/abs/2405.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGW-based Multi-Task Learning in Vision Tasks](https://arxiv.org/abs/2410.03778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sifting through the Chaff: On Utilizing Execution Feedback for Ranking the Generated Code Candidates](https://arxiv.org/abs/2408.13976) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Evolutionary architecture search for deep multitask networks](https://arxiv.org/abs/1803.03745) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Adversarial Training of Neural Networks](https://arxiv.org/abs/1806.08028) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAD-Net: Multi-tasks Guided Prediction-and-Distillation Network for Simultaneous Depth Estimation and Scene Parsing](https://arxiv.org/abs/1805.04409) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unifying and Merging Well-trained Deep Neural Networks for Inference Stage](https://arxiv.org/abs/1805.04980) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Multi-task Learning for Text Classification](https://arxiv.org/abs/1704.05742) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Overview of Multi-Task Learning in Deep Neural Networks](https://arxiv.org/abs/1706.05098) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Multi-Task Learning](https://arxiv.org/abs/1707.08114) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Shared Hierarchies: Deep Multitask Learning through Soft Layer Ordering](https://arxiv.org/abs/1711.00108) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradnorm: Gradient normalization for adaptive loss balancing in deep multitask networks](https://arxiv.org/abs/1711.02257) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Identifying beneficial task relations for multi-task learning in deep neural networks](https://arxiv.org/abs/1702.08303) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Multi-task Architecture Learning](https://arxiv.org/abs/1705.08142) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Anytime Predictions in Neural Networks via Adaptive Loss Balancing](https://arxiv.org/abs/1708.06832) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-task learning using uncertainty to weigh losses for scene geometry and semantics](https://arxiv.org/abs/1705.07115) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dimension-Specific Imbalance and an Adaptive Hybrid Label Strategy for Multi-Task Affective State Recognition in Classroom Video](https://arxiv.org/abs/2609.31750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching](https://arxiv.org/abs/2611.22592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Edge Learning under Imperfect Data Sensing](https://arxiv.org/abs/2607.18649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DNN-Enabled Multi-User Beamforming for Throughput Maximization under Adjustable Fairness](https://arxiv.org/abs/2602.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Gradient Conflict Predict the Understanding--Generation Trade-off? A Controlled Audit of Conflict-Metric Validity in Unified Multimodal Models](https://arxiv.org/abs/2609.38465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,6 +103,7 @@
 | [GAC: Stabilizing Asynchronous RL Training for LLMs via Gradient Alignment Control](https://arxiv.org/abs/2603.01501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAPSL: A Gradient-Aligned Parallel Split Learning over Data-Heterogeneous Edge Computing Systems](https://arxiv.org/abs/2603.18540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAR: Carbon-Aware Routing for LLM Inference via Constrained Optimization](https://arxiv.org/abs/2605.11603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Garden Visibility and Façade Complexity in a Cairo Oncology Waiting Room: Architectural Models, Simulation Data and Computational Analysis](https://doi.org/10.6084/m9.figshare.35307997) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [GAW-PO: Preference Optimization with Gradient-Aligned Token Weights](https://arxiv.org/abs/2610.01511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GC-GS: Optimizing 3D Gaussian Splatting with Gradient Conflict as a Geometry Signal](https://arxiv.org/abs/2611.28111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning](https://doi.org/10.1109/access.2026.3673372) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -155,6 +160,7 @@
 | [Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning](https://arxiv.org/abs/2604.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instantaneous Risk Minimization for Secure Integrated Sensing and Communication](https://arxiv.org/abs/2606.03372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instant Software Factories](https://arxiv.org/abs/2610.36254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated experimental–machine learning framework for thermal-hydrodynamic prediction and optimization in a binary swirling fluidized bed reactors](https://doi.org/10.1007/s10973-026-16543-8) | 2026 | Journal of Thermal Analysis and Calorimetry | — | — | Metadata verified | metadata_api |
 | [Integrated Vessel-Truck Flow Optimization for Reliable and Low-Emission Port Freight Corridors](https://doi.org/10.21203/rs.3.rs-12048216/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Integrating Deep Learning Demand Forecasting with Multi-Objective Optimization for Circular Coffee Supply Chains: A Data-Driven Framework for Cost, Emissions, and Freshness Management](https://arxiv.org/abs/2606.08314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interest Entanglement: The Hidden Barrier to Blind Super-Resolution Optimization](https://arxiv.org/abs/2606.22353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +169,7 @@
 | [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Investigation and Multi-objective Optimization of Abrasive Water Jet Machining of Hybrid Aluminium Composites Using Machine Learning Algorithm](https://doi.org/10.1201/9781003641179-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning](https://arxiv.org/abs/2604.07951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Complex Training Necessary for Long-Tailed OOD Detection? A Re-think from Feature Geometry](https://arxiv.org/abs/2605.17799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JevRec: Linguistic Encoding with Jev-like Decision Modeling for LLM-based Generative Recommendation](https://arxiv.org/abs/2610.36937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +179,7 @@
 | [Joint Surrogate Learning of Objectives, Constraints, and Sensitivities for Efficient Multi-objective Optimization of Neural Dynamical Systems](https://arxiv.org/abs/2603.20984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Track-While-Scan Beam Scheduling for 6G Sub-Terahertz Multi-UE Clusters Using Resolving-Window Metrics at 140 GHz and 300 GHz](https://arxiv.org/abs/2608.00088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kareus: Joint Reduction of Dynamic and Static Energy in Large Model Training](https://arxiv.org/abs/2601.17654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Key Morphological Parameters for Residential Block Renewal in Shenyang Based on Microclimate Simulation and Optimization](https://doi.org/10.3390/buildings16244969) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
 | [Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation](https://arxiv.org/abs/2611.01065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lantern: Conflict-Aware Gradient Blending for Physics-Guided Diffusion Models in Calorimeter Simulation](https://arxiv.org/abs/2607.25060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Model Explainability for Planning Lunar Rover Trajectories under Uncertainty](https://arxiv.org/abs/2611.13292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Lost in Refusal: How Far Can Guard-Measured Safety Drift Be Trusted After Benign Multilingual Fine-Tuning?](https://arxiv.org/abs/2611.39414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Rank Adapters Initialization via Gradient Surgery for Continual Learning](https://arxiv.org/abs/2605.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://doi.org/10.1007/s10957-026-03171-3) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | metadata_api |
-| [Machine-Learning-Assisted Geometry Optimization of Variable-Speed Scroll Compressors with Vapor Injection for Low-GWP Refrigerants](https://doi.org/10.5703/1288284318868) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
-| [Machine Learning-Driven Prediction and Multi-objective Optimization of Mechanical Behaviour in Flax Fiber Reinforced Aluminium 6082 Natural Fiber Metal Laminates](https://doi.org/10.1007/s40033-026-01101-1) | 2026 | Journal of The Institution of Engineers (India) Series D | — | — | Metadata verified | metadata_api |
-| [Machine Learning for optimizing the parameters of DFB laser under generation of short pulses](https://doi.org/10.1088/1402-4896/aecd2d) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
-| [MAdam: Metric-Aware Multi-Objective Adam](https://arxiv.org/abs/2606.03904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MASQ: Mask-Aware Spatiotemporal Quantization for Unsupervised Skeleton Action Segmentation](https://arxiv.org/abs/2608.29891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MCPDisCo: Seesaw-Mitigated Tuning for MCP-Native Agents](https://arxiv.org/abs/2610.14956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring and Improving Transfer of Neural Surrogates for Vehicle Aerodynamics](https://arxiv.org/abs/2611.24843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MERCI Cards: An LLM Evaluation and Deployment Framework for High-Stakes Domains](https://arxiv.org/abs/2610.04430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

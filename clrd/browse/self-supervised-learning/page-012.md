@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport](https://doi.org/10.1007/s00138-026-01956-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViCLSR: A Supervised Contrastive Learning Framework with Natural Language Inference for Natural Language Understanding Tasks](https://doi.org/10.1007/s13042-026-03186-2) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VID-AD: A Dataset for Image-Level Logical Anomaly Detection under Vision-Induced Distraction](https://arxiv.org/abs/2603.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding](https://arxiv.org/abs/2607.14935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video Understanding: Through A Temporal Lens](https://arxiv.org/abs/2602.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViMoWear: Visual Motion-Guided sEMG-IMU Representation Learning for Subject-Independent Thumb Gesture Recognition](https://arxiv.org/abs/2609.27595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VINO: Video-driven Invariance for Non-contextual Objects via Structural Prior Guided De-contextualization](https://arxiv.org/abs/2603.07222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Virtual Category-Guided Continual Generalized Category Discovery](https://arxiv.org/abs/2607.04984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D--2D Registration for Liver Laparoscopy](https://arxiv.org/abs/2607.17810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViSA: Visited-State Augmentation for Goal-Space Generalization in Contrastive Reinforcement Learning](https://doi.org/10.1109/lra.2026.3761578) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VIScore: Diagnosing Planning-Relevant Quality in Latent World Models](https://arxiv.org/abs/2608.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +42,9 @@
 | [WavesFM: Hierarchical Representation Learning for Longitudinal Wearable Sensor Waveforms](https://arxiv.org/abs/2605.09173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Contrastive Learning for Histopathology Patch Embeddings](https://arxiv.org/abs/2602.09477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Patch Annotation for Improved Screening of Diabetic Retinopathy](https://arxiv.org/abs/2603.03991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Webinar: Self-Supervised Learning from Noisy and Incomplete Data (slides)](https://doi.org/10.17023/s5s5-c031) | 2026 | IEEE RESOURCE CENTERS | — | — | Metadata verified | metadata_api |
+| [Webinar: Self-Supervised Learning from Noisy and Incomplete Data (video)](https://doi.org/10.17023/fg5p-qc85) | 2026 | IEEE RESOURCE CENTERS | — | — | Conflict | metadata_api |
+| [Webinar: Self-Supervised Learning from Noisy and Incomplete Data (video)](https://doi.org/10.17023/hk4w-4h50) | 2026 | IEEE RESOURCE CENTERS | — | — | Conflict | metadata_api |
 | [What Actually Makes Correlation-Based SSL Distillation Noise-Robust? A Mechanistic Correction](https://arxiv.org/abs/2610.02823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does the Brain See? Multiview Neural Representations to Demystify the Brain-Visual Alignment](https://arxiv.org/abs/2606.25718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,7 +108,6 @@
 | [A Mutual Information Perspective on Multiple Latent Variable Generative Models for Positive View Generation](https://arxiv.org/abs/2501.13718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study of Accuracy-Robustness Tradeoff and Training Efficiency in Self-Supervised Learning](https://arxiv.org/abs/2501.03507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Inclusive Theoretical Framework of Robust Supervised Contrastive Loss against Label Noise](https://arxiv.org/abs/2501.01130) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features](https://doi.org/10.1007/978-3-031-72089-5_3) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applying General Turn-taking Models to Conversational Human-Robot Interaction](https://doi.org/10.1109/hri61500.2025.10973958) | 2025 | 20th ACM/IEEE International Conference on Human-Robot Interaction (HRI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Probabilistic Model for Non-Contrastive Learning](https://arxiv.org/abs/2501.13031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review on Self-Supervised Learning for Time Series Anomaly Detection: Recent Advances and Open Challenges](https://doi.org/10.1145/3770575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Low-rank Prompt Interaction for Continual Vision-Language Retrieval](https://arxiv.org/abs/2501.14369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCRL4OR: Multimodal Contrastive Representation Learning for Off-Road Environmental Perception](https://arxiv.org/abs/2501.13988) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedFILIP: Medical Fine-grained Language-Image Pre-training](https://arxiv.org/abs/2501.10775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis](https://arxiv.org/abs/2501.13277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memorize and Rank: Elevating Large Language Models for Clinical Diagnosis Prediction](https://arxiv.org/abs/2501.17326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos](https://arxiv.org/abs/2501.12254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MixRec: Individual and Collective Mixing Empowers Data Augmentation for Recommender Systems](https://doi.org/10.1145/3696410.3714565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMLGNet: Cross-Modal Alignment of Remote Sensing Data using CLIP](https://doi.org/10.1109/ingarss67683.2025.11583831) | 2025 | IEEE India Geoscience and Remote Sensing Symposium (InGARSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MM-Retinal V2: Transfer an Elite Knowledge Spark into Fundus Vision-Language Pretraining](https://arxiv.org/abs/2501.15798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Molecular Graph Contrastive Learning with Line Graph](https://arxiv.org/abs/2501.08589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Momentum Contrastive Learning with Enhanced Negative Sampling and Hard Negative Filtering](https://arxiv.org/abs/2501.16360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Level Attention and Contrastive Learning for Enhanced Text Classification with an Optimized Transformer](https://arxiv.org/abs/2501.13467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Contrastive Representation Learning in Augmented Biomedical Knowledge Graphs](https://arxiv.org/abs/2501.01644) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuQ: Self-Supervised Music Representation Learning with Mel Residual Vector Quantization](https://arxiv.org/abs/2501.01108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

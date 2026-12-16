@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AFD-INSTRUCTION: A Comprehensive Antibody Instruction Dataset with Functional Annotations for LLM-Based Understanding and Design](https://arxiv.org/abs/2602.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fully Automated Pipeline for Representation Learning of EEG Topographic Maps for Artefact Identification and Mitigation Authors](https://doi.org/10.21427/g1xf-jz13) | 2026 | Arrow - TU Dublin (Technological University Dublin) | — | — | Metadata verified | metadata_api |
 | [A Generalist Foundation Model for Total-body PET/CT Enables Diagnostic Reporting and System-wide Metabolic Profiling](https://arxiv.org/abs/2601.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A generalizable foundation model for intraoperative understanding across surgical procedures](https://arxiv.org/abs/2602.13633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +38,7 @@
 | [A Multimodal Pre-trained Network for Integrated EEG-Video Seizure Detection](https://arxiv.org/abs/2604.26379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-stage soft computing framework for complex disease modelling and decision support: A liver cirrhosis case study](https://arxiv.org/abs/2604.24796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Task Learning Framework for Long-Horizon Trajectory Prediction with Intent Fusion and Guidance](https://doi.org/10.4271/2026-99-3111) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | metadata_api |
+| [A Multi-Task Learning Model Based on AR-MMoE for Multi-Performance Prediction of Wind Turbine Gearbox Hydraulic Elastic Supports](https://doi.org/10.3390/pr14244061) | 2026 | Processes | — | — | Metadata verified | metadata_api |
 | [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://arxiv.org/abs/2611.37018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adapter-free Fine-tuning Approach for Tuning 3D Foundation Models](https://arxiv.org/abs/2603.23730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,6 +49,7 @@
 | [An Emergent Variance Scale in Learned Representations of QCD Jets](https://arxiv.org/abs/2611.35092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study of Handcrafted Feature Learning and Convolutional Neural Networks for Facial Expression Recognition](https://arxiv.org/abs/2607.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Ensemble Deep Learning Approach for Credit Card Fraud Detection using CNN and AdaBoost](https://doi.org/10.53314/els2630065s) | 2026 | Electronics ETF | — | — | Metadata verified | metadata_api |
 | [An Ensembled Latent Factor Model via Differential Evolution and Gradient Descent Optimization](https://doi.org/10.1109/iccea69962.2026.11743679) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment](https://arxiv.org/abs/2602.13681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A neuromorphic model of the insect visual system for natural image processing](https://arxiv.org/abs/2602.06405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,6 +57,7 @@
 | [An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations](https://arxiv.org/abs/2604.08271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks](https://arxiv.org/abs/2606.05776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An inception-residual Sentinel-2 single-image super-resolution model for enhancing ecological analysis in Taiwan](https://doi.org/10.1080/10106049.2026.2765067) | 2026 | Geocarto International | — | — | Metadata verified | metadata_api |
+| [An Intelligent Tumor Detection System with Deep Neural Networks](https://doi.org/10.1201/9781042049844-8) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Anomalous Sound Detection Using Separation Features and Paired-Mixture Representation Learning](https://arxiv.org/abs/2611.17895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly-Distilled Lightweight Transformers for Visual Anomaly Detection](https://arxiv.org/abs/2612.12232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Open Multi-Center Whole-Body FDG PET/CT Foundation Model for Tumor Segmentation](https://arxiv.org/abs/2605.21835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,6 +81,7 @@
 | [Artificial Intelligence and Symmetries: Learning, Encoding, and Discovering Structure in Physical Data](https://doi.org/10.1142/s0217751x26300085) | 2026 | International Journal of Modern Physics A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training](https://arxiv.org/abs/2606.00602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Spatial Transformer Network-based Attention-Guided Framework for Robust Blind Color Image Watermarking for Handling Geometrical Attack](https://doi.org/10.2991/978-94-6239-891-7_14) | 2026 | Atlantis Highlights in Computer Sciences | — | — | Metadata verified | metadata_api |
 | [A Specialized Importance-Aware Quantum Convolutional Neural Network with Ring-Topology (IA-QCNN) for MGMT Promoter Methylation Prediction in Glioblastoma](https://arxiv.org/abs/2604.22877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Framework for Closed-Form Relative Density Estimation](https://arxiv.org/abs/2605.10668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Multimodal Chronic Wound Embeddings with Expert Triplet Agreement](https://arxiv.org/abs/2603.29376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can pre-trained Deep Learning models predict groove ratings?](https://arxiv.org/abs/2603.27237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can We Really Learn One Representation to Optimize All Rewards?](https://arxiv.org/abs/2602.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CapCLIP: A Vision-Language Representation Alignment Approach for Wireless Capsule Endoscopy Analysis](https://arxiv.org/abs/2605.08493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment](https://arxiv.org/abs/2603.02557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cardiac MRI-informed electrocardiography enables biologically grounded cardiomyopathy detection](https://arxiv.org/abs/2611.23925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cardiac Output Prediction from Echocardiograms: Self-Supervised Learning with Limited Data](https://doi.org/10.1109/isbi61048.2026.11515456) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CardioLoom: A Report-Guided Electrocardiogram Foundation Model for Cross-Domain Cardiovascular Phenotyping](https://arxiv.org/abs/2605.25446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

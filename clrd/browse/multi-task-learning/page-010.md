@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying and Merging Well-trained Deep Neural Networks for Inference Stage](https://arxiv.org/abs/1805.04980) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Multi-task Learning for Text Classification](https://arxiv.org/abs/1704.05742) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Overview of Multi-Task Learning in Deep Neural Networks](https://arxiv.org/abs/1706.05098) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Multi-Task Learning](https://arxiv.org/abs/1707.08114) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Shared Hierarchies: Deep Multitask Learning through Soft Layer Ordering](https://arxiv.org/abs/1711.00108) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradnorm: Gradient normalization for adaptive loss balancing in deep multitask networks](https://arxiv.org/abs/1711.02257) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Identifying beneficial task relations for multi-task learning in deep neural networks](https://arxiv.org/abs/1702.08303) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Multi-task Architecture Learning](https://arxiv.org/abs/1705.08142) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Anytime Predictions in Neural Networks via Adaptive Loss Balancing](https://arxiv.org/abs/1708.06832) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-task learning using uncertainty to weigh losses for scene geometry and semantics](https://arxiv.org/abs/1705.07115) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Routing Networks: Adaptive Selection of Non-linear Functions for Multi-Task Learning](https://arxiv.org/abs/1711.01239) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks](https://arxiv.org/abs/1611.01587) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -120,6 +120,7 @@
 | [Communication-Efficient Personalized Adaptation via Federated-Local Model Merging](https://arxiv.org/abs/2602.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complete-Event Miss Probabilities and Selective Duration Truncation in a Cyclic Observation-Window Model](https://doi.org/10.5281/zenodo.25063529) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Conflict-Free Replicated Data Types for Neural Network Model Merging: A Two-Layer Architecture Enabling CRDT-Compliant Model Merging Across 26 Strategies](https://arxiv.org/abs/2605.19373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](https://arxiv.org/abs/2612.19412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Model Merging with Test-Time Adaptation for Whole-Slide Image Analysis](https://arxiv.org/abs/2607.04755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controlling the Diversity–Quality Trade-Off of LLMs by Merging Models Before and After Alignment](https://arxiv.org/abs/2610.22999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conversational Domain Adaptation of IndicTrans2 across 21 Indic Languages via Experience Replay and Model Soups](https://arxiv.org/abs/2606.29024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LibraGen: Playing a Balance Game in Subject-Driven Video Generation](https://arxiv.org/abs/2603.13506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lie-Algebraic Subspace Quantization for Zero-Shot Quantum Learning and Barren-Plateau Mitigation](https://arxiv.org/abs/2607.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

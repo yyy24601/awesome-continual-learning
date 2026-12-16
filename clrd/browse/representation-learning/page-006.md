@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalized multi-object classification and tracking with sparse feature resonator networks](https://doi.org/10.1109/nice69539.2026.11567517) | 2026 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generalized Radon Space: Unified Projection Representation Across CT Geometries](https://arxiv.org/abs/2612.12735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generate in Reconstruction Space, Match in Semantic Space: Transport Geometry for One-Step Generation](https://arxiv.org/abs/2606.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision](https://doi.org/10.1109/avss69871.2026.11815152) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GEODE: Angle-Adaptive OOD Detection with Universal Scorer Compatibility](https://arxiv.org/abs/2605.01063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoGR: Enabling Spatio-Temporal Aware Industrial-scale Generative POI Recommendations](https://arxiv.org/abs/2602.10411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoLink: A 3D-aware Framework to Improve Generalization for Cross-view Geo-localization](https://doi.org/10.1145/3767308.3835330) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GeoMamba: A Geometry-driven MambaVision Framework and Dataset for Fine-grained Optical-SAR Object Retrieval](https://arxiv.org/abs/2605.19734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoMeld: Toward Semantically Grounded Foundation Models for Remote Sensing](https://arxiv.org/abs/2604.10591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Analysis of Self-Supervised Vision Representations for Semantic Image Retrieval](https://doi.org/10.1109/clei71791.2026.11808766) | 2026 | LII Latin American Computer Conference (CLEI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometric and Dynamic Scaling in Deep Transformers](https://arxiv.org/abs/2601.01014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Dictionary Learning of Dynamical Systems with Optimal Transport](https://arxiv.org/abs/2605.18276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Lean 4 formalization of &quot;Can Kernel Methods Explain How the Data Affects Neural Collapse?&quot; (arXiv:2406.02105)](https://github.com/google-deepmind/formal-papers-2024/tree/main/arxiv/2406.02105) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Generalized Neural Collapse for a Large Number of Classes&quot; (arXiv:2310.05351)](https://github.com/google-deepmind/formal-papers-2023/tree/main/arxiv/2310.05351) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Neural collapse in the orthoplex regime&quot; (arXiv:2603.20587)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2603.20587) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Lean 4 formalization of &quot;Neural Collapse with Normalized Features: A Geometric Analysis over the Riemannian Manifold&quot; (arXiv:2209.09211)](https://github.com/google-deepmind/formal-papers-2022/tree/main/arxiv/2209.09211) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Learnability and Competition in High-Dimensional Multi-Component ICA](https://arxiv.org/abs/2605.08552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning 3D MRI Representations with Generative Adversarial Networks](https://arxiv.org/abs/2611.27057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning 3D Representations for Spatial Intelligence from Unposed Multi-View Images](https://arxiv.org/abs/2604.10573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning after COVID-19 and the ICT career aspirations: Are students entering the AI era with weaker skills?](https://arxiv.org/abs/2605.27391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning aligned EEG representations with subject-specific encoders](https://doi.org/10.1038/s41598-026-69220-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Behaviorally Grounded Item Embeddings via Personalized Temporal Contexts](https://doi.org/10.1145/3774935.3806187) | 2026 | Proceedings of the 34th ACM Conference on User Modeling, Adaptation and Personalization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Clinical Representations Under Systematic Distribution Shift](https://arxiv.org/abs/2603.07348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

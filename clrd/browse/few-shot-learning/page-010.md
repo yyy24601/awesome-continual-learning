@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring the potential of prototype-based soft-labels data distillation for imbalanced data classification](https://doi.org/10.1109/synasc57785.2022.00034) | 2022 | 24th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing (SYNASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fine-grained Few-shot Recognition by Deep Object Parsing](https://arxiv.org/abs/2207.07110) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction](https://doi.org/10.1145/3485447.3511998) | 2022 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Cross-Image Object Semantic Relation in Transformer for Few-Shot Fine-Grained Image Classification](https://doi.org/10.1145/3503161.3547961) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PTR: Prompt Tuning with Rules for Text Classification](https://doi.org/10.1016/j.aiopen.2022.11.003) | 2022 | AI Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tab2KG: Semantic Table Interpretation with Lightweight Semantic Profiles](https://doi.org/10.3233/sw-222993) | 2022 | Semantic Web | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compositional Fine-Grained Low-Shot Learning](https://arxiv.org/abs/2105.10438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

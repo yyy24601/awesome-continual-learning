@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Out-of-Distribution Generalization on Graphs via Progressive Inference](https://arxiv.org/abs/2503.02988) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy](https://arxiv.org/abs/2511.09737) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OV-COAST: Cost Aggregation with Optimal Transport for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2506.03706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PacTure: Efficient PBR Texture Generation on Packed Views with Visual Autoregressive Models](https://arxiv.org/abs/2505.22394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PA-FAS: Towards Interpretable and Generalizable Multimodal Face Anti-Spoofing via Path-Augmented Reinforcement Learning](https://arxiv.org/abs/2511.17927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAFT: Prompt-Agnostic Fine-Tuning](https://arxiv.org/abs/2502.12859) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAL-UI: Planning with Active Look-back for Vision-Based GUI Agents](https://arxiv.org/abs/2510.00413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pan-Cancer mitotic figures detection and domain generalization: MIDOG 2025 Challenge](https://arxiv.org/abs/2509.02585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Panoramic Out-of-Distribution Segmentation](https://arxiv.org/abs/2505.03539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-efficient fine-tuning (PEFT) of Vision Foundation Models for Atypical Mitotic Figure Classification](https://arxiv.org/abs/2509.16935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatchDSU: Uncertainty Modeling for Out of Distribution Generalization in Keyword Spotting](https://arxiv.org/abs/2508.03190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatchEAD: Unifying Industrial Visual Prompting Frameworks for Patch-Exclusive Anomaly Detection](https://arxiv.org/abs/2509.25856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PeftCD: Leveraging Vision Foundation Models with Parameter-Efficient Fine-Tuning for Remote Sensing Change Detection](https://arxiv.org/abs/2509.09572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-Domain Generalizing Policies: On Validation Instances and Scaling Behavior](https://arxiv.org/abs/2505.00439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [UniPTMs: The First Unified Multi-type PTM Site Prediction Model via Master-Slave Architecture-Based Multi-Stage Fusion Strategy and Hierarchical Contrastive Loss](https://arxiv.org/abs/2506.05443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNISELF: A Unified Network with Instance Normalization and Self-Ensembled Lesion Fusion for Multiple Sclerosis Lesion Segmentation](https://doi.org/10.1016/j.media.2026.103954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniShield: An Adaptive Multi-Agent Framework for Unified Forgery Image Detection and Localization](https://arxiv.org/abs/2510.03161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Adaptive Environment Discovery](https://arxiv.org/abs/2510.12547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Generalization in Polyp Segmentation with DINO Self-Attention &quot;keys&quot;](https://arxiv.org/abs/2512.13376) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Out-of-Distribution Generalization in Dynamics through Physics-Guided Augmentation](https://arxiv.org/abs/2510.24216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Out-of-Distribution Generalization in Transformers via Recursive Latent Space Reasoning](https://arxiv.org/abs/2510.14095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Anomaly Detection in Multivariate Time Series across Heterogeneous Domains](https://arxiv.org/abs/2503.23060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Time-Series Signal Analysis with Autoencoders and Vision Transformers: A Review of Architectures and Applications](https://doi.org/10.4236/jilsa.2025.172007) | 2025 | Journal of Intelligent Learning Systems and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unveiling Over-Memorization in Finetuning LLMs for Reasoning Tasks](https://arxiv.org/abs/2508.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Convolutional Neural Networks to Accelerate 3D Coherent Synchrotron Radiation Computations](https://arxiv.org/abs/2503.09551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [V2X-DG: Domain Generalization for Vehicle-to-Everything Cooperative Perception](https://arxiv.org/abs/2503.15435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Verifiable Natural Language to Linear Temporal Logic Translation: A Benchmark Dataset and Evaluation Suite](https://arxiv.org/abs/2507.00877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains](https://arxiv.org/abs/2507.09884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

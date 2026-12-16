@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GraphERE: Jointly Multiple Event-Event Relation Extraction via Graph-Enhanced Event Embeddings](https://arxiv.org/abs/2403.12523) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Surfactant Multi-Property Prediction](https://doi.org/10.1016/j.colsurfa.2024.134133) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraSAME: Injecting Token-Level Structural Information to Pretrained Language Models via Graph-guided Self-Attention Mechanism](https://arxiv.org/abs/2404.06911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HeMeNet: Heterogeneous Multichannel Equivariant Network for Protein Multitask Learning](https://arxiv.org/abs/2404.01693) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Conditional Multi-Task Learning for Streamflow Modeling](https://arxiv.org/abs/2410.14137) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Structure Sharing Empowers Multi-task Heterogeneous GNNs for Customer Expansion](https://doi.org/10.1145/3711896.3737234) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HoME: Hierarchy of Multi-Gate Experts for Multi-Task Learning at Kuaishou](https://arxiv.org/abs/2408.05430) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How does Multi-Task Training Affect Transformer In-Context Capabilities? Investigations with Function Classes](https://arxiv.org/abs/2404.03558) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HRNet: Differentially Private Hierarchical and Multi-Resolution Network for Human Mobility Data Synthesization](https://arxiv.org/abs/2405.08043) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSEmotion Team at the 7th ABAW Challenge: Multi-Task Learning and Compound Facial Expression Recognition](https://arxiv.org/abs/2407.13184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HTR-JAND: Handwritten Text Recognition with Joint Attention Network and Knowledge Distillation](https://arxiv.org/abs/2412.18524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human Detection in Realistic Through-the-Wall Environments using Raw Radar ADC Data and Parametric Neural Networks](https://arxiv.org/abs/2403.15468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human Insights Driven Latent Space for Different Driving Perspectives: A Unified Encoder for Efficient Multi-Task Inference](https://arxiv.org/abs/2409.10095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperLoader: Integrating Hypernetwork-Based LoRA and Adapter Layers into Multi-Task Transformers for Sequence Labelling](https://arxiv.org/abs/2407.01411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperMoE: Towards Better Mixture of Experts via Transferring Among Experts](https://arxiv.org/abs/2402.12656) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Task Groupings for Multi-Task Learning Using Pointwise V-Usable Information](https://arxiv.org/abs/2410.12774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IITK at SemEval-2024 Task 4: Hierarchical Embeddings for Detection of Persuasion Techniques in Memes](https://arxiv.org/abs/2404.04520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Robust Multi-Modal Speech In-Painting: A Sequence-to-Sequence Approach](https://arxiv.org/abs/2406.00901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Training Objectives Improve Embedding-based Retrieval in Industrial Recommendation Systems](https://arxiv.org/abs/2409.14682) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ROCOv2: Radiology Objects in COntext Version 2, an Updated Multimodal Image Dataset](https://doi.org/10.1038/s41597-024-03496-6) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S3Net: Innovating Stereo Matching and Semantic Segmentation with a Single-Branch Semantic Stereo Network in Satellite Epipolar Imagery](https://doi.org/10.1109/igarss53475.2024.10640492) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Multitask Learning Using Gradient-based Estimation of Task Affinity](https://doi.org/10.1145/3637528.3671835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Training of Trustworthy and Energy-Efficient Predictive Graph Foundation Models for Atomistic Materials Modeling: A Case Study with HydraGNN](https://doi.org/10.1007/s11227-025-07029-9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Manipulation Learning with Visual Kinematic Chain Prediction](https://arxiv.org/abs/2406.07837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Schema-Aware Multi-Task Learning for Complex Text-to-SQL](https://arxiv.org/abs/2403.09706) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sebastian, Basti, Wastl?! Recognizing Named Entities in Bavarian Dialectal Data](https://arxiv.org/abs/2403.12749) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SeBot: Structural Entropy Guided Multi-View Contrastive Learning for Social Bot Detection](https://arxiv.org/abs/2405.11225) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Embeddings for Detecting Individual Symptoms of Depression](https://arxiv.org/abs/2406.17229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning for Medical Image Data with Anatomy-Oriented Imaging Planes](https://doi.org/10.1016/j.media.2024.103151) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Multimodal Speech Representations for the Assessment of Schizophrenia Symptoms](https://arxiv.org/abs/2409.09733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantics-Oriented Multitask Learning for DeepFake Detection: A Joint Embedding Approach](https://arxiv.org/abs/2408.16305) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Multi-Task Learning Based Framework for Power System Security Assessment](https://arxiv.org/abs/2407.08886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEQ+MD: Learning Multi-Task as a SEQuence with Multi-Distribution Data](https://arxiv.org/abs/2408.13357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention](https://doi.org/10.1145/3626772.3657829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

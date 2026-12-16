@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Efficiency-boosting Client Selection Scheme for Federated Learning with Fairness Guarantee](https://doi.org/10.1109/tpds.2020.3040887) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Framework for Clustered Federated Learning](https://arxiv.org/abs/2006.04088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An On-Device Federated Learning Approach for Cooperative Model Update between Edge Devices](https://doi.org/10.1109/access.2021.3093382) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Anonymizing Data for Privacy-Preserving Federated Learning](https://arxiv.org/abs/2002.09096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Overview of Federated Deep Learning Privacy Attacks and Defensive Strategies](https://arxiv.org/abs/2004.04676) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Primal-Dual SGD Algorithm for Distributed Nonconvex Optimization](https://arxiv.org/abs/2006.03474) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Principled Approach to Data Valuation for Federated Learning](https://arxiv.org/abs/2009.06192) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Review of Privacy-preserving Federated Learning for the Internet-of-Things](https://arxiv.org/abs/2004.11794) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing](https://arxiv.org/abs/2006.04593) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Secure Federated Learning Framework for 5G Networks](https://doi.org/10.1109/mwc.01.1900525) | 2020 | IEEE Wireless Communications | — | — | Metadata verified | metadata_api |
 | [ASFGNN: Automated Separated-Federated Graph Neural Network](https://arxiv.org/abs/2011.03248) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetrical Vertical Federated Learning](https://arxiv.org/abs/2004.07427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Robustness and Personalization in Federated Learning: A Unified Approach via Regularization](https://arxiv.org/abs/2009.06303) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RPN: A Residual Pooling Network for Efficient Federated Learning](https://arxiv.org/abs/2001.08600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Salvaging Federated Learning by Local Adaptation](https://arxiv.org/abs/2002.04758) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scheduling for Cellular Federated Edge Learning with Importance and Channel Awareness](https://arxiv.org/abs/2004.00490) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scheduling Policy and Power Allocation for Federated Learning in NOMA Based MEC](https://arxiv.org/abs/2006.13044) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SECure: A Social and Environmental Certificate for AI Systems](https://arxiv.org/abs/2006.06217) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Secure Byzantine-Robust Machine Learning](https://arxiv.org/abs/2006.04747) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Secure Federated Learning in 5G Mobile Networks](https://arxiv.org/abs/2004.06700) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Semi-Federated Learning](https://arxiv.org/abs/2003.12795) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SplitFed: When Federated Learning Meets Split Learning](https://arxiv.org/abs/2004.12088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STL-SGD: Speeding Up Local SGD with Stagewise Communication Period](https://arxiv.org/abs/2006.06377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Client Selection for Federated Learning with Volatile Clients](https://arxiv.org/abs/2011.08756) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -97,6 +97,7 @@
 | [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A convex numerical scheme for the Evans-Gangbo transport-density system, in one, two, and three dimensions](https://arxiv.org/abs/2609.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic Image Source Interpolation with Optimal Transport Barycenter](https://arxiv.org/abs/2609.15981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cross-Domain Fault Diagnosis Method Based on High-Order Moment Distribution Alignment](https://doi.org/10.21278/tof.504082525) | 2026 | Transactions of FAMENA | — | — | Metadata verified | metadata_api |
 | [Actor-Critic with Active Importance Sampling](https://arxiv.org/abs/2605.07094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A c-transform optimal transport method for high-contrast freeform reflector design](https://arxiv.org/abs/2609.19663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [A Semi-Discrete Optimal Transport Scheme for the Semi-Geostrophic Slice Compressible Model](https://arxiv.org/abs/2603.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Separation Principle for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.09644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sheaf-Theoretic and Topological Perspective on Complex Network Modeling and Attention Mechanisms in Graph Neural Models](https://arxiv.org/abs/2601.21207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

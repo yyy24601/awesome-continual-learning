@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Geometric Median and Applications to Robust Mean Estimation](https://arxiv.org/abs/2307.03111) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Local Ledoit-Peche Law](https://arxiv.org/abs/2302.13708) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topological Portfolio Selection and Optimization](https://arxiv.org/abs/2310.14881) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards precision SZ cluster cosmology: from Planck to the Simons Observatory](https://arxiv.org/abs/2310.18082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tuning-free one-bit covariance estimation using data-driven dithering](https://arxiv.org/abs/2307.12613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation of semi-analytical, semi-empirical covariance matrices for two-point correlation function for Early DESI data](https://doi.org/10.1093/mnras/stad2078) | 2023 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VoxelMap++: Mergeable Voxel Mapping Method for Online LiDAR(-inertial) Odometry](https://arxiv.org/abs/2308.02799) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What is the super-sample covariance? A fresh perspective for second-order shear statistics](https://doi.org/10.1051/0004-6361/202346225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic Gaussianization through Sketching: Converting Data into Sub-gaussian Random Designs](https://arxiv.org/abs/2206.10291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

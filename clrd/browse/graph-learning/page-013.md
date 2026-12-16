@@ -178,7 +178,7 @@
 | [WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing](https://arxiv.org/abs/2610.00713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Work Function and High-Coverage Adsorption Energy as Hydrogen-Evolution Descriptors on Ag-Au-Pd-Pt Alloys](https://arxiv.org/abs/2608.28347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WorldGraph: Graph-Native World Modeling](https://arxiv.org/abs/2609.34159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://arxiv.org/abs/2604.12140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://doi.org/10.21203/rs.3.rs-11961883/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XIMP: Cross Graph Inter-Message Passing for Molecular Property Prediction](https://arxiv.org/abs/2601.19037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-LogSMask: Expand Transformer for Graph-Structured Data](https://arxiv.org/abs/2607.01553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

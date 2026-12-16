@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CapCLIP: A Vision-Language Representation Alignment Approach for Wireless Capsule Endoscopy Analysis](https://arxiv.org/abs/2605.08493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment](https://arxiv.org/abs/2603.02557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cardiac MRI-informed electrocardiography enables biologically grounded cardiomyopathy detection](https://arxiv.org/abs/2611.23925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cardiac Output Prediction from Echocardiograms: Self-Supervised Learning with Limited Data](https://doi.org/10.1109/isbi61048.2026.11515456) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CardioLoom: A Report-Guided Electrocardiogram Foundation Model for Cross-Domain Cardiovascular Phenotyping](https://arxiv.org/abs/2605.25446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARE-ECG: Causal Agent-based Reasoning for Explainable and Counterfactual ECG Interpretation](https://doi.org/10.1109/chase69719.2026.00043) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CascadeJEPA: Enhancing 3D Geometric Representations via Spatially Coupled Cascaded Prediction](https://arxiv.org/abs/2611.22686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cauchy-Riemann Regularization for Extrapolation and Structured Representations](https://arxiv.org/abs/2612.17177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,6 +55,7 @@
 | [CLVAE: A Variational Autoencoder for Long-Term Customer Revenue Forecasting](https://arxiv.org/abs/2604.22636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains](https://arxiv.org/abs/2602.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CNNMIEMP: Convolutional Neural Network Medical Image Edge-Map Predictor](https://doi.org/10.70382/ajsede.v14i5.053) | 2026 | Journal of Systematic Evaluation and Diversity Engineering | — | — | Metadata verified | metadata_api |
+| [CoalSeg3D: Progressive cross-dimensional transfer learning for 3D fracture segmentation in coal X-ray CT images](https://doi.org/10.5281/zenodo.25162170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CoDCL: Counterfactual-Inspired Augmentation Contrastive Learning for Temporal Link Prediction in Social Networks](https://arxiv.org/abs/2601.22427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-Design of Memory-Storage Systems for Workload Awareness with Interpretable Models](https://arxiv.org/abs/2603.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning](https://arxiv.org/abs/2611.38061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Discovering Candidate Motifs in Gas Vesicle Proteins Using Local Protein Language Representations](https://doi.org/10.21203/rs.3.rs-11863066/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Discovering Data Manifold Geometry through Geometric Properties](https://arxiv.org/abs/2602.02611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Causal Representation Learning](https://arxiv.org/abs/2603.25017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discrete Causal Representations from Heterogeneous Domains: A Bayesian Approach with Social Survey Applications](https://arxiv.org/abs/2606.06288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminative-Generative Synergy for Occlusion Robust 3D Human Mesh Recovery](https://arxiv.org/abs/2604.21712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminative Representation Learning for Clinical Prediction](https://arxiv.org/abs/2603.20921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangled Mode-Specific Representations for Tensor Time Series via Contrastive Learning](https://arxiv.org/abs/2602.23663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangled Representation Learning via Flow Matching](https://arxiv.org/abs/2602.05214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentanglement Beyond Generative Models with Riemannian ICA](https://arxiv.org/abs/2605.22531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentanglement by means of action-induced representations](https://arxiv.org/abs/2602.06741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

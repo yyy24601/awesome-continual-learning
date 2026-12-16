@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum-Inspired Entropy Regulation for Reliable AI Inference and Digital Trust in Healthcare](https://doi.org/10.4018/979-8-2600-5662-2.ch009) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
+| [Quantum Measurement Statistics as Bayesian Uncertainty Estimators for Physics-Constrained Learning](https://arxiv.org/abs/2604.10896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Vault: Symmetric No-Cloning Protection for Token Issuer and User (Benchmarked on IBMQ)](https://arxiv.org/abs/2605.03564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuantWeather: Quantile-Aware Probabilistic Forecasting for Subseasonal Precipitation](https://arxiv.org/abs/2605.10297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query2Uncertainty: Robust Uncertainty Quantification and Calibration for 3D Object Detection under Distribution Shift](https://arxiv.org/abs/2605.05328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query-Efficient Quantum Approximate Optimization via Graph-Conditioned Trust Regions](https://arxiv.org/abs/2604.24803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuPAINT: Physics-Aware Multimodal Reasoning for Quantum Material Characterization](https://arxiv.org/abs/2609.12202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R2VC: Modular Fact-Checking with Retrieval, Verification, and Confidence Calibration](https://arxiv.org/abs/2609.11955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Radio-Interferometric Image Reconstruction with Denoising Diffusion Restoration Models](https://doi.org/10.46620/ursigass26/gdoc6995) | 2026 | Proceedings of the XXXVIth URSI General Assembly and Scientific Symposium – GASS | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RadiomicNet: A Hybrid Radiomics-Guided Lightweight Architecture for Interpretable Medical Image Segmentation](https://arxiv.org/abs/2607.02185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Statistical Model Checking of the Keynes+Schumpeter Model: A Transient Sensitivity Analysis of a Macroeconomic ABM](https://arxiv.org/abs/2605.10447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Modelling of Planetary Boundary Layer Height and Its Measurement Uncertainty Using GRUAN Profiles](https://arxiv.org/abs/2607.14960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STEPS: Semantic Contract-Guided Scheduling for LLM-Assisted Natural Language-Driven Edge AI Services](https://arxiv.org/abs/2606.09537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ST-LoRA: Single Trajectory LoRA Ensemble for Uncertainty Aware Agricultural Segmentation](https://arxiv.org/abs/2608.01530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Actor-Critic: Mitigating Overestimation via Temporal Aleatoric Uncertainty](https://arxiv.org/abs/2601.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streaming Hierarchical Inference with Tabular Foundation Models](https://arxiv.org/abs/2609.07956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streaming Structured Inference with Flash-SemiCRF](https://arxiv.org/abs/2604.18780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Agreement Indicates Prediction Accuracy For Protein-Ligand Co-Folding](https://arxiv.org/abs/2611.27058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structurally Separated Uncertainty in Supervised Latent Variable Models](https://arxiv.org/abs/2602.11219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

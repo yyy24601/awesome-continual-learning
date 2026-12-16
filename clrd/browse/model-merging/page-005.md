@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scalable Strategies for Continual Learning with Replay](https://arxiv.org/abs/2505.12512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEA-LION: Southeast Asian Languages in One Network](https://arxiv.org/abs/2504.05747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selecting and Merging: Towards Adaptable and Scalable Named Entity Recognition with Large Language Models](https://arxiv.org/abs/2506.22813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Attention Merging for low resource tasks: A case study of Child ASR](https://arxiv.org/abs/2501.08468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [RADIN: Souping on a Budget](https://arxiv.org/abs/2401.17790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Realistic Evaluation of Model Merging for Compositional Generalization](https://arxiv.org/abs/2409.18314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Rethinking Weight-Averaged Model-merging](https://arxiv.org/abs/2411.09263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

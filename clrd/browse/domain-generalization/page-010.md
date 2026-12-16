@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Universal Adaptive Environment Discovery](https://arxiv.org/abs/2510.12547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Generalization in Polyp Segmentation with DINO Self-Attention &quot;keys&quot;](https://arxiv.org/abs/2512.13376) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Out-of-Distribution Generalization in Dynamics through Physics-Guided Augmentation](https://arxiv.org/abs/2510.24216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Out-of-Distribution Generalization in Transformers via Recursive Latent Space Reasoning](https://arxiv.org/abs/2510.14095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Anomaly Detection in Multivariate Time Series across Heterogeneous Domains](https://arxiv.org/abs/2503.23060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Time-Series Signal Analysis with Autoencoders and Vision Transformers: A Review of Architectures and Applications](https://doi.org/10.4236/jilsa.2025.172007) | 2025 | Journal of Intelligent Learning Systems and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unveiling Over-Memorization in Finetuning LLMs for Reasoning Tasks](https://arxiv.org/abs/2508.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Convolutional Neural Networks to Accelerate 3D Coherent Synchrotron Radiation Computations](https://arxiv.org/abs/2503.09551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [V2X-DG: Domain Generalization for Vehicle-to-Everything Cooperative Perception](https://arxiv.org/abs/2503.15435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Verifiable Natural Language to Linear Temporal Logic Translation: A Benchmark Dataset and Evaluation Suite](https://arxiv.org/abs/2507.00877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains](https://arxiv.org/abs/2507.09884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViP$^2$-CLIP: Visual-Perception Prompting with Unified Alignment for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2505.17692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Foundation Models for Domain Generalisable Cross-View Localisation in Planetary Ground-Aerial Robotic Teams](https://doi.org/10.1109/isparo66239.2025.11437007) | 2025 | International Conference on Space Robotics (iSpaRo) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

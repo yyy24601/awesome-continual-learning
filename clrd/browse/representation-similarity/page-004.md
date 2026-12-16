@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Riemannian optimization framework on the generalized quaternionic Stiefel Manifold](https://doi.org/10.1109/lcsys.2026.3706469) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust Evaluation of Neural Encoding Models via ground-truth approximation](https://arxiv.org/abs/2604.14694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RPG-AE: Neuro-Symbolic Graph Autoencoders with Rare Pattern Mining for Provenance-Based Anomaly Detection](https://arxiv.org/abs/2602.02929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Salami-Slicing Fraud Detection in Payment Networks Using Directed Flow-Graph Features, XGBoost, and Subgraph Graph Convolutional Networks](https://doi.org/10.55248/gengpi.07.1226.40065) | 2026 | International Journal of Research Publication and Reviews | — | — | Metadata verified | metadata_api |
 | [Scale, Drivers, and Limits of Representational Alignment Across Large Language Models](https://arxiv.org/abs/2610.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCARF: A Scene-Adaptive Depth-Guided G-3DGS Encoder Accelerator with Semantic Reuse and Fused Dataflow](https://arxiv.org/abs/2611.02365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Hierarchical Attention for Sparse Volumetric Anomaly Detection in Subclinical Keratoconus](https://arxiv.org/abs/2512.03346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High Dimensional Sparse Canonical Correlation Analysis for Elliptical Symmetric Distributions](https://arxiv.org/abs/2504.13018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How weak are weak factors? Uniform inference for signal strength in signal plus noise models](https://arxiv.org/abs/2507.18554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Image Resolution Quality Metric (HIRQM):A Comprehensive Perceptual Image Quality Assessment Framework](https://arxiv.org/abs/2505.02001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying multi-omics interactions for lung cancer drug targets discovery using Kernel Machine Regression](https://doi.org/10.3390/app152111506) | 2025 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Identifying Prompted Artist Names from Generated Images](https://arxiv.org/abs/2507.18633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

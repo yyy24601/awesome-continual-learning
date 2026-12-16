@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Empirical Survey of Model Merging Algorithms for Social Bias Mitigation](https://arxiv.org/abs/2512.02689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs](https://doi.org/10.1109/smartiot66867.2025.00031) | 2025 | IEEE International Conference on Smart Internet of Things (SmartIoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AP-BMM: Approximating Capability-Cost Pareto Sets of LLMs via Asynchronous Prior-Guided Bayesian Model Merging](https://arxiv.org/abs/2512.09972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Pipeline to Assess Merging Methods via Behavior and Internals](https://arxiv.org/abs/2509.19476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [RouteMark: A Fingerprint for Intellectual Property Attribution in Routing-based Model Merging](https://arxiv.org/abs/2508.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RzenEmbed: Towards Comprehensive Multimodal Retrieval](https://arxiv.org/abs/2510.27350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging](https://doi.org/10.18653/v1/2026.findings-acl.1761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scalable Strategies for Continual Learning with Replay](https://arxiv.org/abs/2505.12512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

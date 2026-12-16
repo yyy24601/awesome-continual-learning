@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2603.08075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery](https://arxiv.org/abs/2608.02883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition](https://arxiv.org/abs/2608.06467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TFB-Net: A Texture-Aware Few-Shot Bayesian Framework for Interpretable Malware Classification on MalNet](https://doi.org/10.31253/rubin.v5i1.5087) | 2026 | Rubinstein | — | — | Metadata verified | metadata_api |
 | [The APL Doesn&#x27;t Fall Far From The Tree: Unsupervised Artefact Prototype Learning in Histopathology](https://arxiv.org/abs/2611.08838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Blending Ratio Is Not Where the Performance Is: Diagnosing Prototype Blending for Few-Shot Adaptation of Vision-Language Models](https://arxiv.org/abs/2608.23634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -31,6 +36,7 @@
 | [When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification?](https://doi.org/10.3390/app162311840) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2603.25115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://doi.org/10.1109/cicn70047.2026.11594255) | 2026 | IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [WildTrust-UAV: uncertainty-aware wildlife detection with privacy-preserving spatial disclosure and verifiable inference provenance](https://doi.org/10.64898/2026.11.12.766079) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [XAI and Few-shot-based Hybrid Classification Model for Plant Leaf Disease Prognosis](https://arxiv.org/abs/2603.06676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XL-HD: Extended Learning in Hyperdimensional Computing via Deterministic Projections for In-Memory Accelerators](https://doi.org/10.1145/3816440.3818554) | 2026 | Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [XSPLAIN: XAI-enabling Splat-based Prototype Learning for Attribute-aware INterpretability](https://arxiv.org/abs/2602.10239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [EPL: Evidential Prototype Learning for Semi-supervised Medical Image Segmentation](https://arxiv.org/abs/2404.06181) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Transformer Prototypes for Medical Diagnoses](https://doi.org/10.1109/isbi56570.2024.10635182) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks](https://arxiv.org/abs/2410.18705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extracting Clean and Balanced Subset for Noisy Long-tailed Classification](https://arxiv.org/abs/2404.06795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [&#96;Eyes of a Hawk and Ears of a Fox&#x27;: Part Prototype Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/2404.08761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity](https://arxiv.org/abs/2406.18995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Classification and Anatomical Localization of Tissues in SPECT Imaging](https://doi.org/10.1109/nss/mic/rtsd57108.2024.10656015) | 2024 | IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Learning Approach on Tuberculosis Classification Based on Chest X-Ray Images](https://doi.org/10.1109/fmlds63805.2024.00021) | 2024 | IEEE International Conference on Future Machine Learning and Data Science (FMLDS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Learning: Expanding ID Cards Presentation Attack Detection to Unknown ID Countries](https://doi.org/10.1109/ijcb62174.2024.10744501) | 2024 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

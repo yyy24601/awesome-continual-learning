@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vygotsky Distance: Measure for Benchmark Task Similarity](https://doi.org/10.63317/3hhayc9ajmj4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Watertox: The Art of Simplicity in Universal Attacks A Cross-Model Framework for Robust Adversarial Generation](https://arxiv.org/abs/2412.15924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What is the Right Notion of Distance between Predict-then-Optimize Tasks?](https://arxiv.org/abs/2409.06997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Model to Transfer? A Survey on Transferability Estimation](https://arxiv.org/abs/2402.15231) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accordion: A Communication-Aware Machine Learning Framework for Next Generation Networks](https://doi.org/10.1109/mcom.001.2200358) | 2023 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AC-Norm: Effective Tuning for Medical Image Analysis via Affine Collaborative Normalization](https://arxiv.org/abs/2307.15282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records](https://doi.org/10.1016/j.csbj.2023.08.018) | 2023 | Computational and Structural Biotechnology Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An advantage based policy transfer algorithm for reinforcement learning with measures of transferability](https://arxiv.org/abs/2311.06731) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography](https://doi.org/10.1016/j.nicl.2020.102459) | 2020 | NeuroImage: Clinical | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ensemble Model with Batch Spectral Regularization and Data Blending for Cross-Domain Few-Shot Learning with Unlabeled Data](https://arxiv.org/abs/2006.04323) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Continual Learning with Weighted Inter-client Transfer](https://arxiv.org/abs/2003.03196) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Generalisation Guarantees for Continual Learning with Orthogonal Gradient Descent](https://arxiv.org/abs/2006.11942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How do eyes and brain search a randomly structured uninformative scene? Exploiting a basic interplay of attention and memory](https://arxiv.org/abs/2004.02873) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving cross-lingual model transfer by chunking](https://arxiv.org/abs/2002.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Increasing Trustworthiness of Deep Neural Networks via Accuracy Monitoring](https://arxiv.org/abs/2007.01472) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interactive Human-Machine Learning Framework for Modelling of Ferroelectric-Dielectric Composites](https://doi.org/10.1039/c9tc06073a) | 2020 | Journal of Materials Chemistry C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

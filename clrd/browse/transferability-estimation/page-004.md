@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models](https://arxiv.org/abs/2608.13453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Refusal Circuits Across LLMs: Cross-Model Transfer via Trajectory Replay and Concept-Basis Reconstruction](https://arxiv.org/abs/2601.16034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UR-JEPA: Uniform Rectifiability as a Regularizer for Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2606.01443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Feature Compression for Model-Specific Representations](https://arxiv.org/abs/2604.06644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VCE-Skill: Enhancing Skill Self-Evolution with Version-Change Experience](https://arxiv.org/abs/2608.16544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VERDI: Single-Call Confidence Estimation for Verification-Based LLM Judges via Decomposed Inference](https://arxiv.org/abs/2605.11334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Viscot-steer: Disentangling and Transferring Visual Chain-of-Thought via Activation Steering](https://arxiv.org/abs/2611.11209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [TritonZ: A Remotely Operated Underwater Rover with Manipulator Arm for Exploration and Rescue Operations](https://doi.org/10.1109/iccit64611.2024.11022145) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniFed: A Universal Federation of a Mixture of Highly Heterogeneous Medical Image Classification Tasks](https://arxiv.org/abs/2408.07075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video and Synthetic MRI Pre-training of 3D Vision Architectures for Neuroimage Analysis](https://doi.org/10.1117/12.3008837) | 2024 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Vygotsky Distance: Measure for Benchmark Task Similarity](https://doi.org/10.63317/3hhayc9ajmj4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Watertox: The Art of Simplicity in Universal Attacks A Cross-Model Framework for Robust Adversarial Generation](https://arxiv.org/abs/2412.15924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What is the Right Notion of Distance between Predict-then-Optimize Tasks?](https://arxiv.org/abs/2409.06997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Model to Transfer? A Survey on Transferability Estimation](https://arxiv.org/abs/2402.15231) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accordion: A Communication-Aware Machine Learning Framework for Next Generation Networks](https://doi.org/10.1109/mcom.001.2200358) | 2023 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From few to many maps: A fast map-level emulator for extreme augmentation of CMB systematics datasets](https://doi.org/10.1051/0004-6361/202554540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Accelerated Failure Time Models for Predicting Time Since Cannabis Use](https://arxiv.org/abs/2510.22343) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional second-order Gaussian Poincaré inequalities](https://arxiv.org/abs/2506.13571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fundamental limits of distributed covariance matrix estimation via a conditional strong data processing inequality](https://arxiv.org/abs/2507.16953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Covariance Estimator under Misspecification](https://arxiv.org/abs/2509.13492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPU-Accelerated Parallel Selected Inversion for Structured Matrices Using sTiles](https://arxiv.org/abs/2504.19171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Forecast Reconciliation on Networks: A Network Flow Optimization Formulation](https://arxiv.org/abs/2505.03955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High dimensional convergence rates for sparse precision estimators for matrix-variate data](https://arxiv.org/abs/2507.01741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects](https://arxiv.org/abs/2511.20423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Concentration for Mean Estimators via Shrinkage](https://arxiv.org/abs/2512.12750) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Super-resolution with Sparse Arrays: A Non-Asymptotic Analysis of Spatio-temporal Trade-offs](https://arxiv.org/abs/2301.01734) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symmetric positive semi-definite Fourier estimator of instantaneous variance-covariance matrix](https://arxiv.org/abs/2304.04372) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bayesian Infinitesimal Jackknife for Variance](https://arxiv.org/abs/2305.06466) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Geometric Median and Applications to Robust Mean Estimation](https://arxiv.org/abs/2307.03111) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Local Ledoit-Peche Law](https://arxiv.org/abs/2302.13708) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Portfolio Selection and Optimization](https://arxiv.org/abs/2310.14881) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards precision SZ cluster cosmology: from Planck to the Simons Observatory](https://arxiv.org/abs/2310.18082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tuning-free one-bit covariance estimation using data-driven dithering](https://arxiv.org/abs/2307.12613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Validation of semi-analytical, semi-empirical covariance matrices for two-point correlation function for Early DESI data](https://doi.org/10.1093/mnras/stad2078) | 2023 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VoxelMap++: Mergeable Voxel Mapping Method for Online LiDAR(-inertial) Odometry](https://arxiv.org/abs/2308.02799) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

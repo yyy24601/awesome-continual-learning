@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Extracting Clean and Balanced Subset for Noisy Long-tailed Classification](https://arxiv.org/abs/2404.06795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [&#96;Eyes of a Hawk and Ears of a Fox&#x27;: Part Prototype Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/2404.08761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity](https://arxiv.org/abs/2406.18995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Classification and Anatomical Localization of Tissues in SPECT Imaging](https://doi.org/10.1109/nss/mic/rtsd57108.2024.10656015) | 2024 | IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot Learning Approach on Tuberculosis Classification Based on Chest X-Ray Images](https://doi.org/10.1109/fmlds63805.2024.00021) | 2024 | IEEE International Conference on Future Machine Learning and Data Science (FMLDS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot Learning: Expanding ID Cards Presentation Attack Detection to Unknown ID Countries](https://doi.org/10.1109/ijcb62174.2024.10744501) | 2024 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fighting Against the Repetitive Training and Sample Dependency Problem in Few-shot Named Entity Recognition](https://doi.org/10.1109/access.2024.3374727) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Game Rewards Vulnerabilities: Software Vulnerability Detection with Zero-Sum Game and Prototype Learning](https://arxiv.org/abs/2401.08131) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAProtoNet: A Multi-head Graph Attention-based Prototypical Network for Interpretable Text Classification](https://arxiv.org/abs/2409.13312) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [ProtSi: Prototypical Siamese Network with Data Augmentation for Few-Shot Subjective Answer Evaluation](https://arxiv.org/abs/2211.09855) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Report on the energy consumption of the IOTA 2.0 prototype network (GoShimmer 0.8.3) under different testing scenarios](https://arxiv.org/abs/2210.13996) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Searching, Learning, and Subtopic Ordering: A Simulation-based Analysis](https://arxiv.org/abs/2201.11181) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Segment-level Metric Learning for Few-shot Bioacoustic Event Detection](https://arxiv.org/abs/2207.07773) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simpler is Better: off-the-shelf Continual Learning Through Pretrained Backbones](https://arxiv.org/abs/2205.01586) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Skin Lesion Recognition with Class-Hierarchy Regularized Hyperbolic Embeddings](https://arxiv.org/abs/2209.05842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervised Contrastive Prototype Learning: Augmentation Free Robust Neural Network](https://arxiv.org/abs/2211.14424) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tackling Online One-Class Incremental Learning by Removing Negative Contrasts](https://arxiv.org/abs/2203.13307) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XADLiME: eXplainable Alzheimer&#x27;s Disease Likelihood Map Estimation via Clinically-guided Prototype Learning](https://arxiv.org/abs/2207.13223) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

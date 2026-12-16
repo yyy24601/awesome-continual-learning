@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FrameEOL: Semantic Frame Induction using Causal Language Models](https://arxiv.org/abs/2510.09097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Collaborative Unsupervised Deep Metric Learning for Feature Embedding](https://doi.org/10.26599/tst.2024.9010228) | 2025 | Tsinghua Science &amp; Technology | — | — | Metadata verified | metadata_api |
 | [KGER: A Knowledge-Grounded Endoscopic Retrieval Framework with a Fused Bi-Encoder and Gemini Re-ranking Pipeline](https://doi.org/10.1109/rivf68649.2025.11365229) | 2025 | RIVF International Conference on Computing and Communication Technologies (RIVF) | — | — | Metadata verified | metadata_api |
 | [Major Depressive Disorder Diagnosis Using Time–Frequency Embeddings Based on Deep Metric Learning and Neuro-Fuzzy from EEG Signals](https://doi.org/10.3390/app16010324) | 2025 | Applied Sciences | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [MLAS: Metric Learning on Attributed Sequences](https://doi.org/10.1109/bigdata50022.2020.9378490) | 2020 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Person Re-identification with Adversarial Triplet Embedding](https://arxiv.org/abs/2012.14057) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PyTorch Metric Learning](https://arxiv.org/abs/2008.09164) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
