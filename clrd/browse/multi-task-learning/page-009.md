@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [REG: Refined Generalized Focal Loss for Road Asset Detection on Thai Highways Using Vision-Based Detection and Segmentation Models](https://arxiv.org/abs/2409.09877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relaxed Equivariance via Multitask Learning](https://arxiv.org/abs/2410.17878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Multi-Task Learner for Applied Ranking](https://arxiv.org/abs/2411.09705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revealing the impact of synthetic native samples and multi-tasking strategies in Hindi-English code-mixed humour and sarcasm detection](https://arxiv.org/abs/2412.12761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revealing the Inherent Instructability of Pre-Trained Language Models](https://arxiv.org/abs/2410.02465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reverse Thinking Makes LLMs Stronger Reasoners](https://arxiv.org/abs/2411.19865) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Riemannian Geometry-Based EEG Approaches: A Literature Review](https://arxiv.org/abs/2407.20250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Analysis of Multi-Task Learning Efficiency: New Benchmarks on Light-Weighed Backbones and Effective Measurement of Multi-Task Learning Challenges by Feature Disentanglement](https://arxiv.org/abs/2402.03557) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Long-Range Perception Against Sensor Misalignment in Autonomous Vehicles](https://arxiv.org/abs/2408.11196) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multi-Modal Speech In-Painting: A Sequence-to-Sequence Approach](https://arxiv.org/abs/2406.00901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Training Objectives Improve Embedding-based Retrieval in Industrial Recommendation Systems](https://arxiv.org/abs/2409.14682) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ROCOv2: Radiology Objects in COntext Version 2, an Updated Multimodal Image Dataset](https://doi.org/10.1038/s41597-024-03496-6) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S3Net: Innovating Stereo Matching and Semantic Segmentation with a Single-Branch Semantic Stereo Network in Satellite Epipolar Imagery](https://doi.org/10.1109/igarss53475.2024.10640492) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Multitask Learning Using Gradient-based Estimation of Task Affinity](https://doi.org/10.1145/3637528.3671835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [OmniNet: A unified architecture for multi-modal multi-task learning](https://arxiv.org/abs/1907.07804) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ray Interference: A Source of Plateaus in Deep Reinforcement Learning](https://arxiv.org/abs/1904.11455) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularizing Deep Multi-Task Networks using Orthogonal Gradients](https://arxiv.org/abs/1912.06844) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Filter Groups for Multi-Task CNNs: Learning Specialist and Generalist Convolution Kernels](https://arxiv.org/abs/1908.09597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Selection Policies for Multitask Learning](https://arxiv.org/abs/1907.06214) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adapting Auxiliary Losses Using Gradient Similarity](https://arxiv.org/abs/1812.02224) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/abs/1811.06031) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auxiliary Tasks in Multi-task Learning](https://arxiv.org/abs/1805.06334) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning](https://arxiv.org/abs/1805.04687) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Parametrization of Multi-domain Deep Neural Networks](https://arxiv.org/abs/1803.10082) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-end multi-task learning with attention](https://arxiv.org/abs/1803.10704) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Evolutionary architecture search for deep multitask networks](https://arxiv.org/abs/1803.03745) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Adversarial Training of Neural Networks](https://arxiv.org/abs/1806.08028) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

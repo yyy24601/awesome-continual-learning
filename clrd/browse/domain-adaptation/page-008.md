@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Generative Predictive Display for Vision-Based Teleoperation: A Zero-Shot Benchmark of Off-the-Shelf Video Models](https://arxiv.org/abs/2605.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Practical Algorithm Selection for Unsupervised Domain Adaptation in Medical Imaging](https://arxiv.org/abs/2607.28125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Real-world Lens Active Alignment with Unlabeled Data via Domain Adaptation](https://arxiv.org/abs/2601.03718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Real-World RUL Prediction for Aircraft Compressors Under Variable Conditions with Physics-Guided Domain Adaptation](https://arxiv.org/abs/2607.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards regularized learning from functional data with covariate shift](https://arxiv.org/abs/2601.21019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -55,6 +57,7 @@
 | [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Adversarial Domain Adaptation for Uterine layer Segmentation: From Labeled Cine to Unlabeled Dynamic EPI MRI](https://arxiv.org/abs/2608.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Collaborative Domain Adaptation for Driving Scene Parsing](https://arxiv.org/abs/2606.01818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation Based on Dynamically Weighted Adversarial Framework for Fault Diagnosis of Rotating Machinery](https://doi.org/10.1002/qre.70545) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Calcification Classification in Mammography Across Multi-Site Datasets](https://arxiv.org/abs/2607.06549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Enhanced Radiometer Image Precipitation Estimation using Conditional Flow Matching](https://doi.org/10.1109/icip61757.2026.11630427) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Sensor Agnostic Domain Generalization Framework for Leveraging Geospatial Foundation Models: Enhancing Semantic Segmentation viaSynergistic Pseudo-Labeling and Generative Learning](https://arxiv.org/abs/2505.01558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A space-time hybrid parareal method for kinetic equations in the diffusive scaling](https://arxiv.org/abs/2511.13386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Large Language Models on Islamic Legal Reasoning: Evidence from Inheritance Law Evaluation](https://doi.org/10.18653/v1/2025.arabicnlp-main.20) | 2025 | Proceedings of The Third Arabic Natural Language Processing Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Structured Review and Quantitative Profiling of Public Brain MRI Datasets for Foundation Model Development](https://doi.org/10.3390/jimaging11120454) | 2025 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Survey on Post-training of Large Language Models](https://arxiv.org/abs/2503.06072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Vietnamese Document Analysis and Recognition: Challenges and Future Directions](https://arxiv.org/abs/2506.05061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

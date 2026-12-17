@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disentanglement from Nonlinear Task Sparsity](https://arxiv.org/abs/2612.17731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Disentangling Computation in Multi-Task Neural Networks with the Green&#x27;s Operator](https://arxiv.org/abs/2609.40292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Task Conflicts in Multi-Task LoRA via Orthogonal Gradient Projection](https://arxiv.org/abs/2601.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Multi-Task Learning for Joint Wireless Signal Enhancement and Recognition](https://doi.org/10.1109/tccn.2025.3612750) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts](https://arxiv.org/abs/2612.06549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DoGMA: A Central-Dogma-Guided Foundation Model for Multi-Omics Alignment and Multi-Task Learning in Oncology](https://arxiv.org/abs/2608.08148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +15,7 @@
 | [DROP: Distributionally Robust Optimization for Multi-task Learning in Graphical Models](https://arxiv.org/abs/2603.22845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models](https://arxiv.org/abs/2606.23623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Loss Balancing for Joint SOH and RUL Prediction of Lithium-Ion Batteries via a Rotary SOH-Injected Prior Battery Transformer](https://arxiv.org/abs/2607.18329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic prediction of spontaneous coal combustion based on a physics-guided multi-task learning model](https://doi.org/10.1016/j.tsep.2026.105044) | 2026 | Thermal Science and Engineering Progress | — | — | Metadata verified | metadata_api |
 | [Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data](https://arxiv.org/abs/2612.19892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EgoNeMo: Transferable Map of Pedestrian Dynamics via Egocentric LiDAR Scan](https://arxiv.org/abs/2609.06195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EigeNet: Geometry-Informed Multi-Modal Learning for Few-shot Novel View RIR Prediction](https://arxiv.org/abs/2605.28101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,9 +31,11 @@
 | [Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data](https://arxiv.org/abs/2604.15380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability by Design: Structured Kolmogorov-Arnold Networks over Probabilistic Attributes for Speech Deepfake Source Tracing](https://doi.org/10.2139/ssrn.7170780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable and Generalisable LLM-based Cognitive Decline Detection with Spontaneous Speech](https://arxiv.org/abs/2609.34217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Multi-Task Deep Learning for Integrated Flood–Landslide Susceptibility Mapping in a Tropical Urban Catchment](https://doi.org/10.5281/zenodo.25227997) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Explainable Multi-Task Retinal Imaging Reveals Microvascular Signals for Systemic Risk Stratification in Type 2 Diabetes: A Pilot Study](https://arxiv.org/abs/2605.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAAR: Efficient Frequency-Aware Multi-Task Fine-Tuning via Automatic Rank Selection](https://arxiv.org/abs/2603.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System](https://arxiv.org/abs/2601.18464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning in Healthcare](https://doi.org/10.1201/9781003766612-11) | 2026 | CRC Press eBooks | — | — | Conflict | metadata_api |
 | [Federated Multi-Task Learning for Bladder Tumor Segmentation and MIBC Classification Using a Hybrid CNN-Transformer Architecture](https://arxiv.org/abs/2608.30458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedMust: Semi-supervised Multi-task Student-Teacher Federated Learning for Multi-organ CT Segmentation](https://arxiv.org/abs/2609.24627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feed m Birds with One Scone: Accelerating Multi-task Gradient Balancing via Bi-level Optimization](https://arxiv.org/abs/2603.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,6 +123,7 @@
 | [MDF++: Visuo-Tactile World Action Model with End-to-end Representation Learning](https://arxiv.org/abs/2611.09293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFFF: A Novel Hierarchical Feature Fusion Framework Integrating Multi‐Task Learning for Multi‐Sensor Fault Diagnosis Under Small Samples](https://doi.org/10.1002/qre.70536) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Mind the Gap: Bridging Behavioral Silos with LLMs in Multi-Vertical Recommendations](https://arxiv.org/abs/2606.06779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MobiFusion-DRM: Multimodal Multi-Task Patient-Level Prediction of Diabetic Retinopathy and Macular Edema on Real-World Portable Handheld Fundus Images and Clinical Metadata](https://doi.org/10.21872/annual2026_16212) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/abs/2612.08664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Modular Multi-Task Learning for Chemical Reaction Prediction](https://arxiv.org/abs/2602.10404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,6 +163,7 @@
 | [Multitask LQG Control: Performance and Generalization Bounds](https://arxiv.org/abs/2604.16730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task spatio-temporal learning for unmanned aerial vehicle intrusion detection and power consumption estimation](https://doi.org/10.1016/j.vehcom.2026.101103) | 2026 | Vehicular Communications | — | — | Metadata verified | metadata_api |
 | [MUSE: Unlocking Timestep as Native Task Steering for One-Step Dense Prediction](https://arxiv.org/abs/2606.30370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mydriasis-induced spatial dynamics of the pupil center relative to the corneal vertex: an SS-OCT and multi-task learning study](https://doi.org/10.1007/s00417-026-07660-z) | 2026 | Graefe s Archive for Clinical and Experimental Ophthalmology | — | — | Metadata verified | metadata_api |
 | [Nash Gradient Aggregation as Risk Budgeting](https://arxiv.org/abs/2611.35897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network Knowledge Prior Guided Learning for Data-Efficient Surface Defect Detection](https://arxiv.org/abs/2605.17780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuVolEx: Implicit Neural Features for Volume Exploration](https://arxiv.org/abs/2604.11172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [RAMS-Spine: reliability-aware multi-task learning for opportunistic spinal CT screening under acquisition shift](https://doi.org/10.1038/s41746-026-03525-1) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [Real-time Appearance-based Gaze Estimation for Open Domains](https://arxiv.org/abs/2603.26945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Realtime forecasting of solar energetic particle event and proton flux using multi-source solar observations and multi-task deep learning](https://doi.org/10.1038/s41598-026-66110-2) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reason2Decide: Rationale-Driven Multi-Task Learning](https://doi.org/10.63317/3uo797cnah93) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Recovering Lesion Parameters from Aphasic Picture Naming Error Profiles in Large Language Models](https://arxiv.org/abs/2608.06429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recovering musical dynamics for expressive automatic music transcription](https://doi.org/10.26182/x18n-0m37) | 2026 | UWA Profiles and Research Repository (UWA) | — | — | Metadata verified | metadata_api |
-| [ReForge: Refining Merged Models with Anchor-Regularized Regression](https://arxiv.org/abs/2605.12843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Reliability-Aware Physics-Informed Graph Attention Network for TCAD Acceleration in Advanced Semiconductor Devices](https://cvr.ac.in/ojs/index.php/cvracin/article/view/1073) | 2026 | CVR Journal of Science &amp; Technology | — | — | Metadata verified | metadata_api |
-| [Reliability-aware short-term roll prediction for unmanned surface vehicles via multi-task learning and adaptive centralization](https://arxiv.org/abs/2610.00996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReplayFactor: Replay-Aware Dual-Attribute Learning for Practical Speech Deepfake Detection](https://arxiv.org/abs/2611.02628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Report Supervision](https://arxiv.org/abs/2608.27668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reproducibility Outputs for a Preliminary Multi-Task Learning Study of Nanoparticle Migration and Toxicity in Food-Contact Packaging](https://doi.org/10.5281/zenodo.24931715) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

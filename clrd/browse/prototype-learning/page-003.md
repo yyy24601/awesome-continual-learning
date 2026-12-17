@@ -4,10 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis](https://arxiv.org/abs/2606.29200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Single Distortion Artifacts and Multifactorial Clinical Quality: Few-shot Biparametric MRI Quality Assessment via Distortion-trained Prototypical Networks](https://arxiv.org/abs/2606.18872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Knowledge Gap in Federated Prompt Learning via Text-Guided Feature Augmentation](https://doi.org/10.1145/3767308.3835171) | 2026 | ACM International Conference on Multimedia (ACM MM) | — | — | Metadata verified | metadata_api |
 | [C2GA: A Class-Controllable Generative Augmentation Framework for Respiratory Sound Classification](https://arxiv.org/abs/2606.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAP: Codebook-Aligned Prediction for Tokenized Robot Policies](https://arxiv.org/abs/2610.09178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection](https://arxiv.org/abs/2612.24561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection](https://arxiv.org/abs/2612.24561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification](https://doi.org/10.1007/s44196-026-01568-6) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterization of Minimal Degenerate Zero-One Reaction Networks](https://arxiv.org/abs/2608.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHOMP: Multimodal Chewing Side Detection with Earphones](https://arxiv.org/abs/2602.02233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,6 +158,7 @@
 | [PNEC-Mamba: Prototype-Guided Positive-Negative Evidence Calibration for Hyperspectral Image Classification](https://arxiv.org/abs/2608.01910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PPFPL: Cross-silo Privacy-preserving Federated Prototype Learning Against Data Poisoning Attacks](https://doi.org/10.1109/tai.2025.3643391) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](https://arxiv.org/abs/2612.25765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [SCKAN: Structural Consensus-based KAN Prototype Learning for Semi-Supervised Pancreas Segmentation](https://arxiv.org/abs/2605.27032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation](https://doi.org/10.1109/ijcnn64981.2025.11228872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation](https://arxiv.org/abs/2611.07063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEER: Selection-Before-Fusion via Spectral Routing and Prototype Calibration for Zero-Shot Cross-Domain Forgery Detection](https://doi.org/10.1007/978-981-92-8143-5_4) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
-| [Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot Fault Diagnosis of Transformer On-Load Tap Changers](https://doi.org/10.3390/app16199769) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
-| [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

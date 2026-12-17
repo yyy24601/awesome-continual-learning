@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Stream Semantic Guidance with Prototype Anchor Calibration for Source-Fully-Free Adaptation of Vision-Language Models](https://arxiv.org/abs/2608.28145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DV-VLN: Dual Verification for Reliable LLM-Based Vision-and-Language Navigation](https://arxiv.org/abs/2601.18492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis](https://arxiv.org/abs/2612.14933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Robust Speaker Diarization via Structured Pruning of Self-Supervised Models](https://doi.org/10.1109/taslpro.2026.3675801) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Domain Adaptation for Text Line Recognition via Decoupled Language Models](https://doi.org/10.1109/mita69365.2026.11582759) | 2026 | 13th International Conference on Machine Intelligence Theory and Applications (MiTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -40,7 +43,6 @@
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control](https://arxiv.org/abs/2606.28476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAN-LoRA: A Fourier-Adaptive Nonlinear Low-Rank Adaptor for Medical Foundation Model Domain Adaptation](https://arxiv.org/abs/2608.26531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Generative Grasping via Lie Group-Constrained MeanFlow](https://arxiv.org/abs/2608.26076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Gradient-Based Approximation of Continuous Dynamic Time Warping](https://arxiv.org/abs/2610.13129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes](https://arxiv.org/abs/2603.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Learned Query Optimizer in Alibaba MaxCompute: Challenges, Analysis, and Solutions](https://arxiv.org/abs/2602.07336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Algorithms for Medical Big Data Analysis at the Pattern Recognition Lab](https://doi.org/10.1007/978-3-032-43539-2_11) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [Learning aligned EEG representations with subject-specific encoders](https://doi.org/10.1038/s41598-026-69220-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Domain Knowledge in Multimodal Large Language Models through Reinforcement Fine-Tuning](https://arxiv.org/abs/2601.16419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase](https://arxiv.org/abs/2412.04936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Multi-modal Conditional Prompt Tuning](https://doi.org/10.1145/3652583.3658049) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototypical Few-Shot Medical Image Semantic Segmentation with Background Fusion](https://arxiv.org/abs/2412.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders](https://arxiv.org/abs/2410.06981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking Plausible Patches by Historic Feature Frequencies](https://arxiv.org/abs/2407.17240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rates of convergence in CLT and ASIP for sequences of expanding maps](https://arxiv.org/abs/2401.08802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recurrent Joint Embedding Predictive Architecture with Recurrent Forward Propagation Learning](https://arxiv.org/abs/2411.16695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Refining Remote Photoplethysmography Architectures using CKA and Empirical Methods](https://arxiv.org/abs/2401.04801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularised Canonical Correlation Analysis: graphical lasso, biplots and beyond](https://arxiv.org/abs/2403.02979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Short Convolutions Improve Transformers](https://arxiv.org/abs/2606.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic sparsity in tree-structured feed-forward layers at scale](https://arxiv.org/abs/2604.08565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training](https://arxiv.org/abs/2612.15211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DynaMoE: Dynamic Token-Level Expert Activation with Layer-Wise Adaptive Capacity for Mixture-of-Experts Neural Networks](https://arxiv.org/abs/2603.01697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaNDE: Dynamic Near-Data Expert Scheduling for Batched MoE Inference](https://arxiv.org/abs/2609.00407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Global-and-Local Collaborative Mixture-of-Experts with Dual Contrastive Learning for Deep Multi-view Clustering](https://doi.org/10.1145/3767308.3835037) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
 | [GMDM-MoE: A biologically-inspired growth-to-morphology and dual-magnification mixture-of-experts for bacterial detection](https://doi.org/10.1016/j.bspc.2025.108639) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Good Pretraining, Bad SFT: Checkpoint Quality Across the Training Stack](https://arxiv.org/abs/2609.08966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GoodServe: Globally-coordinated Routing of Agentic LLM Inferences for High Goodput](https://arxiv.org/abs/2605.16867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gpt2-from-scratch](https://doi.org/10.5281/zenodo.25197382) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

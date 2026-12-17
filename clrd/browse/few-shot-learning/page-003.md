@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One Shot Learning for Edge Detection on Point Clouds](https://doi.org/10.1109/tvcg.2025.3542475) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning for k-SAT](https://doi.org/10.1016/j.ic.2025.105385) | 2025 | Information and Computation | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision](https://doi.org/10.1109/wacv61041.2025.00631) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliable Few-shot Learning under Dual Noises](https://doi.org/10.1109/tpami.2025.3584051) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -161,6 +162,7 @@
 | [AI-Assisted Competency Assessment from Egocentric Video in Simulation-Based Nursing Education](https://arxiv.org/abs/2605.20233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-assisted security bug report prediction](https://doi.org/10.1016/j.simpa.2026.100888) | 2026 | Software Impacts | — | — | Metadata verified | metadata_api |
 | [AI-Based Culvert-Sewer Inspection](https://arxiv.org/abs/2601.15366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Driven Development of Functional Foods for Alleviating Neurodegenerative Diseases: Machine Learning-Based Screening of Food-Derived Natural Actives](https://doi.org/10.1080/87559129.2026.2776032) | 2026 | Food Reviews International | — | — | Metadata verified | metadata_api |
 | [AI-enabled Satellite Edge Computing: A Single-Pixel Feature based Shallow Classification Model for Hyperspectral Imaging](https://arxiv.org/abs/2601.18560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI trends in plant health recognition: From handcrafted features to multimodal, explainable, and predictive systems](https://doi.org/10.67443/pt-2026-01020004) | 2026 | Phytoresearch and Technology | — | — | Metadata verified | metadata_api |
 | [A Large Language Model for Feasible and Diverse Population Synthesis](https://doi.org/10.1016/j.trc.2026.105581) | 2026 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -178,6 +180,7 @@
 | [Are In-Context Images Worth 10 Dimensions?](https://arxiv.org/abs/2609.37659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Seismic Foundation Models More Than Glorified Feature Extractors?](https://arxiv.org/abs/2610.38003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are We Really Doing Few-Shot Learning? A Critical Examination of Pre-Training Assumptions](https://arxiv.org/abs/2609.10851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto Cite: A Multi-Agent Web Application for Automated Academic Literature Search and Citation Generation](https://doi.org/10.26418/icosin.2026.2) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Automated Test Suite Enhancement Using Large Language Models with Few-shot Prompting](https://doi.org/10.1145/3794763.3794828) | 2026 | Proceedings of the  34th IEEE/ACM International Conference on Program Comprehension | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network](https://arxiv.org/abs/2603.12659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Vision-and-Knowledge Enhanced Large Language Model for Generalizable Pedestrian Crossing Behavior Inference](https://arxiv.org/abs/2601.00694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [CAST-CKT: Chaos-Aware Spatio-Temporal and Cross-City Knowledge Transfer for Traffic Flow Prediction](https://arxiv.org/abs/2602.05133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2026 | AgriEngineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CBR-to-SQL: Rethinking Retrieval-based Text-to-SQL using Case-based Reasoning in the Healthcare Domain](https://arxiv.org/abs/2603.05569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://doi.org/10.1109/tbiom.2026.3738547) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Chameleon: A Multiplier-Free Temporal Convolutional Network Accelerator for End-to-End Few-Shot and Continual Learning from Sequential Data](https://doi.org/10.1109/jssc.2025.3645640) | 2026 | IEEE Journal of Solid-State Circuits | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification](https://doi.org/10.1007/s44196-026-01568-6) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

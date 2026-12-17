@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xiangpeng Yang, Linchao Zhu, Xiaohan Wang, Yi Yang](https://arxiv.org/abs/2401.10588) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xing Nie, Bolin Ni, Jianlong Chang, Gaomeng Meng, Chunlei Huo, Zhaoxiang Zhang, Shiming Xiang, Qi Tian, Chunhong Pan](https://arxiv.org/abs/2207.14381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xinyang Liu, Dongsheng Wang, Miaoge Li, Zhibin Duan, Yishi Xu, Bo Chen, Mingyuan Zhou](https://arxiv.org/abs/2303.09100) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xin Zhou , Dingkang Liang , Wei Xu, Xingkui Zhu ,Yihan Xu, Zhikang Zou, Xiang Bai](https://arxiv.org/abs/2403.01439) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xiwen Liang, Yangxin Wu, Jianhua Han, Hang Xu, Chunjing Xu, Xiaodan Liang](https://arxiv.org/abs/2209.08953) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xuehai He, Chunyuan Li, Pengchuan Zhang, Jianwei Yang, Xin Eric Wang](https://arxiv.org/abs/2203.16329) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xuehai He, Diji Yang, Weixi Feng, Tsu-Jui Fu, Arjun Akula, Varun Jampani, Pradyumna Narayana, Sugato Basu, William Yang Wang, Xin Eric Wang](https://arxiv.org/abs/2210.10362) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yan-Bo Lin, Yi-Lin Sung, Jie Lei, Mohit Bansal, Gedas Bertasius](https://arxiv.org/abs/2212.07983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yangsibo Huang, Daogao Liu, Zexuan Zhong, Weijia Shi, Yin Tat Lee](https://arxiv.org/abs/2302.10879) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yaohua Zha, Jinpeng Wang, Tao Dai, Bin Chen, Zhi Wang, Shu-Tao Xia](https://arxiv.org/abs/2304.07221) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yen-Cheng Liu, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira](https://arxiv.org/abs/2210.03265) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2112.06825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2206.06522) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Yi-Lun Lee, Yi-Hsuan Tsai, Wei-Chen Chiu, Chen-Yu Lee](https://arxiv.org/abs/2303.03369) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Yinghui Xing, Qirui Wu, De Cheng, Shizhou Zhang, Guoqiang Liang, Yanning Zhang](https://arxiv.org/abs/2208.08340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Yuanhan Zhang, Kaiyang Zhou, Ziwei Liu](https://arxiv.org/abs/2206.04673) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

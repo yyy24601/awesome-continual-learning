@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Structured Review and Quantitative Profiling of Public Brain MRI Datasets for Foundation Model Development](https://doi.org/10.3390/jimaging11120454) | 2025 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey on Post-training of Large Language Models](https://arxiv.org/abs/2503.06072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Vietnamese Document Analysis and Recognition: Challenges and Future Directions](https://arxiv.org/abs/2506.05061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetrical Latent Representation for Individual Treatment Effect Modeling](https://arxiv.org/abs/2501.14006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation](https://arxiv.org/abs/2502.14214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tale of Two Experts: Cooperative Learning for Source-Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.22229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Domain Adaptation for Big Data in Agricultural Image Analysis: A Comprehensive Review](https://arxiv.org/abs/2506.05972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Camera-Specific Image Characteristics using Shallow Discriminators](https://doi.org/10.1109/vcip67698.2025.11396816) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Different Sensor Configurations in 3D Object Detection](https://arxiv.org/abs/2509.04711) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation for Image Classification of Defects in Semiconductor Manufacturing](https://arxiv.org/abs/2506.15260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation for Japanese Sentence Embeddings with Contrastive Learning based on Synthetic Sentence Generation](https://arxiv.org/abs/2503.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation for Multi-label Image Classification: a Discriminator-free Approach](https://arxiv.org/abs/2505.14333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

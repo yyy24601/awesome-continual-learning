@@ -38,6 +38,7 @@
 | [The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation](https://arxiv.org/abs/2609.34106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Distributional View of Knowledge Distillation](https://arxiv.org/abs/2608.15215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Fragility and Dynamics of LLM Pruning-Recovery Steps](https://arxiv.org/abs/2610.15574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Geometric Resource: Working Paper and Research Proposal](https://doi.org/10.5281/zenodo.25269343) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Gradient Does Not See Rank: Rank-Indifference in Matrix-CODI on ProsQA](https://arxiv.org/abs/2609.03090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation](https://arxiv.org/abs/2607.28269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Law of DeepSeek](https://arxiv.org/abs/2610.05238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Model Distillation with Knowledge Transfer from Face Classification to Alignment and Verification](https://arxiv.org/abs/1709.02929) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShiftCNN: Generalized Low-Precision Architecture for Inference of Convolutional Neural Networks](https://arxiv.org/abs/1706.02393) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices](https://arxiv.org/abs/1707.01083) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Weight-Sharing for Neural Network Compression](https://arxiv.org/abs/1702.04008) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

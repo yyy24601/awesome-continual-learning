@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Closer Look at the Application of Causal Inference in Graph Representation Learning](https://arxiv.org/abs/2604.08890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model](https://arxiv.org/abs/2610.01683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Study of Counterfactual Explainers for Graph Neural Networks Enabling Multiple Types of Graph Edit](https://arxiv.org/abs/2609.05113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Graph Neural Network Layer Selection for Interaction Modelling in Driving Trajectory Prediction](https://doi.org/10.1109/ivworkshops71735.2026.11624111) | 2026 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
 | [A complete discussion on fully reconfigurable, digital, scalable, graph and sparsity-aware near-memory accelerator for graph neural networks](https://arxiv.org/abs/2605.19405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,6 +127,7 @@
 | [A Perspective on Open Challenges in Deformable Object Manipulation](https://arxiv.org/abs/2602.22998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A phenotype-driven and evidence-governed framework for knowledge graph enrichment and hypotheses discovery in population data](https://arxiv.org/abs/2604.16982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics-Conditioned Neural Operator for Generalization of Atrioventricular Valve Mechanics across Pressure and Tissue Properties](https://arxiv.org/abs/2609.23826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A physics-informed graph learning surrogate for 3D structural field prediction and differentiable design optimization](https://doi.org/10.1007/s00366-026-02459-2) | 2026 | Engineering With Computers | — | — | Metadata verified | metadata_api |
 | [A Physics-Inspired Classical Digital Twin of Cortical Dynamics: A Band-Stratified Metriplectic Port-Hamiltonian Neural Network Learned from Brain-Computer-Interface EEG](https://arxiv.org/abs/2607.10439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Polynomial Architecture-Attribution Co-Design Framework for Exact Aumann-Shapley Attribution in GNNs](https://arxiv.org/abs/2607.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Power Electronic Converter Control Framework Based on Graph Neural Networks -- An Early Proof-of-Concept](https://arxiv.org/abs/2601.06686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,7 +154,7 @@
 | [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARTIFICIAL INTELLIGENCE IN DRUG DISCOVERY AND DEVELOPMENT](https://doi.org/10.5281/zenodo.25235623) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Social Media: Deep Learning Architectures, Transfer Learning, and Class Imbalance in Misinformation Detection](https://doi.org/10.48175/ijarsct-41812) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
-| [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | curated_label |
 | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASEHybrid: When Geometry Matters Beyond Homophily in Graph Neural Networks](https://arxiv.org/abs/2601.18912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +197,10 @@
 | [Auditing Privacy Risks in LLM-Enhanced Graph Neural Networks](https://arxiv.org/abs/2608.25727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AULLM++: Structured-Token-Conditioned Large Language Models for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.08387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Benchmark for Evaluating Knowledge Graph Construction Methods and Graph Neural Networks](https://arxiv.org/abs/2605.05476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Framework for Structure-Aware Clustering and Heterogeneous Causal Graph Learning](https://arxiv.org/abs/2605.19313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Framework for Structure-Aware Clustering and Heterogeneous Causal Graph Learning](https://doi.org/10.21872/annual2026_16848) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [A Unified Framework of Hyperbolic Graph Representation Learning Methods](https://arxiv.org/abs/2604.28070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Graph Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning](https://arxiv.org/abs/2605.12197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Graph Neural Network Framework for Non-Equilibrium Carrier and Lattice Dynamics Driven by Electric Fields](https://arxiv.org/abs/2608.03287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Physics-Aware Quantum Machine Learning Framework across Power GaN HEMTs and Logic Nanowire FETs: Predicting Unseen Process Splits and Held-Out Geometry Combinations with Lower Error and Tighter Split-to-Split Variability](https://arxiv.org/abs/2609.05251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Uncertainty Representation for Graph Neural Networks via Doubly-Spectral Stochastic Expansion](https://arxiv.org/abs/2609.35703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Universal Diffusion Model for the Quantum Position Operator](https://arxiv.org/abs/2611.24130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AuthentiCity: A Multi-Source Provenance-Aware Knowledge Graph and Benchmark for 3D City Models](https://arxiv.org/abs/2607.25243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoGNN: End-to-End Hardware-Driven Graph Preprocessing for Enhanced GNN Performance](https://doi.org/10.1109/hpca68181.2026.11408516) | 2026 | IEEE International Symposium on High Performance Computer Architecture (HPCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AutoGrable: What Is a Good Graph for a Table?](https://arxiv.org/abs/2608.11431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated AFGL quantum number assignment for CO$_2$ isotopologues using a graph neural network](https://doi.org/10.1016/j.jqsrt.2026.110111) | 2026 | Journal of Quantitative Spectroscopy and Radiative Transfer | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

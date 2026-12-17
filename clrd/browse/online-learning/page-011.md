@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bandit Online Learning in Merely Coherent Games with Multi-Point Pseudo-Gradient Estimate](https://arxiv.org/abs/2303.16430) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Best-of-Three-Worlds Linear Bandit Algorithm with Variance-Adaptive Regret Bounds](https://arxiv.org/abs/2302.12370) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binding-and-folding recognition of an intrinsically disordered protein using online learning molecular dynamics](https://arxiv.org/abs/2302.10348) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bounds for the Tracking Error and Dynamic Regret of Inexact Online Optimization Methods: A General Analysis via Sequential Semidefinite Programs](https://arxiv.org/abs/2303.00937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

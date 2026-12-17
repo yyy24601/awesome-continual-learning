@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal LLMs under Pairwise Modalities](https://arxiv.org/abs/2605.21059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Model for Computational Pathology:Representation Learning and Image Compression](https://arxiv.org/abs/2603.18660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-modal, multi-scale representation learning for satellite imagery analysis just needs a good ALiBi](https://arxiv.org/abs/2604.10347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery](https://arxiv.org/abs/2602.19910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://doi.org/10.1109/tvt.2026.3761974) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multimodal synthesis of MRI and tabular data with diffusion in a joint latent space via cross-attention](https://doi.org/10.1117/12.3086603) | 2026 | Medical Imaging : Image Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-modal Video Representation Alignment for Robust Self-supervised Driver Distraction Detection](https://arxiv.org/abs/2606.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Visual Surrogate Compression for Alzheimer&#x27;s Disease Classification](https://arxiv.org/abs/2601.21673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Mode Quantum Annealing for Generative Representation Learning with Boltzmann Priors](https://arxiv.org/abs/2604.00919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Probe Zero Collision Hash (MPZCH): Mitigating Embedding Collisions and Enhancing Model Freshness in Large-Scale Recommenders](https://doi.org/10.1145/3773078.3831866) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-scale feature learning with CNN–Transformer architecture for explainable rice leaf disease classification](https://doi.org/10.1007/s10791-026-10931-2) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [Multi-Station WiFi CSI Sensing Framework Robust to Station-wise Feature Missingness and Limited Labeled Data](https://arxiv.org/abs/2603.11858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Representation Learning for Conservative Linear Bandits](https://arxiv.org/abs/2605.12176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-View Hierarchical Representation Learning of Fetal Hemodynamics for Maternal Hypertension Detection at the Edge](https://arxiv.org/abs/2605.00872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,6 +169,7 @@
 | [Progressive Deep Learning for Automated Spheno-Occipital Synchondrosis Maturation Assessment](https://arxiv.org/abs/2604.10945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Representation Learning for Multimodal Sentiment Analysis with Incomplete Modalities](https://arxiv.org/abs/2603.09111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Promises &amp; Perils of EEG Foundation Models: On the Role of Pretraining](https://arxiv.org/abs/2611.37346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PROSPECT: Unified Streaming Vision-Language Navigation via Semantic--Spatial Fusion and Latent Predictive Representation](https://doi.org/10.1109/lra.2026.3729462) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Protein Representation Learning with Secondary-Structure and Energy-Filtered Hydrogen-Bond Graphs](https://arxiv.org/abs/2606.19374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoBridge-CLIP: Observation-Masked Finding Prototypes for Medical Image--Report Representation Learning](https://arxiv.org/abs/2611.24002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Radial-VCReg: More Informative Representation Learning Through Radial Gaussianization](https://arxiv.org/abs/2602.14272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADIANT: Unpaired 3D MRI Supervision for X-Ray Representation Learning](https://arxiv.org/abs/2612.05990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadSLR-Net: radiomics-guided stochastic latent regularization for longitudinal pulmonary nodule prediction](https://doi.org/10.1088/2057-1976/aecc4c) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
-| [Random Feature Neural Networks for Stochastic Optimal Control](https://arxiv.org/abs/2611.30804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random Wavelet Features for Graph Kernel Machines](https://arxiv.org/abs/2602.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rank-Constrained Deep Matrix Completion for Group Recommendation](https://arxiv.org/abs/2606.01948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RankGLU: Residual Gated Score Formation for Cross-Sectional Stock Prediction](https://arxiv.org/abs/2606.08930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation](https://doi.org/10.1145/3773078.3831843) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Rank Is Not Capacity: Spectral Occupancy for Latent Graph Models](https://arxiv.org/abs/2605.11142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI](https://arxiv.org/abs/2611.35258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://arxiv.org/abs/2611.34298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RATS! Patches Talk Through Registers: Emergent Parts in Register Attention Transformers](https://arxiv.org/abs/2606.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCGDet3D: Rethinking 4D Radar-Camera Fusion-based 3D Object Detection with Enhanced Radar Feature Encoding](https://arxiv.org/abs/2605.21112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-time event-level zero-shot learning at 150 ns: towards a foundation model for particle physics experiment triggering](https://arxiv.org/abs/2611.28355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Glottis Detection Framework via Spatial-decoupled Feature Learning for Nasal Transnasal Intubation](https://doi.org/10.1016/j.birob.2026.100325) | 2026 | Biomimetic Intelligence and Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

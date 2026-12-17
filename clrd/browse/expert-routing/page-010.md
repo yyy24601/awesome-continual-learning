@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs](https://arxiv.org/abs/2611.39458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPARK-IL: Spectral Retrieval-Augmented RAG for Knowledge-driven Deepfake Detection via Incremental Learning](https://arxiv.org/abs/2604.03833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse, admissible and interpretable: discovery of isotropic limit surfaces with extended invariant libraries, physically gated mixtures of experts, and end-to-end structural identification](https://arxiv.org/abs/2611.15476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse by Command: Task-Conditional Compute Skipping for Multi-Task Inference Accelerators](https://arxiv.org/abs/2607.22038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Conditional Neural Routing for Downstream-Oriented Low-Light Image Enhancement](https://doi.org/10.3390/math14244611) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Sparse Crosscoders for diffing MoEs and Dense models](https://arxiv.org/abs/2603.05805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking](https://arxiv.org/abs/2603.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Layers are Critical to Scaling Looped Language Models](https://arxiv.org/abs/2605.09165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Tying the Loop -- Tied Expert Layers in Mixture-of-Experts Language Models](https://arxiv.org/abs/2606.16825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UAV-Assisted Cooperative Edge Inference for Low-Altitude Economy via MoE-based Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2605.19290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods](https://doi.org/10.1145/3789240.3829183) | 2026 | Proceedings of the ACM SIGCOMM  Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ubms ai 2: LLM Chat without a GPU - A 987.1M-Parameter Foundation Model Designed with the Banya Number and Trained with Integers](https://doi.org/10.5281/zenodo.25094190) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [UETrack: A Unified and Efficient Framework for Single Object Tracking](https://arxiv.org/abs/2603.01412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UI-MOPD: Multi-Platform On-Policy Distillation for Unified GUI Agents](https://arxiv.org/abs/2607.04425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UMoE:Unlocking Every Expert in Domain-Specific Training](https://arxiv.org/abs/2607.11444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

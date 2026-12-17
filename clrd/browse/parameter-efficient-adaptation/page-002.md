@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders](https://doi.org/10.1109/ijcnn69854.2026.11729932) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantization-Robust LLM Unlearning via Low-Rank Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11728780) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11462142) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Test-Time Adaptation for Height Completion via Self-Supervised ViT Features and Monocular Foundation Models](https://doi.org/10.1109/tgrs.2026.3747987) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Lightweight Adaptation of Speech Enhancement Models in Real-World Environments](https://doi.org/10.1109/icassp55912.2026.11462756) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -20,6 +22,8 @@
 | [An efficient watermarking method for latent diffusion models via low-rank adaptation and dynamic loss weighting](https://doi.org/10.1016/j.eswa.2026.133172) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [COA-Tuning: Collaborative Adapter Tuning with Prompt Enhancement for Class-Incremental Medical Image Learning](https://doi.org/10.1145/3821635) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [CogPEFT-Sarc: Cognition-guided parameter-efficient fine-tuning of large language models for Chinese sarcasm detection](https://doi.org/10.1016/j.eswa.2026.135436) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Dual-Indicator Pneumonia Severity Scoring from Chest X-Rays via Targeted Parameter-Efficient Adaptation of a Large Medical VLM](https://doi.org/10.1109/jbhi.2026.3763798) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [FAN-LoRA: A Fourier-Adaptive Nonlinear Low-Rank Adaptor for Medical Foundation Model Domain Adaptation](https://doi.org/10.1111/exsy.70528) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
 | [NCERTQABench: A Large-Scale Bilingual Question Answering Dataset Grounded in Indian School Curriculum with Fine-Tuned Language Model Evaluation](https://doi.org/10.1145/3874842) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | metadata_api |
 | [Normality-Preserving Continual Industrial Anomaly Detection via Orthogonal LoRA Banks](https://doi.org/10.1016/j.neucom.2026.135021) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PriorNet: Prior-Guided Engagement Estimation from Face Video](https://doi.org/10.1007/s00138-026-01918-6) | 2026 | Machine Vision and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -38,6 +42,7 @@
 | [ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing](https://arxiv.org/abs/2605.14948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE-LoRA: Graph-Attentive Context Enhancement for Parameter-Efficient Adaptation of Medical Vision-Language Models](https://arxiv.org/abs/2603.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Adaptation Strategies for Time Series Foundation Models in Anomaly Detection](https://arxiv.org/abs/2601.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Concise Survey of Parameter-Efficient Fine-Tuning Techniques for Medical Vision-Language Models](https://doi.org/10.1201/9781003792765-10) | 2026 | Biomedical Data Science | — | — | Metadata verified | metadata_api |
 | [A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing](https://arxiv.org/abs/2607.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Advice from Reviews via Mixture of LoRA Experts: A Two-LLM Pipeline for Issue Extraction and Business Recommendations](https://arxiv.org/abs/2601.12338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Hallucination Detection: Translating Latent Uncertainty into Agentic Critique](https://arxiv.org/abs/2608.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,6 +142,7 @@
 | [ATTUNER: Recomputation-Free Agentic Context KV Reuse](https://arxiv.org/abs/2609.36722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audio emotion recognition for atypical hearing](https://arxiv.org/abs/2609.31168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model](https://arxiv.org/abs/2607.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auditing SPDX License-Chain Compatibility Across Verified Hugging Face LoRA/PEFT Adapters](https://doi.org/10.5281/zenodo.25288880) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Auditing Training Data in Domain-adapted LLMs: LoRA-MINT](https://doi.org/10.1109/compsac69091.2026.00372) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Augmenting Parameter-Efficient Pre-trained Language Models with Large Language Models](https://arxiv.org/abs/2602.02501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified DINOv2-Based Framework for LVEF Estimation, GLS Dysfunction Classification, and Early Cardiotoxicity Prediction](https://arxiv.org/abs/2608.14750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation](https://arxiv.org/abs/2605.15736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BISECT: Bilevel Spectral Decomposition for Low-Rank Continual Learning](https://arxiv.org/abs/2611.03574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Generalizable Depth Estimation in Endoscopy by Mixture of Lightweight Experts and Intrinsic Image Alignment](https://arxiv.org/abs/2608.00415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoostLLM: Boosting-inspired LLM Fine-tuning for Few-shot Tabular Classification](https://arxiv.org/abs/2605.06117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoostLoRA: Growing Effective Rank by Boosting Adapters](https://arxiv.org/abs/2604.27308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BORIS: Bot Obviously Re-wrItes SBML. Automated Generation of Biologically Grounded Pathway Annotations from SBML via Code-Specialized LLM](https://doi.org/10.82537/eut-73_14) | 2026 | EUt Academic Press | — | — | Metadata verified | metadata_api |
-| [BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BQ-LoRA: Binary-Quantized Low-Rank Adapters as Implicit Regularizers for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2611.22334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Information Islands in Sparse Tuning via Small-World Connectivity](https://arxiv.org/abs/2610.41665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

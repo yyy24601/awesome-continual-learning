@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Domain Knowledge in Multimodal Large Language Models through Reinforcement Fine-Tuning](https://arxiv.org/abs/2601.16419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from imperfect quantum data via unsupervised domain adaptation with classical shadows](https://arxiv.org/abs/2603.28294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Label-Efficient Interpretable Medical Image Diagnosis via Semi-supervised Hypergraph Concept Bottleneck Model](https://arxiv.org/abs/2606.01698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Reliable Pseudo-Labels for Source-Free Remote Sensing Object Detection](https://doi.org/10.3390/rs18244253) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM](https://arxiv.org/abs/2607.11683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RaguTeam at SemEval-2026 Task 8: Meno and Friends in a Judge-Orchestrated LLM Ensemble for Faithful Multi-Turn Response Generation](https://arxiv.org/abs/2605.04523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](https://arxiv.org/abs/2612.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RailSyn: Diagnosis-Guided Image Generation for Traceable Data Completion in Railway Foreign Object Detection](https://arxiv.org/abs/2608.30709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control](https://arxiv.org/abs/2610.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MP-MoE: Matrix Profile-Guided Mixture of Experts for Precipitation Forecasting](https://doi.org/10.1109/icce70609.2026.11658398) | 2026 | Eleventh International Conference on Communications and Electronics (ICCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [M\textsuperscript{4}Fuse: Lightweight State-Space MoE with a Cross-Scale Gating Bridge for Brain Tumor Segmentation](https://arxiv.org/abs/2605.02444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-MAD: Multi-Task Learners are Effective Medical Anomaly Detectors](https://arxiv.org/abs/2605.05891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuDD: A Multimodal Deception Detection Dataset and GSR-Guided Progressive Distillation for Non-Contact Deception Detection](https://arxiv.org/abs/2603.26064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Debate: A Unified Agentic Framework for Tabular Anomaly Detection](https://arxiv.org/abs/2602.14251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +179,7 @@
 | [PRIME: Mitigating Subgroup Optimization Competition in Shared CTR Top Networks with Plug-in Residual Input-Conditioned Mixture of Expert](https://arxiv.org/abs/2608.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Priming: Hybrid State Space Models From Pre-trained Transformers](https://arxiv.org/abs/2605.08301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probabilistic screening of autonomous public transport routes with numerical verification and robustness analysis](https://doi.org/10.1080/21650020.2026.2770990) | 2026 | Urban Planning and Transport Research | — | — | Metadata verified | metadata_api |
 | [Probabilistic wind power forecasting with a conditional spatio-temporal mixture-of-experts diffusion model](https://doi.org/10.1016/j.epsr.2026.113436) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
 | [PROBE: Co-Balancing Computation and Communication in MoE Inference via Real-Time Predictive Prefetching](https://arxiv.org/abs/2602.00509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://doi.org/10.5281/zenodo.25216581) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Quantum fate of the Choptuik naked singularity](https://doi.org/10.1103/75b7-wjrq) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QueueRecall: Host-Side Issuance Frontiers for RoCE-Class GPU Fabrics](https://doi.org/10.1109/is71416.2026.11727279) | 2026 | IEEE 13th International Conference on Intelligent Systems (IS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Qwen3.5-Omni Technical Report](https://arxiv.org/abs/2604.15804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Qwen-Audio-3.0-ASR Technical Report](https://arxiv.org/abs/2609.07549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qwen-CUA: Native Computer Use for (almost) Everything](https://arxiv.org/abs/2608.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

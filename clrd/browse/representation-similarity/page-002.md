@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [L2COcc: Lightweight Camera-Centric Semantic Scene Completion via Distillation of LiDAR Model](https://doi.org/10.1109/iros60139.2025.11245916) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LIX: Implicitly Infusing Spatial Geometric Prior Knowledge into Visual Semantic Segmentation for Autonomous Driving](https://doi.org/10.1109/tip.2025.3618378) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Localized Evaluation for Constructing Discrete Vector Fields](https://doi.org/10.1109/tvcg.2024.3456355) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process](https://doi.org/10.1109/wacv61041.2025.00342) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -124,6 +125,7 @@
 | [Beyond Representational Similarity: Source-Conditioned Description-Length Gain for Generative Plagiarism Detection and Candidate Source Reranking](https://arxiv.org/abs/2608.03859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Representation Similarity: Exchange-Diagram Residuals for Diagnosing Neural Network Module Compatibility: A Computational Proof-of-Concept Study](https://doi.org/10.5281/zenodo.23801542) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Beyond Routing: Characterising Expert Tuning and Representation in Vision Mixture-of-Experts](https://arxiv.org/abs/2605.20610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology](https://arxiv.org/abs/2612.23156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond the Baseband: Adaptive Multi-Band Encoding for Full-Spectrum Bioacoustics Classification](https://arxiv.org/abs/2604.27936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Flat-Spike: Adaptive Sparse CCA for Decaying and Unbalanced Signals](https://doi.org/10.1109/tsp.2026.3745352) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Blind Quality Enhancement for G-PCC Compressed Dynamic Point Clouds](https://arxiv.org/abs/2603.24026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,6 +158,7 @@
 | [CLUIE: Clustering-Aware Recurrent Propagation with Local Structural Compensation for Underwater Image Enhancement](https://arxiv.org/abs/2607.21467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitive Alignment Deciphered: A Self-Developed Scenario-Based Prompt Scale Coupled with Representational Similarity Analysis and Social Network Analysis for Unraveling Bias Mechanisms Across Humans and LLMs](https://arxiv.org/abs/2604.22775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitive Graph Intelligence for Adaptive and Robust DDoS Attack Detection in Next Generation Networks](https://arxiv.org/abs/2608.17352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative sensing through unified multi-relational semi-dynamic graphs for wind turbine condition monitoring](https://doi.org/10.1088/1361-665x/aecede) | 2026 | Smart Materials and Structures | — | — | Metadata verified | metadata_api |
 | [Community Concealment from Graph Neural Networks](https://arxiv.org/abs/2602.12250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COMPASS 2.0: psychometric representational similarity analysis distinguishes symptom structure from personal signal](https://arxiv.org/abs/2610.06615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compatibility-based source-pair screening for language model merging: An empirical evaluation](https://doi.org/10.15276/aait.09.2026.38) | 2026 | Applied Aspects of Information Technology | — | — | Metadata verified | metadata_api |
@@ -173,6 +176,7 @@
 | [Corresponding Abelian Extensions of Integrally Equivalent Number Fields](https://doi.org/10.1016/j.jnt.2025.08.001) | 2026 | Journal of Number Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Covert Trait Propagation Is Representation Alignment: Mechanistic Evidence from Hidden-Channel Distillation](https://arxiv.org/abs/2607.04432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning](https://arxiv.org/abs/2605.20247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning](https://arxiv.org/abs/2605.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Branch Conflict as a Shield: Safeguarding Facial Identities in Unified Multimodal Image Editing](https://arxiv.org/abs/2607.16898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement](https://arxiv.org/abs/2603.06459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do LLM Embedding Spaces Recover Expert Structure?](https://arxiv.org/abs/2606.23394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Models Hear Like Us? Probing the Representational Alignment of Audio LLMs and Naturalistic EEG](https://arxiv.org/abs/2601.16540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Models See in Line with Human Vision? Probing the Correspondence Between LVLM Representations and EEG Signals](https://arxiv.org/abs/2603.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do VLAs Understand and Adapt to the Objects They Handle, or Simply Replay Learned Behaviors?](https://arxiv.org/abs/2610.06078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

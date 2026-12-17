@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Few-Shot Learning for Ischemic Stroke Lesion Segmentation](https://doi.org/10.1109/isbi53787.2023.10230655) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-Supervised One-Shot Learning for Automatic Segmentation of StyleGAN Images](https://arxiv.org/abs/2303.05639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Prompt for Few-Shot Image Recognition](https://arxiv.org/abs/2303.14123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sentence Simplification via Large Language Models](https://arxiv.org/abs/2302.11957) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SiMWiSense: Simultaneous Multi-Subject Activity Classification Through Wi-Fi Signals](https://doi.org/10.1109/wowmom57956.2023.00019) | 2023 | IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sociocultural knowledge is needed for selection of shots in hate speech detection tasks](https://arxiv.org/abs/2304.01890) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpeckleNN: A unified embedding for real-time speckle pattern classification in X-ray single-particle imaging with limited labeled examples](https://doi.org/10.1107/s2052252523006115) | 2023 | IUCrJ | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SPEC: Summary Preference Decomposition for Low-Resource Abstractive Summarization](https://doi.org/10.1109/taslp.2022.3230539) | 2023 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [STUNT: Few-shot Tabular Learning with Self-generated Tasks from Unlabeled Tables](https://arxiv.org/abs/2303.00918) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SuSana Distancia is all you need: Enforcing class separability in metric learning via two novel distance-based loss functions for few-shot image classification](https://arxiv.org/abs/2305.09062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Adaptive Feature Transformation for One-Shot Learning](https://arxiv.org/abs/2304.06832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Adaptive Pseudo Labeling for Transductive Meta-Learning](https://arxiv.org/abs/2304.11173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Weighting in Meta-learning with Trajectory Optimisation](https://arxiv.org/abs/2301.01400) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Addressing Training Data Scarcity Challenge in Emerging Radio Access Networks: A Survey and Framework](https://arxiv.org/abs/2304.12480) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Quantum State Tomography and Hamiltonian Learning Using Transformer Models: A Language-Translation-Like Approach for Quantum Systems](https://doi.org/10.1103/physrevapplied.21.014037) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Few-shot Learning of Dense Prediction Tasks with Visual Token Matching](https://arxiv.org/abs/2303.14969) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Power of Shared Label Structures for Human Activity Recognition](https://doi.org/10.1145/3583780.3615101) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

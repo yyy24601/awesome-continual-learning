@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rectification-based Knowledge Retention for Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Singh_Rectification-Based_Knowledge_Retention_for_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Rehearsal revealed: The limits and merits of revisiting samples in continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Verwimp_Rehearsal_Revealed_The_Limits_and_Merits_of_Revisiting_Samples_in_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Representational continuity for unsupervised continual learning](https://arxiv.org/abs/2110.06976) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [RMM: Reinforced Memory Management for Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/1cbcaa5abbb6b70f378a3a03d0c26386-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Promoted Prototype Refinement for Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Self-Promoted_Prototype_Refinement_for_Few-Shot_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Supervised GANs with Label Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/6cb5da3513bd26085ee3fad631ebb37a-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -103,7 +106,7 @@
 | [Memory-efficient incremental learning through feature adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2614_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Meta-consolidation for continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a5585a4d4b12277fee5cad0880611bc6-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Meta-Learning through Hebbian Plasticity in Random Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ee23e7ad9b473ad072d57aaa9b2a5222-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Mnemonics training: Multi-class incremental learning without forgetting](https://doi.org/10.1109/cvpr42600.2020.01226) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Mnemonics training: Multi-class incremental learning without forgetting](https://doi.org/10.1109/cvpr42600.2020.01226) | 2020 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Modeling the Background for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2002.00718) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Mutual exclusivity as a challenge for deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a378383b89e6719e15cd1aa45478627c-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neural Topic Modeling with Continual Lifelong Learning](https://proceedings.mlr.press/v119/gupta20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Superposition of Many Models into One](https://proceedings.neurips.cc/paper_files/paper/2019/hash/4c7a167bb329bd92580a99ce422d6fa6-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task-Free Continual Learning](https://arxiv.org/abs/1812.03596) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Uncertainty-based continual learning with adaptive regularization](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2c3ddf4bf13852db711dd1901fb517fa-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
-| [A Meta-MDP Approach to Exploration for Lifelong Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/c1b70d965ca504aa751ddb62ad69c63f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

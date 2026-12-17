@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Geometry of Learning to Avoid Interventions](https://arxiv.org/abs/2602.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Horizon Threshold in Cooperative Multi-Agent Reward-Free Exploration](https://arxiv.org/abs/2602.01453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Illusion of Diversity: Aligning LLM Exploration via Effective Entropy](https://arxiv.org/abs/2611.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Post-training on Data Contamination](https://arxiv.org/abs/2601.06103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [When Do Multi-Agent Systems Outperform? Analysing the Learning Efficiency of Agentic Systems](https://arxiv.org/abs/2602.08272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Do Typed Decision Models Work in Transportation? Evidence from Travel Choice and Traffic Signal Control](https://arxiv.org/abs/2611.22926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Is Compositional Reasoning Learnable from Verifiable Rewards?](https://arxiv.org/abs/2602.07992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Rubrics Fail: Error Enumeration as Reward in Reference-Free RL Post-Training for Virtual Try-On](https://arxiv.org/abs/2603.05659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

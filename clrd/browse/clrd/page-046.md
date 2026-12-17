@@ -4,9 +4,34 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distributed Policy Evaluation Under Multiple Behavior Strategies](https://arxiv.org/abs/1312.7606) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evolution of the user&#x27;s content: An Overview of the state of the art](https://arxiv.org/abs/1305.1787) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exponentially Fast Parameter Estimation in Networks Using Distributed Dual Averaging](https://arxiv.org/abs/1309.2350) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Induction, of and by Probability](https://arxiv.org/abs/1304.3433) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multidimensional Social Network in the Social Recommender System](https://arxiv.org/abs/1303.0093) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Online Regret Bounds for Undiscounted Continuous Reinforcement Learning](https://arxiv.org/abs/1302.2550) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RIO: Minimizing User Interaction in Debugging of Knowledge Bases](https://arxiv.org/abs/1302.2465) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sequential Transfer in Multi-armed Bandit with Finite Set of Models](https://arxiv.org/abs/1307.6887) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Social Recommendations within the Multimedia Sharing Systems](https://arxiv.org/abs/1303.0284) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Technical report- Evaluation methodology in the REVIT project](https://arxiv.org/abs/1304.6694) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Theory Refinement on Bayesian Networks](https://arxiv.org/abs/1303.5709) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Towards a Taxonomy of Performance Evaluation of Commercial Cloud Services](https://arxiv.org/abs/1302.1957) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Learning of Invariant Representations in Hierarchical Architectures](https://arxiv.org/abs/1311.4158) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Update Rules for Parameter Estimation in Bayesian Networks](https://arxiv.org/abs/1302.1519) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The Stability-Plasticity Dilemma: Investigating the Continuum from Catastrophic Forgetting to Age-Limited Learning Effects](http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=3732997%7B%5C&%7Dtool=pmcentrez%7B%5C&%7Drendertype=abstract) | 2013 | Frontiers in Psychology | — | — | Candidate | curated_label |
+| [Chi-square Tests Driven Method for Learning the Structure of Factored MDPs](https://arxiv.org/abs/1206.6842) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://doi.org/10.1109/tsp.2012.2198470) | 2012 | IEEE Transactions on Signal Processing | — | — | Metadata verified | metadata_api |
+| [Genealogies of rapidly adapting populations](https://arxiv.org/abs/1208.3185) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IDS: An Incremental Learning Algorithm for Finite Automata](https://arxiv.org/abs/1206.2691) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning of 3D-DCT Compact Representations for Robust Visual Tracking](https://arxiv.org/abs/1207.3389) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning, Social Intelligence and the Turing Test - why an &quot;out-of-the-box&quot; Turing Machine will not pass the Turing Test](https://arxiv.org/abs/1203.3376) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Markov Determinantal Point Processes](https://arxiv.org/abs/1210.4850) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RIO: Minimizing User Interaction in Ontology Debugging](https://arxiv.org/abs/1209.3734) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised adaptation of brain machine interface decoders](https://arxiv.org/abs/1206.3666) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Mitigation of Catastrophic Interference in Neural Networks Using a Fixed Expansion Layer](http://ieeexplore.ieee.org/document/6292123/) | 2012 | IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Candidate | curated_label |
+| [Synaptic Consolidation: An Approach to Long-Term Learning](http://link.springer.com/10.1007/s11571-011-9177-6) | 2012 | Cognitive Neurodynamics | — | — | Candidate | curated_label |
 | [A Computational Framework for Nonlinear Dimensionality Reduction of Large Data Sets: The Exploratory Inspection Machine (XIM)](https://arxiv.org/abs/1106.2156) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://arxiv.org/abs/1111.0034) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Effective Mechanism for Social Recommendation of News](https://arxiv.org/abs/1102.0674) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Effective Mechanism for Social Recommendation of News](https://doi.org/10.1016/j.physa.2011.02.005) | 2011 | Physica A: Statistical Mechanics and its Applications | — | — | Metadata verified | metadata_api |
 | [General Extinction Results for Stochastic Partial Differential Equations and Applications](https://arxiv.org/abs/1110.0896) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning with Accuracy Prediction of Social and Individual Properties from Mobile-Phone Data](https://arxiv.org/abs/1111.4645) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Sum-Radii Clustering](https://arxiv.org/abs/1109.5325) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EvolveGen: Algorithmic Level Hardware Model Checking Benchmark Generation through Reinforcement Learning](https://arxiv.org/abs/2602.22609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Afferent Architectures: Biologically-inspired Models for Damage-Avoidance Learning](https://arxiv.org/abs/2602.04807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Demonstration Optimization for Chain-of-Thought Feature Transformation](https://arxiv.org/abs/2603.09987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving LLM-Derived Control Policies for Residential EV Charging and Vehicle-to-Grid Energy Optimization](https://arxiv.org/abs/2602.07275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [HiMAC: Hierarchical Macro-Micro Learning for Long-Horizon LLM Agents](https://arxiv.org/abs/2603.00977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiMeS: Hippocampus-inspired Memory System for Personalized AI Assistants](https://arxiv.org/abs/2601.06152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hindsight Preference Replay Improves Preference-Conditioned Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2601.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HINT-WAM: Hindsight-Informed Training for World Action Models](https://arxiv.org/abs/2611.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

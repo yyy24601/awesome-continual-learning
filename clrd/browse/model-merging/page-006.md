@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [POINTS: Improving Your Vision-language Model with Affordable Strategies](https://arxiv.org/abs/2409.04828) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/abs/2405.01535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RADIN: Souping on a Budget](https://arxiv.org/abs/2401.17790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Realistic Evaluation of Model Merging for Compositional Generalization](https://arxiv.org/abs/2409.18314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Weight-Averaged Model-merging](https://arxiv.org/abs/2411.09263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retraining-Free Merging of Sparse MoE via Hierarchical Clustering](https://arxiv.org/abs/2410.08589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Revisiting Weight Averaging for Model Merging](https://arxiv.org/abs/2412.12153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models](https://aclanthology.org/2024.findings-emnlp.38.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Less Finetuning, Better Retrieval: Rethinking LLM Adaptation for Biomedical Retrievers via Synthetic Data and Model Merging](https://arxiv.org/abs/2602.04731) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Linear Mode Connectivity and the Lottery Ticket Hypothesis](https://proceedings.mlr.press/v119/frankle20a/frankle20a.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |
-| [Linear Mode Connectivity of Deep Neural Networks via Permutation Invariance and Renormalization](https://openreview.net/pdf?id=gU5sJ6ZggcX) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [LLM Merging: Building LLMs Efficiently through Merging](https://openreview.net/pdf?id=TiRQ4Gl4Ir) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [LLM Merging Competition Technical Report: Efficient Model Merging with Strategic Model Selection, Merging, and Hyperparameter Optimization](https://openreview.net/attachment?id=Xl8uuaNj1X&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [LLM Merging Competition Technical Report for NeurIPS 2024: Efficiently Building Large Language Models through Merging](https://openreview.net/attachment?id=rJ1miae6PJ&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [lo-fi: distributed fine-tuning without communication](https://openreview.net/pdf?id=1U0aPkBVz0) | 2023 (hint) | Unknown | — | — | Candidate | — |

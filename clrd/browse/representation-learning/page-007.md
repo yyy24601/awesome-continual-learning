@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Joint Imaging-ROI Representation Learning via Cross-View Contrastive Alignment for Brain Disorder Classification](https://arxiv.org/abs/2603.10253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Representation Learning and Clustering via Gradient-Based Manifold Optimization](https://arxiv.org/abs/2604.13484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Semantic Coding and Routing for Multi-Hop Semantic Transmission in LEO Satellite Networks](https://arxiv.org/abs/2604.13361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Temporal-Structural Representation Learning for Distributed Fault Discrimination in Microservice Architectures](https://doi.org/10.1109/cisce69494.2026.11504875) | 2026 | IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Joycent: Multi-Accent TTS via Disentangled Accent Modeling and Layer-Specific Conditioning](https://arxiv.org/abs/2606.16417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KAN-CL: Per-Knot Importance Regularization for Continual Learning with Kolmogorov-Arnold Networks](https://arxiv.org/abs/2605.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kernel Renormalization in Bayesian Deep Neural Networks: the Equivalent Wishart Ansatz in the Proportional Regime](https://arxiv.org/abs/2605.29684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Key Principles of Graph Machine Learning: Representation, Robustness, and Generalization](https://arxiv.org/abs/2602.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Khatri-Rao Clustering for Data Summarization](https://arxiv.org/abs/2603.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge-Embedded Latent Projection for Robust Representation Learning](https://arxiv.org/abs/2602.16709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Graph Modulated Deep Learning for Limited-Sample Clinical Data Analysis](https://arxiv.org/abs/2605.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Integrated Representation Learning for Crypto Anomaly Detection under Extreme Label Scarcity; Relational Domain-Logic Integration with Retrieval-Grounded Context and Path-Level Explanations](https://arxiv.org/abs/2601.12839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge, Rules and Their Embeddings: Two Paths towards Neuro-Symbolic JEPA](https://doi.org/10.5281/zenodo.18777543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Transfer for Conditional Flow Matching: Frozen Estimation and Adaptation](https://arxiv.org/abs/2611.15150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Multimodal Emotion Recognition via Bi-directional Cross-Attention and Temporal Modeling](https://arxiv.org/abs/2603.11971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Modal Image Fusion via Intervention-Stable Feature Learning](https://arxiv.org/abs/2603.23272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Learning for MIMO Beam Prediction Based on Variational Inference](https://arxiv.org/abs/2605.14650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal LLMs under Pairwise Modalities](https://arxiv.org/abs/2605.21059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Model for Computational Pathology:Representation Learning and Image Compression](https://arxiv.org/abs/2603.18660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-modal, multi-scale representation learning for satellite imagery analysis just needs a good ALiBi](https://arxiv.org/abs/2604.10347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery](https://arxiv.org/abs/2602.19910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://doi.org/10.1109/tvt.2026.3761974) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multimodal synthesis of MRI and tabular data with diffusion in a joint latent space via cross-attention](https://doi.org/10.1117/12.3086603) | 2026 | Medical Imaging : Image Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-modal Video Representation Alignment for Robust Self-supervised Driver Distraction Detection](https://arxiv.org/abs/2606.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Visual Surrogate Compression for Alzheimer&#x27;s Disease Classification](https://arxiv.org/abs/2601.21673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Mode Quantum Annealing for Generative Representation Learning with Boltzmann Priors](https://arxiv.org/abs/2604.00919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Probe Zero Collision Hash (MPZCH): Mitigating Embedding Collisions and Enhancing Model Freshness in Large-Scale Recommenders](https://doi.org/10.1145/3773078.3831866) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-scale feature learning with CNN–Transformer architecture for explainable rice leaf disease classification](https://doi.org/10.1007/s10791-026-10931-2) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |

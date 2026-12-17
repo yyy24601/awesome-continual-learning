@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Dialogue between Causal and Traditional Representation Learning: Toward Mutual Benefits in a Unified Formulation](https://arxiv.org/abs/2605.21058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dual Pipeline Machine Learning Framework for Automated Multi Class Sleep Disorder Screening Using Hybrid Resampling and Ensemble Learning](https://doi.org/10.1007/s13278-026-01651-y) | 2026 | Social Network Analysis and Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advanced Machine Learning Approaches for Enhancing Person Re-Identification Performance](https://arxiv.org/abs/2601.01356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Electrolaryngeal Speech Enhancement Through Speech-Text Representation Learning](https://doi.org/10.1109/tbme.2026.3694703) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ADVANCING MULTISPECTRAL OBJECT DETECTION FOR AIRBORNE PLATFORMS](https://doi.org/10.13021/84282) | 2026 | George Mason University | — | — | Metadata verified | metadata_api |
 | [Adversarial Balancing for Estimating the Causal Effect of Caregiver Burden on Patient Long-Term Care Transitions](https://doi.org/10.21872/annual2026_16827) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Adversarial Label Invariant Graph Data Augmentations for Out-of-Distribution Generalization](https://arxiv.org/abs/2604.08404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,6 +146,7 @@
 | [Beer-Lambert Guided Representation Learning for Unsupervised Anomaly Detection in Sub-THz Food Inspection Images](https://doi.org/10.23919/iccas71419.2026.11813764) | 2026 | 26th International Conference on Control, Automation and Systems (ICCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments](https://arxiv.org/abs/2612.10315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behavior-Grounded Lane Representation Learning for Multi-Task Traffic Digital Twins](https://arxiv.org/abs/2605.01901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEHAVIOR-REGULARIZED OFFLINE MULTI-AGENT REPRESENTATION LEARNING WITH PROTOCOL-AWARE PREDICTIVE CONTEXT FOR HYDROGEN FUEL CELL–BATTERY HYBRID MULTI-UAV NETWORKS](https://doi.org/10.5281/zenodo.25289054) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Benchmarking Neural Speech Compression from a Rate-Distortion Perspective](https://arxiv.org/abs/2606.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Video Foundation Models for Remote Parkinson&#x27;s Disease Screening](https://arxiv.org/abs/2602.13507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Wireless Representations: High-Dimensional vs. Compressed Embeddings for Efficiency and Robustness](https://arxiv.org/abs/2605.02009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +169,7 @@
 | [Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking](https://arxiv.org/abs/2612.14272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts](https://arxiv.org/abs/2612.03217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Solving: Prescriptive Probing for Neural Routing Solvers](https://arxiv.org/abs/2602.07216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Stability: Attention-to-MLP Interaction in Infinite-Depth Transformers](https://arxiv.org/abs/2612.26055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Task-Driven Features for Object Detection](https://doi.org/10.1109/igarss60577.2026.11730157) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Text Prompts: Precise Concept Erasure through Text-Image Collaboration](https://arxiv.org/abs/2604.15829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Simplex: Balanced Prototype Geometry for Scorer-Agnostic Open-Set Recognition](https://arxiv.org/abs/2606.01883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,6 +190,7 @@
 | [Boundary-aware Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition](https://arxiv.org/abs/2603.26713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainDINO: A Brain MRI Foundation Model for Generalizable Clinical Representation Learning](https://arxiv.org/abs/2604.27277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainSCL: Subtype-Guided Contrastive Learning for Brain Disorder Diagnosis](https://arxiv.org/abs/2603.19295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain Tumour Detection Using EfficientNetB0-Vision Transformer Hybrid Network with SHAP and Grad-CAM Based Explainable Artificial Intelligence](https://doi.org/10.3390/jimaging12120650) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
 | [BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation](https://arxiv.org/abs/2606.17742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Data Symmetry is Needed For Generalization in Feature Learning Kernels](https://arxiv.org/abs/2604.00316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Noise Shortcuts in Self-Supervised Learning Via Noise-Aligned View Generation](https://arxiv.org/abs/2611.25335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging visual saliency and large language models for explainable deep learning in medical imaging](https://arxiv.org/abs/2605.06197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BROS: Bias-Corrected Randomized Subspaces for Memory-Efficient Single-Loop Bilevel Optimization](https://arxiv.org/abs/2605.10288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building The Ph(ysical)AI Layer Of Machine Intelligence](https://arxiv.org/abs/2606.04106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C$^2$MOE: Consistency and Complementarity-guided Mixture of Experts for Incomplete Multimodal Emotion Learning](https://doi.org/10.1145/3805622.3810726) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

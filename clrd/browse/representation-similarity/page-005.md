@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fused Partial Gromov-Wasserstein for Structured Objects](https://arxiv.org/abs/2502.09934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generating surrogate temporal networks from mesoscale building blocks](https://doi.org/10.1038/s42005-025-02075-4) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Geometry matters: insights from Ollivier Ricci Curvature and Ricci Flow into representational alignment through Ollivier-Ricci Curvature and Ricci Flow](https://arxiv.org/abs/2501.00919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Attention Specialized Expert Fusion Model for Node Classification: Based on Cora and Pubmed Datasets](https://arxiv.org/abs/2507.15784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-based Molecular In-context Learning Grounded on Morgan Fingerprints](https://arxiv.org/abs/2502.05414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Canonical Correlation Analysis](https://arxiv.org/abs/2502.01780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphFusion3D: Dynamic Graph Attention Convolution with Adaptive Cross-Modal Transformer for 3D Object Detection](https://arxiv.org/abs/2512.02991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Abstraction Enables Human-Like 3D Object Recognition in Deep Learning Models](https://arxiv.org/abs/2507.09830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Attention for Sparse Volumetric Anomaly Detection in Subclinical Keratoconus](https://arxiv.org/abs/2512.03346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High Dimensional Sparse Canonical Correlation Analysis for Elliptical Symmetric Distributions](https://arxiv.org/abs/2504.13018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,7 +131,7 @@
 | [An Empirical Analysis of Speech Self-Supervised Learning at Multiple Resolutions](https://arxiv.org/abs/2410.23955) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Regression Lens on Multi-Class Classification](https://arxiv.org/abs/2402.14260) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applications of No-Collision Transportation Maps in Manifold Learning](https://doi.org/10.1137/23m1567771) | 2024 | SIAM Journal on Mathematics of Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Scene-aware Models Adaptation Scheme for Cross-scene Online Inference on Mobile Devices](https://doi.org/10.1109/tmc.2025.3574766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Scene-aware Models Adaptation Scheme for Cross-scene Online Inference on Mobile Devices](https://doi.org/10.1109/tmc.2025.3574766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Autogenic Language Embedding for Coherent Point Tracking](https://doi.org/10.1145/3664647.3681104) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Axion electrodynamics without Witten effect in metamaterials](https://doi.org/10.1103/physrevb.109.195136) | 2024 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Comparisons Between Representations](https://arxiv.org/abs/2411.08739) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Organized Grouped Discrete Representation for Object-Centric Learning](https://arxiv.org/abs/2409.03553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Origin of Asteroid (101955) Bennu and its Connection to the New Polana Family](https://doi.org/10.1038/s41598-024-66237-0) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Peeling Back the Layers: An In-Depth Evaluation of Encoder Architectures in Neural News Recommenders](https://arxiv.org/abs/2410.01470) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase](https://arxiv.org/abs/2412.04936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Multi-modal Conditional Prompt Tuning](https://doi.org/10.1145/3652583.3658049) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototypical Few-Shot Medical Image Semantic Segmentation with Background Fusion](https://arxiv.org/abs/2412.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders](https://arxiv.org/abs/2410.06981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ranking Plausible Patches by Historic Feature Frequencies](https://arxiv.org/abs/2407.17240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rates of convergence in CLT and ASIP for sequences of expanding maps](https://arxiv.org/abs/2401.08802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

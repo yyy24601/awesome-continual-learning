@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
+| [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RECaST-Surv: A Calibrated Borrowing Method for Survival Endpoints in Unequal Randomized Trials](https://arxiv.org/abs/2609.19109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovery, Transfer and Forgetting with On-Policy Distillation](https://arxiv.org/abs/2612.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reducing Annotation Burden for Femoral Cartilage Segmentation in Knee MRI via Cross-Sequence Transfer Learning](https://arxiv.org/abs/2605.09067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +136,7 @@
 | [Structural Negative Transfer in Federated Graph Neural Networks: Diagnosis, Causal Investigation, and the Limits of Divergence-Aware Mitigation](https://arxiv.org/abs/2609.16977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-based Transfer Learning](https://arxiv.org/abs/2609.08487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts](https://doi.org/10.1016/j.jclinepi.2026.112618) | 2026 | Journal of Clinical Epidemiology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Structuring Drone-Acquired Big Data: A Review of Data Mining Approaches in Life Sciences](https://doi.org/10.2991/978-94-6239-901-3_20) | 2026 | Advances in Biological Sciences Research | — | — | Metadata verified | metadata_api |
 | [Stuttering-Aware Automatic Speech Recognition for Indonesian Language](https://arxiv.org/abs/2601.03727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subdomain-aware representation compression for pretrained image embeddings](https://doi.org/10.1109/jcsse68839.2026.11596849) | 2026 | 23rd International Joint Conference on Computer Science and Software Engineering (JCSSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SUCRe: Selective Uncertainty-Aware Contrastive Representation for Graph Transfer Learning](https://arxiv.org/abs/2609.30826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -194,13 +204,3 @@
 | [TIRAuxCloud: A Thermal Infrared Dataset for Day and Night Cloud Detection](https://arxiv.org/abs/2602.21905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TLDChoiceNet: Quantitatively Choosing a Transfer Learning Dataset](https://arxiv.org/abs/2608.09091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TL-RL-FusionNet: An Adaptive and Efficient Reinforcement Learning-Driven Transfer Learning Framework for Detecting Evolving Ransomware Threats](https://arxiv.org/abs/2604.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TokaMind for Power Grid: Cross-Domain Transfer from Fusion Plasma](https://arxiv.org/abs/2605.11033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation](https://arxiv.org/abs/2612.07968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Token-UNet: A New Case for Transformers Integration in Efficient and Interpretable 3D UNets for Brain Imaging Segmentation](https://doi.org/10.1371/journal.pone.0354511) | 2026 | PLOS One | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Informed Prompt-Conditioned Universal Segmentation of Uterine Structures from Ultrasound and MRI](https://arxiv.org/abs/2610.06494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ToTo: Token Topology Evolution for Unified Multimodal Personalization](https://arxiv.org/abs/2612.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Toward AI-Driven Phytoplankton Event Detection from Image Classification: Temporal Aggregation Under Domain Shift](https://arxiv.org/abs/2610.23932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Clinical Translation of Deep Learning-Based Intracranial Super-Resolution 4D Flow MRI Using Multi-Cohort Transfer Learning](https://arxiv.org/abs/2610.35396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Generalizable Deep Learning Based Peatland Fire Detection via Walsh Hadamard Transform and Domain Adaptation](https://doi.org/10.1007/s11760-026-05676-w) | 2026 | Signal, Image and Video Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach](https://doi.org/10.1109/smc63593.2026.11788315) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

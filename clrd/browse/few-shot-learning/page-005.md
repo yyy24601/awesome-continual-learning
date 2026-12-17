@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Purification and Regulation: Comorbidity-Aware Multi-Label Few-Shot Learning for Medical Image Classification](https://arxiv.org/abs/2609.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query-Conditioned Prototype Adaptation for Cross-Domain Few-Shot Learning: Single-Query Inference, Controlled Comparisons, and Failure Modes](https://arxiv.org/abs/2609.30769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query Suggestion for Retrieval-Augmented Generation via Dynamic In-Context Learning](https://arxiv.org/abs/2601.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rate-Coding Bundle Memory: A Unified Model of Memory and Control for Symbolic Computation in the Brain](https://arxiv.org/abs/2608.29189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recasting Vision-Language Models as EEG Foundation Models for Clinical Neurodiagnostics](https://arxiv.org/abs/2611.05538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reclaiming Lost Text Layers for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2603.05235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconciling In-Context and In-Weight Learning via Dual Representation Space Encoding](https://arxiv.org/abs/2603.13459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing Randomly Masked Spectra Helps DNNs Identify Discriminant Wavenumbers](https://doi.org/10.1109/tpami.2023.3347617.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recursive CLIP: Vision-Language Distillation with Looped Transformer Blocks](https://arxiv.org/abs/2610.34563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reevaluating the Intra-Modal Misalignment Hypothesis in CLIP](https://arxiv.org/abs/2603.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regime-aware financial volatility forecasting via in-context learning](https://arxiv.org/abs/2603.10299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remedying Target-Domain Astigmatism for Cross-Domain Few-Shot Object Detection](https://arxiv.org/abs/2603.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reprogramming Vision-Language Models via Structured Prompt Reparameterization](https://arxiv.org/abs/2609.36680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,6 +57,7 @@
 | [Temporal Dependencies in In-Context Learning: The Role of Induction Heads](https://arxiv.org/abs/2604.01094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Training Undermines Safety Guardrails](https://arxiv.org/abs/2605.22984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Cross-Domain Generalization Cost of Offensive Language Detection](https://arxiv.org/abs/2607.23512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review](https://doi.org/10.61710/n3qvb250) | 2026 | AlKadhim Journal for Computer Science | — | — | Metadata verified | metadata_api |
 | [The Geometry of Saturation: Effective Rank Predicts When Labels Stop Helping in Few-Shot Classification](https://arxiv.org/abs/2606.24903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results](https://arxiv.org/abs/2604.11998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +90,7 @@
 | [Your Model Already Knows Don&#x27;t Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models](https://arxiv.org/abs/2609.11310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot and Few-Shot Detection of Parkinson&#x27;s Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP](https://arxiv.org/abs/2612.05241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Stance Detection using Contextual Data Generation with LLMs](https://doi.org/10.1016/j.procs.2026.01.081) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Анализ достоверности новостей с применением больших языковых моделей](https://doi.org/10.18720/spbpu/2/id26-521) | 2026 | Системный анализ в проектировании и управлении | — | — | Metadata verified | metadata_api |
 | [行为时间尺度突触可塑性(BTSP)——大脑&quot;单次学习&quot;的物理机制及其对情绪达尔文主义的支撑&#91;(BTSP) Support for Emotional Darwinism](https://doi.org/10.5281/zenodo.25042242) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [2D_3D Feature Fusion via Cross-Modal Latent Synthesis and Attention Guided Restoration for Industrial Anomaly Detection](https://doi.org/10.1109/dicta68720.2025.11302453) | 2025 | International Conference on Digital Image Computing: Techniques and Applications (DICTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Baseline for Self-state Identification and Classification in Mental Health Data: CLPsych 2025 Task](https://arxiv.org/abs/2504.14066) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Detail Reinforcement Diffusion Model: Augmentation Fine-Grained Visual Categorization in Few-Shot Conditions](https://doi.org/10.1109/tetci.2024.3403915) | 2025 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Malicious Source Code in PyPI Packages with LLMs: Does RAG Come in Handy?](https://doi.org/10.1145/3756681.3757042) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detection of Bark Beetle Attacks using Hyperspectral PRISMA Data and Few-Shot Learning](https://doi.org/10.1109/igarss55030.2025.11243083) | 2025 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DExNet: Combining Observations of Domain Adapted Critics for Leaf Disease Classification with Limited Data](https://arxiv.org/abs/2506.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private In-context Learning via Sampling Few-shot Mixed with Zero-shot Outputs](https://arxiv.org/abs/2501.19287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin Assisted Proactive Management in Zero Touch Networks](https://doi.org/10.1109/fnwf66845.2025.11317204) | 2025 | IEEE Future Networks World Forum (FNWF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Direct Data-Driven Discounted Infinite Horizon Linear Quadratic Regulator with Robustness Guarantees](https://doi.org/10.1016/j.automatica.2025.112197) | 2025 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Distributed Intrusion Detection in Dynamic Networks of UAVs using Few-Shot Federated Learning](https://arxiv.org/abs/2501.13213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Tutors Learn from Equity Training and Can Generative AI Assess It?](https://doi.org/10.1145/3706468.3706531) | 2025 | Proceedings of the 15th International Learning Analytics and Knowledge Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Do we still need Human Annotators? Prompting Large Language Models for Aspect Sentiment Quad Prediction](https://arxiv.org/abs/2502.13044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRESS: Disentangled Representation-based Self-Supervised Meta-Learning for Diverse Tasks](https://arxiv.org/abs/2503.09679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-level Mixup for Graph Few-shot Learning with Fewer Tasks](https://doi.org/10.1145/3696410.3714905) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dynamic Context-Aware Prompt Recommendation for Domain-Specific AI Applications](https://arxiv.org/abs/2506.20815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEG-D3: A Solution to the Hidden Overfitting Problem of Deep Learning Models](https://arxiv.org/abs/2512.13806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEG-GPT: Exploring Capabilities of Large Language Models for EEG Classification and Interpretation](https://doi.org/10.1109/ner61569.2025.11589079) | 2025 | 12th International IEEE/EMBS Conference on Neural Engineering (NER) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

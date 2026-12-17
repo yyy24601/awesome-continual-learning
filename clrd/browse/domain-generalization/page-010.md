@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Supervision For Vision-Language Modeling in 3D Computed Tomography](https://arxiv.org/abs/2509.01554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unify and Anchor: A Context-Aware Transformer for Cross-Domain Time Series Forecasting](https://arxiv.org/abs/2503.01157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniPTMs: The First Unified Multi-type PTM Site Prediction Model via Master-Slave Architecture-Based Multi-Stage Fusion Strategy and Hierarchical Contrastive Loss](https://arxiv.org/abs/2506.05443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNISELF: A Unified Network with Instance Normalization and Self-Ensembled Lesion Fusion for Multiple Sclerosis Lesion Segmentation](https://doi.org/10.1016/j.media.2026.103954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniShield: An Adaptive Multi-Agent Framework for Unified Forgery Image Detection and Localization](https://arxiv.org/abs/2510.03161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

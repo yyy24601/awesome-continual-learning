@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Open-World Object Detection via Discriminative Class Prototype Learning](https://doi.org/10.1109/icip46576.2022.9897461) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Out-of-Distribution Detection for Long-tailed and Fine-grained Skin Lesion Images](https://arxiv.org/abs/2206.15186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Stock Price Movement after Disclosure of Corporate Annual Reports: A Case Study of 2021 China CSI 300 Stocks](https://arxiv.org/abs/2206.12528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Tree-Structured Prototype Network for End-to-End Image Captioning](https://doi.org/10.1145/3503161.3548024) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ProGReST: Prototypical Graph Regression Soft Trees for Molecular Property Prediction](https://arxiv.org/abs/2210.03745) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PROTOCALC: an artificial calibrator source for CMB telescopes](https://doi.org/10.1117/12.2628312) | 2022 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

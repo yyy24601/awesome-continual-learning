@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Physics-aware global Rietveld refinement for high-energy X-ray diffraction microscopy with application to reconstructing intragranular orientation and strain fields](https://arxiv.org/abs/2609.13619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Transfer Learning: A Physics-Constrained Theory for Zero-Shot Generalization Along the Ladder of Complexity](https://arxiv.org/abs/2610.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PI-NOMT: Physics-Informed Neural Optimal Mass Transport for Brain Fluid Dynamics](https://arxiv.org/abs/2609.33857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PISA: A Pseudo-Individual Source-Domain Feature Adaptation Framework for Test-Time Open-Vocabulary Object Detection](https://arxiv.org/abs/2608.14142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIU-CR: Physics-Informed Deep Unfolding with SAR-Optical Image Fusion for Cloud Removal](https://arxiv.org/abs/2611.27093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PLACE: Positional Latent Adaptation via Conditioned Embeddings for Binaural Audio Generation](https://arxiv.org/abs/2610.00630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,6 +104,7 @@
 | [Reciprocal Specific Relative Entropy between Continuous Martingales](https://doi.org/10.1214/26-ecp777) | 2026 | Electronic Communications in Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Recovering Counterfactual Distributions via Wasserstein GANs](https://arxiv.org/abs/2601.17296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovering Expert Critic-Sourced Network Adjacency between Musical Artists from Acoustic Distributions: A Construct-Validity Approach](https://arxiv.org/abs/2608.27291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recovering Intention from Distorted Speech in Patients Using EEG](https://arxiv.org/abs/2612.21568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rectified Schrödinger Bridge Matching for Few-Step Visual Navigation](https://arxiv.org/abs/2604.05673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recurrent Barycenter Encoder: Prediction, Simulation and Applications to Time Series Analysis](https://arxiv.org/abs/2610.15027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RedditPersona: A Modular Framework for Community-Conditioned LLM Adaptation from Reddit](https://doi.org/10.1145/3799682.3840182) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Scaling Online Optimal Transport Minibatches for Flow Matching](https://arxiv.org/abs/2610.18838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCA: Segment-Wise CoT Compression with Answer Alignment](https://arxiv.org/abs/2603.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking](https://arxiv.org/abs/2611.25819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCDP: Learning Humanoid Locomotion from Partial Observations via Mixed-Observation Distillation](https://arxiv.org/abs/2603.09574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Schrödinger-Bass Bridge Barycenter Models for Measure-Valued Data](https://arxiv.org/abs/2610.29227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Schrödinger bridges with jumps for time series generation](https://doi.org/10.3934/fmf.2026.100090) | 2026 | Frontiers of Mathematical Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Schrödingerization based quantum algorithms for regularized Wasserstein proximal operators](https://arxiv.org/abs/2606.28752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Discovering Dual-Origin Slow Wind from Solar Orbiter with Self-Supervised Contrastive Learning](https://arxiv.org/abs/2608.22065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Contrastive Learning for Zero-Shot Multilingual Dense Retrieval](https://arxiv.org/abs/2608.02189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Mode-Specific Representations for Tensor Time Series via Contrastive Learning](https://arxiv.org/abs/2602.23663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Sparse Representations for Concept-Separated Diffusion Unlearning](https://arxiv.org/abs/2605.12122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,6 +89,7 @@
 | [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhanced community detection in multiplex networks using contrastive learning and Cuckoo search algorithm with a novel assembly technique](https://doi.org/10.1007/s12530-026-09897-9) | 2026 | Evolving Systems | — | — | Metadata verified | metadata_api |
 | [Enhanced Self-Supervised Multi-Image Super-Resolution for Camera Array Images](https://arxiv.org/abs/2604.06816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing colorectal polyp classification with vision transformer embeddings](https://doi.org/10.1038/s41598-026-72376-3) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Enhancing Deep Neural Network Reliability with Refinement and Calibration](https://arxiv.org/abs/2605.23249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing IMU-Based Online Handwriting Recognition via Contrastive Learning with Zero Inference Overhead](https://arxiv.org/abs/2602.07049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Language Models for Robust Greenwashing Detection](https://arxiv.org/abs/2601.21722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

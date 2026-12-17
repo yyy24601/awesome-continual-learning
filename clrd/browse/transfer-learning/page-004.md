@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CRT&#42;: Conditional Randomization Testing with Heterogeneous External and Unlabeled Data](https://arxiv.org/abs/2607.17859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CruiseBench: A Real-Flight-Aligned N-CMAPSS Benchmark for Engine RUL Prediction](https://arxiv.org/abs/2607.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cultural Adaptation in Large Language Models for Political Discourse](https://doi.org/10.63317/2prsxx26bfis) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Curvature-driven shifts of the Potts transition on spherical Fibonacci graphs: a graph-convolutional transfer-learning study](https://doi.org/10.1088/1674-1056/ae6637) | 2026 | Chinese Physics B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CycleGAN-Driven Transfer Learning for Electronics Response Emulation in High-Purity Germanium Detectors](https://doi.org/10.1088/2632-2153/ae3052) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CytoBERT: A Foundation Model for Cytometry Data](https://arxiv.org/abs/2608.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAPointRWKV: Domain Adaptive Vision RWKV for Point Cloud Completion](https://doi.org/10.1145/3767308.3834902) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DART: Distillation-Aware Reparameterization for Training-Free LoRA Reuse in Few-Step Video Diffusion Models](https://arxiv.org/abs/2609.20051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,6 +182,7 @@
 | [From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.16621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation](https://arxiv.org/abs/2611.05192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Passive Delegates to Strategic Negotiators: Reinforcing Social Reasoning in Small Language Models with SocialRL](https://arxiv.org/abs/2608.13787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion](https://arxiv.org/abs/2612.22608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Pre-trained Models to Large Language Models: A Comprehensive Survey of AI-Driven Psychological Computing](https://arxiv.org/abs/2604.03259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Regional to Global: Transfer Learning for Atmospheric Transport Emulators](https://arxiv.org/abs/2609.23838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [GeM-EA: A Generative and Meta-learning Enhanced Evolutionary Algorithm for Streaming Data-Driven Optimization](https://doi.org/10.1145/3795101.3805285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Sweet Cherry Detection in Outdoor Orchards: A Comparative Evaluation of YOLO-Based Deep Learning Architectures](https://doi.org/10.21203/rs.3.rs-9060992/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Generalization of Self-Supervised Vision Transformers for Protein Localization Across Microscopy Domains](https://arxiv.org/abs/2602.05527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized PINN-Based Inverse Estimation of Spatially Varying Heat Transfer Coefficients with Transfer Learning](https://arxiv.org/abs/2610.14008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative adversarial and diffusion models for cell microscopy: a review of quantitative applications and diagnostic potential](https://doi.org/10.3389/fdgth.2026.1953784) | 2026 | Frontiers in Digital Health | — | — | Metadata verified | metadata_api |
-| [Generative AI-enhanced Probabilistic Multi-Fidelity Surrogate Modeling Via Transfer Learning](https://arxiv.org/abs/2602.00072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Chemical Language Models for Energetic Materials Discovery](https://doi.org/10.1021/acs.jcim.6c01013) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generative Data Transformation: From Mixed to Unified Data](https://doi.org/10.1145/3774904.3792124) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generative Interactions: Weaving Multiparty Human Motion with Bilevel Latent Dynamics](https://arxiv.org/abs/2609.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

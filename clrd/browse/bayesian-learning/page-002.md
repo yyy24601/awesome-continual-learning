@@ -136,6 +136,7 @@
 | [DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models](https://doi.org/10.5281/zenodo.25154976) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep and Probabilistic Models for Gene Regulatory Network Inference](https://arxiv.org/abs/2607.16053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Bayesian Filtering for Nonlinear Structural System Identification: A Tutorial on Structural and Physical Inductive Biases](https://arxiv.org/abs/2610.36633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning for Clinical Diagnostics](https://doi.org/10.1201/9781003657682-5) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Deep probabilistic model synthesis enables unified modeling of whole-brain neural activity across individual subjects](https://arxiv.org/abs/2603.14161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Variational Cognitive Diagnosis: A Scalable and Monotonic Generative Framework for the Additive Log-Linear Generalized Diagnostic Model](https://doi.org/10.1017/psy.2026.10165) | 2026 | Psychometrika | — | — | Metadata verified | metadata_api |
 | [Deep Variational Inference Symbolic Regression](https://arxiv.org/abs/2605.01067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Generalized Matheron Variational Implicit Processes](https://arxiv.org/abs/2610.07938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized reparametrized variational Bayes with skew-symmetric normalization](https://arxiv.org/abs/2607.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence models and their applications in digital agriculture](https://doi.org/10.26898/0370-8799-2026-11-1) | 2026 | Siberian Herald of Agricultural Science | — | — | Metadata verified | metadata_api |
-| [Generative Recursive Reasoning](https://arxiv.org/abs/2605.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

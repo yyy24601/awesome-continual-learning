@@ -50,6 +50,7 @@
 | [Composing Non-Conjugate Factor Graphs with Closed-Form Variational Inference](https://arxiv.org/abs/2605.29467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional-Degradation UAV Image Restoration: Conditional Decoupled MoE Network and A Benchmark](https://arxiv.org/abs/2604.09313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Motion Generation from Demonstration with Object-Centric Neural Fields](https://doi.org/10.1109/lra.2026.3713713) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Computational Code and Simulation Data Supporting Clinically Informed Mechanistic Modeling of Topical Roflumilast Delivery in Psoriasis: Implications for Skin-Retentive Formulation Design](https://doi.org/10.5281/zenodo.25161356) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Computational Lifting: A Structural and Algebraic Approach to Computational Complexity](https://osf.io/tywg2) | 2026 | OSF Preprints (OSF Preprints) | — | — | Metadata verified | metadata_api |
 | [Compute-Optimal Is Not Cluster-Optimal: Systems-Aware Scaling for Sparse Mixture-of-Experts](https://arxiv.org/abs/2608.10605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptM$^3$oE: Concept-Guided Multimodal Mixture of Experts for Interpretable Computational Pathology](https://arxiv.org/abs/2605.24399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,6 +131,7 @@
 | [Democritus: Decentralized Mixture-of-Experts Inference via Semantic Vector Routing, DAG Task Decomposition, and Proof-of-Inference Verification](https://doi.org/10.5281/zenodo.25125910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Dense2MoE: Pushing the Pareto Frontier of On-Device LLMs via Unified Pruning and Upcycling](https://arxiv.org/abs/2605.26496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dense vs Sparse Pretraining at Tiny Scale: Active-Parameter vs Total-Parameter Matching](https://arxiv.org/abs/2605.13769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Densities of primes plus sparse sequences: a survey of bounds and their computational evidence](https://doi.org/10.5281/zenodo.25238235) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection](https://arxiv.org/abs/2612.12477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Depth-Aware Sensitivity Analysis of Mixture-of-Experts Models via Magnitude-Based Expert Masking](https://arxiv.org/abs/2608.13565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Depth-Linked Residual Tokens for Multimodal Retrieval and Generation](https://arxiv.org/abs/2611.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Dynamic Mixture of Latent Memories for Self-Evolving Agents](https://arxiv.org/abs/2605.21951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey](https://arxiv.org/abs/2603.04445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking](https://arxiv.org/abs/2605.06112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Short Convolutions Improve Transformers](https://arxiv.org/abs/2606.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic sparsity in tree-structured feed-forward layers at scale](https://arxiv.org/abs/2604.08565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

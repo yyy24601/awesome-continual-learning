@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Survey on Deep Domain Adaptation for LiDAR Perception](https://doi.org/10.1109/ivworkshops54471.2021.9669228) | 2021 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
+| [CDTrans: Cross-domain Transformer for Unsupervised Domain Adaptation](https://arxiv.org/abs/2109.06165) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConDA: Continual Unsupervised Domain Adaptation](https://arxiv.org/abs/2103.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConDA: Unsupervised Domain Adaptation for LiDAR Segmentation via Regularized Domain Concatenation](https://arxiv.org/abs/2111.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Semantic Segmentation via Patch-Wise Contrastive Learning](https://arxiv.org/abs/2104.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Domain Generalization via Inference-time Label-Preserving Target Projections](https://arxiv.org/abs/2103.01134) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Transfer Metric Learning: Algorithms, Applications and Outlooks](https://arxiv.org/abs/1810.03944) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation Based on Source-guided Discrepancy](https://arxiv.org/abs/1809.03839) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised domain adaptation for medical imaging segmentation with self-ensembling](https://arxiv.org/abs/1811.06042) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unsupervised Domain Adaptation using Generative Models and Self-ensembling](https://arxiv.org/abs/1812.00479) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unsupervised Domain Adaptation with Adversarial Residual Transform Networks](https://doi.org/10.1109/tnnls.2019.2935384) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unsupervised Multi-Target Domain Adaptation: An Information Theoretic Approach](https://arxiv.org/abs/1810.11547) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

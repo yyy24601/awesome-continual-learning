@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GRL-Ref: Constructing Customized Reference Panels for Pig Genotype Imputation Using Graph Representation Learning](https://doi.org/10.3390/ani16233904) | 2026 | Animals | — | — | Metadata verified | metadata_api |
+| [Growth-Inspired Graph Generation and Inverse Design of Mechanical Lattices via Dot Matrices Database Augmentation and GCNN](https://arxiv.org/abs/2609.29024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GSR-GNN: Training Acceleration and Memory-Saving Framework of Deep GNNs on Circuit Graph](https://doi.org/10.1145/3770743.3804037) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GTFormer: A Syntax-Free Graph Network Alternative to Transformers for 8192$\times$ Length Extrapolation in Linear Time](https://arxiv.org/abs/2610.37524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Guarding Organizations Against Malware Risk: A Novel Graph-Based Malware Detection Method](https://arxiv.org/abs/2607.26634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [gym-invmgmt: An Open Benchmarking Framework for Inventory Management Methods](https://arxiv.org/abs/2605.11355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [H3: A Healthcare Three-Hop Index for Physician Referral Network Prediction](https://arxiv.org/abs/2605.02150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HamFormer: A Hamiltonian Flow-based SE(3)-Transformer for Conformation Optimization](https://arxiv.org/abs/2611.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hard-Constrained Probabilistic Factor Graph Neural Network for Distribution System State Estimation under Non-Gaussian Uncertainty](https://arxiv.org/abs/2609.35246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-accelerated graph neural networks: an alternative approach for neuromorphic event-based audio classification and keyword spotting on SoC FPGA](https://arxiv.org/abs/2602.16442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARMONIA: Interpretable Graph Learning through Mixtures of Neural Bases](https://arxiv.org/abs/2609.33972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harnessing disorder to decouple extension and shear in kirigami metamaterials](https://arxiv.org/abs/2607.16583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harnessing Floating Car Data, Traffic Camera Observations, and Network Flow Analysis for Traffic Volume Estimation](https://doi.org/10.1007/s44290-026-00657-x) | 2026 | Discover Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling](https://arxiv.org/abs/2603.29090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HCPN-GCN: Scaling Hierarchical Prototype Networks with Cone Geometry for Continual Graph Learning](https://arxiv.org/abs/2610.08823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HDST-GNN: Heterogeneous Dynamic Spatiotemporal Graph Neural Networks for Multi-Object Tracking in UAV Aerial Imagery](https://arxiv.org/abs/2606.05587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeAD-CP: Heterophily-Aware Diffused Conformal Prediction Sets for Graph Neural Networks](https://doi.org/10.1109/mapr72750.2026.11685707) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem](https://arxiv.org/abs/2612.06748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,6 +169,7 @@
 | [Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields](https://doi.org/10.1038/s44387-026-00172-5) | 2026 | npj Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LAGS: Low-Altitude Gaussian Splatting with Groupwise Heterogeneous Graph Learning](https://doi.org/10.1109/tvt.2026.3714265) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning](https://arxiv.org/abs/2612.21379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Larch: Learned Query Optimization for Semantic Predicates](https://arxiv.org/abs/2606.07923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large language model-enhanced graph ensemble learning for microbe–disease association prediction](https://doi.org/10.3389/fmicb.2026.2029039) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
 | [Latent Dynamics Graph Convolutional Networks for model order reduction of parameterized time-dependent PDEs](https://doi.org/10.1016/j.jcp.2026.115150) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,20 +204,3 @@
 | [Learning Inter-Graph Interactions Between Heterogeneous Substructures of Chemical Systems](https://arxiv.org/abs/2610.27614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Multi-Relational Graph Representations for DNA Methylation-Based Biological Age Estimation](https://arxiv.org/abs/2605.07175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Mutual View Information Graph for Adaptive Adversarial Collaborative Perception](https://arxiv.org/abs/2602.19596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Optimal Dynamic Matching via Graph Neural Networks](https://arxiv.org/abs/2607.28925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning over Positive and Negative Edges with Contrastive Message Passing](https://arxiv.org/abs/2605.17854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Privately from Graphs: Privacy Amplification via Structured Subsampling](https://arxiv.org/abs/2611.37840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Propagation Geometry from Message-Passing Feedback](https://arxiv.org/abs/2609.34711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Pseudo-Riemannian Manifolds for Heterophilic Graphs via Graph Signature](https://arxiv.org/abs/2611.06265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Random Geometric Graphs Drawn in Probabilistic Metric Spaces](https://arxiv.org/abs/2608.19082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning relationships in epidemiological data using graph neural networks](https://arxiv.org/abs/2603.24745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Resilient Elections with Adversarial GNNs](https://arxiv.org/abs/2601.01653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning SOCP Solver Dynamics with Graph Neural Networks](https://arxiv.org/abs/2610.26285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Spectral Representations of Code through Latent Graph Learning for Generalizable Cross-Language Code Clone Detection](https://arxiv.org/abs/2608.22383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Structural Hardness for Combinatorial Auctions: Instance-Dependent Algorithm Selection via Graph Neural Networks](https://arxiv.org/abs/2602.14772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Structural Manipulability in Gate-Level Netlists Using Graph Neural Networks](https://doi.org/10.1109/socc71045.2026.11773856) | 2026 | IEEE 39th International System-on-Chip Conference (SOCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Subgroup Relations Using Siamese Graph Neural Networks](https://doi.org/10.3390/computation14090204) | 2026 | Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data](https://arxiv.org/abs/2605.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Superpixel Ensemble and Hierarchy Graphs for Melanoma Detection](https://arxiv.org/abs/2604.03710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the APT Kill Chain: Temporal Reasoning over Provenance Data for Attack Stage Estimation](https://doi.org/10.1109/icc59461.2026.11588015) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning the Graph and the Embedding Together: Classifier-Independent Rewiring for Heterophilic Node Classification](https://arxiv.org/abs/2609.32613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

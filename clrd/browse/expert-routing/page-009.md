@@ -4,9 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Qwen-Audio-3.0-ASR Technical Report](https://arxiv.org/abs/2609.07549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Qwen-CUA: Native Computer Use for (almost) Everything](https://arxiv.org/abs/2608.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](https://arxiv.org/abs/2605.11887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAID: Retrieval-Augmented Anomaly Detection](https://arxiv.org/abs/2602.19611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rainfall-dependent vector recruitment and extrinsic incubation in a chikungunya host–vector model: Thresholds, sensitivity, and computational assessment](https://doi.org/10.1016/j.array.2026.101554) | 2026 | Array | — | — | Metadata verified | metadata_api |
+| [RAISE-IDS: Traffic-Regime-Aware Conditional Computation for IoT Intrusion Detection](https://doi.org/10.62411/faith.3048-3719-466) | 2026 | Journal of Future Artificial Intelligence and Technologies | — | — | Metadata verified | metadata_api |
 | [RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models](https://doi.org/10.1109/jstsp.2026.3753089) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RA-MoE: Routing-Aligned Fine-Tuning for Multilingual Adaptation of Mixture-of-Experts Models](https://arxiv.org/abs/2605.28306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RaMP: Runtime-Aware Megakernel Polymorphism for Mixture-of-Experts](https://arxiv.org/abs/2604.26039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,6 +50,7 @@
 | [ReportMedSAM: Guiding Segmentation Through Radiology Reports](https://arxiv.org/abs/2607.14116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Gearboxes: Cross-Architecture MoE Routing Shafts, Circuit-Aware VRAM Pinning, Upgrade Porting, and Automatic Transmission Across Model Families](https://doi.org/10.5281/zenodo.25070645) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation over Routing: Diagnosing Temporal Routing Pathologies in Multi-Timescale PPO](https://arxiv.org/abs/2604.13517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reproducibility materials for a multi-dataset benchmark of hourly and next-day building electricity forecasting](https://doi.org/10.5281/zenodo.25024889) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Reproducible Evaluation of MoE Expert Caching: Replay Semantics, Workload Contamination, and Operating Regimes](https://arxiv.org/abs/2608.07911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RepSelect: Robust LLM Unlearning via Representation Selectivity](https://arxiv.org/abs/2606.17168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](https://arxiv.org/abs/2612.18498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [SpaceMoE: Towards Orbital General Intelligence with Distributed Mixture-of-Experts Inference](https://arxiv.org/abs/2605.16849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPAMoE: Spectrum-Aware Hybrid Operator Framework for Full-Waveform Inversion](https://arxiv.org/abs/2604.07421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpaR3D-MoE: Adaptive 3D Spatial Reasoning from Sparse Views Meets Geometry-Inductive Mixture-of-Experts](https://arxiv.org/abs/2607.06620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs](https://arxiv.org/abs/2611.39458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPARK-IL: Spectral Retrieval-Augmented RAG for Knowledge-driven Deepfake Detection via Incremental Learning](https://arxiv.org/abs/2604.03833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse, admissible and interpretable: discovery of isotropic limit surfaces with extended invariant libraries, physically gated mixtures of experts, and end-to-end structural identification](https://arxiv.org/abs/2611.15476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse by Command: Task-Conditional Compute Skipping for Multi-Task Inference Accelerators](https://arxiv.org/abs/2607.22038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Conditional Neural Routing for Downstream-Oriented Low-Light Image Enhancement](https://doi.org/10.3390/math14244611) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |

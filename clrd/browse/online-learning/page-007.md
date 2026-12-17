@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamics in Two-Sided Attention Markets: Objective, Optimization, and Control](https://arxiv.org/abs/2509.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficiency, Feasibility, and Incentive-Awareness in Constrained Online Resource Allocation](https://arxiv.org/abs/2507.09473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Algorithms for Learning and Compressing Monophonic Halfspaces in Graphs](https://arxiv.org/abs/2506.23186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Optimal No-Regret Caching under Partial Observation](https://arxiv.org/abs/2503.02758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Online Learning with Multiple Fairness Regularizers via Graph-Structured Feedback](https://arxiv.org/abs/2508.14311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning with Probing for Sequential User-Centric Selection](https://doi.org/10.3233/faia251181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OnlineMate: An LLM-Based Multi-Agent Companion System for Cognitive Support in Online Learning](https://arxiv.org/abs/2509.14803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online model learning with data-assimilated reservoir computers](https://doi.org/10.1007/978-3-031-97567-7_5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

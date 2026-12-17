@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Control Foundation Models across Changing Block Diagrams: Generalizing Time-Series Prediction to Dynamic Graphs](https://arxiv.org/abs/2611.02900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controllable GNN Explanations via Multi-Metric Preference Selection](https://arxiv.org/abs/2609.32436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
+| [Converse and Collision-Based Achievability for Node Localization with Hybrid Distance-Spectral Graph Positional Encodings](https://arxiv.org/abs/2608.30152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convex--Concave Quadratic Spectral Filtering for Graph Neural Networks](https://arxiv.org/abs/2606.24956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinating from Memory: Graph-Structured Experience Reuse for Multi-Agent Adaptation in Dynamic Manufacturing](https://doi.org/10.1109/smc63593.2026.11788298) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Coordination of Heterogeneous Teams with Uncertain Task Requirements](https://arxiv.org/abs/2611.21828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoPE-CGL: Community-aware Prototype Extraction for Replay-Free Continual Graph Learning](https://arxiv.org/abs/2610.35313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COPYCOP: Ownership Verification for Graph Neural Networks](https://arxiv.org/abs/2605.05360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORDEX-ML-Bench: A Benchmark for Data-Driven Regional Climate Downscaling -Experiment Design and Overview](https://arxiv.org/abs/2606.29172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +124,7 @@
 | [Digital Twin-enabled Intelligent Network Slicing for 6G: A Comprehensive Survey and Comparative Analysis of AI-driven Resource Orchestration Methods](https://doi.org/10.1201/9788743815662-9) | 2026 | River Publishers eBooks | — | — | Metadata verified | metadata_api |
 | [DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors](https://arxiv.org/abs/2612.10898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Discovery of Novel Small-Molecule Inhibitors Against Underexplored Targets in SARS-CoV-2 and Chikungunya Virus](https://doi.org/10.1021/acs.jmedchem.6c02960) | 2026 | Journal of Medicinal Chemistry | — | — | Metadata verified | metadata_api |
 | [Disentangled Dual-Branch Graph Learning for Conversational Emotion Recognition](https://arxiv.org/abs/2604.14204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Homophily and Rarity: Explaining Failure in Graph Neural Networks](https://arxiv.org/abs/2608.14823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,6 +160,7 @@
 | [Dual-Level Atomic and Coordination Geometry Learning for Crystal Property Prediction Using Graph Neural Networks](https://arxiv.org/abs/2607.24818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DuConTE: Dual-Granularity Text Encoder with Topology-Constrained Attention for Text-attributed Graphs](https://arxiv.org/abs/2604.17411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Graph Learning with Residual Stacked Gated Recurrent Unit for Remaining Useful Life Prediction of Rolling Bearings](https://doi.org/10.37965/jdmd.2026.1804) | 2026 | Journal of Dynamics Monitoring and Diagnostics | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Neural Network with Adaptive Features Selection for RGB-D Based Indoor Scene Recognition](https://arxiv.org/abs/2604.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph with Similarity-Aware Attention Graph Neural Network for Recommender Systems](https://arxiv.org/abs/2605.05238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph World Modelling: Learning Future Dynamics from Temporal Context](https://arxiv.org/abs/2610.19364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Efficient Personalized PageRank Computation for Arbitrary Damping Factors: A Gradient-Based Approach](https://doi.org/10.1145/3856336) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |
 | [Efficient Recommendations via Graph Coarsening and Label Propagation](https://arxiv.org/abs/2607.22287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Screening of Organic Singlet Fission Molecules Using Graph Neural Networks](https://doi.org/10.1002/advs.202524389) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Traffic Prediction at Scale: A Systematic Study of STGCN Architectural Depth](https://arxiv.org/abs/2606.09539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EGAM: Extended Graph Attention Model for Solving Routing Problems](https://arxiv.org/abs/2601.21281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EGRL: Edge generation-guided relation-aware learning for RNA-protein interaction prediction](https://arxiv.org/abs/2608.12906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eidolon: A Post-Quantum Signature Scheme Based on k-Colorability in the Age of Graph Neural Networks](https://doi.org/10.1007/978-3-032-27574-5_3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electron Density as an Inductive Bias for Molecular Representation Learning](https://arxiv.org/abs/2612.07781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Element priors and target support shape chemical transfer in materials graph networks](https://arxiv.org/abs/2609.00915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Element-Wise Femoral Stress Prediction: A Hybrid Graph Neural Network Surrogate for Finite Element Analysis](https://arxiv.org/abs/2611.24274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embedding Items at Scale: Comparing GNN-Based and ID-Based Item Embeddings in the Yandex Ecosystem](https://arxiv.org/abs/2607.26365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmbedPart: Embedding-Driven Graph Partitioning for Scalable Graph Neural Network Training](https://doi.org/10.14778/3860016.3860048) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

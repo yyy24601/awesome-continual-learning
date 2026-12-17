@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sample-Efficient Neurosymbolic Deep Reinforcement Learning](https://arxiv.org/abs/2601.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Efficient Policy Space Response Oracles with Joint Experience Best Response](https://arxiv.org/abs/2602.06599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAMTok: Representing Any Mask with Two Words](https://arxiv.org/abs/2601.16093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sandwich Reasoning: An Answer-Reasoning-Answer Approach for Low-Latency Query Correction](https://doi.org/10.1145/3799682.3840714) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [The End of Reward Engineering: How LLMs Are Redefining Multi-Agent Coordination](https://arxiv.org/abs/2601.08237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Enhanced Physics-Informed Kolmogorov-Arnold Networks: Applications of Newton&#x27;s Laws in Financial Deep Reinforcement Learning (RL) Algorithms](https://arxiv.org/abs/2602.01388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Five Ws of Multi-Agent Communication: Who Talks to Whom, When, What, and Why -- A Survey from MARL to Emergent Language and LLMs](https://arxiv.org/abs/2602.11583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Geometry of Learning to Avoid Interventions](https://arxiv.org/abs/2602.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

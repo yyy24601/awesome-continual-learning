@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [R-Align: Enhancing Generative Reward Models through Rationale-Centric Meta-Judging](https://arxiv.org/abs/2602.06763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAmmStein: Regime Adaptation in Mean-reverting Markets with Stein Thresholds -- Optimal Impulse Control in Concentrated AMMs](https://arxiv.org/abs/2602.19419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank-1 Approximation of Inverse Fisher for Natural Policy Gradients in Deep Reinforcement Learning](https://arxiv.org/abs/2601.18626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ratio-Variance Regularized Policy Optimization for Efficient LLM Fine-tuning](https://arxiv.org/abs/2601.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Sample Efficient Active Algorithms for Offline Reinforcement Learning](https://arxiv.org/abs/2602.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Efficient Ensemble Reinforcement Learning at Scale](https://arxiv.org/abs/2611.19733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Efficient Model Predictive Control via Proximal Policy Optimization](https://arxiv.org/abs/2611.23544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample-Efficient Neurosymbolic Deep Reinforcement Learning](https://arxiv.org/abs/2601.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

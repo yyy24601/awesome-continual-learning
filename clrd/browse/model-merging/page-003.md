@@ -4,10 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LibraGen: Playing a Balance Game in Subject-Driven Video Generation](https://arxiv.org/abs/2603.13506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lie-Algebraic Subspace Quantization for Zero-Shot Quantum Learning and Barren-Plateau Mitigation](https://arxiv.org/abs/2607.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://doi.org/10.1109/eais69050.2026.11759761) | 2026 | IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Model Merging Unlocks Simple and Scalable Multimodal Data Mixture Optimization](https://arxiv.org/abs/2602.04937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection](https://arxiv.org/abs/2612.21097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMOrbit: A Circular Taxonomy of Large Language Models -From Scaling Walls to Agentic AI Systems](https://arxiv.org/abs/2601.14053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared](https://arxiv.org/abs/2611.35640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](https://arxiv.org/abs/2604.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -56,12 +58,14 @@
 | [Multi-Objective Bayesian Optimization for Model Merging](https://arxiv.org/abs/2608.14264) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Multi-objective Evolutionary Merging Enables Efficient Reasoning Models](https://arxiv.org/abs/2604.06465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Code LLMs: Data Mix or Model Merge?](https://arxiv.org/abs/2601.21115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation](https://arxiv.org/abs/2612.24711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron ColEmbed V2: Top-Performing Late Interaction Embedding Models for Visual Document Retrieval](https://arxiv.org/abs/2602.03992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models](https://arxiv.org/abs/2610.23271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroLoRA: Context-Aware Neuromodulation for Parameter-Efficient Multi-Task Adaptation](https://arxiv.org/abs/2603.12378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Ranks Are Equal: Budget-Aware LoRA Merging Across Tasks](https://arxiv.org/abs/2609.22237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Task Vectors Need Equal Rank: Energy-Proportional Allocation for Model Merging](https://arxiv.org/abs/2609.24517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation](https://arxiv.org/abs/2609.39405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking](https://arxiv.org/abs/2612.25108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning](https://arxiv.org/abs/2610.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Emergent Capabilities and Model Merging](https://arxiv.org/abs/2609.24504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Model Merging for Multilinguality in Pre-Training](https://arxiv.org/abs/2605.25846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,7 +125,8 @@
 | [Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in Whole-Slide Image Prognosis](https://arxiv.org/abs/2603.10526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity-Aware Evolution for Model Merging](https://arxiv.org/abs/2602.08218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Specializing Without Forgetting: Analyzing Knowledge Preservation in Multilingual Model Adaptation](https://arxiv.org/abs/2606.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Components Require Distinct Coefficients](https://arxiv.org/abs/2612.05565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Spectral Components Require Distinct Coefficients](https://arxiv.org/abs/2612.05565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Spectral Components Require Distinct Coefficients in Model Merging](https://arxiv.org/abs/2612.05565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Spectral Rewiring for Exploration, Purification, and Model Merging](https://arxiv.org/abs/2607.03065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Souping: A Unified Framework for Online Preference Alignment](https://arxiv.org/abs/2605.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSAM: Singular Subspace Alignment for Merging Multimodal Large Language Models](https://arxiv.org/abs/2603.21584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [αTransfer: Coefficient Transfer for Efficient Model Merging](https://arxiv.org/abs/2610.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [1bit-Merging: Dynamic Quantized Merging for Large Language Models](https://arxiv.org/abs/2502.10743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A correlation-permutation approach for speech-music encoders model merging](https://arxiv.org/abs/2506.11403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Language-Specific LLMs to a Reasoning Model in One Day via Model Merging -- An Open Recipe](https://arxiv.org/abs/2502.09056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging](https://doi.org/10.1145/3799830.3799852) | 2025 | Proceedings of the 13th ACM IKDD International Conference on Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Task Vectors for Large Language Models](https://arxiv.org/abs/2506.03426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AlignMerge - Alignment-Preserving Large Language Model Merging via Fisher-Guided Geometric Constraints](https://arxiv.org/abs/2512.16245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analyzing the Role of Permutation Invariance in Linear Mode Connectivity](https://arxiv.org/abs/2503.06001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

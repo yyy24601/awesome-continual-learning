@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Paper to Program: Specification-Guided Implementation of Quantum Many-Body Algorithms with Large Language Model](https://arxiv.org/abs/2604.04089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Parameter Rebasin to Functional Transfer Across Heterogeneous Transformers](https://arxiv.org/abs/2610.32581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Sample to Algorithm: Integrated GC-MS Workflows for Reproducible Foodomics and Food Authentication](https://doi.org/10.3390/separations13120372) | 2026 | Separations | — | — | Metadata verified | metadata_api |
+| [From Simulated Fluids to Living Tissue: Zero-Shot Foundation Model Transfer to Perturbed Embryos](https://arxiv.org/abs/2610.16236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Transferability to Generalization: Theory and Algorithms](https://research.manchester.ac.uk/en/studentTheses/8816c230-ea61-40cb-a53a-6f329d3f2b1b) | 2026 | Research Explorer (The University of Manchester) | — | — | Metadata verified | metadata_api |
 | [FUSED: Forensic-Semantic Mixture-of-Experts for AI Inpainting Detection and Localization](https://arxiv.org/abs/2608.28302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gamma approximation and Poisson--Gaussian invariance principle on Poisson chaos](https://arxiv.org/abs/2609.02136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](https://doi.org/10.5220/0015002100004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,6 +18,7 @@
 | [GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design](https://arxiv.org/abs/2612.12519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIF: Locally Sound Geometric Information Flow Control for LLMs](https://arxiv.org/abs/2606.23277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global $H^2$ stability of hydrostatic equilibrium for the Boussinesq system on $\mathbb{T}^2$ with horizontal viscosity and vertical thermal diffusion](https://arxiv.org/abs/2612.00915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Good Sources or Good Matches: Disentangling Source Quality in Language Model Transfer](https://arxiv.org/abs/2612.21670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPO-V: Jailbreak Diffusion Vision Language Model by Global Probability Optimization](https://arxiv.org/abs/2605.07399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gray-Box Hallucination Detection in LLMs with Token Identities](https://arxiv.org/abs/2610.19996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guided Diffusion Sampling for Precipitation Forecast Interventions](https://arxiv.org/abs/2605.14317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,12 +125,14 @@
 | [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](https://arxiv.org/abs/2612.14277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Atomic-Resolution Electron Phase Imaging without Probe Calibration via Ptychography-Supervised Learning](https://arxiv.org/abs/2609.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Localisation of Dorsal Anatomical Regions on Dairy Cows in Commercial Rotary Parlours from RGB-D](https://arxiv.org/abs/2610.32174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation](https://arxiv.org/abs/2612.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving](https://doi.org/10.22105/scfa.v3i4.116) | 2026 | Soft Computing Fusion with Applications | — | — | Metadata verified | metadata_api |
 | [Replication package for DMTO: task similarity and community partitioning for edge task offloading](https://doi.org/10.17632/9d6yvs9g5x) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Representation-Aligned Auxiliary Supervision for Language Model Adaptation](https://arxiv.org/abs/2610.04098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation space evaluation of feature extractors for model transferability in fine-grained recognition](https://doi.org/10.1007/s11760-026-05474-4) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
 | [Repurposing Adversarial Perturbations for Continual Learning: From Defense to Active Alignment](https://arxiv.org/abs/2606.02322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource-Lean Lexicon Induction for German Dialects](https://doi.org/10.63317/2feouaji2rxe) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rethinking Diffusion for VI-ReIDa: From Pixels to Priors](https://arxiv.org/abs/2612.21470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Parameter Portability in Heterogeneous Model Transfer](https://arxiv.org/abs/2612.06865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation](https://arxiv.org/abs/2602.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +157,7 @@
 | [Sentinel-2 for Crop Yield Estimation: A Systematic Review](https://doi.org/10.1016/j.atech.2026.102405) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SEP-Attack: A Simple and Effective Paradigm for Transfer-Based Textual Adversarial Attack](https://arxiv.org/abs/2605.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](https://arxiv.org/abs/2611.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShadowPatch: Taint-Guided Structural Evasion Against Vulnerability Detection Models](https://arxiv.org/abs/2612.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shaping the Document, Not the Model: Optimized Suffixes for Context Following](https://arxiv.org/abs/2610.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHIFT: Steering Hidden Intermediates in Flow Transformers](https://arxiv.org/abs/2604.09213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Transferable Low-Dimensional Representations of Aircraft Surface Fields](https://arxiv.org/abs/2609.12185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Self-Harm Surveillance from Emergency Department Triage Notes Using an Evidence-Augmented Machine Learning Approach](https://arxiv.org/abs/2606.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransferBreaker: Breaking Adversarial Transferability in Fine-Tuned Speech Recognition](https://arxiv.org/abs/2610.09109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Beyond the Standard Model](https://doi.org/10.1088/1475-7516/2026/06/026) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transformer-Based Characterization of Criticality in Directed Percolation](https://arxiv.org/abs/2611.08527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents](https://arxiv.org/abs/2610.16333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two Regimes of Chain-of-Thought Unfaithfulness: Metric-Based Detection Fails Where Models Are Wrong](https://arxiv.org/abs/2607.23458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Typed Federated Artifacts for the Agentic Web:Sharing Tool-Routing Knowledge Across Frozen,Heterogeneous LLM Agents](https://arxiv.org/abs/2609.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unconstrained learning of equivariant atomistic properties](https://arxiv.org/abs/2610.31183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Automatic Mixing: A Subtask-Oriented Analysis of Two-Stage Mixing System](https://arxiv.org/abs/2609.02835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Cross-Modal Contributions in Continual Vision-Language Models: A Theoretical Perspective](https://arxiv.org/abs/2606.14883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model](https://doi.org/10.1145/3848000.3850177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

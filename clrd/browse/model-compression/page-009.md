@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Soft Weight-Sharing for Neural Network Compression](https://arxiv.org/abs/1702.04008) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To prune, or not to prune: exploring the efficacy of pruning for model compression](https://arxiv.org/abs/1710.01878) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Shallow and Thin Networks for Acceleration via Knowledge Distillation with Conditional Adversarial Networks](https://arxiv.org/abs/1709.00513) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

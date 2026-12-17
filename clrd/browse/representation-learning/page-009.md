@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Random Feature Neural Networks for Stochastic Optimal Control](https://arxiv.org/abs/2611.30804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random Wavelet Features for Graph Kernel Machines](https://arxiv.org/abs/2602.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rank-Constrained Deep Matrix Completion for Group Recommendation](https://arxiv.org/abs/2606.01948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RankGLU: Residual Gated Score Formation for Cross-Sectional Stock Prediction](https://arxiv.org/abs/2606.08930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation](https://doi.org/10.1145/3773078.3831843) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rank Is Not Capacity: Spectral Occupancy for Latent Graph Models](https://arxiv.org/abs/2605.11142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI](https://arxiv.org/abs/2611.35258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://arxiv.org/abs/2611.34298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RATS! Patches Talk Through Registers: Emergent Parts in Register Attention Transformers](https://arxiv.org/abs/2606.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RCGDet3D: Rethinking 4D Radar-Camera Fusion-based 3D Object Detection with Enhanced Radar Feature Encoding](https://arxiv.org/abs/2605.21112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-time event-level zero-shot learning at 150 ns: towards a foundation model for particle physics experiment triggering](https://arxiv.org/abs/2611.28355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Glottis Detection Framework via Spatial-decoupled Feature Learning for Nasal Transnasal Intubation](https://doi.org/10.1016/j.birob.2026.100325) | 2026 | Biomimetic Intelligence and Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Real-Time Human Detection for Aerial Captured Video Sequences via Deep Models](https://arxiv.org/abs/2601.00391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Human Frontal View Synthesis from a Single Image](https://arxiv.org/abs/2603.15433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Aware Relational Representation Learning for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2611.13496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +33,7 @@
 | [RePAIR: Predictive Self-Supervised Representation Learning in Chess](https://doi.org/10.1109/cog67430.2026.11778700) | 2026 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RePercENT: Scaling Disentangled Representation Learning Beyond Two Modalities](https://arxiv.org/abs/2606.05109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RepFlow: Representation Enhanced Flow Matching for Causal Effect Estimation](https://arxiv.org/abs/2605.05890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replication code for: Smart Healthcare Ecosystem-Driven Multimodal Large Language Model Fusion with Longitudinal Memory and Subgroup Calibration for Automated Breast Cancer Screening](https://doi.org/10.5281/zenodo.25267728) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation Finetuning for Continual Learning](https://arxiv.org/abs/2603.11201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning Enables Scalable Multitask Deep Reinforcement Learning](https://arxiv.org/abs/2606.05555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning Enhanced Deep Reinforcement Learning for Optimal Operation of Hydrogen-based Multi-Energy Systems](https://arxiv.org/abs/2602.00027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +60,7 @@
 | [RGB-Pointmap Pretraining for Unified 3D Scene Understanding](https://arxiv.org/abs/2604.02546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RiemannGL: Riemannian Geometry Changes Graph Deep Learning](https://arxiv.org/abs/2602.10982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation](https://arxiv.org/abs/2612.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RiT: Vanilla Diffusion Transformers Suffice in Representation Space](https://arxiv.org/abs/2605.21981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RL-BioAug: Label-Efficient Reinforcement Learning for Self-Supervised EEG Representation Learning](https://arxiv.org/abs/2601.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders](https://arxiv.org/abs/2612.05486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,6 +133,7 @@
 | [Seléxune - Resolution of the Generic Completeness Conjecture for Augmented Selective Spherical Bispectra: Single-Sphere Cubic Orbit Recovery, Sharp Invariant Representation Width, and Information-Preserving Geometric Deep Learning](https://doi.org/10.5281/zenodo.25107719) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Semantic-Aware Prefix Learning for Token-Efficient Image Generation](https://arxiv.org/abs/2603.25249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Field Theory: Historical Origin, Higher-Order Interaction, and Stabilized Semantic Inference](https://arxiv.org/abs/2607.20451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic-guided difference modeling with boundary-guided refinement for building change detection](https://doi.org/10.1117/12.3139146) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
 | [Semantic Noise Reduction via Teacher-Guided Dual-Path Audio-Visual Representation Learning](https://arxiv.org/abs/2604.08147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Purification for Conditional Representation Learning](https://arxiv.org/abs/2602.05464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Reasoning in Medicine: The Role of Knowledge Graphs Across Five Key Domains](https://arxiv.org/abs/2606.15155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,6 +152,7 @@
 | [Shape-informed cardiac mechanics surrogates in data-scarce regimes via geometric encoding and generative augmentation](https://doi.org/10.1038/s41746-026-03383-x) | 2026 | npj Digital Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ShapeNet: Shape Analysis of Functions and Curves via Orbit-valued Weights](https://arxiv.org/abs/2611.38291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shaping collective intelligence through information sharing between self-learning and social learning](https://arxiv.org/abs/2612.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Representation Learning for Contrastive and Ranking Objectives: Population Targets and Minimax-Optimal Transfer](https://arxiv.org/abs/2612.25860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sharp feature-learning transitions and Bayes-optimal neural scaling laws in extensive-width networks](https://arxiv.org/abs/2605.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information](https://arxiv.org/abs/2612.00292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,6 +160,7 @@
 | [Similarity-Based Bike Station Expansion via Hybrid Denoising Autoencoders](https://doi.org/10.1109/aicconf69182.2026.11600684) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMPLER: H&amp;E-Informed Representation Learning for Structured Illumination Microscopy](https://arxiv.org/abs/2604.10334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimReg: Achieving Higher Performance in the Pretraining via Embedding Similarity Regularization](https://arxiv.org/abs/2605.08809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinter-SSL: Teacher-Free Self-Supervised Visual Representation Learning via Euclidean Grain Compression](https://doi.org/10.5281/zenodo.25292694) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SiST-GNN: Simultaneous Spatial-Temporal Message Passing for Dynamic Graph Representation Learning](https://arxiv.org/abs/2605.25548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SITA: Learning Speaker-Invariant and Tone-Aware Speech Representations for Low-Resource Tonal Languages](https://arxiv.org/abs/2601.09050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S-JEPA : Soft Clustering Anchors for Self-Supervised Speech Representation Learning](https://arxiv.org/abs/2606.19398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Spectral-Spatial Contrastive Learning Framework for Regression on Hyperspectral Data](https://arxiv.org/abs/2602.10745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SphUnc: Hyperspherical Uncertainty Decomposition and Causal Identification via Information Geometry](https://arxiv.org/abs/2603.01168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SportSkills: Physical Skill Learning from Sports Instructional Videos](https://arxiv.org/abs/2603.25163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSFT: A Lightweight Spectral-Spatial Fusion Transformer for Generic Hyperspectral Classification](https://arxiv.org/abs/2604.15828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSPFormer: Self-Supervised Pretrained Transformer for MRI Images](https://arxiv.org/abs/2601.12747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stable Attention Response for Reliable Precipitation Nowcasting](https://doi.org/10.1145/3767308.3835730) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Stable Hybrid Cross-Attention Fusion for Audio-Visual Event Recognition](https://arxiv.org/abs/2606.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STAER: Temporal Aligned Rehearsal for Continual Spiking Neural Network](https://arxiv.org/abs/2601.20870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition](https://arxiv.org/abs/2604.08761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Mechanics of the Lifted Response in Feature Learning](https://doi.org/10.5281/zenodo.25027154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ST-ColoNet: Spatio-Temporal Colon Segment Recognition via Hybrid Attention and Edge-Guided Feature Learning](https://arxiv.org/abs/2605.28119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Step-adaptive multimodal fusion network with multi-scale cloud feature learning for ultra-short-term solar irradiance forecasting](https://arxiv.org/abs/2606.06102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STEP: Scientific Time-Series Encoder Pretraining via Cross-Domain Distillation](https://arxiv.org/abs/2603.18688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Gradient Descent in the Saddle-to-Saddle Regime of Deep Linear Networks](https://arxiv.org/abs/2604.06366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StrADiff: A Structured Source-Wise Adaptive Diffusion Framework for Linear and Nonlinear Blind Source Separation](https://arxiv.org/abs/2604.04973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreamSplit: Continuous Audio Representation Learning via Uncertainty-Guided Adaptive Splitting](https://doi.org/10.1145/3745756.3809189) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [StrEBM: A Structured Latent Energy-Based Model for Blind Source Separation](https://arxiv.org/abs/2604.17381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreetTree: A Large-Scale Global Benchmark for Fine-Grained Tree Species Classification](https://arxiv.org/abs/2602.19123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering](https://arxiv.org/abs/2612.13181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StrokeTimer: Robust Representation Learning for Ischemic Stroke Onset-Time Estimation from Non-contrast CT](https://arxiv.org/abs/2606.04722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

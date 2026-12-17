@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning](https://arxiv.org/abs/2408.16939) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Assessing the Synthetic-to-Measured Adversarial Vulnerability of SAR ATR](https://doi.org/10.1016/j.isprsjprs.2024.06.004) | 2024 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Automated Knowledge Transfer in Evolutionary Multitasking via Large Language Models](https://arxiv.org/abs/2409.04270) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning for predicting source terms of principal component transport in chemically reactive flow](https://doi.org/10.1017/dce.2024.50) | 2024 | Data-Centric Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transfer Learning with Active Sampling for Rapid Training and Calibration in BCI-P300 Across Health States and Multi-centre Data](https://doi.org/10.1109/tnsre.2024.3420960) | 2024 | IEEE Transactions on Neural Systems and Rehabilitation Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transferring Backdoors between Large Language Models by Knowledge Distillation](https://arxiv.org/abs/2408.09878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransformerRanker: A Tool for Efficiently Finding the Best-Suited Language Models for Downstream Classification Tasks](https://arxiv.org/abs/2409.05997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TritonZ: A Remotely Operated Underwater Rover with Manipulator Arm for Exploration and Rescue Operations](https://doi.org/10.1109/iccit64611.2024.11022145) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniFed: A Universal Federation of a Mixture of Highly Heterogeneous Medical Image Classification Tasks](https://arxiv.org/abs/2408.07075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video and Synthetic MRI Pre-training of 3D Vision Architectures for Neuroimage Analysis](https://doi.org/10.1117/12.3008837) | 2024 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vygotsky Distance: Measure for Benchmark Task Similarity](https://doi.org/10.63317/3hhayc9ajmj4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Watertox: The Art of Simplicity in Universal Attacks A Cross-Model Framework for Robust Adversarial Generation](https://arxiv.org/abs/2412.15924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What is the Right Notion of Distance between Predict-then-Optimize Tasks?](https://arxiv.org/abs/2409.06997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Adversarial Transfer of Pose Estimation Regression](https://arxiv.org/abs/2006.11658) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Experimental Study of Semantic Continuity for Deep Learning Models](https://arxiv.org/abs/2011.09789) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A partition-based similarity for classification distributions](https://arxiv.org/abs/2011.06557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automating Outlier Detection via Meta-Learning](https://arxiv.org/abs/2009.10606) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi](https://arxiv.org/abs/2005.00318) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Common-Knowledge Concept Recognition for SEVA](https://arxiv.org/abs/2003.11687) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images](https://arxiv.org/abs/2010.00291) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-lingual Semantic Role Labeling with Model Transfer](https://doi.org/10.1109/taslp.2020.3016127) | 2020 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [EEV: A Large-Scale Dataset for Studying Evoked Expressions from Video](https://arxiv.org/abs/2001.05488) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography](https://doi.org/10.1016/j.nicl.2020.102459) | 2020 | NeuroImage: Clinical | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Ensemble Model with Batch Spectral Regularization and Data Blending for Cross-Domain Few-Shot Learning with Unlabeled Data](https://arxiv.org/abs/2006.04323) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Continual Learning with Weighted Inter-client Transfer](https://arxiv.org/abs/2003.03196) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive VIO: Deep Visual-Inertial Odometry with Online Continual Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Pan_Adaptive_VIO_Deep_Visual-Inertial_Odometry_with_Online_Continual_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Adaptive Visual Scene Understanding: Incremental Scene Graph Generation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f670ef96387d9a5a8a51e2ed80cb148d-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Addressing Loss of Plasticity and Catastrophic Forgetting in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8e5f0591943d8dae5702af12dcdcd2f6-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Advancing Cross-domain Discriminability in Continual Learning of Vision-Language Models](https://arxiv.org/abs/2406.18868) | 2024 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [A Probabilistic Framework for Modular Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2cd36d327f33d47b372d4711edd08de0-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Statistical Theory of Regularization-Based Continual Learning](https://proceedings.mlr.press/v235/zhao24n.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Study of Plasticity Loss in On-Policy Deep Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ce7984e36d58659211a8dc7d5457cd6f-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -93,7 +97,6 @@
 | [LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery](https://arxiv.org/abs/2311.02058) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Low-rank Prompt Interaction for Continual Vision-language Retrieval](https://arxiv.org/abs/2501.14369) | 2024 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [M2Distill: Multi-Modal Distillation for Lifelong Imitation Learning](https://arxiv.org/abs/2410.00064) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Make Continual Learning Stronger via C-Flat](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0e705ac30e573d1526f81a0fd071a151-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MATES: Model-Aware Data Selection for Efficient Pretraining with Data Influence Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c4bec0d2fd217e6c2c3eafeced432582-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIND: Multi-Task Incremental Network Distillation](https://arxiv.org/abs/2312.02916) | 2024 | AAAI | A | A&#42; | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Maintaining Fairness in Logit-based Knowledge Distillation for Class-Incremental Learning](https://ojs.aaai.org/index.php/AAAI/article/view/33842) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models (DIKI)](https://arxiv.org/abs/2407.05342) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |
 | [NICE: Neurogenesis Inspired Contextual Encoding for Replay-free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Gurbuz_NICE_Neurogenesis_Inspired_Contextual_Encoding_for_Replay-free_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Not Just Object, But State: Compositional Incremental Learning without Forgetting](https://proceedings.neurips.cc/paper_files/paper/2024/hash/deddcfbf08f57489b0088b71a00db640-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Online Task-Free Continual Generative and Discriminative Learning via Dynamic Cluster Memory](https://openaccess.thecvf.com/content/CVPR2024/html/Ye_Online_Task-Free_Continual_Generative_and_Discriminative_Learning_via_Dynamic_Cluster_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Parseval regularization for continual reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6df4efa20adf8ef9acb80e94072a429-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

@@ -4,6 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pre-Training Graph Neural Networks for Generic Structural Feature Extraction](https://arxiv.org/abs/1905.13728) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pre-training of Graph Augmented Transformers for Medication Recommendation](https://arxiv.org/abs/1906.00346) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Learning for Dynamic Graphs: A Survey](https://arxiv.org/abs/1905.11485) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Hierarchical Recurrent Graph Neural Network for City-Wide Parking Availability Prediction](https://arxiv.org/abs/1911.10516) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatio-Temporal Deep Graph Infomax](https://arxiv.org/abs/1904.06316) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Strategies for Pre-training Graph Neural Networks](https://arxiv.org/abs/1905.12265) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Graph Convolutional Neural Networks](https://arxiv.org/abs/1801.03226) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Attack and Defense on Graph Data: A Survey](https://doi.org/10.1109/tkde.2022.3201243) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Attacks on Neural Networks for Graph Data](https://doi.org/10.1145/3219819.3220078) | 2018 | Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Graph-to-Sequence Model for AMR-to-Text Generation](https://arxiv.org/abs/1805.02473) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention Models in Graphs: A Survey](https://arxiv.org/abs/1807.07984) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian graph convolutional neural networks for semi-supervised classification](https://arxiv.org/abs/1811.11103) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deeper Insights into Graph Convolutional Networks for Semi-Supervised Learning](https://arxiv.org/abs/1801.07606) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph Infomax](https://arxiv.org/abs/1809.10341) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepInf: Social Influence Prediction with Deep Learning](https://doi.org/10.1145/3219819.3220077) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning on Graphs: A Survey](https://arxiv.org/abs/1812.04202) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Multi-View Spatial-Temporal Network for Taxi Demand Prediction](https://arxiv.org/abs/1802.08714) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion Scattering Transforms on Graphs](https://arxiv.org/abs/1806.08829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Graph CNN for Learning on Point Clouds](https://arxiv.org/abs/1801.07829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FastGCN: Fast Learning with Graph Convolutional Networks via Importance Sampling](https://arxiv.org/abs/1801.10247) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GaAN: Gated Attention Networks for Learning on Large and Spatiotemporal Graphs](https://arxiv.org/abs/1803.07294) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GAMENet: Graph Augmented MEmory Networks for Recommending Medication Combination](https://arxiv.org/abs/1809.01852) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeniePath: Graph Neural Networks with Adaptive Receptive Paths](https://arxiv.org/abs/1802.00910) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Capsule Convolutional Neural Networks](https://arxiv.org/abs/1805.08090) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolutional Networks for Text Classification](https://arxiv.org/abs/1809.05679) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolutional Neural Networks for Web-Scale Recommender Systems](https://doi.org/10.1145/3219819.3219890) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolution over Pruned Dependency Trees Improves Relation Extraction](https://arxiv.org/abs/1809.10185) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks: A Review of Methods and Applications](https://arxiv.org/abs/1812.08434) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-to-Sequence Learning using Gated Graph Neural Networks](https://arxiv.org/abs/1806.09835) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperGCN: A New Method of Training Graph Convolutional Networks on Hypergraphs](https://arxiv.org/abs/1809.02589) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypergraph Neural Networks](https://arxiv.org/abs/1809.09401) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Generation from Scene Graphs](https://arxiv.org/abs/1804.01622) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative Visual Reasoning Beyond Convolutions](https://arxiv.org/abs/1803.11189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jointly Multiple Events Extraction via Attention-based Graph Information Aggregation](https://doi.org/10.18653/v1/d18-1156) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

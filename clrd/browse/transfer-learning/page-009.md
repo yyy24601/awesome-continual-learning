@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aggregation of Published Non-Uniform Axial Power Data for Phase II of the OECD/NEA AI/ML Critical Heat Flux Benchmark](https://doi.org/10.13182/t133-49117) | 2025 | Transactions of the American Nuclear Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Hybrid Model for Few-Shot Text Classification Using Transfer and Meta-Learning](https://doi.org/10.1109/icaace65325.2025.11020401) | 2025 | 8th International Conference on Advanced Algorithms and Control Engineering (ICAACE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Hybrid Quantum Classical Pipeline for X Ray Based Fracture Diagnosis](https://arxiv.org/abs/2505.14716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Assisted Decision-Making for Clinical Assessment of Auto-Segmented Contour Quality](https://arxiv.org/abs/2505.00308) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Enabled Waste Classification as a Data-Driven Decision Support Tool for Circular Economy and Urban Sustainability](https://doi.org/10.1109/isc266238.2025.11293327) | 2025 | IEEE International Smart Cities Conference (ISC2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AI-Generated Lecture Slides for Improving Slide Element Detection and Retrieval](https://arxiv.org/abs/2506.23605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Joint Reconstruction-Triplet Loss Autoencoder Approach Towards Unseen Attack Detection in IoV Networks](https://arxiv.org/abs/2505.21703) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlgoRxplorers &#124; Precision in Mutation: Enhancing Drug Design with Advanced Protein Stability Prediction Tools](https://arxiv.org/abs/2501.07014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight and Explainable DenseNet-121 Framework for Grape Leaf Disease Classification](https://doi.org/10.1109/iccit68739.2025.11490211) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [All-in-One Transferring Image Compression from Human Perception to Multi-Machine Perception](https://arxiv.org/abs/2504.12997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Macro- and Micro-Hierarchical Transfer Learning Framework for Cross-Domain Fake News Detection](https://doi.org/10.1145/3696410.3714517) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Model Zoo on Phase Transitions in Neural Networks](https://arxiv.org/abs/2504.18072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multimodal Lightweight Approach to Fault Diagnosis of Induction Motors in High-Dimensional Dataset](https://arxiv.org/abs/2501.03746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Enhancing Sports Strategy with Video Analytics and Data Mining: Automated Video-Based Analytics Framework for Tennis Doubles](https://arxiv.org/abs/2507.02906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Errors of Imperfect Multitask Learners When Distributions Shift](https://arxiv.org/abs/2505.23496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation with missing not at random binary outcomes via exponential tilts](https://arxiv.org/abs/2502.06046) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Query Efficiency and Accuracy of Transfer Learning-based Model Extraction Attack in Federated Learning](https://arxiv.org/abs/2505.23791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Standard and Dialectal Frisian ASR: Multilingual Fine-tuning and Language Identification for Improved Low-resource Performance](https://arxiv.org/abs/2502.04883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluation and optimization of deep learning models for enhanced detection of brain cancer using transmission optical microscopy of thin brain tissue samples](https://arxiv.org/abs/2505.11735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidence for Phenotype-Driven Disparities in Freezing of Gait Detection and Approaches to Bias Mitigation](https://arxiv.org/abs/2502.09626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolution of ReID: From Early Methods to LLM Integration](https://arxiv.org/abs/2506.13039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expert-Free Online Transfer Learning in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2501.15495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable AI-Driven Detection of Human Monkeypox Using Deep Learning and Vision Transformers: A Comprehensive Analysis](https://arxiv.org/abs/2505.01429) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable YOLO-Based Dyslexia Detection in Synthetic Handwriting Data](https://arxiv.org/abs/2501.15263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explorative Curriculum Learning for Strongly Correlated Electron Systems](https://arxiv.org/abs/2505.00233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Cultural Nuances in Emotion Perception Across 15 African Languages](https://arxiv.org/abs/2503.19642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference](https://arxiv.org/abs/2509.01746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [False Discovery Rate Control via Bayesian Mirror Statistic](https://arxiv.org/abs/2510.00875) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast adaptation to student cognitive states: A confidence-aware meta-learning framework for intelligent tutoring systems](https://doi.org/10.1177/18724981251399734) | 2025 | Intelligent Decision Technologies | — | — | Metadata verified | metadata_api |
 | [Fast Bayesian Updates via Harmonic Representations](https://arxiv.org/abs/2511.06978) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Towards Spatial Transcriptomics-guided Pathological Image Recognition with Batch-Agnostic Encoder](https://arxiv.org/abs/2503.07173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards trustworthy AI in radiotherapy: a comprehensive review of uncertainty-aware techniques](https://doi.org/10.1088/1361-6560/ae2a9f) | 2025 | Physics in Medicine and Biology | — | — | Metadata verified | metadata_api |
 | [Towards understanding Accelerated Stein Variational Gradient Flow -- Analysis of Generalized Bilinear Kernels for Gaussian target distributions](https://arxiv.org/abs/2509.04008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Latent Diffusion Models with Interacting Particle Algorithms](https://arxiv.org/abs/2505.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

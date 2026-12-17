@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised Domain Adaptation using Generative Models and Self-ensembling](https://arxiv.org/abs/1812.00479) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Domain Adaptation with Adversarial Residual Transform Networks](https://doi.org/10.1109/tnnls.2019.2935384) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Multi-Target Domain Adaptation: An Information Theoretic Approach](https://arxiv.org/abs/1810.11547) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Semi-Supervised Learning Meets Transfer Learning: Training Strategies, Models and Datasets](https://arxiv.org/abs/1812.05313) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adversarial Feature Augmentation for Unsupervised Domain Adaptation](https://arxiv.org/abs/1711.08561) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Visual Applications: A Comprehensive Survey](https://arxiv.org/abs/1702.05374) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

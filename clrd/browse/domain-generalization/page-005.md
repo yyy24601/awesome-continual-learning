@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition](https://arxiv.org/abs/2612.14688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-condition temperature rise prediction method for friction elements of multi-disc wet clutch based on multi-data stream driven data augmentation](https://doi.org/10.1177/09544070261510324) | 2026 | Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |
 | [Multi-environment Invariance Learning with Missing Data](https://arxiv.org/abs/2601.07247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [SleepBand: Single-Source Domain Generalization for Sleep Staging via Physiologically Structured Spectral Modeling](https://arxiv.org/abs/2607.04851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slide-Level Active Learning Reduces Annotation Burden in H&amp;E images](https://arxiv.org/abs/2607.09831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SL-S4Wave: Self-Supervised Learning of Physiological Waveforms with Structured State Space Models](https://arxiv.org/abs/2606.19888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://doi.org/10.18653/v1/2026.bionlp-1.57) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Mean Estimation in High Dimensions via $\ell_0$ Minimization](https://arxiv.org/abs/2008.09239) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Mean Estimation on Highly Incomplete Data with Arbitrary Outliers](https://arxiv.org/abs/2008.08071) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Recovery of Sparse Nonnegative Weights from Mixtures of Positive-Semidefinite Matrices](https://arxiv.org/abs/2003.12005) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Sparse Bayesian Infinite Factor Models](https://arxiv.org/abs/2012.04315) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Structured Statistical Estimation via Conditional Gradient Type Methods](https://arxiv.org/abs/2007.03572) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust subgaussian estimation with VC-dimension](https://arxiv.org/abs/2004.11734) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensitivity estimation for calculated phase equilibria](https://doi.org/10.1557/s43578-020-00073-6) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separable Expansions for Covariance Estimation](https://arxiv.org/abs/2007.12175) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shrinking the eigenvalues of M-estimators of covariance matrix](https://arxiv.org/abs/2006.10005) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

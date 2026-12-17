@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Not All Negative Samples Are Equal: LLMs Learn Better from Plausible Reasoning](https://arxiv.org/abs/2602.03516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not all tokens are needed(NAT): token efficient reinforcement learning](https://arxiv.org/abs/2603.06619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Notes on the Reward Representation of Posterior Updates](https://arxiv.org/abs/2602.02912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation](https://arxiv.org/abs/2611.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning](https://arxiv.org/abs/2602.05940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies](https://arxiv.org/abs/2611.12251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R-Align: Enhancing Generative Reward Models through Rationale-Centric Meta-Judging](https://arxiv.org/abs/2602.06763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

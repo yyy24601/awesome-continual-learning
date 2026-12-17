@@ -43,14 +43,13 @@
 | [A self-supervised learning approach to deep filter banks for texture recognition](https://arxiv.org/abs/2605.27843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self supervised learning framework for imbalanced medical imaging datasets](https://arxiv.org/abs/2604.01947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Supervised Learning Framework for Video Encoding Complexity Clustering](https://arxiv.org/abs/2606.29166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Self-Supervised Pose Estimation Approach for Construction Machines](https://doi.org/10.1007/978-3-031-47966-3_31) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection](https://arxiv.org/abs/2603.25159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement](https://arxiv.org/abs/2603.06167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asleep at the Wheel: JEPA&#x27;s Limitations in Evaluating Novel Driving Data](https://arxiv.org/abs/2608.01336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AspectCLIP: Optimizing CLIP Representation Space via Aspect-Guided Consistency Regularization](https://arxiv.org/abs/2607.13805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Association Is Not Similarity: Learning Corpus-Specific Associations for Multi-Hop Retrieval](https://doi.org/10.5281/zenodo.18602385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A SUPERB-Style Benchmark of Self-Supervised Speech Models for Audio Deepfake Detection](https://doi.org/10.1109/asru65441.2025.11434712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A SUPERB-Style Benchmark of Self-Supervised Speech Models for Audio Deepfake Detection](https://doi.org/10.1109/asru65441.2025.11434712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASV3D: Adapting Diffusion-Based Single-View 3D Reconstruction with Extra Imagery](https://arxiv.org/abs/2608.08132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE](https://arxiv.org/abs/2603.12552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

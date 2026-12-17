@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FreqGRL: Suppressing Low-Frequency Bias and Mining High-Frequency Knowledge for Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2511.06648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRIEREN: Federated Learning with Vision-Language Regularization for Segmentation](https://arxiv.org/abs/2510.02114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing](https://arxiv.org/abs/2504.16433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Attribution to Action: Jointly ALIGNing Predictions and Explanations](https://arxiv.org/abs/2511.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Black Hole to Galaxy: Neural Operator: Framework for Accretion and Feedback Dynamics](https://arxiv.org/abs/2512.01576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [On The Role of K-Space Acquisition in MRI Reconstruction Domain-Generalization](https://arxiv.org/abs/2512.06530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Domain Generalization through Spectral-Spatial Uncertainty Disentanglement for Hyperspectral Image Classification](https://doi.org/10.1109/jstars.2026.3746569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Cross-Domain Transfer for Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2510.11241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Specific and Shared Parameters for Efficient Parameter Tuning](https://arxiv.org/abs/2504.03450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTR: Synthesizing Overlay Text Dataset for Text Removal](https://doi.org/10.1145/3746027.3758297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

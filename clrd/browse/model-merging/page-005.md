@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness](https://arxiv.org/abs/2502.17159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Robustness and Regularization in Hierarchical Re-Basin](https://doi.org/10.14428/esann/2024.es2024-22) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RouteMark: A Fingerprint for Intellectual Property Attribution in Routing-based Model Merging](https://arxiv.org/abs/2508.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RzenEmbed: Towards Comprehensive Multimodal Retrieval](https://arxiv.org/abs/2510.27350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging](https://doi.org/10.18653/v1/2026.findings-acl.1761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scalable Strategies for Continual Learning with Replay](https://arxiv.org/abs/2505.12512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEA-LION: Southeast Asian Languages in One Network](https://arxiv.org/abs/2504.05747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selecting and Merging: Towards Adaptable and Scalable Named Entity Recognition with Large Language Models](https://arxiv.org/abs/2506.22813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Parameter-Efficient Interventions for Enhanced Model Merging](https://arxiv.org/abs/2412.17023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Merging: Multi-Objective Optimization for Preference-Aware Model Merging](https://arxiv.org/abs/2408.12105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [PLeaS--Merging Models with Permutations and Least Squares](https://arxiv.org/abs/2407.02447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POINTS: Improving Your Vision-language Model with Affordable Strategies](https://arxiv.org/abs/2409.04828) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/abs/2405.01535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RADIN: Souping on a Budget](https://arxiv.org/abs/2401.17790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Realistic Evaluation of Model Merging for Compositional Generalization](https://arxiv.org/abs/2409.18314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

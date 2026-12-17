@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Rubrics Fail: Error Enumeration as Reward in Reference-Free RL Post-Training for Virtual Try-On](https://arxiv.org/abs/2603.05659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Safety Rationales Hallucinate: Diagnosing and Grounding Multimodal Safety Guards](https://arxiv.org/abs/2611.25793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Sensors Fail: Temporal Sequence Models for Robust PPO under Sensor Drift](https://arxiv.org/abs/2603.04648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Sharpening Becomes Collapse: Sampling Bias and Semantic Coupling in RL with Verifiable Rewards](https://arxiv.org/abs/2601.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UniGenCoder: Merging Seq2Seq and Seq2Tree Paradigms for Unified Code Generation](https://arxiv.org/abs/2502.12490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes](https://arxiv.org/abs/2511.23332) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [United We Stand: Towards End-to-End Log-based Fault Diagnosis via Interactive Multi-Task Learning](https://arxiv.org/abs/2509.24364) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation](https://arxiv.org/abs/2512.07831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Rate-Distortion-Classification Representations for Lossy Compression](https://arxiv.org/abs/2504.09025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Speaker Embedding Free Target Speaker Extraction and Personal Voice Activity Detection](https://arxiv.org/abs/2501.03612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnPuzzle: A Unified Framework for Pathology Image Analysis](https://arxiv.org/abs/2503.03152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling the critical factors in crystal structure graph representation: a comparative analysis using streamlined MLPSets frameworks](https://arxiv.org/abs/2509.05712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Urban Representation Learning for Fine-grained Economic Mapping: A Semi-supervised Graph-based Approach](https://arxiv.org/abs/2505.11645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Urinary Tract Infection Detection in Digital Remote Monitoring: Strategies for Managing Participant-Specific Prediction Complexity](https://arxiv.org/abs/2502.17484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VADMamba: Exploring State Space Models for Fast Video Anomaly Detection](https://doi.org/10.1109/icme59968.2025.11209020) | 2025 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VinDr-CXR-VQA: A Visual Question Answering Dataset for Explainable Chest X-Ray Analysis with Multi-Task Learning](https://arxiv.org/abs/2511.00504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VISAT: Benchmarking Adversarial and Distribution Shift Robustness in Traffic Sign Recognition with Visual Attributes](https://arxiv.org/abs/2510.26833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Multimodal Temporal Forgery Localization via Multitask Learning](https://arxiv.org/abs/2508.02179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [From FDG to PSMA: A Hitchhiker&#x27;s Guide to Multitracer, Multicenter Lesion Segmentation in PET/CT Imaging](https://arxiv.org/abs/2409.09478) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gait Patterns as Biomarkers: A Video-Based Approach for Classifying Scoliosis](https://arxiv.org/abs/2407.05726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gas permeability, diffusivity, and solubility in polymers: Simulation-experiment data fusion and multi-task machine learning](https://arxiv.org/abs/2406.14809) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalization-Enhanced Code Vulnerability Detection via Multi-Task Instruction Fine-Tuning](https://arxiv.org/abs/2406.03718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Jersey Number Recognition Using Multi-task Learning With Orientation-guided Weight Refinement](https://arxiv.org/abs/2406.01033) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizing Cooperative Eco-driving via Multi-residual Task Learning](https://arxiv.org/abs/2403.04232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoGround: A Unified Large Vision-Language Model for Remote Sensing Visual Grounding](https://arxiv.org/abs/2411.11904) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeRM: A Generalist Robotic Model with Mixture-of-experts for Quadruped Robot](https://arxiv.org/abs/2403.13358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GINTRIP: Interpretable Temporal Graph Regression using Information bottleneck and Prototype-based method](https://arxiv.org/abs/2409.10996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Giving each task what it needs -- leveraging structured sparsity for tailored multi-task learning](https://arxiv.org/abs/2406.03048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLANCE: Graph-based Learnable Digital Twin for Communication Networks](https://arxiv.org/abs/2408.09040) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GMP-TL: Gender-augmented Multi-scale Pseudo-label Enhanced Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2405.02151) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GR-2: A Generative Video-Language-Action Model with Web-Scale Knowledge for Robot Manipulation](https://arxiv.org/abs/2410.06158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting](https://doi.org/10.1145/3637528.3671585) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

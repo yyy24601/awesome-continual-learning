@@ -188,6 +188,7 @@
 | [How to train your model organism](https://arxiv.org/abs/2610.10203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/abs/2611.27377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperFix: Combinatorial Nonlinear Correction for Task Vector Merging](https://arxiv.org/abs/2608.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LibraGen: Playing a Balance Game in Subject-Driven Video Generation](https://arxiv.org/abs/2603.13506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

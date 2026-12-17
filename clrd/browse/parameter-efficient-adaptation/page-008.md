@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA](https://arxiv.org/abs/2612.01552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShadowPEFT: Shadow Network for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2604.19254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shapley Context Pruning: A Cooperative Game Perspective for Context Reranking and Pruning](https://arxiv.org/abs/2607.16209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShapLoRA: Allocation of Low-rank Adaption on Large Language Models via Shapley Value Inspired Importance Estimation](https://arxiv.org/abs/2601.17921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared LoRA Subspaces for almost Strict Continual Learning](https://arxiv.org/abs/2602.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Memory Tuning: One Routed Memory Across Layers for Parameter-Efficient Adaptation](https://doi.org/10.5281/zenodo.25266079) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [SHIFT-LLM: Distribution Shift Correction in Depth-Pruned LLMs](https://arxiv.org/abs/2608.25068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Short-form Text Rewriting with Phi Silica](https://doi.org/10.1109/icad69378.2026.11608762) | 2026 | IEEE International Conference on AI and Data Analytics (ICAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control](https://arxiv.org/abs/2611.33946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation](https://arxiv.org/abs/2611.41823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2607.20511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simple-OPD: Demystifying Warm-up for On-policy Distillation](https://arxiv.org/abs/2608.06802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning](https://arxiv.org/abs/2603.11653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Singular Geometry of Low-Rank Adaptation](https://arxiv.org/abs/2610.32854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sketchpad: certified exact arithmetic with a small vision-language model](https://arxiv.org/abs/2611.04434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation](https://arxiv.org/abs/2610.25595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Virtual Urbanism: An AI-Driven Framework for Quantifying Urban Identity. A Tokyo-Based Pilot Study Using Diffusion-Generated Synthetic Environments](https://doi.org/10.1177/14780771261500168) | 2026 | International Journal of Architectural Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vision-Guided Iterative Refinement for Frontend Code Generation](https://arxiv.org/abs/2604.05839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Language Model for Accurate Crater Detection](https://doi.org/10.1109/taes.2026.3725640) | 2026 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Vision-Language Models for Analog Gauge Reading: An Empirical Study of Specialization, Transfer and Reliability](https://arxiv.org/abs/2608.17723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education](https://arxiv.org/abs/2609.14284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViSTA: A Simple Bridge Extends Visual Alignment to Clinical Time-Series Understanding in Multimodal LLMs](https://arxiv.org/abs/2609.31448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual prompting reimagined: The power of the Activation Prompts](https://arxiv.org/abs/2604.06440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts](https://arxiv.org/abs/2605.06175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving](https://arxiv.org/abs/2607.05180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VP-Hype: A Hybrid Mamba-Transformer Framework with Visual-Textual Prompting for Hyperspectral Image Classification](https://arxiv.org/abs/2603.01174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WALoMA: A Multitask Wireless Foundation Model via Adaptive Low-Rank Masked Autoencoders](https://arxiv.org/abs/2607.25763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://doi.org/10.14778/3849423.3849444) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Watermarkability: Measuring and Improving Language-Model Compatibility with Logit-Based Watermarks](https://arxiv.org/abs/2610.22810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget](https://arxiv.org/abs/2612.11733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation](https://arxiv.org/abs/2609.32002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

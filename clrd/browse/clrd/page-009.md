@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
+| [A Meta-MDP Approach to Exploration for Lifelong Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/c1b70d965ca504aa751ddb62ad69c63f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Learning with Bayesian Neural Networks for Non-Stationary Data](https://openreview.net/forum?id=SJlsFpVtDB) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Incremental Learning Using Conditional Adversarial Networks](https://ieeexplore.ieee.org/document/9009031/) | 2019 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Incremental Object Learning From Contiguous Views](https://openaccess.thecvf.com/content_CVPR_2019/html/Stojanov_Incremental_Object_Learning_From_Contiguous_Views_CVPR_2019_paper.html) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
@@ -175,6 +178,7 @@
 | [DesCLIP: Robust Continual Learning via General Attribute Descriptions for VLM-Based Visual Recognition](https://doi.org/10.1109/tmm.2026.3664953) | 2026 | IEEE Transactions on Multimedia | A | — | Conflict | metadata_api |
 | [Dream2Learn: Structured Generative Dreaming for Continual Learning](https://doi.org/10.1007/s11263-026-02958-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$E^3$-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference](https://doi.org/10.1007/s11432-026-5035-1) | 2026 | Science China Information Sciences | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EFC++: Elastic Feature Consolidation with Prototype Re-balancing for Cold Start Exemplar-free Incremental Learning](https://doi.org/10.1007/s11263-026-03018-4) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Energy-Efficient and Real-Time Sensing for Federated Continual Learning via Sample-Driven Control](https://doi.org/10.1109/tmc.2025.3597713) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
 | [Few-shot Class-Incremental Learning via Generative Co-Memory Regularization](https://doi.org/10.1007/s11263-026-02746-x) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Forget Less by Learning Together through Concept Consolidation](https://doi.org/10.1109/wacv61042.2026.00034) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,6 +191,8 @@
 | [Memory-Bounded Continuation of Greedy Sampling for Continual Anomaly Detection](https://doi.org/10.5244/c.40.29) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Miles: Metric Learning with Expandable Subspace for Pre-Trained Model-Based Class-Incremental Learning](https://doi.org/10.1109/tip.2026.3716388) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mind the Context: Continual Learning of Socially Appropriate Robot Actions via Environmental-Social Disentanglement](https://doi.org/10.1109/iros61738.2026.11777409) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mitigate Catastrophic Remembering via Continual Self-Paced Dual-Knowledge Purification for Noisy Lifelong Person Re-Identification](https://doi.org/10.1109/tpami.2026.3693671) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Mitigating Catastrophic Forgetting with Adaptive Transformer Block Expansion in Federated Fine-Tuning](https://doi.org/10.1109/tmc.2026.3682753) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
 | [Restoring Without Forgetting: Continual Learning Across Image Degradations](https://doi.org/10.5244/c.40.261) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Scaling few-shot spoken word classification with generative meta-continual learning](https://doi.org/10.21437/interspeech.2026-408) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
 | [A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation](https://doi.org/10.1109/tip.2025.3644789) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning](https://doi.org/10.21437/interspeech.2025-2549) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Score Alignment Learning for Continual Perceptual Quality Assessment of 360-Degree Videos in Virtual Reality](https://doi.org/10.1109/tvcg.2025.3549179) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | metadata_api |
-| [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://doi.org/10.21437/interspeech.2025-409) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning](https://doi.org/10.1109/tkde.2025.3544605) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
-| [Continual Test-Time Adaptation for Single Image Defocus Deblurring via Causal Siamese Networks](https://doi.org/10.1007/s11263-025-02363-0) | 2025 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
-| [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PINEAPPLE: Physics-Informed Neuro-Evolution Algorithm for Prognostic Parameter Inference in Lithium-Ion Battery Electrodes](https://doi.org/10.1016/j.est.2026.120944) | 2026 | Journal of Energy Storage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Planning Under Observation Mismatch for Traffic Signal Control via Adaptive Modular World Models](https://doi.org/10.1609/icaps.v36i1.42880) | 2026 | Proceedings of the International Conference on Automated Planning and Scheduling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pmeta-TLA: Backdoor Attacks for Speech Classification Models via Meta-Learning with Timbre Leakage Attack](https://arxiv.org/abs/2607.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Point Cloud Sequence Encoding for Material-conditioned Graph Network Simulators](https://arxiv.org/abs/2605.20978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PolarAPP: Beyond Polarization Demosaicking for Polarimetric Applications](https://arxiv.org/abs/2603.23071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [POLARIS: Is Multi-Agentic Reasoning the Next Wave in Engineering Self-Adaptive Systems?](https://doi.org/10.1145/3788550.3794881) | 2026 | Proceedings of the 21st International Conference on Software Engineering for Adaptive and Self-Managing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PolyMon: A Unified Framework for Polymer Property Prediction](https://arxiv.org/abs/2603.13303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POP: Prior-Fitted First-Order Optimization Policies](https://arxiv.org/abs/2602.15473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -80,6 +87,7 @@
 | [S$^3$LDBO: A Snapshot Single-Loop Algorithm for Decentralized Bilevel Optimization](https://arxiv.org/abs/2605.31311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Continual Reinforcement Learning Methods for Nonstationary Environments. Towards a Survey of the State of the Art](https://arxiv.org/abs/2601.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE-PAIR: Source-Pretrained Routed Residual Adaptation for Sparse-Feedback Recommendation](https://arxiv.org/abs/2611.09728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAMII‐TCR Improves pMHCII‐TCR Prediction via Meta‐Learning and Imbalanced Donor‐Derived Backgrounds](https://doi.org/10.1002/advs.79363) | 2026 | Advanced Science | — | — | Metadata verified | metadata_api |
 | [Sample-wise Targeted Adversarial Attacks on Test-time Adaptation](https://arxiv.org/abs/2605.23411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sandwiching Polynomials for Geometric Concepts with Low Intrinsic Dimension](https://arxiv.org/abs/2602.24178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SaRoHead: Detecting Satire in a Multi-Domain Romanian News Headline Dataset](https://doi.org/10.3390/bdcc10110375) | 2026 | Big Data and Cognitive Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -117,6 +125,7 @@
 | [SMETA-ZSL:Semantic Meta-Alignment for Zero-Shot Threat Classification](https://arxiv.org/abs/2607.09936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2601.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOLAR: A Self-Optimizing Open-Ended Autonomous Agent for Lifelong Learning and Continual Adaptation](https://arxiv.org/abs/2605.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source Data, Meta-Learning Corpus, and Trained Checkpoints for &quot;Target-region molecular design with meta-learning and complementary counterfactual analysis&quot;](https://doi.org/10.5281/zenodo.25277543) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Source-Directed Trajectory Perturbation at First-Order Cost for Domain Generalization in Speech Deepfake Detection](https://arxiv.org/abs/2610.10094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Priors for Efficient Distribution Learning](https://arxiv.org/abs/2609.20883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila](https://arxiv.org/abs/2611.09930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,6 +155,7 @@
 | [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The DeepXube Software Package for Solving Pathfinding Problems with Learned Heuristic Functions and Search](https://arxiv.org/abs/2603.23873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Generalized Proximity Forest](https://doi.org/10.1109/acdsa67686.2026.11467774) | 2026 | International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Generative Value of AI Improvement: Relational Competence and the Capacity for Subsequent Learning](https://doi.org/10.5281/zenodo.25287304) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Last Harness You&#x27;ll Ever Build](https://arxiv.org/abs/2604.21003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Promise of Time-Series Foundation Models for Agricultural Forecasting: Evidence from Commodity Prices](https://arxiv.org/abs/2601.06371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Theorems of Dr. David Blackwell and Their Contributions to Artificial Intelligence](https://arxiv.org/abs/2604.06621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [What Does It Take For A Generalist Robot Policy To Adapt Using Minimal Data?](https://arxiv.org/abs/2608.11363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What is the goal of unsupervised machine learning?](https://arxiv.org/abs/2610.11697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Agentic AI Meets Integrated Sensing and Communication](https://arxiv.org/abs/2608.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Complexity Becomes Elementary: How Intelligence Evolves by Transforming the Fundamental Units of Its Own Reasoning](https://doi.org/10.5281/zenodo.24973587) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Labels Are Scarce: Rethinking GitHub Issue Classification](https://arxiv.org/abs/2612.04975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where, How, and When: Query-Guided Grounding for Video Understanding](https://arxiv.org/abs/2610.21422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://doi.org/10.1109/cicn70047.2026.11594255) | 2026 | IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Which Tasks Survive Self-Supervised Learning?](https://arxiv.org/abs/2609.38393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [World Action Critic (WAC) Model: Joint Foresight and Criticism for Policy Learning](https://arxiv.org/abs/2610.22825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You Don&#x27;t Need To Train: Agentic Heuristic Learning Studio for Executable Human Activity Recognition](https://doi.org/10.1145/3798063.3837307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Your Hypergradient is Skewed: Antithetic Neumann Estimation for Bilevel Optimization](https://arxiv.org/abs/2611.15895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

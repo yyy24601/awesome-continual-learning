@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MVTD: A Benchmark Dataset for Maritime Visual Object Tracking](https://arxiv.org/abs/2506.02866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MVT: Mask-Grounded Vision-Language Models for Taxonomy-Aligned Land-Cover Tagging](https://arxiv.org/abs/2509.18693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating through the hidden embedding space: steering LLMs to improve mental health assessment](https://arxiv.org/abs/2510.16373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nested Graph Pseudo-Label Refinement for Noisy Label Domain Adaptation Learning](https://arxiv.org/abs/2508.00716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Kalman Filters for Acoustic Echo Cancellation](https://doi.org/10.1109/msp.2024.3449557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroADDA: Active Discriminative Domain Adaptation in Connectomic](https://arxiv.org/abs/2503.06196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Source-Free Domain Adaptation via Multi-view Contrastive Learning](https://arxiv.org/abs/2507.03321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Free Domain Adaptive Semantic Segmentation of Remote Sensing Images with Diffusion-Guided Label Enrichment](https://arxiv.org/abs/2509.18502) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-free Semantic Regularization Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2501.01126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soybean pod and seed counting in both outdoor fields and indoor laboratories using unions of deep neural networks](https://doi.org/10.1007/978-3-031-91835-3_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpaceSeg: A High-Precision Intelligent Perception Segmentation Method for Multi-Spacecraft On-Orbit Targets](https://arxiv.org/abs/2503.11133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPA++: Generalized Graph Spectral Alignment for Versatile Domain Adaptation](https://arxiv.org/abs/2508.05182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

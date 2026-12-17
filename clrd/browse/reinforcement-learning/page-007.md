@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Reinforcement Learning for Optimizing Energy Consumption in Smart Grid Systems](https://arxiv.org/abs/2602.18531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning for Optimum Order Execution: Mitigating Risk and Maximizing Returns](https://arxiv.org/abs/2601.04896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Defending Enterprise Machine Learning Models Against Data Poisoning and Evasion Attacks: A Reinforcement-Learning Simulation Study](https://doi.org/10.55041/ijcope.ngtdac.084) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
 | [Degradation-Aware Frequency Regulation of a Heterogeneous Battery Fleet via Reinforcement Learning](https://arxiv.org/abs/2601.22865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Evidence-based Distributional Alignment for Large Language Models](https://arxiv.org/abs/2603.13305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [evidence-from-labels: training a model to quote its evidence with a reward computed from document labels alone](https://doi.org/10.5281/zenodo.25086953) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Evolutionary System Prompt Learning for Reinforcement Learning in LLMs](https://arxiv.org/abs/2602.14697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvolveGen: Algorithmic Level Hardware Model Checking Benchmark Generation through Reinforcement Learning](https://arxiv.org/abs/2602.22609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

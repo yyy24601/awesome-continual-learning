@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RailSyn: Diagnosis-Guided Image Generation for Traceable Data Completion in Railway Foreign Object Detection](https://arxiv.org/abs/2608.30709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control](https://arxiv.org/abs/2610.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://doi.org/10.1109/isbi61048.2026.11515505) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ranking-PE: Ranking-Aware Prompt Evolution for Clinical Vision-Language Models](https://arxiv.org/abs/2609.40361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reading Anxiety or Reading the Label? Comparing Fine-Tuned and Frontier Models for Anxiety Detection on Social Media](https://arxiv.org/abs/2609.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Towards Differentiating Between Failures and Domain Shifts in Industrial Data Streams](https://arxiv.org/abs/2603.18032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Dynamic Dense Retrieval with Routing Strategy](https://arxiv.org/abs/2602.22547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Fast Domain Adaptation and Fine-Grained User Simulation for Evaluating Conversational Recommender Systems](https://arxiv.org/abs/2606.22803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Generative Predictive Display for Vision-Based Teleoperation: A Zero-Shot Benchmark of Off-the-Shelf Video Models](https://arxiv.org/abs/2605.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Practical Algorithm Selection for Unsupervised Domain Adaptation in Medical Imaging](https://arxiv.org/abs/2607.28125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

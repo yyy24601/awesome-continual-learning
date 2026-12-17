@@ -189,7 +189,7 @@
 | [ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization](https://arxiv.org/abs/2611.03382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-supervised Temporal Deep Learning Framework with Diffusion-based Rebalancing and Causal Explainability for Student Performance Prediction in Learning Analytics](https://doi.org/10.22266/ijies2026.1130.68) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Computable but Not Learnable Information-Value-Free Equilibria and Regulation of Algorithmic Collusion](https://arxiv.org/abs/2607.27128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The First-Order Oracle Complexity of Lipschitz Convex Optimization in Nondual Settings](https://arxiv.org/abs/2609.20687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Fundamental Limits of Fraud Detection in Card Payment Networks](https://arxiv.org/abs/2605.27557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Computer Education on Students’ Academic Performance at Technical College, Stella Maris Polytechnic University, Monrovia, Liberia](https://doi.org/10.26524/ijdst.3.8) | 2026 | International Journal for Development of Science and Technology | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Draft, Verify, and Improve: Toward Training-Aware Speculative Decoding](https://arxiv.org/abs/2510.05421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Adaptivity: Universal Algorithms for Minimizing the Adaptive Regret of Convex Functions](https://arxiv.org/abs/2508.00392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Modeling and Efficient Data-Driven Optimal Control for Micro Autonomous Surface Vehicles](https://arxiv.org/abs/2509.06882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamics in Two-Sided Attention Markets: Objective, Optimization, and Control](https://arxiv.org/abs/2509.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

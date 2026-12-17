@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Confidence Matters: Uncertainty Quantification and Precision Assessment of Deep Learning-based CMR Biomarker Estimates Using Scan-rescan Data](https://doi.org/10.1109/isbi61048.2026.11515816) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Confidence-Uncertainty Boundary Calibration for Bayesian Deep Learning in Medical Image Analysis](https://arxiv.org/abs/2602.11973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confident at the moment of action: belief miscalibration in LLM play under hidden information](https://arxiv.org/abs/2608.24691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI](https://doi.org/10.1145/3806096.3844866) | 2026 | Proceedings of the ACM AI Leadership Summit | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conflict Forecasting via Conformal Prediction for Markov Processes](https://arxiv.org/abs/2604.25139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConformaDecompose: Explaining Uncertainty via Calibration Localization](https://arxiv.org/abs/2604.27149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Adversarial Generative Ensemble](https://doi.org/10.1007/978-981-96-6579-2_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Agent Error Attribution](https://arxiv.org/abs/2605.06788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Blindness: A Note on $A$-Cryptic change-points](https://arxiv.org/abs/2601.01147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,6 +90,7 @@
 | [ContraMap: Contrastive Uncertainty Mapping for Robot Environment Representation](https://arxiv.org/abs/2603.27632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Barrier--Value Functions under Partial Observability: Safety Guarantees via Conformal Prediction](https://arxiv.org/abs/2608.13819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controllable Abstention and Confidence Calibration for Medical LLMs: A Preregistered Research Program with a Traditional Chinese Medicine Transfer Study](https://doi.org/10.5281/zenodo.25205083) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation](https://arxiv.org/abs/2607.23860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Does Marginal Coverage Guarantee Class-Conditional Safety for Zero-Shot VLMs Under Shift?](https://arxiv.org/abs/2608.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Robust VIO Need More Learning? Geometry-Verified Visual Measurements under Distribution Shift](https://arxiv.org/abs/2607.17956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do LLM Recommenders Know When They&#x27;re Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness](https://doi.org/10.1145/3799682.3839848) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Domain-Aware Conformal Prediction for Trustworthy Spacecraft Pose Estimation under Sim-to-Real Shift](https://arxiv.org/abs/2611.26065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Don&#x27;t Go Breaking My LLM: The Impact of Pruning Attention Layers on Explanation Faithfulness and Confidence Calibration](https://arxiv.org/abs/2606.24970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Uncertainty Signals Help? A Systematic Study of Uncertainty-Aware Decoding with Rollback Mechanisms](https://arxiv.org/abs/2608.14653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Vision-Language Models See Dwarf Galaxies the Way We Do?](https://arxiv.org/abs/2606.07779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Draining Fictitious Knots: Restoring Distance-Awareness Guarantees for High-Dimensional Spline Networks](https://arxiv.org/abs/2609.15274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drift-Aware Spectral Conformal Prediction for Non-Exchangeable Streaming Data: A Controlled Evaluation](https://arxiv.org/abs/2606.15953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drift Localization using Conformal Predictions](https://doi.org/10.14428/esann/2026.es2026-198) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

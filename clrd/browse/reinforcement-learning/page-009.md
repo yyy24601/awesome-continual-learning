@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HINT-WAM: Hindsight-Informed Training for World Action Models](https://arxiv.org/abs/2611.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents](https://arxiv.org/abs/2602.16165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [History-augmented model-based reinforcement learning for intelligent generation of group-velocity-locked vector soliton in a mode-locked fiber laser](https://doi.org/10.1016/j.optlastec.2026.117454) | 2026 | Optics &amp; Laser Technology | — | — | Metadata verified | metadata_api |
 | [History Is Not Enough: An Adaptive Dataflow System for Financial Time-Series Synthesis](https://arxiv.org/abs/2601.10143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Learning to comply: residual safety-constrained reinforcement learning for root-zone salinity and canal-allocation control in an IoT digital-twin testbed](https://doi.org/10.5281/zenodo.25079096) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning to Coordinate via Quantum Entanglement in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.08965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Detect Language Model Training Data via Active Reconstruction](https://arxiv.org/abs/2602.19020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Dial-a-Ride: A Deep Graph Reinforcement Learning Approach to the Electric Dial-a-Ride Problem](https://arxiv.org/abs/2601.22052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

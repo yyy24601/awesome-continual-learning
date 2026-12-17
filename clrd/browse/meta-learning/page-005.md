@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Label-Efficient Learning for Ground-Based Sky-Image Classification: A Benchmark of Transfer Learning, Active Learning, and Pseudo-Labeling on GCD](https://arxiv.org/abs/2609.26631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAF-Based Evaluation and UTTL-Based Learning Strategies with MIATTs](https://arxiv.org/abs/2604.20944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAMP: Lift Image-Editing as General 3D Priors for Open-world Manipulation](https://arxiv.org/abs/2604.08475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LaT: LLM-as-Trainer for Multi-Task Vehicle Routing Solvers](https://arxiv.org/abs/2607.17708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learn2Splat: Extending the Horizon of Learned 3DGS Optimization](https://arxiv.org/abs/2605.15760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning About Learning: A Path from Spin Glasses to Artificial Intelligence](https://doi.org/10.1119/5.0322042) | 2026 | American Journal of Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Adaptive Parameter Policies for Nonlinear Bayesian Filtering](https://doi.org/10.23919/fusion67272.2026.11726430) | 2026 | 29th International Conference on Information Fusion (FUSION) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning after Execution with Action-Specific Credit](https://arxiv.org/abs/2610.14573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Approximate Solutions to Multiparametric Generalized Nash Equilibrium Problems](https://arxiv.org/abs/2605.28757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +123,7 @@
 | [MetaOPD: Meta-Learned Token Weighting for On-Policy Distillation](https://arxiv.org/abs/2610.11989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-PINNs: Meta-Learning Enhanced Physics-Informed Machine Learning Framework for Turbomachinery Flow Predictions under Varying Operation Conditions](https://doi.org/10.1115/gt2026-176759) | 2026 | Volume 11: Turbomachinery — Multidisciplinary Design Approaches, Optimization, and Uncertainty Quantification; Radial Turbomachinery Aerodynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaPOCS: Meta-Learned Multi-Exit Unfolding for Budget-Aware Seismic Data Interpolation](https://arxiv.org/abs/2611.02478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaPrefix: Two-Stage Meta-Learning for Anticancer Peptide Generation Under Data Imbalance](https://doi.org/10.3390/ijms272411428) | 2026 | International Journal of Molecular Sciences | — | — | Metadata verified | metadata_api |
 | [MetaPusher: Meta Learning and Planning for Nonprehensile Manipulation of Unseen Objects with Rapid Online Adaption](https://arxiv.org/abs/2609.21122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Reinforcement Learning for Adaptive Firewall ACL Ordering Under Traffic Shift](https://doi.org/10.3390/electronics15245836) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Meta-Reinforcement Learning for Fast and Data-Efficient Spectrum Allocation in Dynamic Wireless Networks](https://doi.org/10.1109/lwc.2026.3668310) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [PhyMRI-SR: Toward Physics-Aware MRI Image Super-Resolution](https://arxiv.org/abs/2607.06238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Aligned Spectral Mamba: Decoupling Semantics and Dynamics for Few-Shot Hyperspectral Target Detection](https://arxiv.org/abs/2604.05562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Inspired Optimizers beyond the Edge of Stability: Period-Two Orbits and Delayed Instability](https://arxiv.org/abs/2610.27321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PINEAPPLE: Physics-Informed Neuro-Evolution Algorithm for Prognostic Parameter Inference in Lithium-Ion Battery Electrodes](https://doi.org/10.1016/j.est.2026.120944) | 2026 | Journal of Energy Storage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Planning Under Observation Mismatch for Traffic Signal Control via Adaptive Modular World Models](https://doi.org/10.1609/icaps.v36i1.42880) | 2026 | Proceedings of the International Conference on Automated Planning and Scheduling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pmeta-TLA: Backdoor Attacks for Speech Classification Models via Meta-Learning with Timbre Leakage Attack](https://arxiv.org/abs/2607.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Point Cloud Sequence Encoding for Material-conditioned Graph Network Simulators](https://arxiv.org/abs/2605.20978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PolarAPP: Beyond Polarization Demosaicking for Polarimetric Applications](https://arxiv.org/abs/2603.23071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POLARIS: Is Multi-Agentic Reasoning the Next Wave in Engineering Self-Adaptive Systems?](https://doi.org/10.1145/3788550.3794881) | 2026 | Proceedings of the 21st International Conference on Software Engineering for Adaptive and Self-Managing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

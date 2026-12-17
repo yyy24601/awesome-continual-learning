@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DiaResFormer: An Explainable Hybrid TabResNet–FT-Transformer Framework for Type 2 Diabetes Detection Across Diverse Female Populations](https://doi.org/10.3390/diagnostics16244218) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
+| [Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim](https://arxiv.org/abs/2611.41212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffAux: Spatial–Frequency Response Difference Modeling with Auxiliary Supervision for Medical Image Classification](https://doi.org/10.3390/electronics15245825) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression](https://arxiv.org/abs/2604.10546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Motif-Preserving Multi-modal Hashing](https://arxiv.org/abs/2605.15460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differential Mental Disorder Detection with Psychology-Inspired Multimodal Stimuli](https://doi.org/10.1145/3767308.3836529) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Differential Privacy for Transformer Embeddings of Text with Nonparametric Variational Information Bottleneck](https://arxiv.org/abs/2601.02307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differential Privacy in Two-Layer Networks: How DP-SGD Harms Fairness and Robustness](https://arxiv.org/abs/2603.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffInf: Influence-Guided Diffusion for Supervision Alignment in Facial Attribute Learning](https://arxiv.org/abs/2603.06399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning](https://arxiv.org/abs/2603.04870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Representation Learning for Semi-Supervised Nonparametric Estimation and Inference](https://arxiv.org/abs/2612.05571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,6 +102,7 @@
 | [Efficient Unsupervised Environment Design through Hierarchical Policy Representation Learning](https://arxiv.org/abs/2602.09813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos](https://arxiv.org/abs/2611.13685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation](https://arxiv.org/abs/2611.40708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EG-SLAM: an edge-aware geometric representation learning method for monocular dense SLAM](https://doi.org/10.1117/12.3139531) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
 | [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elastic Spiking Transformers for Efficient Gesture Understanding](https://doi.org/10.1109/fg67764.2026.11556944) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Electrocardiogram Classification with Transformers Using Koopman and Wavelet Features](https://arxiv.org/abs/2603.08339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +119,7 @@
 | [Endpoint-Typed Lifted Geometry, Critical-Bundle Transport, and Target-Metric Preservation in Deep Feature Learning](https://arxiv.org/abs/2612.04625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Information Representation in MNIST Classification Using Biologically Inspired Learning](https://arxiv.org/abs/2603.00588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Plant Monitoring via Knowledge Distillation](https://arxiv.org/abs/2604.27178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Routing for Quality of Service and Network Lifetime Enhancement in Mobile Ad Hoc Networks: A Survey of Statistical and Learning-Based Approaches](https://doi.org/10.17148/ijarcce.2026.1512119) | 2026 | IJARCCE | — | — | Metadata verified | metadata_api |
 | [Enhanced Speech Emotion Recognition Through Representation Learning with Parameterized Quantum Circuits](https://doi.org/10.5281/zenodo.25078825) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Enhanced Transfer Learning in Dual Convolutional Neural Networks Using MobileNetV2 and Xception for Mustard Green Disease and Harvest Classification](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/5890) | 2026 | Jurnal Teknik Informatika (Jutif) | — | — | Metadata verified | metadata_api |
 | [Enhancing Automatic Chord Recognition via Pseudo-Labeling and Knowledge Distillation](https://arxiv.org/abs/2602.19778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Automated Modeling of a Regulatory T-Cell Population to Generative Reconstruction of its Tissue Adaptation.](https://doi.org/10.64898/2026.12.10.773078) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows](https://arxiv.org/abs/2602.06940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Feature Learning to Spectral Basis Learning: A Unifying and Flexible Framework for Efficient and Robust Shape Matching](https://arxiv.org/abs/2603.23383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Foundation ECG Models to NISQ Learners: Distilling ECGFounder into a VQC Student](https://arxiv.org/abs/2603.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation](https://arxiv.org/abs/2611.38700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Head to Tail: Asymmetric Knowledge Transfer in Long-tail Recommendation with Generative Semantic IDs](https://doi.org/10.1145/3799682.3839993) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Knots to Knobs: Towards Steerable Collaborative Filtering Using Sparse Autoencoders](https://arxiv.org/abs/2601.11182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Nodes to Pixels: Topological and Structural Two-View Graph Imaging](https://arxiv.org/abs/2611.14750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Patterns to Threats: A Deep Learning Model for Anomaly Detection in Cyber-Physical Systems](https://doi.org/10.30574/wjarr.2023.17.3.0464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Perception to Simulation: A Survey of Physics-Guided Video Representation Learning](https://doi.org/10.20944/preprints202612.1242.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [From Reachability to Learnability: Geometric Design Principles for Quantum Neural Networks](https://arxiv.org/abs/2603.03071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

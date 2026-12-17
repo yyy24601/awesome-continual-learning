@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Machine Learning to Foundation Models: Artificial Intelligence for Nanophotonic Modeling and Scientific Discovery](https://arxiv.org/abs/2608.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAD: A Multimodal and Multi-perspective Affective Dataset with Hierarchical Annotations](https://arxiv.org/abs/2603.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Magic Pen: Automatic Pen Mode Switching for Document Annotation](https://arxiv.org/abs/2610.11255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MambaFormer: Token-Level Guided Routing Mixture-of-Experts for Accurate and Efficient Clinical Assistance](https://arxiv.org/abs/2601.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Matched-Learning-Rate Analysis of Attention Drift and Transfer Retention in Fine-Tuned CLIP](https://arxiv.org/abs/2604.16410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints](https://doi.org/10.23919/cnsm71600.2026.11814829) | 2026 | 22nd International Conference on Network and Service Management (CNSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$\mathcal{B}^{3}$-Net: Controlled Posterior Bridge Learning for Multi-Task Dense Prediction](https://doi.org/10.1109/tcsvt.2026.3751332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -82,6 +90,7 @@
 | [NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning](https://doi.org/10.1016/j.softx.2026.103150) | 2026 | SoftwareX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neuron Incidence Redistribution for Fairness in Medical Image Classification](https://arxiv.org/abs/2605.19393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-Symbolic Multitasking: A Unified Framework for Discovering Generalizable Solutions to PDE Families](https://arxiv.org/abs/2602.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No Forgetting to Recover: A Calibration Battery Dissolves the Apparent Training Dynamics of Iterating Judge-Label DPO](https://arxiv.org/abs/2612.22409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee) | 2026 | Machine Learning Earth | — | — | Metadata verified | metadata_api |
 | [Nonparametric Kernel Regression for Coordinated Energy Storage Peak Shaving with Stacked Services](https://doi.org/10.1109/pesgm58988.2026.11693320) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Quasi-SVD: Learning a Lie-constrained matrix factorisation for real-time imaging](https://arxiv.org/abs/2607.25967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution](https://arxiv.org/abs/2612.11670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
-| [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RECaST-Surv: A Calibrated Borrowing Method for Survival Endpoints in Unequal Randomized Trials](https://arxiv.org/abs/2609.19109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://doi.org/10.18653/v1/2026.bionlp-1.57) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Smart Enough to Go Extinct? An Evolutionary Challenge to the Value of General Intelligence and Its Ethical Implications for AGI](https://doi.org/10.1007/s13347-026-01176-4) | 2026 | Philosophy &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SNR-Adaptive Unified Diffusion for Multi-Task Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11789197) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SOAR: Self-Correction for Optimal Alignment and Refinement in Diffusion Models](https://arxiv.org/abs/2604.12617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,6 +105,7 @@
 | [Transfer Learning for Evolving Domains](https://arxiv.org/abs/2609.13039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning from One Cancer to Another via Deep Learning Domain Adaptation](https://arxiv.org/abs/2601.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transparent by Design, Vulnerable by Disclosure: Rethinking CPS Audit Trail Regulation from EU to Global Practice](https://doi.org/10.5281/zenodo.25295749) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [TRAVELFRAUDBENCH: A Configurable Evaluation Framework for GNN Fraud Ring Detection in Travel Networks](https://arxiv.org/abs/2604.21093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TreeAdapter: Hierarchical Taxonomy-Guided Adapter Composition for Fine-Grained Species Image Generation](https://arxiv.org/abs/2607.24215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding](https://arxiv.org/abs/2607.10990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Algorithms for Adversarially Robust Deep Learning](https://arxiv.org/abs/2509.19100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All Centers Are at most a Few Tokens Apart: Knowledge Distillation with Domain Invariant Prompt Tuning](https://arxiv.org/abs/2511.22739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A mathematical theory for understanding when abstract representations emerge in neural networks](https://arxiv.org/abs/2510.09816) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A multi-task neural network for atypical mitosis recognition under domain shift](https://arxiv.org/abs/2508.21035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analyzing Memory Effects in Large Language Models through the lens of Cognitive Psychology](https://arxiv.org/abs/2509.17138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

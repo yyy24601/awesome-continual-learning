@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning Beyond the Standard Model](https://doi.org/10.1088/1475-7516/2026/06/026) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transformer-Based Characterization of Criticality in Directed Percolation](https://arxiv.org/abs/2611.08527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents](https://arxiv.org/abs/2610.16333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models](https://arxiv.org/abs/2612.21649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two Regimes of Chain-of-Thought Unfaithfulness: Metric-Based Detection Fails Where Models Are Wrong](https://arxiv.org/abs/2607.23458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Typed Federated Artifacts for the Agentic Web:Sharing Tool-Routing Knowledge Across Frozen,Heterogeneous LLM Agents](https://arxiv.org/abs/2609.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unconstrained learning of equivariant atomistic properties](https://arxiv.org/abs/2610.31183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Automatic Mixing: A Subtask-Oriented Analysis of Two-Stage Mixing System](https://arxiv.org/abs/2609.02835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Cross-Modal Contributions in Continual Vision-Language Models: A Theoretical Perspective](https://arxiv.org/abs/2606.14883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model](https://doi.org/10.1145/3848000.3850177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models](https://arxiv.org/abs/2608.13453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Refusal Circuits Across LLMs: Cross-Model Transfer via Trajectory Replay and Concept-Basis Reconstruction](https://arxiv.org/abs/2601.16034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Task-Aware Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning](https://arxiv.org/abs/2411.01146) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TextMachina: Seamless Generation of Machine-Generated Text Datasets](https://doi.org/10.1016/j.procs.2024.09.462) | 2024 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models](https://arxiv.org/abs/2407.15731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning](https://arxiv.org/abs/2408.16939) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Assessing the Synthetic-to-Measured Adversarial Vulnerability of SAR ATR](https://doi.org/10.1016/j.isprsjprs.2024.06.004) | 2024 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Automated Knowledge Transfer in Evolutionary Multitasking via Large Language Models](https://arxiv.org/abs/2409.04270) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning for predicting source terms of principal component transport in chemically reactive flow](https://doi.org/10.1017/dce.2024.50) | 2024 | Data-Centric Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transfer Learning with Active Sampling for Rapid Training and Calibration in BCI-P300 Across Health States and Multi-centre Data](https://doi.org/10.1109/tnsre.2024.3420960) | 2024 | IEEE Transactions on Neural Systems and Rehabilitation Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transferring Backdoors between Large Language Models by Knowledge Distillation](https://arxiv.org/abs/2408.09878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransformerRanker: A Tool for Efficiently Finding the Best-Suited Language Models for Downstream Classification Tasks](https://arxiv.org/abs/2409.05997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TritonZ: A Remotely Operated Underwater Rover with Manipulator Arm for Exploration and Rescue Operations](https://doi.org/10.1109/iccit64611.2024.11022145) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [UniFed: A Universal Federation of a Mixture of Highly Heterogeneous Medical Image Classification Tasks](https://arxiv.org/abs/2408.07075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video and Synthetic MRI Pre-training of 3D Vision Architectures for Neuroimage Analysis](https://doi.org/10.1117/12.3008837) | 2024 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

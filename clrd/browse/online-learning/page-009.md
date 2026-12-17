@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoRAG-HP: Automatic Online Hyper-Parameter Tuning for Retrieval-Augmented Generation](https://arxiv.org/abs/2406.19251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AxiomVision: Accuracy-Guaranteed Adaptive Visual Model Selection for Perspective-Aware Video Analytics](https://arxiv.org/abs/2407.20124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Forecast Accuracy and Switching Costs in Online Optimization of Energy Management Systems](https://arxiv.org/abs/2407.03368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balans: Multi-Armed Bandits-based Adaptive Large Neighborhood Search for Mixed-Integer Programming Problem](https://arxiv.org/abs/2412.14382) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [No-Regret Learning for Stackelberg Equilibrium Computation in Newsvendor Pricing Games](https://arxiv.org/abs/2404.00203) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No-Regret M${}^{\natural}$-Concave Function Maximization: Stochastic Bandit Algorithms and Hardness of Adversarial Full-Information Setting](https://arxiv.org/abs/2405.12439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Numerical solution of a PDE arising from prediction with expert advice](https://doi.org/10.1017/s0956792525000075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Occam&#x27;s Razor in Residential PV-Battery Systems: Theoretical Interpretation, Practical Implications, and Possible Improvements](https://arxiv.org/abs/2411.18876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topic Identification in LLM Input-Output Pairs through the Lens of Information Bottleneck](https://arxiv.org/abs/2509.03533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology Enhanced MARL for Multi-Agent Cooperative Decision-Making of CAVs](https://arxiv.org/abs/2507.12110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Continuous Neurocognitive Monitoring: Integrating Speech AI with Relational Graph Transformers for Rare Neurological Diseases](https://arxiv.org/abs/2512.04938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Robust Signed Graph Learning through Joint Input-Target Denoising](https://arxiv.org/abs/2510.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Comprehensive Information-theoretic Multi-view Learning](https://arxiv.org/abs/2509.02084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Efficient VLMs: Information-Theoretic Driven Compression via Adaptive Structural Pruning](https://arxiv.org/abs/2511.19518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Explainable Fusion and Balanced Learning in Multimodal Sentiment Analysis](https://arxiv.org/abs/2504.12151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards LLM-Empowered Fine-Grained Speech Descriptors for Explainable Emotion Recognition](https://arxiv.org/abs/2505.23236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Minimal Causal Representations for Human Multimodal Language Understanding](https://arxiv.org/abs/2509.21805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Contrastive variational information bottleneck for aspect-based sentiment analysis](https://doi.org/10.1016/j.knosys.2023.111302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coping with Change: Learning Invariant and Minimum Sufficient Representations for Fine-Grained Visual Categorization](https://arxiv.org/abs/2306.04893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data efficiency, dimensionality reduction, and the generalized symmetric information bottleneck](https://arxiv.org/abs/2309.05649) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Encoding For Healthcare Data Democratisation and Information Leakage Prevention](https://arxiv.org/abs/2305.03710) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Variational Multivariate Information Bottleneck -- A Framework for Variational Losses](https://arxiv.org/abs/2310.03311) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing a Hybrid Neural System to Learn Real-world Crack Segmentation from Fractal-based Simulation](https://arxiv.org/abs/2309.09637) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangled Information Bottleneck guided Privacy-Protective JSCC for Image Transmission](https://arxiv.org/abs/2309.10263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangled Representation Learning with Transmitted Information Bottleneck](https://arxiv.org/abs/2311.01686) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Information Bottleneck for a Primitive Gaussian Diamond MIMO Channel](https://arxiv.org/abs/2305.04559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalized PINN-Based Inverse Estimation of Spatially Varying Heat Transfer Coefficients with Transfer Learning](https://arxiv.org/abs/2610.14008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative adversarial and diffusion models for cell microscopy: a review of quantitative applications and diagnostic potential](https://doi.org/10.3389/fdgth.2026.1953784) | 2026 | Frontiers in Digital Health | — | — | Metadata verified | metadata_api |
+| [Generative AI-enhanced Probabilistic Multi-Fidelity Surrogate Modeling Via Transfer Learning](https://arxiv.org/abs/2602.00072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Chemical Language Models for Energetic Materials Discovery](https://doi.org/10.1021/acs.jcim.6c01013) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative Data Transformation: From Mixed to Unified Data](https://doi.org/10.1145/3774904.3792124) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative Interactions: Weaving Multiparty Human Motion with Bilevel Latent Dynamics](https://arxiv.org/abs/2609.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative vs. Encoder Models for Multilingual NER: A Comprehensive Empirical Study on Naamapadam](https://arxiv.org/abs/2608.29959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling](https://arxiv.org/abs/2609.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,6 +103,7 @@
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Intensity-based Segmentation of Tissue Images Using a U-Net with a Pretrained ResNet-34 Encoder: Application to Mueller Microscopy](https://arxiv.org/abs/2602.09787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INTENT-CONDITIONED FUSION FOR HYBRID LEXICAL-SEMANTIC FINANCIAL SEARCH: AN EMPIRICAL STUDY OF ACCURACY AND SCALING TRADE-OFFS](https://doi.org/10.30574/ijsra.2026.21.3.2080) | 2026 | International Journal of Science and Research Archive | — | — | Metadata verified | metadata_api |
 | [Internal-State Probes Read the Situation, Not the Action: Three Negative Results for Pre-Action Misalignment Monitoring](https://arxiv.org/abs/2606.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Deep Learning Models for Breast Cancer Diagnosis Using Medical Imaging](https://arxiv.org/abs/2610.37026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Image-Level Acne Severity Grading via EfficientNet-B0 Transfer Learning and Grad-CAM](https://arxiv.org/abs/2607.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Machine Learning for Radiation-Shielding Concrete: A Comprehensive Review of Predictive Modeling, Methodological Challenges, and Future Research Directions](https://doi.org/10.53941/bci.2026.100022) | 2026 | Bulletin of Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [Machine learning isotope shifts in molecular energy levels](https://doi.org/10.1016/j.jms.2026.112084) | 2026 | Journal of Molecular Spectroscopy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning Modeling for Real-Time Melt Pool Monitoring in Laser Powder Bed Fusion Additive Manufacturing: A Hybrid Approach](https://arxiv.org/abs/2606.23851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning to Foundation Models: Artificial Intelligence for Nanophotonic Modeling and Scientific Discovery](https://arxiv.org/abs/2608.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAD: A Multimodal and Multi-perspective Affective Dataset with Hierarchical Annotations](https://arxiv.org/abs/2603.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Magic Pen: Automatic Pen Mode Switching for Document Annotation](https://arxiv.org/abs/2610.11255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaFormer: Token-Level Guided Routing Mixture-of-Experts for Accurate and Efficient Clinical Assistance](https://arxiv.org/abs/2601.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

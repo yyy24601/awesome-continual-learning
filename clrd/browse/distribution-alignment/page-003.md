@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Self-Coupling Gaussian Extremal Inequality for Information-Constrained Optimal Transport with Applications to Rate-Distortion-Perception](https://arxiv.org/abs/2610.25041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Semi-Discrete Optimal Transport Scheme for the Semi-Geostrophic Slice Compressible Model](https://arxiv.org/abs/2603.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Separation Principle for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.09644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,6 +27,7 @@
 | [Attained convex certificates for optimal boundary mass caps](https://doi.org/10.5281/zenodo.25058934) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Attention-Guided Flow-Matching for Sparse 3D Geological Generation](https://arxiv.org/abs/2604.09700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attribution Markets: A Fisher-Market Formulation for Fractional Credit Assignment Between Planned Tasks and Performed Actions](https://arxiv.org/abs/2607.20694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A UAV-based feature selection and distribution alignment framework for improving cross-year estimation of winter wheat plant nitrogen content](https://doi.org/10.1071/cp26148) | 2026 | Australian Journal of Agricultural Research | — | — | Metadata verified | metadata_api |
 | [A Unified Approach for Computing Wasserstein Barycenters of Discrete and Continuous Measures](https://arxiv.org/abs/2605.11270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting](https://arxiv.org/abs/2604.05629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Geometric Framework for Developmental Analysis of Spatial Transcriptomic Data](https://arxiv.org/abs/2608.15306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Context-Constrained Transfer Learning for Tabular Foundation Models via Data Distillation](https://arxiv.org/abs/2607.04809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context Distribution Restoration for Social Surveys: A Recoverability-Adaptive Transport Framework](https://arxiv.org/abs/2607.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Humanoid Motion Learning](https://arxiv.org/abs/2610.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuum-marginal optimal transport: a mesh-free kernel method](https://arxiv.org/abs/2604.24226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Control-Anchored Residual Flow Matching Conditioned on Gene Geometry for Virtual Cell Perturbation Modeling](https://arxiv.org/abs/2608.06824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

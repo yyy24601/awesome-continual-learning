@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VecFormer: Towards Efficient and Generalizable Graph Transformer with Graph Token Attention](https://doi.org/10.1145/3774904.3792453) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VFGS-Net: Frequency-Guided State-Space Learning for Topology-Preserving Retinal Vessel Segmentation](https://doi.org/10.1145/3805622.3810793) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VFM$^{4}$SDG: Unveiling the Power of VFMs for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2604.21502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViBA: Implicit Bundle Adjustment with Geometric and Temporal Consistency for Robust Visual Matching](https://arxiv.org/abs/2604.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViCLSR: A Supervised Contrastive Learning Framework with Natural Language Inference for Natural Language Understanding Tasks](https://doi.org/10.1007/s13042-026-03186-2) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment](https://arxiv.org/abs/2611.37688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visible–Infrared Person Re-Identification via Channel-Based Part Disentanglement and Dual-Level Cross-Modality Alignment](https://doi.org/10.3390/s26247809) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [Vision and Language: Novel Representations and Artificial intelligence for Driving Scene Safety Assessment and Autonomous Vehicle Planning](https://arxiv.org/abs/2602.07680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Grounded Semantic Learning and Alignment for Scalable Multilingual Text-Based Person Retrieval](https://doi.org/10.1145/3767308.3836472) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision-TTT: Efficient and Expressive Visual Representation Learning with Test-Time Training](https://arxiv.org/abs/2603.00518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VISTA: A Framework for Vision-Informed Semantic Traffic Awareness](https://arxiv.org/abs/2611.20458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViT-5: Vision Transformers for The Mid-2020s](https://arxiv.org/abs/2602.08071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2611.32476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViT-Up: Faithful Feature Upsampling for Vision Transformers](https://arxiv.org/abs/2606.14024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLANeXt Family: A Systematic Study of VLA Models from Core Recipes to Emerging Paradigms](https://arxiv.org/abs/2602.18532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning](https://arxiv.org/abs/2612.10381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VolTA-3D: Self-Supervised Learning for Brain MRI using 3D Volumetric Token Alignment](https://arxiv.org/abs/2605.16775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VP-VAE: Rethinking Vector Quantization via Adaptive Vector Perturbation](https://arxiv.org/abs/2602.17133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VQ-Atom: Semantic Discretization of Local Atomic Environments for Molecular Representation Learning](https://arxiv.org/abs/2605.16823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wave2Word: A Multimodal Transformer Framework for Joint EEG-Text Alignment and Multi-Task Representation Learning in Neurocritical Care](https://arxiv.org/abs/2601.00670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wave dynamics-informed interpretable sparse representation learning framework](https://doi.org/10.1007/s10462-026-11770-9) | 2026 | Artificial Intelligence Review | — | — | Metadata verified | metadata_api |
 | [Wavelet-Driven Masked Multiscale Reconstruction for PPG Foundation Models](https://arxiv.org/abs/2601.12215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WavesFM: Hierarchical Representation Learning for Longitudinal Wearable Sensor Waveforms](https://arxiv.org/abs/2605.09173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Contrastive Learning for Histopathology Patch Embeddings](https://arxiv.org/abs/2602.09477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

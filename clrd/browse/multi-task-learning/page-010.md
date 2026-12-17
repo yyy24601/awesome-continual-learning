@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Filter Groups for Multi-Task CNNs: Learning Specialist and Generalist Convolution Kernels](https://arxiv.org/abs/1908.09597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Selection Policies for Multitask Learning](https://arxiv.org/abs/1907.06214) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adapting Auxiliary Losses Using Gradient Similarity](https://arxiv.org/abs/1812.02224) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/abs/1811.06031) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auxiliary Tasks in Multi-task Learning](https://arxiv.org/abs/1805.06334) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning](https://arxiv.org/abs/1805.04687) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Parametrization of Multi-domain Deep Neural Networks](https://arxiv.org/abs/1803.10082) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-end multi-task learning with attention](https://arxiv.org/abs/1803.10704) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Evolutionary architecture search for deep multitask networks](https://arxiv.org/abs/1803.03745) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient Adversarial Training of Neural Networks](https://arxiv.org/abs/1806.08028) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAD-Net: Multi-tasks Guided Prediction-and-Distillation Network for Simultaneous Depth Estimation and Scene Parsing](https://arxiv.org/abs/1805.04409) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying and Merging Well-trained Deep Neural Networks for Inference Stage](https://arxiv.org/abs/1805.04980) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

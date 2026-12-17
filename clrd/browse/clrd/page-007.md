@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Prompt Tuning for Dialog State Tracking](https://arxiv.org/abs/2203.06654) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Continual Semantic Segmentation Leveraging Image-level Labels and Rehearsal](https://doi.org/10.24963/ijcai.2022/177) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Continual Sequence Generation with Adaptive Compositional Modules](https://doi.org/10.18653/v1/2022.acl-long.255) | 2022 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Controlling Conditional Language Models without Catastrophic Forgetting](https://proceedings.mlr.press/v162/korbak22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Coscl: Cooperation of small continual learners is stronger than a big one](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2904_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Disentangling Transfer in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/2938ad0434a6506b125d8adaff084a4a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Powerpropagation: A sparsity inducing weight reparameterisation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/f1e709e6aef16ba2f0cd6c7e4f52b9b6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rainbow memory: Continual learning with a memory of diverse samples](https://openaccess.thecvf.com/content/CVPR2021/html/Bang_Rainbow_Memory_Continual_Learning_With_a_Memory_of_Diverse_Samples_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RECALL: Replay-based Continual Learning in Semantic Segmentation](https://openaccess.thecvf.com/content/ICCV2021/html/Maracani_RECALL_Replay-Based_Continual_Learning_in_Semantic_Segmentation_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Rectification-based Knowledge Retention for Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Singh_Rectification-Based_Knowledge_Retention_for_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Rehearsal revealed: The limits and merits of revisiting samples in continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Verwimp_Rehearsal_Revealed_The_Limits_and_Merits_of_Revisiting_Samples_in_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Representational continuity for unsupervised continual learning](https://arxiv.org/abs/2110.06976) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |

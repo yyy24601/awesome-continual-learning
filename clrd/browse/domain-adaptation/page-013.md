@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Soybean pod and seed counting in both outdoor fields and indoor laboratories using unions of deep neural networks](https://doi.org/10.1007/978-3-031-91835-3_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpaceSeg: A High-Precision Intelligent Perception Segmentation Method for Multi-Spacecraft On-Orbit Targets](https://arxiv.org/abs/2503.11133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPA++: Generalized Graph Spectral Alignment for Versatile Domain Adaptation](https://arxiv.org/abs/2508.05182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Optimization for Transfer Learning: A L0-Regularized Framework for Multi-Source Domain Adaptation](https://arxiv.org/abs/2504.04812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Partial Optimal Transport via Quadratic Regularization](https://doi.org/10.3844/jcssp.2025.1677.1687) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatial and Frequency Domain Adaptive Fusion Network for Image Deblurring](https://arxiv.org/abs/2502.14209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Unsupervised Video Domain Adaptation for Action Recognition: A Disentanglement Perspective](https://arxiv.org/abs/2208.07365) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Active Learning for Domain Adaptation: An Energy-Based Approach](https://arxiv.org/abs/2112.01406) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Boosting for Domain Adaptation: Towards Robust Predictions in Scene Segmentation](https://doi.org/10.1109/tip.2022.3195642) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Deep Domain Adaptation for LiDAR Perception](https://doi.org/10.1109/ivworkshops54471.2021.9669228) | 2021 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
-| [CDTrans: Cross-domain Transformer for Unsupervised Domain Adaptation](https://arxiv.org/abs/2109.06165) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConDA: Continual Unsupervised Domain Adaptation](https://arxiv.org/abs/2103.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

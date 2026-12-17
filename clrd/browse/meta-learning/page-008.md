@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fed-REACT: Federated Representation Learning for Heterogeneous and Evolving Data](https://arxiv.org/abs/2509.07198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedStrategist: A Meta-Learning Framework for Adaptive and Robust Aggregation in Federated Learning](https://arxiv.org/abs/2507.14322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Learning for Industrial Time Series: A Comparative Analysis Using the Example of Screw-Fastening Process Monitoring](https://arxiv.org/abs/2506.13909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Learning of a Graph-Based Neural Network Model Without Backpropagation](https://doi.org/10.30837/0135-1710.2025.187.103) | 2025 | Management Information System and Devises | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot Load Forecasting Under Data Scarcity in Smart Grids: A Meta-Learning Approach](https://doi.org/10.3390/en18030742) | 2025 | Energies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot Vision-Language Action-Incremental Policy Learning](https://arxiv.org/abs/2504.15517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Robot Policies While Maintaining User Privacy](https://arxiv.org/abs/2509.18311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fit Pixels, Get Labels: Meta-learned Implicit Networks for Image Segmentation](https://doi.org/10.1007/978-3-032-04947-6_19) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow to Learn: Flow Matching on Neural Network Parameters](https://arxiv.org/abs/2503.19371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fodor and Pylyshyn&#x27;s Legacy: Still No Human-like Systematic Compositionality in Neural Networks](https://arxiv.org/abs/2506.01820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FOGNITE: Federated Learning-Enhanced Fog-Cloud Architecture](https://arxiv.org/abs/2507.16668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Technological Directions in Wireless Networks and Mobile Computing via AutoML Framework](https://doi.org/10.1109/mecom67453.2025.11439456) | 2025 | IEEE Middle East Conference on Communications and Networking (MECOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Abstraction to Reality: DARPA&#x27;s Vision for Robust Sim-to-Real Autonomy](https://doi.org/10.1002/aaai.70015) | 2025 | AI Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [None To Optima in Few Shots: Bayesian Optimization with MDP Priors](https://arxiv.org/abs/2511.01006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://doi.org/10.1145/3842654.3848541) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Pixels Are Equal: Pixel-wise Meta-Learning for Medical Segmentation with Noisy Labels](https://arxiv.org/abs/2511.18894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline Reinforcement Learning for Mobility Robustness Optimization](https://arxiv.org/abs/2506.22793) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline Safe Policy Optimization From Heterogeneous Feedback](https://arxiv.org/abs/2512.20173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-device edge learning for IoT data streams: a survey](https://arxiv.org/abs/2502.17788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Class Domain Adaptation via Meta-Learning](https://arxiv.org/abs/2501.13052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Model, Two Minds: A Context-Gated Graph Learner that Recreates Human Biases](https://arxiv.org/abs/2509.08705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online inductive learning from answer sets for efficient reinforcement learning exploration](https://arxiv.org/abs/2501.07445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning-guided Learning Rate Adaptation via Gradient Alignment](https://arxiv.org/abs/2506.08419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Meta-learning for AutoML in Real-time (OnMAR)](https://arxiv.org/abs/2502.20279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Only Send What You Need: Learning to Communicate Efficiently in Federated Multilingual Machine Translation](https://doi.org/10.1109/taslpro.2025.3564854) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

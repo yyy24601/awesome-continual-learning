@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Query Efficiency and Accuracy of Transfer Learning-based Model Extraction Attack in Federated Learning](https://arxiv.org/abs/2505.23791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Standard and Dialectal Frisian ASR: Multilingual Fine-tuning and Language Identification for Improved Low-resource Performance](https://arxiv.org/abs/2502.04883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation and optimization of deep learning models for enhanced detection of brain cancer using transmission optical microscopy of thin brain tissue samples](https://arxiv.org/abs/2505.11735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidence for Phenotype-Driven Disparities in Freezing of Gait Detection and Approaches to Bias Mitigation](https://arxiv.org/abs/2502.09626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolution of ReID: From Early Methods to LLM Integration](https://arxiv.org/abs/2506.13039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert-Free Online Transfer Learning in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2501.15495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable AI-Driven Detection of Human Monkeypox Using Deep Learning and Vision Transformers: A Comprehensive Analysis](https://arxiv.org/abs/2505.01429) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable YOLO-Based Dyslexia Detection in Synthetic Handwriting Data](https://arxiv.org/abs/2501.15263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explorative Curriculum Learning for Strongly Correlated Electron Systems](https://arxiv.org/abs/2505.00233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Cultural Nuances in Emotion Perception Across 15 African Languages](https://arxiv.org/abs/2503.19642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Graph Learning Tasks with Pure LLMs: A Comprehensive Benchmark and Investigation](https://arxiv.org/abs/2502.18771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Group Convolutional Networks for Sign Problem Mitigation via Contour Deformation](https://arxiv.org/abs/2502.04104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Image Transforms derived from Eye Gaze Variables for Progressive Autism Diagnosis](https://arxiv.org/abs/2506.09065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Navigating Nuance: In Quest for Political Truth](https://arxiv.org/abs/2501.00782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Driven Autonomous Rover Navigation in Complex Environments: Extensions to Urban Search-and-Rescue and Industrial Inspection](https://arxiv.org/abs/2504.17794) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural operator surrogate models of plasma edge simulations: feasibility and data efficiency](https://arxiv.org/abs/2502.17386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuro2Semantic: A Transfer Learning Framework for Semantic Reconstruction of Continuous Language from Human Intracranial EEG](https://arxiv.org/abs/2506.00381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroADDA: Active Discriminative Domain Adaptation in Connectomic](https://arxiv.org/abs/2503.06196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neurosymbolic Artificial Intelligence for Robust Network Intrusion Detection: From Scratch to Transfer Learning](https://arxiv.org/abs/2506.04454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonhuman Primate Brain Tissue Segmentation Using a Transfer Learning Approach](https://arxiv.org/abs/2503.22829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonparametric inference for ratios of densities via uniformly valid and powerful permutation tests](https://arxiv.org/abs/2505.24529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Numerical simulation of transient heat conduction with moving heat source using Physics Informed Neural Networks](https://doi.org/10.1002/msd2.70031) | 2025 | International Journal of Mechanical System Dynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Offensive Language Detection on Social Media Using XLNet](https://arxiv.org/abs/2506.21795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline-to-online hyperparameter transfer for stochastic bandits](https://arxiv.org/abs/2501.02926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments](https://arxiv.org/abs/2505.19214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Designing Diffusion Autoencoders for Efficient Generation and Representation Learning](https://arxiv.org/abs/2506.00136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

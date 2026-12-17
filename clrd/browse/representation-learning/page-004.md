@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BROS: Bias-Corrected Randomized Subspaces for Memory-Efficient Single-Loop Bilevel Optimization](https://arxiv.org/abs/2605.10288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building The Ph(ysical)AI Layer Of Machine Intelligence](https://arxiv.org/abs/2606.04106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C$^2$MOE: Consistency and Complementarity-guided Mixture of Experts for Incomplete Multimodal Emotion Learning](https://doi.org/10.1145/3805622.3810726) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalibFree: Self-Supervised View Feature Separation for Calibration-Free Multi-Camera Multi-Object Tracking](https://arxiv.org/abs/2605.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Camera and Scene Motion Interfere with Each Other in Video Representations](https://arxiv.org/abs/2611.36350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAMPA: Efficient and Aligned Multimodal Graph Learning via Decoupled Propagation and Aggregation](https://arxiv.org/abs/2605.11468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Developing a foundation model for high-resolution remote sensing data of the Netherlands](https://arxiv.org/abs/2605.10184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiabHGCN-CC: Multimodal Relational Graph Representation Learning and GMM-Based Participant Stratification for Cross-Sectional Classification of HbA1c-Defined Prediabetes](https://doi.org/10.51244/ijrsi.2026.1311000278) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiaResFormer: An Explainable Hybrid TabResNet–FT-Transformer Framework for Type 2 Diabetes Detection Across Diverse Female Populations](https://doi.org/10.3390/diagnostics16244218) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
-| [Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim](https://arxiv.org/abs/2611.41212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffAux: Spatial–Frequency Response Difference Modeling with Auxiliary Supervision for Medical Image Classification](https://doi.org/10.3390/electronics15245825) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression](https://arxiv.org/abs/2604.10546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private Motif-Preserving Multi-modal Hashing](https://arxiv.org/abs/2605.15460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differential Mental Disorder Detection with Psychology-Inspired Multimodal Stimuli](https://doi.org/10.1145/3767308.3836529) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Differential Privacy for Transformer Embeddings of Text with Nonparametric Variational Information Bottleneck](https://arxiv.org/abs/2601.02307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differential Privacy in Two-Layer Networks: How DP-SGD Harms Fairness and Robustness](https://arxiv.org/abs/2603.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

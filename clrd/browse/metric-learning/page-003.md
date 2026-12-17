@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Person Re-identification with Adversarial Triplet Embedding](https://arxiv.org/abs/2012.14057) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PyTorch Metric Learning](https://arxiv.org/abs/2008.09164) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relaxed N-Pairs Loss for Context-Aware Recommendations of Television Content](https://arxiv.org/abs/2002.01554) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

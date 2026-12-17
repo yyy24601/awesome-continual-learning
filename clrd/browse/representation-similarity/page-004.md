@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Homogeneity and Systemic Instability in AI-Dominated Financial Markets: A Structural Approach](https://arxiv.org/abs/2604.22818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Selection via Cross-Model Agreement using Canonical Correlation Analysis](https://arxiv.org/abs/2604.00921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representing the Unseen: Rethinking Visual Imagination for Spatial Reasoning](https://arxiv.org/abs/2610.37437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReSAGE-PAR: Representational Similarity Assessment for Generative Expansion in Pedestrian Attribute Recognition](https://arxiv.org/abs/2606.06020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Research on Sketch-to-Real Image Translation Using SUNetGAN](https://doi.org/10.3390/electronics15245795) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Rethinking Where to Edit: Task-Aware Localization for Instruction-Based Image Editing](https://doi.org/10.1145/3767308.3835797) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Visual Representation Enhancement of VLMs via Kernel Canonical Correlation Analysis](https://arxiv.org/abs/2610.02718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revolutionizing cardiovascular health: blockchain-enabled LSTM with self-attention for abnormality detection](https://doi.org/10.1515/jbcpp-2026-0246) | 2026 | Journal of Basic and Clinical Physiology and Pharmacology | — | — | Metadata verified | metadata_api |
 | [Riemannian optimization framework on the generalized quaternionic Stiefel Manifold](https://doi.org/10.1109/lcsys.2026.3706469) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -85,6 +91,7 @@
 | [Traceprop: Training Data Attribution in a Single Pass](https://arxiv.org/abs/2609.32380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing distinguishability through transformer processing with stochastic LayerNorm](https://arxiv.org/abs/2608.30720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer Geometry Observatory TGO-II: Representational Similarity Observatory](https://arxiv.org/abs/2607.02386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transient Entity Filtering for TLS Panoramas via Self-Supervised Vision-Language Priors](https://doi.org/10.5194/isprs-archives-l-2-w2-2026-365-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
 | [Transient laser-induced periodic surface structures revealed by time-resolved EUV diffuse scattering](https://doi.org/10.1002/lpor.71817) | 2026 | Laser &amp;amp; Photonics Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Translating clinical data into neuroimaging : A deep latent space framework for predicting Alzheimer’s disease progression](https://doi.org/10.47974/jios-2111) | 2026 | Journal of Information and Optimization Sciences | — | — | Metadata verified | metadata_api |
 | [TreeCCA: Canonical Correlation Analysis via Gradient-Boosted Trees](https://arxiv.org/abs/2607.27027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [From Narrow Unlearning to Emergent Misalignment: Causes, Consequences, and Containment in LLMs](https://arxiv.org/abs/2511.14017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures](https://arxiv.org/abs/2511.22150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional-Ordinal Canonical Correlation Analysis With Application to Data from Optical Sensors](https://doi.org/10.1080/00401706.2025.2584479) | 2025 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fused Partial Gromov-Wasserstein for Structured Objects](https://arxiv.org/abs/2502.09934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generating surrogate temporal networks from mesoscale building blocks](https://doi.org/10.1038/s42005-025-02075-4) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Geometry matters: insights from Ollivier Ricci Curvature and Ricci Flow into representational alignment through Ollivier-Ricci Curvature and Ricci Flow](https://arxiv.org/abs/2501.00919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Attention Specialized Expert Fusion Model for Node Classification: Based on Cora and Pubmed Datasets](https://arxiv.org/abs/2507.15784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-based Molecular In-context Learning Grounded on Morgan Fingerprints](https://arxiv.org/abs/2502.05414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Canonical Correlation Analysis](https://arxiv.org/abs/2502.01780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphFusion3D: Dynamic Graph Attention Convolution with Adaptive Cross-Modal Transformer for 3D Object Detection](https://arxiv.org/abs/2512.02991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

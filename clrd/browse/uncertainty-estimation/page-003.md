@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aware of Being Unaware: Are Artificial Intelligence Systems Conscious?](https://doi.org/10.5281/zenodo.25300936) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://doi.org/10.1109/access.2026.3748381) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models](https://arxiv.org/abs/2605.08110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,8 +43,10 @@
 | [Benchmarking LLM abilities on postdoc-level natural science problems](https://arxiv.org/abs/2611.24321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://doi.org/10.3847/1538-4357/aea14e) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Betting on Truth: Shaping LLM Metacognitive Confidence through Game-Theoretic Incentives and Batch Contrast](https://arxiv.org/abs/2612.23649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Between the Layers Lies the Truth: Uncertainty Estimation in LLMs Using Intra-Layer Local Information Scores](https://arxiv.org/abs/2603.22299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Accuracy: Benchmarking Uncertainty Quantification in Retinal Disease Screening](https://arxiv.org/abs/2611.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond accuracy: knowledge, clinical reasoning, and uncertainty recognition of large language models in psychiatry](https://doi.org/10.1186/s12888-026-08956-4) | 2026 | BMC Psychiatry | — | — | Metadata verified | metadata_api |
 | [Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models](https://arxiv.org/abs/2611.30059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Boundary Noise: Aggregated Aleatoric Uncertainty Fails to Capture Presence Ambiguity in 3D Lung Nodule Segmentation](https://arxiv.org/abs/2608.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge](https://arxiv.org/abs/2607.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Confidence is Not Reliability: Rethinking MC Dropout in Brain Tumour Segmentation](https://arxiv.org/abs/2606.19300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence is the key: how conformal prediction enhances the generative design of permeable peptides](https://arxiv.org/abs/2605.05770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Laundering in Agent Systems: Why Uncertainty Needs a Latent Carrier](https://arxiv.org/abs/2606.20662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence Matters: Uncertainty Quantification and Precision Assessment of Deep Learning-based CMR Biomarker Estimates Using Scan-rescan Data](https://doi.org/10.1109/isbi61048.2026.11515816) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Confidence-Uncertainty Boundary Calibration for Bayesian Deep Learning in Medical Image Analysis](https://arxiv.org/abs/2602.11973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confident at the moment of action: belief miscalibration in LLM play under hidden information](https://arxiv.org/abs/2608.24691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI](https://doi.org/10.1145/3806096.3844866) | 2026 | Proceedings of the ACM AI Leadership Summit | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conflict Forecasting via Conformal Prediction for Markov Processes](https://arxiv.org/abs/2604.25139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConformaDecompose: Explaining Uncertainty via Calibration Localization](https://arxiv.org/abs/2604.27149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

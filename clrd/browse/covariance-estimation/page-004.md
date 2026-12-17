@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Unified Adaptive Black-Litterman Mean-Variance Portfolio Management](https://arxiv.org/abs/2307.03391) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization of the Generalized Covariance Estimator in Noncausal Processes](https://arxiv.org/abs/2306.14653) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Precision versus Shrinkage: A Comparative Analysis of Covariance Estimation Methods for Portfolio Allocation](https://arxiv.org/abs/2305.11298) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privately Customizing Prefinetuning to Better Match User Data in Federated Learning](https://arxiv.org/abs/2302.09042) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Radar Clutter Covariance Estimation: A Nonlinear Spectral Shrinkage Approach](https://arxiv.org/abs/2302.02045) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random matrix theory and nested clustered portfolios on Mexican markets](https://doi.org/10.1142/s0129183124500980) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust empirical risk minimization via Newton&#x27;s method](https://arxiv.org/abs/2301.13192) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust estimation of position-dependent anisotropic diffusivity tensors from stochastic trajectories](https://doi.org/10.1021/acs.jpcb.3c00670.) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust variance-regularized risk minimization with concomitant scaling](https://arxiv.org/abs/2301.11584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Robust Covariance Estimation for High-dimensional Compositional Data with Application to Microbial Communities Analysis](https://arxiv.org/abs/2004.09018) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust estimation via generalized quasi-gradients](https://arxiv.org/abs/2005.14073) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust $k$-means Clustering for Distributions with Two Moments](https://arxiv.org/abs/2002.02339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Mean Estimation in High Dimensions via $\ell_0$ Minimization](https://arxiv.org/abs/2008.09239) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Mean Estimation on Highly Incomplete Data with Arbitrary Outliers](https://arxiv.org/abs/2008.08071) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Recovery of Sparse Nonnegative Weights from Mixtures of Positive-Semidefinite Matrices](https://arxiv.org/abs/2003.12005) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Sparse Bayesian Infinite Factor Models](https://arxiv.org/abs/2012.04315) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Structured Statistical Estimation via Conditional Gradient Type Methods](https://arxiv.org/abs/2007.03572) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust subgaussian estimation with VC-dimension](https://arxiv.org/abs/2004.11734) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

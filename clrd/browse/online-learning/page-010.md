@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Occam&#x27;s Razor in Residential PV-Battery Systems: Theoretical Interpretation, Practical Implications, and Possible Improvements](https://arxiv.org/abs/2411.18876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODEStream: A Buffer-Free Online Learning Framework with ODE-based Adaptor for Streaming Time Series Forecasting](https://arxiv.org/abs/2411.07413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OffLight: An Offline Multi-Agent Reinforcement Learning Framework for Traffic Signal Control](https://arxiv.org/abs/2411.06601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OML-AD: Online Machine Learning for Anomaly Detection in Time Series Data](https://arxiv.org/abs/2409.09742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [A Set of Essentials for Online Learning : CSE-SET](https://arxiv.org/abs/2303.14621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Analysis of Nonstochastic Delayed Feedback for Combinatorial Semi-Bandits, Linear Bandits, and MDPs](https://arxiv.org/abs/2305.08629) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aux-Drop: Handling Haphazard Inputs in Online Learning Using Auxiliary Dropouts](https://arxiv.org/abs/2303.05155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bandit Online Learning in Merely Coherent Games with Multi-Point Pseudo-Gradient Estimate](https://arxiv.org/abs/2303.16430) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

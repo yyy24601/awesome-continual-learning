@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Class-Token Transformer for Multitask Self-supervised Music Information Retrieval](https://arxiv.org/abs/2507.12996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-frequency Neural Born Iterative Method for Solving 2-D Inverse Scattering Problems](https://doi.org/10.1109/tci.2025.3607150) | 2025 | IEEE Transactions on Computational Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-label Scene Classification for Autonomous Vehicles: Acquiring and Accumulating Knowledge from Diverse Datasets](https://arxiv.org/abs/2506.17101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Level Collaboration in Model Merging](https://arxiv.org/abs/2503.01268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-level Conflict-Aware Network for Multi-modal Sentiment Analysis](https://arxiv.org/abs/2502.09675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MultiMAE for Brain MRIs: Robustness to Missing Inputs Using Multi-Modal Masked Autoencoder](https://doi.org/10.1007/978-3-032-09513-8_55) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Assessment of Classroom Discourse Quality: A Text-Centered Attention-Based Multi-Task Learning Approach](https://arxiv.org/abs/2505.07902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Fake News Detection: MFND Dataset and Shallow-Deep Multitask Learning](https://arxiv.org/abs/2505.06796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Mixture of Low-Rank Experts for Sentiment Analysis and Emotion Recognition](https://arxiv.org/abs/2505.14143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Mode Process Control Using Multi-Task Inverse Reinforcement Learning](https://arxiv.org/abs/2505.21026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiple Wasserstein Gradient Descent Algorithm for Multi-Objective Distributional Optimization](https://arxiv.org/abs/2505.18765) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data](https://arxiv.org/abs/2511.09970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiTaskDeltaNet: Change Detection-based Image Segmentation for Operando ETEM with Application to Carbon Gasification Kinetics](https://arxiv.org/abs/2507.16803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Dense Prediction Fine-Tuning with Mixture of Fine-Grained Experts](https://doi.org/10.1145/3746027.3755586) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities](https://arxiv.org/abs/2509.24391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Kernel Prober](https://arxiv.org/abs/2502.07369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Loss vs. Specialized Optimization: A Comparative Analysis in Multi-Task Learning](https://arxiv.org/abs/2505.10347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniGenCoder: Merging Seq2Seq and Seq2Tree Paradigms for Unified Code Generation](https://arxiv.org/abs/2502.12490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes](https://arxiv.org/abs/2511.23332) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [United We Stand: Towards End-to-End Log-based Fault Diagnosis via Interactive Multi-Task Learning](https://arxiv.org/abs/2509.24364) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation](https://arxiv.org/abs/2512.07831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Rate-Distortion-Classification Representations for Lossy Compression](https://arxiv.org/abs/2504.09025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Speaker Embedding Free Target Speaker Extraction and Personal Voice Activity Detection](https://arxiv.org/abs/2501.03612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UnPuzzle: A Unified Framework for Pathology Image Analysis](https://arxiv.org/abs/2503.03152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unveiling the critical factors in crystal structure graph representation: a comparative analysis using streamlined MLPSets frameworks](https://arxiv.org/abs/2509.05712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Urban Representation Learning for Fine-grained Economic Mapping: A Semi-supervised Graph-based Approach](https://arxiv.org/abs/2505.11645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Urinary Tract Infection Detection in Digital Remote Monitoring: Strategies for Managing Participant-Specific Prediction Complexity](https://arxiv.org/abs/2502.17484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VADMamba: Exploring State Space Models for Fast Video Anomaly Detection](https://doi.org/10.1109/icme59968.2025.11209020) | 2025 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

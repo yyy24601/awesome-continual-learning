@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hands-off Image Editing: Language-guided Editing without any Task-specific Labeling, Masking or even Training](https://arxiv.org/abs/2502.10064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARE: an entity and relation centric evaluation framework for histopathology reports](https://arxiv.org/abs/2509.16326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harnessing Test-time Adaptation for NLU tasks Involving Dialects of English](https://arxiv.org/abs/2503.12858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HASD: Hierarchical Adaption for pathology Slide-level Domain-shift](https://arxiv.org/abs/2506.23673) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HAWK: A Hierarchical Workflow Framework for Multi-Agent Collaboration](https://arxiv.org/abs/2507.04067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEAL: Learning-Free Source Free Unsupervised Domain Adaptation for Cross-Modality Medical Image Segmentation](https://arxiv.org/abs/2511.17958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Muscle Anatomy-aware Geometric Deep Learning for sEMG-based Gesture Decoding](https://arxiv.org/abs/2510.17660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation](https://arxiv.org/abs/2507.23334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Regression Distance](https://arxiv.org/abs/2501.10617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MVTD: A Benchmark Dataset for Maritime Visual Object Tracking](https://arxiv.org/abs/2506.02866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MVT: Mask-Grounded Vision-Language Models for Taxonomy-Aligned Land-Cover Tagging](https://arxiv.org/abs/2509.18693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating through the hidden embedding space: steering LLMs to improve mental health assessment](https://arxiv.org/abs/2510.16373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

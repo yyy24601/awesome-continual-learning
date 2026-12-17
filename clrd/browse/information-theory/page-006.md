@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data Encoding For Healthcare Data Democratisation and Information Leakage Prevention](https://arxiv.org/abs/2305.03710) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Variational Multivariate Information Bottleneck -- A Framework for Variational Losses](https://arxiv.org/abs/2310.03311) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing a Hybrid Neural System to Learn Real-world Crack Segmentation from Fractal-based Simulation](https://arxiv.org/abs/2309.09637) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangled Information Bottleneck guided Privacy-Protective JSCC for Image Transmission](https://arxiv.org/abs/2309.10263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangled Representation Learning with Transmitted Information Bottleneck](https://arxiv.org/abs/2311.01686) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Information Bottleneck for a Primitive Gaussian Diamond MIMO Channel](https://arxiv.org/abs/2305.04559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Encoding and Decoding of Information for Split Learning in Mobile-Edge Computing: Leveraging Information Bottleneck Theory](https://arxiv.org/abs/2309.02787) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Multimodal Information Bottleneck for Multimodality Classification](https://arxiv.org/abs/2311.01066) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient algorithms for quantum information bottleneck](https://doi.org/10.22331/q-2023-03-02-936) | 2023 | Quantum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Sparsity-Inducing Categorical Prior Improves Robustness of the Information Bottleneck](https://arxiv.org/abs/2203.02592) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Autoregressive Coding for Graph Neural Recommendation](https://arxiv.org/abs/2205.09489) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Physics of Deep Neural Networks: Initialization toward Optimal Channels](https://arxiv.org/abs/2212.01744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Oriented Communication for Edge Video Analytics](https://arxiv.org/abs/2211.14049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Compound Information Bottleneck Outlook](https://arxiv.org/abs/2205.04567) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Distributed Information Bottleneck reveals the explanatory structure of complex systems](https://arxiv.org/abs/2204.07576) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Information Bottleneck Principle in Corporate Hierarchies](https://arxiv.org/abs/2210.14861) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Lack of Convexity of the Relevance-Compression Function](https://arxiv.org/abs/2204.10957) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The learning phases in NN: From Fitting the Majority to Fitting a Few](https://arxiv.org/abs/2202.08299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

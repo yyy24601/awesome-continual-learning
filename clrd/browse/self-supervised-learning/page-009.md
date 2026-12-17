@@ -134,7 +134,7 @@
 | [Preventing Latent Rehearsal Decay in Online Continual SSL with SOLAR](https://arxiv.org/abs/2604.10586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRIMED: Adaptive Modality Suppression for Referring Audio-Visual Segmentation via Biased Competition](https://doi.org/10.1145/3767308.3835191) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PrimiTok: Learning to Diversify and Allocate Primitives for Visual Tokenization](https://arxiv.org/abs/2611.29311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Principal Component Analysis-Based Terahertz Self-Supervised Denoising and Deblurring Deep Neural Networks](https://arxiv.org/abs/2601.12149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Principal Component Analysis-Based Terahertz Self-Supervised Denoising and Deblurring Deep Neural Networks](https://doi.org/10.1063/5.0356732) | 2026 | Journal of Applied Physics | — | — | Metadata verified | metadata_api |
 | [Prior-Fitted and Frozen Scorers for Multimodal Contrastive Learning](https://arxiv.org/abs/2610.14770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prior-guided Hierarchical Instance-pixel Contrastive Learning for Ultrasound Speckle Noise Suppression](https://arxiv.org/abs/2602.13831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Latent Composition Consistency for Single-Image Reflection Removal](https://arxiv.org/abs/2606.31513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

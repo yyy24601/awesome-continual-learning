@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Covariance Estimation for Matrix-variate Data via Fixed-rank Core Covariance Geometry](https://arxiv.org/abs/2512.01070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Regression based on Basis Expansion](https://arxiv.org/abs/2502.15416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Scattering Transforms](https://arxiv.org/abs/2511.08878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance test for discretely observed functional data: when and how it works?](https://arxiv.org/abs/2507.04962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Compression with Noise Suppression for Inference under Noisy Covariance](https://arxiv.org/abs/2508.14021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differential Density Analysis in Single-Cell Genomics Using Specially Designed Exponential Families](https://arxiv.org/abs/2510.24948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differential Privacy in Kernelized Contextual Bandits via Random Projections](https://arxiv.org/abs/2507.13639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-based mass map reconstruction from weak lensing data](https://arxiv.org/abs/2502.04158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-free Bounds for Covariance Estimation with Tensor-Train Structure](https://arxiv.org/abs/2510.08174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Online covariance estimation for stochastic gradient descent under Markovian sampling](https://arxiv.org/abs/2308.01481) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Robust Mean Estimation](https://arxiv.org/abs/2310.15932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Utility of Equal Batch Sizes for Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2303.07706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Unified Adaptive Black-Litterman Mean-Variance Portfolio Management](https://arxiv.org/abs/2307.03391) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimization of the Generalized Covariance Estimator in Noncausal Processes](https://arxiv.org/abs/2306.14653) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Precision versus Shrinkage: A Comparative Analysis of Covariance Estimation Methods for Portfolio Allocation](https://arxiv.org/abs/2305.11298) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privately Customizing Prefinetuning to Better Match User Data in Federated Learning](https://arxiv.org/abs/2302.09042) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Radar Clutter Covariance Estimation: A Nonlinear Spectral Shrinkage Approach](https://arxiv.org/abs/2302.02045) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random matrix theory and nested clustered portfolios on Mexican markets](https://doi.org/10.1142/s0129183124500980) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Agentic AI Meets Integrated Sensing and Communication](https://arxiv.org/abs/2608.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Complexity Becomes Elementary: How Intelligence Evolves by Transforming the Fundamental Units of Its Own Reasoning](https://doi.org/10.5281/zenodo.24973587) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Labels Are Scarce: Rethinking GitHub Issue Classification](https://arxiv.org/abs/2612.04975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where, How, and When: Query-Guided Grounding for Video Understanding](https://arxiv.org/abs/2610.21422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://doi.org/10.1109/cicn70047.2026.11594255) | 2026 | IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Which Tasks Survive Self-Supervised Learning?](https://arxiv.org/abs/2609.38393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World Action Critic (WAC) Model: Joint Foresight and Criticism for Policy Learning](https://arxiv.org/abs/2610.22825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You Don&#x27;t Need To Train: Agentic Heuristic Learning Studio for Executable Human Activity Recognition](https://doi.org/10.1145/3798063.3837307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Your Hypergradient is Skewed: Antithetic Neumann Estimation for Bilevel Optimization](https://arxiv.org/abs/2611.15895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Flow Two-Sample Tests](https://arxiv.org/abs/2607.21542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AbideGym: Turning Static RL Worlds into Adaptive Challenges](https://arxiv.org/abs/2509.21234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Parameter Initialization in Quantum Chemical Simulations via LSTM-FC-VQE](https://doi.org/10.1109/access.2025.3628966) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [Federated Neural Architecture Search with Model-Agnostic Meta Learning](https://doi.org/10.1109/bigdata66926.2025.11400845) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Self-Supervised Learning for One-Shot Cross-Modal and Cross-Imaging Technique Segmentation](https://arxiv.org/abs/2503.23507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHC: A Hierarchical Clustered Federated Learning Framework for Satellite Networks](https://doi.org/10.1109/globecom59602.2025.11432605) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fed-REACT: Federated Representation Learning for Heterogeneous and Evolving Data](https://arxiv.org/abs/2509.07198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedStrategist: A Meta-Learning Framework for Adaptive and Robust Aggregation in Federated Learning](https://arxiv.org/abs/2507.14322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Learning for Industrial Time Series: A Comparative Analysis Using the Example of Screw-Fastening Process Monitoring](https://arxiv.org/abs/2506.13909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Learning of a Graph-Based Neural Network Model Without Backpropagation](https://doi.org/10.30837/0135-1710.2025.187.103) | 2025 | Management Information System and Devises | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Load Forecasting Under Data Scarcity in Smart Grids: A Meta-Learning Approach](https://doi.org/10.3390/en18030742) | 2025 | Energies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Vision-Language Action-Incremental Policy Learning](https://arxiv.org/abs/2504.15517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Robot Policies While Maintaining User Privacy](https://arxiv.org/abs/2509.18311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fit Pixels, Get Labels: Meta-learned Implicit Networks for Image Segmentation](https://doi.org/10.1007/978-3-032-04947-6_19) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow to Learn: Flow Matching on Neural Network Parameters](https://arxiv.org/abs/2503.19371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fodor and Pylyshyn&#x27;s Legacy: Still No Human-like Systematic Compositionality in Neural Networks](https://arxiv.org/abs/2506.01820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

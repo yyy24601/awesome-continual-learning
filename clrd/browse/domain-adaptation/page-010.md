@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation for Image Classification of Defects in Semiconductor Manufacturing](https://arxiv.org/abs/2506.15260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation for Japanese Sentence Embeddings with Contrastive Learning based on Synthetic Sentence Generation](https://arxiv.org/abs/2503.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation for Multi-label Image Classification: a Discriminator-free Approach](https://arxiv.org/abs/2505.14333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Ulcerative Colitis Severity Estimation Using Patient-Level Diagnoses](https://arxiv.org/abs/2509.14573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Framework for Turning Movement Count Estimation with Limited Data](https://arxiv.org/abs/2503.20113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation from Generated Multi-Weather Images for Unsupervised Maritime Object Classification](https://arxiv.org/abs/2501.15503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [GTPBD: A Fine-Grained Global Terraced Parcel and Boundary Dataset](https://arxiv.org/abs/2507.14697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Half a Million M Dwarf Stars Characterized Using Domain-Adapted Spectral Analysis](https://arxiv.org/abs/2502.01910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HalluShift++: Bridging Language and Vision through Internal Representation Shifts for Hierarchical Hallucinations in MLLMs](https://arxiv.org/abs/2512.07687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hands-off Image Editing: Language-guided Editing without any Task-specific Labeling, Masking or even Training](https://arxiv.org/abs/2502.10064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HARE: an entity and relation centric evaluation framework for histopathology reports](https://arxiv.org/abs/2509.16326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harnessing Test-time Adaptation for NLU tasks Involving Dialects of English](https://arxiv.org/abs/2503.12858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

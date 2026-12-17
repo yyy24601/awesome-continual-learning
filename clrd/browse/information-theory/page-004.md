@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaterVIB: Learning Minimal Sufficient Watermark Representations via Variational Information Bottleneck](https://arxiv.org/abs/2602.21508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Breaks in Multi-Image Schema Application? Factorial Oracle Interventions Reveal an Instance-Information Bottleneck](https://doi.org/10.23919/fruct72713.2026.11787757) | 2026 | 40th Conference of Open Innovations Association (FRUCT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [What Fits (Into Few Tokens) Doesn&#x27;t Overfit: Compression and Generalization in ML Research Agents](https://arxiv.org/abs/2606.11045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Should an Information Bottleneck Encoder Learn? Separating Representation Learning from Rate Control](https://arxiv.org/abs/2610.36255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Can You Trust Neural Critics? Auditing Mutual Information Estimates of Higher-Order Epistasis in Protein Language Models](https://arxiv.org/abs/2611.09046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](https://arxiv.org/abs/2607.16133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Efficient Communication Explains Convexity](https://arxiv.org/abs/2602.02821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [The Algebraic Representation Transformer: Distilling Semantic Invariance from Redundant Corpora](https://doi.org/10.5281/zenodo.18064616) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Exploratory Study on the Relationship Between the Failure of Distance Metrics in High-Dimensional Space and Emergent Phenomena](https://arxiv.org/abs/2504.08807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token Communication in the Era of Large Models: An Information Bottleneck-Based Approach](https://arxiv.org/abs/2507.01728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topic Identification in LLM Input-Output Pairs through the Lens of Information Bottleneck](https://arxiv.org/abs/2509.03533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology Enhanced MARL for Multi-Agent Cooperative Decision-Making of CAVs](https://arxiv.org/abs/2507.12110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Continuous Neurocognitive Monitoring: Integrating Speech AI with Relational Graph Transformers for Rare Neurological Diseases](https://arxiv.org/abs/2512.04938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Robust Signed Graph Learning through Joint Input-Target Denoising](https://arxiv.org/abs/2510.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Comprehensive Information-theoretic Multi-view Learning](https://arxiv.org/abs/2509.02084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Efficient VLMs: Information-Theoretic Driven Compression via Adaptive Structural Pruning](https://arxiv.org/abs/2511.19518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

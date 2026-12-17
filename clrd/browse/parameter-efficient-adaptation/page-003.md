@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BoostLLM: Boosting-inspired LLM Fine-tuning for Few-shot Tabular Classification](https://arxiv.org/abs/2605.06117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BoostLoRA: Growing Effective Rank by Boosting Adapters](https://arxiv.org/abs/2604.27308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BORIS: Bot Obviously Re-wrItes SBML. Automated Generation of Biologically Grounded Pathway Annotations from SBML via Code-Specialized LLM](https://doi.org/10.82537/eut-73_14) | 2026 | EUt Academic Press | — | — | Metadata verified | metadata_api |
+| [BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BQ-LoRA: Binary-Quantized Low-Rank Adapters as Implicit Regularizers for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2611.22334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking Information Islands in Sparse Tuning via Small-World Connectivity](https://arxiv.org/abs/2610.41665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers](https://arxiv.org/abs/2611.09652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation](https://arxiv.org/abs/2611.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Semantic Gap in 6G: Tiny Language Models Under the Latency-Accuracy-Size Trilemma](https://arxiv.org/abs/2607.03246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,6 +121,7 @@
 | [CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation](https://arxiv.org/abs/2612.16596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CSULoRA: Closest Safe Update Low-Rank Adaptation](https://arxiv.org/abs/2605.30640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CT-CLIP Representations for Multimodal Lung Cancer Survival Prediction](https://arxiv.org/abs/2607.08503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation](https://arxiv.org/abs/2602.13055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Guided LoRA: Matching Full Fine-Tuning in Function Space](https://arxiv.org/abs/2603.29824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem](https://doi.org/10.1145/3830454.3832588) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [ECGJev: Question-Conditioned Option Scoring for 12-Lead ECG Interpretation](https://arxiv.org/abs/2611.02041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECGQuest: Benchmarking and Fine-Tuning Language Models for Electrocardiography](https://arxiv.org/abs/2608.30893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Echo-LoRA: Parameter-Efficient Fine-Tuning via Cross-Layer Representation Injection](https://arxiv.org/abs/2605.08177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECS: Error-Clustered Steering for Post-Training Correction of Language Models](https://arxiv.org/abs/2612.17915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Edge-Deployable LLM Fine-Tuning on a Single GPU for Telecom Network Troubleshooting](https://arxiv.org/abs/2607.02523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edit2Interp: Adapting Image Foundation Models from Spatial Editing to Video Frame Interpolation with Few-Shot Learning](https://arxiv.org/abs/2603.15003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective LoRA Adapter Routing using Task Representations](https://arxiv.org/abs/2601.21795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective User-defined Keyword Spotting with Dual-stage Matching, Multi-modal Enrollment, and Continual Adaptation](https://doi.org/10.1109/taslpro.2026.3695299) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Adaptation of LLMs for Hate Speech Detection in Low-Resource Languages: A Comparative Study on Roman Urdu](https://doi.org/10.1109/ibcast71075.2026.11761662) | 2026 | 23rd International Bhurban Conference on Applied Sciences and Technology (IBCAST) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Adversarial Training via Criticality-Aware Fine-Tuning](https://arxiv.org/abs/2604.12780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SCDP: Learning Humanoid Locomotion from Partial Observations via Mixed-Observation Distillation](https://arxiv.org/abs/2603.09574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Schrödinger-Bass Bridge Barycenter Models for Measure-Valued Data](https://arxiv.org/abs/2610.29227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Schrödinger bridges with jumps for time series generation](https://doi.org/10.3934/fmf.2026.100090) | 2026 | Frontiers of Mathematical Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Schrödingerization based quantum algorithms for regularized Wasserstein proximal operators](https://arxiv.org/abs/2606.28752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCLAP: Temporal structural alignment improves localization in long-form audio](https://arxiv.org/abs/2611.12124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scores Know Bobs Voice: Speaker Impersonation Attack](https://arxiv.org/abs/2603.02781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCOT: Soft Correspondence via Optimal Transport for Multi-Source Cross-City Transfer](https://arxiv.org/abs/2604.07383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Test-Time Adaptation for Anomaly Segmentation via Topology-Aware Optimal Transport Chaining](https://arxiv.org/abs/2601.20333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery](https://arxiv.org/abs/2608.02883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Assisted Event Stream Visual Place Recognition via Multi-Scale Spatiotemporal Optimal Transport](https://arxiv.org/abs/2611.01558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TextFake: Benchmarking AI-Generated Image Detection on Text-Rich Images](https://arxiv.org/abs/2606.01050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [textGrain: Entropy-Calibrated Watermarking for Language Model Text](https://arxiv.org/abs/2612.12290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-guided flow matching enables sample-efficient crystal structure generation](https://arxiv.org/abs/2609.01076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval](https://arxiv.org/abs/2603.12711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

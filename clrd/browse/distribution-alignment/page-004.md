@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuum-marginal optimal transport: a mesh-free kernel method](https://arxiv.org/abs/2604.24226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control-Anchored Residual Flow Matching Conditioned on Gene Geometry for Virtual Cell Perturbation Modeling](https://arxiv.org/abs/2608.06824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Laguerre Tessellation: Semi-discrete Optimal Transport Over Control Systems](https://doi.org/10.1109/lcsys.2026.3741511) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Controlla: Learning Controllability via Graph-Constrained Latent Geometry](https://arxiv.org/abs/2605.16603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Framework for Monotone Discretizations of Prescribed Jacobian Equations on Unbounded Subsets of Euclidean Space](https://arxiv.org/abs/2612.12322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing](https://arxiv.org/abs/2611.32407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence-based Distributional Alignment for Large Language Models](https://arxiv.org/abs/2603.13305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2605.29977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Common Information and Exact Channel Synthesis for Correlated Gaussian Sources](https://arxiv.org/abs/2608.26012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Optimal Transport by Matching](https://arxiv.org/abs/2610.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

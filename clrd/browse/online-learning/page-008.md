@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online model learning with data-assimilated reservoir computers](https://doi.org/10.1007/978-3-031-97567-7_5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimal Parameter Compensation method of High-dimensional PID Controller for Robust stability](https://arxiv.org/abs/2504.14486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives](https://arxiv.org/abs/2509.11236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization with Unknown Time-varying Parameters](https://arxiv.org/abs/2503.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Automatic AI Model Selection for Wireless Systems: Online Learning via Digital Twinning](https://arxiv.org/abs/2406.15819) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic design optimization of preference-based subjective evaluation with online learning in crowdsourcing environment](https://arxiv.org/abs/2403.06100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic question generation for propositional logical equivalences](https://arxiv.org/abs/2405.05513) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoRAG-HP: Automatic Online Hyper-Parameter Tuning for Retrieval-Augmented Generation](https://arxiv.org/abs/2406.19251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

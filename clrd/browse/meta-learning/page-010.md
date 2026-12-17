@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Concept: Dynamic Risk Assessment for AI-Controlled Robotic Systems](https://arxiv.org/abs/2401.14147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained Meta Agnostic Reinforcement Learning](https://arxiv.org/abs/2406.14047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive-Adversarial and Diffusion: Exploring pre-training and fine-tuning strategies for sulcal identification](https://arxiv.org/abs/2405.19204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative Meta-Learning with Gradient Augmentation](https://arxiv.org/abs/2406.04639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPT: Competence-progressive Training Strategy for Few-shot Node Classification](https://arxiv.org/abs/2402.00450) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature Augmented Manifold Embedding and Learning](https://arxiv.org/abs/2403.14813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DASA: Delay-Adaptive Multi-Agent Stochastic Approximation](https://doi.org/10.1109/cdc56724.2024.10886380) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data-Driven Performance Guarantees for Classical and Learned Optimizers](https://arxiv.org/abs/2404.13831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient and Robust Task Selection for Meta-Learning](https://arxiv.org/abs/2405.07083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralised Traffic Incident Detection via Network Lasso](https://arxiv.org/abs/2402.18167) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Multimedia Data Sharing in IoV: A Learning-based Equilibrium of Supply and Demand](https://doi.org/10.1109/tvt.2023.3322270) | 2024 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep self-supervised learning with visualisation for automatic gesture recognition](https://arxiv.org/abs/2406.12440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Transductive Outlier Detection](https://arxiv.org/abs/2404.03495) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,10 +204,3 @@
 | [Few-Shot Image Recognition by Predicting Parameters from Activations](https://arxiv.org/abs/1706.03466) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Meta-SGD: Learning to Learn Quickly for Few-Shot Learning](https://arxiv.org/abs/1707.09835) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Optimize](https://arxiv.org/abs/1606.01885) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAML: Fast Context Adaptation via Meta-Learning](https://arxiv.org/abs/1810.03642) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learned optimizers that outperform SGD on wall-clock and validation loss](https://arxiv.org/abs/1810.10180) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Learn without Gradient Descent by Gradient Descent](http://proceedings.mlr.press/v70/chen17e/chen17e.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Meta-Learning for Semi-Supervised Few-Shot Classification](https://openreview.net/forum?id=HJcSzz-CZ) | 2018 (hint) | Unknown | — | — | Candidate | — |
-| [Meta-Learning with Memory-Augmented Neural Networks](http://proceedings.mlr.press/v48/santoro16.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Online gradient-based mixtures for transfer modulation in meta-learning](https://arxiv.org/abs/1812.06080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [OPTIMIZATION AS A MODEL FOR FEW-SHOT LEARNING](https://openreview.net/pdf?id=rJY0-Kcll) | 2017 (hint) | Unknown | — | — | Candidate | — |

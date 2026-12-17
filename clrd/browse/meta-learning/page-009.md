@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Offline Reinforcement Learning for Mobility Robustness Optimization](https://arxiv.org/abs/2506.22793) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Offline Safe Policy Optimization From Heterogeneous Feedback](https://arxiv.org/abs/2512.20173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On-device edge learning for IoT data streams: a survey](https://arxiv.org/abs/2502.17788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Class Domain Adaptation via Meta-Learning](https://arxiv.org/abs/2501.13052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Model, Two Minds: A Context-Gated Graph Learner that Recreates Human Biases](https://arxiv.org/abs/2509.08705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online inductive learning from answer sets for efficient reinforcement learning exploration](https://arxiv.org/abs/2501.07445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning-guided Learning Rate Adaptation via Gradient Alignment](https://arxiv.org/abs/2506.08419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Online Meta-learning for AutoML in Real-time (OnMAR)](https://arxiv.org/abs/2502.20279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Only Send What You Need: Learning to Communicate Efficiently in Federated Multilingual Machine Translation](https://doi.org/10.1109/taslpro.2025.3564854) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Convergence of Adam-Type Algorithm for Bilevel Optimization under Unbounded Smoothness](https://arxiv.org/abs/2503.03908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Performance of Unmanned Aerial Vehicles with MIMO VLC](https://doi.org/10.1109/icc52391.2025.11161036) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OntoTune: Ontology-Driven Learning for Query Optimization with Convolutional Models](https://arxiv.org/abs/2511.06780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [CoLLEGe: Concept Embedding Generation for Large Language Models](https://arxiv.org/abs/2403.15362) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional learning of functions in humans and machines](https://arxiv.org/abs/2403.12201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concept: Dynamic Risk Assessment for AI-Controlled Robotic Systems](https://arxiv.org/abs/2401.14147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Meta Agnostic Reinforcement Learning](https://arxiv.org/abs/2406.14047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive-Adversarial and Diffusion: Exploring pre-training and fine-tuning strategies for sulcal identification](https://arxiv.org/abs/2405.19204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperative Meta-Learning with Gradient Augmentation](https://arxiv.org/abs/2406.04639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CPT: Competence-progressive Training Strategy for Few-shot Node Classification](https://arxiv.org/abs/2402.00450) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature Augmented Manifold Embedding and Learning](https://arxiv.org/abs/2403.14813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DASA: Delay-Adaptive Multi-Agent Stochastic Approximation](https://doi.org/10.1109/cdc56724.2024.10886380) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Data-Driven Performance Guarantees for Classical and Learned Optimizers](https://arxiv.org/abs/2404.13831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Efficient and Robust Task Selection for Meta-Learning](https://arxiv.org/abs/2405.07083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralised Traffic Incident Detection via Network Lasso](https://arxiv.org/abs/2402.18167) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

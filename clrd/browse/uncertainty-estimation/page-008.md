@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Protection Levels for Vision-Based Pose Estimation](https://doi.org/10.1109/dasc70579.2026.11787967) | 2026 | AIAA DATC/IEEE 45th Digital Avionics Systems Conference (DASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Provably Guaranteed Polytopic Uncertainty Quantification for SLAM](https://doi.org/10.15607/rss.2026.xxii.053) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions](https://arxiv.org/abs/2611.39398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PUC: Posterior Uncertainty Calibration for Training-Free Diffusion Guidance](https://doi.org/10.1145/3862739.3863326) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [Puzzle it Out: Local-to-Global World Model for Offline Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.07463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series](https://doi.org/10.5281/zenodo.24555263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PYRA and MYTHRA: new statistical analysis for image reconstruction](https://doi.org/10.1117/12.3095958) | 2026 | Optical and Infrared Interferometry and Imaging X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QED corrections to neutron and nuclear $β$-decay at order $α^2$](https://arxiv.org/abs/2611.34804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Q-Hawkeye: Reliable Visual Policy Optimization for Image Quality Assessment](https://arxiv.org/abs/2601.22920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quality Diversity for Reliable Data Driven Time-Use Optimization](https://arxiv.org/abs/2608.05230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantification of Uncertainty with Adversarial Models in Medical Image Segmentation](https://arxiv.org/abs/2606.18860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Epistemic Uncertainty in Diffusion Models](https://arxiv.org/abs/2602.09170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying parameter and predictive uncertainty with generalised profiling](https://arxiv.org/abs/2612.21320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Quantifying Uncertainty in AI Visibility: A Statistical Framework for Generative Search Measurement](https://arxiv.org/abs/2603.08924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying uncertainty in physics-based predictions of rare-isotope production cross sections via Bayesian-inspired model averaging across nuclear mass tables](https://doi.org/10.1103/rd5c-4m5w) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -42,6 +54,7 @@
 | [ReDAct: Uncertainty-Aware Deferral for LLM Agents](https://arxiv.org/abs/2604.07036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReDiff: Reliability-Guided Diffusion for Trustworthy Ultra-Low-Field to High-Field MRI Synthesis](https://arxiv.org/abs/2603.11325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reflective-Verification Use of Generative AI and Independent Performance After Accounting Learning: A Three-Arm Randomized Experiment](https://doi.org/10.6084/m9.figshare.35320918) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regional Response Estimation and Joint Predictive Uncertainty in Synthetic Cerebral Perfusion Maps: A Controlled Denominator and Distribution-Shift Audit](https://doi.org/10.21203/rs.3.rs-12113527/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [SpanUQ: Span-Level Uncertainty Quantification for Large Language Model Generation](https://arxiv.org/abs/2607.05721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPARC: Single-Pass Scaling for Motion Forecasting with Conformal Bayesian Last Layers](https://arxiv.org/abs/2608.20802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Gain Radio Map Reconstruction With Geometry Priors and Uncertainty-Guided Measurement Selection](https://arxiv.org/abs/2604.05788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse MLLM Anchors, Dense Adaptation: Breaking the Self-Referential Loop in Wild Test-Time Adaptation](https://arxiv.org/abs/2609.17040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Regression under Correlation and Weak Signals: A Reproducible Benchmark of Classical and Bayesian Methods](https://arxiv.org/abs/2605.00835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Lifting for Dense Prediction](https://arxiv.org/abs/2610.00017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatially-Adaptive Conformal Graph Transformer for Indoor Localization in Wi-Fi Driven Networks](https://doi.org/10.1109/icc59461.2026.11587613) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spatio-Temporal Attention Graph Neural Network: Explaining Causalities With Attention](https://doi.org/10.1109/access.2026.3702352) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spectral Handling and Estimation of AGN Parameters (SHEAP), The first AGN fitting GPU-based code](https://arxiv.org/abs/2606.03934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Similarity Weights for Adaptive Conformal Prediction: A Bias-Variance Account and a Benchmark](https://arxiv.org/abs/2606.15950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spending Scarce Confirmatory PET Measurements: Target-Aligned Validation in A4/LEARN](https://arxiv.org/abs/2608.22223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spherical Spatial Autoregressive Model for Spherically Embedded Spatial Data](https://arxiv.org/abs/2601.16385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiking Graph Predictive Coding for Reliable OOD Generalization](https://arxiv.org/abs/2602.19392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPIRIT: Perceptive Shared Autonomy for Robust Robotic Manipulation under Deep Learning Uncertainty](https://arxiv.org/abs/2603.05111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Split Conformal Prediction with Label-Shift-Adjusted Bayesian Scores](https://arxiv.org/abs/2609.12386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SQUAD: Scalable Quorum Adaptive Decisions via ensemble of early exit neural networks](https://arxiv.org/abs/2601.22711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

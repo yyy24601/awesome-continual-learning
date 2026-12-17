@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry](https://arxiv.org/abs/2612.15332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating residual foregrounds and systematic errors in SKA1-Low AA&#42; EoR observations via Bayesian Gaussian Process Regression](https://doi.org/10.1088/1475-7516/2026/11/026) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MKG-CARE: Case-Aware Reasoning with Multimodal Knowledge Graphs for Explainable Medical Image Diagnosis](https://doi.org/10.1145/3799682.3840673) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MMCAformer: Macro-Micro Cross-Attention Transformer for Traffic Speed Prediction with Microscopic Connected Vehicle Driving Behavior](https://arxiv.org/abs/2602.16730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mobile Network Control with a World Model](https://doi.org/10.1109/noms69089.2026.11668257) | 2026 | NOMS - IEEE Network Operations and Management Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MoCCA: A Movable Circle Probability of Collision Approximation](https://arxiv.org/abs/2605.13125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-based retrieval of four years of JWST/NIRCam wavefronts](https://doi.org/10.1017/pasa.2026.10281) | 2026 | Publications of the Astronomical Society of Australia | — | — | Metadata verified | metadata_api |
+| [Model-independent constraints on generalized FLRW consistency relations with bootstrap-based symbolic regression](https://doi.org/10.1103/jy1h-5zt1) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modeling Doppler Shifts in Radial-Velocity Data with Deep Learning toward Earth-mass Exoplanet Detection](https://doi.org/10.1051/0004-6361/202659375) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modeling Local Ambiguity and Global Structure for Robust Vertebral Landmark Localization](https://doi.org/10.1145/3862739.3863210) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Modelling scintillation in Fast Radio Bursts](https://arxiv.org/abs/2611.27527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Diffusion Models for Structured Visual Recognition](https://arxiv.org/abs/2606.22702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures](https://arxiv.org/abs/2612.01905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +57,7 @@
 | [Next-to-next-to-leading order event generation for $t\bar{t}H$ production with approximate two-loop amplitude](https://doi.org/10.1007/jhep06%282026%29070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neyshekar: An Open Persian Read-Speech Corpus for Automatic Speech Recognition](https://arxiv.org/abs/2609.14542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://arxiv.org/abs/2605.15470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise Warm-up and Confidence Calibration in Residual Networks](https://arxiv.org/abs/2612.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Non-Gaussian Uncertainty Estimation via Semi-nonparametric Density](https://arxiv.org/abs/2604.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Normalizing Flow-Based Bayesian Parameter Estimation for Noisy Quantum States](https://arxiv.org/abs/2609.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions](https://arxiv.org/abs/2603.24524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,6 +67,7 @@
 | [NRHJSur3dq8: a spectral numerical-relativity surrogate family for non-eccentric aligned-spin binary-black-hole waveforms](https://arxiv.org/abs/2609.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nuclear-physics-guided Gaussian Processes](https://arxiv.org/abs/2609.11714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication](https://arxiv.org/abs/2611.14521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NuzhatKhan164/tomato-lab-to-field: v1.0.1 – archived release](https://doi.org/10.5281/zenodo.25232471) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Observing the Peculiar Acceleration of our Solar System with Quasar Proper Motions](https://doi.org/10.1051/0004-6361/202660989) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OLU-DRNet: Source Code for Ordinal Learning and Uncertainty-Guided CNN-Transformer with Attention-Pooled Retinal Tokens for Diabetic Retinopathy Severity Grading](https://doi.org/10.5281/zenodo.25076768) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -192,15 +204,3 @@
 | [Prompt PerturbAItions: Mechanisms of LLM Response Inconsistencies](https://arxiv.org/abs/2605.30913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagating the prior from far to near offset: A self-supervised diffusion framework for progressively recovering near-offsets of towed-streamer data](https://arxiv.org/abs/2602.01909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagation-Consistent Wireless Environment Digital Twin Construction Under Sparse Measurements](https://arxiv.org/abs/2605.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Protection Levels for Vision-Based Pose Estimation](https://doi.org/10.1109/dasc70579.2026.11787967) | 2026 | AIAA DATC/IEEE 45th Digital Avionics Systems Conference (DASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Provably Guaranteed Polytopic Uncertainty Quantification for SLAM](https://doi.org/10.15607/rss.2026.xxii.053) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions](https://arxiv.org/abs/2611.39398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PUC: Posterior Uncertainty Calibration for Training-Free Diffusion Guidance](https://doi.org/10.1145/3862739.3863326) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [Puzzle it Out: Local-to-Global World Model for Offline Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.07463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series](https://doi.org/10.5281/zenodo.24555263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PYRA and MYTHRA: new statistical analysis for image reconstruction](https://doi.org/10.1117/12.3095958) | 2026 | Optical and Infrared Interferometry and Imaging X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [QED corrections to neutron and nuclear $β$-decay at order $α^2$](https://arxiv.org/abs/2611.34804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Q-Hawkeye: Reliable Visual Policy Optimization for Image Quality Assessment](https://arxiv.org/abs/2601.22920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quality Diversity for Reliable Data Driven Time-Use Optimization](https://arxiv.org/abs/2608.05230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantification of Uncertainty with Adversarial Models in Medical Image Segmentation](https://arxiv.org/abs/2606.18860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Epistemic Uncertainty in Diffusion Models](https://arxiv.org/abs/2602.09170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

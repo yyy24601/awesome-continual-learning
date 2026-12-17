@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automating Outlier Detection via Meta-Learning](https://arxiv.org/abs/2009.10606) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi](https://arxiv.org/abs/2005.00318) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Common-Knowledge Concept Recognition for SEVA](https://arxiv.org/abs/2003.11687) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images](https://arxiv.org/abs/2010.00291) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-lingual Semantic Role Labeling with Model Transfer](https://doi.org/10.1109/taslp.2020.3016127) | 2020 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EEV: A Large-Scale Dataset for Studying Evoked Expressions from Video](https://arxiv.org/abs/2001.05488) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography](https://doi.org/10.1016/j.nicl.2020.102459) | 2020 | NeuroImage: Clinical | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Ensemble Model with Batch Spectral Regularization and Data Blending for Cross-Domain Few-Shot Learning with Unlabeled Data](https://arxiv.org/abs/2006.04323) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Continual Learning with Weighted Inter-client Transfer](https://arxiv.org/abs/2003.03196) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Generalisation Guarantees for Continual Learning with Orthogonal Gradient Descent](https://arxiv.org/abs/2006.11942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How do eyes and brain search a randomly structured uninformative scene? Exploiting a basic interplay of attention and memory](https://arxiv.org/abs/2004.02873) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving cross-lingual model transfer by chunking](https://arxiv.org/abs/2002.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

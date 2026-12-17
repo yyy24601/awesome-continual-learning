@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -95,7 +96,7 @@
 | [Approximate Reverse-KL Transports for Reversible Jump MCMC](https://arxiv.org/abs/2512.12742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Principled Bayesian Framework for Training Binary and Spiking Neural Networks](https://arxiv.org/abs/2505.17962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A recursive Bayesian neural network for constitutive modeling of sands under monotonic and cyclic loading](https://arxiv.org/abs/2501.10088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Screening Framework for PFCD Using Bayesian Neural Networks and Ensemble Learning on MRI Images](https://doi.org/10.1109/ipmml68499.2025.11407385) | 2025 | International Conference on Image Processing, Multimedia Technology and Machine Learning (IPMML) | — | — | Metadata verified | metadata_api |
+| [A Screening Framework for PFCD Using Bayesian Neural Networks and Ensemble Learning on MRI Images](https://doi.org/10.1109/ipmml68499.2025.11407385) | 2025 | 2nd International Conference on Image Processing, Multimedia Technology and Machine Learning (IPMML) | — | — | Metadata verified | metadata_api |
 | [A Systematic Literature Review of Machine Learning Techniques for Observational Constraints in Cosmology](https://doi.org/10.3390/galaxies13050114) | 2025 | Galaxies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Three-Stage Bayesian Transfer Learning Framework to Improve Predictions in Data-Scarce Domains](https://arxiv.org/abs/2510.26541) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoBayes: A Compositional Framework for Generalized Variational Inference](https://arxiv.org/abs/2503.18608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Explore How to Inject Beneficial Noise in MLLMs](https://arxiv.org/abs/2511.12917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Efficient Quantification of Modeling Uncertainties with Differentiable Physics-Informed Machine Learning Architectures](https://arxiv.org/abs/2506.18247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factor Analysis with Correlated Topic Model for Multi-Modal Data](https://arxiv.org/abs/2504.18914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference](https://arxiv.org/abs/2509.01746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

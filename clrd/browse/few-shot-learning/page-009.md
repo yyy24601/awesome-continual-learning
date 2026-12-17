@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [P3P: Pseudo-3D Pre-training for Scaling 3D Voxel-based Masked Autoencoders](https://arxiv.org/abs/2408.10007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PCToolkit: A Unified Plug-and-Play Prompt Compression Toolkit of Large Language Models](https://arxiv.org/abs/2403.17411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PeerArg: Argumentative Peer Review with LLMs](https://arxiv.org/abs/2409.16813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEFSL: A deployment Pipeline for Embedded Few-Shot Learning on a FPGA SoC](https://doi.org/10.1109/iscas58744.2024.10557995) | 2024 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Performance Analysis of Few-Shot Learning Approaches for Bangla Handwritten Character and Digit Recognition](https://doi.org/10.1109/sti64222.2024.10951048) | 2024 | 6th International Conference on Sustainable Technologies for Industry 5.0 (STI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Perturbing the Gradient for Alleviating Meta Overfitting](https://arxiv.org/abs/2405.12299) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PETapter: Leveraging PET-style classification heads for modular few-shot parameter-efficient fine-tuning](https://arxiv.org/abs/2412.04975) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-driven AI for Channel Estimation in Cellular Network](https://arxiv.org/abs/2410.17525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Point Cloud Understanding via Attention-Driven Contrastive Learning](https://arxiv.org/abs/2411.14744) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PPFedIT: Towards Privacy-Preserving Federated Instruction Tuning with Few-shot Local Examples](https://arxiv.org/abs/2403.06131) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pragmatic Competence Evaluation of Large Language Models for the Korean Language](https://arxiv.org/abs/2403.12675) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Electricity Consumption with Random Walks on Gaussian Processes](https://arxiv.org/abs/2409.05934) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predictive uncertainty estimation in deep learning for lung carcinoma classification in digital pathology under real dataset shifts](https://arxiv.org/abs/2408.08432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy Policy Analysis through Prompt Engineering for LLMs](https://arxiv.org/abs/2409.14879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Promoting Security and Trust on Social Networks: Explainable Cyberbullying Detection Using Large Language Models in a Stream-Based Machine Learning Framework](https://doi.org/10.1109/snams64316.2024.10883785) | 2024 | 11th International Conference on Social Networks Analysis, Management and Security (SNAMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt Diffusion Robustifies Any-Modality Prompt Learning](https://arxiv.org/abs/2410.20164) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [RAMario: Experimental Approach to Reptile Algorithm -- Reinforcement Learning for Mario](https://arxiv.org/abs/2305.09655) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Remote Task-oriented Grasp Area Teaching By Non-Experts through Interactive Segmentation and Few-Shot Learning](https://arxiv.org/abs/2303.10195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [See, Think, Confirm: Interactive Prompting Between Vision and Language Models for Knowledge-based Visual Reasoning](https://arxiv.org/abs/2301.05226) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Few-Shot Learning for Ischemic Stroke Lesion Segmentation](https://doi.org/10.1109/isbi53787.2023.10230655) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Self-Supervised One-Shot Learning for Automatic Segmentation of StyleGAN Images](https://arxiv.org/abs/2303.05639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Prompt for Few-Shot Image Recognition](https://arxiv.org/abs/2303.14123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sentence Simplification via Large Language Models](https://arxiv.org/abs/2302.11957) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SiMWiSense: Simultaneous Multi-Subject Activity Classification Through Wi-Fi Signals](https://doi.org/10.1109/wowmom57956.2023.00019) | 2023 | IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sociocultural knowledge is needed for selection of shots in hate speech detection tasks](https://arxiv.org/abs/2304.01890) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpeckleNN: A unified embedding for real-time speckle pattern classification in X-ray single-particle imaging with limited labeled examples](https://doi.org/10.1107/s2052252523006115) | 2023 | IUCrJ | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPEC: Summary Preference Decomposition for Low-Resource Abstractive Summarization](https://doi.org/10.1109/taslp.2022.3230539) | 2023 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [STUNT: Few-shot Tabular Learning with Self-generated Tasks from Unlabeled Tables](https://arxiv.org/abs/2303.00918) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SuSana Distancia is all you need: Enforcing class separability in metric learning via two novel distance-based loss functions for few-shot image classification](https://arxiv.org/abs/2305.09062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Adaptive Feature Transformation for One-Shot Learning](https://arxiv.org/abs/2304.06832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Adaptive Pseudo Labeling for Transductive Meta-Learning](https://arxiv.org/abs/2304.11173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Weighting in Meta-learning with Trajectory Optimisation](https://arxiv.org/abs/2301.01400) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Addressing Training Data Scarcity Challenge in Emerging Radio Access Networks: A Survey and Framework](https://arxiv.org/abs/2304.12480) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adapting Language-Specific LLMs to a Reasoning Model in One Day via Model Merging -- An Open Recipe](https://arxiv.org/abs/2502.09056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging](https://doi.org/10.1145/3799830.3799852) | 2025 | Proceedings of the 13th ACM IKDD International Conference on Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Task Vectors for Large Language Models](https://arxiv.org/abs/2506.03426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlignMerge - Alignment-Preserving Large Language Model Merging via Fisher-Guided Geometric Constraints](https://arxiv.org/abs/2512.16245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analyzing the Role of Permutation Invariance in Linear Mode Connectivity](https://arxiv.org/abs/2503.06001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Survey of Model Merging Algorithms for Social Bias Mitigation](https://arxiv.org/abs/2512.02689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs](https://doi.org/10.1109/smartiot66867.2025.00031) | 2025 | IEEE International Conference on Smart Internet of Things (SmartIoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AP-BMM: Approximating Capability-Cost Pareto Sets of LLMs via Asynchronous Prior-Guided Bayesian Model Merging](https://arxiv.org/abs/2512.09972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Revisiting Model Interpolation for Efficient Reasoning](https://arxiv.org/abs/2510.10977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Efficient Finetuning of Vision Foundation Models via Implicit Ensembling](https://arxiv.org/abs/2510.06982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust fine-tuning of speech recognition models via model merging: application to disordered speech](https://arxiv.org/abs/2505.20477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness](https://arxiv.org/abs/2502.17159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Robustness and Regularization in Hierarchical Re-Basin](https://doi.org/10.14428/esann/2024.es2024-22) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RouteMark: A Fingerprint for Intellectual Property Attribution in Routing-based Model Merging](https://arxiv.org/abs/2508.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RzenEmbed: Towards Comprehensive Multimodal Retrieval](https://arxiv.org/abs/2510.27350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging](https://doi.org/10.18653/v1/2026.findings-acl.1761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,7 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vision-Language Model for Accurate Crater Detection](https://doi.org/10.1109/taes.2026.3725640) | 2026 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision-Language Models for Analog Gauge Reading: An Empirical Study of Specialization, Transfer and Reliability](https://arxiv.org/abs/2608.17723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education](https://arxiv.org/abs/2609.14284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViSTA: A Simple Bridge Extends Visual Alignment to Clinical Time-Series Understanding in Multimodal LLMs](https://arxiv.org/abs/2609.31448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual prompting reimagined: The power of the Activation Prompts](https://arxiv.org/abs/2604.06440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts](https://arxiv.org/abs/2605.06175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving](https://arxiv.org/abs/2607.05180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VP-Hype: A Hybrid Mamba-Transformer Framework with Visual-Textual Prompting for Hyperspectral Image Classification](https://arxiv.org/abs/2603.01174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WALoMA: A Multitask Wireless Foundation Model via Adaptive Low-Rank Masked Autoencoders](https://arxiv.org/abs/2607.25763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://doi.org/10.14778/3849423.3849444) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Watermarkability: Measuring and Improving Language-Model Compatibility with Logit-Based Watermarks](https://arxiv.org/abs/2610.22810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget](https://arxiv.org/abs/2612.11733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation](https://arxiv.org/abs/2609.32002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should Federated LoRA Share? FedSAIL via Input-aware Subspace Alignment](https://arxiv.org/abs/2609.32485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What You Can&#x27;t See Is What You Learn: Slot-Selective Evidence Masking Favors Compositional Generalization in Shared-Genome Language-Model Societies](https://arxiv.org/abs/2608.20054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and What to Ask: Evidence-Gap-Aware Proactive Questioning in Chinese Medical Dialogue](https://doi.org/10.3390/electronics15245893) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [When Can Prefixes Compile LoRA? Exact Resource-Capped Tests for Frozen Attention](https://arxiv.org/abs/2609.36766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xiangpeng Yang, Linchao Zhu, Xiaohan Wang, Yi Yang](https://arxiv.org/abs/2401.10588) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xing Nie, Bolin Ni, Jianlong Chang, Gaomeng Meng, Chunlei Huo, Zhaoxiang Zhang, Shiming Xiang, Qi Tian, Chunhong Pan](https://arxiv.org/abs/2207.14381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xinyang Liu, Dongsheng Wang, Miaoge Li, Zhibin Duan, Yishi Xu, Bo Chen, Mingyuan Zhou](https://arxiv.org/abs/2303.09100) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xin Zhou , Dingkang Liang , Wei Xu, Xingkui Zhu ,Yihan Xu, Zhikang Zou, Xiang Bai](https://arxiv.org/abs/2403.01439) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xiwen Liang, Yangxin Wu, Jianhua Han, Hang Xu, Chunjing Xu, Xiaodan Liang](https://arxiv.org/abs/2209.08953) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xuehai He, Chunyuan Li, Pengchuan Zhang, Jianwei Yang, Xin Eric Wang](https://arxiv.org/abs/2203.16329) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xuehai He, Diji Yang, Weixi Feng, Tsu-Jui Fu, Arjun Akula, Varun Jampani, Pradyumna Narayana, Sugato Basu, William Yang Wang, Xin Eric Wang](https://arxiv.org/abs/2210.10362) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yan-Bo Lin, Yi-Lin Sung, Jie Lei, Mohit Bansal, Gedas Bertasius](https://arxiv.org/abs/2212.07983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yangsibo Huang, Daogao Liu, Zexuan Zhong, Weijia Shi, Yin Tat Lee](https://arxiv.org/abs/2302.10879) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yaohua Zha, Jinpeng Wang, Tao Dai, Bin Chen, Zhi Wang, Shu-Tao Xia](https://arxiv.org/abs/2304.07221) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yen-Cheng Liu, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira](https://arxiv.org/abs/2210.03265) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2112.06825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2206.06522) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

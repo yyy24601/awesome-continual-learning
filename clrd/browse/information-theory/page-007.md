@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task-Oriented Communication for Edge Video Analytics](https://arxiv.org/abs/2211.14049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Compound Information Bottleneck Outlook](https://arxiv.org/abs/2205.04567) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Distributed Information Bottleneck reveals the explanatory structure of complex systems](https://arxiv.org/abs/2204.07576) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Information Bottleneck Principle in Corporate Hierarchies](https://arxiv.org/abs/2210.14861) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Lack of Convexity of the Relevance-Compression Function](https://arxiv.org/abs/2204.10957) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The learning phases in NN: From Fitting the Majority to Fitting a Few](https://arxiv.org/abs/2202.08299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Enhanced Robustness in Unsupervised Graph Representation Learning: A Graph Information Bottleneck Perspective](https://arxiv.org/abs/2201.08557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards 3D Object Detection with 2D Supervision](https://arxiv.org/abs/2211.08287) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Consistency and Complementarity: A Multiview Graph Information Bottleneck Approach](https://arxiv.org/abs/2210.05676) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

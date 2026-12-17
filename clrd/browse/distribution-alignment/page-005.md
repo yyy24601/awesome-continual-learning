@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exact Common Information and Exact Channel Synthesis for Correlated Gaussian Sources](https://arxiv.org/abs/2608.26012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Optimal Transport by Matching](https://arxiv.org/abs/2610.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact regions for the symmetrized Blest coefficient](https://arxiv.org/abs/2611.08026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Existence, Equivalence, and Convergence of Unbalanced Optimal Transport](https://arxiv.org/abs/2610.41321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Existence of periodic measure-valued solutions to the nonlocal continuity equation via optimal transport](https://arxiv.org/abs/2602.19692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -28,6 +30,7 @@
 | [Faster Algorithms for Multimarginal Optimal Transport](https://arxiv.org/abs/2608.09513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](https://arxiv.org/abs/2605.00837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast rigid rotational alignment of voxelized 3-D density maps in sliced Wasserstein distance](https://arxiv.org/abs/2610.39214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fault Diagnosis of CNC Machine Tool Working Systems Based on MSP1D‐CNN](https://doi.org/10.1002/jned.70010) | 2026 | Journal of Nondestructive Evaluation Diagnostics and Prognostics of Engineering Systems | — | — | Metadata verified | metadata_api |
 | [FD-CanKD: Frequency-Decoupled Cross-Attention Distillation as a Refinement Prior for Compact Object Detectors](https://arxiv.org/abs/2608.18590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FDMA-Net: four-directional Mamba alignment for tiny object detection in visible and thermal imagery](https://doi.org/10.1038/s41598-026-82501-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [fdWasserstein: Optimal Transport Methods for Covariance Operators of Functional Data](https://arxiv.org/abs/2608.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [High-Fidelity Two-Step Image Generation via Teacher-Aligned End-to-End Distillation](https://arxiv.org/abs/2606.12575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Highly Data Parallelizable Estimation of the Sliced-Wasserstein Distance Using Cumulative Distribution Functions](https://arxiv.org/abs/2606.30310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiHR: Hierarchical Hyperbolic Representation for Aerial-Ground Person Re-Identification](https://arxiv.org/abs/2607.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiPath: Hierarchical Vision-Language Alignment for Structured Pathology Report Prediction](https://arxiv.org/abs/2603.19957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Histogram-constrained Image Generation](https://arxiv.org/abs/2606.31683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Histology-Molecular Feature Alignment for Predicting Tumour Aggressiveness in Breast Cancer](https://doi.org/10.65470/technexa.2026.029) | 2026 | Unknown | — | — | Metadata verified | — |
