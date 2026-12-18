@@ -1,30 +1,30 @@
 {
-  "arxiv_pending": 4457,
-  "ccf_rank_matches": 1594,
+  "arxiv_pending": 4107,
+  "ccf_rank_matches": 1668,
   "checked_this_run": {
     "Crossref": 80,
-    "arXiv": 350
+    "arXiv": 351
   },
-  "crossref_pending": 8547,
+  "crossref_pending": 8537,
   "errors": {},
-  "explicit_exact_matches": 3877,
-  "icore_rank_matches": 1373,
+  "explicit_exact_matches": 4257,
+  "icore_rank_matches": 1441,
   "rank_note": "Provisional match against attributed 2026 transcription; not independently validated official ranking.",
-  "records": 9127,
-  "run_utc": "2026-12-17T11:09:19.647232+00:00",
+  "records": 9197,
+  "run_utc": "2026-12-18T10:42:46.075034+00:00",
   "states": {
     "Crossref": {
-      "matched": 542,
+      "matched": 620,
       "not_found": 13,
-      "title_conflict": 25,
-      "unattempted": 8547
+      "title_conflict": 27,
+      "unattempted": 8537
     },
     "arXiv": {
-      "matched": 3659,
-      "title_conflict": 145,
-      "unattempted": 5323
+      "matched": 4009,
+      "title_conflict": 146,
+      "unattempted": 5042
     }
   },
   "warning": "Exact bibliographic matches are not full-text verification. Unresolved or conflicting records retained.",
-  "with_explicit_audit": 4032
+  "with_explicit_audit": 4414
 }
