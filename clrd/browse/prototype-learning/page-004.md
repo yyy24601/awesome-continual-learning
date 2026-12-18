@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SCKAN: Structural Consensus-based KAN Prototype Learning for Semi-Supervised Pancreas Segmentation](https://arxiv.org/abs/2605.27032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation](https://doi.org/10.1109/ijcnn64981.2025.11228872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation](https://arxiv.org/abs/2611.07063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEER: Selection-Before-Fusion via Spectral Routing and Prototype Calibration for Zero-Shot Cross-Domain Forgery Detection](https://doi.org/10.1007/978-981-92-8143-5_4) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
 | [Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot Fault Diagnosis of Transformer On-Load Tap Changers](https://doi.org/10.3390/app16199769) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Novel Class Discovery via Feature Enhancement and Adaptation](https://arxiv.org/abs/2405.06389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Enhancement Using Latent Prototype for Few-Shot Segmentation](https://doi.org/10.1016/j.dsp.2023.104282) | 2024 | Digital Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CP-VoteNet: Contrastive Prototypical VoteNet for Few-Shot Point Cloud Object Detection](https://arxiv.org/abs/2408.17036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Mapping: Mitigating the Modality Gap for Few-Shot Image Classification](https://arxiv.org/abs/2412.20110) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

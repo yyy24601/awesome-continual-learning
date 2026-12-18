@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Inference Placement for Deep Learning across Edge and Cloud Platforms: A Multi-Objective Optimization Perspective and Future Directions](https://arxiv.org/abs/2510.22909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Retrieval-GRPO: A Multi-Objective Reinforcement Learning Framework for Dense Retrieval in Taobao Search](https://arxiv.org/abs/2511.13885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Locally Differentially Private Protocols: Towards Better Trade-offs in Privacy, Utility, and Attack Resistance](https://arxiv.org/abs/2503.01482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Replay and Gradient Alignment for Continual Pre-Training of Large Language Models](https://arxiv.org/abs/2508.01908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REWARD CONSISTENCY: Improving Multi-Objective Alignment from a Data-Centric Perspective](https://arxiv.org/abs/2504.11337) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Counterfactual Explanations under Model Multiplicity Using Multi-Objective Optimization](https://arxiv.org/abs/2501.05795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoGA: Towards Generalizable Deepfake Detection through Robust Gradient Alignment](https://arxiv.org/abs/2505.20653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rotatable Antennas for Integrated Sensing and Communications](https://arxiv.org/abs/2503.10472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Runtime Analysis of Evolutionary Algorithms for Multi-party Multi-objective Optimization](https://arxiv.org/abs/2501.16336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S$^3$IT: A Benchmark for Spatially Situated Social Intelligence Test](https://arxiv.org/abs/2512.19992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE: Semantic-Aware Gray-Box Game Regression Testing with Large Language Models](https://arxiv.org/abs/2512.00560) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE: Streaming Agreement-Driven Gradient Sketches for Representative Subset Selection](https://arxiv.org/abs/2510.02470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Multi-objective Optimal Roadside Units Deployment in Urban Vehicular Networks](https://doi.org/10.1109/tvt.2024.3490704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Optimal Trade-off Between V2G Activities and Battery Degradation in Electric Mobility-as-a-Service Systems](https://arxiv.org/abs/2405.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimisation using expected quantile improvement for decision making in disease outbreaks](https://arxiv.org/abs/2401.12031) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization-based Transmit Beamforming for Multi-Target and Multi-User MIMO-ISAC Systems](https://doi.org/10.1109/jiot.2024.3413687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization-Based Waveform Design for Multi-User and Multi-Target MIMO-ISAC Systems](https://doi.org/10.1109/twc.2024.3428705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization for Common-Centroid Placement of Analog Transistors](https://doi.org/10.1109/tcad.2024.3520521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Optimization for Data Collection in UAV-assisted Agricultural IoT](https://arxiv.org/abs/2403.12985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective optimization for multi-agent injection strategies in subsurface CO$_2$ storage](https://arxiv.org/abs/2406.07711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Optimization for Multi-UAV-assisted Mobile Edge Computing](https://arxiv.org/abs/2404.15292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Optimization of Cognitive Radio Networks](https://doi.org/10.1016/j.comnet.2020.107651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization of Consumer Group Autoscaling in Message Broker Systems](https://arxiv.org/abs/2402.06085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

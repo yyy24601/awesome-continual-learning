@@ -4,6 +4,39 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [To Trust Or Not To Trust Your Vision-Language Model&#x27;s Prediction](https://arxiv.org/abs/2505.23745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Robust Non-Transferable Learning: A Survey and Benchmark](https://arxiv.org/abs/2502.13593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Universal Vibration Analysis Dataset: A Framework for Transfer Learning in Predictive Maintenance and Structural Health Monitoring](https://arxiv.org/abs/2504.11581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Cultural Bridge by Bahnaric-Vietnamese Translation Using Transfer Learning of Sequence-To-Sequence Pre-training Language Model](https://arxiv.org/abs/2505.11421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fair and Privacy-Aware Transfer Learning for Educational Predictive Modeling: A Case Study on Retention Prediction in Community Colleges](https://doi.org/10.1145/3706468.3706567) | 2025 | Proceedings of the 15th International Learning Analytics and Knowledge Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Human-in-the-Loop Onset Detection: A Transfer Learning Approach for Maracatu](https://arxiv.org/abs/2507.04858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards On-Device Learning and Reconfigurable Hardware Implementation for Encoded Single-Photon Signal Processing](https://arxiv.org/abs/2504.09028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust and Generalizable Lensless Imaging with Modular Learned Reconstruction](https://arxiv.org/abs/2502.01102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards species&#x27; classification of the \textit{Anastrepha pseudoparallela} group](https://arxiv.org/abs/2503.08598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Text-free Graph Foundation Models: Rethinking Multi-Domain Graph Contrastive Learning](https://arxiv.org/abs/2506.22510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Time Series Generation Conditioned on Unstructured Natural Language](https://arxiv.org/abs/2506.22927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Transfer-Efficient Multi-modal Sequential Recommendation with State Space Duality](https://doi.org/10.1145/3767308.3835152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Understanding the Benefit of Multitask Representation Learning in Decision Process](https://arxiv.org/abs/2503.00345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training A Neural Network For Partially Occluded Road Sign Identification In The Context Of Autonomous Vehicles](https://doi.org/10.1109/compsystech65493.2025.11137116) | 2025 | International Conference on Computer Systems and Technologies (CompSysTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TransDOA: Calibrating Array Imperfections via Transformer-based Transfer Learning](https://arxiv.org/abs/2504.13394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable 3D Convolutional Neural Networks for Elastic Constants Prediction in Nanoporous Metals](https://doi.org/10.1016/j.matdes.2025.114896) | 2025 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transferable Learning of Reaction Pathways from Geometric Priors](https://arxiv.org/abs/2504.15370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Across Fixed-Income Product Classes](https://arxiv.org/abs/2505.07676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Analysis of Variational Quantum Circuits](https://doi.org/10.1109/icasspw65056.2025.11011037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning and Explainable AI for Brain Tumor Classification: A Study Using MRI Data from Bangladesh](https://doi.org/10.1109/sti64222.2024.10951092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification](https://arxiv.org/abs/2507.08248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Assisted Fast Design Migration Over Technology Nodes: A Study on Transformer Matching Network](https://doi.org/10.1109/ims40175.2024.10600344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Assisted XgBoost For Adaptable Cyberattack Detection In Battery Packs](https://doi.org/10.1016/j.ifacol.2025.12.356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning electronic structure: millielectron volt accuracy for sub-million-atom moiré semiconductor](https://arxiv.org/abs/2501.12452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning empowers material Z classification with muon tomography](https://arxiv.org/abs/2504.12305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning-enhanced deep reinforcement learning for aerodynamic airfoil optimisation subject to structural constraints](https://arxiv.org/abs/2505.02634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Assessing Heavy Metal Pollution in Seaports Sediments](https://arxiv.org/abs/2506.22096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Automated Feedback Generation on Small Datasets](https://arxiv.org/abs/2503.11836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Covert Speech Classification Using EEG Hilbert Envelope and Temporal Fine Structure](https://arxiv.org/abs/2502.04132) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Deep-Unfolded Combinatorial Optimization Solver with Quantum Annealer](https://doi.org/10.1103/d3sc-3wkj) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for EDFA Gain Modeling: A Semi-Supervised Approach Using Internal Amplifier Features](https://arxiv.org/abs/2503.17094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for High-dimensional Reduced Rank Time Series Models](https://arxiv.org/abs/2504.15691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Individualized Treatment Rules: Application to Sepsis Patients Data from eICU-CRD and MIMIC-III Databases](https://arxiv.org/abs/2501.02128) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Keypoint Detection in Low-Resolution Thermal TUG Test Images](https://doi.org/10.1109/aicas64808.2025.11173135) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning for LQR Control](https://arxiv.org/abs/2503.06755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Matrix Completion](https://arxiv.org/abs/2507.02248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

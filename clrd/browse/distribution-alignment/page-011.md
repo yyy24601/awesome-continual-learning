@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs](https://arxiv.org/abs/2612.00534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wall-to-wall heat transport by stochastic velocity fields](https://arxiv.org/abs/2611.41078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving](https://arxiv.org/abs/2609.30436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WarmPrior: Straightening Flow-Matching Policies with Temporal Priors](https://arxiv.org/abs/2605.13959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WASD: Wasserstein-based Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2610.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI-Ultrasound Learning](https://arxiv.org/abs/2610.04601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-2 gradient flows and the geometry of entropy production in classical and quantum stochastic thermodynamics](https://doi.org/10.1103/t5yf-qr2h) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging](https://arxiv.org/abs/2605.05161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Barycenter Convexity Detects Hilbertian Geometry](https://arxiv.org/abs/2606.28213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-based identification of metastable states in time series data via change point detection and segment clustering](https://arxiv.org/abs/2603.01989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Distance in Cosmological Structure Formation: An Optimal Transport Perspective](https://doi.org/10.1103/3n9q-x4h2) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wasserstein Filtering: A Sample Selection Method for Robust Distribution Learning](https://arxiv.org/abs/2608.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics](https://arxiv.org/abs/2611.33923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Formulation of Reinforcement Learning. An Optimal Transport Perspective on Policy Optimization](https://arxiv.org/abs/2604.14765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein geometry of analytic cycle spaces](https://arxiv.org/abs/2611.17496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein geometry of nonnegative measures on finite Markov chains I: Gradient flow](https://doi.org/10.3934/cpaa.2026081) | 2026 | Communications on Pure and Applied Analysis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wasserstein Mahalanobis Distances for Recovering Latent Geometry](https://arxiv.org/abs/2608.06560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Parallel Transport for Predicting the Dynamics of Statistical Systems](https://arxiv.org/abs/2603.23736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Proximal Policy Gradient](https://arxiv.org/abs/2603.02576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein random variables: Statistical analysis for optimal transport](https://arxiv.org/abs/2605.21365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Residuals: Learning Gradient Flows from Population Dynamics](https://arxiv.org/abs/2607.04738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Space of Quantum Chaos](https://arxiv.org/abs/2605.20995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Stability of the Nerve Map](https://arxiv.org/abs/2611.15938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Target Diagram for Model Evaluation](https://arxiv.org/abs/2611.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wavelet Flow Matching for Multi-Scale Physics Emulation](https://arxiv.org/abs/2605.16573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wavelet-Fusion Diffusion Model for Multimodal Brain MRI Synthesis with Modality and Metadata Conditioning](https://doi.org/10.1162/imag.a.1458) | 2026 | Imaging Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Weighted persistence intensity regression](https://arxiv.org/abs/2609.01387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,6 +42,7 @@
 | [When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction](https://arxiv.org/abs/2611.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Fine-Tuning Hurts: Cross-Benchmark Generalization of Learned Clone Detectors (Replication Package)](https://doi.org/10.5281/zenodo.25072488) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When LLMs Analyze Scars: From Images to Clinically-Meaningful Features](https://arxiv.org/abs/2606.18063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization](https://arxiv.org/abs/2612.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Riemann flows with Wasserstein: Generative Modeling of Probability Distributions on Manifolds](https://arxiv.org/abs/2609.25659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Do Prompt Perturbations Break Generation? A Segment-Level View of Robustness in LoRA-Tuned Language Models](https://arxiv.org/abs/2605.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where is My Mug? Training-Free Framework for Personalized Image Segmentation](https://arxiv.org/abs/2611.15216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

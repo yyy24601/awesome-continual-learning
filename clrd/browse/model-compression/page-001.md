@@ -98,6 +98,7 @@
 | [RADIO1D: Elastic Representations for Condensed Vision Modeling](https://proceedings.mlr.press/v306/heinrich26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reasoning-preserved Efficient Distillation of Large Language Models via Activation-aware Initialization](https://proceedings.mlr.press/v306/he26aj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reinforcement-aware Knowledge Distillation for LLM Reasoning](https://proceedings.mlr.press/v306/zhang26bw.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Research on multiobjective real-time detection system for special small vehicles](https://doi.org/10.1117/12.3143919) | 2026 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling](https://doi.org/10.18653/2026.emnlp-main.1212) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting the Effectiveness of LLM Pruning for Test-Time Scaling](https://doi.org/10.18653/2026.findings-emnlp.559) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Failure, Conservative Repair: Textual Knowledge Distillation from Cross-Model Failures](https://doi.org/10.18653/2026.emnlp-main.990) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -175,6 +176,7 @@
 | [HumAIN: Human-Aware Implicit Social Robot Navigation](https://doi.org/10.1109/iros61738.2026.11776430) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification](https://doi.org/10.21437/interspeech.2026-1789) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone](https://doi.org/10.5244/c.40.76) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LADS: Latency-Driven Structured Pruning for CNN Deployment at Edge](https://doi.org/10.1109/tcad.2026.3727387) | 2026 | IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems | A | — | Metadata verified | metadata_api |
 | [PEEK: Picking Essential frames via Efficient Knowledge distillation](https://doi.org/10.5244/c.40.227) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PruneNAS: Constraint Aware Neural Architecture Search based Pruning](https://doi.org/10.5244/c.40.9) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RT-SEMamba: Real-Time Speech Enhancement Mamba via Progressive Knowledge Distillation](https://doi.org/10.21437/interspeech.2026-3197) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Distilling Time Series Foundation Models for Efficient Forecasting](https://doi.org/10.1109/icassp55912.2026.11460474) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Space Knowledge Distillation with Key-Query Matching for Large Language Models with Vocabulary Mismatch](https://doi.org/10.1109/icassp55912.2026.11464298) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Stream MLP is All You Need for CTR Prediction](https://doi.org/10.1145/3819238) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [EdgeSpot: Efficient and High-Performance Few-Shot Model for Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11460983) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

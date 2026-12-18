@@ -136,6 +136,7 @@
 | [DOMAIN GENERALIZATION THROUGH LATENT DISENTANGLEMENT AND CROSS-DOMAIN DIFFUSION SYNTHESIS](https://doi.org/10.58088/xtsq-s848) | 2026 | Library, Museums and Press - UDSpace (University of Delaware) | — | — | Metadata verified | metadata_api |
 | [Domain Generalization via Text-Anchored Information Bottleneck](https://arxiv.org/abs/2607.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Handcraft, Learn: Generalizable Monitor Functions for Adaptive Mesh Movement via Variational Information Bottleneck](https://arxiv.org/abs/2611.35607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs](https://arxiv.org/abs/2612.27907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualMem: Bypassing the Objectness Bottleneck for Calibrated Unknown-Stream Filtering in Open-World Object Detection](https://arxiv.org/abs/2605.23634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DuoGesture: Motion-Grounded Semantic Conditioning and Biomechanical Beat Priors for Co-Speech Gesture Generation](https://arxiv.org/abs/2605.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,6 +165,7 @@
 | [Generalization Bounds of Emergent Communications for Agentic AI Networking](https://arxiv.org/abs/2605.08613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Embedding Benchmark: How Much Information Survives in a Dense Embedding?](https://arxiv.org/abs/2608.06972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoIB: Geometry-Aware Information Bottleneck via Statistical-Manifold Compression](https://arxiv.org/abs/2602.03906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GlobalForge: Towards Robust AI-Generated Image Detection](https://arxiv.org/abs/2607.14684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Goal-Oriented Logic-based Semantic Communication for Neuro-Symbolic Reasoning with Applications onto Autonomous Driving](https://arxiv.org/abs/2608.00878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Information-Theoretic Decoupled Prompt Tuning for Continual Learning](https://arxiv.org/abs/2609.26257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Grid Topology Reconstruction using Low-Precision Smart Meter Data](https://doi.org/10.1038/s41598-026-54490-4) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Spectroscopy: Universal Sparsity of Extinction Manifold and Optimal Sensing across Scattering Regimes](https://arxiv.org/abs/2603.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoSculpt: Sculpting the Latent Space for Generalized Category Discovery](https://arxiv.org/abs/2601.10098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoTok: Information-Theoretic Regularization for Capacity-Constrained Shared Visual Tokenization in Unified MLLMs](https://arxiv.org/abs/2602.01554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://arxiv.org/abs/2611.37018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An AI-assisted conditioning and geological interpretation workflow for usage in implicit geological modeling](https://arxiv.org/abs/2610.09871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnalogRetriever: Learning Cross-Modal Representations for Analog Circuit Retrieval](https://arxiv.org/abs/2604.23195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Analysis of Self-supervised Pre-training with Dependent Samples](https://arxiv.org/abs/2609.05031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anatomical Grounding and Leakage-Aware Multimodal Contrastive Learning for Alzheimer&#x27;s Disease Classification from Structural MRI](https://arxiv.org/abs/2609.15888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy-Guided Self-Supervised Learning for Chest X-Ray Images](https://doi.org/10.13140/rg.2.2.32441.20325) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Anchor Divergence for Semantic Geometry in Contrastive Learning](https://arxiv.org/abs/2610.06919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,6 +102,7 @@
 | [BEACON: Behavioral and Semantic Enrichment of AlphaEarth Embeddings through Tri-Modal Contrastive Learning](https://doi.org/10.1145/3841645.3843383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Behavior-Aware Dual-Channel Preference Learning for Heterogeneous Sequential Recommendation](https://arxiv.org/abs/2604.14581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Behavior-Informed Neural Decoding of Acute Distress and Long-Term Symptom Severity in OCD](https://doi.org/10.1159/sfn/aeuag019.074) | 2026 | Stereotactic and Functional Neurosurgery | — | — | Metadata verified | metadata_api |
 | [Bekko Embedding: Parameter-Efficient Multilingual Retrieval with Ultra-Compact Encoders](https://arxiv.org/abs/2607.25180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Below-ground Fungal Biodiversity Can be Monitored Using Self-Supervised Learning Satellite Features](https://arxiv.org/abs/2604.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BenchHAR: Benchmarking Self-Supervised Learning for Generalizable Sensor-based Activity Recognition](https://arxiv.org/abs/2605.08296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Cheap Thrills: Effective Amortized Optimization Using Inexpensive Labels](https://arxiv.org/abs/2603.05495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Checking Fact with Better Retrieval: Dynamic Contrastive Learning for Evidence Retrieval](https://arxiv.org/abs/2605.27449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemCLIP: Bridging Organic and Inorganic Anticancer Compounds Through Contrastive Learning](https://arxiv.org/abs/2603.28575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

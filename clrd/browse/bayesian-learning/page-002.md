@@ -69,8 +69,8 @@
 | [A Pseudo-Maximum Likelihood Estimator for Nonlinear Diffusions via Projected Gaussian Transition Kernels](https://hal.science/hal-05751127v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [A quantum-assisted latent surrogate model for Bayesian inversion of heterogeneous material properties on NISQ hardware](https://arxiv.org/abs/2610.18942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Short Review of Estimators for the GLM predictive of Laplace Bayesian Neural Networks](https://arxiv.org/abs/2607.00214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.21203/rs.3.rs-12043263/v1) | 2026 | Research Square | — | — | Conflict | metadata_api |
-| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.2139/ssrn.7781279) | 2026 | SSRN Electronic Journal | — | — | Conflict | metadata_api |
+| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.21203/rs.3.rs-12043263/v1) | 2026 | Research Square | — | — | Conflict | curated_label |
+| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.2139/ssrn.7781279) | 2026 | SSRN Electronic Journal | — | — | Conflict | curated_label |
 | [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://doi.org/10.1109/mbits.2026.3708110) | 2026 | IEEE BITS the Information Theory Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymptotically Valid Laplace Variational Inference for Bayesian Nonparametric Clustering of Marked Point Patterns](https://arxiv.org/abs/2605.09562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Synonymous Variational Perspective on the Rate-Distortion-Perception Tradeoff](https://doi.org/10.1109/jsait.2026.3730187) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -191,6 +191,7 @@
 | [Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows](https://arxiv.org/abs/2612.19854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flexible and Scalable Bayesian Modelling of Spatio-Temporal Hawkes Processes](https://arxiv.org/abs/2603.28556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Transformed Implicit Processes for Function-Space Variational Inference](https://arxiv.org/abs/2606.01954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
 | [From Frequentist to Bayesian Contextual Optimization](https://arxiv.org/abs/2609.27534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Covariance Smoothing of Bayesian Neural Networks for Online Adaptation](https://arxiv.org/abs/2609.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Gaussian Processes for Machine Learning (Rasmussen and Williams, 2006): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976681) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Generalized Matheron Variational Implicit Processes](https://arxiv.org/abs/2610.07938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized reparametrized variational Bayes with skew-symmetric normalization](https://arxiv.org/abs/2607.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative artificial intelligence models and their applications in digital agriculture](https://doi.org/10.26898/0370-8799-2026-11-1) | 2026 | Siberian Herald of Agricultural Science | — | — | Metadata verified | metadata_api |

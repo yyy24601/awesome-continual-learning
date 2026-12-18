@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Continuous to Fully Discrete Carleman Estimates: A Transfer Principle for Parabolic Schemes](https://arxiv.org/abs/2610.02983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Failing to Passing: Evolving Natural Language Prompt Optimization Rules for LLM Code Generation](https://arxiv.org/abs/2607.05121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Garbage to Gold: A Data-Architectural Theory of Predictive Robustness](https://arxiv.org/abs/2603.12288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Paper to Program: Specification-Guided Implementation of Quantum Many-Body Algorithms with Large Language Model](https://arxiv.org/abs/2604.04089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Parameter Rebasin to Functional Transfer Across Heterogeneous Transformers](https://arxiv.org/abs/2610.32581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sample to Algorithm: Integrated GC-MS Workflows for Reproducible Foodomics and Food Authentication](https://doi.org/10.3390/separations13120372) | 2026 | Separations | — | — | Metadata verified | metadata_api |
@@ -35,11 +39,13 @@
 | [How to Find and Reuse Policies for Continuous Adaptation in Lifelong Reinforcement Learning](https://arxiv.org/abs/2610.03119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How vehicles change lanes after encountering crashes: Empirical analysis and modeling](https://doi.org/10.1016/j.tra.2026.104929) | 2026 | Transportation Research Part A: Policy and Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How Well Do Decision Models Transfer to Vietnamese? An Empirical Study of Text Classification](https://arxiv.org/abs/2610.31422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperspectral sensing to identify Orobanche minor parasitism in red clover](https://doi.org/10.3389/fpls.2026.2001033) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
 | [Image Generators are Generalist Vision Learners](https://arxiv.org/abs/2604.20329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iMED: A Multi-Endoscope Dataset for Surgical 3D Perception](https://doi.org/10.1007/978-3-032-37393-9_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Adversarial Transferability on Vision-Language Pre-training Models via Surrogate-Specific Bias Correction](https://arxiv.org/abs/2606.10571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Power Grid Cascading Failure Analysis with GRU-Gated Graph Attention](https://arxiv.org/abs/2605.07010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intent-Driven Digital Capability Reputation: Evaluating the Trustworthiness and Historical Performance of Distributed Internet Services](https://doi.org/10.5281/zenodo.24050197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Interphase and Filler Network Engineering for Durable Multifunctional Polymer Nanocomposites: A Review](https://doi.org/10.3390/polym18243197) | 2026 | Polymers | — | — | Metadata verified | metadata_api |
 | [Inter-Year Transfer of Altitude-Dependent Spectrum Activity Models Using Minimal Calibration](https://arxiv.org/abs/2601.03234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs](https://arxiv.org/abs/2605.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jailbreak Connectivity: Towards Diverse, Transferable, and Universal Multimodal Large Language Model Jailbreak](https://arxiv.org/abs/2610.38091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +174,9 @@
 | [Singleton Higson Coronas and Coarse Ends of Polish Groups](https://arxiv.org/abs/2612.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
 | [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smart Agriculture and Food Security: A Narrative Review of AI and Precision Farming](https://doi.org/10.64803/cessmuds.v2.235) | 2026 | Proceedings of The International Conference on Computer Science Engineering Social Science and Multi-Disciplinary Studies | — | — | Metadata verified | metadata_api |
 | [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soil Thermal Conductivity in Permafrost Regions: A Review of Measurement Methods, Controlling Mechanisms, and Model Applications](https://doi.org/10.3390/land15122462) | 2026 | Land | — | — | Metadata verified | metadata_api |
 | [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
 | [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Adaptive Grid Resilience: A Gradient-Free Meta-RL Framework for Critical Load Restoration](https://arxiv.org/abs/2601.10973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Universal Physical Adversarial Attacks via a Joint Multi-Objective and Multi-Model Optimization Framework](https://arxiv.org/abs/2605.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tracing Subliminal Learning Through Pretraining](https://arxiv.org/abs/2610.30884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Small Language Models for Transferable Tool Selection](https://arxiv.org/abs/2610.31483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferability of Knowledge-Distilled Lottery Tickets Across Object Classification Tasks in Images](https://doi.org/10.1145/3799682.3839880) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
-| [Transferability of the GCG Attack Across LLMs: Correlation with Attention Similarity and Transfer Rate Prediction](https://doi.org/10.1109/compsac69091.2026.00415) | 2026 | IEEE Annual International Computer Software and Applications Conference (COMPSAC) | — | — | Metadata verified | metadata_api |
-| [Transferable Human Mobility Network Reconstruction with neuroGravity](https://doi.org/10.1038/s43588-026-01003-y) | 2026 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transferable Low-Dimensional Representations of Aircraft Surface Fields](https://arxiv.org/abs/2609.12185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferable Self-Harm Surveillance from Emergency Department Triage Notes Using an Evidence-Augmented Machine Learning Approach](https://arxiv.org/abs/2606.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransferBreaker: Breaking Adversarial Transferability in Fine-Tuned Speech Recognition](https://arxiv.org/abs/2610.09109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

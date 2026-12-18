@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Recommendations via Graph Coarsening and Label Propagation](https://arxiv.org/abs/2607.22287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Screening of Organic Singlet Fission Molecules Using Graph Neural Networks](https://doi.org/10.1002/advs.202524389) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Traffic Prediction at Scale: A Systematic Study of STGCN Architectural Depth](https://arxiv.org/abs/2606.09539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EGAM: Extended Graph Attention Model for Solving Routing Problems](https://arxiv.org/abs/2601.21281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EGRL: Edge generation-guided relation-aware learning for RNA-protein interaction prediction](https://arxiv.org/abs/2608.12906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +74,7 @@
 | [Explainable AI for Jet Tagging: A Comparative Study of GNNExplainer, GNNShap, and GradCAM for Jet Tagging in the Lund Jet Plane](https://arxiv.org/abs/2604.25885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks](https://arxiv.org/abs/2601.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector](https://arxiv.org/abs/2604.14232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable quantum-inspired temporal graph learning for detection, staging, and progression forecasting of Parkinson&#x27;s disease: a confound-aware multimodal benchmark](https://doi.org/10.3389/fnins.2026.2044146) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
 | [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Temporal Graph Neural Networks via Feature-induced Information Flow](https://arxiv.org/abs/2606.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Temporal Graph Predictions With Shapley Values](https://arxiv.org/abs/2604.24078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Generalising Travel Time Prediction To Varying Route Choices In Urban Networks](https://arxiv.org/abs/2605.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Physics Simulation through Compositional Energy Minimization](https://arxiv.org/abs/2612.09746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Bounds for Spectral GNNs via Fourier Domain Analysis](https://arxiv.org/abs/2604.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generalized Linear Graph Representation: A Compact Operator Space for Graph Signal Processing and Graph Neural Networks](https://arxiv.org/abs/2606.14107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizing Deformation and Force Prediction Across Material Stiffness and Geometry Using Soft Tissue Phantoms](https://arxiv.org/abs/2608.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

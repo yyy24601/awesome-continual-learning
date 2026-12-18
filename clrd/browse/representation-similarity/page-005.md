@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring Similarity between Neural and LLM Trajectories in Language Processing](https://arxiv.org/abs/2509.24307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair CCA for Fair Representation Learning: An ADNI Study](https://doi.org/10.1145/3765612.3767215) | 2025 | Proceedings of the 16th ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Frankenstein Optimizer: Harnessing the Potential by Revisiting Optimization Tricks](https://arxiv.org/abs/2503.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Narrow Unlearning to Emergent Misalignment: Causes, Consequences, and Containment in LLMs](https://arxiv.org/abs/2511.14017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures](https://arxiv.org/abs/2511.22150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional-Ordinal Canonical Correlation Analysis With Application to Data from Optical Sensors](https://doi.org/10.1080/00401706.2025.2584479) | 2025 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fused Partial Gromov-Wasserstein for Structured Objects](https://arxiv.org/abs/2502.09934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating surrogate temporal networks from mesoscale building blocks](https://doi.org/10.1038/s42005-025-02075-4) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry matters: insights from Ollivier Ricci Curvature and Ricci Flow into representational alignment through Ollivier-Ricci Curvature and Ricci Flow](https://arxiv.org/abs/2501.00919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Musical Systems with $\mathbb{Z}_n$ -- Cayley Graphs](https://arxiv.org/abs/2402.06833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Negative Prototypes Guided Contrastive Learning for WSOD](https://arxiv.org/abs/2406.18576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [New vector transport operators extending a Riemannian CG algorithm to generalized Stiefel manifold with low-rank applications](https://doi.org/10.1016/j.cam.2024.116024) | 2024 | Journal of Computational and Applied Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Nonlinear optical responses and quantum geometry in rhombohedral trilayer graphene](https://doi.org/10.1103/physrevb.110.245122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not So Robust After All: Evaluating the Robustness of Deep Neural Networks to Unseen Adversarial Attacks](https://doi.org/10.3390/a17040162) | 2024 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization](https://arxiv.org/abs/2404.05121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Organized Grouped Discrete Representation for Object-Centric Learning](https://arxiv.org/abs/2409.03553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Origin of Asteroid (101955) Bennu and its Connection to the New Polana Family](https://doi.org/10.1038/s41598-024-66237-0) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Peeling Back the Layers: An In-Depth Evaluation of Encoder Architectures in Neural News Recommenders](https://arxiv.org/abs/2410.01470) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

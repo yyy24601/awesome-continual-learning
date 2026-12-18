@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Binary Outcome Models with Extreme Covariates: Estimation and Prediction](https://arxiv.org/abs/2502.16041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
+| [Cellwise and Casewise Robust Covariance in High Dimensions](https://arxiv.org/abs/2505.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Compressive Toeplitz Covariance Estimation From Few-Bit Quantized Measurements With Applications to DOA Estimation](https://arxiv.org/abs/2512.22527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Intervals for Conditional Covariances of Natural Frequencies](https://arxiv.org/abs/2509.26348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance based estimates of near-boundary diapycnal upwelling in a submarine canyon](https://arxiv.org/abs/2508.05679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Estimation for Matrix-variate Data via Fixed-rank Core Covariance Geometry](https://arxiv.org/abs/2512.01070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Regression based on Basis Expansion](https://arxiv.org/abs/2502.15416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Scattering Transforms](https://arxiv.org/abs/2511.08878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Low-complexity subspace-descent over symmetric positive definite manifold](https://arxiv.org/abs/2305.02041) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax rate for multivariate data under componentwise local differential privacy constraints](https://arxiv.org/abs/2305.10416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimum regularized covariance trace estimator and outlier detection for functional data](https://doi.org/10.1080/00401706.2024.2336542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Covariate-Assisted Inference on Partially Identified Causal Effects](https://arxiv.org/abs/2310.08115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-assisted analysis of covariance estimators for stepped wedge cluster randomized experiments](https://doi.org/10.1111/sjos.12755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multifidelity Covariance Estimation via Regression on the Manifold of Symmetric Positive Definite Matrices](https://arxiv.org/abs/2307.12438) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online covariance estimation for stochastic gradient descent under Markovian sampling](https://arxiv.org/abs/2308.01481) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Robust Mean Estimation](https://arxiv.org/abs/2310.15932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Utility of Equal Batch Sizes for Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2303.07706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Heterogeneous Deep Graph Infomax](https://arxiv.org/abs/1911.08538) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Temporal Convolutional Networks for Dynamic Recommender Systems](https://arxiv.org/abs/1904.04381) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InfoGraph: Unsupervised and Semi-supervised Graph-Level Representation Learning via Mutual Information Maximization](https://arxiv.org/abs/1908.01000) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinearity + Networks: A 2020 Vision](https://arxiv.org/abs/1911.03805) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PairNorm: Tackling Oversmoothing in GNNs](https://arxiv.org/abs/1909.12223) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Dynamic Embedding Trajectory in Temporal Interaction Networks](https://doi.org/10.1145/3292500.3330895) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-Training Graph Neural Networks for Generic Structural Feature Extraction](https://arxiv.org/abs/1905.13728) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-training of Graph Augmented Transformers for Medication Recommendation](https://arxiv.org/abs/1906.00346) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning for Dynamic Graphs: A Survey](https://arxiv.org/abs/1905.11485) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

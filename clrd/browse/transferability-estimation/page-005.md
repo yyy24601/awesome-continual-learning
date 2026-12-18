@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models](https://doi.org/10.1145/3664647.3686835) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Scaling Laws for Black box Adversarial Attacks](https://arxiv.org/abs/2411.16782) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity- and Hybridity-Inspired Visual Parameter-Efficient Fine-Tuning for Medical Diagnosis](https://arxiv.org/abs/2405.17877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Step-wise Distribution Alignment Guided Style Prompt Tuning for Source-free Cross-domain Few-shot Learning](https://arxiv.org/abs/2411.10070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Aware Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning](https://arxiv.org/abs/2411.01146) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TextMachina: Seamless Generation of Machine-Generated Text Datasets](https://doi.org/10.1016/j.procs.2024.09.462) | 2024 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models](https://arxiv.org/abs/2407.15731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning](https://arxiv.org/abs/2408.16939) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Assessing the Synthetic-to-Measured Adversarial Vulnerability of SAR ATR](https://doi.org/10.1016/j.isprsjprs.2024.06.004) | 2024 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Automated Knowledge Transfer in Evolutionary Multitasking via Large Language Models](https://arxiv.org/abs/2409.04270) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Task Fingerprinting for Meta Learning in Biomedical Image Analysis](https://arxiv.org/abs/2107.03949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Sensor Data Abstraction of Autonomous Vehicle Perception Systems](https://doi.org/10.1109/isc253183.2021.9562912) | 2021 | IEEE International Smart Cities Conference (ISC2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferability Estimation for Semantic Segmentation Task](https://arxiv.org/abs/2109.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning for Node Regression Applied to Spreading Prediction](https://doi.org/10.25088/complexsystems.30.4.457) | 2021 | Complex Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Why Do Self-Supervised Models Transfer? Investigating the Impact of Invariance on Downstream Tasks](https://arxiv.org/abs/2111.11398) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [2nd Place Scheme on Action Recognition Track of ECCV 2020 VIPriors Challenges: An Efficient Optical Flow Stream Guided Framework](https://arxiv.org/abs/2008.03996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Procedural Task Generation for Hard-Exploration Problems](https://arxiv.org/abs/2007.00350) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarially-Trained Deep Nets Transfer Better: Illustration on Image Classification](https://arxiv.org/abs/2007.05869) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Transfer of Pose Estimation Regression](https://arxiv.org/abs/2006.11658) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Experimental Study of Semantic Continuity for Deep Learning Models](https://arxiv.org/abs/2011.09789) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A partition-based similarity for classification distributions](https://arxiv.org/abs/2011.06557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

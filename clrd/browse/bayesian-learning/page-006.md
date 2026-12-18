@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Spatial Transcriptomics-guided Pathological Image Recognition with Batch-Agnostic Encoder](https://arxiv.org/abs/2503.07173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards trustworthy AI in radiotherapy: a comprehensive review of uncertainty-aware techniques](https://doi.org/10.1088/1361-6560/ae2a9f) | 2025 | Physics in Medicine and Biology | — | — | Metadata verified | metadata_api |
+| [Towards understanding Accelerated Stein Variational Gradient Flow -- Analysis of Generalized Bilinear Kernels for Gaussian target distributions](https://arxiv.org/abs/2509.04008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Latent Diffusion Models with Interacting Particle Algorithms](https://arxiv.org/abs/2505.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformers can do Bayesian Clustering](https://arxiv.org/abs/2510.24318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transforming Traditional Neural Networks into Neuromorphic Quantum-Cognitive Models: A Tutorial with Applications](https://arxiv.org/abs/2503.07681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Implicit Generative Prior for Bayesian Neural Networks](https://arxiv.org/abs/2404.18008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Depth Estimation of Bayesian Neural Networks](https://arxiv.org/abs/2410.10395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved predictions of phenomenological nuclear charge radius formulae with Bayesian optimization approach](https://arxiv.org/abs/2405.12936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Variational Inference in Discrete VAEs using Error Correcting Codes](https://arxiv.org/abs/2410.07840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

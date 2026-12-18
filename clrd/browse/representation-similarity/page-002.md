@@ -160,6 +160,7 @@
 | [Cognitive Graph Intelligence for Adaptive and Robust DDoS Attack Detection in Next Generation Networks](https://arxiv.org/abs/2608.17352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative sensing through unified multi-relational semi-dynamic graphs for wind turbine condition monitoring](https://doi.org/10.1088/1361-665x/aecede) | 2026 | Smart Materials and Structures | — | — | Metadata verified | metadata_api |
 | [Community Concealment from Graph Neural Networks](https://arxiv.org/abs/2602.12250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparing Neural Network Representations with Bayesian Prior Predictive Distributions](https://arxiv.org/abs/2612.24517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [COMPASS 2.0: psychometric representational similarity analysis distinguishes symptom structure from personal signal](https://arxiv.org/abs/2610.06615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compatibility-based source-pair screening for language model merging: An empirical evaluation](https://doi.org/10.15276/aait.09.2026.38) | 2026 | Applied Aspects of Information Technology | — | — | Metadata verified | metadata_api |
 | [Complementarity-Driven Dual-Teacher Hierarchical Alignment for Zero-Shot EEG-to-Image Retrieval](https://arxiv.org/abs/2611.12798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +202,5 @@
 | [DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples](https://doi.org/10.1587/transinf.2026edp7008) | 2026 | IEICE Transactions on Information and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Do 3D Medical Foundation Models See Through MRI Artifacts? A Controlled Study of Representation Robustness](https://arxiv.org/abs/2608.06613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Audio Representations Compose Additively?](https://arxiv.org/abs/2609.27187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?](https://arxiv.org/abs/2612.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement](https://arxiv.org/abs/2603.06459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do LLM Embedding Spaces Recover Expert Structure?](https://arxiv.org/abs/2606.23394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Models Hear Like Us? Probing the Representational Alignment of Audio LLMs and Naturalistic EEG](https://arxiv.org/abs/2601.16540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

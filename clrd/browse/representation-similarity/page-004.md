@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational Alignment between Deep Neural Networks and Human Brain in Speech Processing under Audiovisual Noise](https://arxiv.org/abs/2611.12291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational alignment yields generalizable safety in language models](https://arxiv.org/abs/2609.04022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational and Functional Similarity of Nominally Equivalent Deep Learning Models Across Frameworks](http://hdl.handle.net/10362/207414) | 2026 | Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT) | — | — | Metadata verified | metadata_api |
+| [Representational Similarity Alignment of Figurative Language in Humans and Large Language Models](https://arxiv.org/abs/2601.09041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation-Guided Discrete Molecular Graph Retrosynthesis](https://arxiv.org/abs/2605.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Homogeneity and Systemic Instability in AI-Dominated Financial Markets: A Structural Approach](https://arxiv.org/abs/2604.22818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Selection via Cross-Model Agreement using Canonical Correlation Analysis](https://arxiv.org/abs/2604.00921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representing the Unseen: Rethinking Visual Imagination for Spatial Reasoning](https://arxiv.org/abs/2610.37437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Examining Imbalance Effects on Performance and Demographic Fairness of Clinical Language Models](https://doi.org/10.1109/ichi64645.2025.00016) | 2025 | IEEE 13th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploiting the Structure of Two Graphs with Graph Neural Networks](https://doi.org/10.1109/tsipn.2025.3611264) | 2025 | IEEE Transactions on Signal and Information Processing over Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Representation Invariance in Finetuning](https://arxiv.org/abs/2503.07399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Similarity between Neural and LLM Trajectories in Language Processing](https://arxiv.org/abs/2509.24307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair CCA for Fair Representation Learning: An ADNI Study](https://doi.org/10.1145/3765612.3767215) | 2025 | Proceedings of the 16th ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Frankenstein Optimizer: Harnessing the Potential by Revisiting Optimization Tricks](https://arxiv.org/abs/2503.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Narrow Unlearning to Emergent Misalignment: Causes, Consequences, and Containment in LLMs](https://arxiv.org/abs/2511.14017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures](https://arxiv.org/abs/2511.22150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional-Ordinal Canonical Correlation Analysis With Application to Data from Optical Sensors](https://doi.org/10.1080/00401706.2025.2584479) | 2025 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

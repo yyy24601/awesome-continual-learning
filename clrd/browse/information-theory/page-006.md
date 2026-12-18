@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conditional Residual Coding: A Remedy for Bottleneck Problems in Conditional Inter Frame Coding](https://arxiv.org/abs/2307.12864) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive variational information bottleneck for aspect-based sentiment analysis](https://doi.org/10.1016/j.knosys.2023.111302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coping with Change: Learning Invariant and Minimum Sufficient Representations for Fine-Grained Visual Categorization](https://arxiv.org/abs/2306.04893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data efficiency, dimensionality reduction, and the generalized symmetric information bottleneck](https://arxiv.org/abs/2309.05649) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Encoding For Healthcare Data Democratisation and Information Leakage Prevention](https://arxiv.org/abs/2305.03710) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Variational Multivariate Information Bottleneck -- A Framework for Variational Losses](https://arxiv.org/abs/2310.03311) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing a Hybrid Neural System to Learn Real-world Crack Segmentation from Fractal-based Simulation](https://arxiv.org/abs/2309.09637) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Self-Supervised Information Bottleneck for Deep Multi-View Subspace Clustering](https://doi.org/10.1109/tip.2023.3246802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Information Recovery in Wireless Networks](https://doi.org/10.3390/s23146347) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Short Blocklength Wiretap Channel Codes via Deep Learning: Design and Performance Evaluation](https://arxiv.org/abs/2206.03477) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shortest Path Networks for Graph Property Prediction](https://arxiv.org/abs/2206.01003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparsity-Inducing Categorical Prior Improves Robustness of the Information Bottleneck](https://arxiv.org/abs/2203.02592) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Autoregressive Coding for Graph Neural Recommendation](https://arxiv.org/abs/2205.09489) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Physics of Deep Neural Networks: Initialization toward Optimal Channels](https://arxiv.org/abs/2212.01744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

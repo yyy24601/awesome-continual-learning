@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Worst of Both Worlds: Biases Compound in Pre-trained Vision-and-Language Models](https://arxiv.org/abs/2104.08666) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Contrastive Learning of Audio-Visual Video Representations](https://arxiv.org/abs/2009.09805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Are all negatives created equal in contrastive instance discrimination?](https://arxiv.org/abs/2010.06682) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Contrastive Self-supervised Learning](https://arxiv.org/abs/2011.00362) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Transformer-based Framework for Multivariate Time Series Representation Learning](https://arxiv.org/abs/2010.02803) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmented Skeleton Based Contrastive Action Learning with Momentum LSTM for Unsupervised Action Recognition](https://arxiv.org/abs/2008.00188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Temporal Information Help with Contrastive Self-Supervised Learning?](https://arxiv.org/abs/2011.13046) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CERT: Contrastive Self-supervised Learning for Language Understanding](https://arxiv.org/abs/2005.12766) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustering based Contrastive Learning for Improving Face Representations](https://arxiv.org/abs/2004.02195) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive learning, multi-view redundancy, and linear models](https://arxiv.org/abs/2008.10150) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning of Medical Visual Representations from Paired Images and Text](https://arxiv.org/abs/2010.00747) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Representation Learning: A Framework and Review](https://doi.org/10.1109/access.2020.3031549) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Robust Clustering by Contrastive Learning](https://arxiv.org/abs/2008.03030) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangled Speech Embeddings using Cross-modal Self-supervision](https://arxiv.org/abs/2002.08742) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does Visual Self-Supervision Improve Learning of Speech Representations for Emotion Recognition?](https://doi.org/10.1109/taffc.2021.3062406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Unsupervised Video Representation Learning by Decoupling the Scene and the Motion](https://arxiv.org/abs/2009.05757) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [For self-supervised learning, Rationality implies generalization, provably](https://arxiv.org/abs/2010.08508) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FROST: Faster and more Robust One-shot Semi-supervised Training](https://arxiv.org/abs/2011.09471) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

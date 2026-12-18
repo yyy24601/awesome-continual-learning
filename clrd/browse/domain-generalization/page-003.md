@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention Drift Regularization with Adaptive Initialization for Domain-Robust Visual Recognition](https://arxiv.org/abs/2611.26234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Stage Multi-Modal MRI Framework for Lifespan Brain Age Prediction](https://arxiv.org/abs/2604.16655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auditing the Judge: Internal Signals for LLM Reasoning Assurance](https://arxiv.org/abs/2611.14323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AULLM++: Structured-Token-Conditioned Large Language Models for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.08387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization](https://arxiv.org/abs/2608.21292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models](https://arxiv.org/abs/2606.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,6 +65,7 @@
 | [Chaos Is a LADDER: Domain Generalization Beyond Invariance via Reweighting](https://arxiv.org/abs/2607.26458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing the Edge of Stability in Variational Training Without Priors](https://arxiv.org/abs/2611.15990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2603.06958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cijevi: A Curated and Annotated Dataset for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25297679) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CIV-DG: Conditional Instrumental Variables for Domain Generalization in Medical Imaging](https://arxiv.org/abs/2603.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEF HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts](https://doi.org/10.1007/978-3-032-21321-1_46) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClimateBench v2.0: Probabilistic Climate Model Benchmarking](https://arxiv.org/abs/2610.04558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +76,7 @@
 | [CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents](https://arxiv.org/abs/2609.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative AI agents uncover compact symbolic patterns in human behaviour](https://arxiv.org/abs/2612.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Temporal Feature Generation via Critic-Free Reinforcement Learning for Cross-User Sensor-Based Activity Recognition](https://arxiv.org/abs/2603.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection](https://doi.org/10.5281/zenodo.25301262) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Color Fundus Photography Analysis: Co-evolution of Data, Preprocessing, and Modeling toward Multimodal AI](https://arxiv.org/abs/2607.23972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Evaluating Pre-trained Speech Encoders for Spontaneous Speech Detection and Out of Domain Synthetic Speech Generalisation in Indic Languages](https://arxiv.org/abs/2608.12536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of Randomization through Style Transfer for Enhanced Domain Generalization](https://arxiv.org/abs/2604.05616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Medical Imaging Agents via Experience-driven Self-skill Discovery](https://arxiv.org/abs/2603.05860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification](https://doi.org/10.1145/3767308.3835077) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking](https://arxiv.org/abs/2605.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploration of Fast-Slow Latent Recurrence for Train-Short, Test-Long Generalization](https://arxiv.org/abs/2604.01577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EXPOSE: Explainable and Domain-Robust Embeddings from Pathology Vision Foundation Models using Sparse Autoencoders](https://arxiv.org/abs/2608.28191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

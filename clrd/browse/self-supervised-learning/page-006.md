@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOv3 Visual Representations for Blueberry Perception Toward Robotic Harvesting](https://arxiv.org/abs/2603.02419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [dIon: Fragmentation-Based Invariance for Self-Supervised Learning of Tandem Mass Spectra](https://arxiv.org/abs/2610.06282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disc-Centric Contrastive Learning for Lumbar Spine Severity Grading](https://arxiv.org/abs/2602.05738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisCo-FLoc: Semantic-Free Floorplan Localization via $SE(2)$-Aware Contrastive Disambiguation](https://arxiv.org/abs/2601.01822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Dual-Origin Slow Wind from Solar Orbiter with Self-Supervised Contrastive Learning](https://arxiv.org/abs/2608.22065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Contrastive Learning for Zero-Shot Multilingual Dense Retrieval](https://arxiv.org/abs/2608.02189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Mode-Specific Representations for Tensor Time Series via Contrastive Learning](https://arxiv.org/abs/2602.23663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Sparse Representations for Concept-Separated Diffusion Unlearning](https://arxiv.org/abs/2605.12122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [From Representation to Clusters: A Contrastive Learning Approach for Attributed Hypergraph Clustering](https://doi.org/10.1145/3774904.3792432) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement](https://arxiv.org/abs/2607.23802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Schema to Signal: Retrieval-Augmented Modeling for Relational Data Analytics](https://arxiv.org/abs/2605.14464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Semantics to Pixels: Coarse-to-Fine Masked Autoencoders for Hierarchical Visual Understanding](https://arxiv.org/abs/2603.09955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Volumes to Slices: Computationally Efficient Contrastive Learning for Sequential Abdominal CT Analysis](https://doi.org/10.1109/isbi61048.2026.11515925) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Frozen CLIP Priors for Robust Self-Supervised Poisson Inverse Problems](https://arxiv.org/abs/2608.20524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FrugalCube: Compute-Efficient Learned Search from the Rubik&#x27;s Cube to CNOT Synthesis](https://arxiv.org/abs/2612.07292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FSRPCL: Privacy-preserve federated social relationship prediction with contrastive learning](https://doi.org/10.26599/tst.2024.90100xx) | 2026 | Tsinghua Science and Technology | — | — | Metadata verified | metadata_api |
-| [FusionCLIP: Multimodal Contrastive Pretraining for Fusion Plasma Diagnostics](https://arxiv.org/abs/2611.09493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fusion-SSAT: Unleashing the Potential of Self-supervised Auxiliary Task by Feature Fusion for Generalized Deepfake Detection](https://arxiv.org/abs/2601.00789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

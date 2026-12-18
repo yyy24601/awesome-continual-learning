@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Implicit Feasibility Constraints for Real-World Routing and Scheduling: Application to Log Transportation](https://arxiv.org/abs/2606.05353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Inter-Graph Interactions Between Heterogeneous Substructures of Chemical Systems](https://arxiv.org/abs/2610.27614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Multi-Relational Graph Representations for DNA Methylation-Based Biological Age Estimation](https://arxiv.org/abs/2605.07175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Mutual View Information Graph for Adaptive Adversarial Collaborative Perception](https://arxiv.org/abs/2602.19596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Optimal Dynamic Matching via Graph Neural Networks](https://arxiv.org/abs/2607.28925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning over Positive and Negative Edges with Contrastive Message Passing](https://arxiv.org/abs/2605.17854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Privately from Graphs: Privacy Amplification via Structured Subsampling](https://arxiv.org/abs/2611.37840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +56,7 @@
 | [Leveraging contextual events on structure-aware next activity prediction](https://arxiv.org/abs/2609.08622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Time-Series Foundation Models for Financial Crime Detection](https://doi.org/10.1145/3858063.3858793) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging Trajectory Graphs for Pre-Execution Error Diagnosis in Agentic LLM Systems](https://arxiv.org/abs/2607.27443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LGASA: Semantic-GNN Adaptive Social Graph Anonymization for Multimodal Privacy-Preserving Data Publishing](https://doi.org/10.3390/informatics13120222) | 2026 | Informatics | — | — | Metadata verified | metadata_api |
 | [LGNNIC: Acceleration of Large-Scale GNN Training using SmartNICs](https://arxiv.org/abs/2608.07733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiftGCN: Efficient Energy-Preserving Graph Learning via Joukowski Spectral Lifting for Finite Element Stress Prediction](https://arxiv.org/abs/2609.14977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LimeTree: Linear-Memory Graph Neural Networks over Tree-Graphs for Resource-Efficient Language Modeling and Context Extrapolation](https://arxiv.org/abs/2611.30934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Multi-Modal Enhanced Graph Transfer Learning for Digital Finance Fraud Detection](https://doi.org/10.1145/3774904.3792946) | 2026 | International World Wide Web Conference (WWW) | — | — | Metadata verified | metadata_api |
 | [Multimodal Graph-based Classification of Esophageal Motility Disorders](https://doi.org/10.1007/s11548-026-03760-7) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Modal Graph Neural Network with Transformer-Guided Adaptive Diffusion for Preclinical Alzheimer Classification](https://arxiv.org/abs/2606.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Molecular Representation Learning with Graph Neural Networks, Deep &amp; Cross Networks, and SMILES Embeddings](https://arxiv.org/abs/2607.05736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Signal Restoration with Signed Twofold Graph Learning](https://doi.org/10.1108/atsip-05-2026-0040) | 2026 | APSIPA Transactions on Signal and Information Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Modal Spatio-Temporal Graph Neural Network with Mixture of Experts for Soil Organic Carbon Prediction](https://arxiv.org/abs/2606.16580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Temporal Graph Neural Networks for Detecting and Disrupting Dark-Web Cybercrime Communities: A Vendor-Disjoint Inductive Evaluation Finding No Measurable Benefit from the Graph](https://doi.org/10.71317/kjard.2.12.2026.1266) | 2026 | Kashmir Journal of Academic Research and Development | — | — | Metadata verified | metadata_api |
-| [Multi-Modal Track Reconstruction using Graph Neural Networks at Belle II](https://arxiv.org/abs/2602.10897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

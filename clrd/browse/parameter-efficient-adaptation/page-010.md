@@ -4,6 +4,45 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dongze Lian, Daquan Zhou, Jiashi Feng, Xinchao Wang](https://arxiv.org/abs/2210.08823) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gen Luo, Minglang Huang, Yiyi Zhou, Xiaoshuai Sun, Guannan Jiang, Zhiyu Wang, Rongrong Ji](https://arxiv.org/abs/2302.08106) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Guangxuan Xiao, Ji Lin, Song Han](https://arxiv.org/abs/2302.04870) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Guangyi Chen, Weiran Yao, Xiangchen Song, Xinyue Li, Yongming Rao, Kun Zhang](https://arxiv.org/abs/2210.01253) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haixin Wang, Jianlong Chang, Xiao Luo, Jinan Sun, Zhouchen Lin, Qi Tian](https://arxiv.org/abs/2303.09992) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haixin Wang, Xinlong Yang, Jianlong Chang, Dian Jin, Jinan Sun, Shikun Zhang, Xiao Luo, Qi Tian](https://arxiv.org/abs/2305.08381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Han Zhou, Xingchen Wan, Ivan Vulić, Anna Korhonen](https://arxiv.org/abs/2301.12132) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hao Chen, Ran Tao, Han Zhang, Yidong Wang, Wei Ye, Jindong Wang, Guosheng Hu, Marios Savvides](https://arxiv.org/abs/2208.07463) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haojun Jiang, Jianke Zhang, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Jie Zhou, Shiji Song, Gao Huang](https://arxiv.org/abs/2211.09623) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haoqing Wang, Shibo Jie, Zhi-Hong Deng](https://nips.cc/media/neurips-2023/Slides/70162.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [Haoyu Lu, Mingyu Ding, Yuqi Huo, Guoxing Yang, Zhiwu Lu, Masayoshi Tomizuka, Wei Zhan](https://arxiv.org/abs/2302.06605) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hao Zhang, Basura Fernando](https://arxiv.org/abs/2303.10428) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hengyuan Zhao, Hao Luo, Yuyang Zhao, Pichao Wang, Fan Wang, Mike Zheng Shou](https://arxiv.org/abs/2303.07910) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hengyuan Zhao, Pichao WANG, Yuyang Zhao, Fan Wang, Mike Zheng Shou](https://openreview.net/forum?id=TTMyoOdB9hZ) | Unknown | Unknown | — | — | Candidate | — |
+| [Hyeongjun Kwon, Taeyong Song, Somi Jeong, Jin Kim, Jinhyun Jang, Kwanghoon Sohn](https://arxiv.org/abs/2304.00779) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hyojin Bahng, Ali Jahanian, Swami Sankaranarayanan, Phillip Isola](https://arxiv.org/abs/2203.17274) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jiawen Zhu, Simiao Lai, Xin Chen, Dong Wang, Huchuan Lu](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jiayi Guo, Chaofei Wang, You Wu, Eric Zhang, Kai Wang, Xingqian Xu, Shiji Song, Humphrey Shi, Gao Huang](https://arxiv.org/abs/2304.03119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jingjing Jiang, Nanning Zheng](https://arxiv.org/abs/2303.01239) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jungin Park, Jiyoung Lee, Kwanghoon Sohn](https://arxiv.org/abs/2303.09857) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junting Pan, Ziyi Lin, Xiatian Zhu, Jing Shao, Hongsheng Li](https://arxiv.org/abs/2206.13559) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig](https://arxiv.org/abs/2110.04366) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junyang Wu, Xianhang Li, Chen Wei, Huiyu Wang, Alan Yuille, Yuyin Zhou, Cihang Xie](https://arxiv.org/abs/2212.10556) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2109.01134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2203.05557) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kun Ding, Ying Wang, Pengzhang Liu, Qiang Yu, Haojian Zhang, Shiming Xiang, Chunhong Pan](https://arxiv.org/abs/2208.13474) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Mengde Xu, Zheng Zhang, Fangyun Wei, Han Hu, Xiang Bai](https://arxiv.org/abs/2302.12242) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, Ser-Nam Lim](https://arxiv.org/abs/2203.12119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Minghao Fu, Ke Zhu, Jianxin Wu](https://arxiv.org/abs/2312.07856) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, Fahad Shahbaz Khan](https://arxiv.org/abs/2210.03117) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Omiros Pantazis, Gabriel Brostow, Kate Jones, Oisin Mac Aodha](https://arxiv.org/abs/2210.03794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Qidong Huang, Xiaoyi Dong, Dongdong Chen, Weiming Zhang, Feifei Wang, Gang Hua, Nenghai Yu](https://arxiv.org/abs/2303.08138) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Qiong Wu, Shubin Huang, Yiyi Zhou, Pingyang Dai, Annan Shu, Guannan Jiang, Rongrong Ji](https://arxiv.org/abs/2306.15706) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Renrui Zhang, Jiaming Han, Aojun Zhou, Xiangfei Hu, Shilin Yan, Pan Lu, Hongsheng Li, Peng Gao, Yu Qiao](https://arxiv.org/abs/2303.16199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2207.07039) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2212.03145) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

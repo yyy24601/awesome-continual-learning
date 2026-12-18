@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Text embedding models can be great data engineers](https://arxiv.org/abs/2505.14802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Algebraic Representation Transformer: Distilling Semantic Invariance from Redundant Corpora](https://doi.org/10.5281/zenodo.18064616) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [The Exploratory Study on the Relationship Between the Failure of Distance Metrics in High-Dimensional Space and Emergent Phenomena](https://arxiv.org/abs/2504.08807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Token Communication in the Era of Large Models: An Information Bottleneck-Based Approach](https://arxiv.org/abs/2507.01728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topic Identification in LLM Input-Output Pairs through the Lens of Information Bottleneck](https://arxiv.org/abs/2509.03533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology Enhanced MARL for Multi-Agent Cooperative Decision-Making of CAVs](https://arxiv.org/abs/2507.12110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Continuous Neurocognitive Monitoring: Integrating Speech AI with Relational Graph Transformers for Rare Neurological Diseases](https://arxiv.org/abs/2512.04938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [A Unified Framework of Graph Information Bottleneck for Robustness and Membership Privacy](https://arxiv.org/abs/2306.08604) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Renormalization](https://doi.org/10.1088/2632-2153/ad0102) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Sim-to-Real Gap from the Information Bottleneck Perspective](https://arxiv.org/abs/2305.18464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Residual Coding: A Remedy for Bottleneck Problems in Conditional Inter Frame Coding](https://arxiv.org/abs/2307.12864) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive variational information bottleneck for aspect-based sentiment analysis](https://doi.org/10.1016/j.knosys.2023.111302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coping with Change: Learning Invariant and Minimum Sufficient Representations for Fine-Grained Visual Categorization](https://arxiv.org/abs/2306.04893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data efficiency, dimensionality reduction, and the generalized symmetric information bottleneck](https://arxiv.org/abs/2309.05649) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

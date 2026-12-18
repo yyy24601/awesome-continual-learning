@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Target-Aware Interaction-Guided Reinforcement Learning for Black-Box Node Injection Attacks on Graph Neural Networks](https://doi.org/10.1109/smc63593.2026.11788216) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TARGet: Topology-Aware Fusion-based Radio Frequency Circuit Functional Modeling using Graph Neural Networks](https://doi.org/10.1145/3831252.3834234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAS-GNN: A Status-Aware Signed Graph Neural Network for Anomaly Detection in Bitcoin Trust Systems](https://arxiv.org/abs/2603.13290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics](https://arxiv.org/abs/2612.03404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taurus: Accelerating Out-of-Core Graph Neural Network Inference on Billion-Scale Graphs](https://arxiv.org/abs/2607.17374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TCAR-Gen: Temporal Graph Retrieval with Evidence Fusion for Knowledge-Grounded Generation](https://arxiv.org/abs/2606.00029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TCHG: Tri-Trust Conditioned Heterogeneous Graph Learning for Reliable Dynamic Trust Prediction](https://arxiv.org/abs/2606.16611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching LLMs to See Graphs: Unifying Text and Structural Reasoning](https://arxiv.org/abs/2605.10247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,6 +151,7 @@
 | [U-CECE: A Universal Multi-Resolution Framework for Conceptual Counterfactual Explanations](https://arxiv.org/abs/2604.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UFO: A Unified Flow-Oriented Framework for Robust Continual Graph Learning](https://arxiv.org/abs/2605.09862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultra-High-Definition Image Quality Assessment via Graph Representation Learning](https://arxiv.org/abs/2605.22192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ultra-short-term power forecasting for wind farm clusters via dynamic homogeneous graph learning based on information gain estimation](https://doi.org/10.1016/j.oceaneng.2026.130192) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [Unbiased Recommender Systems with Implicit Feedback](https://doi.org/10.1145/3773078.3831945) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Graph Neural Reconstruction of Urban Temperature Fields from Sparse Sensors under Deployment Constraints](https://doi.org/10.1016/j.scs.2026.108085) | 2026 | Sustainable Cities and Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology](https://arxiv.org/abs/2612.07070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Warm-starting PDE solvers with any-dimensional machine learning](https://arxiv.org/abs/2609.38916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WarPGNN: A Parametric Thermal Warpage Analysis Framework with Physics-aware Graph Neural Network](https://arxiv.org/abs/2603.18581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveGraphNet: Physics-Consistent Guided-Wave Damage Localization through Coupled Inverse-Forward Graph Learning](https://arxiv.org/abs/2605.20311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WavePID: Low-energy flavor identification using single-PMT time series in IceCube](https://arxiv.org/abs/2607.02078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weak to Strong: VLM-Based Pseudo-Labeling as a Weakly Supervised Training Strategy in Multimodal Video-based Hidden Emotion Understanding Tasks](https://arxiv.org/abs/2602.08057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models](https://arxiv.org/abs/2611.31126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weisfeiler and Lehman Go Categorical](https://arxiv.org/abs/2602.06787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weisfeiler-Leman Is Incomplete on Simple Spectrum Graphs, so Canonicalize Them](https://arxiv.org/abs/2605.23446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Carries Architectural Signal? A Code-to-Architecture Mapping Study](https://arxiv.org/abs/2610.41628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

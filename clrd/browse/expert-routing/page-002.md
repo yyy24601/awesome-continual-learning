@@ -70,6 +70,7 @@
 | [Learning When to See and When to Feel: Adaptive Vision-Torque Fusion for Contact-Aware Manipulation](https://doi.org/10.1109/iros61738.2026.11776267) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LooperMuscle: Fast and Stable Learning of Humanoid Whole-Body Tracking via Structured Mixture-of-Experts](https://doi.org/10.1109/iros61738.2026.11776737) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud](https://doi.org/10.1145/3862593) | 2026 | ACM Transactions on Architecture and Code Optimization | A | — | Metadata verified | metadata_api |
+| [MAP: Efficient and Scalable Multimodal Learning for Air Quality Forecasting](https://doi.org/10.1109/tpami.2026.3764305) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving](https://doi.org/10.1109/tmm.2026.3732956) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MoE-FFD: Mixture of Experts for Generalized and Parameter-Efficient Face Forgery Detection](https://doi.org/10.1109/tdsc.2025.3604443) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
 | [MoTE: Mixture of Task Experts for Multi-Task Video Understanding](https://doi.org/10.5244/c.40.343) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [AdaWeather: Adaptively Mixing Probabilistic Weather Forecasts with Logarithmic Regret](https://arxiv.org/abs/2606.02663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Addressing Missing and Noisy Modalities in One Solution: Unified Modality-Quality Framework for Low-quality Multimodal Data](https://arxiv.org/abs/2603.02695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Declarative-Procedural Perspective on Expert Routing in Bilingual Mixture-of-Experts Language Models](https://arxiv.org/abs/2608.15102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving](https://arxiv.org/abs/2608.16947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

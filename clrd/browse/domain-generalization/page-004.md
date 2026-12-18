@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evolving Medical Imaging Agents via Experience-driven Self-skill Discovery](https://arxiv.org/abs/2603.05860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification](https://doi.org/10.1145/3767308.3835077) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking](https://arxiv.org/abs/2605.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploration of Fast-Slow Latent Recurrence for Train-Short, Test-Long Generalization](https://arxiv.org/abs/2604.01577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EXPOSE: Explainable and Domain-Robust Embeddings from Pathology Vision Foundation Models using Sparse Autoencoders](https://arxiv.org/abs/2608.28191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection](https://arxiv.org/abs/2612.13333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Extending Rademacher Complexity-Based Generalization Theory to Domain Generalization](https://arxiv.org/abs/2611.25650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [External Benchmarking of Lung Ultrasound Models for Pneumothorax-Related Signs: A Manifest-Based Multi-Source Study](https://doi.org/10.1002/ctd2.70152) | 2026 | Clinical and Translational Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -16,9 +23,11 @@
 | [FedCausal-Dyn: A Causal-Dynamic Paradigm for Federated Learning under Dynamic Feature Drift](https://arxiv.org/abs/2607.09695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCFM: Federated Continual Domain Generalization for Fake Speech Detection via Conditional Flow Matching](https://arxiv.org/abs/2610.01242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCGR: Federated Cross-Domain Generative Recommendation](https://doi.org/10.1145/3799682.3840895) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated open-set domain generalization-based unknown fault diagnosis framework for offshore wind turbine gearbox](https://doi.org/10.1016/j.oceaneng.2026.130197) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [FedSAP: Federated Learning with Structured Adaptive Partitioning for Multi-Domain Heterogeneous Edge Devices](https://arxiv.org/abs/2610.01638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedUDG: Federated Domain Generalization with Unlabeled Clients](https://arxiv.org/abs/2611.01498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Adversarial Domain Generalization: An Out-of-Distribution Generalization Method for Fault Diagnosis Based on Lightweight Models](https://doi.org/10.1109/tmech.2026.3667729) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
 | [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Findings of the Counter Turing Test: AI-Generated Text Detection](https://arxiv.org/abs/2605.20761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlatASCEND: Autoregressive Clinical Sequence Generation with Continuous Time Prediction and Association-Based Pharmacological Testing](https://arxiv.org/abs/2605.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -55,6 +64,7 @@
 | [GA-Field: Geometry-Aware Vehicle Aerodynamic Field Prediction](https://arxiv.org/abs/2602.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GemNav: Discrete-Token Visual Robot Navigation using a Multimodal Large Language Model](https://arxiv.org/abs/2607.06882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenCOPE: Syn2Real Generalized Category-Level Object Pose Estimation for Robotic Picking](https://arxiv.org/abs/2610.01758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [General framework for gearbox bearing fault diagnosis based on visual state space model and feature perturbation](https://doi.org/10.1038/s41598-026-83774-y) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Generalizable 3D Gaussian Splatting enabled Semantic Coding for Real-Time Immersive Video Communications](https://arxiv.org/abs/2604.25330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Analysis and Method for Domain Generalization for a Family of Recurrent Neural Networks](https://arxiv.org/abs/2601.08122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -118,6 +128,7 @@
 | [InstEditSeg: Instruction-Driven Image Editing for Polyp and Skin Lesion Segmentation](https://arxiv.org/abs/2609.02004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Insurance Reserve Intelligence Platform](https://arxiv.org/abs/2609.30765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intent2Tx: Benchmarking LLMs for Translating Natural Language Intents into Ethereum Transactions](https://arxiv.org/abs/2604.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable fault diagnosis for Rolling bearing under unseen Conditions: A Physics-Informed causal disentanglement domain generalization network](https://doi.org/10.1016/j.ymssp.2026.115397) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | metadata_api |
 | [Invisible Shortcuts: Why Vision Encoders Know Your Camera](https://arxiv.org/abs/2608.05424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection](https://arxiv.org/abs/2611.37092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is a Linear Probe Evidence of a Linear Representation?](https://arxiv.org/abs/2610.22655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,6 +187,7 @@
 | [LRD-Net: A Lightweight Real-Centered Detection Network for Cross-Domain Face Forgery Detection](https://doi.org/10.1109/isdfs69419.2026.11458948) | 2026 | 14th International Symposium on Digital Forensics and Security (ISDFS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [M2LG-DG: A Multi-modal Local-Global Domain Generalization Framework for Cross-site Major Depressive Disorder Classification](https://arxiv.org/abs/2609.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning-Enabled Wireless Power Transfer: A Task-Oriented Review of Structural Optimization, State and Parameter Estimation, and Adaptive Control](https://arxiv.org/abs/2610.30101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning for Fault Diagnosis and Condition Monitoring in Power Electronics: A Critical Review](https://doi.org/10.70267/ic-ccet.2026.25.235243) | 2026 | Exploring Science Academic Conference Series | — | — | Metadata verified | metadata_api |
 | [MAGneT-3D: Monocular and Domain-Generalizable Temporal 3D Detection](https://arxiv.org/abs/2608.14282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magnification-Invariant Image Classification via Domain Generalization and Stable Sparse Embedding Signatures](https://arxiv.org/abs/2604.25817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Foresight Actionable: Repurposing Representation Alignment in World Action Models](https://arxiv.org/abs/2606.12217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +201,6 @@
 | [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIDAS: Multi-LLM Iterative Data-Adaptive Summarization](https://arxiv.org/abs/2608.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MingGW-MM: A 2,000-km Multi-Region, Multi-Typology, Multi-Season, Centimeter-Resolution UAV Multi-Modal Benchmark and Pretrained Checkpoints for the Ming Great Wall (Tier 1, v1.0)](https://doi.org/10.57760/sciencedb.01esr) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series](https://arxiv.org/abs/2611.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Stethoscope-Induced Shortcuts in Respiratory Sound Classification under Federated Domain Generalization with Causality-Inspired Interventions](https://arxiv.org/abs/2605.29862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitosis Detection in the Wild: Multi-Tumor and Context-Aware Generalization in the MIDOG 2025 Challenge](https://arxiv.org/abs/2606.07368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ML-AutoResearch: Training Machine Learning Research Agents with Automatically Generated Environments](https://arxiv.org/abs/2603.17216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery](https://arxiv.org/abs/2606.06473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMBU: A Massive Multi-modal Biomedical Understanding Benchmark to Probe the Perception Capabilities of Vision-Language Models](https://arxiv.org/abs/2606.06696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMDG-Bench: A Benchmark for Multimodal Domain Generalization](https://arxiv.org/abs/2606.00891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMTS-BENCH: A Comprehensive Benchmark for Time Series Understanding and Reasoning](https://arxiv.org/abs/2602.08588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Online Certificate-Driven Calibration for Time Series Forecasting Under Distribution Shift](https://arxiv.org/abs/2609.31960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling Atomic Conformational Ensembles of Proteins via Test-Time Supervision of Boltz-2 on Cryo-EM Density Maps](https://arxiv.org/abs/2605.09832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Space Reasoning as Search in Feedback Space for Planning Domain Generation](https://arxiv.org/abs/2604.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-SQE: Multilingual Skill Quality Estimation for Enhancing Language Equality in Agentic Skill Use](https://arxiv.org/abs/2609.18445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

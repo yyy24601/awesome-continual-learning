@@ -163,6 +163,7 @@
 | [Harness Learning Enables Generalizable Test-Time Adaptation](https://arxiv.org/abs/2609.35738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heritability enrichment testing for individual regulatory elements and small SNP sets](https://doi.org/10.64898/2026.12.08.26370002) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
 | [Heterogeneous Tasks Offloading in Vehicular Edge Computing: A Federated Meta Deep Reinforcement Learning Approach](https://doi.org/10.1109/iwqos70441.2026.11661228) | 2026 | IEEE/ACM International Symposium on Quality of Service (IWQoS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HML-CatStack v4: A Leakage-Free ,Multi-Layer Heterogeneous Stacking Model for Predicting Student Grades.](https://doi.org/10.5281/zenodo.25323441) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Holistic Reliability Propagation: Decoupling Annotation and Prediction for Robust Noisy-Label](https://arxiv.org/abs/2605.20725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HoloBoxing: A Simple Recipe for Humanoid Boxing with 7 Minutes of Single-GPU Training](https://arxiv.org/abs/2610.32909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Meta-Learning Shapes LoRA Adapter Geometry in Speech Deepfake Detection](https://arxiv.org/abs/2607.22010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning](https://doi.org/10.15607/rss.2026.xxii.184) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kine2Go: Kinematic dataset for the Unitree Go2 robot with diverse gaits and motions](https://arxiv.org/abs/2606.14433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Based Design Requirements for Generative Social Robots in Higher Education](https://arxiv.org/abs/2602.12873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KQML-Liver: Interpretable Hybrid Quantum Machine Learning with Kolmogorov-Arnold Networks for Liver Disease Classification](https://arxiv.org/abs/2611.15241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

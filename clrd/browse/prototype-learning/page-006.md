@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Number-Adaptive Prototype Learning for 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2210.09948) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Offline Handwritten Amharic Character Recognition Using Few-shot Learning](https://arxiv.org/abs/2210.00275) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Hyperbolic Embeddings in 2D Object Detection](https://arxiv.org/abs/2203.08049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-World Object Detection via Discriminative Class Prototype Learning](https://doi.org/10.1109/icip46576.2022.9897461) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Out-of-Distribution Detection for Long-tailed and Fine-grained Skin Lesion Images](https://arxiv.org/abs/2206.15186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Stock Price Movement after Disclosure of Corporate Annual Reports: A Case Study of 2021 China CSI 300 Stocks](https://arxiv.org/abs/2206.12528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

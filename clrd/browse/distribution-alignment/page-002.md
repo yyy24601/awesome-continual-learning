@@ -40,6 +40,7 @@
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Mapping : Domain-Invariant Representations via Spectral Embedding of Optimal Transport Plans](https://doi.org/10.1109/icassp55912.2026.11462413) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterizing the Feature Space Transformations Produced by Genetic Programming Using the Optimal Transport Dataset Distance](https://doi.org/10.1109/tevc.2025.3568748) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
+| [CJMI: CLIP Visual Feature Refinement and Domain Alignment for Unsupervised Domain Adaptation in FER](https://doi.org/10.1145/3862632) | 2026 | ACM Transactions on Multimedia Computing Communications and Applications | B | — | Metadata verified | metadata_api |
 | [CONQUER: Context-Aware Representation with Query Enhancement for Text-Based Person Search](https://doi.org/10.1109/icassp55912.2026.11461248) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DiffFuseNet: Infrared-visible image fusion via diffusion-guided feature alignment and feature consistency alignment](https://doi.org/10.1016/j.patcog.2026.114259) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Dual-Selection and Optimal Transport for Robust Incomplete and Unaligned Multi-view Clustering](https://doi.org/10.1016/j.patcog.2026.113990) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -171,6 +172,7 @@
 | [Anatomy-guided structured segmentation and continuous geometric modeling of lumbar intervertebral discs in three-dimensional magnetic resonance imaging](https://doi.org/10.3389/fmed.2026.2012599) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Anatomy-Informed Neural Networks: Encoding Anatomic Priors in Loss and Architecture, with an SE(3) Formulation of Guidewire-Induced Aortoiliac Deformation](https://arxiv.org/abs/2608.21332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Average-Case Talagrand Inequality with Applications to Quantum Speedups](https://arxiv.org/abs/2612.10644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport](https://arxiv.org/abs/2612.18458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An econometrician&#x27;s guide to optimal transport](https://arxiv.org/abs/2604.04227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Entropy Flow on Weighted Graphs: Theory and Applications](https://arxiv.org/abs/2604.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Network Simplex Framework For Discrete Unbalanced Optimal Transport](https://arxiv.org/abs/2610.13847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A Riemannian Approach to Low-Rank Optimal Transport](https://arxiv.org/abs/2606.12120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArmSSL: Adversarial Robust Black-Box Watermarking for Self-Supervised Learning Pre-trained Encoders](https://arxiv.org/abs/2604.22550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Arnold--Nielsen Geometry for Complexity-Deformed Noncommutative Transport](https://arxiv.org/abs/2607.20388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Articulatory Source-Filter TTS: Physically Grounded Control through Vocal Tract Kinematics](https://arxiv.org/abs/2610.00735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Shortest Path Networks for Graph Property Prediction](https://arxiv.org/abs/2206.01003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity-Inducing Categorical Prior Improves Robustness of the Information Bottleneck](https://arxiv.org/abs/2203.02592) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Autoregressive Coding for Graph Neural Recommendation](https://arxiv.org/abs/2205.09489) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Physics of Deep Neural Networks: Initialization toward Optimal Channels](https://arxiv.org/abs/2212.01744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Communication for Edge Video Analytics](https://arxiv.org/abs/2211.14049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Compound Information Bottleneck Outlook](https://arxiv.org/abs/2205.04567) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Distributed Information Bottleneck reveals the explanatory structure of complex systems](https://arxiv.org/abs/2204.07576) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

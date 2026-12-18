@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://doi.org/10.1145/3842654.3848541) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not All Pixels Are Equal: Pixel-wise Meta-Learning for Medical Segmentation with Noisy Labels](https://arxiv.org/abs/2511.18894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Reinforcement Learning for Mobility Robustness Optimization](https://arxiv.org/abs/2506.22793) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Safe Policy Optimization From Heterogeneous Feedback](https://arxiv.org/abs/2512.20173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-device edge learning for IoT data streams: a survey](https://arxiv.org/abs/2502.17788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [CDRNP: Cross-Domain Recommendation to Cold-Start Users via Neural Process](https://doi.org/10.1145/3616855.3635794) | 2024 | Proceedings of the 17th ACM International Conference on Web Search and Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need](https://arxiv.org/abs/2406.03216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLLEGe: Concept Embedding Generation for Large Language Models](https://arxiv.org/abs/2403.15362) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositional learning of functions in humans and machines](https://arxiv.org/abs/2403.12201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

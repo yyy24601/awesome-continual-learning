@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter-Efficient Interventions for Enhanced Model Merging](https://arxiv.org/abs/2412.17023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pareto Merging: Multi-Objective Optimization for Preference-Aware Model Merging](https://arxiv.org/abs/2408.12105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PLeaS--Merging Models with Permutations and Least Squares](https://arxiv.org/abs/2407.02447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POINTS: Improving Your Vision-language Model with Affordable Strategies](https://arxiv.org/abs/2409.04828) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/abs/2405.01535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADIN: Souping on a Budget](https://arxiv.org/abs/2401.17790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Layerwise linear mode connectivity](https://openreview.net/pdf?id=LfmZh91tDI) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Learn from Downstream and Be Yourself in Multimodal Large Language Models Fine-Tuning](https://openreview.net/pdf?id=FKqmIAnkrb) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Learn From Model Beyond Fine-Tuning: A Survey](https://arxiv.org/abs/2310.08184) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models](https://aclanthology.org/2024.findings-emnlp.38.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Less Finetuning, Better Retrieval: Rethinking LLM Adaptation for Biomedical Retrievers via Synthetic Data and Model Merging](https://arxiv.org/abs/2602.04731) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Linear Mode Connectivity and the Lottery Ticket Hypothesis](https://proceedings.mlr.press/v119/frankle20a/frankle20a.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |

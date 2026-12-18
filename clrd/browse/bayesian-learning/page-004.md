@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning](https://arxiv.org/abs/2612.28852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles](https://arxiv.org/abs/2604.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,7 +172,7 @@
 | [Deep Belief Markov Models for POMDP Inference](https://arxiv.org/abs/2503.13438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Ensembles Secretly Perform Empirical Bayes](https://arxiv.org/abs/2501.17917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep inference of simulated strong lenses in ground-based surveys](https://doi.org/10.1088/1475-7516/2025/05/053) | 2025 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Jump Gaussian Processes for Surrogate Modeling of High-Dimensional Piecewise Continuous Functions](https://arxiv.org/abs/2510.21974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Jump Gaussian Processes for Surrogate Modeling of High-Dimensional Piecewise Continuous Functions](https://doi.org/10.21872/annual2026_16591) | 2025 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Deep learning inference with the Event Horizon Telescope I. Calibration improvements and a comprehensive synthetic data library](https://doi.org/10.1051/0004-6361/202553784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep learning inference with the Event Horizon Telescope III. Zingularity results from the 2017 observations and predictions for future array expansions](https://doi.org/10.1051/0004-6361/202553786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep learning inference with the Event Horizon Telescope II. The Zingularity framework for Bayesian artificial neural networks](https://doi.org/10.1051/0004-6361/202553785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Euclid Quick Data Release (Q1). LEMON -- Lens Modelling with Neural networks. Automated and fast modelling of Euclid gravitational lenses with a singular isothermal ellipsoid mass profile](https://doi.org/10.1051/0004-6361/202554538) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Voices Based on Temporal Poisson Factorisation](https://doi.org/10.1177/1471082x251355682) | 2025 | Statistical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Expected Free Energy-based Planning as Variational Inference](https://arxiv.org/abs/2504.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Explore How to Inject Beneficial Noise in MLLMs](https://arxiv.org/abs/2511.12917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Efficient Quantification of Modeling Uncertainties with Differentiable Physics-Informed Machine Learning Architectures](https://arxiv.org/abs/2506.18247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factor Analysis with Correlated Topic Model for Multi-Modal Data](https://arxiv.org/abs/2504.18914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

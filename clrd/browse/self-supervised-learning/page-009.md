@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Music-JEPA: Learning a World Model of Sound from Action](https://arxiv.org/abs/2607.22000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MusicRWKV: A Multimodal RWKV Framework for Music Representation Learning](https://arxiv.org/abs/2611.16718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MUST-PET: MUltimodal Self-supervised learning across Tracers for whole-body PET/CT-based lesion segmentation](https://arxiv.org/abs/2608.19666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MWF-MIMOSA for efficient simultaneous relaxometry and myelin water fraction mapping](https://arxiv.org/abs/2607.28984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NABEATs: Noise-Aware Audio Representation Learning](https://arxiv.org/abs/2607.16688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigation-Supervised Contrastive Learning for Cross-View Matching of Side-Scan Sonar Images](https://doi.org/10.3390/jimaging12120631) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
+| [NeedleDB: A Generative-AI Based System for Accurate and Efficient Image Retrieval using Complex Natural Language Queries](https://arxiv.org/abs/2603.27464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Needle in a Haystack: One-Class Representation Learning for Detecting Rare Malignant Cells in Computational Cytology](https://arxiv.org/abs/2604.07722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Negative Sampling Techniques in Information Retrieval: A Survey](https://arxiv.org/abs/2603.18005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [negMIX: Negative Mixup for OOD Generalization in Open-Set Node Classification](https://doi.org/10.1145/3774904.3792180) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NeighborMAE: Exploiting Spatial Dependencies between Neighboring Earth Observation Images in Masked Autoencoders Pretraining](https://arxiv.org/abs/2603.02522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NEMESIS: Noise-suppressed Efficient MAE with Enhanced Superpatch Integration Strategy](https://arxiv.org/abs/2604.01612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neonatal Hypoxic-ischaemic Encephalopathy Classification from the EEG and HRV Signals Using a Conformer based Masked Autoencoder](https://arxiv.org/abs/2607.23554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NetCause: Counterfactual Learning for Root Cause Analysis in Large-Scale Networks](https://doi.org/10.1109/icccn69946.2026.11662666) | 2026 | 35th International Conference on Computer Communications and Networks (ICCCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +204,3 @@
 | [Recall to Predict: Grounding Motion Forecasting in Interpretable Motion Bank](https://arxiv.org/abs/2605.01393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCast: Recasting Learning Signals for Reinforcement Learning in Generative Recommendation](https://arxiv.org/abs/2604.22169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCoCo: From Patches to Compositions for Visual Representation Learning](https://arxiv.org/abs/2611.24806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recurrent Contrastive Learning for Imbalanced Medical Image Classification](https://arxiv.org/abs/2608.03304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RedParrot: Accelerating NL-to-DSL for Business Analytics via Query Semantic Caching](https://doi.org/10.1109/icde65706.2026.00289) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reduced-Order Models: The Mother of World Models](https://arxiv.org/abs/2607.03198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REFINE: Trajectory Representation Learning via Closed-Loop Transcription -- Extended Version](https://arxiv.org/abs/2609.07206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReFM: Semantic-Aware Refinement Flow Model for Motion Retargeting](https://arxiv.org/abs/2609.32068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reformulation-Contrastive Learning for Mixed Integer Programs](https://arxiv.org/abs/2610.00730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RegRet: Enhancing Region-Level Retrieval in Large Multimodal Models](https://arxiv.org/abs/2609.16847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REIMU: Efficient Heterogeneous Hierarchical Reasoning for SSL-Based Speech Deepfake Detection](https://arxiv.org/abs/2608.00857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relation Extraction Capabilities of LLMs on Clinical Text: A Bilingual Evaluation for English and Turkish](https://arxiv.org/abs/2601.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Aware Benchmarking of Self-Supervised Learning in Histopathology Under 1-10% Label Regimes](https://arxiv.org/abs/2611.10003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

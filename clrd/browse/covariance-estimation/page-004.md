@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Model-Agnostic Covariate-Assisted Inference on Partially Identified Causal Effects](https://arxiv.org/abs/2310.08115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-assisted analysis of covariance estimators for stepped wedge cluster randomized experiments](https://doi.org/10.1111/sjos.12755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multifidelity Covariance Estimation via Regression on the Manifold of Symmetric Positive Definite Matrices](https://arxiv.org/abs/2307.12438) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online covariance estimation for stochastic gradient descent under Markovian sampling](https://arxiv.org/abs/2308.01481) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Robust Mean Estimation](https://arxiv.org/abs/2310.15932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Utility of Equal Batch Sizes for Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2303.07706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Unified Adaptive Black-Litterman Mean-Variance Portfolio Management](https://arxiv.org/abs/2307.03391) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization of the Generalized Covariance Estimator in Noncausal Processes](https://arxiv.org/abs/2306.14653) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Precision versus Shrinkage: A Comparative Analysis of Covariance Estimation Methods for Portfolio Allocation](https://arxiv.org/abs/2305.11298) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +42,7 @@
 | [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic Gaussianization through Sketching: Converting Data into Sub-gaussian Random Designs](https://arxiv.org/abs/2206.10291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A roadmap to cosmological parameter analysis with third-order shear statistics II: Analytic covariance estimate](https://doi.org/10.1051/0004-6361/202245652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Stochastic Covariance Shrinkage Approach to Particle Rejuvenation in the Ensemble Transform Particle Filter](https://doi.org/10.5194/npg-29-241-2022) | 2022 | Nonlinear Processes in Geophysics | — | — | Metadata verified | metadata_api |
 | [Bandits Corrupted by Nature: Lower Bounds on Regret and Robust Optimistic Algorithm](https://arxiv.org/abs/2203.03186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Control Variates for optimal covariance estimation with pairs of simulations and surrogates](https://doi.org/10.1093/mnras/stac1837) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Online and Offline Distributed Reinforcement Learning](https://arxiv.org/abs/2206.00165) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,7 +104,6 @@
 | [Analytic Gaussian Covariance Matrices for Galaxy $N$-Point Correlation Functions](https://doi.org/10.1103/physrevd.106.043515) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Proximal Distance Algorithm for Likelihood-Based Sparse Covariance Estimation](https://arxiv.org/abs/2109.04497) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asset volatility forecasting:The optimal decay parameter in the EWMA model](https://arxiv.org/abs/2105.14382) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Stochastic Covariance Shrinkage Approach to Particle Rejuvenation in the Ensemble Transform Particle Filter](https://doi.org/10.5194/npg-29-241-2022) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias-free model fitting of correlated data in interferometry](https://doi.org/10.1017/pasa.2021.20) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARPool Covariance: Fast, unbiased covariance estimation for large-scale structure observables](https://doi.org/10.1093/mnras/stab3097) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering Mixture Models in Almost-Linear Time via List-Decodable Mean Estimation](https://arxiv.org/abs/2106.08537) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Nearly Optimal Robust Mean Estimation via Empirical Characteristic Function](https://arxiv.org/abs/2004.02287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Robust Linear Regression in Nearly Linear Time](https://arxiv.org/abs/2007.08137) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonal Impulse Response Analysis in Presence of Time-Varying Covariance](https://arxiv.org/abs/2003.11188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [P3-LOAM: PPP/LiDAR Loosely Coupled SLAM with Accurate Covariance Estimation and Robust RAIM in Urban Canyon Environment](https://arxiv.org/abs/2012.02399) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PointNetKL: Deep Inference for GICP Covariance Estimation in Bathymetric SLAM](https://doi.org/10.1109/lra.2020.2988180) | 2020 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust covariance estimation for distributed principal component analysis](https://arxiv.org/abs/2010.06851) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Covariance Estimation for High-dimensional Compositional Data with Application to Microbial Communities Analysis](https://arxiv.org/abs/2004.09018) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust estimation via generalized quasi-gradients](https://arxiv.org/abs/2005.14073) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust $k$-means Clustering for Distributions with Two Moments](https://arxiv.org/abs/2002.02339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

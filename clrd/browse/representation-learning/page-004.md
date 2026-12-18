@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Breaking Data Symmetry is Needed For Generalization in Feature Learning Kernels](https://arxiv.org/abs/2604.00316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking Noise Shortcuts in Self-Supervised Learning Via Noise-Aligned View Generation](https://arxiv.org/abs/2611.25335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking Semantic Hegemony: Decoupling Principal and Residual Subspaces for Generalized OOD Detection](https://arxiv.org/abs/2602.05360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepCLIP: Contrastive Multimodal Pretraining on BRep Primitives for CAD Understanding](https://arxiv.org/abs/2606.05515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrepGaussian: CAD reconstruction from Multi-View Images with Gaussian Splatting](https://arxiv.org/abs/2602.21105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation](https://arxiv.org/abs/2602.19863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Feature Engineering and Feature Learning in Modern Computer Vision](https://doi.org/10.4018/979-8-3373-3882-8.ch003) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
+| [Bridging the Gap Between Natural Language and Market Dynamics via High-Dimensional Representation Learning](https://arxiv.org/abs/2605.30652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://doi.org/10.3389/fmed.2026.1837781) | 2026 | Frontiers in Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging visual saliency and large language models for explainable deep learning in medical imaging](https://arxiv.org/abs/2605.06197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BROS: Bias-Corrected Randomized Subspaces for Memory-Efficient Single-Loop Bilevel Optimization](https://arxiv.org/abs/2605.10288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building The Ph(ysical)AI Layer Of Machine Intelligence](https://arxiv.org/abs/2606.04106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +33,7 @@
 | [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can pre-trained Deep Learning models predict groove ratings?](https://arxiv.org/abs/2603.27237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can We Really Learn One Representation to Optimize All Rewards?](https://arxiv.org/abs/2602.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capacity estimation of retired Lithium-ion batteries from partial discharge segments via multi-view generative representation learning](https://doi.org/10.1016/j.est.2026.126328) | 2026 | Journal of Energy Storage | — | — | Metadata verified | metadata_api |
 | [CapCLIP: A Vision-Language Representation Alignment Approach for Wireless Capsule Endoscopy Analysis](https://arxiv.org/abs/2605.08493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment](https://arxiv.org/abs/2603.02557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,6 +168,7 @@
 | [Cross-Sectional Asset Retrieval via Future-Aligned Soft Contrastive Learning](https://arxiv.org/abs/2602.10711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-View Attention Fusion Net: A Prior-Guided Dual-View Representation Learning for Cardiac Output Estimation from Short-Term PPG Signals](https://arxiv.org/abs/2605.19666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision](https://arxiv.org/abs/2605.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CstNet++: Analytic Surface Constraint Learning for Parametric Point Clouds](https://doi.org/10.21203/rs.3.rs-11958520/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration](https://arxiv.org/abs/2603.20741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CT-VDETR: Semi-supervised 3D Trauma Detection in Computed Tomography (CT) scans using Dense Vertex Relative Position Encoding](https://arxiv.org/abs/2603.12514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Deep Image Segmentation via Discriminant Feature Learning](https://doi.org/10.1109/icip61757.2026.11630079) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning as Neural Low-Degree Filtering: A Spectral Theory of Hierarchical Feature Learning](https://arxiv.org/abs/2605.13612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Enabled Prediction of Geoeffective CMEs Using SOHO and SDO Observations](https://doi.org/10.1007/s11207-026-02665-7) | 2026 | Solar Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep learning framework for leaf disease detection in precision agriculture utilizing self supervised deep learning approach](https://doi.org/10.3389/fpls.2026.1974829) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
-| [Deep Neural Regression Collapse](https://arxiv.org/abs/2603.23805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging](https://arxiv.org/abs/2611.37458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Recurrent Hidden Markov Learning Framework for Multi-Stage Advanced Persistent Threat Prediction](https://arxiv.org/abs/2601.06734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepRock: A Seismic Foundation Model Benchmark](https://arxiv.org/abs/2612.07379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Spatially-Regularized and Superpixel-Based Diffusion Learning for Unsupervised Hyperspectral Image Clustering](https://doi.org/10.1109/igarss60577.2026.11731131) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dense Feature Learning via Linear Structure Preservation in Medical Data](https://arxiv.org/abs/2602.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeReCo: Decoupling Representation and Coordination Learning for Object-Adaptive Decentralized Multi-Robot Cooperative Grasping and Lifting](https://arxiv.org/abs/2603.08111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments](https://arxiv.org/abs/2611.13499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Design and Evaluation of an Energy-Aware Federated CNN–BiLSTM Framework for Privacy-Preserving Intrusion Detection in Multi-Cloud Environments](https://doi.org/10.21203/rs.3.rs-12059556/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Detect in Any Scene: An Agentic Framework for Object Detection with Experience-Aware Reasoning](https://arxiv.org/abs/2605.31174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Diffusion-generated Images via Dynamic Assembly Forests](https://arxiv.org/abs/2604.09106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Developing a foundation model for high-resolution remote sensing data of the Netherlands](https://arxiv.org/abs/2605.10184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiabHGCN-CC: Multimodal Relational Graph Representation Learning and GMM-Based Participant Stratification for Cross-Sectional Classification of HbA1c-Defined Prediabetes](https://doi.org/10.51244/ijrsi.2026.1311000278) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
-| [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Representation Learning of Longitudinal Disease Trajectories on Temporal Graphs](https://arxiv.org/abs/2607.25609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ControBench: An Interaction-Aware Benchmark for Controversial Discourse Analysis on Social Networks](https://arxiv.org/abs/2605.00513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Foundation Models across Changing Block Diagrams: Generalizing Time-Series Prediction to Dynamic Graphs](https://arxiv.org/abs/2611.02900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable GNN Explanations via Multi-Metric Preference Selection](https://arxiv.org/abs/2609.32436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Efficient model-order reduction via graph autoencoders and operator learning for systems with sharp gradients using a novel point cloud error metric for performance assessment](https://arxiv.org/abs/2606.23834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient NPN Classification for Large Functions using Graph Neural Network](https://doi.org/10.1145/3831252.3834266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Personalized PageRank Computation for Arbitrary Damping Factors: A Gradient-Based Approach](https://doi.org/10.1145/3856336) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |
-| [Efficient Recommendations via Graph Coarsening and Label Propagation](https://arxiv.org/abs/2607.22287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Screening of Organic Singlet Fission Molecules Using Graph Neural Networks](https://doi.org/10.1002/advs.202524389) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

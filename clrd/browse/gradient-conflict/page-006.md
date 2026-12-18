@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Benchmark Suite for Multi-Objective Optimization in Battery Thermal Management System Design](https://arxiv.org/abs/2510.25219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparison-Relationship-Surrogate Evolutionary Algorithm for Multi-Objective Optimization](https://doi.org/10.1016/j.swevo.2025.101947) | 2025 | Swarm and Evolutionary Computation | — | — | Metadata verified | metadata_api |
+| [A Computationally Aware Multi Objective Framework for Camera LiDAR Calibration](https://arxiv.org/abs/2506.20636) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting Biological Reflexes for Dynamic Reorientation in Space Manipulator Systems](https://arxiv.org/abs/2508.14258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Multi-Objective Bayesian Optimization for Capacity Planning of Hybrid Heat Sources in Electric-Heat Coupling Systems of Cold Regions](https://doi.org/10.1109/tia.2025.3541007) | 2025 | IEEE Transactions on Industry Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Optimal Control for Avatar-Guided Motor Rehabilitation in Virtual Reality](https://arxiv.org/abs/2512.09667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Pareto-Optimal Token Merging for Edge Transformer Models in Semantic Communication](https://arxiv.org/abs/2509.09168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Resampling with Bootstrap for Noisy Multi-Objective Optimization Problems](https://arxiv.org/abs/2503.21495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A deep reinforcement learning platform for antibiotic discovery](https://arxiv.org/abs/2509.18153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEGIS : Automated Co-Evolutionary Framework for Guarding Prompt Injections Schema](https://arxiv.org/abs/2509.00088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AFarePart: Accuracy-aware Fault-resilient Partitioner for DNN Edge Accelerators](https://arxiv.org/abs/2512.07449) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Framework for Optimal Ankle Design of Humanoid Robots](https://doi.org/10.1109/humanoids65713.2025.11203090) | 2025 | IEEE-RAS 24th International Conference on Humanoid Robots (Humanoids) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Green-LLM: Optimal Workload Allocation for Environmentally-Aware Distributed Inference](https://doi.org/10.5281/zenodo.19341218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grokked Models are Better Unlearners](https://arxiv.org/abs/2512.03437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GTA: Supervised-Guided Reinforcement Learning for Text Classification with Large Language Models](https://arxiv.org/abs/2509.12108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GWT: Scalable Optimizer State Compression for Large Language Model Training](https://arxiv.org/abs/2501.07237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hardware-Algorithm Co-Optimization of Early-Exit Neural Networks for Multi-Core Edge Accelerators](https://doi.org/10.1109/ojcs.2026.3739209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harmonizing and Merging Source Models for CLIP-based Domain Generalization](https://arxiv.org/abs/2506.09446) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HCOMC: A Hierarchical Cooperative On-Ramp Merging Control Framework in Mixed Traffic Environment on Two-Lane Highways](https://arxiv.org/abs/2507.11621) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HeFS: Helper-Enhanced Feature Selection via Pareto-Optimized Genetic Search](https://arxiv.org/abs/2510.18575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Evolutionary Optimization with Predictive Modeling for Stable Delay-Constrained Routing in Vehicular Networks](https://arxiv.org/abs/2503.12050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Multi-Objective Optimization for Precise Performance Design of Closed-Chain Legged Mechanisms](https://arxiv.org/abs/2503.06533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Online Optimization Approach for IRS-enabled Low-altitude MEC in Vehicular Networks](https://arxiv.org/abs/2512.24659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

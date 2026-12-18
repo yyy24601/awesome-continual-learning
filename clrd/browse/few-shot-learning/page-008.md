@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Correlation Weighted Prototype-based Self-Supervised One-Shot Segmentation of Medical Images](https://arxiv.org/abs/2408.06235) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRoF: CLIP-based Robust Few-shot Learning on Noisy Labels](https://arxiv.org/abs/2412.12793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Evaluation of Few-Shot Classification Models: Natural Images vs. Histopathological Images](https://arxiv.org/abs/2410.09176) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Few-Shot Learning: a Generative Transfer Learning Framework](https://arxiv.org/abs/2410.10663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Learning for Chemistry Property Prediction: Large Language Models Meet Graph Machine Learning](https://arxiv.org/abs/2408.14964) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning](https://arxiv.org/abs/2409.02850) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data](https://arxiv.org/abs/2402.12913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-SQL Framework: Enhancing Text-to-SQL on Open-source Large Language Models](https://arxiv.org/abs/2405.06674) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing High-Level Synthesis Designs with Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2410.07356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OxML Challenge 2023: Carcinoma classification using data augmentation](https://doi.org/10.1049/icp.2024.3319) | 2024 | IET Conference Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -72,6 +72,7 @@
 | [Altair-Nidhogg: Which Model-Merging Theories Hold for a One-Pass Decision Encoder? Soups, Task Arithmetic, TIES and DARE Against Joint Training and Prediction Ensembling](https://arxiv.org/abs/2611.27550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AMARIS: Merging Generalist and Specialist LLMs via Adaptive Subspace Inheritance](https://arxiv.org/abs/2611.27369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMELIA: A Family of Multi-task End-to-end Language Models for Argumentation](https://doi.org/10.1177/19462174251413169) | 2026 | Argument &amp;amp; Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Minimal Complete Language for Trained Networks: Exact Round Trips at Every Depth, a Converging Vocabulary, and Models Written Before Training](https://doi.org/10.5281/zenodo.25310383) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Model Merging Approach for Continual MLLM Unlearning](https://arxiv.org/abs/2608.04548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Additive MLP-GNN Framework for Characterizing Chemical and Structural Contributions to Aqueous Solubility](https://arxiv.org/abs/2607.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,11 +185,13 @@
 | [Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training](https://arxiv.org/abs/2605.09608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models](https://arxiv.org/abs/2609.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAM: Group-wise Rank-Aware Model Merging via Subspace Alignment](https://arxiv.org/abs/2610.29110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Higher-Order Weight Writers: A Code-Blind Degree Law, an Algebra of Models, and Zeta Functions of Writer Dynamics](https://doi.org/10.5281/zenodo.25306377) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [HimmBO: High-Dimensional Interactive Model-Merging Bayesian Optimization for Image Generation](https://arxiv.org/abs/2610.30875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/abs/2612.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to train your model organism](https://arxiv.org/abs/2610.10203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/abs/2611.27377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperFix: Combinatorial Nonlinear Correction for Task Vector Merging](https://arxiv.org/abs/2608.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

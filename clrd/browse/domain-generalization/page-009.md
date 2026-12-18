@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NeuGen: Amplifying the &#x27;Neural&#x27; in Neural Radiance Fields for Domain Generalization](https://arxiv.org/abs/2505.06894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuralCrop: Combining physics and machine learning for improved crop modelling](https://arxiv.org/abs/2512.20177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeurIPS 2024 ML4CFD Competition: Results and Retrospective Analysis](https://arxiv.org/abs/2506.08516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuRN: Neuro-inspired Domain Generalization for Image Classification](https://arxiv.org/abs/2505.06881) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NEURO-GUARD: Neuro-Symbolic Generalization and Unbiased Adaptive Routing for Diagnostics -- Explainable Medical AI](https://arxiv.org/abs/2512.18177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuro-Symbolic Generative Diffusion Models for Physically Grounded, Robust, and Safe Generation](https://arxiv.org/abs/2506.01121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neurosymbolic Object-Centric Learning with Distant Supervision](https://arxiv.org/abs/2506.16129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NodeNAS: Node-Specific Graph Neural Architecture Search for Out-of-Distribution Generalization](https://arxiv.org/abs/2503.02448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise Injection: Improving Out-of-Distribution Generalization for Limited Size Datasets](https://arxiv.org/abs/2511.03855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Intrusive Intelligibility Prediction for Hearing Aids: Recent Advances, Trends, and Challenges](https://arxiv.org/abs/2509.03017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Normal and Atypical Mitosis Image Classifier using Efficient Vision Transformer](https://arxiv.org/abs/2509.02589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ODOV: Benchmark the Open-Domain Open-Vocabulary Object Detection](https://arxiv.org/abs/2508.01253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OMEGA: Can LLMs Reason Outside the Box in Math? Evaluating Exploratory, Compositional, and Transformative Generalization](https://arxiv.org/abs/2506.18880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniD: Generalizable Robot Manipulation Policy via Image-Based BEV Representation](https://arxiv.org/abs/2508.11898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Caratheodory theorem for open discrete unclosed mappings](https://arxiv.org/abs/2502.16209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OneEval: Benchmarking LLM Knowledge-intensive Reasoning over Diverse Knowledge Bases](https://arxiv.org/abs/2506.12577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation](https://arxiv.org/abs/2512.09297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Inverse Problems, Parameter Estimation, and Domain Generalization](https://arxiv.org/abs/2506.06024) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the challenges of detecting MCI using EEG in the wild](https://arxiv.org/abs/2501.17871) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Interplay of Human-AI Alignment,Fairness, and Performance Trade-offs in Medical Imaging](https://arxiv.org/abs/2505.10231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Mechanisms of Adversarial Data Augmentation for Robust and Adaptive Transfer Learning](https://arxiv.org/abs/2505.12681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On The Role of K-Space Acquisition in MRI Reconstruction Domain-Generalization](https://arxiv.org/abs/2512.06530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Open-Set Domain Generalization through Spectral-Spatial Uncertainty Disentanglement for Hyperspectral Image Classification](https://doi.org/10.1109/jstars.2026.3746569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Cross-Domain Transfer for Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2510.11241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Specific and Shared Parameters for Efficient Parameter Tuning](https://arxiv.org/abs/2504.03450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTR: Synthesizing Overlay Text Dataset for Text Removal](https://doi.org/10.1145/3746027.3758297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization in Climate-Aware Yield Prediction with Earth Observation Data](https://arxiv.org/abs/2510.07350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,27 +204,3 @@
 | [The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation](https://arxiv.org/abs/2504.04196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Finer the Better: Towards Granular-aware Open-set Domain Generalization](https://arxiv.org/abs/2511.16979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The geometric Sen morphism is the unique lift of the Kodaira--Spencer morphism](https://arxiv.org/abs/2512.09669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Geometry of Cortical Computation: Manifold Disentanglement and Predictive Dynamics in VCNet](https://arxiv.org/abs/2508.02995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Impact of Item-Writing Flaws on Difficulty and Discrimination in Item Response Theory](https://arxiv.org/abs/2503.10533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The ORCA Benchmark: Evaluating Real-World Calculation Accuracy in Large Language Models](https://arxiv.org/abs/2511.02589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ThinkQE: Query Expansion via an Evolving Thinking Process](https://arxiv.org/abs/2506.09260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three-Way Open-Set Detection for Robust Autonomous Navigation](https://arxiv.org/abs/2511.15343) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TimeDP: Learning to Generate Multi-Domain Time Series with Domain Prompts](https://arxiv.org/abs/2501.05403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization](https://arxiv.org/abs/2504.21063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures](https://arxiv.org/abs/2507.00951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Real-World Table Agents: Capabilities, Workflows, and Design Principles for LLM-based Table Intelligence](https://arxiv.org/abs/2507.10281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards A Generalist Code Embedding Model Based On Massive Data Synthesis](https://arxiv.org/abs/2505.12697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Comprehensive Cellular Characterisation of H&amp;E slides](https://doi.org/10.1016/j.jpi.2026.100696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Conditional Feature Alignment for Cross-Domain Counting](https://arxiv.org/abs/2506.17137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Hardware Supported Domain Generalization in DNN-Based Edge Computing Devices for Health Monitoring](https://doi.org/10.1109/tbcas.2024.3418085) | 2025 | IEEE Transactions on Biomedical Circuits and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Stable Cross-Domain Depression Recognition under Missing Modalities](https://arxiv.org/abs/2512.06447) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trade-offs in Cross-Domain Generalization of Foundation Model Fine-Tuned for Biometric Applications](https://arxiv.org/abs/2509.14921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training-Free Dual Hyperbolic Adapters for Better Cross-Modal Reasoning](https://arxiv.org/abs/2512.08820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformers Don&#x27;t In-Context Learn Least Squares Regression](https://arxiv.org/abs/2507.09440) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TreeFedDG: Alleviating Global Drift in Federated Domain Generalization for Medical Image Segmentation](https://arxiv.org/abs/2510.18268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trends and Challenges in Authorship Analysis: A Review of ML, DL, and LLM Approaches](https://arxiv.org/abs/2505.15422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UCS: A Universal Model for Curvilinear Structure Segmentation](https://arxiv.org/abs/2504.04034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ultralytics YOLO Evolution: An Overview of YOLO27, YOLO26, YOLO11, YOLOv8, and YOLOv5 Object Detectors for Computer Vision and Pattern Recognition](https://arxiv.org/abs/2510.09653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Trajectory Prediction via Rule-Regularized Heteroscedastic Deep Classification](https://doi.org/10.15607/rss.2025.xxi.144) | 2025 | Robotics: Science and Systems XXI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unified Alignment Protocol: Making Sense of the Unlabeled Data in New Domains](https://arxiv.org/abs/2505.21010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

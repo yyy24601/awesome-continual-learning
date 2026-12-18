@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Model Interpolation for Efficient Reasoning](https://arxiv.org/abs/2510.10977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust and Efficient Finetuning of Vision Foundation Models via Implicit Ensembling](https://arxiv.org/abs/2510.06982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust fine-tuning of speech recognition models via model merging: application to disordered speech](https://arxiv.org/abs/2505.20477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness](https://arxiv.org/abs/2502.17159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Robustness and Regularization in Hierarchical Re-Basin](https://doi.org/10.14428/esann/2024.es2024-22) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RouteMark: A Fingerprint for Intellectual Property Attribution in Routing-based Model Merging](https://arxiv.org/abs/2508.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [On the effects of similarity metrics in decentralized deep learning under distributional shift](https://arxiv.org/abs/2409.10720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Emergence of Cross-Task Linearity in the Pretraining-Finetuning Paradigm](https://arxiv.org/abs/2402.03660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [PAFT: A Parallel Training Paradigm for Effective LLM Fine-Tuning](https://arxiv.org/abs/2406.17923) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Interventions for Enhanced Model Merging](https://arxiv.org/abs/2412.17023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto Merging: Multi-Objective Optimization for Preference-Aware Model Merging](https://arxiv.org/abs/2408.12105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [PLeaS--Merging Models with Permutations and Least Squares](https://arxiv.org/abs/2407.02447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

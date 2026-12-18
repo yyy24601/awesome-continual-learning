@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improved Variational Inference in Discrete VAEs using Error Correcting Codes](https://arxiv.org/abs/2410.07840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inadequacy of common stochastic neural networks for reliable clinical decision support](https://arxiv.org/abs/2401.13657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics](https://arxiv.org/abs/2411.00214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Group Prior into Variational Inference for Tail-User Behavior Modeling in CTR Prediction](https://arxiv.org/abs/2410.15098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

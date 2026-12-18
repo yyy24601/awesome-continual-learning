@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Autonomous Edge-Deployed AI Agents for Electric Vehicle Charging Infrastructure Management](https://arxiv.org/abs/2603.08736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous Multi-Agent AI for High-Throughput Polymer Informatics: From Property Prediction to Generative Design Across Synthetic and Bio-Polymers](https://arxiv.org/abs/2602.00103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A variational framework for Bayesian inversion in moving boundary Darcy flow](https://arxiv.org/abs/2608.05317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Variational Latent-Space Framework for Uncertainty-Aware Spectral Image Emulation](https://arxiv.org/abs/2603.21911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AVCG: A Generalized Variational Framework for Counterfactual Generation under Hypothesis Distributions](https://arxiv.org/abs/2609.07917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aware of Being Unaware: Are Artificial Intelligence Systems Conscious?](https://doi.org/10.5281/zenodo.25300936) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://doi.org/10.1109/access.2026.3748381) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -23,6 +28,7 @@
 | [Bayesian estimation of spectral parameters of the 6.7-GHz methanol maser G339.884-1.259 from GRAO observations](https://doi.org/10.1093/mnras/stag1039) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Generalized Network Autoregressive Model with Structured Shrinkage and Persistence Priors](https://arxiv.org/abs/2609.07257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models](https://arxiv.org/abs/2612.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning](https://arxiv.org/abs/2612.18115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions](https://doi.org/10.1016/j.physletb.2026.141168) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian inference for ordinary differential equations models with heteroscedastic measurement error](https://arxiv.org/abs/2603.21549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Interpolating Neural Network (B-INN): a scalable and reliable Bayesian model for large-scale physical systems](https://arxiv.org/abs/2601.22860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,6 +118,7 @@
 | [Calibration-First Cross-Cohort Multimodal Temporal Learning for Transferable Asthma-Risk Forecasting](https://arxiv.org/abs/2609.35795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction](https://arxiv.org/abs/2612.17853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CallScreenBench: Benchmarking Small Language Models as Phone Secretaries](https://arxiv.org/abs/2608.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalPro: Prior-Aware Evidential--Conformal Prediction with Structure-Aware Guarantees for Protein Structures](https://arxiv.org/abs/2601.07201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAMO: A Class-Aware Minority-Optimized Ensemble for Robust Language Model Evaluation on Imbalanced Data](https://arxiv.org/abs/2604.07583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,6 +154,7 @@
 | [ClaHF: A Human Feedback-inspired Reinforcement Learning Framework for Improving Classification Tasks](https://arxiv.org/abs/2605.17458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAIM: Leading Open-domain Active Clarification of Large Language Models with Uncertainty Measurement](https://arxiv.org/abs/2608.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models](https://arxiv.org/abs/2608.22483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks](https://arxiv.org/abs/2612.17805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLARE: Classification-based Regression for Electron Temperature Prediction](https://doi.org/10.23919/nrsm68586.2026.11551034) | 2026 | United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class Adaptive Conformal Training](https://arxiv.org/abs/2601.09522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance](https://arxiv.org/abs/2611.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Confidence Calibration for Multimodal LLMs: An Empirical Study through Medical VQA](https://arxiv.org/abs/2606.19950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration in Large Language Models](https://arxiv.org/abs/2605.23909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence Calibration of Deep Learning Systems](https://arxiv.org/abs/2608.12100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence Calibration of Large Language Models in Kazakh: code, spelling variants and model predictions](https://doi.org/10.5281/zenodo.25181025) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Confidence calibration of one-shot object detectors using base class temperature transfer](https://doi.org/10.1038/s41598-026-83130-0) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Confidence Calibration under Ambiguous Ground Truth](https://arxiv.org/abs/2603.22879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence-Gated Robot Autonomy: When Does Uncertainty Actually Help?](https://arxiv.org/abs/2605.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence is Not Reliability: Rethinking MC Dropout in Brain Tumour Segmentation](https://arxiv.org/abs/2606.19300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence is the key: how conformal prediction enhances the generative design of permeable peptides](https://arxiv.org/abs/2605.05770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence Laundering in Agent Systems: Why Uncertainty Needs a Latent Carrier](https://arxiv.org/abs/2606.20662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

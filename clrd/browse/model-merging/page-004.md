@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [αTransfer: Coefficient Transfer for Efficient Model Merging](https://arxiv.org/abs/2610.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [1bit-Merging: Dynamic Quantized Merging for Large Language Models](https://arxiv.org/abs/2502.10743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A correlation-permutation approach for speech-music encoders model merging](https://arxiv.org/abs/2506.11403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Language-Specific LLMs to a Reasoning Model in One Day via Model Merging -- An Open Recipe](https://arxiv.org/abs/2502.09056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging](https://doi.org/10.1145/3799830.3799852) | 2025 | Proceedings of the 13th ACM IKDD International Conference on Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Task Vectors for Large Language Models](https://arxiv.org/abs/2506.03426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Reinforced Model Merging](https://arxiv.org/abs/2503.21272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Inter-LoRA Orthogonality in Adapter Merging: Insights from Orthogonal Monte Carlo Dropout](https://arxiv.org/abs/2510.03262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Layer-wise Model Merging through Chain of Merges](https://arxiv.org/abs/2508.21421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Model Interpolation for Efficient Reasoning](https://arxiv.org/abs/2510.10977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust and Efficient Finetuning of Vision Foundation Models via Implicit Ensembling](https://arxiv.org/abs/2510.06982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust fine-tuning of speech recognition models via model merging: application to disordered speech](https://arxiv.org/abs/2505.20477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

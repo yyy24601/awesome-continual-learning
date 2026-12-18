@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Detecting Malicious Source Code in PyPI Packages with LLMs: Does RAG Come in Handy?](https://doi.org/10.1145/3756681.3757042) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detection of Bark Beetle Attacks using Hyperspectral PRISMA Data and Few-Shot Learning](https://doi.org/10.1109/igarss55030.2025.11243083) | 2025 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DExNet: Combining Observations of Domain Adapted Critics for Leaf Disease Classification with Limited Data](https://arxiv.org/abs/2506.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private In-context Learning via Sampling Few-shot Mixed with Zero-shot Outputs](https://arxiv.org/abs/2501.19287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages](https://arxiv.org/abs/2503.11384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Overcoming classic challenges for artificial neural networks by providing incentives and practice](https://doi.org/10.1038/s42256-025-01121-8) | 2025 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Overcoming Labelled Data Scarcity for Defect Classification in Scanning Tunneling Microscopy](https://arxiv.org/abs/2506.01678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hedging market risk and uncertainty via a robust portfolio approach](https://arxiv.org/abs/2604.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heuristic Quality Coefficients for Interferometric Phase Linking](https://doi.org/10.1016/j.isprsjprs.2026.04.015) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Variational Kalman Filtering](https://arxiv.org/abs/2607.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Dimensional Covariance Denoising and Geometric Robustness: A Statistical Framework for Portfolio Stability](https://doi.org/10.54097/3bv31503) | 2026 | Journal of innovation and development | — | — | Metadata verified | metadata_api |
 | [High-dimensional estimation with missing data: Statistical and computational limits](https://arxiv.org/abs/2603.16712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Dimensional Regularization of the Spatial Sign Covariance Matrix for Robust Shape Estimation](https://arxiv.org/abs/2610.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,6 +148,7 @@
 | [Sparse Longitudinal Functional Principal Component Analysis for Episodic Ambulatory Behavioral Assessments](https://arxiv.org/abs/2606.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Separable Factor Analysis in the Complex Domain with an Application to Local Field Potential Data](https://arxiv.org/abs/2608.21551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://arxiv.org/abs/2611.38670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Spatial Disaggregation of Temporally Dependent Data: Identification, Inference, and Anchoring](https://arxiv.org/abs/2612.22009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [spikedGLHT: General Linear Hypothesis Tests with Spiked Noise Covariance](https://doi.org/10.32614/cran.package.spikedglht) | 2026 | Unknown | — | — | Metadata verified | — |
 | [SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models](https://arxiv.org/abs/2612.06149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and efficient covariance estimation for sample L-moments using Hájek projections](https://arxiv.org/abs/2610.41640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [A Sparse Linear Model for Positive Definite Estimation of Covariance Matrices](https://arxiv.org/abs/2503.09026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Covariance Uncertainty for Adaptive Pilot-Sampling Termination in Multi-fidelity Uncertainty Quantification](https://arxiv.org/abs/2508.18490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Low Rank: Fast Low-Rank + Diagonal Decomposition with a Spectral Approach](https://arxiv.org/abs/2512.17120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Binary Outcome Models with Extreme Covariates: Estimation and Prediction](https://arxiv.org/abs/2502.16041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
-| [Cellwise and Casewise Robust Covariance in High Dimensions](https://arxiv.org/abs/2505.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Compressive Toeplitz Covariance Estimation From Few-Bit Quantized Measurements With Applications to DOA Estimation](https://arxiv.org/abs/2512.22527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence Intervals for Conditional Covariances of Natural Frequencies](https://arxiv.org/abs/2509.26348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance based estimates of near-boundary diapycnal upwelling in a submarine canyon](https://arxiv.org/abs/2508.05679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

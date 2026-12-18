@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Nonlinear optical responses and quantum geometry in rhombohedral trilayer graphene](https://doi.org/10.1103/physrevb.110.245122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not So Robust After All: Evaluating the Robustness of Deep Neural Networks to Unseen Adversarial Attacks](https://doi.org/10.3390/a17040162) | 2024 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization](https://arxiv.org/abs/2404.05121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Organized Grouped Discrete Representation for Object-Centric Learning](https://arxiv.org/abs/2409.03553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Origin of Asteroid (101955) Bennu and its Connection to the New Polana Family](https://doi.org/10.1038/s41598-024-66237-0) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Peeling Back the Layers: An In-Depth Evaluation of Encoder Architectures in Neural News Recommenders](https://arxiv.org/abs/2410.01470) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase](https://arxiv.org/abs/2412.04936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Multi-modal Conditional Prompt Tuning](https://doi.org/10.1145/3652583.3658049) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

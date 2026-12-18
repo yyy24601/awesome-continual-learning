@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimizing High-Level Synthesis Designs with Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2410.07356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OxML Challenge 2023: Carcinoma classification using data augmentation](https://doi.org/10.1049/icp.2024.3319) | 2024 | IET Conference Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P3P: Pseudo-3D Pre-training for Scaling 3D Voxel-based Masked Autoencoders](https://arxiv.org/abs/2408.10007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCToolkit: A Unified Plug-and-Play Prompt Compression Toolkit of Large Language Models](https://arxiv.org/abs/2403.17411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PeerArg: Argumentative Peer Review with LLMs](https://arxiv.org/abs/2409.16813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt-Based Approach for Czech Sentiment Analysis](https://doi.org/10.26615/978-954-452-092-2_118) | 2023 | Proceedings of the Conference Recent Advances in Natural Language Processing - Large Language Models for Natural Language Processings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAMario: Experimental Approach to Reptile Algorithm -- Reinforcement Learning for Mario](https://arxiv.org/abs/2305.09655) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Remote Task-oriented Grasp Area Teaching By Non-Experts through Interactive Segmentation and Few-Shot Learning](https://arxiv.org/abs/2303.10195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [See, Think, Confirm: Interactive Prompting Between Vision and Language Models for Knowledge-based Visual Reasoning](https://arxiv.org/abs/2301.05226) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

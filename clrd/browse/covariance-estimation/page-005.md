@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [P3-LOAM: PPP/LiDAR Loosely Coupled SLAM with Accurate Covariance Estimation and Robust RAIM in Urban Canyon Environment](https://arxiv.org/abs/2012.02399) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PointNetKL: Deep Inference for GICP Covariance Estimation in Bathymetric SLAM](https://doi.org/10.1109/lra.2020.2988180) | 2020 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust covariance estimation for distributed principal component analysis](https://arxiv.org/abs/2010.06851) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Covariance Estimation for High-dimensional Compositional Data with Application to Microbial Communities Analysis](https://arxiv.org/abs/2004.09018) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust estimation via generalized quasi-gradients](https://arxiv.org/abs/2005.14073) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust $k$-means Clustering for Distributions with Two Moments](https://arxiv.org/abs/2002.02339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Mean Estimation in High Dimensions via $\ell_0$ Minimization](https://arxiv.org/abs/2008.09239) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Mean Estimation on Highly Incomplete Data with Arbitrary Outliers](https://arxiv.org/abs/2008.08071) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Recovery of Sparse Nonnegative Weights from Mixtures of Positive-Semidefinite Matrices](https://arxiv.org/abs/2003.12005) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tracing Subliminal Learning Through Pretraining](https://arxiv.org/abs/2610.30884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Small Language Models for Transferable Tool Selection](https://arxiv.org/abs/2610.31483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferability of Knowledge-Distilled Lottery Tickets Across Object Classification Tasks in Images](https://doi.org/10.1145/3799682.3839880) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
+| [Transferability of the GCG Attack Across LLMs: Correlation with Attention Similarity and Transfer Rate Prediction](https://doi.org/10.1109/compsac69091.2026.00415) | 2026 | IEEE Annual International Computer Software and Applications Conference (COMPSAC) | — | — | Metadata verified | metadata_api |
+| [Transferable Human Mobility Network Reconstruction with neuroGravity](https://doi.org/10.1038/s43588-026-01003-y) | 2026 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transferable Low-Dimensional Representations of Aircraft Surface Fields](https://arxiv.org/abs/2609.12185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Self-Harm Surveillance from Emergency Department Triage Notes Using an Evidence-Augmented Machine Learning Approach](https://arxiv.org/abs/2606.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransferBreaker: Breaking Adversarial Transferability in Fine-Tuned Speech Recognition](https://arxiv.org/abs/2610.09109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Beyond the Standard Model](https://doi.org/10.1088/1475-7516/2026/06/026) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transformer-Based Characterization of Criticality in Directed Percolation](https://arxiv.org/abs/2611.08527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents](https://arxiv.org/abs/2610.16333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications](https://doi.org/10.1186/s13321-024-00884-3) | 2024 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy-Preserving Federated Learning via Homomorphic Adversarial Networks](https://arxiv.org/abs/2412.01650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand](https://doi.org/10.1109/tcds.2024.3406730) | 2024 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models](https://doi.org/10.1145/3664647.3686835) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Scaling Laws for Black box Adversarial Attacks](https://arxiv.org/abs/2411.16782) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparsity- and Hybridity-Inspired Visual Parameter-Efficient Fine-Tuning for Medical Diagnosis](https://arxiv.org/abs/2405.17877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Step-wise Distribution Alignment Guided Style Prompt Tuning for Source-free Cross-domain Few-shot Learning](https://arxiv.org/abs/2411.10070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Aware Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning](https://arxiv.org/abs/2411.01146) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TextMachina: Seamless Generation of Machine-Generated Text Datasets](https://doi.org/10.1016/j.procs.2024.09.462) | 2024 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models](https://arxiv.org/abs/2407.15731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

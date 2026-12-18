@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning for Node Regression Applied to Spreading Prediction](https://doi.org/10.25088/complexsystems.30.4.457) | 2021 | Complex Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Why Do Self-Supervised Models Transfer? Investigating the Impact of Invariance on Downstream Tasks](https://arxiv.org/abs/2111.11398) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [2nd Place Scheme on Action Recognition Track of ECCV 2020 VIPriors Challenges: An Efficient Optical Flow Stream Guided Framework](https://arxiv.org/abs/2008.03996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Procedural Task Generation for Hard-Exploration Problems](https://arxiv.org/abs/2007.00350) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarially-Trained Deep Nets Transfer Better: Illustration on Image Classification](https://arxiv.org/abs/2007.05869) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Transfer of Pose Estimation Regression](https://arxiv.org/abs/2006.11658) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Experimental Study of Semantic Continuity for Deep Learning Models](https://arxiv.org/abs/2011.09789) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A partition-based similarity for classification distributions](https://arxiv.org/abs/2011.06557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automating Outlier Detection via Meta-Learning](https://arxiv.org/abs/2009.10606) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi](https://arxiv.org/abs/2005.00318) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

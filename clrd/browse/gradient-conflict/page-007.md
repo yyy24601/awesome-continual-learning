@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GTA: Supervised-Guided Reinforcement Learning for Text Classification with Large Language Models](https://arxiv.org/abs/2509.12108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GWT: Scalable Optimizer State Compression for Large Language Model Training](https://arxiv.org/abs/2501.07237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-Algorithm Co-Optimization of Early-Exit Neural Networks for Multi-Core Edge Accelerators](https://doi.org/10.1109/ojcs.2026.3739209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harmonizing and Merging Source Models for CLIP-based Domain Generalization](https://arxiv.org/abs/2506.09446) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HCOMC: A Hierarchical Cooperative On-Ramp Merging Control Framework in Mixed Traffic Environment on Two-Lane Highways](https://arxiv.org/abs/2507.11621) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HeFS: Helper-Enhanced Feature Selection via Pareto-Optimized Genetic Search](https://arxiv.org/abs/2510.18575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Evolutionary Optimization with Predictive Modeling for Stable Delay-Constrained Routing in Vehicular Networks](https://arxiv.org/abs/2503.12050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Multi-Objective Optimization for Precise Performance Design of Closed-Chain Legged Mechanisms](https://arxiv.org/abs/2503.06533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Online Optimization Approach for IRS-enabled Low-altitude MEC in Vehicular Networks](https://arxiv.org/abs/2512.24659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HIPED: Machine Learning Framework for Spherical Tokamak Pedestal Prediction and Optimization](https://arxiv.org/abs/2504.19861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Holographic MIMO Empowered NOMA-ISAC for 6G: Rate-Splitting Enhanced Near-Field Modeling, Multi-Objective Optimization, and Statistical Performance Validation](https://arxiv.org/abs/2512.19699) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HotelMatch-LLM: Joint Multi-Task Training of Small and Large Language Models for Efficient Multimodal Hotel Retrieval](https://arxiv.org/abs/2506.07296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Research on Sectionalizing Switches Placement Problem of Distribution System Automation Based on Multi-Objective Optimization Analysis](https://arxiv.org/abs/2507.19029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource Allocation in Cooperative Mid-band/THz Networks in the Presence of Mobility](https://arxiv.org/abs/2509.23065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Crystal Symmetry Prediction: A Decoupled Perspective](https://arxiv.org/abs/2511.06976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Inference Placement for Deep Learning across Edge and Cloud Platforms: A Multi-Objective Optimization Perspective and Future Directions](https://arxiv.org/abs/2510.22909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Retrieval-GRPO: A Multi-Objective Reinforcement Learning Framework for Dense Retrieval in Taobao Search](https://arxiv.org/abs/2511.13885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Locally Differentially Private Protocols: Towards Better Trade-offs in Privacy, Utility, and Attack Resistance](https://arxiv.org/abs/2503.01482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Replay and Gradient Alignment for Continual Pre-Training of Large Language Models](https://arxiv.org/abs/2508.01908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REWARD CONSISTENCY: Improving Multi-Objective Alignment from a Data-Centric Perspective](https://arxiv.org/abs/2504.11337) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Counterfactual Explanations under Model Multiplicity Using Multi-Objective Optimization](https://arxiv.org/abs/2501.05795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoGA: Towards Generalizable Deepfake Detection through Robust Gradient Alignment](https://arxiv.org/abs/2505.20653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rotatable Antennas for Integrated Sensing and Communications](https://arxiv.org/abs/2503.10472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Runtime Analysis of Evolutionary Algorithms for Multi-party Multi-objective Optimization](https://arxiv.org/abs/2501.16336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

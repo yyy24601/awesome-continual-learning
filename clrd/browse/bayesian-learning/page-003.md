@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative artificial intelligence models and their applications in digital agriculture](https://doi.org/10.26898/0370-8799-2026-11-1) | 2026 | Siberian Herald of Agricultural Science | — | — | Metadata verified | metadata_api |
 | [Generative Recursive Reasoning](https://arxiv.org/abs/2605.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GHZ is All You Need: Quantum Sensing with VISTA](https://arxiv.org/abs/2605.04203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gibbs Variational Last Layers for Long-Horizon Dynamics Learning](https://arxiv.org/abs/2611.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,6 +74,7 @@
 | [Modeling Document and Section Hierarchies in Embedding Space](https://arxiv.org/abs/2611.21980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Fat-shift for Improved Head Segmentation from MRI Scans using a Probabilistic Model](https://arxiv.org/abs/2611.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Bayesian Foundation Models: Bayesian time series encoders for OOD detection, routing and forecasting](https://arxiv.org/abs/2610.39043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Monotonic Gaussian Process Driven Risk-Aware Optimization for Data Planning](https://doi.org/10.21872/annual2026_16760) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morpho-VITS: Variational Inference with Morphological Modeling for End-to-End Speech Synthesis of a Tonal Bantu Language](https://arxiv.org/abs/2609.24310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPL-HMC: A Tunable Parameterized Leapfrog Framework for Robust Hamiltonian Monte Carlo](https://arxiv.org/abs/2602.14061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles](https://arxiv.org/abs/2604.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Do LLM Embedding Spaces Recover Expert Structure?](https://arxiv.org/abs/2606.23394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Models Hear Like Us? Probing the Representational Alignment of Audio LLMs and Naturalistic EEG](https://arxiv.org/abs/2601.16540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Models See in Line with Human Vision? Probing the Correspondence Between LVLM Representations and EEG Signals](https://arxiv.org/abs/2603.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do VLAs Understand and Adapt to the Objects They Handle, or Simply Replay Learned Behaviors?](https://arxiv.org/abs/2610.06078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +35,7 @@
 | [FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning](https://arxiv.org/abs/2612.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Encoding in VAE-based Audio Decoders: Effects of Input, Depth and Distribution](https://doi.org/10.1109/taslpro.2026.3742214) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature Geometry of LoRA Adapters: A Sparse Autoencoder Analysis of Representational Divergence in Fine-Tuned Language Models](https://arxiv.org/abs/2605.28896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.21668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation](https://arxiv.org/abs/2603.04890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCKA: Representation-Guided Layer Personalization for Federated 3D Perception Across Driving Domains](https://arxiv.org/abs/2610.01510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,6 +61,7 @@
 | [Functional Multiple-Set Canonical Correlation Analysis Revisited: From Finite-Dimensional Samples to Infinite-Dimensional Populations](https://arxiv.org/abs/2608.22170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaia20dsk: A new MNor discovered by the GLORIOUS collaboration](https://doi.org/10.1051/0004-6361/202555332) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GALA: Guided Attention with Language Alignment for Open Vocabulary Gaussian Splatting](https://doi.org/10.1109/3dv69130.2026.00163) | 2026 | International Conference on 3D Vision (3DV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GastroLayerTwin-X: Code for Reliability-Gated CNN–Transformer Fusion with Image-Level Attribution and Case Retrieval in Gastrointestinal Endoscopy](https://doi.org/10.5281/zenodo.25323792) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Gaussian Rank-Based Neighborhood Degree for Graph Neural Networks in Image Classification](https://doi.org/10.5753/sbbd.2026.249260) | 2026 | Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GC Fingerprint–Effect Relationship Analysis Identifies Octacosanol as the Principal Lipid-Lowering Component in Policosanol from Rice Bran Wax](https://doi.org/10.3390/foods15234295) | 2026 | Foods | — | — | Metadata verified | metadata_api |
 | [Generalized parton distributions of valence, sea, and gluon components of the proton](https://doi.org/10.1016/j.physletb.2026.140951) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -131,7 +135,9 @@
 | [Mechanistic Distillation using Attributed Graph Alignment](https://doi.org/10.18130/gdgz-3j19) | 2026 | Libra | — | — | Metadata verified | metadata_api |
 | [Methodological advances for the analysis of electrophysiological brain activity elicited during naturalistic stimulation](https://doi.org/10.3389/fnhum.2026.1982847) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | metadata_api |
 | [Micro–Macro Relations Under Developmental Compression: An Exploratory Study of Representation Drift, Group-Structure Readout, and Predictive Sufficiency](https://doi.org/10.5281/zenodo.23763577) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Mind and Moral Status Attribution in Large Language Models](https://arxiv.org/abs/2612.19509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax and Adaptive Transfer Learning for Sparse Canonical Correlation Analysis](https://arxiv.org/abs/2610.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modality-Depth Routing for Visual Reasoning in VLM Post-Training](https://arxiv.org/abs/2612.26203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Model-intrinsic, Weight-level, and Training-free Spectral Fingerprinting for Large Language Models](https://arxiv.org/abs/2610.30626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monotone Piecewise-Linear Harmonization of Multitemporal Multispectral Surface Reflectance With Unsupervised Deep Multiview Pseudoinvariant Features Learning](https://arxiv.org/abs/2610.21183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moral Semantics Survive Machine Translation: Cross-Lingual Evidence from Moral Foundations Corpora](https://doi.org/10.1145/3794786.3830756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Reducing the Gap Between Spatial and Space-Filling Curve Neighbors in 3D Point Cloud Segmentation](https://arxiv.org/abs/2610.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reference-based Category Discovery: Unsupervised Object Detection with Category Awareness](https://arxiv.org/abs/2605.04606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegGraft: Region-Aware Block Reuse in Diffusion Transformers](https://arxiv.org/abs/2612.10774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational Alignment between Deep Neural Networks and Human Brain in Speech Processing under Audiovisual Noise](https://arxiv.org/abs/2611.12291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational alignment yields generalizable safety in language models](https://arxiv.org/abs/2609.04022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational and Functional Similarity of Nominally Equivalent Deep Learning Models Across Frameworks](http://hdl.handle.net/10362/207414) | 2026 | Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT) | — | — | Metadata verified | metadata_api |
-| [Representational Similarity Alignment of Figurative Language in Humans and Large Language Models](https://arxiv.org/abs/2601.09041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation-Guided Discrete Molecular Graph Retrosynthesis](https://arxiv.org/abs/2605.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SIDA: Synthetic Image Driven Zero-shot Domain Adaptation](https://arxiv.org/abs/2507.18632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIDDA: SInkhorn Dynamic Domain Adaptation for Image Classification with Equivariant Neural Networks](https://doi.org/10.1088/2632-2153/adf701) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal Classification Recovery Across Domains Using Unsupervised Domain Adaptation](https://arxiv.org/abs/2510.00589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signs of Struggle: Spotting Cognitive Distortions across Language and Register](https://arxiv.org/abs/2508.20771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [sim2art: Accurate Articulated Object Modeling from a Single Video using Synthetic Training Data Only](https://arxiv.org/abs/2512.07698) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity-Based Domain Adaptation with LLMs](https://arxiv.org/abs/2503.05281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simplifying Traffic Anomaly Detection with Video Foundation Models](https://arxiv.org/abs/2507.09338) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIMSHIFT: A Benchmark for Adapting Neural Surrogates to Distribution Shifts](https://arxiv.org/abs/2506.12007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-Based Pretraining and Domain Adaptation for Astronomical Time Series with Minimal Labeled Data](https://arxiv.org/abs/2510.12958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulations of Common Unsupervised Domain Adaptation Algorithms for Image Classification](https://doi.org/10.1109/tim.2025.3527531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sketch-1-to-3: One Single Sketch to 3D Detailed Face Reconstruction](https://arxiv.org/abs/2502.17852) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sliced Wasserstein Discrepancy in Disentangling Representation and Adaptation Networks for Unsupervised Domain Adaptation](https://doi.org/10.1109/smc58881.2025.11342641) | 2025 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Slicing the Gaussian Mixture Wasserstein Distance](https://arxiv.org/abs/2504.08544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Slot-BERT: Self-supervised Object Discovery in Surgical Video](https://arxiv.org/abs/2501.12477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SlowFast-SCI: Slow-Fast Deep Unfolding Learning for Spectral Compressive Imaging](https://arxiv.org/abs/2509.16509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SlowFastVAD: Video Anomaly Detection via Integrating Simple Detector and RAG-Enhanced Vision-Language Model](https://arxiv.org/abs/2504.10320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small Language Models for Efficient Agentic Tool Calling: Outperforming Large Models with Targeted Fine-tuning](https://arxiv.org/abs/2512.15943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small Object Detection: A Comprehensive Survey on Challenges, Techniques and Real-World Applications](https://doi.org/10.1016/j.iswa.2025.200561) | 2025 | Intelligent Systems with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Smarter, not Bigger: Fine-Tuned RAG-Enhanced LLMs for Automotive HIL Testing](https://arxiv.org/abs/2511.22584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Snapmoji: Instant Generation of Animatable Dual-Stylized Avatars](https://arxiv.org/abs/2503.11978) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SNAP: Towards Segmenting Anything in Any Point Cloud](https://arxiv.org/abs/2510.11565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soft-Masked Semi-Dual Optimal Transport for Partial Domain Adaptation](https://arxiv.org/abs/2505.01664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SONAR: Self-Distilled Continual Pre-training for Domain Adaptive Audio Representation](https://arxiv.org/abs/2509.15703) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-free domain adaptation based on label reliability for cross-domain bearing fault diagnosis](https://arxiv.org/abs/2503.08749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Free Domain Adaptation via Multi-view Contrastive Learning](https://arxiv.org/abs/2507.03321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Free Domain Adaptive Semantic Segmentation of Remote Sensing Images with Diffusion-Guided Label Enrichment](https://arxiv.org/abs/2509.18502) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-free Semantic Regularization Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2501.01126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soybean pod and seed counting in both outdoor fields and indoor laboratories using unions of deep neural networks](https://doi.org/10.1007/978-3-031-91835-3_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpaceSeg: A High-Precision Intelligent Perception Segmentation Method for Multi-Spacecraft On-Orbit Targets](https://arxiv.org/abs/2503.11133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPA++: Generalized Graph Spectral Alignment for Versatile Domain Adaptation](https://arxiv.org/abs/2508.05182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,30 +204,3 @@
 | [Evaluation of (Un-)Supervised Machine Learning Methods for GNSS Interference Classification with Real-World Data Discrepancies](https://doi.org/10.33012/2024.19887) | 2024 | ION GNSS+, The International Technical Meeting of the Satellite Division of The Institute of Navigation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Object Detection via Local-global Contrastive Learning](https://arxiv.org/abs/2410.05058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoBeam: Generalizing Deep Beam Prediction to Unseen Antennas using Prototypical Networks](https://doi.org/10.1109/globecom52923.2024.10901744) | 2024 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SALUDA: Surface-based Automotive Lidar Unsupervised Domain Adaptation](https://doi.org/10.1109/3dv62453.2024.00134) | 2024 | International Conference on 3D Vision (3DV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TransAdapter: Vision Transformer for Feature-Centric Unsupervised Domain Adaptation](https://arxiv.org/abs/2412.04073) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Video Unsupervised Domain Adaptation with Deep Learning: A Comprehensive Survey](https://doi.org/10.1145/3679010) | 2024 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Texture Filtering for Single-Domain Generalized Segmentation](https://arxiv.org/abs/2303.02943) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Re-Parameterized Vision Transformer (ReVT) for Domain-Generalized Semantic Segmentation](https://arxiv.org/abs/2308.13331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Generalization by Adaptation: Diffusion-Based Domain Extension for Domain-Generalized Semantic Segmentation](https://arxiv.org/abs/2312.01850) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MS3D++: Ensemble of Experts for Multi-Source Unsupervised Domain Adaptation in 3D Object Detection](https://doi.org/10.1109/tiv.2024.3441527) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Supervision Interpolation via LossMix: Generalizing Mixup for Object Detection and Beyond](https://arxiv.org/abs/2303.10343) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Domain Adaptation by Learning Domain-Aware Batch Normalization](https://arxiv.org/abs/2312.10165) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-aware Robust Optimization for Out-of-distribution Generalization](https://arxiv.org/abs/2307.13943) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weight Averaging Improves Knowledge Distillation under Domain Shift](https://arxiv.org/abs/2309.11446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Domain Adaptation via Bidirectional Cross-Attention Transformer](https://arxiv.org/abs/2201.05887) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global-Local Regularization Via Distributional Robustness](https://arxiv.org/abs/2203.00553) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-confidence Samples Matter for Domain Adaptation](https://arxiv.org/abs/2202.02802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-level Consistency Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2205.04066) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-the-Fly Test-time Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2203.05574) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PiPa: Pixel- and Patch-wise Self-supervised Learning for Domain Adaptative Semantic Segmentation](https://arxiv.org/abs/2211.07609) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pred&amp;Guide: Labeled Target Class Prediction for Guiding Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2211.11975) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Refign: Align and Refine for Adaptation of Semantic Segmentation to Adverse Conditions](https://arxiv.org/abs/2207.06825) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [See Eye to Eye: A Lidar-Agnostic 3D Detection Framework for Unsupervised Multi-Target Domain Adaptation](https://doi.org/10.1109/lra.2022.3185783) | 2022 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SePiCo: Semantic-Guided Pixel Contrast for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2204.08808) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target and task specific source-free domain adaptive image segmentation](https://arxiv.org/abs/2203.15792) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Online Domain Adaptive Object Detection](https://arxiv.org/abs/2204.05289) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Video Domain Adaptation for Action Recognition: A Disentanglement Perspective](https://arxiv.org/abs/2208.07365) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Active Learning for Domain Adaptation: An Energy-Based Approach](https://arxiv.org/abs/2112.01406) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Boosting for Domain Adaptation: Towards Robust Predictions in Scene Segmentation](https://doi.org/10.1109/tip.2022.3195642) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

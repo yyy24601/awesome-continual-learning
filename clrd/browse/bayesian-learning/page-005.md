@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explore How to Inject Beneficial Noise in MLLMs](https://arxiv.org/abs/2511.12917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Efficient Quantification of Modeling Uncertainties with Differentiable Physics-Informed Machine Learning Architectures](https://arxiv.org/abs/2506.18247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Factor Analysis with Correlated Topic Model for Multi-Modal Data](https://arxiv.org/abs/2504.18914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference](https://arxiv.org/abs/2509.01746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [False Discovery Rate Control via Bayesian Mirror Statistic](https://arxiv.org/abs/2510.00875) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast adaptation to student cognitive states: A confidence-aware meta-learning framework for intelligent tutoring systems](https://doi.org/10.1177/18724981251399734) | 2025 | Intelligent Decision Technologies | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Towards Instance-wise Personalized Federated Learning via Semi-Implicit Bayesian Prompt Tuning](https://doi.org/10.1145/3746252.3761097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards real-time surrogate-free Bayesian inversion for neutron reflectometry](https://arxiv.org/abs/2509.06924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Scalable Bayesian Optimization via Gradient-Informed Bayesian Neural Networks](https://arxiv.org/abs/2504.10076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Spatial Transcriptomics-guided Pathological Image Recognition with Batch-Agnostic Encoder](https://arxiv.org/abs/2503.07173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards trustworthy AI in radiotherapy: a comprehensive review of uncertainty-aware techniques](https://doi.org/10.1088/1361-6560/ae2a9f) | 2025 | Physics in Medicine and Biology | — | — | Metadata verified | metadata_api |
-| [Towards understanding Accelerated Stein Variational Gradient Flow -- Analysis of Generalized Bilinear Kernels for Gaussian target distributions](https://arxiv.org/abs/2509.04008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -80,7 +80,7 @@
 | [Arcee&#x27;s MergeKit: A Toolkit for Merging Large Language Models](https://arxiv.org/abs/2403.13257) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Supervised Task for Fault Detection in Satellite Multivariate Time Series](https://doi.org/10.5281/zenodo.13885595) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Generative Information Retrieval](https://arxiv.org/abs/2406.01197) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Malware Detection Using Deep Learning](https://doi.org/10.1016/j.mlwa.2024.100546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Malware Detection Using Deep Learning](https://doi.org/10.1016/j.mlwa.2024.100546) | 2024 | Machine Learning with Applications | — | — | Metadata verified | metadata_api |
 | [A Survey on Model MoErging: Recycling and Routing Among Specialized Experts for Collaborative Learning](https://arxiv.org/abs/2408.07057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tensor Low-Rank Approximation for Value Functions in Multi-Task Reinforcement Learning](https://doi.org/10.1109/ieeeconf60004.2024.10942931) | 2024 | 58th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ATM: Improving Model Merging by Alternating Tuning and Merging](https://arxiv.org/abs/2411.03055) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

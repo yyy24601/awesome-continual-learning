@@ -4,6 +4,43 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TSEmbed: Unlocking Task Scaling in Universal Multimodal Embeddings](https://arxiv.org/abs/2603.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TS-SP: Learning Speaker-Preserving Representations in Audio Large Language Models](https://arxiv.org/abs/2610.04887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ttda704 at SemEval-2026 Task 6: Structured Chain-of-Thought Prompting for Political Evasion Detection](https://arxiv.org/abs/2606.15770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TuneShift-KD: Knowledge Distillation and Transfer for Fine-tuned Models](https://arxiv.org/abs/2603.24518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Turkish Multimodal Video Fact-Checking: A New Dataset and a Comparison of Zero-Shot Agentic and Fine-Tuned Systems](https://arxiv.org/abs/2611.08651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TwistedMerge: Certified Higher-Order Diagnostics and Abstention for Model Merging](https://arxiv.org/abs/2607.20887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Bengali Sentiment Classification: Domain Adaptation Through Continual Learning and Parameter-Efficient Fine-Tuning](https://doi.org/10.1109/isai-nlp66160.2025.11320544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Personalized Gait Phase Estimation in Stroke Survivors During Exoskeleton-Assisted Walking: An Offline Feasibility Study](https://doi.org/10.1109/tnsre.2026.3755732) | 2026 | IEEE Transactions on Neural Systems and Rehabilitation Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UAV-OVO: Out-of-Viewpoint Generalization in UAV Action Recognition](https://arxiv.org/abs/2605.25615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [U-CAN: Utility-Aware Contrastive Attenuation for Efficient Unlearning in Generative Recommendation](https://arxiv.org/abs/2602.23400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UIPress: Bringing Optical Token Compression to UI-to-Code Generation](https://arxiv.org/abs/2604.09442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Is Not Enough: Value-of-Information Routing for Mixtures of LoRA Experts](https://arxiv.org/abs/2608.02528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Guiding Layer Placement in Parameter-Efficient Fine-Tuning of Large Language Models](https://arxiv.org/abs/2602.04019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Personalization Gains in Whisper ASR](https://doi.org/10.1007/978-3-032-37867-5_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniARM: Towards a Unified Autoregressive Reward Model for Multi-Objective Test-Time Alignment](https://arxiv.org/abs/2602.09538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Multi-Dialectal Neural Machine Translation for Bangla Using the Dwadash Benchmark Corpus](https://arxiv.org/abs/2608.12018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Acoustic Features and Text with Multimodal LLMs for Neurodegenerative Screening](https://doi.org/10.1109/ichi69079.2026.00048) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra](https://arxiv.org/abs/2612.23572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniPoRA: A Unified Prompt–LoRA Framework with Shared-Aware Prompt Pruning for Parameter-Efficient Multi-Task Learning](https://doi.org/10.1145/3862739.3863221) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [UniSlider: Perceptually Uniform Sliders for Continuous Image Editing](https://arxiv.org/abs/2610.06831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlearning Model Identity: Ablating LoRA Weights from Question-Based Identity Tuning](https://arxiv.org/abs/2611.28650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing MLLMs on the Edge: A Unified Framework for Cross-Modal ReID via Adaptive SVD Distillation](https://arxiv.org/abs/2602.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unrolled RF Holographic Imaging: Structured Sparsity and Low-Rank EM Model Adaptation](https://arxiv.org/abs/2608.22409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Adaptation of PDE Foundation Models](https://arxiv.org/abs/2608.07053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Upcycling Language Models for Multiple Specialized Domains](https://arxiv.org/abs/2610.40091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validity-Gated Evaluation of Multimodal Machine Unlearning](https://arxiv.org/abs/2605.02206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable-Rate Deep Image Compression based on Low-Rank Adaptation by Progressive Learning](https://arxiv.org/abs/2606.16107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2612.12461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vectors Are Not Neutral: Sensitive-Information Inference from Exported LLM Representations in Summarization](https://arxiv.org/abs/2605.26433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VeRVE: Versatile Retrieval for Videos via Unified Embeddings](https://arxiv.org/abs/2601.12193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViBe: Visual Behavior Adaptation for Perceptive Humanoid Whole-Body Control](https://arxiv.org/abs/2609.09918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video Understanding: Through A Temporal Lens](https://arxiv.org/abs/2602.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound](https://arxiv.org/abs/2612.28165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation](https://arxiv.org/abs/2610.25595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Virtual Urbanism: An AI-Driven Framework for Quantifying Urban Identity. A Tokyo-Based Pilot Study Using Diffusion-Generated Synthetic Environments](https://doi.org/10.1177/14780771261500168) | 2026 | International Journal of Architectural Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision-Guided Iterative Refinement for Frontend Code Generation](https://arxiv.org/abs/2604.05839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language Model for Accurate Crater Detection](https://doi.org/10.1109/taes.2026.3725640) | 2026 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vision-Language Models for Analog Gauge Reading: An Empirical Study of Specialization, Transfer and Reliability](https://arxiv.org/abs/2608.17723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education](https://arxiv.org/abs/2609.14284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,9 +50,11 @@
 | [VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving](https://arxiv.org/abs/2607.05180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VP-Hype: A Hybrid Mamba-Transformer Framework with Visual-Textual Prompting for Hyperspectral Image Classification](https://arxiv.org/abs/2603.01174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WALoMA: A Multitask Wireless Foundation Model via Adaptive Low-Rank Masked Autoencoders](https://arxiv.org/abs/2607.25763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaMod: Visually Conditioned Weight-Aware Modulation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://doi.org/10.14778/3849423.3849444) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Watermarkability: Measuring and Improving Language-Model Compatibility with Logit-Based Watermarks](https://arxiv.org/abs/2610.22810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget](https://arxiv.org/abs/2612.11733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -165,42 +204,3 @@
 | [Chong Mou, Xintao Wang, Liangbin Xie, Jian Zhang, Zhongang Qi, Ying Shan, Xiaohu Qie](https://arxiv.org/abs/2302.08453) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Chunjiang Ge, Rui Huang, Mixue Xie, Zihang Lai, Shiji Song, Shuang Li, Gao Huang](https://arxiv.org/abs/2202.06687) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Deepti Hegde, Jeya Maria Jose Valanarasu, Vishal M. Patel](https://arxiv.org/abs/2303.11313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dongze Lian, Daquan Zhou, Jiashi Feng, Xinchao Wang](https://arxiv.org/abs/2210.08823) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gen Luo, Minglang Huang, Yiyi Zhou, Xiaoshuai Sun, Guannan Jiang, Zhiyu Wang, Rongrong Ji](https://arxiv.org/abs/2302.08106) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Guangxuan Xiao, Ji Lin, Song Han](https://arxiv.org/abs/2302.04870) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Guangyi Chen, Weiran Yao, Xiangchen Song, Xinyue Li, Yongming Rao, Kun Zhang](https://arxiv.org/abs/2210.01253) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Haixin Wang, Jianlong Chang, Xiao Luo, Jinan Sun, Zhouchen Lin, Qi Tian](https://arxiv.org/abs/2303.09992) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Haixin Wang, Xinlong Yang, Jianlong Chang, Dian Jin, Jinan Sun, Shikun Zhang, Xiao Luo, Qi Tian](https://arxiv.org/abs/2305.08381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Han Zhou, Xingchen Wan, Ivan Vulić, Anna Korhonen](https://arxiv.org/abs/2301.12132) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hao Chen, Ran Tao, Han Zhang, Yidong Wang, Wei Ye, Jindong Wang, Guosheng Hu, Marios Savvides](https://arxiv.org/abs/2208.07463) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Haojun Jiang, Jianke Zhang, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Jie Zhou, Shiji Song, Gao Huang](https://arxiv.org/abs/2211.09623) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Haoqing Wang, Shibo Jie, Zhi-Hong Deng](https://nips.cc/media/neurips-2023/Slides/70162.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Haoyu Lu, Mingyu Ding, Yuqi Huo, Guoxing Yang, Zhiwu Lu, Masayoshi Tomizuka, Wei Zhan](https://arxiv.org/abs/2302.06605) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hao Zhang, Basura Fernando](https://arxiv.org/abs/2303.10428) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hengyuan Zhao, Hao Luo, Yuyang Zhao, Pichao Wang, Fan Wang, Mike Zheng Shou](https://arxiv.org/abs/2303.07910) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hengyuan Zhao, Pichao WANG, Yuyang Zhao, Fan Wang, Mike Zheng Shou](https://openreview.net/forum?id=TTMyoOdB9hZ) | Unknown | Unknown | — | — | Candidate | — |
-| [Hyeongjun Kwon, Taeyong Song, Somi Jeong, Jin Kim, Jinhyun Jang, Kwanghoon Sohn](https://arxiv.org/abs/2304.00779) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Hyojin Bahng, Ali Jahanian, Swami Sankaranarayanan, Phillip Isola](https://arxiv.org/abs/2203.17274) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Jiawen Zhu, Simiao Lai, Xin Chen, Dong Wang, Huchuan Lu](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Jiayi Guo, Chaofei Wang, You Wu, Eric Zhang, Kai Wang, Xingqian Xu, Shiji Song, Humphrey Shi, Gao Huang](https://arxiv.org/abs/2304.03119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Jingjing Jiang, Nanning Zheng](https://arxiv.org/abs/2303.01239) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Jungin Park, Jiyoung Lee, Kwanghoon Sohn](https://arxiv.org/abs/2303.09857) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Junting Pan, Ziyi Lin, Xiatian Zhu, Jing Shao, Hongsheng Li](https://arxiv.org/abs/2206.13559) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig](https://arxiv.org/abs/2110.04366) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Junyang Wu, Xianhang Li, Chen Wei, Huiyu Wang, Alan Yuille, Yuyin Zhou, Cihang Xie](https://arxiv.org/abs/2212.10556) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2109.01134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2203.05557) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Kun Ding, Ying Wang, Pengzhang Liu, Qiang Yu, Haojian Zhang, Shiming Xiang, Chunhong Pan](https://arxiv.org/abs/2208.13474) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Mengde Xu, Zheng Zhang, Fangyun Wei, Han Hu, Xiang Bai](https://arxiv.org/abs/2302.12242) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, Ser-Nam Lim](https://arxiv.org/abs/2203.12119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Minghao Fu, Ke Zhu, Jianxin Wu](https://arxiv.org/abs/2312.07856) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, Fahad Shahbaz Khan](https://arxiv.org/abs/2210.03117) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Omiros Pantazis, Gabriel Brostow, Kate Jones, Oisin Mac Aodha](https://arxiv.org/abs/2210.03794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Qidong Huang, Xiaoyi Dong, Dongdong Chen, Weiming Zhang, Feifei Wang, Gang Hua, Nenghai Yu](https://arxiv.org/abs/2303.08138) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Qiong Wu, Shubin Huang, Yiyi Zhou, Pingyang Dai, Annan Shu, Guannan Jiang, Rongrong Ji](https://arxiv.org/abs/2306.15706) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Renrui Zhang, Jiaming Han, Aojun Zhou, Xiangfei Hu, Shilin Yan, Pan Lu, Hongsheng Li, Peng Gao, Yu Qiao](https://arxiv.org/abs/2303.16199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2207.07039) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2212.03145) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What is the goal of unsupervised machine learning?](https://arxiv.org/abs/2610.11697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Agentic AI Meets Integrated Sensing and Communication](https://arxiv.org/abs/2608.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Complexity Becomes Elementary: How Intelligence Evolves by Transforming the Fundamental Units of Its Own Reasoning](https://doi.org/10.5281/zenodo.24973587) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated learning in food research](https://doi.org/10.1016/j.jafr.2025.102238) | 2025 | Journal of Agriculture and Food Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning Inspired Fuzzy Systems: Decentralized Rule Updating for Privacy and Scalable Decision Making](https://arxiv.org/abs/2507.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Neural Architecture Search with Model-Agnostic Meta Learning](https://doi.org/10.1109/bigdata66926.2025.11400845) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Self-Supervised Learning for One-Shot Cross-Modal and Cross-Imaging Technique Segmentation](https://arxiv.org/abs/2503.23507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedHC: A Hierarchical Clustered Federated Learning Framework for Satellite Networks](https://doi.org/10.1109/globecom59602.2025.11432605) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

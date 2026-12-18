@@ -4,6 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SALUDA: Surface-based Automotive Lidar Unsupervised Domain Adaptation](https://doi.org/10.1109/3dv62453.2024.00134) | 2024 | International Conference on 3D Vision (3DV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TransAdapter: Vision Transformer for Feature-Centric Unsupervised Domain Adaptation](https://arxiv.org/abs/2412.04073) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Video Unsupervised Domain Adaptation with Deep Learning: A Comprehensive Survey](https://doi.org/10.1145/3679010) | 2024 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Texture Filtering for Single-Domain Generalized Segmentation](https://arxiv.org/abs/2303.02943) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Re-Parameterized Vision Transformer (ReVT) for Domain-Generalized Semantic Segmentation](https://arxiv.org/abs/2308.13331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Generalization by Adaptation: Diffusion-Based Domain Extension for Domain-Generalized Semantic Segmentation](https://arxiv.org/abs/2312.01850) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MS3D++: Ensemble of Experts for Multi-Source Unsupervised Domain Adaptation in 3D Object Detection](https://doi.org/10.1109/tiv.2024.3441527) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Supervision Interpolation via LossMix: Generalizing Mixup for Object Detection and Beyond](https://arxiv.org/abs/2303.10343) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Domain Adaptation by Learning Domain-Aware Batch Normalization](https://arxiv.org/abs/2312.10165) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-aware Robust Optimization for Out-of-distribution Generalization](https://arxiv.org/abs/2307.13943) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weight Averaging Improves Knowledge Distillation under Domain Shift](https://arxiv.org/abs/2309.11446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Domain Adaptation via Bidirectional Cross-Attention Transformer](https://arxiv.org/abs/2201.05887) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Global-Local Regularization Via Distributional Robustness](https://arxiv.org/abs/2203.00553) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-confidence Samples Matter for Domain Adaptation](https://arxiv.org/abs/2202.02802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-level Consistency Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2205.04066) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On-the-Fly Test-time Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2203.05574) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PiPa: Pixel- and Patch-wise Self-supervised Learning for Domain Adaptative Semantic Segmentation](https://arxiv.org/abs/2211.07609) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pred&amp;Guide: Labeled Target Class Prediction for Guiding Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2211.11975) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Refign: Align and Refine for Adaptation of Semantic Segmentation to Adverse Conditions](https://arxiv.org/abs/2207.06825) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [See Eye to Eye: A Lidar-Agnostic 3D Detection Framework for Unsupervised Multi-Target Domain Adaptation](https://doi.org/10.1109/lra.2022.3185783) | 2022 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SePiCo: Semantic-Guided Pixel Contrast for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2204.08808) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Target and task specific source-free domain adaptive image segmentation](https://arxiv.org/abs/2203.15792) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Online Domain Adaptive Object Detection](https://arxiv.org/abs/2204.05289) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Video Domain Adaptation for Action Recognition: A Disentanglement Perspective](https://arxiv.org/abs/2208.07365) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Active Learning for Domain Adaptation: An Energy-Based Approach](https://arxiv.org/abs/2112.01406) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Boosting for Domain Adaptation: Towards Robust Predictions in Scene Segmentation](https://doi.org/10.1109/tip.2022.3195642) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Deep Domain Adaptation for LiDAR Perception](https://doi.org/10.1109/ivworkshops54471.2021.9669228) | 2021 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
 | [CDTrans: Cross-domain Transformer for Unsupervised Domain Adaptation](https://arxiv.org/abs/2109.06165) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConDA: Continual Unsupervised Domain Adaptation](https://arxiv.org/abs/2103.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,30 +204,3 @@
 | [xMUDA: Cross-Modal Unsupervised Domain Adaptation for 3D Semantic Segmentation](https://arxiv.org/abs/1911.12676) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Curriculum Domain Adaptation Approach to the Semantic Segmentation of Urban Scenes](https://arxiv.org/abs/1812.09953) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An introduction to domain adaptation and transfer learning](https://arxiv.org/abs/1812.11806) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Unsupervised Deep Domain Adaptation](https://arxiv.org/abs/1812.02849) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Deep Transfer Learning](https://arxiv.org/abs/1808.01974) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Domain Adaptation: Unseen Domain Encapsulation via Universal Non-volume Preserving Models](https://arxiv.org/abs/1812.03407) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Generative Domain Adaptation Networks](https://arxiv.org/abs/1804.04333) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-Domain Weakly-Supervised Object Detection through Progressive Domain Adaptation](https://arxiv.org/abs/1803.11365) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DART: Domain-Adversarial Residual-Transfer Networks for Unsupervised Cross-Domain Image Classification](https://arxiv.org/abs/1812.11478) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Deep Cocktail Network: Multi-source Unsupervised Domain Adaptation with Category Shift](https://arxiv.org/abs/1803.00830) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Discriminative Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/1811.07134) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [DiDA: Disentangled Synthesis for Domain Adaptation](https://arxiv.org/abs/1805.08019) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [DLOW: Domain Flow for Adaptation and Generalization](https://arxiv.org/abs/1812.05418) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Alignment with Triplets](https://arxiv.org/abs/1812.00893) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Domain Confusion with Self Ensembling for Unsupervised Adaptation](https://arxiv.org/abs/1810.04472) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Domain-Invariant Adversarial Learning for Unsupervised Domain Adaption](https://arxiv.org/abs/1811.12751) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [EANet: Enhancing Alignment for Cross-Domain Person Re-identification](https://arxiv.org/abs/1812.11369) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Exploiting Local Feature Patterns for Unsupervised Domain Adaptation](https://arxiv.org/abs/1811.05042) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factorized Adversarial Networks for Unsupervised Domain Adaptation](https://arxiv.org/abs/1806.01376) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Improved Techniques for Adversarial Discriminative Domain Adaptation](https://arxiv.org/abs/1809.03625) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Joint Domain Alignment and Discriminative Feature Learning for Unsupervised Deep Domain Adaptation](https://arxiv.org/abs/1808.09347) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-ADDA: Unsupervised Domain Adaptation with Deep Metric Learning](https://arxiv.org/abs/1807.02552) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [On Deep Domain Adaptation: Some Theoretical Understandings](https://arxiv.org/abs/1811.06199) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [One-Shot Imitation from Observing Humans via Domain-Adaptive Meta-Learning](https://arxiv.org/abs/1802.01557) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-similarity Grouping: A Simple Unsupervised Cross Domain Adaptation Approach for Person Re-identification](https://arxiv.org/abs/1811.10144) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Similarity-preserving Image-image Domain Adaptation for Person Re-identification](https://arxiv.org/abs/1811.10551) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Syn2Real: A New Benchmark forSynthetic-to-Real Visual Domain Adaptation](https://arxiv.org/abs/1806.09755) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Transfer Metric Learning: Algorithms, Applications and Outlooks](https://arxiv.org/abs/1810.03944) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation Based on Source-guided Discrepancy](https://arxiv.org/abs/1809.03839) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised domain adaptation for medical imaging segmentation with self-ensembling](https://arxiv.org/abs/1811.06042) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Optimization-based Transmit Beamforming for Multi-Target and Multi-User MIMO-ISAC Systems](https://doi.org/10.1109/jiot.2024.3413687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization-Based Waveform Design for Multi-User and Multi-Target MIMO-ISAC Systems](https://doi.org/10.1109/twc.2024.3428705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization for Common-Centroid Placement of Analog Transistors](https://doi.org/10.1109/tcad.2024.3520521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Optimization for Data Collection in UAV-assisted Agricultural IoT](https://arxiv.org/abs/2403.12985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective optimization for multi-agent injection strategies in subsurface CO$_2$ storage](https://arxiv.org/abs/2406.07711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Optimization for Multi-UAV-assisted Mobile Edge Computing](https://arxiv.org/abs/2404.15292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Optimization of Cognitive Radio Networks](https://doi.org/10.1016/j.comnet.2020.107651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization of Consumer Group Autoscaling in Message Broker Systems](https://arxiv.org/abs/2402.06085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Aware and Equitable Urban Air Traffic Management: An Optimization Approach](https://arxiv.org/abs/2401.00806) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-unique detailed constructions of Curzon-Ahlborn cycle on thermodynamic plane](https://arxiv.org/abs/2403.10743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NPSVC++: Nonparallel Classifiers Encounter Representation Learning](https://arxiv.org/abs/2402.06010) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

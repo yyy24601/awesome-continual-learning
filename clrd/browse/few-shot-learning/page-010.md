@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Remote Task-oriented Grasp Area Teaching By Non-Experts through Interactive Segmentation and Few-Shot Learning](https://arxiv.org/abs/2303.10195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [See, Think, Confirm: Interactive Prompting Between Vision and Language Models for Knowledge-based Visual Reasoning](https://arxiv.org/abs/2301.05226) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Few-Shot Learning for Ischemic Stroke Lesion Segmentation](https://doi.org/10.1109/isbi53787.2023.10230655) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised One-Shot Learning for Automatic Segmentation of StyleGAN Images](https://arxiv.org/abs/2303.05639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Prompt for Few-Shot Image Recognition](https://arxiv.org/abs/2303.14123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

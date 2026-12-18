@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compositional learning of functions in humans and machines](https://arxiv.org/abs/2403.12201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concept: Dynamic Risk Assessment for AI-Controlled Robotic Systems](https://arxiv.org/abs/2401.14147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Meta Agnostic Reinforcement Learning](https://arxiv.org/abs/2406.14047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive-Adversarial and Diffusion: Exploring pre-training and fine-tuning strategies for sulcal identification](https://arxiv.org/abs/2405.19204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Unsupervised Meta-Learning for Reinforcement Learning](https://arxiv.org/abs/1806.04640) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple Neural Attentive Meta-Learner](https://arxiv.org/abs/1707.03141) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Few-Shot Image Recognition by Predicting Parameters from Activations](https://arxiv.org/abs/1706.03466) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Meta-SGD: Learning to Learn Quickly for Few-Shot Learning](https://arxiv.org/abs/1707.09835) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Optimize](https://arxiv.org/abs/1606.01885) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

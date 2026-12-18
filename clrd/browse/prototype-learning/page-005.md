@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Enhancement Using Latent Prototype for Few-Shot Segmentation](https://doi.org/10.1016/j.dsp.2023.104282) | 2024 | Digital Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CP-VoteNet: Contrastive Prototypical VoteNet for Few-Shot Point Cloud Object Detection](https://arxiv.org/abs/2408.17036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Modal Mapping: Mitigating the Modality Gap for Few-Shot Image Classification](https://arxiv.org/abs/2412.20110) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DE$^3$-BERT: Distance-Enhanced Early Exiting for BERT based on Prototypical Networks](https://arxiv.org/abs/2402.05948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design, Construction, and Test of Compact, Distributed-Charge, X-Band Accelerator Systems that Enable Image-Guided, VHEE FLASH Radiotherapy](https://doi.org/10.3389/fphy.2024.1472759) | 2024 | Frontiers in Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diffusion Model Meets Non-Exemplar Class-Incremental Learning and Beyond](https://arxiv.org/abs/2408.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [MSANet: Multi-Similarity and Attention Guidance for Boosting Few-Shot Segmentation](https://arxiv.org/abs/2206.09667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations](https://arxiv.org/abs/2210.14358) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Reason for No Supervision: Improved Generalization in Supervised Models](https://arxiv.org/abs/2206.15369) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Number-Adaptive Prototype Learning for 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2210.09948) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline Handwritten Amharic Character Recognition Using Few-shot Learning](https://arxiv.org/abs/2210.00275) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Hyperbolic Embeddings in 2D Object Detection](https://arxiv.org/abs/2203.08049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

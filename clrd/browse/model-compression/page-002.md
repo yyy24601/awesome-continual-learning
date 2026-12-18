@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EdgeSpot: Efficient and High-Performance Few-Shot Model for Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11460983) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Remote Sensing Instance Segmentation with Linear-Time State Space Distilled Visual Foundation Models](https://doi.org/10.1109/tgrs.2026.3696104) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing deep learning models for time series classification via knowledge distillation](https://doi.org/10.1007/s10115-026-02818-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization](https://doi.org/10.1109/ijcnn69854.2026.11729361) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -28,6 +30,7 @@
 | [S-SONDO: Self-Supervised Knowledge Distillation for General Audio Foundation Models](https://doi.org/10.1109/icassp55912.2026.11462257) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Synergistic knowledge distillation via reciprocal and self learning](https://doi.org/10.1016/j.patcog.2026.114112) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Temporal multimodal knowledge distillation for modality-missing RGBT tracking](https://doi.org/10.1016/j.patcog.2026.113991) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Towards Sustainable Universal Deepfake Detection with Frequency-Domain Masking](https://doi.org/10.1145/3797266) | 2026 | ACM Transactions on Multimedia Computing Communications and Applications | B | — | Metadata verified | metadata_api |
 | [Triage knowledge distillation for speaker verification](https://doi.org/10.1109/icassp55912.2026.11461888) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Knowledge Distillation for Embedding Refinement in Personalized Speech Enhancement](https://doi.org/10.1109/icassp49660.2025.10887609) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MemKD: Memory-Discrepancy Knowledge Distillation for Efficient Time Series Classification](https://doi.org/10.1109/icassp49660.2025.10888308) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -35,6 +38,7 @@
 | [Federated User Behavior Modeling for Privacy-Preserving LLM Recommendation](https://doi.org/10.1016/j.eswa.2026.135114) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Low-SNR-Robust Semantic Communication System for Autonomous Driving](https://doi.org/10.1016/j.adhoc.2026.104414) | 2027 | Ad Hoc Networks | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SurgPace: Complexity-Aware Progressive Distillation for Surgical Multimodal Large Language Models](https://doi.org/10.1016/j.media.2026.104386) | 2027 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Edge–Cloud Orchestration for Real-Time Intrusion Detection via Dynamic Neural Network Compression](https://doi.org/10.1109/tnsm.2026.3758550) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | metadata_api |
 | [A two-stage framework for diffusion source localization via sensor-guided network pruning and temporal-topological alignment](https://doi.org/10.1016/j.eswa.2026.133098) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DistillVFL: A Knowledge Distillation-enhanced Vertical Federated Learning framework for scalable cross-silo collaboration](https://doi.org/10.1016/j.future.2026.108669) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
@@ -124,6 +128,7 @@
 | [A Multi-Sensor Fusion Parking Barrier System with Lightweight Vision on Edge](https://arxiv.org/abs/2603.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission](https://arxiv.org/abs/2609.24312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading via Foundation Models and Structural Pruning](https://arxiv.org/abs/2611.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient and Explainable Framework for Network Intrusion Detection Using Dynamic Hierarchical Ensemble Learning](https://doi.org/10.17725/j.rensit.2026.18.733) | 2026 | Radioelectronics Nanosystems Information Technologies | — | — | Metadata verified | metadata_api |
 | [An efficient hybrid weld seam detection network based on knowledge distillation and model pruning](https://doi.org/10.1088/1361-6501/aeb95d) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [AngelSlim: A more accessible, comprehensive, and efficient toolkit for large model compression](https://arxiv.org/abs/2602.21233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Angular Conditional Distillation: Overcoming Classifier Geometry Mismatch](https://arxiv.org/abs/2611.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +203,4 @@
 | [Bridging the Semantic Gap in 6G: Tiny Language Models Under the Latency-Accuracy-Size Trilemma](https://arxiv.org/abs/2607.03246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Topological Divide: Dual-Branch Graph Distillation with Semantic Priors for Robust Cold-Start Recommendation](https://arxiv.org/abs/2610.19578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BucketKD: A Safety-Aware Bucket-Based Knowledge Distillation Framework for End-to-End Motion Planning](https://arxiv.org/abs/2607.10565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Budgeted Attention Allocation: Cost-Conditioned Compute Control for Efficient Transformers](https://arxiv.org/abs/2605.05697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Budgeted LoRA: Distillation as Structured Compute Allocation for Efficient Inference](https://arxiv.org/abs/2605.04341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Better Encoder-only Cross-Encoders: A Controlled Study of Training Strategies for Neural Re-ranking](https://doi.org/10.1145/3799682.3840914) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [C2E: Boosting Ego-Only 3D Object Detection via Multi-Teacher Contrastive Knowledge Distillation](https://arxiv.org/abs/2607.01827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](https://arxiv.org/abs/2612.18138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
