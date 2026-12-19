@@ -1,0 +1,15 @@
+# Information Theory
+
+[All libraries](../README.md)
+
+Records: **1,327** · provisional rank matches: **247**
+
+Sorted by best available CCF/ICORE label, then year (descending). Rank transcriptions are provisional. Unknown formal venue is not evidence of non-publication. Metadata verification is not relevance or full-text verification.
+
+- [1–200](./page-001.md)
+- [201–400](./page-002.md)
+- [401–600](./page-003.md)
+- [601–800](./page-004.md)
+- [801–1,000](./page-005.md)
+- [1,001–1,200](./page-006.md)
+- [1,201–1,327](./page-007.md)

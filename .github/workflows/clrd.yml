@@ -1,0 +1,103 @@
+name: CLRD bibliography refresh
+on:
+  pull_request:
+    paths:
+      - 'clrd/**'
+      - '.github/workflows/clrd.yml'
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: 'Recent update, historical backfill, or custom date window'
+        type: choice
+        options: [recent, backfill, custom]
+        default: recent
+      start:
+        description: 'Custom start date YYYY-MM-DD'
+        required: false
+      end:
+        description: 'Custom end date YYYY-MM-DD'
+        required: false
+  schedule:
+    - cron: '23 4 * * 1'
+    - cron: '23 4 * * 0,2-6'
+permissions:
+  contents: read
+concurrency:
+  group: clrd-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline regression tests
+        run: |
+          python -m py_compile clrd/*.py
+          python -m unittest discover -s clrd -p 'test_*.py' -v
+          python clrd/clrd.py refresh --offline
+          python clrd/clrd.py search "prototype calibration" --all --limit 10 > /tmp/clrd-search.json
+          python -c 'import json; assert isinstance(json.load(open("/tmp/clrd-search.json")), list)'
+          python -m unittest discover -s clrd -p 'test_*.py' -v
+  live-preview:
+    if: github.event_name == 'pull_request'
+    needs: smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bounded public API integration check (read-only)
+        run: |
+          python clrd/clrd.py refresh --sources arxiv,crossref,dblp,semantic,openreview --terms "continual learning" --pages 1 --crossref 0 --budget-seconds 250
+          python - <<'PY'
+          import json
+          r=json.load(open('clrd/data/status.json'))
+          for k,v in r["sources"].items(): print(k,v)
+          assert any(v.get("parsed",0)>0 for v in r["sources"].values()), "No live source returned records; inspect source coverage report"
+          PY
+      - name: Upload preview coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clrd-preview-coverage
+          path: clrd/data/status.json
+          retention-days: 7
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bounded bibliography update
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          PROFILE: ${{ inputs.profile }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$PROFILE" = custom ]; then
+            test -n "$START" && test -n "$END"
+            python clrd/clrd.py refresh --start "$START" --end "$END" --pages 3 --term-count 20
+          elif [ "$PROFILE" = backfill ] || [ "$SCHEDULE" = '23 4 * * 0,2-6' ]; then
+            python clrd/backfill.py
+          else
+            OFFSET=$(( ($(date -u +%V | sed 's/^0*//') * 4) % 16 ))
+            python clrd/clrd.py refresh --term-offset "$OFFSET" --term-count 8 --pages 2
+          fi
+      - name: Commit generated metadata and coverage only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/data/catalog.jsonl clrd/data/status.json clrd/COVERAGE.md
+          for f in clrd/data/coverage_history.jsonl clrd/data/backfill_state.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update CLRD bibliography and coverage'
+            git push
+          fi

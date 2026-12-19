@@ -1,0 +1,53 @@
+name: RRL dedicated historical expansion
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/related/rrl_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  expand:
+    if: github.repository == 'yyy24601/awesome-continual-learning'
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate RRL expansion logic
+        run: python -m unittest discover -s clrd/related -p 'test_*.py' -v
+      - name: Resolve RRL citation identifiers
+        run: |
+          python clrd/related/recover_sources.py --rrl-only --limit 1800
+          python clrd/related/bulk.py --pages 0 --seconds 0
+          bash clrd/related/sync.sh 'Resolve supplemental adjacent research citations'
+      - name: Large RRL historical arXiv sweep
+        run: |
+          python clrd/related/bulk.py --library RRL --history-first --providers arxiv --pages 120 --seconds 1500
+          bash clrd/related/sync.sh 'Expand RRL historical arXiv bibliography'
+      - name: RRL publisher and cross-index discovery
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python clrd/related/bulk.py --library RRL --history-first --providers crossref,openalex --pages 60 --seconds 900 --verify 150 --crossref-verify 25
+          bash clrd/related/sync.sh 'Expand RRL publisher and scholarly index bibliography'
+      - name: Preserve generated checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rrl-expansion-checkpoint
+          path: |
+            clrd/related/data/catalog_shards/
+            clrd/related/data/catalog_index.json
+            clrd/related/data/pages/
+            clrd/related/data/*status.json
+            clrd/related/data/*state.json
+            clrd/related/data/source_recovery.jsonl
+            clrd/related/COVERAGE.md
+          retention-days: 14

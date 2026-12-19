@@ -1,0 +1,46 @@
+name: CLRD formal publication recovery
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/related/publication_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Match official conference proceedings against existing catalog
+        run: python clrd/related/publication_overlay.py --limit 45
+      - name: Rebuild paper browser with publication evidence
+        run: python clrd/related/build_browser.py
+      - name: Save publication evidence and updated ranked lists
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/browse
+          if ! git diff --cached --quiet; then
+            git commit -m 'Link official proceedings and refresh venue rankings'
+            git fetch origin clrd-automation
+            git rebase FETCH_HEAD
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
+      - name: Preserve publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-evidence
+          path: |
+            clrd/related/data/publication_evidence.json
+            clrd/related/data/publication_status.json
+            clrd/browse/stats.json
+          retention-days: 14

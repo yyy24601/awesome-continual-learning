@@ -1,0 +1,1547 @@
+{
+  "events": [
+    {
+      "provider": "arxiv",
+      "reported_total": 249,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0728b61c49ab8235546de757",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 37,
+      "returned": 37,
+      "scanned": 37,
+      "state": "complete",
+      "task": "0a5a5e67f47a9f01e5b44d45",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 132,
+      "returned": 132,
+      "scanned": 132,
+      "state": "complete",
+      "task": "358838290ee268f3ce24f3f3",
+      "topic": "model-compression"
+    },
+    {
+      "error": {
+        "http_status": 429,
+        "type": "HTTPError"
+      },
+      "provider": "openalex",
+      "task": "5a0d2057a80cd71d82d67bb5",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 190,
+      "returned": 190,
+      "scanned": 190,
+      "state": "complete",
+      "task": "660faa9bb489157b08202e3b",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 55,
+      "returned": 55,
+      "scanned": 55,
+      "state": "complete",
+      "task": "7d46698dda8723d1c41efa00",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1,
+      "returned": 1,
+      "scanned": 1,
+      "state": "complete",
+      "task": "9de200314ca008d5ecb15e3a",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 319,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "a8467e6c0c2929ceab69c603",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 297,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "af9e9462845e91f65ee96d80",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 211,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0b7c35e67a0de8fc7db6bb1b",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 11850,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a501300d2f134298df28a58",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 33899,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "21eaa56d3fb7f15fa357739e",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 31,
+      "returned": 31,
+      "scanned": 31,
+      "state": "complete",
+      "task": "2222dcf75f34b6e8bcc1c515",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 6206,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "231536aed573a74e0439fcfc",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 31021,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "23b5050f02d2bb4763414e3d",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 40,
+      "returned": 40,
+      "scanned": 40,
+      "state": "complete",
+      "task": "3ae2e77e2579038274398167",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 9202,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3d54cf15c22fce305b104339",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 18354,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "461543f07dd836dd0b90ede8",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 30,
+      "returned": 30,
+      "scanned": 30,
+      "state": "complete",
+      "task": "5adb77d956c24e9edcff5c2e",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 14357,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6ac731bf4f7075b9591c4c7a",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 4813,
+      "returned": 4,
+      "scanned": 200,
+      "state": "partial",
+      "task": "77304270f1988ecbc9f3c90a",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 26299,
+      "returned": 18,
+      "scanned": 200,
+      "state": "partial",
+      "task": "364628e745d332f759dc5e00",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 27580,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "71b222a788022e7308bb5feb",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 29627,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0163a277cb6a03856e7aaf86",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 9088,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "076a2a69cd8b4fca8d16163b",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 7616,
+      "returned": 3,
+      "scanned": 200,
+      "state": "partial",
+      "task": "107b811e091c5d73326bb1b8",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 6357,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "13b5c8dff03d37db6cedeab1",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 1736,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "179351960d931ee31d579bdd",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 69,
+      "returned": 69,
+      "scanned": 69,
+      "state": "complete",
+      "task": "17f8c8336ea68ee7804e383a",
+      "topic": "gradient-conflict"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 36,
+      "returned": 36,
+      "scanned": 36,
+      "state": "complete",
+      "task": "1f4fb047c498d6a8e7c77911",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 2386,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "223bc8e2e32fe1a99f37fe79",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 1548,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "26a9fe2d6839901ff1a3f4f4",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 2033,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2cb45f60d470fa4f68038d0e",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 325,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2ff36a5c8123eca7ef8ccc5f",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 18464,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "30846be80c68fe184b62cf23",
+      "topic": "transferability-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 25891,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3fa8fcc3067d547f6566487e",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 27484,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4f9878da66a8c92d25bfab00",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 24,
+      "returned": 24,
+      "scanned": 24,
+      "state": "complete",
+      "task": "5eccd95b8276082b5d2d3cd7",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 26054,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6388c53d10d6ff822283b89c",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 2215,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6399d62a0259da378e14ea7b",
+      "topic": "gradient-conflict"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 80,
+      "returned": 80,
+      "scanned": 80,
+      "state": "complete",
+      "task": "7a4e66af91362d423851c21f",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 70,
+      "returned": 70,
+      "scanned": 70,
+      "state": "complete",
+      "task": "87212c1441f8eddb31a16a91",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 31126,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8a0d2a31dab4ae002426732c",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 29078,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ae141b2b45951871e8624d01",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 20,
+      "returned": 20,
+      "scanned": 20,
+      "state": "complete",
+      "task": "d2f745e1399e1823cac4379a",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 60,
+      "returned": 60,
+      "scanned": 60,
+      "state": "complete",
+      "task": "eef47c54ffd13bb03c66e105",
+      "topic": "transferability-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 12644,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "25f19a2fbd567a5664be3ac2",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 4734,
+      "returned": 4,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3e6a22962024d8a3945c6191",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 26904,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "417a93f3fab013ea999633cc",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 1668,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "519d49ba578527cf91f3df57",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 81,
+      "returned": 81,
+      "scanned": 81,
+      "state": "complete",
+      "task": "7fa631002526df8166778178",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 1495,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "9a2c2936ed1013ffcff1fe80",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 26015,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b17a5370038973e1790e8456",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 4470,
+      "returned": 15,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d3e0a050dc85fa86f9262146",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 11359,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "da7bf9eeb420debbe00f3af9",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 30068,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "90c56a3cc092d10481ba38c0",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 31343,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "a2f32d3d731e175579362895",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 249,
+      "returned": 49,
+      "scanned": 49,
+      "state": "complete",
+      "task": "0728b61c49ab8235546de757",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 319,
+      "returned": 119,
+      "scanned": 119,
+      "state": "complete",
+      "task": "a8467e6c0c2929ceab69c603",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 297,
+      "returned": 97,
+      "scanned": 97,
+      "state": "complete",
+      "task": "af9e9462845e91f65ee96d80",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 211,
+      "returned": 11,
+      "scanned": 11,
+      "state": "complete",
+      "task": "0b7c35e67a0de8fc7db6bb1b",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 55,
+      "returned": 55,
+      "scanned": 55,
+      "state": "complete",
+      "task": "9ab02a9864410e42c39a8fec",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 132,
+      "returned": 132,
+      "scanned": 132,
+      "state": "complete",
+      "task": "b86a4a792ecacced9d30babe",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 190,
+      "returned": 190,
+      "scanned": 190,
+      "state": "complete",
+      "task": "c8df2fa1745cc8e50502a9b2",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1,
+      "returned": 1,
+      "scanned": 1,
+      "state": "complete",
+      "task": "f4ded545d856ea4fbbce7c67",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 37,
+      "returned": 37,
+      "scanned": 37,
+      "state": "complete",
+      "task": "fafcf443cbb5a93e0a99c8f1",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 30,
+      "returned": 30,
+      "scanned": 30,
+      "state": "complete",
+      "task": "95d35619a5d93257d0377d42",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 37,
+      "returned": 37,
+      "scanned": 37,
+      "state": "complete",
+      "task": "71629c795d41e8940114b6d1",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 30,
+      "returned": 30,
+      "scanned": 30,
+      "state": "complete",
+      "task": "9ef5dad25ad8420a8da9a50f",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 125,
+      "returned": 125,
+      "scanned": 125,
+      "state": "complete",
+      "task": "3872e225c8e8888677107194",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 2382,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4bab9b77ca189a1a0efd3d39",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 5365,
+      "returned": 2,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4cf1ae485fb8eae10b9bf674",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 1667,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4e40f207e01a51394e3d4ee4",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 3119,
+      "returned": 1,
+      "scanned": 200,
+      "state": "partial",
+      "task": "5c19076d9f2e0f123ca1aaa7",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 11131,
+      "returned": 2,
+      "scanned": 200,
+      "state": "partial",
+      "task": "5da59ae1dca52fa35e3b3b06",
+      "topic": "parameter-efficient-adaptation"
+    }
+  ],
+  "mechanism_records": 21637,
+  "metadata_verified": 44803,
+  "note": "Completion is per provider/query/date-window. Partial, split, capped and failed tasks are not counted as complete. This is not an estimate of total literature recall.",
+  "query_coverage": {
+    "bayesian-learning|arxiv": {
+      "capped": 0,
+      "complete": 7,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 42,
+      "planned": 49,
+      "returned": 1440,
+      "split": 0
+    },
+    "bayesian-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 11,
+      "pending": 87,
+      "planned": 98,
+      "returned": 26,
+      "split": 0
+    },
+    "bayesian-learning|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 11,
+      "partial": 11,
+      "pending": 87,
+      "planned": 98,
+      "returned": 190,
+      "split": 0
+    },
+    "covariance-estimation|arxiv": {
+      "capped": 0,
+      "complete": 12,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 37,
+      "planned": 49,
+      "returned": 930,
+      "split": 0
+    },
+    "covariance-estimation|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 14,
+      "partial": 14,
+      "pending": 231,
+      "planned": 245,
+      "returned": 5,
+      "split": 0
+    },
+    "covariance-estimation|openalex": {
+      "capped": 0,
+      "complete": 7,
+      "error": 0,
+      "pages": 12,
+      "partial": 5,
+      "pending": 233,
+      "planned": 245,
+      "returned": 149,
+      "split": 0
+    },
+    "distribution-alignment|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 2,
+      "pending": 45,
+      "planned": 49,
+      "returned": 2410,
+      "split": 0
+    },
+    "distribution-alignment|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 50,
+      "split": 0
+    },
+    "distribution-alignment|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 11,
+      "partial": 11,
+      "pending": 136,
+      "planned": 147,
+      "returned": 222,
+      "split": 0
+    },
+    "domain-adaptation|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 46,
+      "planned": 49,
+      "returned": 2497,
+      "split": 0
+    },
+    "domain-adaptation|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 12,
+      "pending": 86,
+      "planned": 98,
+      "returned": 108,
+      "split": 0
+    },
+    "domain-adaptation|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 11,
+      "partial": 11,
+      "pending": 87,
+      "planned": 98,
+      "returned": 240,
+      "split": 0
+    },
+    "domain-generalization|arxiv": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 44,
+      "planned": 49,
+      "returned": 1988,
+      "split": 0
+    },
+    "domain-generalization|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 23,
+      "split": 0
+    },
+    "domain-generalization|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 12,
+      "partial": 12,
+      "pending": 135,
+      "planned": 147,
+      "returned": 166,
+      "split": 0
+    },
+    "expert-routing|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 2,
+      "pending": 45,
+      "planned": 49,
+      "returned": 2407,
+      "split": 0
+    },
+    "expert-routing|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 232,
+      "planned": 245,
+      "returned": 165,
+      "split": 0
+    },
+    "expert-routing|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 12,
+      "partial": 12,
+      "pending": 233,
+      "planned": 245,
+      "returned": 393,
+      "split": 0
+    },
+    "federated-learning|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 46,
+      "planned": 49,
+      "returned": 2511,
+      "split": 0
+    },
+    "federated-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 183,
+      "planned": 196,
+      "returned": 13,
+      "split": 0
+    },
+    "federated-learning|openalex": {
+      "capped": 0,
+      "complete": 1,
+      "error": 0,
+      "pages": 11,
+      "partial": 10,
+      "pending": 185,
+      "planned": 196,
+      "returned": 318,
+      "split": 0
+    },
+    "few-shot-learning|arxiv": {
+      "capped": 0,
+      "complete": 6,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 42,
+      "planned": 49,
+      "returned": 1747,
+      "split": 0
+    },
+    "few-shot-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 232,
+      "planned": 245,
+      "returned": 9,
+      "split": 0
+    },
+    "few-shot-learning|openalex": {
+      "capped": 0,
+      "complete": 2,
+      "error": 1,
+      "pages": 12,
+      "partial": 10,
+      "pending": 232,
+      "planned": 245,
+      "returned": 157,
+      "split": 0
+    },
+    "gradient-conflict|arxiv": {
+      "capped": 0,
+      "complete": 7,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 41,
+      "planned": 49,
+      "returned": 1843,
+      "split": 0
+    },
+    "gradient-conflict|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 232,
+      "planned": 245,
+      "returned": 23,
+      "split": 0
+    },
+    "gradient-conflict|openalex": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 12,
+      "partial": 7,
+      "pending": 233,
+      "planned": 245,
+      "returned": 251,
+      "split": 0
+    },
+    "graph-learning|arxiv": {
+      "capped": 0,
+      "complete": 1,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 47,
+      "planned": 49,
+      "returned": 2432,
+      "split": 0
+    },
+    "graph-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 183,
+      "planned": 196,
+      "returned": 8,
+      "split": 0
+    },
+    "graph-learning|openalex": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 11,
+      "partial": 9,
+      "pending": 185,
+      "planned": 196,
+      "returned": 276,
+      "split": 0
+    },
+    "information-theory|arxiv": {
+      "capped": 0,
+      "complete": 11,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 38,
+      "planned": 49,
+      "returned": 1437,
+      "split": 0
+    },
+    "information-theory|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 11,
+      "pending": 87,
+      "planned": 98,
+      "returned": 7,
+      "split": 0
+    },
+    "information-theory|openalex": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 11,
+      "partial": 6,
+      "pending": 87,
+      "planned": 98,
+      "returned": 181,
+      "split": 0
+    },
+    "meta-learning|arxiv": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 43,
+      "planned": 49,
+      "returned": 2121,
+      "split": 0
+    },
+    "meta-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 0,
+      "split": 0
+    },
+    "meta-learning|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 12,
+      "partial": 12,
+      "pending": 135,
+      "planned": 147,
+      "returned": 194,
+      "split": 0
+    },
+    "metric-learning|arxiv": {
+      "capped": 0,
+      "complete": 13,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 36,
+      "planned": 49,
+      "returned": 353,
+      "split": 0
+    },
+    "metric-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 11,
+      "pending": 87,
+      "planned": 98,
+      "returned": 0,
+      "split": 0
+    },
+    "metric-learning|openalex": {
+      "capped": 0,
+      "complete": 8,
+      "error": 1,
+      "pages": 11,
+      "partial": 3,
+      "pending": 86,
+      "planned": 98,
+      "returned": 66,
+      "split": 0
+    },
+    "model-compression|arxiv": {
+      "capped": 0,
+      "complete": 6,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 43,
+      "planned": 49,
+      "returned": 2142,
+      "split": 0
+    },
+    "model-compression|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 14,
+      "partial": 14,
+      "pending": 280,
+      "planned": 294,
+      "returned": 44,
+      "split": 0
+    },
+    "model-compression|openalex": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 12,
+      "partial": 7,
+      "pending": 282,
+      "planned": 294,
+      "returned": 165,
+      "split": 0
+    },
+    "model-merging|arxiv": {
+      "capped": 0,
+      "complete": 11,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 38,
+      "planned": 49,
+      "returned": 1017,
+      "split": 0
+    },
+    "model-merging|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 4,
+      "split": 0
+    },
+    "model-merging|openalex": {
+      "capped": 0,
+      "complete": 1,
+      "error": 0,
+      "pages": 11,
+      "partial": 10,
+      "pending": 136,
+      "planned": 147,
+      "returned": 139,
+      "split": 0
+    },
+    "multi-task-learning|arxiv": {
+      "capped": 0,
+      "complete": 6,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 43,
+      "planned": 49,
+      "returned": 1638,
+      "split": 0
+    },
+    "multi-task-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 183,
+      "planned": 196,
+      "returned": 6,
+      "split": 0
+    },
+    "multi-task-learning|openalex": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 12,
+      "partial": 10,
+      "pending": 184,
+      "planned": 196,
+      "returned": 184,
+      "split": 0
+    },
+    "online-learning|arxiv": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 43,
+      "planned": 49,
+      "returned": 2213,
+      "split": 0
+    },
+    "online-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 6,
+      "split": 0
+    },
+    "online-learning|openalex": {
+      "capped": 0,
+      "complete": 4,
+      "error": 0,
+      "pages": 11,
+      "partial": 7,
+      "pending": 136,
+      "planned": 147,
+      "returned": 159,
+      "split": 0
+    },
+    "parameter-efficient-adaptation|arxiv": {
+      "capped": 0,
+      "complete": 6,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 43,
+      "planned": 49,
+      "returned": 2529,
+      "split": 0
+    },
+    "parameter-efficient-adaptation|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 14,
+      "partial": 14,
+      "pending": 231,
+      "planned": 245,
+      "returned": 24,
+      "split": 0
+    },
+    "parameter-efficient-adaptation|openalex": {
+      "capped": 0,
+      "complete": 1,
+      "error": 0,
+      "pages": 12,
+      "partial": 11,
+      "pending": 233,
+      "planned": 245,
+      "returned": 296,
+      "split": 0
+    },
+    "prototype-learning|arxiv": {
+      "capped": 0,
+      "complete": 12,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 37,
+      "planned": 49,
+      "returned": 1218,
+      "split": 0
+    },
+    "prototype-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 330,
+      "planned": 343,
+      "returned": 0,
+      "split": 0
+    },
+    "prototype-learning|openalex": {
+      "capped": 0,
+      "complete": 7,
+      "error": 0,
+      "pages": 12,
+      "partial": 5,
+      "pending": 331,
+      "planned": 343,
+      "returned": 84,
+      "split": 0
+    },
+    "reinforcement-learning|arxiv": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 2,
+      "pending": 47,
+      "planned": 49,
+      "returned": 2600,
+      "split": 0
+    },
+    "reinforcement-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 183,
+      "planned": 196,
+      "returned": 92,
+      "split": 0
+    },
+    "reinforcement-learning|openalex": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 11,
+      "partial": 6,
+      "pending": 185,
+      "planned": 196,
+      "returned": 318,
+      "split": 0
+    },
+    "representation-learning|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 2,
+      "pending": 45,
+      "planned": 49,
+      "returned": 2395,
+      "split": 0
+    },
+    "representation-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 15,
+      "split": 0
+    },
+    "representation-learning|openalex": {
+      "capped": 0,
+      "complete": 3,
+      "error": 0,
+      "pages": 12,
+      "partial": 9,
+      "pending": 135,
+      "planned": 147,
+      "returned": 311,
+      "split": 0
+    },
+    "representation-similarity|arxiv": {
+      "capped": 0,
+      "complete": 9,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 40,
+      "planned": 49,
+      "returned": 1337,
+      "split": 0
+    },
+    "representation-similarity|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 14,
+      "partial": 14,
+      "pending": 231,
+      "planned": 245,
+      "returned": 0,
+      "split": 0
+    },
+    "representation-similarity|openalex": {
+      "capped": 0,
+      "complete": 5,
+      "error": 0,
+      "pages": 12,
+      "partial": 7,
+      "pending": 233,
+      "planned": 245,
+      "returned": 213,
+      "split": 0
+    },
+    "self-supervised-learning|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 1,
+      "pending": 46,
+      "planned": 49,
+      "returned": 2433,
+      "split": 0
+    },
+    "self-supervised-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 15,
+      "split": 0
+    },
+    "self-supervised-learning|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 11,
+      "partial": 11,
+      "pending": 136,
+      "planned": 147,
+      "returned": 214,
+      "split": 0
+    },
+    "transfer-learning|arxiv": {
+      "capped": 0,
+      "complete": 4,
+      "error": 0,
+      "pages": 14,
+      "partial": 1,
+      "pending": 44,
+      "planned": 49,
+      "returned": 2434,
+      "split": 0
+    },
+    "transfer-learning|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 23,
+      "split": 0
+    },
+    "transfer-learning|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 12,
+      "partial": 12,
+      "pending": 135,
+      "planned": 147,
+      "returned": 355,
+      "split": 0
+    },
+    "transferability-estimation|arxiv": {
+      "capped": 0,
+      "complete": 12,
+      "error": 0,
+      "pages": 13,
+      "partial": 0,
+      "pending": 37,
+      "planned": 49,
+      "returned": 1265,
+      "split": 0
+    },
+    "transferability-estimation|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 13,
+      "partial": 13,
+      "pending": 134,
+      "planned": 147,
+      "returned": 0,
+      "split": 0
+    },
+    "transferability-estimation|openalex": {
+      "capped": 0,
+      "complete": 7,
+      "error": 0,
+      "pages": 12,
+      "partial": 5,
+      "pending": 135,
+      "planned": 147,
+      "returned": 76,
+      "split": 0
+    },
+    "uncertainty-estimation|arxiv": {
+      "capped": 0,
+      "complete": 2,
+      "error": 0,
+      "pages": 13,
+      "partial": 2,
+      "pending": 45,
+      "planned": 49,
+      "returned": 2280,
+      "split": 0
+    },
+    "uncertainty-estimation|crossref": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 14,
+      "partial": 14,
+      "pending": 231,
+      "planned": 245,
+      "returned": 16,
+      "split": 0
+    },
+    "uncertainty-estimation|openalex": {
+      "capped": 0,
+      "complete": 0,
+      "error": 0,
+      "pages": 12,
+      "partial": 12,
+      "pending": 233,
+      "planned": 245,
+      "returned": 206,
+      "split": 0
+    }
+  },
+  "records": 45671,
+  "requests_attempted": 75,
+  "rrl_records": 26201,
+  "run_utc": "2026-12-19T10:16:49.134562+00:00",
+  "version": "2.0"
+}

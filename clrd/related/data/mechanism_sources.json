@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "YuheD/awesome-model-transferability-estimation",
+    "topic": "transferability-estimation",
+    "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
+    "parsed": 53,
+    "unparsed_link_rows": 5
+  },
+  {
+    "repo": "jianghaojun/Awesome-Parameter-Efficient-Transfer-Learning",
+    "topic": "parameter-efficient-adaptation",
+    "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
+    "parsed": 86,
+    "unparsed_link_rows": 1
+  },
+  {
+    "repo": "zxhou/Awesome-Deep-Metric-Learning",
+    "topic": "metric-learning",
+    "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
+    "parsed": 82,
+    "unparsed_link_rows": 20
+  },
+  {
+    "repo": "XueFuzhao/awesome-mixture-of-experts",
+    "topic": "expert-routing",
+    "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
+    "parsed": 68,
+    "unparsed_link_rows": 22
+  },
+  {
+    "repo": "memoiry/Awesome-model-compression-and-acceleration",
+    "topic": "model-compression",
+    "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
+    "parsed": 63,
+    "unparsed_link_rows": 0
+  },
+  {
+    "repo": "lethaiq/AwesomeUncertaintyEstimation",
+    "topic": "uncertainty-estimation",
+    "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
+    "parsed": 11,
+    "unparsed_link_rows": 0
+  },
+  {
+    "repo": "changwxx/Awesome-Optimal-Transport-in-Deep-Learning",
+    "topic": "distribution-alignment",
+    "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
+    "parsed": 120,
+    "unparsed_link_rows": 52
+  },
+  {
+    "repo": "EnnengYang/Awesome-Model-Merging-Methods-Theories-Applications",
+    "topic": "model-merging",
+    "blob": "5783443e83fc66d31fd416771686229c788972c0",
+    "parsed": 944,
+    "unparsed_link_rows": 2
+  }
+]
