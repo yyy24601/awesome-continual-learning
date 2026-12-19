@@ -173,7 +173,7 @@
 | [A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws](https://arxiv.org/abs/2604.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks](https://arxiv.org/abs/2611.01473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication](https://arxiv.org/abs/2604.25972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Asymmetric Focal Loss Improves Graph Neural Network Prediction of Drug-Drug Interactions](https://arxiv.org/abs/2607.07611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking](https://arxiv.org/abs/2608.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

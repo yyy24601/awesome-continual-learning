@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Implementing a White-Box Undetectable Backdoor for Random Fourier Features](https://arxiv.org/abs/2609.16403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Implicit Assumptions About Tasks in Continual Learning](https://arxiv.org/abs/2610.41792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ImplicitHop: Evaluating knowledge integration across context and memory](https://arxiv.org/abs/2610.41169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Implicit Reasoning Steering via Concept Chaining](https://arxiv.org/abs/2607.14242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning](https://arxiv.org/abs/2611.16039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Improve Large Language Model Systems with User Logs](https://arxiv.org/abs/2602.06470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Improving Continual Learning for Gaussian Splatting based Environments Reconstruction on Commercial Off-the-Shelf Edge Devices](https://doi.org/10.1109/coins69995.2026.11715562) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Sparse Memory Finetuning](https://arxiv.org/abs/2604.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection](https://arxiv.org/abs/2610.15032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Inclusive Learning Analytics with Embedded Data Comics: A Conceptual Framework for Public Understanding of AI Ethics](https://arxiv.org/abs/2604.22322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IncreFA: Breaking the Static Wall of Generative Model Attribution](https://arxiv.org/abs/2604.17736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Federated Learning for Intrusion Detection in IoT Networks under Evolving Threat Landscape](https://doi.org/10.5220/0014475900004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Incremental Gauss-Newton Descent for Machine Learning](https://openreview.net/forum?id=nkq1Ml3KFZ) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Incremental Learning-Based Open-Set Classification of Unknown UAVs via RF Signal Semantics](https://arxiv.org/abs/2603.24268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Residual Reinforcement Learning Toward Real-World Learning for Social Navigation](https://doi.org/10.1109/ro-man72286.2026.11714987) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [INC-SRv6: In-Network Route Exploration and Fast Failover Using Segment Routing Headers in Dynamic UAV Networks](https://arxiv.org/abs/2611.17659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IncVNM: An Interactive Recommender System with Incremental von Neumann-Morgenstern Utility Learning](https://arxiv.org/abs/2611.01786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories](https://arxiv.org/abs/2607.02010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD](https://arxiv.org/abs/2607.28050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -187,20 +204,3 @@
 | [MAGIC: Topology-Aware Analytic Graph Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2610.04963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MA-IDS: Multi-Agent RAG Framework for IoT Network Intrusion Detection with an Experience Library](https://doi.org/10.1109/smc63593.2026.11788635) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Making LoRA Identifiable: Orthogonal Alignment for Continual Learning](https://arxiv.org/abs/2610.16664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Making Open-Source Text LLM Watermarks Durable Against Merging](https://arxiv.org/abs/2607.20435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](https://arxiv.org/abs/2608.05850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MAND: Modality-Aware Novelty Detection for Open-World Egocentric Activity Recognition](https://arxiv.org/abs/2603.16970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MANGO: Meta-Adaptive Network Gradient Optimization for Online Continual Learning](https://arxiv.org/abs/2605.19080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MapSelect: Mapping Preservation and Adapter Selection for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2611.35519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Marc: Compressing Residuals While Preserving Weighted Residual Energy](https://arxiv.org/abs/2612.16710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MARD: A Multi-Agent Framework for Robust Android Malware Detection](https://arxiv.org/abs/2604.25264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MarineSparkLM-4B: A Lightweight Language Model for Marine and Offshore Engineering Built by Parameter-Efficient Adaptation](https://arxiv.org/abs/2611.19151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Masking by Design: Component-Conditioned Pretraining for User Interfaces](https://arxiv.org/abs/2611.41319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Matched Excess-Outranker Regularization for Candidate-Set Interference in Continual Knowledge Graph Embedding](https://arxiv.org/abs/2608.24273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Matching Accuracy, Different Geometry: Evolution Strategies vs GRPO in LLM Post-Training](https://arxiv.org/abs/2604.01499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding](https://arxiv.org/abs/2611.39011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MAUPITI: On-Device Prototype-Based Learning on a Smart Infrared Sensor](https://doi.org/10.1109/les.2026.3720995) | 2026 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Maximizing Capacity Utilization of LoRA Adapters for Mitigating the Learning-Forgetting Trade-off](https://arxiv.org/abs/2611.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Max-Window Scale Estimation for Near-Lossless HiF8 W8A8 Quantization-Aware Training](https://arxiv.org/abs/2605.26189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MCLC-NET: Multimodal Continual Learning for Leaf Counting](https://arxiv.org/abs/2609.18129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Measure Learning at Steady State: A BIRD-SQL Formula 1 Case Study](https://arxiv.org/abs/2609.31640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

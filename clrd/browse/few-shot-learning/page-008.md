@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Core Knowledge Learning Framework for Graph Adaptation and Scalability Learning](https://arxiv.org/abs/2407.01886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation Weighted Prototype-based Self-Supervised One-Shot Segmentation of Medical Images](https://arxiv.org/abs/2408.06235) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRoF: CLIP-based Robust Few-shot Learning on Noisy Labels](https://arxiv.org/abs/2412.12793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Evaluation of Few-Shot Classification Models: Natural Images vs. Histopathological Images](https://arxiv.org/abs/2410.09176) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [On Transfer in Classification: How Well do Subsets of Classes Generalize?](https://doi.org/10.23919/eusipco63174.2024.10715243) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning](https://arxiv.org/abs/2409.02850) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data](https://arxiv.org/abs/2402.12913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-SQL Framework: Enhancing Text-to-SQL on Open-source Large Language Models](https://arxiv.org/abs/2405.06674) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Class-Incremental Learning for Action Recognition in Videos](https://openaccess.thecvf.com/content/ICCV2021/html/Park_Class-Incremental_Learning_for_Action_Recognition_in_Videos_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Co2l: Contrastive continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Cha_Co2L_Contrastive_Continual_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Adaptation of Visual Representations via Domain Randomization and Meta-learning](https://openaccess.thecvf.com/content/CVPR2021/html/Volpi_Continual_Adaptation_of_Visual_Representations_via_Domain_Randomization_and_Meta-Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Auxiliary Task Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/68331ff0427b551b68e911eebe35233b-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning by Using Information of Each Class Holistically](https://doi.org/10.1609/aaai.v35i9.16952) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [Continual Learning for Image-Based Camera Localization](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Continual_Learning_for_Image-Based_Camera_Localization_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning for Task-oriented Dialogue System with Iterative Network Pruning, Expanding and Masking](https://arxiv.org/abs/2107.08173) | 2021 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in Recurrent Neural Networks](https://arxiv.org/abs/2006.12109) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in Task-Oriented Dialogue Systems](https://arxiv.org/abs/2012.15504) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in the Teacher-Student Setup: Impact of Task Similarity](https://proceedings.mlr.press/v139/lee21e.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning on Noisy Data Streams via Self-Purified Replay](https://openaccess.thecvf.com/content/ICCV2021/html/Kim_Continual_Learning_on_Noisy_Data_Streams_via_Self-Purified_Replay_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning via Bit-Level Information Preserving](https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Continual_Learning_via_Bit-Level_Information_Preserving_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning via local module composition](https://proceedings.neurips.cc/paper_files/paper/2021/hash/fe5e7cb609bdbe6d62449d61849c38b0-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with recursive gradient optimization](https://arxiv.org/abs/2201.12522) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Sequential Mastery of Multiple Visual Tasks: Networks Naturally Learn to Learn and Forget to Forget](https://arxiv.org/abs/1905.10837) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Side-tuning: a baseline for network adaptation via additive side networks](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1104_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Steady State Analysis of Episodic Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/69bfa2aa2b7b139ff581a806abf0a886-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Task-Agnostic Online Reinforcement Learning with an Infinite Mixture of Gaussian Processes](https://proceedings.neurips.cc/paper_files/paper/2020/hash/47951a40efc0d2f7da8ff1ecbfde80f4-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [T-GD: Transferable GAN-generated Images Detection Framework](https://proceedings.mlr.press/v119/jeon20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Training Binary Neural Networks using the Bayesian Learning Rule](https://proceedings.mlr.press/v119/meng20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Uncertainty-guided Continual Learning with Bayesian Neural Networks](https://arxiv.org/abs/1906.02425) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Understanding the role of training regimes in continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/518a38cc9a0173d0b2dc088166981cf8-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Unsupervised Model Personalization While Preserving Privacy and Scalability: An Open Problem](https://arxiv.org/abs/2003.13296) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Visually Grounded Continual Learning of Compositional Phrases](https://arxiv.org/abs/2005.00785) | 2020 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [XtarNet: Learning to Extract Task-Adaptive Representation for Incremental Few-Shot Learning](https://proceedings.mlr.press/v119/yoon20b.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Calibrating cnns for lifelong learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b3b43aeeacb258365cc69cdaf42a68af-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Class-Incremental Domain Adaptation](https://arxiv.org/abs/2107.11091) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
-| Compositional Continual Language Learning | 2020 | ICLR | A | A&#42; | Candidate | curated_label |

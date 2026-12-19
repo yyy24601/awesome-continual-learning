@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Semi-Supervised Adversarial Autoencoding for Speech Emotion Recognition](https://arxiv.org/abs/1907.06078) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniNet: A unified architecture for multi-modal multi-task learning](https://arxiv.org/abs/1907.07804) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ray Interference: A Source of Plateaus in Deep Reinforcement Learning](https://arxiv.org/abs/1904.11455) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regularizing Deep Multi-Task Networks using Orthogonal Gradients](https://arxiv.org/abs/1912.06844) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Filter Groups for Multi-Task CNNs: Learning Specialist and Generalist Convolution Kernels](https://arxiv.org/abs/1908.09597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Selection Policies for Multitask Learning](https://arxiv.org/abs/1907.06214) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models](https://arxiv.org/abs/2503.08007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MTMD: A Multi-Task Multi-Domain Framework for Unified Ad Lightweight Ranking at Pinterest](https://arxiv.org/abs/2510.09857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MTMed3D: A Multi-Task Transformer-Based Model for 3D Medical Imaging](https://arxiv.org/abs/2511.12373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiband Embeddings of Light Curves](https://arxiv.org/abs/2501.12499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Class-Token Transformer for Multitask Self-supervised Music Information Retrieval](https://arxiv.org/abs/2507.12996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-frequency Neural Born Iterative Method for Solving 2-D Inverse Scattering Problems](https://doi.org/10.1109/tci.2025.3607150) | 2025 | IEEE Transactions on Computational Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-label Scene Classification for Autonomous Vehicles: Acquiring and Accumulating Knowledge from Diverse Datasets](https://arxiv.org/abs/2506.17101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection](https://arxiv.org/abs/2501.09687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniAud: A Unified Auditing Framework for High Auditing Power and Utility with One Training Run](https://arxiv.org/abs/2507.04457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Acoustic Representations for Screening Neurological and Respiratory Pathologies from Voice](https://arxiv.org/abs/2508.20717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Multi-Task Learning &amp; Model Fusion for Efficient Language Model Guardrailing](https://arxiv.org/abs/2504.19333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities](https://arxiv.org/abs/2509.24391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniform Kernel Prober](https://arxiv.org/abs/2502.07369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniform Loss vs. Specialized Optimization: A Comparative Analysis in Multi-Task Learning](https://arxiv.org/abs/2505.10347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

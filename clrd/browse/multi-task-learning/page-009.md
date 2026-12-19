@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Real-time equilibrium reconstruction by neural network based on HL-3 tokamak](https://arxiv.org/abs/2405.11221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-time Monitoring of Lower Limb Movement Resistance Based on Deep Learning](https://arxiv.org/abs/2410.19769) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoner Outperforms: Generative Stance Detection with Rationalization for Social Media](https://arxiv.org/abs/2412.10266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in Multimodal Affective Computing: An NLP Perspective](https://arxiv.org/abs/2409.07388) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REG: Refined Generalized Focal Loss for Road Asset Detection on Thai Highways Using Vision-Based Detection and Segmentation Models](https://arxiv.org/abs/2409.09877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relaxed Equivariance via Multitask Learning](https://arxiv.org/abs/2410.17878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Multi-Task Learner for Applied Ranking](https://arxiv.org/abs/2411.09705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Many Task Learning With Task Routing](https://arxiv.org/abs/1903.12117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning](https://arxiv.org/abs/1904.08492) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multi-Task Deep Neural Networks for Natural Language Understanding](https://arxiv.org/abs/1901.11504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Semi-Supervised Adversarial Autoencoding for Speech Emotion Recognition](https://arxiv.org/abs/1907.06078) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniNet: A unified architecture for multi-modal multi-task learning](https://arxiv.org/abs/1907.07804) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ray Interference: A Source of Plateaus in Deep Reinforcement Learning](https://arxiv.org/abs/1904.11455) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularizing Deep Multi-Task Networks using Orthogonal Gradients](https://arxiv.org/abs/1912.06844) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deepfake Detection via Knowledge Injection](https://arxiv.org/abs/2503.02503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning Enabled Segmentation, Classification and Risk Assessment of Cervical Cancer](https://arxiv.org/abs/2505.15505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deeply Supervised Multi-Task Autoencoder for Biological Brain Age estimation using three dimensional T$_1$-weighted magnetic resonance imaging](https://arxiv.org/abs/2508.01565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepMultiConnectome: Deep Multi-Task Prediction of Structural Connectomes Directly from Diffusion MRI Tractography](https://arxiv.org/abs/2505.22685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning for Drone Route Optimization in Post-Disaster Road Assessment](https://arxiv.org/abs/2509.01886) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [deep-REMAP: Probabilistic Parameterization of Stellar Spectra Using Regularized Multi-Task Learning](https://arxiv.org/abs/2510.09362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEMONSTRATE: Zero-shot Language to Robotic Control via Multi-task Demonstration Learning](https://arxiv.org/abs/2507.12855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Monotonic Transformation Invariant Multi-task Learning](https://arxiv.org/abs/2509.23948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning](https://arxiv.org/abs/2505.22694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More diverse more adaptive: Comprehensive Multi-task Learning for Improved LLM Domain Adaptation in E-commerce](https://arxiv.org/abs/2504.08002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models](https://arxiv.org/abs/2503.08007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MTMD: A Multi-Task Multi-Domain Framework for Unified Ad Lightweight Ranking at Pinterest](https://arxiv.org/abs/2510.09857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MTMed3D: A Multi-Task Transformer-Based Model for 3D Medical Imaging](https://arxiv.org/abs/2511.12373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiband Embeddings of Light Curves](https://arxiv.org/abs/2501.12499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

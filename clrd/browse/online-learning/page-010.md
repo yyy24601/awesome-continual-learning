@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Musculoskeletal AutoEncoder: A Unified Online Acquisition Method of Intersensory Networks for State Estimation, Control, and Simulation of Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2020.2972841) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nested replicator dynamics, nested logit choice, and similarity-based learning](https://arxiv.org/abs/2407.17815) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network Optimization in Dynamic Systems: Fast Adaptation via Zero-Shot Lagrangian Update](https://arxiv.org/abs/2412.07865) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Active Learning Meets the Partial Monitoring Framework](https://arxiv.org/abs/2405.08921) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Horizon Model Predictive Control -- Increasing Computational Efficiency with Neural Networks](https://doi.org/10.23919/acc60939.2024.10644452) | 2024 | American Control Conference (ACC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NeurLZ: An Online Neural Learning-Based Method to Enhance Scientific Lossy Compression](https://arxiv.org/abs/2409.05785) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuro-mimetic Task-free Unsupervised Online Learning with Continual Self-Organizing Maps](https://arxiv.org/abs/2402.12465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuromorphic dreaming: A pathway to efficient learning in artificial agents](https://arxiv.org/abs/2405.15616) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinear Stochastic Gradient Descent and Heavy-tailed Noise: A Unified Framework and High-probability Guarantees](https://arxiv.org/abs/2410.13954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonparametric Sparse Online Learning of the Koopman Operator](https://arxiv.org/abs/2405.07432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Non-stochastic Bandits With Evolving Observations](https://arxiv.org/abs/2405.16843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No-Regret Learning for Stackelberg Equilibrium Computation in Newsvendor Pricing Games](https://arxiv.org/abs/2404.00203) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No-Regret M${}^{\natural}$-Concave Function Maximization: Stochastic Bandit Algorithms and Hardness of Adversarial Full-Information Setting](https://arxiv.org/abs/2405.12439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Numerical solution of a PDE arising from prediction with expert advice](https://doi.org/10.1017/s0956792525000075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Occam&#x27;s Razor in Residential PV-Battery Systems: Theoretical Interpretation, Practical Implications, and Possible Improvements](https://arxiv.org/abs/2411.18876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODEStream: A Buffer-Free Online Learning Framework with ODE-based Adaptor for Streaming Time Series Forecasting](https://arxiv.org/abs/2411.07413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OffLight: An Offline Multi-Agent Reinforcement Learning Framework for Traffic Signal Control](https://arxiv.org/abs/2411.06601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [A Deep Reinforcement Learning Framework for Optimizing Congestion Control in Data Centers](https://doi.org/10.1109/noms56928.2023.10154411) | 2023 | NOMS - IEEE/IFIP Network Operations and Management Symposium | — | — | Metadata verified | metadata_api |
 | [A Distributed Online Optimization Strategy for Cooperative Robotic Surveillance](https://arxiv.org/abs/2304.14016) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Attacks on Online Learning to Rank with Stochastic Click Models](https://arxiv.org/abs/2305.19218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Rewards in Universal Learning for Contextual Bandits](https://arxiv.org/abs/2302.07186) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Algorithm Design for Online Meta-Learning with Task Boundary Detection](https://arxiv.org/abs/2302.00857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Alloprof: a new French question-answer education dataset and its use in an information retrieval case study](https://arxiv.org/abs/2302.07738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An analysis of the technology acceptance model in understanding university students behavioral intention to use metaverse technologies](https://arxiv.org/abs/2302.02176) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Efficient Approximate Method for Online Convolutional Dictionary Learning](https://arxiv.org/abs/2301.10583) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Efficient Online Prediction of Host Workloads Using Pruned GRU Neural Nets](https://arxiv.org/abs/2303.16601) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Ensemble Semi-Supervised Adaptive Resonance Theory Model with Explanation Capability for Pattern Classification](https://doi.org/10.1109/tetci.2023.3285932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An improved regret analysis for UCB-N and TS-N](https://arxiv.org/abs/2305.04093) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Nonstochastic Control Approach to Optimization](https://arxiv.org/abs/2301.07902) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approximate non-linear model predictive control with safety-augmented neural networks](https://doi.org/10.1109/tcst.2025.3590268) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Reinforcement Learning Framework for Online Speaker Diarization](https://arxiv.org/abs/2302.10924) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Set of Essentials for Online Learning : CSE-SET](https://arxiv.org/abs/2303.14621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Analysis of Nonstochastic Delayed Feedback for Combinatorial Semi-Bandits, Linear Bandits, and MDPs](https://arxiv.org/abs/2305.08629) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aux-Drop: Handling Haphazard Inputs in Online Learning Using Auxiliary Dropouts](https://arxiv.org/abs/2303.05155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

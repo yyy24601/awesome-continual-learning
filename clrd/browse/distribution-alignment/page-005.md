@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ergodic Optimization with Linear Constraints](https://arxiv.org/abs/2608.02435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ergodic Trajectory Design by Learned Pushforward Maps: Provable Coverage via Conditional Flow Matching](https://arxiv.org/abs/2605.13063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes](https://arxiv.org/abs/2611.34280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escort Entropic Optimal Transport for Controllable Tail Decay](https://arxiv.org/abs/2611.40803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching](https://arxiv.org/abs/2611.36810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Harnessing Heterogeneous Data for Conditional Optimization via Optimal Transport](https://arxiv.org/abs/2607.19761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HaRP: High Dynamic Range Photosequencing through Dual Reversed Shutter Scanning](https://arxiv.org/abs/2609.28439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hausdorff dimension of the singular set in optimal transport](https://arxiv.org/abs/2610.28228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HazeFlux: Few-Step Generative Priors for Real-World Image Dehazing](https://arxiv.org/abs/2611.32632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hedonic price equilibria, stable matching, and optimal transport: equivalence, topology, and uniqueness](https://doi.org/10.1920/wp.cem.2007.2307) | 2026 | Unknown | — | — | Metadata verified | — |

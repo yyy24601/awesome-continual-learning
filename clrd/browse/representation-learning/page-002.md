@@ -179,6 +179,7 @@
 | [A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration](https://arxiv.org/abs/2611.29279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Basin-Selection Perspective on Grokking via Singular Learning Theory](https://arxiv.org/abs/2603.01192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection](https://arxiv.org/abs/2612.27672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Biased Nonnegative Block Term Tensor Decomposition Model for Dynamic QoS Prediction](https://doi.org/10.1109/iccea69962.2026.11743575) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Full Waveform Inversion by Deep Compressed Learning](https://doi.org/10.3390/s26061832) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Adaptive Physical-Facial Representation Fusion via Subject-Invariant Cross-Modal Prompt Tuning for Video-Based Emotion Recognition](https://arxiv.org/abs/2605.05694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information](https://arxiv.org/abs/2611.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive spectral-frequency and spatial feature learning for automated electronic waste classification](https://doi.org/10.1080/00387010.2026.2773086) | 2026 | Spectroscopy Letters | — | — | Metadata verified | metadata_api |
-| [Adaptive Texture-aware Masking for Self-Supervised Learning in 3D Dental CBCT Analysis](https://arxiv.org/abs/2605.01741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

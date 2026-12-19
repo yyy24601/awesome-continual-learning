@@ -150,7 +150,7 @@
 | [A Physics-Aware Variational Graph Autoencoder for Joint Modal Identification with Uncertainty Quantification](https://arxiv.org/abs/2604.11237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation](https://arxiv.org/abs/2612.09470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A physics-informed, behavior-aware digital twin for robust multimodal forecasting of core body temperature in precision livestock farming](https://doi.org/10.1016/j.compag.2026.112487) | 2026 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Physics-Informed Neural Network and Bayesian Optimisation Framework for the Haber–Bosch Process: Discovery of Novel Operating Windows for Ammonia Synthesis](https://doi.org/10.21203/rs.3.rs-11857238/v1) | 2026 | Research Square | — | — | Metadata verified | curated_label |
+| [A Physics-Informed Neural Network and Bayesian Optimisation Framework for the Haber–Bosch Process: Discovery of Novel Operating Windows for Ammonia Synthesis](https://doi.org/10.21203/rs.3.rs-11857238/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [A-PIKS: Active Learning for Physics-Informed Kernel Methods](https://arxiv.org/abs/2612.15598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A plug-and-play approach with fast uncertainty quantification for weak lensing mass mapping](https://doi.org/10.1051/0004-6361/202557652) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A population-scale multimodal atlas reveals the information boundaries of skin imaging](https://arxiv.org/abs/2612.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +177,7 @@
 | [A Score Filter Enhanced Data Assimilation Framework for Data-Driven Dynamical Systems](https://doi.org/10.1002/num.70138) | 2026 | Numerical Methods for Partial Differential Equations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A shared deep-learning representation towards a general-purpose hydrologic model](https://doi.org/10.22541/essoar.15014143/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
 | [Ask, Solve, Generate: Self-Evolving Unified Multimodal Understanding and Generation via Self-Consistency Rewards](https://arxiv.org/abs/2606.27376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](https://arxiv.org/abs/2612.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Reliability of Symbol Detection in Concept Bottleneck Models](https://arxiv.org/abs/2606.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Statistical Market-Design Framework for Academic Job Markets](https://arxiv.org/abs/2604.14230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A statistical measure of trust in generative AI](https://arxiv.org/abs/2611.30286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [A Unified Uncertainty-Aware Back-End for Speaker Verification: Scoring, Normalization, and Calibration](https://arxiv.org/abs/2609.01221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AURA: Adaptive Uncertainty-Routed Analysis for Email Threat Detection](https://arxiv.org/abs/2609.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHealth: An Uncertainty-Aware Multi-Agent System for Autonomous Health Data Modeling](https://arxiv.org/abs/2602.01078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated HER2 scoring with uncertainty quantification using lensfree holography and deep learning](https://doi.org/10.34133/bmef.0278) | 2026 | BME Frontiers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

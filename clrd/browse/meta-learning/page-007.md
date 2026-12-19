@@ -4,7 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [User-Adaptive Meta-Learning for Cold-Start Medication Recommendation with Uncertainty Filtering](https://doi.org/10.1109/icde65706.2026.00298) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [US-VLA: An Ultrasound Vision-Language-Action Model for Embodied Abdomina](https://arxiv.org/abs/2608.16074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives](https://arxiv.org/abs/2601.22108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational meta-learning inference for low dimensional neural system identification](https://arxiv.org/abs/2607.18965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VerilogCL: A Contrastive Learning Framework for Robust LLM-Based Verilog Generation](https://arxiv.org/abs/2604.18162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation](https://arxiv.org/abs/2610.12451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIGIL: Vision-Language Guided Multiple Instance Learning Framework for Ulcerative Colitis Histological Healing Prediction](https://doi.org/10.1109/tbme.2026.3723583) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2610.08133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLX-VR: An Agentic-Aware Video Reasoning Model](https://arxiv.org/abs/2609.09985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Warm Starting State-Space Models with Automata Learning](https://arxiv.org/abs/2603.05694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Watanabe&#x27;s Learning Coefficients in Item Response Theory](https://arxiv.org/abs/2610.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weak-Link Optimization for Multi-Agent Reasoning and Collaboration](https://arxiv.org/abs/2604.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weight-Space Mixture-of-Experts for Implicit Neural Representation Classification](https://arxiv.org/abs/2607.29463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?](https://arxiv.org/abs/2612.15422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does It Take For A Generalist Robot Policy To Adapt Using Minimal Data?](https://arxiv.org/abs/2608.11363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What is the goal of unsupervised machine learning?](https://arxiv.org/abs/2610.11697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Agentic AI Meets Integrated Sensing and Communication](https://arxiv.org/abs/2608.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Complexity Becomes Elementary: How Intelligence Evolves by Transforming the Fundamental Units of Its Own Reasoning](https://doi.org/10.5281/zenodo.24973587) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -188,19 +204,3 @@
 | [Evaluation framework for Image Segmentation Algorithms](https://arxiv.org/abs/2504.04435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoLattice: Persistent Internal-Population Evolution through Multi-Alternative Quality-Diversity Graph Representations for LLM-Guided Program Discovery](https://arxiv.org/abs/2512.13857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Example-Free Learning of Regular Languages with Prefix Queries](https://arxiv.org/abs/2504.02170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expert or not? assessing data quality in offline reinforcement learning](https://arxiv.org/abs/2510.12638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Meta-Learning-based Poisoning Attacks for Graph Link Prediction](https://doi.org/10.1109/bigdata66926.2025.11402598) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring Few-Shot Defect Segmentation in General Industrial Scenarios with Metric Learning and Vision Foundation Models](https://doi.org/10.1016/j.optlastec.2025.114078) | 2025 | Optics &amp;amp; Laser Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring Machine Learning, Deep Learning, and Explainable AI Methods for Seasonal Precipitation Prediction in South America](https://arxiv.org/abs/2512.13910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring new Approaches for Information Retrieval through Natural Language Processing](https://arxiv.org/abs/2505.02199) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Pseudo-Token Approaches in Transformer Neural Processes](https://arxiv.org/abs/2504.14416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Strategies for Personalized Radiation Therapy: Part III Identifying genetic determinants for Radiation Response with Meta Learning](https://arxiv.org/abs/2508.08030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Efficacy of Meta-Learning: Unveiling Superior Data Diversity Utilization of MAML Over Pre-training](https://arxiv.org/abs/2501.08506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAF: A Feature-Adaptive Framework for Few-Shot Time Series Forecasting](https://arxiv.org/abs/2506.19567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FairDropout: Using Example-Tied Dropout to Enhance Generalization of Minority Groups](https://arxiv.org/abs/2502.06695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Online Adaptive Neural MPC via Meta-Learning](https://doi.org/10.1016/j.ifacol.2025.12.266) | 2025 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning for Cross-Domain Data Privacy: A Distributed Approach to Secure Collaboration](https://doi.org/10.1109/isbdas64762.2025.11116917) | 2025 | 8th International Symposium on Big Data and Applied Statistics (ISBDAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning: From Theory to Practice](https://doi.org/10.1007/978-981-95-1009-2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning in food research](https://doi.org/10.1016/j.jafr.2025.102238) | 2025 | Journal of Agriculture and Food Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning Inspired Fuzzy Systems: Decentralized Rule Updating for Privacy and Scalable Decision Making](https://arxiv.org/abs/2507.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Neural Architecture Search with Model-Agnostic Meta Learning](https://doi.org/10.1109/bigdata66926.2025.11400845) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

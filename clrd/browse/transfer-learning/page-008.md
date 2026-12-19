@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task Scarcity and Label Leakage in Relational Transfer Learning](https://arxiv.org/abs/2603.29914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-specific Subnetwork Discovery in Reinforcement Learning for Autonomous Underwater Navigation](https://doi.org/10.1109/oceans66983.2026.11616787) | 2026 | OCEANS  Sanya | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts](https://arxiv.org/abs/2605.07256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAVO: Target-Aware Source Curation for Budgeted Cross-Center Tumor Segmentation](https://arxiv.org/abs/2611.36876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teacher-guided multi-task learning for integrated plasma monitoring on EAST](https://arxiv.org/abs/2610.41134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tea Leaf Disease Classification](https://doi.org/10.24433/co.8628331.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
+| [Telenor Nordics Customer Service self-help corpus](https://doi.org/10.5617/nmi.13262) | 2026 | Nordic Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal-Difference Learning for Dragonchess](https://arxiv.org/abs/2610.01845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Graph Pattern Machine](https://arxiv.org/abs/2601.22454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TERS-ABNet: A Deep Learning Approach for Automated Single-Molecule Structure Reconstruction with Atomic Precision from TERS Mapping](https://arxiv.org/abs/2603.21579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tessellation Localized Transfer learning for nonparametric regression](https://arxiv.org/abs/2601.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Testing Conditional Distribution Equality Using Generative Models](https://arxiv.org/abs/2610.20447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2610.06446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers](https://arxiv.org/abs/2607.25346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The comparison of density estimation for transfer learning in Banach, Hilbert, Euclidean spaces](https://arxiv.org/abs/2611.11382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +123,7 @@
 | [Transfer Learning in Clinical NLP: Past, Present, and Future in the LLM Era](https://doi.org/10.21203/rs.3.rs-12081294/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Transfer Learning in High-Dimensional Clustering: Minimax Thresholds and Applications in Single-Cell Data](https://arxiv.org/abs/2607.25031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Meets Embedded Correlated Wavefunction Theory for Chemically Accurate Molecular Simulations: Application to Calcium Carbonate Ion-Pairing](https://doi.org/10.1021/acs.jctc.6c00403) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Keystroke Dynamics for Cross-Device User Authentication](https://arxiv.org/abs/2608.16334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Linear Regression with Multiple Pretrained Models: Benefiting from More Pretrained Models via Overparameterization Debiasing](https://arxiv.org/abs/2602.16531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Multiobjective Indirect Low-Thrust Trajectories Using Diffusion Models and Markov Chain Monte Carlo](https://doi.org/10.1007/s40295-026-00630-x) | 2026 | The Journal of the Astronautical Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -157,9 +171,11 @@
 | [UrbanFlow-3K: A Dataset of 3,000 Lattice-Boltzmann Simulations of Random Building Layouts](https://arxiv.org/abs/2603.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [USA: Update-aware SAM for Cross-domain On-Policy Disitllation of Language Agents](https://arxiv.org/abs/2609.34225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://doi.org/10.1109/tbme.2026.3701134) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [uTECH-Link: Transferable Road-Link Speed Estimation Across Cities Using Spatial Neighborhood and Temporal Information](https://arxiv.org/abs/2612.23367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Utility-WAM: Correcting Future-Induced Action Changes](https://arxiv.org/abs/2610.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UV-M3TL: A Unified and Versatile Multimodal Multi-Task Learning Framework for Assistive Driving Perception](https://arxiv.org/abs/2602.01594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\varepsilon$-MemEvo: Adaptive Cross-Task Memory Transfer for LLM Program Evolution](https://arxiv.org/abs/2608.12522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Autoencoder-Based Latent Space Alignment for Weakly Supervised Domain Adaptation in Chest X-Ray Classification](https://doi.org/10.1109/smc63593.2026.11788319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Quantum Physics-Informed Neural Networks for Hydrological PDE-Constrained Learning with Inherent Uncertainty Quantification](https://arxiv.org/abs/2604.09374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VCSEL-based PAM-4 transmission system emulator: A data-driven deep learning perspective](https://doi.org/10.1364/ao.588513) | 2026 | Applied Optics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VERDI:Verified Contradictions for Continual World-Model Optimization](https://arxiv.org/abs/2608.09537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [When Fusion Helps and When It Breaks: View-Aligned Robustness in Same-Source Financial Imaging](https://arxiv.org/abs/2602.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training](https://arxiv.org/abs/2606.14629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [When Less Is More: A Controlled Benchmark of Lightweight CNNs for Satellite Land-Cover Segmentation on DeepGlobe](https://arxiv.org/abs/2607.23024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Online Adaptation Hurts: Parameter-Frozen Test-Time Ensembling for Continual Medical Image Segmentation](https://arxiv.org/abs/2609.21412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer](https://arxiv.org/abs/2605.29190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies](https://arxiv.org/abs/2604.10996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2612.05319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling](https://arxiv.org/abs/2612.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WiLoc: Massive Measured Dataset of Wi-Fi Channel State Information with Application to Machine-Learning Based Localization](https://doi.org/10.1109/infocom59046.2026.11571288) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Within-Family EfficientNet Scaling under Fixed-Resolution Transfer Learning for Spectral-Domain Optical Coherence Tomography Retinal Disease Classification](https://arxiv.org/abs/2611.06452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [xApp Empowered Resource Management for Non-Terrestrial Users in 5G O-RAN Networks](https://doi.org/10.1109/tmlcn.2026.3693224) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [X-Beat: An Explainable Framework for ECG Image Classification](https://arxiv.org/abs/2609.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation](https://arxiv.org/abs/2601.14477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XMDCA-TL: An Explainable Multi-Domain Channel Attention Transfer Learning Framework for Fault Diagnosis in Industrial Gas Turbines](https://arxiv.org/abs/2606.21991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction](https://arxiv.org/abs/2612.04736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YOLOV8 Based Fish Species Detection](https://doi.org/10.5281/zenodo.25053676) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

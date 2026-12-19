@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Human adaptation to adaptive machines converges to game-theoretic equilibria](https://arxiv.org/abs/2305.01124) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Human Inspired Progressive Alignment and Comparative Learning for Grounded Word Acquisition](https://arxiv.org/abs/2307.02615) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HyperMask: Adaptive Hypernetwork-based Masks for Continual Learning](https://arxiv.org/abs/2310.00113) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [I2I: Initializing Adapters with Improvised Knowledge](https://arxiv.org/abs/2304.02168) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [I3DOD: Towards Incremental 3D Object Detection via Prompting](https://arxiv.org/abs/2308.12512) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IBCL: Zero-shot Model Generation for Task Trade-offs in Continual Learning](https://arxiv.org/abs/2310.02995) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IBCL: Zero-shot Model Generation under Stability-Plasticity Trade-offs](https://arxiv.org/abs/2305.14782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ICICLE: Interpretable Class Incremental Continual Learning](https://arxiv.org/abs/2303.07811) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IF2Net: Innately Forgetting-Free Networks for Continual Learning](https://arxiv.org/abs/2306.10480) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Image-Object-Specific Prompt Learning for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2309.02833) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Implicit biases in multitask and continual learning from a backward error analysis perspective](https://arxiv.org/abs/2311.00235) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Importance Sampling for Stochastic Gradient Descent in Deep Neural Networks](https://arxiv.org/abs/2303.16529) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Improving Expert Specialization in Mixture of Experts](https://arxiv.org/abs/2302.14703) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Improving Online Continual Learning Performance and Stability with Temporal Ensembles](https://arxiv.org/abs/2306.16817) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving Performance in Continual Learning Tasks using Bio-Inspired Architectures](https://arxiv.org/abs/2308.04539) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving Replay Sample Selection and Storage for Less Forgetting in Continual Learning](https://arxiv.org/abs/2308.01895) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving Representational Continuity via Continued Pretraining](https://arxiv.org/abs/2302.13289) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -190,17 +204,3 @@
 | [On the Effectiveness of LayerNorm Tuning for Continual Learning in Vision Transformers](https://arxiv.org/abs/2308.09610) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the Limitation and Experience Replay for GNNs in Continual Learning](https://arxiv.org/abs/2302.03534) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [On the Limit Performance of Floating Gossip](https://arxiv.org/abs/2302.08413) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On the Query Strategies for Efficient Online Active Distillation](https://arxiv.org/abs/2309.01612) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On the Usage of Continual Learning for Out-of-Distribution Generalization in Pre-trained Language Models of Code](https://doi.org/10.1145/3611643.3616244) | 2023 | Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering | — | — | Metadata verified | metadata_api |
-| [On Training Implicit Meta-Learning With Applications to Inductive Weighing in Consistency Regularization](https://arxiv.org/abs/2310.18741) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OpenGCD: Assisting Open World Recognition with Generalized Category Discovery](https://arxiv.org/abs/2308.06926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OpenIncrement: A Unified Framework for Open Set Recognition and Deep Class-Incremental Learning](https://arxiv.org/abs/2310.03848) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Open Learning Analytics: A Systematic Literature Review and Future Perspectives](https://arxiv.org/abs/2303.12395) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OpenNet: Incremental Learning for Autonomous Driving Object Detection with Balanced Loss](https://arxiv.org/abs/2311.14939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OpenSense: An Open-World Sensing Framework for Incremental Learning and Dynamic Sensor Scheduling on Embedded Edge Devices](https://arxiv.org/abs/2311.17358) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Open-World Continual Learning: Unifying Novelty Detection and Continual Learning](https://arxiv.org/abs/2304.10038) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Optical Flow boosts Unsupervised Localization and Segmentation](https://arxiv.org/abs/2307.13640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Out-of-distribution forgetting: vulnerability of continual learning to intra-class distribution shift](https://arxiv.org/abs/2306.00427) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Overcoming Catastrophic Forgetting in Massively Multilingual Continual Learning](https://arxiv.org/abs/2305.16252) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Overcoming the Stability Gap in Continual Learning](https://arxiv.org/abs/2306.01904) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PACOL: Poisoning Attacks Against Continual Learners](https://arxiv.org/abs/2311.10919) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

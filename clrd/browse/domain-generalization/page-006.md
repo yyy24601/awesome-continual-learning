@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Seeing Radio: From Zero RF Priors to Explainable Modulation Recognition with Vision Language Models](https://arxiv.org/abs/2601.13157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seeing What Execution Needs: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation](https://arxiv.org/abs/2611.09794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [See Through the Noise: Improving Domain Generalization in Gaze Estimation](https://arxiv.org/abs/2604.16562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Segment Anything In-Context via Visual Demonstrations](https://arxiv.org/abs/2611.29896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SegReg: Latent Space Regularization for Improved Medical Image Segmentation](https://arxiv.org/abs/2602.23509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Policy Distillation via Capability-Selective Subspace Projection](https://arxiv.org/abs/2605.22675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Visual Representation Learning: Pretrain-Finetuning or Joint Training?](https://arxiv.org/abs/2607.13192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemAlign: Language Guided Semi-supervised Domain Generalization](https://arxiv.org/abs/2601.11724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-aided 3D Change Detection in Large-scale Multi-temporal Urban Point Clouds](https://doi.org/10.5194/isprs-archives-l-2-w2-2026-103-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
@@ -62,6 +68,7 @@
 | [Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms](https://arxiv.org/abs/2601.20131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TDSL: Text-Guided Dual-Stream Learning with CLIP for Generalized Multimodal Face Anti-Spoofing](https://arxiv.org/abs/2612.12860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teach Me After You Learn It: Lookahead Self-Distillation for RLVR](https://arxiv.org/abs/2610.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes](https://arxiv.org/abs/2612.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test Time Training for Supervised Causal Learning](https://arxiv.org/abs/2605.30015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Training for Zero-Resource Dense Retrieval Reranking](https://arxiv.org/abs/2606.01070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TexSketch: Bringing Texture-Aware Colorization to Sketches](https://arxiv.org/abs/2607.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,6 +149,7 @@
 | [Understanding the Out-of-Distribution Generalization of Chain-of-Thought Reasoning in LLMs](https://arxiv.org/abs/2611.06438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale](https://arxiv.org/abs/2608.24863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniRM: A Universal Large Model for Multiband 3D Radio Map Construction](https://arxiv.org/abs/2612.21531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Bounds for Out-of-Distribution Unitary Learning](https://arxiv.org/abs/2610.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,6 +177,7 @@
 | [What Are Adversaries Doing? Automating Tactics, Techniques, and Procedures Extraction: A Systematic Review](https://arxiv.org/abs/2604.02377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Claim Verification Datasets Actually Test? A Reasoning Trace Analysis](https://arxiv.org/abs/2604.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Deepfake Audio Detectors Hear? From Self-Supervised Models to Audio LLMs](https://arxiv.org/abs/2610.17617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance](https://arxiv.org/abs/2612.27768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Limits Recursive Reasoning Models: Optimization, Architecture and Test-Time Scaling](https://arxiv.org/abs/2609.39967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Limits Thermal Infrared Drone Detection? A Cross-Dataset Benchmark Analysis](https://arxiv.org/abs/2611.16724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work](https://arxiv.org/abs/2611.09730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [XSeg: A Large-scale X-ray Contraband Segmentation Benchmark For Real-World Security Screening](https://arxiv.org/abs/2604.03706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Yanasse: Finding New Proofs from Deep Vision&#x27;s Analogies, Part 1](https://arxiv.org/abs/2604.17229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YUV20K: A Complexity-Driven Benchmark and Trajectory-Aware Alignment Model for Video Camouflaged Object Detection](https://doi.org/10.1007/s44267-026-00132-2) | 2026 | Visual Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ZAS-SQL: Distilling Rules from Failures for Zero-Shot Text-to-SQL](https://arxiv.org/abs/2606.08245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials](https://arxiv.org/abs/2602.22251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zenons Demon and the Denial of Domain-Generality for Transformer-Based Computational Models of Human Behavior](https://arxiv.org/abs/2608.12396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot Generalizable Graph Anomaly Detection with Mixture of Riemannian Experts](https://arxiv.org/abs/2602.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children&#x27;s ASR](https://arxiv.org/abs/2611.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [3DLabelProp: Geometric-Driven Domain Generalization for LiDAR Semantic Segmentation in Autonomous Driving](https://arxiv.org/abs/2501.14605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A bag of tricks for real-time Mitotic Figure detection](https://arxiv.org/abs/2508.19804) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

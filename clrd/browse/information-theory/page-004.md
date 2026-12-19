@@ -35,7 +35,7 @@
 | [An Information Bottleneck Asset Pricing Model](https://arxiv.org/abs/2507.23218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information-Theoretic Framework for Feature Construction in Out-of-Distribution Detection](https://arxiv.org/abs/2506.14194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Non-Monotonic Relationship: An Empirical Analysis of Hybrid Quantum Classifiers for Unseen Ransomware Detection](https://arxiv.org/abs/2509.07924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Two-Phase Perspective on Deep Learning Dynamics](https://doi.org/10.1103/3l3p-vkf2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Phase Perspective on Deep Learning Dynamics](https://doi.org/10.1103/3l3p-vkf2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies](https://arxiv.org/abs/2505.03802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiVM: Accurate Binarized Neural Network for Efficient Video Matting](https://arxiv.org/abs/2507.04456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BMFM-RNA: whole-cell expression decoding improves transcriptomic foundation models](https://arxiv.org/abs/2506.14861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

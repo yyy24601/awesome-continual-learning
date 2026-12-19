@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion](https://arxiv.org/abs/2612.22608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Pre-trained Models to Large Language Models: A Comprehensive Survey of AI-Driven Psychological Computing](https://arxiv.org/abs/2604.03259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Regional to Global: Transfer Learning for Atmospheric Transport Emulators](https://arxiv.org/abs/2609.23838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From residual long short-term memory networks to continuous-time dynamics with memory](https://arxiv.org/abs/2612.07321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sinhala to Dhivehi: Cross-Lingual Transfer Learning for Low-Resource Speech Recognition](https://doi.org/10.1109/mercon71835.2026.11691501) | 2026 | Moratuwa Engineering Research Conference (MERCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning](https://arxiv.org/abs/2603.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -129,6 +133,7 @@
 | [Interpretable Patch-Based Deep Learning for Wildfire Spread Prediction from Ensemble Simulations](https://arxiv.org/abs/2609.18555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Prostate Cancer Detection using a Small Cohort of MRI Images](https://arxiv.org/abs/2603.18460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpreting Domain Adaptation in Cross-Subject EEG Classification Using Explainable AI](https://doi.org/10.5281/zenodo.25021908) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Interpretive Approach to Transfer Learning Molecular Potential Energy Surfaces](https://arxiv.org/abs/2612.26559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interval and fuzzy physics-augmented neural networks (iPANN and fPANN) for uncertainty quantification and propagation in constitutive modeling](https://arxiv.org/abs/2607.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intra-YOLO: A Small Object Detection Model for Caries and Molar-Incisor Hypomineralization in Intraoral Photography Based on Transfer Learning with Reinforcement Learning](https://arxiv.org/abs/2605.28157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction to Computer Vision](https://arxiv.org/abs/2609.39627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +143,7 @@
 | [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IViT: A Novel Interpretable Visual Transformer for Skin Disease Detection](https://arxiv.org/abs/2606.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction](https://arxiv.org/abs/2612.27722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint-Sparse Transfer Learning for High-Dimensional Multi-Output Regression](https://arxiv.org/abs/2609.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment](https://arxiv.org/abs/2608.05674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [J-PAS: Semi-Supervised Sim-to-Obs Transfer for Robust Star--Galaxy--Quasar Classification](https://doi.org/10.3847/1538-4357/ae915c) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [LEViL: Label-Efficient Video Learning via Zero-Shot Distillation over VLM-Generated Pseudo-Label Spaces](https://arxiv.org/abs/2606.21358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving](https://arxiv.org/abs/2603.03765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiFUSE: Frequency-Spatial Unified Self-Supervised Pretraining for Liver Disease Analysis on Non-contrast CT](https://arxiv.org/abs/2610.18243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LightHybridNet: A Lightweight Hybrid Deep Learning Framework for Efficient Multi-Label Ophthalmic Disease Classification in Imbalanced Fundus Images](https://arxiv.org/abs/2610.20671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Transfer Learning for DRL-Based Energy-Aware Cluster-Head Selection under Scenario Shifts in Wireless Sensor Networks](https://doi.org/10.1051/e3sconf/202676700067) | 2026 | E3S Web of Conferences | — | — | Metadata verified | metadata_api |
-| [Linearization Error in the Frequency-Domain Transfer Matrix Method, Viewed Through Pipeline Leak Characterization](https://doi.org/10.3390/w18243140) | 2026 | Water | — | — | Metadata verified | metadata_api |
-| [Linear probing enables Ship-Radiated Noise recognition with pretrained audio embeddings](https://doi.org/10.1016/j.ecoinf.2026.103709) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LISynSeg: Data-Centric Label-to-Image Synthesis for Cross-Modality Whole-Heart Segmentation](https://arxiv.org/abs/2608.31073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

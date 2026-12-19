@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lottery Ticket Adaptation: Mitigating Destructive Interference in LLMs](https://arxiv.org/abs/2406.16797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Low-Rank Mixture-of-Experts for Continual Medical Image Segmentation](https://arxiv.org/abs/2406.13583) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LW2G: Learning Whether to Grow for Prompt-based Continual Learning](https://arxiv.org/abs/2409.18860) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Machine Learning Applications in Medical Prognostics: A Comprehensive Review](https://arxiv.org/abs/2408.02344) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Machine Psychology: Integrating Operant Conditioning with the Non-Axiomatic Reasoning System for Advancing Artificial General Intelligence Research](https://arxiv.org/abs/2405.19498) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MAcPNN: Mutual Assisted Learning on Data Streams with Temporal Dependence](https://doi.org/10.1109/bigdata62323.2024.10825150) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Maelstrom Networks](https://arxiv.org/abs/2408.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MagMax: Leveraging Model Merging for Seamless Continual Learning](https://arxiv.org/abs/2407.06322) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAGNETO: Edge AI for Human Activity Recognition -- Privacy and Personalization](https://arxiv.org/abs/2402.07180) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment](https://doi.org/10.1007/978-3-031-73247-8_22) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Maintaining Adversarial Robustness in Continuous Learning](https://arxiv.org/abs/2402.11196) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Making Pre-trained Language Models Better Continual Few-Shot Relation Extractors](https://arxiv.org/abs/2402.15713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MaLA-500: Massive Language Adaptation of Large Language Models](https://arxiv.org/abs/2401.13303) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Mamba-FSCIL: Dynamic Adaptation with Selective State Space Model for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2407.06136) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Manifold Metric: A Loss Landscape Approach for Predicting Model Performance](https://arxiv.org/abs/2405.15895) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Marco-LLM: Bridging Languages via Massive Multilingual Training for Cross-Lingual Enhancement](https://arxiv.org/abs/2412.04003) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked Autoencoders are Efficient Continual Federated Learners](https://arxiv.org/abs/2306.03542) | 2024 | CoLLAs | — | — | Metadata verified | curated_label |
 | [Masked Autoencoders are Parameter-Efficient Federated Continual Learners](https://arxiv.org/abs/2411.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -188,19 +204,3 @@
 | [Rethinking Few-shot Class-incremental Learning: Learning from Yourself](https://arxiv.org/abs/2407.07468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Momentum Knowledge Distillation in Online Continual Learning](https://arxiv.org/abs/2309.02870) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reusable Architecture Growth for Continual Stereo Matching](https://arxiv.org/abs/2404.00360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reuse, Don&#x27;t Retrain: A Recipe for Continued Pretraining of Language Models](https://arxiv.org/abs/2407.07263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Catastrophic Forgetting in Large Language Model Tuning](https://arxiv.org/abs/2406.04836) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Neural Networks for Continual Learning: An Architectural Perspective](https://arxiv.org/abs/2404.14829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Supervision for Continual Representation Learning](https://arxiv.org/abs/2311.13321) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1)](https://arxiv.org/abs/2407.06590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reward Centering](https://arxiv.org/abs/2405.09999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rho-1: Not All Tokens Are What You Need](https://arxiv.org/abs/2404.07965) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RLEEGNet: Integrating Brain-Computer Interfaces with Adaptive AI for Intuitive Responsiveness and High-Accuracy Motor Imagery Classification](https://arxiv.org/abs/2402.09465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Active Learning (RoAL): Countering Dynamic Adversaries in Active Learning with Elastic Weight Consolidation](https://arxiv.org/abs/2408.07364) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Role Prompting Guided Domain Adaptation with General Capability Preserve for Large Language Models](https://arxiv.org/abs/2403.02756) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RomanSetu: Efficiently unlocking multilingual capabilities of Large Language Models via Romanization](https://arxiv.org/abs/2401.14280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sailor: Open Language Models for South-East Asia](https://arxiv.org/abs/2404.03608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample Weight Estimation Using Meta-Updates for Online Continual Learning](https://arxiv.org/abs/2401.15973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SaulLM-7B: A pioneering Large Language Model for Law](https://arxiv.org/abs/2403.03883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Granite Code Models to 128K Context](https://arxiv.org/abs/2407.13739) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Scaling Laws for Forgetting When Fine-Tuning Large Language Models](https://arxiv.org/abs/2401.05605) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

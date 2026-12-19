@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Masked Autoencoder Self Pre-Training for Defect Detection in Microelectronics](https://arxiv.org/abs/2504.10021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Self-Supervised Pre-Training for Text Recognition Transformers on Large-Scale Datasets](https://arxiv.org/abs/2503.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematics of Digital Twins and Transfer Learning for PDE Models](https://arxiv.org/abs/2501.06400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\mathsf{CSMAE&#126;}$:&#126;Cataract Surgical Masked Autoencoder (MAE) based Pre-training](https://arxiv.org/abs/2502.08822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measure Domain&#x27;s Gap: A Similar Domain Selection Principle for Multi-Domain Recommendation](https://arxiv.org/abs/2505.20227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanics Informatics: A paradigm for efficiently learning constitutive models](https://doi.org/10.1016/j.jmps.2025.106239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model](https://doi.org/10.11591/ijai.v14.i3.pp2367-2378) | 2025 | IAES International Journal of Artificial Intelligence (IJ-AI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MedNNS: Supernet-based Medical Task-Adaptive Neural Network Search](https://arxiv.org/abs/2504.15865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaDSE: A Few-shot Meta-learning Framework for Cross-workload CPU Design Space Exploration](https://doi.org/10.1109/dac63849.2025.11132668) | 2025 | 62nd ACM/IEEE Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MetaXCR: Reinforcement-Based Meta-Transfer Learning for Cross-Lingual Commonsense Reasoning](https://arxiv.org/abs/2503.06531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mining Hidden Thoughts from Texts: Evaluating Continual Pretraining with Synthetic Data for LLM Reasoning](https://arxiv.org/abs/2505.10182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mining Intraday Risk Factor Collections via Hierarchical Reinforcement Learning based on Transferred Options](https://arxiv.org/abs/2501.07274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Overfitting in Medical Imaging: Self-Supervised Pretraining vs. ImageNet Transfer Learning for Dermatological Diagnosis](https://arxiv.org/abs/2505.16773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Pretraining-Induced Attention Asymmetry in 2D+ Electron Microscopy Image Segmentation](https://arxiv.org/abs/2505.14105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating the Impact of Electrode Shift on Classification Performance in Electromyography-Based Motion Prediction Using Sliding-Window Normalization](https://arxiv.org/abs/2504.03196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixer-Informer-Based Two-Stage Transfer Learning for Long-Sequence Load Forecasting in Newly Constructed Electric Vehicle Charging Stations](https://arxiv.org/abs/2505.06657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MLaGA: Multimodal Large Language and Graph Assistant](https://arxiv.org/abs/2506.02568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MM-Gesture: Towards Precise Micro-Gesture Recognition through Multimodal Fusion](https://arxiv.org/abs/2507.08344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMRL++: Parameter-Efficient and Interaction-Aware Representation Learning for Vision-Language Models](https://arxiv.org/abs/2505.10088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Tab2Visual: Overcoming Limited Data in Tabular Data Classification Using Deep Learning with Visual Representations](https://arxiv.org/abs/2502.07181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabKAN: Advancing Tabular Data Analysis using Kolmogorov-Arnold Network](https://doi.org/10.1007/s44379-025-00042-y) | 2025 | Machine Learning for Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Target Speaker Lipreading by Audio-Visual Self-Distillation Pretraining and Speaker Adaptation](https://arxiv.org/abs/2502.05758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [tCURLoRA: Tensor CUR Decomposition Based Low-Rank Parameter Adaptation and Its Application in Medical Image Segmentation](https://doi.org/10.1007/978-3-032-05325-1_55) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching AI to Handle Exceptions: Supervised Fine-Tuning with Human-Aligned Judgment](https://arxiv.org/abs/2503.02976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEM^3-Learning: Time-Efficient Multimodal Multi-Task Learning for Advanced Assistive Driving](https://arxiv.org/abs/2506.18084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Chunking Enhances Recognition of Implicit Sequential Patterns](https://arxiv.org/abs/2506.00588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Textile Analysis for Recycling Automation using Transfer Learning and Zero-Shot Foundation Models](https://arxiv.org/abs/2506.06569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Application of Deep Learning for Lymph Node Segmentation: A Systematic Review](https://doi.org/10.1109/access.2025.3575454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Bayesian Approach to Continual Learning: An Overview](https://arxiv.org/abs/2507.08922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Catechol Benchmark: Time-series Solvent Selection Data for Few-shot Machine Learning](https://arxiv.org/abs/2506.07619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Coralscapes Dataset: Semantic Scene Understanding in Coral Reefs](https://arxiv.org/abs/2503.20000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Iterative Chainlet Partitioning Algorithm for the Traveling Salesman Problem with Drone and Neural Acceleration](https://arxiv.org/abs/2504.15147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The language of time: a language model perspective on time-series foundation models](https://arxiv.org/abs/2507.00078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The OCR Quest for Generalization: Learning to recognize low-resource alphabets with model editing](https://arxiv.org/abs/2506.06761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Riemannian Means Field Classifier for EEG-Based BCI Data](https://doi.org/10.3390/s25072305) | 2025 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [These Are Not All the Features You Are Looking For: A Fundamental Bottleneck in Supervised Pretraining](https://arxiv.org/abs/2506.18221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TinyR1-32B-Preview: Boosting Accuracy with Branch-Merge Distillation](https://arxiv.org/abs/2503.04872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoCL: Topological Contrastive Learning for Time Series](https://arxiv.org/abs/2502.02924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological derivative approach for deep neural network architecture adaptation](https://arxiv.org/abs/2502.06885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

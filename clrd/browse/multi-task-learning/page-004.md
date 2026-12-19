@@ -4,7 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Realtime forecasting of solar energetic particle event and proton flux using multi-source solar observations and multi-task deep learning](https://doi.org/10.1038/s41598-026-66110-2) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reason2Decide: Rationale-Driven Multi-Task Learning](https://doi.org/10.63317/3uo797cnah93) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Recovering Intention from Distorted Speech in Patients Using EEG](https://arxiv.org/abs/2612.21568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Recovering Lesion Parameters from Aphasic Picture Naming Error Profiles in Large Language Models](https://arxiv.org/abs/2608.06429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovering musical dynamics for expressive automatic music transcription](https://doi.org/10.26182/x18n-0m37) | 2026 | UWA Profiles and Research Repository (UWA) | — | — | Metadata verified | metadata_api |
 | [ReForge: Refining Merged Models with Anchor-Regularized Regression](https://arxiv.org/abs/2605.12843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -73,6 +75,7 @@
 | [TTLab at StanceEval-2026: A Cloze-Style Prompting Approach for Arabic-Language Stance Detection (CLASP-Ar)](https://doi.org/10.18653/v1/2026.arabicnlp-sharedtasks.66) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TTNet: Multi-Task Deep Learning for Table Tennis Player Analysis with Smart Racket](https://arxiv.org/abs/2610.07823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwoHead-SwinFPN: A Unified DL Architecture for Synthetic Manipulation, Detection and Localization in Identity Documents](https://arxiv.org/abs/2601.12895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Time-Scale Weight Adaptation and Evolutionary Genome Search for Pareto Front Coverage](https://arxiv.org/abs/2612.26415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Multi-Task Learning for Joint Modulation Recognition and SINR Estimation](https://arxiv.org/abs/2608.28865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Driven Anomaly Detection for Psychotic Relapse Using Smartwatches: Forecasting and Multi-Task Learning Fusion](https://arxiv.org/abs/2605.13816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-weighted multi-task learning for early risk stratification of very low birth weight infants](https://doi.org/10.1038/s41598-026-82710-4) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
@@ -88,6 +91,7 @@
 | [UV-M3TL: A Unified and Versatile Multimodal Multi-Task Learning Framework for Assistive Driving Perception](https://arxiv.org/abs/2602.01594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VB-NET: A physics-constrained gray-box deep learning framework for modeling air conditioning systems as virtual batteries](https://arxiv.org/abs/2603.07601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video-Text Temporal Localization via Multi-Scale Convolution and Dynamic Routing](https://arxiv.org/abs/2607.05093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound](https://arxiv.org/abs/2612.28165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VisNet: Efficient Person Re-Identification via Alpha-Divergence Loss, Feature Fusion and Dynamic Multi-Task Learning](https://arxiv.org/abs/2601.00307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VN-News: A VIETNAMESE NEWS DATASET FOR TEXT SUMMARIZATION AND KEYWORD EXTRACTION](https://doi.org/10.17632/4tgx3wm6m3) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Voxel Deformation-Aware Neural Intersection Function](https://arxiv.org/abs/2604.24666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Decoupling Scene Perception and Ego Status: A Multi-Context Fusion Approach for Enhanced Generalization in End-to-End Autonomous Driving](https://arxiv.org/abs/2511.13079) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepC4: Deep Conditional Census-Constrained Clustering for Large-scale Multitask Spatial Disaggregation of Urban Morphology](https://arxiv.org/abs/2507.22554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-ray Classification](https://arxiv.org/abs/2505.23595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake Detection via Knowledge Injection](https://arxiv.org/abs/2503.02503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning Enabled Segmentation, Classification and Risk Assessment of Cervical Cancer](https://arxiv.org/abs/2505.15505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deeply Supervised Multi-Task Autoencoder for Biological Brain Age estimation using three dimensional T$_1$-weighted magnetic resonance imaging](https://arxiv.org/abs/2508.01565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepMultiConnectome: Deep Multi-Task Prediction of Structural Connectomes Directly from Diffusion MRI Tractography](https://arxiv.org/abs/2505.22685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

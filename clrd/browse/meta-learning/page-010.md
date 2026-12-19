@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Survey of Reinforcement Learning for Optimization in Automation](https://doi.org/10.1109/case59546.2024.10711718) | 2024 | IEEE 20th International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey on Recent Random Walk-based Methods for Embedding Knowledge Graphs](https://arxiv.org/abs/2406.07402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Literature Review on the Use of Machine Learning in Software Engineering](https://arxiv.org/abs/2406.13877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention versus Contrastive Learning of Tabular Data -- A Data-centric Benchmarking](https://doi.org/10.1007/s41060-024-00681-z) | 2024 | International Journal of Data Science and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Universal Knowledge Model and Cognitive Architecture for Prototyping AGI](https://doi.org/10.1016/j.cogsys.2024.101279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Awesome Multi-modal Object Tracking](https://arxiv.org/abs/2405.14200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Portfolio Optimization by Predictive Synthesis](https://doi.org/10.1109/iiai-aai63651.2024.00100) | 2024 | 16th IIAI International Congress on Advanced Applied Informatics (IIAI-AAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Expectations: Learning with Stochastic Dominance Made Practical](https://arxiv.org/abs/2402.02698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Traditional Single Object Tracking: A Survey](https://arxiv.org/abs/2405.10439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification](https://arxiv.org/abs/2403.17530) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BP-DeepONet: A new method for cuffless blood pressure estimation using the physcis-informed DeepONet](https://arxiv.org/abs/2402.18886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging or Breaking: Impact of Intergroup Interactions on Religious Polarization](https://doi.org/10.1145/3589334.3645675) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CDRNP: Cross-Domain Recommendation to Cold-Start Users via Neural Process](https://doi.org/10.1145/3616855.3635794) | 2024 | Proceedings of the 17th ACM International Conference on Web Search and Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need](https://arxiv.org/abs/2406.03216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoLLEGe: Concept Embedding Generation for Large Language Models](https://arxiv.org/abs/2403.15362) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional learning of functions in humans and machines](https://arxiv.org/abs/2403.12201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concept: Dynamic Risk Assessment for AI-Controlled Robotic Systems](https://arxiv.org/abs/2401.14147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Optimization of Lightweight Malware Detection Models For AIoT Devices](https://doi.org/10.1109/wf-iot58464.2023.10539588) | 2023 | IEEE 9th World Forum on Internet of Things (WF-IoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Genetic Algorithm-Based Support Vector Machine Approach for Intelligent Usability Assessment of m-Learning Applications](https://doi.org/10.1155/2022/1609757) | 2022 | Mobile Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FIGR: Few-shot Image Generation with Reptile](https://arxiv.org/abs/1901.02199) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples](https://arxiv.org/abs/1903.03096) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auto-Meta: Automated Gradient Based Meta Learner Search](https://arxiv.org/abs/1806.06927) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Context Adaptation via Meta-Learning](https://arxiv.org/abs/1810.03642) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gradient Agreement as an Optimization Objective for Meta-Learning](https://arxiv.org/abs/1810.08178) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guiding Policies with Language via Meta-Learning](https://arxiv.org/abs/1811.07882) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to train your MAML](https://arxiv.org/abs/1810.09502) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [META-LEARNING WITH LATENT EMBEDDING OPTIMIZATION](https://arxiv.org/abs/1807.05960) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Object-Level Representation Learning for Few-Shot Image Classification](https://arxiv.org/abs/1805.10777) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On First-Order Meta-Learning Algorithms](https://arxiv.org/abs/1803.02999) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconciling meta-learning and continual learning with online mixtures of tasks](https://arxiv.org/abs/1812.06080) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Towards learning-to-learn](https://arxiv.org/abs/1811.00231) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding and correcting pathologies in the training of learned optimizers](https://arxiv.org/abs/1810.10180) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unsupervised Learning via Meta-Learning](https://arxiv.org/abs/1810.02334) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Meta-Learning for Reinforcement Learning](https://arxiv.org/abs/1806.04640) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Simple Neural Attentive Meta-Learner](https://arxiv.org/abs/1707.03141) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Few-Shot Image Recognition by Predicting Parameters from Activations](https://arxiv.org/abs/1706.03466) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents](https://arxiv.org/abs/2606.02204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires](https://arxiv.org/abs/2608.06662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-geometry transfer and model collapse in point cloud calorimeter shower generation](https://arxiv.org/abs/2609.28661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-household Transfer Learning Approach with LSTM-based Demand Forecasting](https://doi.org/10.1109/cai68641.2026.11536156) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Material Magnetic Core Loss Prediction via Operating-Condition Matching and Partial Optimal Transport](https://arxiv.org/abs/2610.14964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +170,7 @@
 | [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F-crest: feature centric chewing rate estimation via stable analytical representations and transfer learning](https://doi.org/10.1007/s11760-026-05971-6) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
 | [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control](https://arxiv.org/abs/2612.29006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature extraction for plant growth estimation](https://doi.org/10.1007/978-3-032-11733-5_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEC-NET: Chest X-ray abnormality recognition using attention-guided feature extraction](https://doi.org/10.1371/journal.pone.0364211) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [FedAvgIm: Federated Learning for Multi-Site Impedance Identification of Inverter-Based Resources](https://doi.org/10.1109/tsg.2026.3717637) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.16621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation](https://arxiv.org/abs/2611.05192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Passive Delegates to Strategic Negotiators: Reinforcing Social Reasoning in Small Language Models with SocialRL](https://arxiv.org/abs/2608.13787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion](https://arxiv.org/abs/2612.22608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [From Pre-trained Models to Large Language Models: A Comprehensive Survey of AI-Driven Psychological Computing](https://arxiv.org/abs/2604.03259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Regional to Global: Transfer Learning for Atmospheric Transport Emulators](https://arxiv.org/abs/2609.23838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -9,6 +9,7 @@
 | [Active Continual Learning with Metaplastic Binary Bayesian Neural Networks](https://proceedings.mlr.press/v306/cottart26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AdaCuRL: Adaptive Curriculum Reinforcement Learning with Invalid Sample Mitigation and Historical Revisiting](https://doi.org/10.1609/aaai.v40i27.39479) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adapt before Continual Learning](https://doi.org/10.1609/aaai.v40i29.39584) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adapter Sharing via Task-Conditioned Feature Transformations for Class Incremental Learning](https://openreview.net/forum?id=8oZPhzbIel) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/688964ef60e83fb3c3efebdffe2f06f7-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent Improvement](https://doi.org/10.18653/v1/2026.eacl-industry.33) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f72599679c20c6e59878c075706132f1-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -98,6 +99,7 @@
 | [Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge](https://arxiv.org/abs/2604.07399) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [CroCo: Cross-Lingual Contrastive Preference Tuning on Self-Generations](https://doi.org/10.18653/2026.findings-emnlp.1369) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Knowledge Separation and Positive Transmission for Noisy Domain Incremental Learning](https://openreview.net/forum?id=QpRuEc6Iem) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
+| [CTSC: Cross-Task Score Calibration for Class-Incremental Learning](https://openreview.net/forum?id=OiI5ZSYbnd) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [C-World: A Computer Use Agent Environment Creator](https://doi.org/10.18653/v1/2026.acl-long.2001) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b1d1e5affe5fdb70372cd90dd8afd49-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DarwinTOD: LLM-driven Lifelong Self-evolution for Task-oriented Dialog Systems](https://doi.org/10.18653/v1/2026.acl-long.2050) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -161,6 +163,7 @@
 | [GR-SAP: Generative Replay for Safety Alignment Preservation during Fine-Tuning](https://doi.org/10.18653/2026.emnlp-main.50) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HAD:Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning](https://arxiv.org/abs/2603.26192) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Harmonious Parameter Adaptation in Continual Visual Instruction Tuning for Safety-Aligned MLLMs](https://arxiv.org/abs/2511.20158) | 2026 | ICML | A | A&#42; | Metadata verified | curated_label |
+| [Harness Continual Learning: Continual Adaptation Beyond Model Parameters](https://arxiv.org/abs/2608.19013) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Harnessing Textual Semantic Priors for Knowledge Transfer and Refinement in CLIP-Driven Continual Learning](https://arxiv.org/abs/2508.01579) | 2026 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Heads collapse, features stay: Why Replay needs big buffers](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9b9521a6c8ead802f1b5dbd8cca34918-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Hebbian Attractor Networks for Robot Locomotion](https://doi.org/10.1109/icra57385.2026.11697453) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -182,6 +185,7 @@
 | [Incremental Learning of Sparse Attention Patterns in Transformers](https://proceedings.mlr.press/v306/yuksel26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [In-Place Test-Time Training](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Instruction-Tuned Language Models Cannot Sample from Distributions They Can Describe](https://doi.org/10.18653/2026.findings-emnlp.2278) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Inter-Domain Intra-Class Knowledge Complement for Long-Tail Domain Incremental Learning](https://openreview.net/forum?id=b0Vo2Y23Ct) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training](https://arxiv.org/abs/2512.19213) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Is Parameter Isolation Better for Prompt-Based Continual Learning?](https://arxiv.org/abs/2601.20894) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Is Prompt Selection Necessary for Task-Free Online Continual Learning?](https://doi.org/10.1109/cvprf71909.2026.00757) | 2026 | CVPR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization](https://doi.org/10.18653/v1/2026.acl-long.2088) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning from Research: Toward Lifelong Agent Harness Evolution](https://openreview.net/forum?id=2OlT5tjxRq) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from Variation for Open-Domain Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=g9vhU6LEl9) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning Task-Invariant Properties via Dreamer: Enabling Efficient Policy Transfer for Quadruped Robots](https://doi.org/10.1109/icra57385.2026.11697167) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Discover at Test Time](https://proceedings.mlr.press/v306/yuksekgonul26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning to Manage Memory for Domain Incremental Learning via Adaptive Replay](https://openreview.net/forum?id=cG1GoJCyXp) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning to Remember, Learn, and Forget in Attention-Based Models](https://proceedings.mlr.press/v306/bonnet26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

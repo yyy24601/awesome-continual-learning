@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detail Reinforcement Diffusion Model: Augmentation Fine-Grained Visual Categorization in Few-Shot Conditions](https://doi.org/10.1109/tetci.2024.3403915) | 2025 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Malicious Source Code in PyPI Packages with LLMs: Does RAG Come in Handy?](https://doi.org/10.1145/3756681.3757042) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detection of Bark Beetle Attacks using Hyperspectral PRISMA Data and Few-Shot Learning](https://doi.org/10.1109/igarss55030.2025.11243083) | 2025 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages](https://arxiv.org/abs/2503.11384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

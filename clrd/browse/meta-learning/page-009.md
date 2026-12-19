@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Model-Agnostic Meta-Policy Optimization via Zeroth-Order Estimation: A Linear Quadratic Regulator Perspective](https://arxiv.org/abs/2503.00385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ModShift: Model Privacy via Designed Shifts](https://doi.org/10.1109/ieeeconf67917.2025.11443923) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Motion Adaptation Across Users and Tasks for Exoskeletons via Meta-Learning](https://arxiv.org/abs/2509.13736) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent Reinforcement Learning for Task Offloading in Wireless Edge Networks](https://arxiv.org/abs/2509.01257) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-frequency wavefield solutions for variable velocity models using meta-learning enhanced low-rank physics-informed neural network](https://doi.org/10.1093/gji/ggaf417) | 2025 | Geophysical Journal International | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-task Magnetic Resonance Imaging Reconstruction using Meta-learning](https://doi.org/10.1016/j.mri.2024.110278) | 2025 | Magnetic Resonance Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MVS-TTA: Test-Time Adaptation for Multi-View Stereo via Meta-Auxiliary Learning](https://arxiv.org/abs/2511.18120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating High Dimensional Concept Space with Metalearning](https://arxiv.org/abs/2508.01948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating the Evolution of Two-dimensional Carbon Nitride Research: Integrating Machine Learning into Conventional Approaches](https://doi.org/10.1039/d4cp04309j) | 2025 | Physical Chemistry Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Neural Coherence : Find higher performance to out-of-distribution tasks from few samples](https://arxiv.org/abs/2512.05880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Network Training via Stochastic Alternating Minimization with Trainable Step Sizes](https://arxiv.org/abs/2508.04193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuronTune: Fine-Grained Neuron Modulation for Balanced Safety-Utility Alignment in LLMs](https://arxiv.org/abs/2508.09473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [New Recipe for Semi-supervised Community Detection: Clique Annealing under Crystallization Kinetics](https://arxiv.org/abs/2504.15927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Next-Token Prediction Should be Ambiguity-Sensitive: A Meta-Learning Perspective](https://arxiv.org/abs/2506.16288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [None To Optima in Few Shots: Bayesian Optimization with MDP Priors](https://arxiv.org/abs/2511.01006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://doi.org/10.1145/3842654.3848541) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Pixels Are Equal: Pixel-wise Meta-Learning for Medical Segmentation with Noisy Labels](https://arxiv.org/abs/2511.18894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Reinforcement Learning for Mobility Robustness Optimization](https://arxiv.org/abs/2506.22793) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [A Survey of Few-Shot Learning on Graphs: from Meta-Learning to Pre-Training and Prompt Learning](https://arxiv.org/abs/2402.01440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Machine Learning Techniques for Improving Global Navigation Satellite Systems](https://doi.org/10.1186/s13634-024-01167-7) | 2024 | EURASIP Journal on Advances in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey of Offline and Online Learning-Based Algorithms for Multirotor UAVs](https://doi.org/10.3390/drones8040116) | 2024 | Drones | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Survey of Reinforcement Learning for Optimization in Automation](https://doi.org/10.1109/case59546.2024.10711718) | 2024 | IEEE 20th International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Survey on Recent Random Walk-based Methods for Embedding Knowledge Graphs](https://arxiv.org/abs/2406.07402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Systematic Literature Review on the Use of Machine Learning in Software Engineering](https://arxiv.org/abs/2406.13877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention versus Contrastive Learning of Tabular Data -- A Data-centric Benchmarking](https://doi.org/10.1007/s41060-024-00681-z) | 2024 | International Journal of Data Science and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Universal Knowledge Model and Cognitive Architecture for Prototyping AGI](https://doi.org/10.1016/j.cogsys.2024.101279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Awesome Multi-modal Object Tracking](https://arxiv.org/abs/2405.14200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Portfolio Optimization by Predictive Synthesis](https://doi.org/10.1109/iiai-aai63651.2024.00100) | 2024 | 16th IIAI International Congress on Advanced Applied Informatics (IIAI-AAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Expectations: Learning with Stochastic Dominance Made Practical](https://arxiv.org/abs/2402.02698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Traditional Single Object Tracking: A Survey](https://arxiv.org/abs/2405.10439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification](https://arxiv.org/abs/2403.17530) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BP-DeepONet: A new method for cuffless blood pressure estimation using the physcis-informed DeepONet](https://arxiv.org/abs/2402.18886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging or Breaking: Impact of Intergroup Interactions on Religious Polarization](https://doi.org/10.1145/3589334.3645675) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CDRNP: Cross-Domain Recommendation to Cold-Start Users via Neural Process](https://doi.org/10.1145/3616855.3635794) | 2024 | Proceedings of the 17th ACM International Conference on Web Search and Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need](https://arxiv.org/abs/2406.03216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLLEGe: Concept Embedding Generation for Large Language Models](https://arxiv.org/abs/2403.15362) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

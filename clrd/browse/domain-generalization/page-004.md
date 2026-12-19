@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Pre-trained Speech Encoders for Spontaneous Speech Detection and Out of Domain Synthetic Speech Generalisation in Indic Languages](https://arxiv.org/abs/2608.12536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation of Randomization through Style Transfer for Enhanced Domain Generalization](https://arxiv.org/abs/2604.05616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Medical Imaging Agents via Experience-driven Self-skill Discovery](https://arxiv.org/abs/2603.05860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification](https://doi.org/10.1145/3767308.3835077) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -17,6 +20,7 @@
 | [FailBench: How Reliable are VLMs at Judging Robot Task Success?](https://arxiv.org/abs/2609.03611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment](https://doi.org/10.1145/3776574.3831199) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fake News and Rumor Detection on Social Media: A Review of Machine Learning and Deep Learning Approaches](https://doi.org/10.5281/zenodo.25033831) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace](https://arxiv.org/abs/2612.28068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Time-Varying Exponentiated Convolution Methods for Generative Direction Dependent Reverberation](https://arxiv.org/abs/2609.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FCUS-rPPG: A Fast-Converging Unsupervised Framework for Remote Photoplethysmography via Gradient Oscillation Suppression](https://arxiv.org/abs/2606.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts](https://arxiv.org/abs/2603.12912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIDAS: Multi-LLM Iterative Data-Adaptive Summarization](https://arxiv.org/abs/2608.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MingGW-MM: A 2,000-km Multi-Region, Multi-Typology, Multi-Season, Centimeter-Resolution UAV Multi-Modal Benchmark and Pretrained Checkpoints for the Ming Great Wall (Tier 1, v1.0)](https://doi.org/10.57760/sciencedb.01esr) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
-| [MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series](https://arxiv.org/abs/2611.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

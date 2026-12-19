@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Multi-Task Learning &amp; Model Fusion for Efficient Language Model Guardrailing](https://arxiv.org/abs/2504.19333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities](https://arxiv.org/abs/2509.24391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniform Kernel Prober](https://arxiv.org/abs/2502.07369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniform Loss vs. Specialized Optimization: A Comparative Analysis in Multi-Task Learning](https://arxiv.org/abs/2505.10347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniGenCoder: Merging Seq2Seq and Seq2Tree Paradigms for Unified Code Generation](https://arxiv.org/abs/2502.12490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes](https://arxiv.org/abs/2511.23332) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [United We Stand: Towards End-to-End Log-based Fault Diagnosis via Interactive Multi-Task Learning](https://arxiv.org/abs/2509.24364) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Fitting Coarse-Grained Models to Macroscopic Experimental Data via Automatic Differentiation](https://arxiv.org/abs/2411.09216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexCare: Leveraging Cross-Task Synergy for Flexible Multimodal Healthcare Prediction](https://doi.org/10.1145/3637528.3671974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Smog Clouds With Deep Learning](https://arxiv.org/abs/2410.02759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [For the Misgendered Chinese in Gender Bias Research: Multi-Task Learning with Knowledge Distillation for Pinyin Name-Gender Prediction](https://arxiv.org/abs/2405.06221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From FDG to PSMA: A Hitchhiker&#x27;s Guide to Multitracer, Multicenter Lesion Segmentation in PET/CT Imaging](https://arxiv.org/abs/2409.09478) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gait Patterns as Biomarkers: A Video-Based Approach for Classifying Scoliosis](https://arxiv.org/abs/2407.05726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gas permeability, diffusivity, and solubility in polymers: Simulation-experiment data fusion and multi-task machine learning](https://arxiv.org/abs/2406.14809) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

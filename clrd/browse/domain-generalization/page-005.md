@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MIDAS: Multi-LLM Iterative Data-Adaptive Summarization](https://arxiv.org/abs/2608.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MingGW-MM: A 2,000-km Multi-Region, Multi-Typology, Multi-Season, Centimeter-Resolution UAV Multi-Modal Benchmark and Pretrained Checkpoints for the Ming Great Wall (Tier 1, v1.0)](https://doi.org/10.57760/sciencedb.01esr) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
+| [MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series](https://arxiv.org/abs/2611.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Stethoscope-Induced Shortcuts in Respiratory Sound Classification under Federated Domain Generalization with Causality-Inspired Interventions](https://arxiv.org/abs/2605.29862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitosis Detection in the Wild: Multi-Tumor and Context-Aware Generalization in the MIDOG 2025 Challenge](https://arxiv.org/abs/2606.07368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ML-AutoResearch: Training Machine Learning Research Agents with Automatically Generated Environments](https://arxiv.org/abs/2603.17216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,6 +62,7 @@
 | [One for All: A Non-Linear Transformer can Enable Cross-Domain Generalization for In-Context Reinforcement Learning](https://arxiv.org/abs/2605.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://doi.org/10.3389/frai.2026.1807677) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the critical set of the Kirchhoff-Routh function](https://arxiv.org/abs/2612.22563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://doi.org/10.1109/aim65483.2026.11657905) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,6 +179,7 @@
 | [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Domain Generalization under Divergent Marginal and Conditional Distributions](https://arxiv.org/abs/2602.02015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models](https://arxiv.org/abs/2612.22626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts](https://arxiv.org/abs/2612.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Out-of-Distribution Stochastic Optimization](https://arxiv.org/abs/2604.20147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models](https://arxiv.org/abs/2608.05903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward](https://arxiv.org/abs/2608.12220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SD-MAR: Multi-image Analytical Reasoning via Synthetic Data and Reinforcement Learning](https://arxiv.org/abs/2607.14333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Searching for Robust Augmentations to Improve Out-of-Domain Generalization in Dermoscopic Skin Cancer Classification](https://arxiv.org/abs/2607.26765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing Radio: From Zero RF Priors to Explainable Modulation Recognition with Vision Language Models](https://arxiv.org/abs/2601.13157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing What Execution Needs: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation](https://arxiv.org/abs/2611.09794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [See Through the Noise: Improving Domain Generalization in Gaze Estimation](https://arxiv.org/abs/2604.16562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Segment Anything In-Context via Visual Demonstrations](https://arxiv.org/abs/2611.29896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SegReg: Latent Space Regularization for Improved Medical Image Segmentation](https://arxiv.org/abs/2602.23509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Policy Distillation via Capability-Selective Subspace Projection](https://arxiv.org/abs/2605.22675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -192,7 +192,7 @@
 | [Anomaly Detection Utilizing a Riemann Metric for Robust Myoelectric Pattern Recognition](https://arxiv.org/abs/2406.16927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A novel spatial-frequency domain network for zero-shot incremental learning](https://arxiv.org/abs/2402.07216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmenting Prototype Network with TransMix for Few-shot Hyperspectral Image Classification](https://arxiv.org/abs/2401.11724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Contrastive Loss for Self-Training](https://doi.org/10.1007/978-3-031-70371-3_1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Contrastive Loss for Self-Training](https://doi.org/10.1007/978-3-031-70371-3_1) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition](https://arxiv.org/abs/2412.02228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning](https://arxiv.org/abs/2405.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Known Clusters: Probe New Prototypes for Efficient Generalized Class Discovery](https://arxiv.org/abs/2404.08995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

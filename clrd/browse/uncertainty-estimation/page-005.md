@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disk Wind Feedback from High-mass Protostars. V. Application of Multi-Modal Machine Learning to Characterize Outflow Properties](https://doi.org/10.3847/1538-4357/ae50fa) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dispersive estimation of the LO hadronic contribution to the muon ${g-2}$: fitting incompatible ${e^+e^-}$ data](https://arxiv.org/abs/2607.06352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dissecting Training-Free Uncertainty Estimation in Multimodal Large Language Models](https://arxiv.org/abs/2609.22206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distill-Belief: Closed-Loop Inverse Source Localization and Characterization in Physical Fields](https://arxiv.org/abs/2604.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling Image Prototypes for Guided Test-Time Adaptation](https://arxiv.org/abs/2609.09737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Interactive Conformal Prediction for Multi-Agent Systems](https://arxiv.org/abs/2611.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Conformal Prediction for Markov Processes](https://arxiv.org/abs/2605.24848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Process Reward Models: Calibrated Prediction of Future Rewards via Conditional Optimal Transport](https://arxiv.org/abs/2605.06785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Stability of Tangent-Linearized Gaussian Inference on Smooth Manifolds](https://doi.org/10.1109/lra.2026.3692358) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Distribution-Aware Conformal Prediction: A Framework for generating efficient prediction intervals for time series](https://arxiv.org/abs/2605.26569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distribution-Free Conformal Prediction for Steel Fatigue Strength: Marginal Validity Is Not Enough](https://arxiv.org/abs/2608.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distribution-free disk regression (DFDR) with the Poincaré metric: applications to astigmatism data](https://arxiv.org/abs/2612.20990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Probabilistic Environmental Control Barrier Functions with Application to Adaptive Cruise Control](https://arxiv.org/abs/2611.20689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Robust Predict-Then-Optimize in Function Spaces](https://arxiv.org/abs/2602.08215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation](https://arxiv.org/abs/2605.19779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -86,6 +98,7 @@
 | [Epistemic Uncertainty Is Not the Reducible Kind](https://arxiv.org/abs/2606.12646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Error Aware Distribution Prediction for Lightweight Implicit Neural Representations](https://arxiv.org/abs/2607.10068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count](https://arxiv.org/abs/2612.23455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Uncertainty in Galaxy Morphology Classification](https://arxiv.org/abs/2608.08398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -189,18 +202,5 @@
 | [Full Conformal Prediction under Stochastic Non-Conformity Measure](https://arxiv.org/abs/2606.28730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-data accuracy with fewer labels for training and fine-tuning machine-learning force fields](https://arxiv.org/abs/2607.14486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Expansion Tallies of Matrix Operators for Prediction for Integrated Autocorrelation Time in Batch Monte Carlo: an Analytic 2D Scattering Chain Benchmark](https://arxiv.org/abs/2607.10758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters](https://arxiv.org/abs/2612.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors](https://arxiv.org/abs/2602.03119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Function-Space Empirical Bayes Regularisation with Student&#x27;s t Priors](https://arxiv.org/abs/2602.22015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Function-Space Priors for Bayesian Neural ODEs with Application to Vessel Trajectory Prediction](https://doi.org/10.1109/case69030.2026.11704443) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Gammapy v2.0: An upgrade of the Python package for gamma-ray astronomy](https://doi.org/10.1051/0004-6361/202662000) | 2026 | Astronomy and Astrophysics | — | — | Metadata verified | metadata_api |
-| [GATTA: Graph Active Learning with Test-Time Augmentation](https://arxiv.org/abs/2608.15084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian behaviors and stochastic data-driven control](https://arxiv.org/abs/2607.15949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Joint Embeddings For Self-Supervised Representation Learning](https://arxiv.org/abs/2603.26799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Process Decorrelation for Spatiotemporal Deep Learning-Based Snow Water Equivalent Prediction](https://arxiv.org/abs/2609.22182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Processes for Implicit Calibration of an RGB–Thermal Multi-Camera System](https://doi.org/10.3390/s26247853) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
-| [Gaussian Process Prior Variational Autoencoder for Endoscopic Videos](https://arxiv.org/abs/2606.19908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Friction Coefficient Estimation via Material Embedding and Proxy Interaction Modeling](https://arxiv.org/abs/2604.24188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Conformal Predictive Systems Under Distributional Shifts](https://arxiv.org/abs/2606.11044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Evidential Deep Learning: From a Bayesian Perspective](https://arxiv.org/abs/2605.25599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Hierarchical Conformal Prediction](https://arxiv.org/abs/2608.15500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative and Nonparametric Approaches for Conditional Distribution Estimation: Methods, Perspectives, and Comparative Evaluations](https://arxiv.org/abs/2601.22650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

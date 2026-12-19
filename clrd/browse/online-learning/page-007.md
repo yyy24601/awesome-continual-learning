@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Digital Twin Channel-Enabled Online Resource Allocation for 6G: Principle, Architecture and Application](https://arxiv.org/abs/2507.19974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminative Feature Feedback with General Teacher Classes](https://arxiv.org/abs/2510.07245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DISPATCH -- Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents](https://arxiv.org/abs/2511.17915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Associative Memory via Online Convex Optimization](https://arxiv.org/abs/2509.22321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Dynamic Associative Memory via Online Convex Optimization](https://arxiv.org/abs/2511.23347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Forgetting-factor Regret-based Online Optimization over Undirected Connected Networks](https://arxiv.org/abs/2503.21498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Online Economic Dispatch with Time-Varying Coupled Inequality Constraints](https://arxiv.org/abs/2512.16241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributionally-Constrained Adversaries in Online Learning](https://arxiv.org/abs/2506.10293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DK-SLAM: Monocular Visual SLAM with Deep Keypoint Learning, Tracking and Loop-Closing](https://doi.org/10.3390/app15147838) | 2025 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DMA: Online RAG Alignment with Human Feedback](https://arxiv.org/abs/2511.04880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do We Need Transformers to Play FPS Video Games?](https://arxiv.org/abs/2504.17891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Draft, Verify, and Improve: Toward Training-Aware Speculative Decoding](https://arxiv.org/abs/2510.05421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Adaptivity: Universal Algorithms for Minimizing the Adaptive Regret of Convex Functions](https://arxiv.org/abs/2508.00392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Modeling and Efficient Data-Driven Optimal Control for Micro Autonomous Surface Vehicles](https://arxiv.org/abs/2509.06882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamics in Two-Sided Attention Markets: Objective, Optimization, and Control](https://arxiv.org/abs/2509.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficiency, Feasibility, and Incentive-Awareness in Constrained Online Resource Allocation](https://arxiv.org/abs/2507.09473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Algorithms for Learning and Compressing Monophonic Halfspaces in Graphs](https://arxiv.org/abs/2506.23186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Online Learning in Stabilized Linear Dynamical Games with Adversarial Disturbances](https://arxiv.org/abs/2506.18814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of a panoply of quantum objects](https://doi.org/10.1007/s42484-025-00300-5) | 2025 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning of Counter Categories and Ratings in PvP Games](https://arxiv.org/abs/2502.03998) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Danger Avoidance for Complex Structures of Musculoskeletal Humanoids and Its Applications](https://doi.org/10.1109/humanoids47582.2021.9555792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Deceptive Policies under Intermittent Observation](https://arxiv.org/abs/2509.14453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Functional Principal Component Analysis for Multidimensional Functional Data](https://arxiv.org/abs/2505.02131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of HTN Methods for integrated LLM-HTN Planning](https://arxiv.org/abs/2511.12901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Interaction Dynamics with Dual Model Predictive Control for Multi-Agent Systems Using Gaussian Processes](https://doi.org/10.23919/acc63710.2025.11107883) | 2025 | American Control Conference (ACC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Learning of Modular Bayesian Deep Receivers: Single-Step Adaptation with Streaming Data](https://arxiv.org/abs/2511.06045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Nonlinear Parametric Models under Non-smooth Regularization using EKF and ADMM](https://arxiv.org/abs/2503.01282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Optimal Sequential Testing Policies](https://arxiv.org/abs/2509.03707) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Whittle Indices for Restless Bandits with Non-Stationary Transition Kernels](https://arxiv.org/abs/2506.18186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning to accelerate nonlinear PDE solvers: applied to multiphase porous media flow](https://arxiv.org/abs/2504.18414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning to Rank under Corruption: A Robust Cascading Bandits Approach](https://arxiv.org/abs/2511.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Multiple Fairness Regularizers via Graph-Structured Feedback](https://arxiv.org/abs/2508.14311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Probing for Sequential User-Centric Selection](https://doi.org/10.3233/faia251181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OnlineMate: An LLM-Based Multi-Agent Companion System for Cognitive Support in Online Learning](https://arxiv.org/abs/2509.14803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

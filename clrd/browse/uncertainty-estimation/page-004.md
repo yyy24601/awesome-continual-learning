@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Confidence Calibration Across Spam-Email Detector Families](https://doi.org/10.5281/zenodo.24858835) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Confidence Calibration Across Tiling Configurations in Sliced Object Detection](https://arxiv.org/abs/2612.01706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
+| [Confidence Calibration for Multimodal LLMs: An Empirical Study through Medical VQA](https://arxiv.org/abs/2606.19950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence Calibration in Large Language Models](https://arxiv.org/abs/2605.23909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration of Deep Learning Systems](https://arxiv.org/abs/2608.12100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration of Large Language Models in Kazakh: code, spelling variants and model predictions](https://doi.org/10.5281/zenodo.25181025) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Confidence calibration of one-shot object detectors using base class temperature transfer](https://doi.org/10.1038/s41598-026-83130-0) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
@@ -27,6 +32,7 @@
 | [Conformal Cascade: Distribution-Free Accuracy Guarantees for Multi-Tier LLM Inference](https://arxiv.org/abs/2607.25018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal confidence intervals with an application to small area estimation](https://arxiv.org/abs/2608.02766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynamics](https://doi.org/10.1109/lcsys.2026.3746351) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](https://arxiv.org/abs/2612.23665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Graph Prediction with Z-Gromov-Wasserstein Distances](https://arxiv.org/abs/2603.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConformalHDC: Uncertainty-Aware Hyperdimensional Computing with Application to Neural Decoding](https://arxiv.org/abs/2602.21446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Individual Treatment Effect Estimation under Networked Interference](https://arxiv.org/abs/2609.15254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,12 +64,15 @@
 | [Conformal Prediction for Nonparametric Instrumental Regression](https://arxiv.org/abs/2603.25509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Offensive Security](https://doi.org/10.1007/978-3-032-15120-9_14) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Regression with Clipped Outcomes](https://arxiv.org/abs/2607.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Reliable Visual Place Recognition](https://arxiv.org/abs/2612.26890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains](https://arxiv.org/abs/2603.00924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for uncertainties in the neutron star equation of state](https://doi.org/10.1103/15zm-3bll) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Prediction Intervals with Tail-Specific Guarantees](https://arxiv.org/abs/2606.18199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction of Complier Individual Treatment Effects with Survival Data](https://arxiv.org/abs/2612.25390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Regions for Continuous-Time Trajectories under Random Sampling](https://arxiv.org/abs/2608.29559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Sets for Instance Segmentation](https://arxiv.org/abs/2602.10045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Through the Lens of Hypothesis Testing: Universality, Impossibility, and Optimality](https://arxiv.org/abs/2608.27310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction Under Calibration Data Leakage in Language Models](https://arxiv.org/abs/2612.27189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction via Transported Beta Laws](https://arxiv.org/abs/2605.19024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction with Macro-Coverage Guarantees](https://arxiv.org/abs/2606.28598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction with Nested Modality Masks](https://arxiv.org/abs/2612.02928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,6 +97,7 @@
 | [ConRad: Efficient Conformal Prediction for Radiomics](https://arxiv.org/abs/2607.08084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CONRep: Uncertainty-Aware Vision-Language Report Drafting Using Conformal Prediction](https://doi.org/10.1007/s10278-026-02179-5) | 2026 | Journal of Imaging Informatics in Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conservative Query and Adaptive Regularization for Offline RL Under Uncertainty Estimation](https://arxiv.org/abs/2607.19199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving](https://arxiv.org/abs/2612.21567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constellation Design and System Analysis for Sensing-assisted Vehicular Communications](https://arxiv.org/abs/2611.40561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Weighted Bayesian Bootstrap](https://arxiv.org/abs/2606.04237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining the Low-$p_T$ $η/π^0$ Ratio for Direct-Photon Analyses with Blast-Wave Fits to $π$, $K$, and $p$ Spectra](https://doi.org/10.1103/g5b3-6fdk) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +144,7 @@
 | [Data-driven characterization of spatiotemporal chaos using ensemble reservoir computing](https://arxiv.org/abs/2604.12809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven optimal trajectory tracking control for under-actuated autonomous underwater vehicles](https://doi.org/10.1080/00207179.2026.2777411) | 2026 | International Journal of Control | — | — | Metadata verified | metadata_api |
 | [Data-Driven Priors for Uncertainty-Aware Risk Prediction of Clinical Deterioration using Multimodal Data](https://arxiv.org/abs/2603.08459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability](https://arxiv.org/abs/2612.25131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven stochastic reduced-order modeling of parametrized dynamical systems](https://arxiv.org/abs/2601.10690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Stochastic VRP: Integration of Forecast Duration into Optimization for Utility Workforce Management](https://doi.org/10.1016/j.ejco.2026.100132) | 2026 | EURO Journal on Computational Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeALR: Decoupled Audio-Latent Optimization with Acoustic Backtracking for Test-Time Reasoning](https://arxiv.org/abs/2611.15439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Disentangling History and Propagation Dependencies in Cross-Subject Knee Contact Stress Prediction Using a Shared MeshGraphNet Backbone](https://doi.org/10.1088/1873-4030/ae9b0d) | 2026 | Medical Engineering &amp;amp; Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangling mixed neutron fields: multi-source identification from few detected events](https://arxiv.org/abs/2607.21543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Model and Human Data Uncertainty in Apparent Facial Age Estimation](https://arxiv.org/abs/2607.16378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disk Wind Feedback from High-mass Protostars. V. Application of Multi-Modal Machine Learning to Characterize Outflow Properties](https://doi.org/10.3847/1538-4357/ae50fa) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dispersive estimation of the LO hadronic contribution to the muon ${g-2}$: fitting incompatible ${e^+e^-}$ data](https://arxiv.org/abs/2607.06352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dissecting Training-Free Uncertainty Estimation in Multimodal Large Language Models](https://arxiv.org/abs/2609.22206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distill-Belief: Closed-Loop Inverse Source Localization and Characterization in Physical Fields](https://arxiv.org/abs/2604.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Image Prototypes for Guided Test-Time Adaptation](https://arxiv.org/abs/2609.09737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Interactive Conformal Prediction for Multi-Agent Systems](https://arxiv.org/abs/2611.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Conformal Prediction for Markov Processes](https://arxiv.org/abs/2605.24848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Process Reward Models: Calibrated Prediction of Future Rewards via Conditional Optimal Transport](https://arxiv.org/abs/2605.06785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Stability of Tangent-Linearized Gaussian Inference on Smooth Manifolds](https://doi.org/10.1109/lra.2026.3692358) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Distribution-Aware Conformal Prediction: A Framework for generating efficient prediction intervals for time series](https://arxiv.org/abs/2605.26569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distribution-Free Conformal Prediction for Steel Fatigue Strength: Marginal Validity Is Not Enough](https://arxiv.org/abs/2608.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

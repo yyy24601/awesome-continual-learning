@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [YUV20K: A Complexity-Driven Benchmark and Trajectory-Aware Alignment Model for Video Camouflaged Object Detection](https://doi.org/10.1007/s44267-026-00132-2) | 2026 | Visual Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ZAS-SQL: Distilling Rules from Failures for Zero-Shot Text-to-SQL](https://arxiv.org/abs/2606.08245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials](https://arxiv.org/abs/2602.22251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zenons Demon and the Denial of Domain-Generality for Transformer-Based Computational Models of Human Behavior](https://arxiv.org/abs/2608.12396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Generalizable Graph Anomaly Detection with Mixture of Riemannian Experts](https://arxiv.org/abs/2602.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children&#x27;s ASR](https://arxiv.org/abs/2611.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [3DLabelProp: Geometric-Driven Domain Generalization for LiDAR Semantic Segmentation in Autonomous Driving](https://arxiv.org/abs/2501.14605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A bag of tricks for real-time Mitotic Figure detection](https://arxiv.org/abs/2508.19804) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Brief Review for Compression and Transfer Learning Techniques in DeepFake Detection](https://doi.org/10.1109/dsp65409.2025.11074886) | 2025 | 25th International Conference on Digital Signal Processing (DSP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ActAlign: Zero-Shot Fine-Grained Video Classification via Language-Guided Sequence Alignment](https://arxiv.org/abs/2506.22967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Foundation Vision-Language Models to Medical Diagnosis via Query-Driven Expert Bridging](https://arxiv.org/abs/2505.21698) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Exploring Task-Solving Paradigm for Generalized Cross-Domain Face Anti-Spoofing via Reinforcement Fine-Tuning](https://arxiv.org/abs/2506.21895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Face4FairShifts: A Large Image Benchmark for Fairness and Robust Learning across Visual Domains](https://arxiv.org/abs/2509.00658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Face, Whole-Person, and Object Classification in a Unified Space Via The Interleaved Multi-Domain Identity Curriculum](https://arxiv.org/abs/2511.19846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair Domain Generalization: An Information-Theoretic View](https://arxiv.org/abs/2507.05823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software](https://arxiv.org/abs/2512.21348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedAlign: Federated Domain Generalization with Cross-Client Feature Alignment](https://arxiv.org/abs/2501.15486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedBook: A Unified Federated Graph Foundation Codebook with Intra-domain and Inter-domain Knowledge Modeling](https://arxiv.org/abs/2510.07755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDAG: Federated Domain Adversarial Generation Towards Generalizable Medical Image Analysis](https://arxiv.org/abs/2501.13967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDAPL: Toward Client-Private Generalization in Federated Learning](https://arxiv.org/abs/2509.23688) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Deconfounding and Debiasing Learning for Out-of-Distribution Generalization](https://arxiv.org/abs/2505.04979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Domain Generalization with Latent Space Inversion](https://arxiv.org/abs/2512.10224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Out-of-Distribution Generalization: A Causal Augmentation View](https://arxiv.org/abs/2504.19882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

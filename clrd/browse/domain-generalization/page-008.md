@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fair Domain Generalization: An Information-Theoretic View](https://arxiv.org/abs/2507.05823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software](https://arxiv.org/abs/2512.21348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedAlign: Federated Domain Generalization with Cross-Client Feature Alignment](https://arxiv.org/abs/2501.15486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedBook: A Unified Federated Graph Foundation Codebook with Intra-domain and Inter-domain Knowledge Modeling](https://arxiv.org/abs/2510.07755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDAG: Federated Domain Adversarial Generation Towards Generalizable Medical Image Analysis](https://arxiv.org/abs/2501.13967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDAPL: Toward Client-Private Generalization in Federated Learning](https://arxiv.org/abs/2509.23688) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Deconfounding and Debiasing Learning for Out-of-Distribution Generalization](https://arxiv.org/abs/2505.04979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Domain Generalization with Latent Space Inversion](https://arxiv.org/abs/2512.10224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Out-of-Distribution Generalization: A Causal Augmentation View](https://arxiv.org/abs/2504.19882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Self-supervised Domain Generalization for Label-efficient Polyp Segmentation](https://arxiv.org/abs/2502.07951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEDEXCHANGE: Bridging the Domain Gap in Federated Object Detection for Free](https://arxiv.org/abs/2509.10503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHUG: Federated Heterogeneous Unsupervised Generalization for Remote Physiological Measurements](https://arxiv.org/abs/2510.12132) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Multi-Domain Explainability of Preferences](https://arxiv.org/abs/2505.20088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Granularity Feature Calibration via VFM for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2508.03007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2508.05008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Machine Learning Can Predict Videoconference Fluidity and Enjoyment](https://doi.org/10.1109/icassp49660.2025.10889480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](https://arxiv.org/abs/2502.14191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Source Collaborative Style Augmentation and Domain-Invariant Learning for Federated Domain Generalization](https://arxiv.org/abs/2505.10152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Source COVID-19 Detection via Variance Risk Extrapolation](https://arxiv.org/abs/2506.23208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MyGO: Memory Yielding Generative Offline-consolidation for Lifelong Learning Systems](https://arxiv.org/abs/2508.21296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nature Language Model: Deciphering the Language of Nature for Scientific Discovery](https://arxiv.org/abs/2502.07527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating High Dimensional Concept Space with Metalearning](https://arxiv.org/abs/2508.01948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NavMoE: Hybrid Model- and Learning-based Traversability Estimation for Local Navigation via Mixture of Experts](https://arxiv.org/abs/2509.12747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Negative Entity Suppression for Zero-Shot Captioning with Synthetic Images](https://arxiv.org/abs/2511.08909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

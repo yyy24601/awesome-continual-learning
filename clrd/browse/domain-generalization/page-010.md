@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Text-conditioned State Space Model For Domain-generalized Change Detection Visual Question Answering](https://arxiv.org/abs/2508.08974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Text-Driven Causal Representation Learning for Source-Free Domain Generalization](https://arxiv.org/abs/2507.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Textual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3746027.3755772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The 1st Solution for CARE Liver Task Challenge 2025: Contrast-Aware Semi-Supervised Segmentation with Domain Generalization and Test-Time Adaptation](https://arxiv.org/abs/2510.04243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The analogy theorem in Hoare logic](https://arxiv.org/abs/2510.03685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Avengers: A Simple Recipe for Uniting Smaller Language Models to Challenge Proprietary Giants](https://arxiv.org/abs/2505.19797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation](https://arxiv.org/abs/2504.04196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Finer the Better: Towards Granular-aware Open-set Domain Generalization](https://arxiv.org/abs/2511.16979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The geometric Sen morphism is the unique lift of the Kodaira--Spencer morphism](https://arxiv.org/abs/2512.09669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Geometry of Cortical Computation: Manifold Disentanglement and Predictive Dynamics in VCNet](https://arxiv.org/abs/2508.02995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Item-Writing Flaws on Difficulty and Discrimination in Item Response Theory](https://arxiv.org/abs/2503.10533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The ORCA Benchmark: Evaluating Real-World Calculation Accuracy in Large Language Models](https://arxiv.org/abs/2511.02589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

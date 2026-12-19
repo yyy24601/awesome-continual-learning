@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal Machine Learning Can Predict Videoconference Fluidity and Enjoyment](https://doi.org/10.1109/icassp49660.2025.10889480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](https://arxiv.org/abs/2502.14191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Collaborative Style Augmentation and Domain-Invariant Learning for Federated Domain Generalization](https://arxiv.org/abs/2505.10152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source COVID-19 Detection via Variance Risk Extrapolation](https://arxiv.org/abs/2506.23208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MyGO: Memory Yielding Generative Offline-consolidation for Lifelong Learning Systems](https://arxiv.org/abs/2508.21296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nature Language Model: Deciphering the Language of Nature for Scientific Discovery](https://arxiv.org/abs/2502.07527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating High Dimensional Concept Space with Metalearning](https://arxiv.org/abs/2508.01948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NavMoE: Hybrid Model- and Learning-based Traversability Estimation for Local Navigation via Mixture of Experts](https://arxiv.org/abs/2509.12747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Negative Entity Suppression for Zero-Shot Captioning with Synthetic Images](https://arxiv.org/abs/2511.08909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuGen: Amplifying the &#x27;Neural&#x27; in Neural Radiance Fields for Domain Generalization](https://arxiv.org/abs/2505.06894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuralCrop: Combining physics and machine learning for improved crop modelling](https://arxiv.org/abs/2512.20177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeurIPS 2024 ML4CFD Competition: Results and Retrospective Analysis](https://arxiv.org/abs/2506.08516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Testing for Spillovers in Resource Conservation: Evidence from a Natural Field Experiment](https://arxiv.org/abs/2508.04371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Modality Generalization for Medical Image Segmentation](https://arxiv.org/abs/2502.19671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Modification: Inverse Domain Transformation for Robust Perception](https://arxiv.org/abs/2512.13454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-conditioned State Space Model For Domain-generalized Change Detection Visual Question Answering](https://arxiv.org/abs/2508.08974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-Driven Causal Representation Learning for Source-Free Domain Generalization](https://arxiv.org/abs/2507.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Textual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3746027.3755772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The 1st Solution for CARE Liver Task Challenge 2025: Contrast-Aware Semi-Supervised Segmentation with Domain Generalization and Test-Time Adaptation](https://arxiv.org/abs/2510.04243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The analogy theorem in Hoare logic](https://arxiv.org/abs/2510.03685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Avengers: A Simple Recipe for Uniting Smaller Language Models to Challenge Proprietary Giants](https://arxiv.org/abs/2505.19797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation](https://arxiv.org/abs/2504.04196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Finer the Better: Towards Granular-aware Open-set Domain Generalization](https://arxiv.org/abs/2511.16979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The geometric Sen morphism is the unique lift of the Kodaira--Spencer morphism](https://arxiv.org/abs/2512.09669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

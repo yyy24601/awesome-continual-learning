@@ -122,6 +122,7 @@
 | [A domain decomposition online-learning-enhanced nonlinear elimination preconditioner](https://arxiv.org/abs/2607.17723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarially Batched Online Learning](https://arxiv.org/abs/2611.17500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Dynamical Theory of LoRA in Continual Learning](https://arxiv.org/abs/2609.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions](https://arxiv.org/abs/2612.28113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A First-Order Gradient Approach for the Connectivity Optimization of Markov Chains](https://doi.org/10.1109/tac.2025.3601492) | 2026 | IEEE Transactions on Automatic Control | — | — | Metadata verified | metadata_api |
 | [A forward-only scheme for online learning of proposal distributions in particle filters](https://arxiv.org/abs/2601.16089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Further Efficient Algorithm with Best-of-Both-Worlds Guarantees for $m$-Set Semi-Bandit Problem](https://arxiv.org/abs/2603.11764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Black-Box Comparator-Adaptive Network Regret](https://arxiv.org/abs/2611.31032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bounded Coupled AI Learning Dynamics in Tri-Hierarchical Drone Swarms](https://arxiv.org/abs/2603.20333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BRAVR: An AP-Assisted Online DRL Mechanism for Interactive VR Bitrate Adaptation over Wi-Fi](https://arxiv.org/abs/2606.24389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

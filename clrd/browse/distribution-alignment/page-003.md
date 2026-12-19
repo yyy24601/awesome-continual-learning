@@ -21,6 +21,7 @@
 | [Assessing LLM Reliability on Temporally Recent Open-Domain Questions](https://arxiv.org/abs/2602.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRA-Net: Anatomy-Specific Transfer and Representation Alignment for Drug-Induced Sleep Endoscopy Segmentation](https://arxiv.org/abs/2607.21370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic transportation cost of the optimal matching subject to different boundary conditions](https://arxiv.org/abs/2611.17066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asynchronous Joint Distribution Alignment: A New Domain Confusion Mechanism for Fault Transfer Diagnosis](https://doi.org/10.1109/tmech.2026.3669233) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
 | [A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models](https://arxiv.org/abs/2609.04409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Temporal Spatial Minimax Rate for Smoothly-Varying Distributions in Wasserstein Space](https://arxiv.org/abs/2606.07325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Test for Treatment Heterogeneity under a Distributional Difference-in-Difference Framework](https://arxiv.org/abs/2606.21840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -30,7 +31,7 @@
 | [Attained convex certificates for optimal boundary mass caps](https://doi.org/10.5281/zenodo.25058934) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Attention-Guided Flow-Matching for Sparse 3D Geological Generation](https://arxiv.org/abs/2604.09700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attribution Markets: A Fisher-Market Formulation for Fractional Credit Assignment Between Planned Tasks and Performed Actions](https://arxiv.org/abs/2607.20694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A UAV-based feature selection and distribution alignment framework for improving cross-year estimation of winter wheat plant nitrogen content](https://doi.org/10.1071/cp26148) | 2026 | Australian Journal of Agricultural Research | — | — | Metadata verified | metadata_api |
+| [A UAV-based feature selection and distribution alignment framework for improving cross-year estimation of winter wheat plant nitrogen content](https://doi.org/10.1071/cp26148) | 2026 | Crop &amp;amp; Pasture Science | — | — | Metadata verified | metadata_api |
 | [A Unified Approach for Computing Wasserstein Barycenters of Discrete and Continuous Measures](https://arxiv.org/abs/2605.11270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting](https://arxiv.org/abs/2604.05629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Geometric Framework for Developmental Analysis of Spatial Transcriptomic Data](https://arxiv.org/abs/2608.15306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,6 +117,7 @@
 | [CADEN: An Enhanced Cross-dataset Anatomy-aware Distribution-alignment Ensemble Model for Alzheimer&#x27;s Disease Detection and Staging from MRI](https://doi.org/10.22266/ijies2026.1130.13) | 2026 | International journal of intelligent engineering and systems | — | — | Metadata verified | metadata_api |
 | [Caffarelli&#x27;s Interior W^{2,p} Theory for the Monge–Ampère Equation](https://doi.org/10.5281/zenodo.25156171) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Calibrating Generative Flows through Regional Probability Matching](https://arxiv.org/abs/2610.16780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators](https://arxiv.org/abs/2612.28139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating Tabular Anomaly Detection via Optimal Transport](https://arxiv.org/abs/2602.06810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology](https://arxiv.org/abs/2611.34300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Canonicalized Stable-List Replay for Private Federated Continual Learning over Language-Model Embeddings](https://arxiv.org/abs/2606.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Conservation of Short-term Flows: Signed Optimal Transport](https://arxiv.org/abs/2608.17363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistent pricing of bivariate interest rate exotics via constrained Schrödinger optimal transport](https://arxiv.org/abs/2607.15952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained and Composite Sampling via Proximal Sampler](https://arxiv.org/abs/2602.14478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Density Estimation via Optimal Transport](https://arxiv.org/abs/2601.06830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained optimal transport with applications to large matching markets](https://arxiv.org/abs/2604.02559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

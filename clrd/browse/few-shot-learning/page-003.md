@@ -180,6 +180,7 @@
 | [Are In-Context Images Worth 10 Dimensions?](https://arxiv.org/abs/2609.37659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Seismic Foundation Models More Than Glorified Feature Extractors?](https://arxiv.org/abs/2610.38003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are We Really Doing Few-Shot Learning? A Critical Examination of Pre-Training Assumptions](https://arxiv.org/abs/2609.10851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto Cite: A Multi-Agent Web Application for Automated Academic Literature Search and Citation Generation](https://doi.org/10.26418/icosin.2026.2) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Automated Test Suite Enhancement Using Large Language Models with Few-shot Prompting](https://doi.org/10.1145/3794763.3794828) | 2026 | Proceedings of the  34th IEEE/ACM International Conference on Program Comprehension | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network](https://arxiv.org/abs/2603.12659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach](https://arxiv.org/abs/2608.18017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAST-CKT: Chaos-Aware Spatio-Temporal and Cross-City Knowledge Transfer for Traffic Flow Prediction](https://arxiv.org/abs/2602.05133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2026 | AgriEngineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CBR-to-SQL: Rethinking Retrieval-based Text-to-SQL using Case-based Reasoning in the Healthcare Domain](https://arxiv.org/abs/2603.05569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Rewards in Universal Learning for Contextual Bandits](https://arxiv.org/abs/2302.07186) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Algorithm Design for Online Meta-Learning with Task Boundary Detection](https://arxiv.org/abs/2302.00857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alloprof: a new French question-answer education dataset and its use in an information retrieval case study](https://arxiv.org/abs/2302.07738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An analysis of the technology acceptance model in understanding university students behavioral intention to use metaverse technologies](https://arxiv.org/abs/2302.02176) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Approximate Method for Online Convolutional Dictionary Learning](https://arxiv.org/abs/2301.10583) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Online Prediction of Host Workloads Using Pruned GRU Neural Nets](https://arxiv.org/abs/2303.16601) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Ensemble Semi-Supervised Adaptive Resonance Theory Model with Explanation Capability for Pattern Classification](https://doi.org/10.1109/tetci.2023.3285932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An improved regret analysis for UCB-N and TS-N](https://arxiv.org/abs/2305.04093) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Nonstochastic Control Approach to Optimization](https://arxiv.org/abs/2301.07902) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Approximate non-linear model predictive control with safety-augmented neural networks](https://doi.org/10.1109/tcst.2025.3590268) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reinforcement Learning Framework for Online Speaker Diarization](https://arxiv.org/abs/2302.10924) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Set of Essentials for Online Learning : CSE-SET](https://arxiv.org/abs/2303.14621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Analysis of Nonstochastic Delayed Feedback for Combinatorial Semi-Bandits, Linear Bandits, and MDPs](https://arxiv.org/abs/2305.08629) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aux-Drop: Handling Haphazard Inputs in Online Learning Using Auxiliary Dropouts](https://arxiv.org/abs/2303.05155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandit Online Learning in Merely Coherent Games with Multi-Point Pseudo-Gradient Estimate](https://arxiv.org/abs/2303.16430) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Best-of-Three-Worlds Linear Bandit Algorithm with Variance-Adaptive Regret Bounds](https://arxiv.org/abs/2302.12370) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binding-and-folding recognition of an intrinsically disordered protein using online learning molecular dynamics](https://arxiv.org/abs/2302.10348) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
