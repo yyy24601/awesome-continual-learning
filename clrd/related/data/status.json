@@ -1,26 +1,27 @@
 {
-  "bulk_raw_rows": 55822,
+  "bulk_raw_rows": 58012,
   "catalog_format": "catalog_shards/*.jsonl",
   "checked_this_run": {
-    "Crossref": 25
+    "Crossref": 25,
+    "arXiv": 7
   },
   "core_identity_review": 27,
   "core_linked": 1129,
   "discovery": [],
   "errors": {},
-  "exact_verified": 44803,
-  "identity_review": 1175,
-  "mechanism_records": 21637,
-  "overlap": 2167,
+  "exact_verified": 45159,
+  "identity_review": 1182,
+  "mechanism_records": 21846,
+  "overlap": 2187,
   "raw_seed_records": 5245,
-  "records": 45671,
-  "rrl_records": 26201,
+  "records": 46027,
+  "rrl_records": 26368,
   "topics": {
     "bayesian-learning": {
-      "exact_verified": 1376,
+      "exact_verified": 1380,
       "library": "Mechanism",
       "priority": 1,
-      "records": 1376
+      "records": 1380
     },
     "covariance-estimation": {
       "exact_verified": 825,
@@ -29,28 +30,28 @@
       "records": 825
     },
     "distribution-alignment": {
-      "exact_verified": 2062,
+      "exact_verified": 2088,
       "library": "Mechanism",
       "priority": 1,
-      "records": 2176
+      "records": 2202
     },
     "domain-adaptation": {
-      "exact_verified": 2848,
+      "exact_verified": 2868,
       "library": "RRL",
       "priority": 1,
-      "records": 2932
+      "records": 2952
     },
     "domain-generalization": {
-      "exact_verified": 1913,
+      "exact_verified": 1922,
       "library": "RRL",
       "priority": 0,
-      "records": 1913
+      "records": 1922
     },
     "expert-routing": {
-      "exact_verified": 2251,
+      "exact_verified": 2271,
       "library": "Mechanism",
       "priority": 0,
-      "records": 2267
+      "records": 2287
     },
     "federated-learning": {
       "exact_verified": 3570,
@@ -59,34 +60,34 @@
       "records": 3766
     },
     "few-shot-learning": {
-      "exact_verified": 1861,
+      "exact_verified": 1864,
       "library": "RRL",
       "priority": 0,
-      "records": 1883
+      "records": 1886
     },
     "gradient-conflict": {
-      "exact_verified": 1666,
+      "exact_verified": 1668,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1666
+      "records": 1668
     },
     "graph-learning": {
-      "exact_verified": 2889,
+      "exact_verified": 2904,
       "library": "RRL",
       "priority": 2,
-      "records": 2889
+      "records": 2904
     },
     "information-theory": {
-      "exact_verified": 1326,
+      "exact_verified": 1329,
       "library": "Mechanism",
       "priority": 1,
-      "records": 1327
+      "records": 1330
     },
     "meta-learning": {
-      "exact_verified": 2017,
+      "exact_verified": 2022,
       "library": "RRL",
       "priority": 0,
-      "records": 2025
+      "records": 2030
     },
     "metric-learning": {
       "exact_verified": 424,
@@ -95,10 +96,10 @@
       "records": 460
     },
     "model-compression": {
-      "exact_verified": 1668,
+      "exact_verified": 1689,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1676
+      "records": 1697
     },
     "model-merging": {
       "exact_verified": 1128,
@@ -107,73 +108,73 @@
       "records": 1280
     },
     "multi-task-learning": {
-      "exact_verified": 1837,
+      "exact_verified": 1840,
       "library": "RRL",
       "priority": 0,
-      "records": 1918
+      "records": 1921
     },
     "online-learning": {
-      "exact_verified": 2172,
+      "exact_verified": 2188,
       "library": "RRL",
       "priority": 1,
-      "records": 2184
+      "records": 2200
     },
     "parameter-efficient-adaptation": {
-      "exact_verified": 1784,
+      "exact_verified": 1800,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1870
+      "records": 1886
     },
     "prototype-learning": {
-      "exact_verified": 1080,
+      "exact_verified": 1083,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1080
+      "records": 1083
     },
     "reinforcement-learning": {
-      "exact_verified": 2922,
+      "exact_verified": 2978,
       "library": "RRL",
       "priority": 2,
-      "records": 2922
+      "records": 2978
     },
     "representation-learning": {
-      "exact_verified": 2210,
+      "exact_verified": 2248,
       "library": "Mechanism",
       "priority": 0,
-      "records": 2210
+      "records": 2248
     },
     "representation-similarity": {
-      "exact_verified": 1147,
+      "exact_verified": 1157,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1147
+      "records": 1157
     },
     "self-supervised-learning": {
-      "exact_verified": 2764,
+      "exact_verified": 2797,
       "library": "RRL",
       "priority": 1,
-      "records": 2764
+      "records": 2797
     },
     "transfer-learning": {
-      "exact_verified": 2391,
+      "exact_verified": 2401,
       "library": "RRL",
       "priority": 0,
-      "records": 2413
+      "records": 2423
     },
     "transferability-estimation": {
-      "exact_verified": 1038,
+      "exact_verified": 1039,
       "library": "Mechanism",
       "priority": 0,
-      "records": 1057
+      "records": 1058
     },
     "uncertainty-estimation": {
-      "exact_verified": 2047,
+      "exact_verified": 2113,
       "library": "Mechanism",
       "priority": 0,
-      "records": 2058
+      "records": 2124
     }
   },
-  "updated_utc": "2026-12-19T10:16:48.708035+00:00",
+  "updated_utc": "2026-12-20T10:21:29.568399+00:00",
   "version": "2.0",
   "warning": "Candidate topic tags and exact metadata are not full-text or novelty verification. Counts overlap across topics and libraries."
 }
