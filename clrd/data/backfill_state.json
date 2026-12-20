@@ -10,6 +10,16 @@
       "sources": "dblp,semantic",
       "start": "2026-01-01"
     },
+    "monthly-2026-07": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-07-31",
+      "last_attempt_utc": "2026-12-20T10:17:02.713402+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-07-01"
+    },
     "monthly-2026-08": {
       "complete": false,
       "completed_offsets": [],
