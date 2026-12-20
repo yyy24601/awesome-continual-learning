@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Language-Based Augmentation to Address Shortcut Learning in Object Goal Navigation](https://doi.org/10.1109/irc59093.2023.00007) | 2023 | Seventh IEEE International Conference on Robotic Computing (IRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-GCN: A Dynamically Weighted Loss Minimization Method for Dealing with the Data Imbalance in Graph Neural Networks](https://doi.org/10.21428/594757db.0041f830) | 2023 | Proceedings of the Canadian Conference on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimization of Lightweight Malware Detection Models For AIoT Devices](https://doi.org/10.1109/wf-iot58464.2023.10539588) | 2023 | IEEE 9th World Forum on Internet of Things (WF-IoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Genetic Algorithm-Based Support Vector Machine Approach for Intelligent Usability Assessment of m-Learning Applications](https://doi.org/10.1155/2022/1609757) | 2022 | Mobile Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FIGR: Few-shot Image Generation with Reptile](https://arxiv.org/abs/1901.02199) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples](https://arxiv.org/abs/1903.03096) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-Meta: Automated Gradient Based Meta Learner Search](https://arxiv.org/abs/1806.06927) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Context Adaptation via Meta-Learning](https://arxiv.org/abs/1810.03642) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dataset Creation and Baseline Models for Sexism Detection in Hausa](https://arxiv.org/abs/2510.27038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepAndes: A Self-Supervised Vision Foundation Model for Multi-Spectral Remote Sensing Imagery of the Andes](https://doi.org/10.1109/jstars.2025.3619423) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Learning for Cross-Domain Few-Shot Visual Recognition: A Survey](https://doi.org/10.1145/3718362) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detail Reinforcement Diffusion Model: Augmentation Fine-Grained Visual Categorization in Few-Shot Conditions](https://doi.org/10.1109/tetci.2024.3403915) | 2025 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Malicious Source Code in PyPI Packages with LLMs: Does RAG Come in Handy?](https://doi.org/10.1145/3756681.3757042) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Chip Learning via Transformer In-Context Learning](https://doi.org/10.1109/aicas64808.2025.11173092) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning](https://arxiv.org/abs/2501.16720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

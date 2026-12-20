@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter-Efficient Adaptation of SAM3 for Prompt-Driven Surgical Concept Segmentation](https://arxiv.org/abs/2607.23694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net](https://arxiv.org/abs/2612.22134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parameter-Efficient Adaptation of Self-supervised Vision Backbones Survives Distribution Shift in Radar Micro-Doppler HAR](https://arxiv.org/abs/2611.25874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of Time Series Foundation Models for Electrical Load Forecasting](https://arxiv.org/abs/2610.28200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of Vision-Language Backbones for Blind Image Quality Assessment under Content-Disjoint Evaluation](https://arxiv.org/abs/2606.02002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Conciseness Adaptation: Differentiable Length Control for Concise Clinical Reasoning in Smaller Language Models](https://arxiv.org/abs/2611.17128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter Efficient Continual Learning for Sparse Event-Based Transformers](https://arxiv.org/abs/2608.26720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Domain Adaptation of Physics-Informed Self-Attention based GNNs for AC Power Flow Prediction](https://arxiv.org/abs/2602.18227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-efficient Dual-encoder Architecture with Differentiable Choquet Integral Fusion for Underwater Acoustic Classification](https://arxiv.org/abs/2606.02341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter Efficient Fine-tuning for Domain-specific Gastrointestinal Disease Recognition](https://arxiv.org/abs/2604.10451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Fine-Tuning for Medical Text Summarization: A Comparative Study of Lora, Prompt Tuning, and Full Fine-Tuning](https://doi.org/10.5121/csit.2026.160601) | 2026 | NLP &amp;amp; Text Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter-Efficient Fine-Tuning for Spiking Point Cloud Models](https://arxiv.org/abs/2607.29048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient fine-tuning of a billion-parameter vision model improves dairy cattle behavior classification under a 1:98 train-to-test ratio](https://doi.org/10.21203/rs.3.rs-11307306/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Parameter-Efficient Fine-Tuning of DINOv2 for Large-Scale Font Classification](https://arxiv.org/abs/2602.13889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Fine-Tuning of Foundation Models for Liver Tumor Segmentation in CT](https://doi.org/10.1117/12.3087835) | 2026 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -71,6 +83,7 @@
 | [Predicting What Answer Engines Cite: Open Decision Models, Rerankers and a Distilled 4B Student on Ten Engines under Controlled Retrieval](https://arxiv.org/abs/2610.38090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PREFACE: Separating Shared Corrections from Prefix Conditioning in PEFT](https://arxiv.org/abs/2611.18987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preference-Aligned LoRA Merging: Preserving Subspace Coverage and Addressing Directional Anisotropy](https://arxiv.org/abs/2603.26299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preference-based suppression of post-1960 physics in a small open language model: a negative-result pilot](https://doi.org/10.21203/rs.3.rs-12138555/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Prefix-Tuning for Arbitrary Output Sequences on Pretrained Transformers](https://arxiv.org/abs/2610.24123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.03160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preventing Rank Collapse in Federated Low-Rank Adaptation with Client Heterogeneity](https://arxiv.org/abs/2602.13486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +111,7 @@
 | [Prune, Don&#x27;t Rebuild: Efficiently Tuning $α$-Reachable Graphs for Nearest Neighbor Search](https://arxiv.org/abs/2602.08097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSK at SemEval-2026 Task 9: Multilingual Polarization Detection Using Ensemble Gemma Models with Synthetic Data Augmentation](https://arxiv.org/abs/2605.05159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsychoSafe: Eliciting Psychologically-Informed Refusals in Large Language Models](https://arxiv.org/abs/2606.09697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PTLM: Progressive Fine-tuning of Large Language Models for Transportation in Smart City](https://doi.org/10.4271/2026-99-3216) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | metadata_api |
 | [Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models](https://arxiv.org/abs/2611.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QLoRA Fine-Tuning of Ministral LLM for Sequence-to-Function Protein Annotation](https://arxiv.org/abs/2609.24538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QMUL_AK at AISA-ArabicFC: Schema-Constrained Function Calling with ALLaM](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.203) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -190,17 +204,3 @@
 | [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia](https://arxiv.org/abs/2603.19931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SALT: State-Aligned Low-Rank Transfer for Single-Temporal Cross-Dataset Structural Localization in Remote Sensing](https://arxiv.org/abs/2611.17077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM3-LoRA: Parameter-Efficient Adaptation of a Concept-Promptable Foundation Model for Multi-Class Structural Defect Segmentation](https://arxiv.org/abs/2609.00469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SaMA: Morpho Adaptation via Asymmetric Expansion of Kronecker Product](https://arxiv.org/abs/2611.04462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAM+D: Parameter-Efficient Dimensional Lifting of SAM-Family Models via Depth-Routed LoRA and Depth Shifting](https://arxiv.org/abs/2607.29033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups](https://arxiv.org/abs/2612.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Same Rank, Different Needs: Rethinking LoRA Redistribution in Federated Learning](https://arxiv.org/abs/2611.23742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAPE: Sandwich Adapters for Parameter Efficiency in Large Language Model Fine-Tuning](https://arxiv.org/abs/2608.15360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SARVIA: Fast-Adapting the Strong SAR Foundation Models That Are Already in Your MLLMs](https://arxiv.org/abs/2611.22273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Variational Bayesian Fine-Tuning of LLMs via Orthogonalized Low-Rank Adapters](https://arxiv.org/abs/2604.03388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale-Dependent Input Representation and Confidence Estimation for LLMs in Materials Property Prediction](https://arxiv.org/abs/2605.03515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents](https://arxiv.org/abs/2611.16744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCALE-LoRA: Auditing Post-Retrieval LoRA Composition with Residual Merging and View Reliability](https://arxiv.org/abs/2605.01429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ScalingAttention: Discovering Intrinsic Sparse Attention Topology for Video Diffusion Transformers](https://arxiv.org/abs/2606.23019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Audio Models Efficiently: Joint Optimization of Scale, Resolution, Adaptation, Precision, and Sparsity](https://arxiv.org/abs/2606.22790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Clinical Judgment to Evaluate Medical AI](https://arxiv.org/abs/2609.12822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling DoRA: High-Rank Adaptation via Factored Norms and Fused Kernels](https://arxiv.org/abs/2603.22276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

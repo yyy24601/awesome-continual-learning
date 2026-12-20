@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MARD: A Multi-Agent Framework for Robust Android Malware Detection](https://arxiv.org/abs/2604.25264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation](https://arxiv.org/abs/2611.00941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MD-ProTector: Positioning Multiple Data-Driven Prototypes for LLM-Generated Text Detection](https://arxiv.org/abs/2608.10459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MFMD-YOLOv8: an enhanced detection framework for traditional Mongolian furniture motifs](https://doi.org/10.1038/s40494-026-03244-6) | 2026 | npj Heritage Science | — | — | Metadata verified | metadata_api |
 | [MIDAS: Multi-LLM Iterative Data-Adaptive Summarization](https://arxiv.org/abs/2608.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MingGW-MM: A 2,000-km Multi-Region, Multi-Typology, Multi-Season, Centimeter-Resolution UAV Multi-Modal Benchmark and Pretrained Checkpoints for the Ming Great Wall (Tier 1, v1.0)](https://doi.org/10.57760/sciencedb.01esr) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -109,6 +116,7 @@
 | [Pixel as the Common Language: Unified Multimodal Embedding via Visual Rendering](https://arxiv.org/abs/2611.30069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Planning with Language and Generative Models: Toward General Reward-Guided Wireless Network Design](https://arxiv.org/abs/2602.00357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlantedForestVision (PFV): An Expandable Multi-Regional RGB Dataset of Planted and Anthropogenically Modified Forests for Computer Vision and Intelligent Forestry](https://doi.org/10.5281/zenodo.24975473) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Post-Transformer SO(64) Intelligence: 36.5M tok/s 10-Million-Token O(N) Attention, 100-Layer Exact Invertibility, Trained Zero-Softmax MQAR, Machine Sleep, and Stigmergic Swarms (Holon-AI Paper #5)](https://doi.org/10.5281/zenodo.25420482) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Practical MCTS-based Query Optimization: A Reproducibility Study and new MCTS algorithm for complex queries](https://arxiv.org/abs/2603.16474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicted Cortex Is Not a Domain-General Prior: A Matched-Control Audit of Brain-Encoding Features for Video Memorability](https://arxiv.org/abs/2607.16292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Causal Effects from Natural Language Queries using Structured Representations](https://arxiv.org/abs/2605.29631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,7 +141,7 @@
 | [R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles](https://arxiv.org/abs/2612.14275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFT: Data Refinement and Adaptive Distillation for Domain Fine-Tuning with Alleviated Forgetting](https://arxiv.org/abs/2606.00147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RailVQA: A Benchmark and Framework for Efficient Interpretable Visual Cognition in Automatic Train Operation](https://arxiv.org/abs/2603.27112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling](https://arxiv.org/abs/2609.39833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling](https://doi.org/10.22541/essoar.15014425/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
 | [Randomized Scores and Diverse Timbres: Augmenting Automatic Music Transcription with Online-Generated Data](https://arxiv.org/abs/2610.11197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization](https://arxiv.org/abs/2611.25834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RASR: Retrieval-Augmented Semantic Reasoning for Fake News Video Detection](https://arxiv.org/abs/2604.06687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,7 +156,6 @@
 | [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](https://arxiv.org/abs/2605.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation](https://arxiv.org/abs/2612.19192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [REFORM v1.0.0: trained plug-ins and fused maps](https://doi.org/10.5281/zenodo.25025614) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Region-aware Spatiotemporal Modeling with Collaborative Domain Generalization for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2601.15615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies](https://arxiv.org/abs/2611.00171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://arxiv.org/abs/2604.07884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReLeaf: Benchmarking Leaf Segmentation across Domains and Species](https://arxiv.org/abs/2605.03784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3767308.3835662) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SatoyamaCT: A Multi-Axis Night-IR Camera-Trap Benchmark for Monitoring Crop-Damaging Wildlife in Japanese Agroforestry](https://arxiv.org/abs/2609.30278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Token-Level Hallucination Detection in Large Language Models](https://arxiv.org/abs/2605.12384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Vision Foundation Models for Toxicologic Pathology](https://arxiv.org/abs/2610.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciDER: Scientific Data-centric End-to-end Researcher](https://arxiv.org/abs/2603.01421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciFlow: Semantic Cross Interference for Self-Supervised Optical Flow Domain Generalization](https://arxiv.org/abs/2606.29004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciFusion: Physics-Guided Compositional Diffusion for Multimodal 3D Scientific Image Generation](https://arxiv.org/abs/2610.30313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward](https://arxiv.org/abs/2608.12220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SD-MAR: Multi-image Analytical Reasoning via Synthetic Data and Reinforcement Learning](https://arxiv.org/abs/2607.14333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Searching for Robust Augmentations to Improve Out-of-Domain Generalization in Dermoscopic Skin Cancer Classification](https://arxiv.org/abs/2607.26765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

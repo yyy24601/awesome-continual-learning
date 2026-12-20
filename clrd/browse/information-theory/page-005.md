@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task-Oriented Co-Design of Communication, Computing, and Control for Edge-Enabled Industrial Cyber-Physical Systems](https://arxiv.org/abs/2503.08661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Oriented Low-Label Semantic Communication With Self-Supervised Learning](https://arxiv.org/abs/2505.19940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Oriented Semantic Compression for Localization at the Network Edge](https://arxiv.org/abs/2504.18317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text embedding models can be great data engineers](https://arxiv.org/abs/2505.14802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Algebraic Representation Transformer: Distilling Semantic Invariance from Redundant Corpora](https://doi.org/10.5281/zenodo.18064616) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Exploratory Study on the Relationship Between the Failure of Distance Metrics in High-Dimensional Space and Emergent Phenomena](https://arxiv.org/abs/2504.08807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Approximate information maximization for bandit games](https://arxiv.org/abs/2310.12563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Refining Underlying Information Framework for Monaural Speech Enhancement](https://arxiv.org/abs/2312.11201) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A robust estimator of mutual information for deep learning interpretability](https://doi.org/10.1088/2632-2153/acc444) | 2023 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Unified Framework of Graph Information Bottleneck for Robustness and Membership Privacy](https://arxiv.org/abs/2306.08604) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Renormalization](https://doi.org/10.1088/2632-2153/ad0102) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Sim-to-Real Gap from the Information Bottleneck Perspective](https://arxiv.org/abs/2305.18464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

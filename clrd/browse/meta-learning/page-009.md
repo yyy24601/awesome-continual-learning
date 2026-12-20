@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MH-1M: A 1.34 Million-Sample Comprehensive Multi-Feature Android Malware Dataset for Machine Learning, Deep Learning, Large Language Models, and Threat Intelligence Research](https://arxiv.org/abs/2511.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIMIC: Integrating Diverse Personality Traits for Better Game Testing Using Large Language Model](https://doi.org/10.1109/ase63991.2025.00012) | 2025 | 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Experts in Large Language Models](https://arxiv.org/abs/2507.11181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMformer with Adaptive Transferable Attention: Advancing Multivariate Time Series Forecasting for Environmental Applications](https://doi.org/10.1016/j.asoc.2025.114090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Agnostic Meta-Policy Optimization via Zeroth-Order Estimation: A Linear Quadratic Regulator Perspective](https://arxiv.org/abs/2503.00385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ModShift: Model Privacy via Designed Shifts](https://doi.org/10.1109/ieeeconf67917.2025.11443923) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Motion Adaptation Across Users and Tasks for Exoskeletons via Meta-Learning](https://arxiv.org/abs/2509.13736) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [A Moreau Envelope Approach for LQR Meta-Policy Estimation](https://doi.org/10.1109/cdc56724.2024.10885883) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Benchmark for Few-Shot Semantic Segmentation in the Era of Foundation Models](https://arxiv.org/abs/2401.11311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Strong Baseline for Molecular Few-Shot Learning](https://arxiv.org/abs/2404.02314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Structured Review of Literature on Uncertainty in Machine Learning &amp; Deep Learning](https://arxiv.org/abs/2406.00332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Study on Stock Forecasting Using Deep Learning and Statistical Models](https://arxiv.org/abs/2402.06689) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Few-Shot Learning on Graphs: from Meta-Learning to Pre-Training and Prompt Learning](https://arxiv.org/abs/2402.01440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Machine Learning Techniques for Improving Global Navigation Satellite Systems](https://doi.org/10.1186/s13634-024-01167-7) | 2024 | EURASIP Journal on Advances in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Survey of Offline and Online Learning-Based Algorithms for Multirotor UAVs](https://doi.org/10.3390/drones8040116) | 2024 | Drones | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

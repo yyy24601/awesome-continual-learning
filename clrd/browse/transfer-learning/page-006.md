@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging biological sequence language models for taxonomic classification and regulatory engineering in non-model microbes](https://doi.org/10.3389/fmicb.2026.2024933) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
+| [Leveraging Convolutional Sparse Autoencoders for Robust Movement Classification from Low-Density sEMG](https://doi.org/10.1038/s41598-026-47492-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Leveraging High-Activity Post-Therapeutic I-131 Scans for Deep Learning Reconstruction of Extremely Sparse Planar Images in Differentiated Thyroid Cancer](https://arxiv.org/abs/2611.12044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Natural Language Processing and Machine Learning for Evidence-Based Food Security Policy Decision-Making in Data-Scarce Making](https://arxiv.org/abs/2603.20425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LEViL: Label-Efficient Video Learning via Zero-Shot Distillation over VLM-Generated Pseudo-Label Spaces](https://arxiv.org/abs/2606.21358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving](https://arxiv.org/abs/2603.03765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiFUSE: Frequency-Spatial Unified Self-Supervised Pretraining for Liver Disease Analysis on Non-contrast CT](https://arxiv.org/abs/2610.18243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LightHybridNet: A Lightweight Hybrid Deep Learning Framework for Efficient Multi-Label Ophthalmic Disease Classification in Imbalanced Fundus Images](https://arxiv.org/abs/2610.20671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Transfer Learning for DRL-Based Energy-Aware Cluster-Head Selection under Scenario Shifts in Wireless Sensor Networks](https://doi.org/10.1051/e3sconf/202676700067) | 2026 | E3S Web of Conferences | — | — | Metadata verified | metadata_api |
@@ -70,7 +77,7 @@
 | [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MolGraphBench: A Benchmark of GNN Architectures for Molecular Regression Tasks](https://arxiv.org/abs/2602.20573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Motor compound fault diagnosis using an attention-based cross-talk architecture](https://arxiv.org/abs/2610.25893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets](https://arxiv.org/abs/2612.13268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer](https://arxiv.org/abs/2608.01604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Power Line Detection in Point Clouds with Point-SAM and RANSAC](https://arxiv.org/abs/2611.21438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PP-Net: A Hybrid Physical-Prior Neural Network for Scattered Light Removal in Biomedical Images on Embedded Devices](https://arxiv.org/abs/2609.26474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Precise assessment model for adolescent epiphyseal closure status based on multimodal fusion deep learning](https://doi.org/10.1186/s12880-026-03167-5) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
-| [PRECOCIAL: Pretraining with Code Curriculums via Iterative Search for Accelerated Learning](https://arxiv.org/abs/2610.24970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Deep Neural Network Training Outcomes from Early Training Telemetry](https://arxiv.org/abs/2608.03709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Steel Fatigue Life from Micrographs Using Physics-Informed Deep Learning](https://arxiv.org/abs/2607.28695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Therapeutic Outcome via Aligning Patient-Specific Knowledge Graph and Gene-Level Perturbation Representations](https://arxiv.org/abs/2607.04557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prediction of paediatric pneumonia using neural networks.](https://doi.org/10.21203/rs.3.rs-12088831/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

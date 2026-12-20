@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WPG-MoE: Weak-Prior-Guided Dense Mixture-of-Experts for User-Level Social Media Depression Detection](https://arxiv.org/abs/2607.04350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://doi.org/10.21203/rs.3.rs-11961883/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Xiaomi-TabLDM: A Tabular Foundation Model Technical Report](https://arxiv.org/abs/2609.03880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Xing-Audio4.0-ASR Technical Report](https://arxiv.org/abs/2612.01575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XShare: Collaborative in-Batch Expert Sharing for Faster MoE Inference](https://arxiv.org/abs/2602.07265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YOTOnet: Zero-Shot Cross-Domain Fault Diagnosis via Domain-Conditioned Mixture of Experts](https://arxiv.org/abs/2605.04528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation](https://arxiv.org/abs/2605.04992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://arxiv.org/abs/2611.40926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Yuan3.0 Flash: An Open Multimodal Large Language Model for Enterprise Applications](https://arxiv.org/abs/2601.01718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Yuan3.0 Ultra: A Trillion-Parameter Enterprise-Oriented MoE LLM](https://arxiv.org/abs/2601.14327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZAYA1-8B Technical Report](https://arxiv.org/abs/2605.05365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZAYA1-VL-8B Technical Report](https://arxiv.org/abs/2605.08560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zenith: Scaling up Ranking Models for Billion-scale Livestreaming Recommendation](https://arxiv.org/abs/2601.21285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZERA v4.2: Four-Layer Co-Evolution, Cross-Runtime DeltaNet Parity, and Fail-Closed Safety Gates for Local 16 GB MoE Browser Agents](https://doi.org/10.5281/zenodo.25285054) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding](https://arxiv.org/abs/2612.16465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ZeRO-Prefill: Zero Redundancy Overheads in MoE Prefill Serving](https://arxiv.org/abs/2605.02960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zeta: Dual Whitening for Matrix Optimization via Coordinate-Adaptive Preconditioning](https://arxiv.org/abs/2606.14187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zeta-zero gaps: under RH, a lower bound with exponent 0.990 for the mean miss, reduced to one open bound for a signed sum](https://doi.org/10.5281/zenodo.25341258) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [ZipCCL: Efficient Lossless Data Compression of Communication Collectives for Accelerating LLM Training](https://doi.org/10.1145/3789240.3829204) | 2026 | Proceedings of the ACM SIGCOMM  Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZONOS2 Technical Report](https://arxiv.org/abs/2606.24320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Çok Dilli MoE Modellerinde Unutma Riskinin Kullanım Önceliklerine Göre Yönetimi](https://doi.org/10.5281/zenodo.24992485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Большие языковые модели в здравоохранении: технологические аспекты и применение в российской медицине](https://doi.org/10.18720/spbpu/2/id26-478) | 2026 | Electronic Library of Peter the Great Polytechnic University | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Entropy-Regularized Optimal Transport for Time-Varying Multi-Agent Coverage Control](https://arxiv.org/abs/2609.09829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Envelopes of upper bounds for nonbinary constant-weight and constant-composition codes](https://arxiv.org/abs/2609.23869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Environmental Control Extends Beyond Quantum Dephasing in Exciton Energy Transfer](https://arxiv.org/abs/2608.23423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EpiFormer: Learning Antigen-Antibody Interactions for Epitope Prediction via Geometric Deep Learning](https://arxiv.org/abs/2606.04154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equality in all-exponent coupling bounds for Riesz capacity](https://doi.org/10.5281/zenodo.25030630) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Equilibrium with Differentiated Products as the Quantile Function of the Economy](https://arxiv.org/abs/2612.14045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivalence of optimal transport problems to regularization on the family of f-divergences](https://doi.org/10.1109/isit62367.2026.11653750) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ERA26-RES-3237 Impact of chronodisruption on blood pressure variability among prevalent hemodialysis patients in Egypt](https://doi.org/10.1093/ndt/gfag160.1898) | 2026 | Nephrology Dialysis Transplantation | — | — | Metadata verified | metadata_api |
+| [Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models](https://arxiv.org/abs/2604.16481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ergodic Optimization with Linear Constraints](https://arxiv.org/abs/2608.02435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ergodic Trajectory Design by Learned Pushforward Maps: Provable Coverage via Conditional Flow Matching](https://arxiv.org/abs/2605.13063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes](https://arxiv.org/abs/2611.34280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,6 +27,7 @@
 | [Exact Common Information and Exact Channel Synthesis for Correlated Gaussian Sources](https://arxiv.org/abs/2608.26012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Optimal Transport by Matching](https://arxiv.org/abs/2610.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact regions for the symmetrized Blest coefficient](https://arxiv.org/abs/2611.08026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact zero-point coefficient for the three-dimensional Coulomb Levy–Lieb functional](https://doi.org/10.5281/zenodo.25312924) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Existence, Equivalence, and Convergence of Unbalanced Optimal Transport](https://arxiv.org/abs/2610.41321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Existence of periodic measure-valued solutions to the nonlocal continuity equation via optimal transport](https://arxiv.org/abs/2602.19692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Existence of $q$-Bass martingales in the semidiscrete setting](https://arxiv.org/abs/2607.15872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Gromov-Wasserstein Distillation for Inductive Multi-View Embedding](https://arxiv.org/abs/2609.40047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gromov Wasserstein Optimal Transport for Semantic Correspondences](https://arxiv.org/abs/2602.03105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://arxiv.org/abs/2611.41506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guerra Interpolation and Optimal Transport: Kantorovich Bounds, Brenier Maps and the Replicon](https://arxiv.org/abs/2611.18373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guidance Without Labels: Flow Matching from Coupled Gaussian Mixtures](https://arxiv.org/abs/2610.16654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates](https://doi.org/10.1145/3767308.3836357) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HamFormer: A Hamiltonian Flow-based SE(3)-Transformer for Conformation Optimization](https://arxiv.org/abs/2611.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harmonicity and the geodesic rule for topological defects](https://arxiv.org/abs/2612.21989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HARMONIC-KGR: Hierarchical attention with resonance modeling for optimal navigation and information consolidation in knowledge graph-enhanced recommendations](https://doi.org/10.1016/j.asej.2026.104557) | 2026 | Ain Shams Engineering Journal | — | — | Metadata verified | metadata_api |
-| [Harnessing Heterogeneous Data for Conditional Optimization via Optimal Transport](https://arxiv.org/abs/2607.19761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HaRP: High Dynamic Range Photosequencing through Dual Reversed Shutter Scanning](https://arxiv.org/abs/2609.28439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hausdorff dimension of the singular set in optimal transport](https://arxiv.org/abs/2610.28228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

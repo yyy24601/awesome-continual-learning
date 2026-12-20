@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scaling Vision Foundation Models for Toxicologic Pathology](https://arxiv.org/abs/2610.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SciDER: Scientific Data-centric End-to-end Researcher](https://arxiv.org/abs/2603.01421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SciFlow: Semantic Cross Interference for Self-Supervised Optical Flow Domain Generalization](https://arxiv.org/abs/2606.29004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SciFusion: Physics-Guided Compositional Diffusion for Multimodal 3D Scientific Image Generation](https://arxiv.org/abs/2610.30313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward](https://arxiv.org/abs/2608.12220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SD-MAR: Multi-image Analytical Reasoning via Synthetic Data and Reinforcement Learning](https://arxiv.org/abs/2607.14333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Searching for Robust Augmentations to Improve Out-of-Domain Generalization in Dermoscopic Skin Cancer Classification](https://arxiv.org/abs/2607.26765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing Radio: From Zero RF Priors to Explainable Modulation Recognition with Vision Language Models](https://arxiv.org/abs/2601.13157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing What Execution Needs: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation](https://arxiv.org/abs/2611.09794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [See Through the Noise: Improving Domain Generalization in Gaze Estimation](https://arxiv.org/abs/2604.16562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,7 +75,7 @@
 | [Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms](https://arxiv.org/abs/2601.20131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TDSL: Text-Guided Dual-Stream Learning with CLIP for Generalized Multimodal Face Anti-Spoofing](https://arxiv.org/abs/2612.12860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teach Me After You Learn It: Lookahead Self-Distillation for RLVR](https://arxiv.org/abs/2610.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes](https://arxiv.org/abs/2612.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes](https://arxiv.org/abs/2612.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Test Time Training for Supervised Causal Learning](https://arxiv.org/abs/2605.30015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Training for Zero-Resource Dense Retrieval Reranking](https://arxiv.org/abs/2606.01070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TexSketch: Bringing Texture-Aware Colorization to Sketches](https://arxiv.org/abs/2607.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,6 +155,8 @@
 | [Understanding Data Augmentation under Label Noise](https://arxiv.org/abs/2610.27701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding the Out-of-Distribution Generalization of Chain-of-Thought Reasoning in LLMs](https://arxiv.org/abs/2611.06438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.1186/s13321-026-01360-w) | 2026 | Journal of Cheminformatics | — | — | Conflict | metadata_api |
+| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.6084/m9.figshare.c.8923879) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale](https://arxiv.org/abs/2608.24863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniRM: A Universal Large Model for Multiband 3D Radio Map Construction](https://arxiv.org/abs/2612.21531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It](https://arxiv.org/abs/2604.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control](https://arxiv.org/abs/2607.03964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XAI-MeD: Explainable Knowledge Guided Neuro-Symbolic Framework for Domain Generalization and Rare Class Detection in Medical Imaging](https://arxiv.org/abs/2601.02008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments](https://arxiv.org/abs/2604.18484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [X-Palm: Paired Multispectral-to-Smartphone Dataset for Cross-Domain Palmprint Authentication](https://arxiv.org/abs/2606.08437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XPASS-Vis: A Dataset for Cross-Domain Personalized Image Aesthetic Assessment](https://arxiv.org/abs/2606.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XrayClaw: Cooperative-Competitive Multi-Agent Alignment for Trustworthy Chest X-ray Diagnosis](https://arxiv.org/abs/2604.02695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XSearch: Explainable Code Search via Concept-to-Code Alignment](https://doi.org/10.1145/3832095) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [XSeg: A Large-scale X-ray Contraband Segmentation Benchmark For Real-World Security Screening](https://arxiv.org/abs/2604.03706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Yanasse: Finding New Proofs from Deep Vision&#x27;s Analogies, Part 1](https://arxiv.org/abs/2604.17229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

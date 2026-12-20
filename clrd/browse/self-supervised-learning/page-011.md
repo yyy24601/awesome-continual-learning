@@ -4,6 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantic Reranking at Inference Time for Hard Examples in Rhetorical Role Labeling](https://arxiv.org/abs/2605.18007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Retrieval for Product Search in E-Commerce](https://arxiv.org/abs/2606.01504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Routing Framework for Multi-Domain Telecom Intent-Based Networking](https://arxiv.org/abs/2610.24487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-MedRef: Semi-Supervised Medical Referring Image Segmentation with Cross-Modal Alignment](https://arxiv.org/abs/2605.15720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-supervised medical image segmentation via hybrid pseudo-labeling contrastive learning and dynamic bidirectional displacement](https://doi.org/10.1088/1402-4896/aec814) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
+| [Semi-Supervised Sound Event Detection with Conditional Mixup and Embedding-Level Contrastive Loss](https://doi.org/10.1109/smc63593.2026.11789083) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SenCos-GEM: SENet-Calibrated and Law-of-Cosines-Constrained Geometry-Enhanced Molecular Representation for Property Prediction](https://arxiv.org/abs/2607.20551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sensor-Conditioned Representation Learning via Scene-Relevant Observation Quotients](https://arxiv.org/abs/2606.16210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sentence Splitter: Uncovering Latent Factual Structure for Self-Supervised Learning](https://arxiv.org/abs/2607.19845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SentZero: An Enhanced Sentence-Centric Vision-Language Pretraining for Multi-Task Zero-Shot Chest X-Ray Analysis](https://arxiv.org/abs/2609.34479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Separate supervision of semantic features in vision-language learning for lung nodules on computed tomography](https://arxiv.org/abs/2612.08171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SepRQ : Self-Supervised Speech Mixture Representation Learning via Mask-Free, Multi-Scale Source Separation](https://arxiv.org/abs/2610.04690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequence-to-Sequence Refinement for EEND-VC Diarization with a Shared Encoder](https://arxiv.org/abs/2611.02709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SEROA: Stable Encrypted-Traffic Representation and Online Adaptation for Service-Aware Networks](https://arxiv.org/abs/2611.07550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seven Sources of Physical AI Capability Formation](https://arxiv.org/abs/2609.09627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Gaussianization: What Gaussian Regularizers Certify About Contrastive Learning, and What They Miss](https://arxiv.org/abs/2610.10299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Representation Learning for Contrastive and Ranking Objectives: Population Targets and Minimax-Optimal Transfer](https://arxiv.org/abs/2612.25860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sharp Regret Bounds and a Task-Covariance Correction for Spectral Representation Learning](https://arxiv.org/abs/2609.15825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shortcut Learning in Geospatial Foundation Model Embeddings for Cross-Disaster Damage Assessment](https://arxiv.org/abs/2610.13766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network](https://arxiv.org/abs/2610.29158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning](https://arxiv.org/abs/2610.21087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal-Aware Contrastive Latent Spaces for Anomaly Detection](https://arxiv.org/abs/2603.25794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signed-Graph Recommendation as Structural Consistency Maximization](https://arxiv.org/abs/2607.05952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SignSeek: Learning Transferable Representations for Sign Dictionary Retrieval](https://arxiv.org/abs/2609.03695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Silhouette Loss: Differentiable Global Structure Learning for Deep Representations](https://arxiv.org/abs/2604.08573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity Choice and Negative Scaling in Supervised Contrastive Learning for Deepfake Audio Detection](https://arxiv.org/abs/2604.26057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity search generalisation in contrastive learning with InfoNCE loss](https://arxiv.org/abs/2607.09405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimOPD: Relational Knowledge Transfer for On-Policy Distillation](https://arxiv.org/abs/2610.23306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple Network Graph Comparative Learning](https://arxiv.org/abs/2601.10150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,6 +70,7 @@
 | [SpecTM: Spectral Targeted Masking for Trustworthy Foundation Models](https://doi.org/10.1109/igarss60577.2026.11731247) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spectral Aliasing Pretext: A novel task for Self-Supervised fault diagnosis in rotating machinery](https://arxiv.org/abs/2608.05705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Disentanglement and Enhancement: A Dual-domain Contrastive Framework for Representation Learning](https://doi.org/10.1145/3774904.3792528) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Spectral Ghost in Representation Learning: A Unified View from Component Analysis to Self-Supervised Learning](https://arxiv.org/abs/2601.20154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Reversal: Counteracting Singular Value Bias for Graph Prompting](https://arxiv.org/abs/2609.32143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral-Spatial Contrastive Learning Framework for Regression on Hyperspectral Data](https://arxiv.org/abs/2602.10745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -140,6 +168,7 @@
 | [TimeWorld: Towards Action-Conditioned Multimodal World Models for Time Series Forecasting](https://arxiv.org/abs/2610.34797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinySSL: Distilled Self-Supervised Pretraining for Sub-Megabyte MCU Models](https://arxiv.org/abs/2605.08241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [T-MOR: Learning Motion-Aware Skeleton Representations for Human Action Recognition](https://doi.org/10.1109/icme66108.2026.11791651) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](https://arxiv.org/abs/2612.29421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TopoCL: Topological Contrastive Learning for Medical Imaging](https://arxiv.org/abs/2603.14647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topological Feasibility Guarantees for Differentiable Predictive Control](https://arxiv.org/abs/2608.10332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Driven Transferability Estimation of Medical Foundation Models for Segmentation](https://doi.org/10.1007/978-3-032-38082-1_62) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
@@ -175,32 +204,3 @@
 | [Training Vision Transformers to Focus: Emergence of Spatial Attention Head Specialization](https://arxiv.org/abs/2611.11890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Dynamics in Self-Supervised Learning Latent Space for Audio Deepfake Detection](https://arxiv.org/abs/2608.13817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI](https://arxiv.org/abs/2601.00516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TrajGANR: Trajectory-Centric Urban Multimodal Learning via Geospatially Aligned Neural Representations](https://arxiv.org/abs/2605.06990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transcending the Annotation Bottleneck: AI-Powered Discovery in Biology and Medicine](https://doi.org/10.1007/978-3-032-17216-7_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransECG-SSL: Hybrid Self-Supervised Representation Learning for ECG Arrhythmia Classification](https://arxiv.org/abs/2610.35378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TreeGaussian: Tree-Guided Cascaded Contrastive Learning for Hierarchical Consistent 3D Gaussian Scene Segmentation and Understanding](https://arxiv.org/abs/2604.03309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TriFit: Trimodal Fusion with Protein Dynamics for Mutation Fitness Prediction](https://arxiv.org/abs/2604.12026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRIMMER: A New Paradigm for Video Summarization through Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2605.01659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trimodal Glioma Representation Alignment via Volumetric Contrastive Learning](https://arxiv.org/abs/2606.14568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TripletAD: Weakly Supervised Anomaly Detection in Embedding Space with Rare Anomalies and Scarce Labels](https://arxiv.org/abs/2611.10352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust-SSL: Additive-Residual Selective Invariance for Robust Aerial Self-Supervised Learning](https://arxiv.org/abs/2604.21349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ttda704 at SemEval-2026 Task 4: Modeling Narrative Structures via Pseudonymization and Multi-View Sentence Alignment](https://arxiv.org/abs/2606.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TTF-Net: tri-plane text fusion network for renal structure and kidney calculi segmentation in veterinary CT images](https://doi.org/10.3389/fvets.2026.1989208) | 2026 | Frontiers in Veterinary Science | — | — | Metadata verified | metadata_api |
-| [TT-VidT: Decoupling the Temporal Axis for Efficient Motion-Centric Video Pretraining](https://arxiv.org/abs/2609.33419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TumorXAI: Self-Supervised Deep Learning Framework for Explainable Brain MRI Tumor Classification](https://arxiv.org/abs/2605.01999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TVT-PAPD: Pathology-Aware Prototype Distillation for Self-Supervised Whole Slide Image Classification](https://arxiv.org/abs/2607.10406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwinGate: Stateful Defense against Decompositional Jailbreaks in Untraceable Traffic via Asymmetric Contrastive Learning](https://arxiv.org/abs/2604.27861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwinPurify: Purifying gene expression data to reveal tumor-intrinsic transcriptional programs via self-supervised learning](https://arxiv.org/abs/2601.18640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two Global Crops Suffice: Locating Semantic Emergence in DINO-Style Self-Supervised Learning](https://arxiv.org/abs/2609.28187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Stage Few-Shot Image Classification Based on Multimodal Fusion and Dynamic Hard Negative Sample Contrastive Learning Fine-Tuning](https://doi.org/10.21203/rs.3.rs-11956125/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Type-IV Code Clone Detection via Layer-Wise Non-Contrastive Representation Learning](https://arxiv.org/abs/2609.17338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UG-UMRE: Uncertainty-Guided Modality Augmentation and Distributional Calibration for Unified Multimodal Relation Extraction](https://doi.org/10.1145/3767308.3835772) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [UiAs: User-Independent 3D Facial Anti-Spoofing via Multi-modal Wireless Signals](https://arxiv.org/abs/2608.29084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ultrasound-CLIP: Semantic-Aware Contrastive Pre-training for Ultrasound Image-Text Understanding](https://arxiv.org/abs/2604.01749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ultrasound Vision-Language Alignment via Contrastive Learning](https://arxiv.org/abs/2605.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ULTRAS -- Unified Learning of Transformer Representations for Audio and Speech Signals](https://arxiv.org/abs/2604.06702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UMAP Is Spectral Clustering on the Fuzzy Nearest-Neighbor Graph](https://arxiv.org/abs/2602.11662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNATE: UNsupervised ATomic Embedding for crystal structures property prediction](https://arxiv.org/abs/2605.25866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Open World Regularization for Fair Self-Supervised Learning](https://arxiv.org/abs/2607.22149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation](https://arxiv.org/abs/2611.04689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

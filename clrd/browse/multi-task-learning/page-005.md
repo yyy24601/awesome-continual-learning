@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoupling Scene Perception and Ego Status: A Multi-Context Fusion Approach for Enhanced Generalization in End-to-End Autonomous Driving](https://arxiv.org/abs/2511.13079) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepC4: Deep Conditional Census-Constrained Clustering for Large-scale Multitask Spatial Disaggregation of Urban Morphology](https://arxiv.org/abs/2507.22554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-ray Classification](https://arxiv.org/abs/2505.23595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deepfake Detection via Knowledge Injection](https://arxiv.org/abs/2503.02503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Enabled Segmentation, Classification and Risk Assessment of Cervical Cancer](https://arxiv.org/abs/2505.15505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deeply Supervised Multi-Task Autoencoder for Biological Brain Age estimation using three dimensional T$_1$-weighted magnetic resonance imaging](https://arxiv.org/abs/2508.01565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [MMSRARec: Summarization and Retrieval Augumented Sequential Recommendation Based on Multimodal Large Language Model](https://arxiv.org/abs/2512.20916) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging via Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2512.21288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Momentum-integrated Multi-task Stock Recommendation with Converge-based Optimization](https://arxiv.org/abs/2509.10461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monotonic Transformation Invariant Multi-task Learning](https://arxiv.org/abs/2509.23948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning](https://arxiv.org/abs/2505.22694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [More diverse more adaptive: Comprehensive Multi-task Learning for Improved LLM Domain Adaptation in E-commerce](https://arxiv.org/abs/2504.08002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Proposal Refinement for Few-Shot Object Detection](https://arxiv.org/abs/2606.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging](https://arxiv.org/abs/2609.13340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoRAG: Prototype-Based Retrieval Augmentation for Few-Shot Fine-Grained Remote Sensing Object Detection](https://arxiv.org/abs/2609.05953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Learning-Based Few-Shot Segmentation for Low-Light Crack on Concrete Structures](https://arxiv.org/abs/2601.13059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Memory-Guided Training-Free Anomaly Classification and Localization in Prenatal Ultrasound](https://arxiv.org/abs/2607.00744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +23,7 @@
 | [Remedying Target-Domain Astigmatism for Cross-Domain Few-Shot Object Detection](https://arxiv.org/abs/2603.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reprogramming Vision-Language Models via Structured Prompt Reparameterization](https://arxiv.org/abs/2609.36680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Research data for Few-shot learning in sparse-spiking SNNs with Eventprop](https://doi.org/10.25377/sussex.35157115) | 2026 | University of Sussex | — | — | Metadata verified | metadata_api |
 | [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents](https://arxiv.org/abs/2605.17406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention](https://arxiv.org/abs/2610.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Curvature-Aware Safety Restoration In LLMs Fine-Tuning](https://arxiv.org/abs/2511.18039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAOpt: Modeling and Evaluation of Data-Driven Optimization under Uncertainty with LLMs](https://arxiv.org/abs/2511.11576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAS-MAE: A self-supervised pre-training framework for universal and high-performance representation learning of distributed fiber-optic acoustic sensing](https://doi.org/10.1109/jlt.2025.3630138.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dataset Creation and Baseline Models for Sexism Detection in Hausa](https://arxiv.org/abs/2510.27038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepAndes: A Self-Supervised Vision Foundation Model for Multi-Spectral Remote Sensing Imagery of the Andes](https://doi.org/10.1109/jstars.2025.3619423) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Learning for Cross-Domain Few-Shot Visual Recognition: A Survey](https://doi.org/10.1145/3718362) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

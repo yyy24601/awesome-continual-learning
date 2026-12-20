@@ -103,6 +103,7 @@
 | [HypOProto: Hyperbolic Ordinal Prototypes for Left Ventricular Filling Pressure Classification](https://arxiv.org/abs/2606.19804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImProNCDE: Impulse-Corrected Neural Controlled Differential Equations with Prototype Learning for Longitudinal Prognosis Prediction](https://arxiv.org/abs/2606.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intellectual Property Protection of Hyperdimensional Computing Classifiers: Black-Box Ownership Verification via Model Watermarking](https://arxiv.org/abs/2610.34942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning](https://doi.org/10.1177/10775463261516259) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
 | [Interpretable Computer Vision for Defect Detection in X-ray Tomography of Aerospace SiC/SiC Composites](https://arxiv.org/abs/2605.20159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Prototype-Based Classification of Bark Symptoms of Charcoal Canker and Bleeding Canker in Cork Oak (Quercus suber L.)](https://doi.org/10.3390/f17111339) | 2026 | Forests | — | — | Metadata verified | metadata_api |
 | [IPEC: Test-Time Incremental Prototype Enhancement Classifier for Few-Shot Learning](https://arxiv.org/abs/2601.11669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -162,6 +163,7 @@
 | [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PPFPL: Cross-silo Privacy-preserving Federated Prototype Learning Against Data Poisoning Attacks](https://doi.org/10.1109/tai.2025.3643391) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](https://arxiv.org/abs/2612.25765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prior‐Enhanced Multi‐Task Uncertainty‐Weighted Prototypical Network for Few‐Shot Gearbox Fault Diagnosis](https://doi.org/10.1002/qre.70571) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Prototypical Networks for Few-Shot Sensor Fault Diagnosis](https://arxiv.org/abs/2609.12287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations](https://arxiv.org/abs/2607.24706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAERec: Constructing Fine-grained Interpretable Intents Priors via Sparse Autoencoders for Recommendation](https://arxiv.org/abs/2606.18897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCAN: Site-Aware Collaborative Privacy-Preserving Adaptation of Vision-Language Models for Neurological Disease Classification](https://arxiv.org/abs/2611.21955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

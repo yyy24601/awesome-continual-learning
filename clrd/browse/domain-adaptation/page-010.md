@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoding the Past: Explainable Machine Learning Models for Dating Historical Texts](https://arxiv.org/abs/2511.23056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Domain Adaptation for Turbofan Engine Remaining Useful Life Prediction: Methodologies, Evaluation and Future Trends](https://arxiv.org/abs/2510.03604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning Based Domain Adaptation Methods in Remote Sensing: A Comprehensive Survey](https://arxiv.org/abs/2510.15615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning-enabled prediction of surgical errors during cataract surgery: from simulation to real-world application](https://arxiv.org/abs/2503.22647) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning for Crack Detection: A Review of Learning Paradigms, Generalizability, and Datasets](https://arxiv.org/abs/2508.10256) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep literature reviews: an application of fine-tuned language models to migration research](https://arxiv.org/abs/2504.13685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepSalt: Bridging Laboratory and Satellite Spectra through Domain Adaptation and Knowledge Distillation for Large-Scale Soil Salinity Estimation](https://arxiv.org/abs/2510.23124) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Unsupervised Anomaly Detection in Brain Imaging: Large-Scale Benchmarking and Bias Analysis](https://arxiv.org/abs/2512.01534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demystifying Domain-adaptive Post-training for Financial LLMs](https://arxiv.org/abs/2501.04961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DentalBench: Benchmarking and Advancing LLMs Capability for Bilingual Dentistry Understanding](https://arxiv.org/abs/2508.20416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DE-PADA: Personalized Augmentation and Domain Adaptation for ECG Biometrics Across Physiological States](https://arxiv.org/abs/2502.04973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices](https://arxiv.org/abs/2510.07545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DepressLLM: Interpretable domain-adapted language model for depression detection from real-world narratives](https://arxiv.org/abs/2508.08591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-Sensitive Soft Suppression with RGB-D Inter-Modal Stylization Flow for Domain Generalization Semantic Segmentation](https://arxiv.org/abs/2505.07050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth Transfer: Learning to See Like a Simulator for Real-World Drone Navigation](https://arxiv.org/abs/2505.12428) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Describing Nonstationary Data Streams in Frequency Domain](https://doi.org/10.1016/j.neucom.2025.132155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Design, Results and Industry Implications of the World&#x27;s First Insurance Large Language Model Evaluation Benchmark](https://arxiv.org/abs/2511.07794) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [De-Simplifying Pseudo Labels to Enhancing Domain Adaptive Object Detection](https://arxiv.org/abs/2507.00608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DetailFusion: A Dual-branch Framework with Detail Enhancement for Composed Image Retrieval](https://arxiv.org/abs/2505.17796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Malicious Intents in Smart Contracts with Pre-trained Programming Language Models](https://arxiv.org/abs/2508.20086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests](https://arxiv.org/abs/2507.05619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting PTSD in Clinical Interviews: A Comparative Analysis of NLP Methods and Large Language Models](https://arxiv.org/abs/2504.01216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Device Invariance using Domain Adaptation on Acoustic Scene Classification](https://doi.org/10.1109/icei68356.2025.11603720) | 2025 | IEEE Conference on Engineering Informatics (ICEI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -184,23 +204,3 @@
 | [From Noisy to Native: LLM-driven Graph Restoration for Test-Time Graph Domain Adaptation](https://arxiv.org/abs/2510.07762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Raw Corpora to Domain Benchmarks: Automated Evaluation of LLM Domain Expertise](https://arxiv.org/abs/2506.07658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Reasoning LLMs to BERT: A Two-Stage Distillation Framework for Search Relevance](https://arxiv.org/abs/2510.11056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Rigging to Waving: 3D-Guided Diffusion for Natural Animation of Hand-Drawn Characters](https://arxiv.org/abs/2509.06573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Scratch to Fine-Tuned: A Comparative Study of Transformer Training Strategies for Legal Machine Translation](https://arxiv.org/abs/2512.18593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Simulations to Surveys: Domain Adaptation for Galaxy Observations](https://arxiv.org/abs/2511.18590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding](https://arxiv.org/abs/2505.17330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fuzzy-aware Loss for Source-free Domain Adaptation in Visual Emotion Recognition](https://arxiv.org/abs/2501.15519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GALA: A GlobAl-LocAl Approach for Multi-Source Active Domain Adaptation](https://arxiv.org/abs/2510.22214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Galaxy Zoo Evo: 1 million human-annotated images of galaxies](https://arxiv.org/abs/2512.23691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAMA: Geometry-Aware Manifold Alignment via Structured Adversarial Perturbations for Robust Domain Adaptation](https://arxiv.org/abs/2505.15194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAPMAP: Mapping Scientific Knowledge Gaps in Biomedical Literature Using Large Language Models](https://arxiv.org/abs/2510.25055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaze-Assisted Human-Centric Domain Adaptation for Cardiac Ultrasound Image Segmentation](https://arxiv.org/abs/2502.03781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GDAIP: A Graph-Based Domain Adaptive Framework for Individual Brain Parcellation](https://arxiv.org/abs/2507.21727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GDO:Gradual Domain Osmosis](https://arxiv.org/abs/2501.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GEC-RAG: Improving Generative Error Correction via Retrieval-Augmented Generation for Automatic Speech Recognition Systems](https://arxiv.org/abs/2501.10734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable deep learning for photoplethysmography-based blood pressure estimation -- A Benchmarking Study](https://doi.org/10.1088/3049-477x/ae01a8) | 2025 | Machine Learning: Health | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalizable Engagement Estimation in Conversation via Domain Prompting and Parallel Attention](https://arxiv.org/abs/2508.14448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Image Repair for Robust Visual Control](https://arxiv.org/abs/2503.05911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Multispectral Land Cover Classification via Frequency-Aware Mixture of Low-Rank Token Experts](https://arxiv.org/abs/2505.14088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizing to New Dynamical Systems via Frequency Domain Adaptation](https://arxiv.org/abs/2507.00025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generate, Discriminate, Evolve: Enhancing Context Faithfulness via Fine-Grained Sentence-Level Self-Evolution](https://arxiv.org/abs/2503.01695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative AI for Enhanced Wildfire Detection: Bridging the Synthetic-Real Domain Gap](https://doi.org/10.1109/icsc64641.2025.00050) | 2025 | 19th International Conference on Semantic Computing (ICSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

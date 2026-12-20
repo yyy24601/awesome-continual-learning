@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causally-Aware Information Bottleneck for Domain Adaptation](https://arxiv.org/abs/2601.04361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology](https://arxiv.org/abs/2612.15465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Central-to-Local Adaptive Generative Diffusion Framework for Improving Gene Expression Prediction in Data-Limited Spatial Transcriptomics](https://arxiv.org/abs/2603.26827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CGDD-Net: Context-Guided Dynamic Detail Modeling for Retinal Vessel Segmentation](https://arxiv.org/abs/2610.05078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CG-MambaNet: A spatiotemporal framework for cross-patient epileptic seizure prediction using CNN-GCN-Mamba-BiLSTM with event-level clinical evaluation](https://arxiv.org/abs/2606.08226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,6 +17,7 @@
 | [CityGen: Structure-Guided City-Style Synthesis for Cross-City Autonomous Driving](https://doi.org/10.1109/icme66108.2026.11791411) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Claim Automation using Large Language Model](https://arxiv.org/abs/2602.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLASP-R v2: Reproducibility Package for Direction-Dependent Effects of Unsupervised Domain Adaptation in Cross-Dataset Network Intrusion Detection](https://doi.org/10.5281/zenodo.25371757) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CLEAR-Mamba:Towards Accurate, Adaptive and Trustworthy Multi-Sequence Ophthalmic Angiography Classification](https://arxiv.org/abs/2601.20601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIC: Closed-Loop Intent Consistency for Securing LLM-Driven Control in Open RAN](https://arxiv.org/abs/2610.40744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-ModernBERT: Revisiting Corpus Composition for Domain-Adaptive Continued Pretraining](https://arxiv.org/abs/2609.07798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -34,6 +38,7 @@
 | [Combating Catastrophic Forgetting in Continual Domain Adaptation via Knowledge Recasting](https://arxiv.org/abs/2610.28892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CommandSwarm: Safety-Aware Natural Language-to-Behavior-Tree Generation for Robotic Swarms](https://arxiv.org/abs/2605.07764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient LLM Adaptation over Decentralized GPU Meshes](https://arxiv.org/abs/2609.14339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Study of Camera-Radar Fusion Methods for Vehicle Detection Using YOLO26s](https://doi.org/10.4271/2026-36-0475) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | metadata_api |
 | [Comparative Study of Domain-adapted VLMs for General Document Visual Question Answering](https://arxiv.org/abs/2607.07179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of Large Language Models and Generative Models for Romanian Grammatical Error Correction](https://doi.org/10.3390/app162412394) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Comparison of Snowflake Cortex and Logistic Regression for Sentiment Analysis of Skincare Product Reviews](https://doi.org/10.32877/bt.v9i2.4234) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
@@ -53,6 +58,7 @@
 | [Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weather Conditions--Extended Version](https://arxiv.org/abs/2610.24532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive meta-domain adaptation for robust skin lesion classification across clinical and acquisition conditions](https://doi.org/10.1109/isbi61048.2026.11515673) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrast Matters: Understanding Robustness of In-Context Fine-Tuning to Target-Context Relatedness](https://arxiv.org/abs/2604.01601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control-Aware Tokenization for Video World Models of Physical Interaction](https://arxiv.org/abs/2612.28335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Controlling Authority Retrieval: A Missing Retrieval Objective for Authority-Governed Knowledge](https://arxiv.org/abs/2604.14488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Analysis of Nyström Subsampling in Covariate Shift Adaptation for Misspecified case](https://arxiv.org/abs/2606.22259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conversational Domain Adaptation of IndicTrans2 across 21 Indic Languages via Experience Replay and Model Soups](https://arxiv.org/abs/2606.29024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,6 +102,7 @@
 | [Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation](https://arxiv.org/abs/2607.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Resolution Fusion of Jilin-1 and Sentinel-2 Imagery for Canopy Burn Severity Mapping and Cross-Fire Generalization](https://doi.org/10.3390/fire9120570) | 2026 | Fire | — | — | Metadata verified | metadata_api |
 | [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-rig transfer of remaining useful life models for rolling bearings: data and code](https://doi.org/10.5281/zenodo.25391973) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Cross-Sensor Generalization of Minutiae-Eigenface Fusion Pipelines: A Domain Adaptation Study for Multi-Vendor Electoral Biometric Hardware](https://doi.org/10.13140/rg.2.2.34381.06885) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Cross-Sign Language Transfer Learning Using Domain Adaptation with Multi-scale Temporal Alignment](https://doi.org/10.1007/s11042-023-16703-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Stage Coherence in Hierarchical Driving VQA: A Consistency Protocol and Parameter-Efficient Gated Context Routing](https://arxiv.org/abs/2604.22560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +130,7 @@
 | [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](https://doi.org/10.1016/j.ymssp.2026.114277) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation](https://arxiv.org/abs/2606.12994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning and Digital Twins for Intelligent Railway Fault Diagnosis: A Critical Review, Research Gaps, and Future Perspectives](https://doi.org/10.31181/jscda412026125) | 2026 | Journal of Soft Computing and Decision Analytics | — | — | Metadata verified | metadata_api |
 | [Deep learning colorization of archival greyscale aerial images: domain adaptation and architecture comparison](https://doi.org/10.5194/isprs-archives-l-2-w1-2026-137-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
 | [Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis](https://doi.org/10.1038/s41746-026-03516-2) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [DeFed-GMM-DaDiL: A Decentralized Federated Framework for Domain Adaptation](https://arxiv.org/abs/2605.04324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Domain Adaptive Graph Neural Networks for Neutrino Experiments](https://arxiv.org/abs/2611.10057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptive Health Indicator Learning with Degradation-Stage Synchronized Sampling and Cross-Domain Autoencoder](https://arxiv.org/abs/2603.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptive Object Detection via Dual-Stream Bilevel-Cycle Optimization](https://arxiv.org/abs/2606.31373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Pretraining Enhances Water Treatment Semantic Representation for Large-Scale Structured Literature Mining](https://arxiv.org/abs/2609.26034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-adaptive Zero-Shot Image Enhancement via Locality-Constrained Diffusion Guidance](https://doi.org/10.1016/j.cag.2026.104607) | 2026 | Computers &amp;amp; Graphics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Domain Fine-Tuning vs. Retrieval-Augmented Generation for Medical Multiple-Choice Question Answering: A Controlled Comparison at the 4B-Parameter Scale](https://arxiv.org/abs/2604.23801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning](https://arxiv.org/abs/2606.18472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Incremental Remote Sensing Change Detection via Difference-Guided Adaptation and Frequency-Decoupled Distillation](https://arxiv.org/abs/2607.12934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](https://arxiv.org/abs/2606.28446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Shift Aware Neural Networks for Unbalance Characterization in Rotating Systems](https://arxiv.org/abs/2606.18882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Specific Data Synthesis for LLMs via Minimal Sufficient Representation Learning](https://arxiv.org/abs/2605.30039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

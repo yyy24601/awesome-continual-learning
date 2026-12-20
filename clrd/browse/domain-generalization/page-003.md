@@ -4,12 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asymmetric Selective Refinement for Crop-Conditioned Domain-Generalized Weed Instance Segmentation](https://doi.org/10.3390/sym18122114) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
+| [A Systematic Benchmark of Intensity Normalisation Methods for 3D Knee MRI Segmentation and Cross-Domain Generalisability](https://arxiv.org/abs/2607.20028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theoretical Framework for Masked Pretraining (MPT)](https://arxiv.org/abs/2609.06460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Time-Frequency-Condition Multimodal Fusion Foundation Model for Universal Rotating-Machinery Fault Diagnosis under Multi-Element Heterogeneous Scenarios](https://arxiv.org/abs/2611.15051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATLAS: Learning to Recommend Across Unseen Domains](https://arxiv.org/abs/2608.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention Drift Regularization with Adaptive Initialization for Domain-Robust Visual Recognition](https://arxiv.org/abs/2611.26234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Stage Multi-Modal MRI Framework for Lifespan Brain Age Prediction](https://arxiv.org/abs/2604.16655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing the Judge: Internal Signals for LLM Reasoning Assurance](https://arxiv.org/abs/2611.14323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AULLM++: Structured-Token-Conditioned Large Language Models for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.08387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization](https://arxiv.org/abs/2608.21292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models](https://arxiv.org/abs/2606.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,7 +93,7 @@
 | [Compression Precedes, Content Decides: Emergent Misalignment in Reward Models](https://arxiv.org/abs/2610.22805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational Analysis of Speech Clarity Predicts Audience Engagement in TED Talks](https://doi.org/10.1016/j.chbr.2026.101191) | 2026 | Computers in Human Behavior Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Computer Science Achievement and Writing Skills Predict Vibe Coding Proficiency](https://doi.org/10.1145/3772318.3791666) | 2026 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conceptual Plasticity for Online Domain-Incremental Vision Learning](https://arxiv.org/abs/2612.28597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conceptual Plasticity for Online Domain-Incremental Vision Learning](https://arxiv.org/abs/2612.28597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conditional Benefits of Pretraining for Seismic Monitoring: A Systematic Evaluation](https://arxiv.org/abs/2612.20419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conditional Diffusion Guided Knowledge Transfer for Multi-Domain Knowledge Graph Completion](https://doi.org/10.1145/3774904.3792252) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Enhancing Prostate Cancer Segmentation for Multi-Domain Generalization using a novel Parallel-Route Coherent Mixup Regularization Training](https://arxiv.org/abs/2607.00370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Environment-Conditioned Tail Reweighting for Invariant Learning under Mixed Shifts](https://arxiv.org/abs/2601.22944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction](https://arxiv.org/abs/2612.23929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization](https://arxiv.org/abs/2608.11746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space](https://doi.org/10.5281/zenodo.20544025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ESTAR: Early-Stopping Token-Aware Reasoning For Efficient Inference](https://arxiv.org/abs/2602.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Compositional Generalization in Transformers: The Role of Composition Equivalence and Module Coverage](https://arxiv.org/abs/2611.13498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

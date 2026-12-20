@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Financial Fine-tuning Fails: A Three-Level Detectability Analysis of Numerical Hallucination in Domain-Adapted Language Models](https://doi.org/10.1016/j.neucom.2026.135011) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [X-SpindleFormer: An attention-guided hybrid CNN–transformer framework for explainable sleep spindle segmentation](https://doi.org/10.1016/j.neucom.2026.136006) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [A review of advancements in low-light image enhancement using deep learning](https://doi.org/10.1016/j.neucom.2025.131052) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLIP-aware Domain-Adaptive Super-Resolution](https://doi.org/10.1007/s00530-025-01849-8) | 2025 | Multimedia Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -46,6 +47,7 @@
 | [Adaptive Memory Admission Control for LLM Agents](https://arxiv.org/abs/2603.04549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-Stage Patent Claim Generation with Unified Quality Assessment](https://arxiv.org/abs/2601.09120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Time-Domain Harmonic Control for Noise-Vibration-Harshness Reduction of Electric Drives](https://doi.org/10.1109/tcst.2026.3743529) | 2026 | IEEE Transactions on Control Systems Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Transfer Deep Convolutional Partial Least Squares for Soft Sensor Modeling in Multi‐Condition and Time‐Varying Industrial Processes](https://doi.org/10.1002/qre.70561) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Adaptive Transfer of Representational Signatures for LLM Reliability Detection](https://arxiv.org/abs/2610.33442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Virtual PIN-Button Recognition on Passive NFC Cards via Domain Adaptation and Uncertainty Quantification](https://arxiv.org/abs/2611.05719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptiveX-NIDS v1.0: Explainable and Domain-Generalizable Machine Learning Framework for Cybersecurity](https://doi.org/10.5281/zenodo.25201083) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -70,6 +72,7 @@
 | [Agents Should Replace Narrow Predictive AI as the Orchestrator in 6G AI-RAN](https://arxiv.org/abs/2605.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgriGov: A Structured Multilingual Dataset Curation for Indian Government Schemes for Farmers](https://arxiv.org/abs/2606.08272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A High-Resolution UAV Benchmark Dataset and Baseline Evaluation for Teak Crown Segmentation in Western Ghats Tropical Forests](https://arxiv.org/abs/2611.30888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Human-Machine Hybrid Knowledge Recommendation Algorithm for Agriculture Based on Domain-Adaptive Large Language Models and Context-Aware Feature Fusion](https://doi.org/10.3390/app162412551) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [A hybrid multi-skip CNN–Transformer framework with CORAL-based domain adaptation for cross-domain and multi-source fault diagnosis with industrial validation](https://doi.org/10.1038/s41598-026-77132-1) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [AIDA-ReID: Adaptive Intermediate Domain Adaptation for Generalizable and Source-Free Person Re-Identification](https://arxiv.org/abs/2605.00111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Language-Agnostic Hierarchical LoRA-MoE Architecture for CTC-based Multilingual ASR](https://arxiv.org/abs/2601.00557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [CataractSAM-2: A Domain-Adapted Model for Anterior Segment Surgery Segmentation and Scalable Ground-Truth Annotation](https://arxiv.org/abs/2603.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAT-Free: Calibration-, Annotation-, and Target-Training-Free Multi-View BEV Pedestrian Detection and Tracking](https://arxiv.org/abs/2609.34302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2026 | AgriEngineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Causally-Aware Information Bottleneck for Domain Adaptation](https://arxiv.org/abs/2601.04361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology](https://arxiv.org/abs/2612.15465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

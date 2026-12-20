@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Specialized Generalists: A Multi-Task MoE-LoRA Framework for Domain-Specific LLM Adaptation](https://arxiv.org/abs/2601.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards the Next Frontier of LLMs, Training on Private Data: A Cross-Domain Benchmark for Federated Fine-Tuning](https://arxiv.org/abs/2605.13936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unified Multi-task EEG Analysis with Low-Rank Adaptation](https://arxiv.org/abs/2604.25131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toxicity Assessment in Preclinical Histopathology via Class-Aware Mahalanobis Distance for Known and Novel Anomalies](https://doi.org/10.1038/s41598-026-56510-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TrainDeeploy: Hardware-Accelerated Parameter-Efficient Fine-Tuning of Small Transformer Models at the Extreme Edge](https://doi.org/10.23919/date69613.2026.11539322) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Training-Free Multi-Concept LoRA Composition with Prompt-Aware Weighting](https://doi.org/10.1109/fg67764.2026.11557018) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Train Less, Infer Faster: Efficient Model Finetuning and Compression via Structured Sparsity](https://arxiv.org/abs/2602.09169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Low-Rank Convolutional Bases for Onboarding Unseen Medical Imaging Modalities](https://arxiv.org/abs/2607.16888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy](https://arxiv.org/abs/2612.17593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TraRA: Trajectory-level Recognition Aggregation for Video Text Spotting in Urban Surveillance](https://doi.org/10.1109/avss69871.2026.11814979) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TriSP: Tri-Signal Structured Pruning for Large Language Models](https://arxiv.org/abs/2607.22587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthiness Costs of Domain Adaptation in Small Language Models:A Cross-Architecture Empirical Study](https://arxiv.org/abs/2608.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TSEmbed: Unlocking Task Scaling in Universal Multimodal Embeddings](https://arxiv.org/abs/2603.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TS-SP: Learning Speaker-Preserving Representations in Audio Large Language Models](https://arxiv.org/abs/2610.04887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ttda704 at SemEval-2026 Task 6: Structured Chain-of-Thought Prompting for Political Evasion Detection](https://arxiv.org/abs/2606.15770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -37,7 +51,7 @@
 | [VeRVE: Versatile Retrieval for Videos via Unified Embeddings](https://arxiv.org/abs/2601.12193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViBe: Visual Behavior Adaptation for Perceptive Humanoid Whole-Body Control](https://arxiv.org/abs/2609.09918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video Understanding: Through A Temporal Lens](https://arxiv.org/abs/2602.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound](https://arxiv.org/abs/2612.28165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound](https://arxiv.org/abs/2612.28165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation](https://arxiv.org/abs/2610.25595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Virtual Urbanism: An AI-Driven Framework for Quantifying Urban Identity. A Tokyo-Based Pilot Study Using Diffusion-Generated Synthetic Environments](https://doi.org/10.1177/14780771261500168) | 2026 | International Journal of Architectural Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vision-Guided Iterative Refinement for Frontend Code Generation](https://arxiv.org/abs/2604.05839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,7 +68,7 @@
 | [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://doi.org/10.14778/3849423.3849444) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Watermarkability: Measuring and Improving Language-Model Compatibility with Logit-Based Watermarks](https://arxiv.org/abs/2610.22810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget](https://arxiv.org/abs/2612.11733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,6 +93,7 @@
 | [When pre-training hurts LoRA fine-tuning: a dynamical analysis via single-index models](https://arxiv.org/abs/2602.02855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2608.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Silence Looks Safe: Output Collapse in Safety Screening of Colluding LoRA Adapters](https://doi.org/10.3390/app162412505) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [When the Merge Coefficient Stops Mattering: Proximity Regularized Merging for Continual LoRA Adaptation](https://arxiv.org/abs/2609.32332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When the Next Step Is Not One Step: Distribution-Aware Execution Modeling for Concurrent Go Programs](https://arxiv.org/abs/2606.17508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning](https://arxiv.org/abs/2610.32431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,6 +115,7 @@
 | [Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition](https://doi.org/10.1109/taslpro.2026.3719331) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures](https://arxiv.org/abs/2608.02271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zuse: A Decision Model for European Languages](https://arxiv.org/abs/2611.06238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Підвищення точності компактних мовних моделей на україномовних текстах за рахунок допоміжного мультизадачного донавчання](https://journals.uran.ua/eejet/article/view/380658) | 2026 | Scientific periodicals of Ukraine | — | — | Metadata verified | metadata_api |
 | [Adaptive Tuning of the Unscented Kalman Filter using Particle Swarm Optimization for Inertial-GPS Sensor Fusion Systems](https://doi.org/10.1109/icon-sonics67145.2025.11309258) | 2025 | 4th International Conference on Smart Cities, Automation &amp;amp;amp; Intelligent Computing Systems (ICON-SONICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Low-Rank Defense Method for Adversarial Attack on Diffusion Models](https://doi.org/10.1109/icme59968.2025.11209882) | 2025 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Compact VLMs for Clip-Level Surveillance Anomaly Detection Under Weak Supervision](https://doi.org/10.3390/jimaging11110400) | 2025 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -188,19 +204,3 @@
 | [VoP: Text-Video Co-operative Prompt Tuning for Cross-Modal Retrieval](https://arxiv.org/abs/2211.12764) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models](https://arxiv.org/abs/2206.08155) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Prompt for Vision-Language Models](https://doi.org/10.1007/s11263-022-01653-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompting Visual-Language Models for Efficient Video Understanding](https://arxiv.org/abs/2112.04478) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [VL-Adapter: Parameter-Efficient Transfer Learning for Vision-and-Language Tasks](https://arxiv.org/abs/2112.06825) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adrian Bulat, Georgios Tzimiropoulos](https://arxiv.org/abs/2210.01115) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Antoine Yang, Antoine Miech, Josef Sivic, Ivan Laptev, Cordelia Schmid](https://arxiv.org/abs/2206.08155) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Aochuan Chen, Yuguang Yao, Pin-Yu Chen, Yihua Zhang, Sijia Liu](https://arxiv.org/abs/2211.11635) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Binjie Zhang, Yixiao Ge, Xuyuan Xu, Ying Shan, Mike Zheng Shou](https://arxiv.org/abs/2306.12642) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bowen Zhang, Xiaojie Jin, Weibo Gong, Kai Xu, Zhao Zhang, Peng Wang, Xiaohui Shen, Jiashi Feng](https://arxiv.org/abs/2301.07868) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Chendong Xiang, Fan Bao, Chongxuan Li, Hang Su, Jun Zhu](https://arxiv.org/abs/2303.18181) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cheng-Hao Tu, Zheda Mai, Wei-Lun Chao](https://arxiv.org/abs/2212.03220) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Chen Ju, Tengda Han, Kunhao Zheng, Ya Zhang, Weidi Xie](https://arxiv.org/abs/2112.04478) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Chen Ju, Zeqian Li, Peisen Zhao, Ya Zhang, Xiaopeng Zhang, Qi Tian, Yanfeng Wang, Weidi Xie](https://arxiv.org/abs/2303.11732) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Chong Mou, Xintao Wang, Liangbin Xie, Jian Zhang, Zhongang Qi, Ying Shan, Xiaohu Qie](https://arxiv.org/abs/2302.08453) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Chunjiang Ge, Rui Huang, Mixue Xie, Zihang Lai, Shiji Song, Shuang Li, Gao Huang](https://arxiv.org/abs/2202.06687) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Deepti Hegde, Jeya Maria Jose Valanarasu, Vishal M. Patel](https://arxiv.org/abs/2303.11313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

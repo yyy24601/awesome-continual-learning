@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MOOT: a Repository of Many Multi-Objective Optimization Tasks](https://arxiv.org/abs/2511.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MorphGen: Morphology-Guided Representation Learning for Robust Single-Domain Generalization in Histopathological Cancer Classification](https://arxiv.org/abs/2509.00311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Morphology-driven single-domain generalization for cross-cohort Alzheimer&#x27;s disease detection using 3D MRIs](https://arxiv.org/abs/2505.22465) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoTM: Towards a Foundation Model for Time Series Imputation based on Continuous Modeling](https://arxiv.org/abs/2507.13207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSGCoOp: Multiple Semantic-Guided Context Optimization for Few-Shot Learning](https://doi.org/10.1109/icvrv67992.2025.00073) | 2025 | International Conference on Virtual Reality and Visualization (ICVRV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Channel Uncertainty-Weighted Score Matching for Conditional Diffusion in Medical UDA](https://arxiv.org/abs/2509.22476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Domain Explainability of Preferences](https://arxiv.org/abs/2505.20088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Granularity Feature Calibration via VFM for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2508.03007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2508.05008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Machine Learning Can Predict Videoconference Fluidity and Enjoyment](https://doi.org/10.1109/icassp49660.2025.10889480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models](https://arxiv.org/abs/2502.14191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Collaborative Style Augmentation and Domain-Invariant Learning for Federated Domain Generalization](https://arxiv.org/abs/2505.10152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Target-Oriented Single Domain Generalization](https://arxiv.org/abs/2509.00351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASU: Text-Only Alignment for Speech Understanding](https://arxiv.org/abs/2511.03310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching Dense Retrieval Models to Specialize with Listwise Distillation and LLM Data Augmentation](https://arxiv.org/abs/2502.19712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Team Westwood Solution for MIDOG 2025 Challenge: An Ensemble-CNN-Based Approach For Mitosis Detection And Classification](https://arxiv.org/abs/2509.02600) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Technical report on label-informed logit redistribution for better domain generalization in low-shot classification with foundation models](https://arxiv.org/abs/2501.17595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TemplateRL: Structured Template-Guided Reinforcement Learning for LLM Reasoning](https://arxiv.org/abs/2505.15692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temp-SCONE: A Novel Out-of-Distribution Detection and Domain Generalization Framework for Wild Data with Temporal Shift](https://arxiv.org/abs/2512.04571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TestDG: Test-time Domain Generalization for Continual Test-time Adaptation](https://arxiv.org/abs/2504.04981) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Testing for Spillovers in Resource Conservation: Evidence from a Natural Field Experiment](https://arxiv.org/abs/2508.04371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Modality Generalization for Medical Image Segmentation](https://arxiv.org/abs/2502.19671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Modification: Inverse Domain Transformation for Robust Perception](https://arxiv.org/abs/2512.13454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

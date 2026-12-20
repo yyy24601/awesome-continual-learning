@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Big data-driven intelligent scheduling and dynamic optimization algorithms for cultural digital resources](https://doi.org/10.1117/12.3136716) | 2026 | International Conference on Communication, Information, and Digital Technologies (CIDT) | — | — | Metadata verified | metadata_api |
+| [Black-Box Comparator-Adaptive Network Regret](https://arxiv.org/abs/2611.31032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bounded Coupled AI Learning Dynamics in Tri-Hierarchical Drone Swarms](https://arxiv.org/abs/2603.20333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRAVR: An AP-Assisted Online DRL Mechanism for Interactive VR Bitrate Adaptation over Wi-Fi](https://arxiv.org/abs/2606.24389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Natural Language and Microgrid Dynamics: A Context-Aware Simulator and Dataset](https://arxiv.org/abs/2604.05429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion](https://arxiv.org/abs/2605.24975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,13 +62,14 @@
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.22761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.19269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CUDA MPC: A GPU-Native Solver for Model Predictive Control](https://arxiv.org/abs/2608.03051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Culturally Tailored iSupport Model For Carers of People with Dementia: Training manual for facilitators to scale up the culturally tailored iSupport model in Aged Care, Carer Gateway and Primary Health Networks.](https://doi.org/10.25451/flinders.35383450) | 2026 | Flinders University | — | — | Metadata verified | metadata_api |
 | [Curriculum-Guided Acquisition of Hierarchical Task Knowledge from LLM-Generated Experience](https://arxiv.org/abs/2610.34677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds](https://arxiv.org/abs/2609.13646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Performance Prediction and Operational Optimization of Water-Source Heat Pump Systems in the Hot Summer and Cold Winter Zone of China](https://doi.org/10.3390/buildings16244913) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
-| [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](https://arxiv.org/abs/2612.27198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](https://arxiv.org/abs/2612.27198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Reuse in Non-Stationary Learning](https://arxiv.org/abs/2610.10340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication](https://arxiv.org/abs/2604.10296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dec-BFTRL: Squre-Root Regret for Decentralized Online Upper-Linearizable Optimization under Separation Access with Application to Continuous Submodular Maximization](https://arxiv.org/abs/2608.30271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -80,7 +85,9 @@
 | [Designing and Evaluating Instructor Training for an Online Machine Learning Course](https://doi.org/10.18260/1-2--58628) | 2026 | ASEE Annual Conference &amp; Exposition | — | — | Metadata verified | metadata_api |
 | [Designing Human-GenAI Interaction for cMOOC Discussion Facilitation: Effects of a Collaborative AI-in-the-Loop Workflow on Social and Cognitive Presence](https://arxiv.org/abs/2603.29285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Digital Competence and Online Learning Readiness among Generation Z Students in Ho Chi Minh City: Implications for Digital Education Transformation](https://doi.org/10.2991/978-94-6239-893-1_15) | 2026 | Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research | — | — | Metadata verified | metadata_api |
+| [DIGITAL EDUCATION: NEW SKILLS IN THE HIGHER EDUCATION SYSTEM IN THE 21ST CENTURY](https://doi.org/10.5281/zenodo.25412539) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Digital Era and Yoga: The Role of Yogic Practices in Managing Screen-Related Stress](https://doi.org/10.5281/zenodo.25180895) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [DIGITALIZATION OF TEACHING RUSSIAN AS A FOREIGN LANGUAGE: MODERN TECHNOLOGIES, INNOVATIVE APPROACHES AND DEVELOPMENT PROSPECTS](https://doi.org/10.5281/zenodo.25425243) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Digital Twin-Based Beamforming for Interference Mitigation in AF Relay MIMO Systems](https://arxiv.org/abs/2602.22991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-Optimal Dynamic Regret in Exp-Concave Online Learning](https://arxiv.org/abs/2610.20187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Direction-Aware Offline-to-Online Learning in Linear Contextual Bandits](https://arxiv.org/abs/2604.24016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +130,8 @@
 | [Efficient Receding Horizon Control for Stabilizing 2D Navier--Stokes Flows with Finitely Many Localized Actuators and POD Acceleration](https://arxiv.org/abs/2604.15846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-Learning Strategies in Higher Education and Academic Performance Based on Artificial intelligence: Comparing the Synchronous and Asynchronous Online Learning](https://doi.org/10.56830/cnkn9070) | 2026 | International Journal of Green Management and Business Studies | — | — | Metadata verified | metadata_api |
 | [Electricity Price Forecasting: Bridging Linear Models, Neural Networks and Online Learning](https://arxiv.org/abs/2601.02856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emerging Trends in English Language Learning in the Digital Era](https://doi.org/10.5281/zenodo.25413101) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Emerging Trends in Online Learning and Their Impact on Educational Transformation in the Digital Era](https://doi.org/10.2991/978-94-6239-909-9_40) | 2026 | Advances in Intelligent Systems Research | — | — | Metadata verified | metadata_api |
 | [Enactive Drift Regulation and the Emergence Machine: A Framework for Coherent Adaptation Through Regulated Interaction](https://arxiv.org/abs/2607.03834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Differentiable Predictive Control with Probabilistic Constraint-Satisfaction Guarantees for Building Demand Response](https://arxiv.org/abs/2603.22104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Stability of Online Active Learning in Large-Scale Neural Systems](https://arxiv.org/abs/2611.02488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Hey Chat, Can You Teach Me? Structuring Socratic Dialogue for Human Learning in the Wild](https://arxiv.org/abs/2606.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond](https://arxiv.org/abs/2603.20696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
-| [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://doi.org/10.1364/eceoc.2026.we2_c5) | 2026 | European Conference on Optical Communications (ECOC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid Feedback-Guided Optimal Learning for Wireless Interactive Panoramic Scene Delivery](https://arxiv.org/abs/2602.07273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid NEMO-FABM-ERSEM machine-learning reproducibility workflows](https://doi.org/10.5281/zenodo.23083707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Implementation, Acceptability, and Learner Experience of an Interactive Online Skills Learning Module in Nursing Education: Mixed Methods Exploratory Study](https://doi.org/10.2196/105030) | 2026 | JMIR Medical Education | — | — | Metadata verified | metadata_api |
-| [Implicit Midpoint Gradient Descent: Fast and Learning rate free convergence for Zero-Sum Games](https://arxiv.org/abs/2607.09950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

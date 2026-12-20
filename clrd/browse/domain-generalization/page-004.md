@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization](https://arxiv.org/abs/2608.11746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space](https://doi.org/10.5281/zenodo.20544025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ESTAR: Early-Stopping Token-Aware Reasoning For Efficient Inference](https://arxiv.org/abs/2602.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Compositional Generalization in Transformers: The Role of Composition Equivalence and Module Coverage](https://arxiv.org/abs/2611.13498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Pre-trained Speech Encoders for Spontaneous Speech Detection and Out of Domain Synthetic Speech Generalisation in Indic Languages](https://arxiv.org/abs/2608.12536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of Randomization through Style Transfer for Enhanced Domain Generalization](https://arxiv.org/abs/2604.05616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,6 +135,7 @@
 | [Instance-Adaptive Prompts as Context for Time-Series Foundation Models](https://arxiv.org/abs/2609.34786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstEditSeg: Instruction-Driven Image Editing for Polyp and Skin Lesion Segmentation](https://arxiv.org/abs/2609.02004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Insurance Reserve Intelligence Platform](https://arxiv.org/abs/2609.30765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning](https://doi.org/10.1177/10775463261516259) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
 | [Intent2Tx: Benchmarking LLMs for Translating Natural Language Intents into Ethereum Transactions](https://arxiv.org/abs/2604.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable fault diagnosis for Rolling bearing under unseen Conditions: A Physics-Informed causal disentanglement domain generalization network](https://doi.org/10.1016/j.ymssp.2026.115397) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | metadata_api |
 | [Invisible Shortcuts: Why Vision Encoders Know Your Camera](https://arxiv.org/abs/2608.05424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,6 +163,7 @@
 | [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://doi.org/10.1145/3767308.3835016) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Context Compilation: Distilling Long Context into Compact Portable Memory](https://arxiv.org/abs/2602.21221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned Memory Attenuation in Sage-Husa Kalman Filters for Robust UAV State Estimation](https://arxiv.org/abs/2605.18704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Category-Invariant Disentangled Features for Domain Generalization in Machine Fault Diagnosis](https://doi.org/10.1109/tmech.2026.3666385) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
 | [Learning domain-invariant features through channel-level sparsification for Out-Of Distribution Generalization](https://doi.org/10.1109/fasta70174.2026.11548810) | 2026 | 5th Conference on Fully Actuated System Theory and Applications (FASTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning PDE evolution laws from few trajectories with a decoupled neural operator](https://arxiv.org/abs/2612.06754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding](https://arxiv.org/abs/2603.20739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation](https://arxiv.org/abs/2604.20286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Manifold-Orthogonal Dual-spectrum Extrapolation for Parameterized Physics-Informed Neural Networks](https://arxiv.org/abs/2603.13751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARD: A Multi-Agent Framework for Robust Android Malware Detection](https://arxiv.org/abs/2604.25264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation](https://arxiv.org/abs/2611.00941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MD-ProTector: Positioning Multiple Data-Driven Prototypes for LLM-Generated Text Detection](https://arxiv.org/abs/2608.10459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

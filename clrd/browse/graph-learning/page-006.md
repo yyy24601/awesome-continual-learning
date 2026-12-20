@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Lookahead Encoding and Abstracted Width for Learning General Policies in Classical Planning](https://arxiv.org/abs/2605.18674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts](https://arxiv.org/abs/2610.02795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient model-order reduction via graph autoencoders and operator learning for systems with sharp gradients using a novel point cloud error metric for performance assessment](https://arxiv.org/abs/2606.23834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient NPN Classification for Large Functions using Graph Neural Network](https://doi.org/10.1145/3831252.3834266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Personalized PageRank Computation for Arbitrary Damping Factors: A Gradient-Based Approach](https://doi.org/10.1145/3856336) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |
 | [Efficient Recommendations via Graph Coarsening and Label Propagation](https://arxiv.org/abs/2607.22287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Screening of Organic Singlet Fission Molecules Using Graph Neural Networks](https://doi.org/10.1002/advs.202524389) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Traffic Prediction at Scale: A Systematic Study of STGCN Architectural Depth](https://arxiv.org/abs/2606.09539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -85,6 +91,7 @@
 | [Exploring Oversmoothing with Householder Matrices](https://arxiv.org/abs/2608.12514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Sparse Matrix Multiplication Kernels on the Cerebras CS-3](https://arxiv.org/abs/2604.27985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Subnetwork Interactions in Heterogeneous Brain Network via Prior-Informed Graph Learning](https://arxiv.org/abs/2603.19307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring The Capabilities Of Contrastive Language-Graph Learning For Hierarchical Functionality Recognition In Binary Programs](https://digitalcommons.kennesaw.edu/masterstheses/163) | 2026 | DigitalCommons - Kennesaw State University (Kennesaw State University) | — | — | Metadata verified | metadata_api |
 | [Exploring the impact of adaptive rewiring in Graph Neural Networks](https://arxiv.org/abs/2602.10754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the World of Lipids with Machine-Learned Coarse-Grained Models](https://arxiv.org/abs/2611.05100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expressive Power of Deep Homomorphism Networks over Relational Databases](https://arxiv.org/abs/2605.22852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Gaussian Relational Graph Transformer](https://arxiv.org/abs/2605.15575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Sheaf Neural Networks](https://arxiv.org/abs/2605.21435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaze2Report: Radiology Report Generation via Visual-Gaze Prompt Tuning of LLMs](https://doi.org/10.1109/isbi61048.2026.11515599) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GCFX: Generative Counterfactual Explanations for Deep Graph Models at the Model Level](https://arxiv.org/abs/2601.18447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking](https://arxiv.org/abs/2605.04449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeMi: A Graph-based, Multimodal Recommendation System for Narrative Scroll Paintings](https://arxiv.org/abs/2603.00854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeneFacet: Contextual gene representations in heterogeneous biological graphs](https://doi.org/10.64898/2026.12.15.774177) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [Generalising Travel Time Prediction To Varying Route Choices In Urban Networks](https://arxiv.org/abs/2605.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Physics Simulation through Compositional Energy Minimization](https://arxiv.org/abs/2612.09746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalization Bounds for Spectral GNNs via Fourier Domain Analysis](https://arxiv.org/abs/2604.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

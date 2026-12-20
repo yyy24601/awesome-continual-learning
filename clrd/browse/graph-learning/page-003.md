@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accurate Thermophysical Properties of Water using Machine-Learned Potentials](https://doi.org/10.1063/5.0325444) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ACDZero: MCTS Agent for Mastering Automated Cyber Defense](https://arxiv.org/abs/2601.02196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Achieving Robust Extrapolation in Materials Property Prediction via Decoupled Transfer Learning](https://doi.org/10.1103/pbrg-x848) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Closer Look at the Application of Causal Inference in Graph Representation Learning](https://arxiv.org/abs/2604.08890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model](https://arxiv.org/abs/2610.01683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +140,7 @@
 | [Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices](https://arxiv.org/abs/2610.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence](https://arxiv.org/abs/2611.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A prior knowledge-guided dynamic spatiotemporal graph learning framework for remaining useful life prediction](https://doi.org/10.1016/j.ress.2026.114094) | 2026 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
+| [APT-DeepGuard: Detecting Advanced Persistent Threats via Interaction-Aware Provenance Graph Learning](https://doi.org/10.20295/2413-2527-2026-448-34-49) | 2026 | Intellectual Technologies on Transport | — | — | Metadata verified | metadata_api |
 | [APT-MCL: An Adaptive APT Detection System Based on Multi-View Collaborative Provenance Graph Learning](https://arxiv.org/abs/2601.08328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArborNet: Volume- and skeleton-aware completion of tree quantitative structure models from incomplete point clouds using anchor-conditioned graph learning](https://arxiv.org/abs/2611.29148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +202,5 @@
 | [Auditing Privacy Risks in LLM-Enhanced Graph Neural Networks](https://arxiv.org/abs/2608.25727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AULLM++: Structured-Token-Conditioned Large Language Models for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.08387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Benchmark for Evaluating Knowledge Graph Construction Methods and Graph Neural Networks](https://arxiv.org/abs/2605.05476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Framework for Structure-Aware Clustering and Heterogeneous Causal Graph Learning](https://doi.org/10.21872/annual2026_16848) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [A Unified Framework for Structure-Aware Clustering and Heterogeneous Causal Graph Learning](https://doi.org/10.21872/annual2026_16848) | 2026 | IISE Annual Conference &amp;amp; Expo | — | — | Metadata verified | metadata_api |
 | [A Unified Framework of Hyperbolic Graph Representation Learning Methods](https://arxiv.org/abs/2604.28070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Graph Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning](https://arxiv.org/abs/2605.12197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Graph Neural Network Framework for Non-Equilibrium Carrier and Lattice Dynamics Driven by Electric Fields](https://arxiv.org/abs/2608.03287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Physics-Aware Quantum Machine Learning Framework across Power GaN HEMTs and Logic Nanowire FETs: Predicting Unseen Process Splits and Held-Out Geometry Combinations with Lower Error and Tighter Split-to-Split Variability](https://arxiv.org/abs/2609.05251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

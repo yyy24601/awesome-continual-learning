@@ -4,7 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning](https://arxiv.org/abs/2612.28852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning](https://arxiv.org/abs/2612.28852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles](https://arxiv.org/abs/2604.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +24,7 @@
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Latent Reasoning Strategies in Language Models](https://arxiv.org/abs/2607.17674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference](https://arxiv.org/abs/2612.05267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Theory of Basic Architecture](https://doi.org/10.5281/zenodo.25400288) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Universal Latent Homeomorphic Manifolds: A Framework for Cross-Domain Representation Unification](https://arxiv.org/abs/2601.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal sampling of spin systems across quenched disorder](https://arxiv.org/abs/2609.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UQMIA: An Open, Hands-On Tutorial on Uncertainty Quantification in Medical Imaging Analysis with Large Language Model-Based Assessment of Educational Content](https://arxiv.org/abs/2609.23241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Epistemic and Aleatoric Uncertainty Quantification in Weather and Climate Models](https://arxiv.org/abs/2511.23448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Errors of Imperfect Multitask Learners When Distributions Shift](https://arxiv.org/abs/2505.23496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty-aware Recommendation Systems via Bayesian Deep Ensemble Learning](https://arxiv.org/abs/2504.10753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Wrapping for Uncertainty Quantification](https://arxiv.org/abs/2505.02277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Euclid Quick Data Release (Q1). LEMON -- Lens Modelling with Neural networks. Automated and fast modelling of Euclid gravitational lenses with a singular isothermal ellipsoid mass profile](https://doi.org/10.1051/0004-6361/202554538) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Voices Based on Temporal Poisson Factorisation](https://doi.org/10.1177/1471082x251355682) | 2025 | Statistical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Expected Free Energy-based Planning as Variational Inference](https://arxiv.org/abs/2504.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

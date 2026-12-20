@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Side-tuning: a baseline for network adaptation via additive side networks](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1104_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Steady State Analysis of Episodic Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/69bfa2aa2b7b139ff581a806abf0a886-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task-Agnostic Online Reinforcement Learning with an Infinite Mixture of Gaussian Processes](https://proceedings.neurips.cc/paper_files/paper/2020/hash/47951a40efc0d2f7da8ff1ecbfde80f4-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [T-GD: Transferable GAN-generated Images Detection Framework](https://proceedings.mlr.press/v119/jeon20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Training Binary Neural Networks using the Bayesian Learning Rule](https://proceedings.mlr.press/v119/meng20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -54,6 +56,7 @@
 | [Gradient based sample selection for online continual learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e562cd9c0768d5464b64cf61da7fc6bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Hierarchically Structured Meta-learning](https://proceedings.mlr.press/v97/yao19b.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [IL2M: Class Incremental Learning With Dual Memory](https://doi.org/10.1109/iccv.2019.00067) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
+| [Improving Grounded Natural Language Understanding through Human-Robot Dialog](https://doi.org/10.1109/icra.2019.8794287) | 2019 | ICRA | B | A&#42; | Metadata verified | metadata_api |
 | [Incremental Few-Shot Learning with Attention Attractor Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e833e042f509c996b1b25324d56659fb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Learning from Scratch for Task-Oriented Dialogue Systems](https://arxiv.org/abs/1906.04991) | 2019 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Large Scale Incremental Learning](https://arxiv.org/abs/1905.13260) | 2019 | CVPR | A | A&#42; | Conflict | curated_label |
@@ -83,7 +86,6 @@
 | [Uncertainty-based continual learning with adaptive regularization](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2c3ddf4bf13852db711dd1901fb517fa-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
-| [A Meta-MDP Approach to Exploration for Lifelong Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/c1b70d965ca504aa751ddb62ad69c63f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Learning with Bayesian Neural Networks for Non-Stationary Data](https://openreview.net/forum?id=SJlsFpVtDB) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Incremental Learning Using Conditional Adversarial Networks](https://ieeexplore.ieee.org/document/9009031/) | 2019 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Incremental Object Learning From Contiguous Views](https://openaccess.thecvf.com/content_CVPR_2019/html/Stojanov_Incremental_Object_Learning_From_Contiguous_Views_CVPR_2019_paper.html) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
@@ -150,8 +152,8 @@
 | Using Task Features for Zero-Shot Knowledge Transfer in Lifelong Learning | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
 | [A PAC-Bayesian Bound for Lifelong Learning](https://arxiv.org/abs/1311.2838) | 2014 | ICML | A | A&#42; | Metadata verified | curated_label |
 | Error-driven incremental learning in deep convolutional neural network for large-scale image classification | 2014 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [Active task selection for lifelong machine learning](https://doi.org/10.1609/aaai.v27i1.8684) | 2013 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Revisiting natural gradient for deep networks](https://arxiv.org/abs/1301.3584) | 2013 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| Active task selection for lifelong machine learning | 2013 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Compete to Compute](http://papers.nips.cc/paper/5059-compete-to-compute.pdf) | 2013 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [ELLA: An Efficient Lifelong Learning Algorithm](http://proceedings.mlr.press/v28/ruvolo13.html) | 2013 | ICML | A | A&#42; | Candidate | curated_label |
 | Lifelong machine learning systems: Beyond learning algorithms | 2013 | AAAI | A | A&#42; | Candidate | curated_label |
@@ -202,5 +204,3 @@
 | Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | Learning Multiple Dense Prediction Tasks from Partially Annotated Data | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Lifelong Graph Learning | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| Lifelong Person Re-identification by Pseudo Task Knowledge Preservation | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
-| Lipschitz Lifelong Reinforcement Learning | Unknown | AAAI | A | A&#42; | Candidate | curated_label |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BhashaSetu: A Data-Centric Approach to Low-Resource Machine Translation](https://arxiv.org/abs/2605.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making](https://arxiv.org/abs/2611.40421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiCore: Bidirectional Intersecting-Weight Distillation (S_fwd intersect S_rev) for Zero-Forgetting Reverse-Consistent Language Model Adaptation](https://doi.org/10.5281/zenodo.25072699) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [BID-LoRA: A Parameter-Efficient Framework for Continual Learning and Unlearning](https://arxiv.org/abs/2604.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bilateral Protection for Private LoRA Inference with Intel TDX](https://arxiv.org/abs/2611.04311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation](https://arxiv.org/abs/2605.15736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BISECT: Bilevel Spectral Decomposition for Low-Rank Continual Learning](https://arxiv.org/abs/2611.03574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Generalizable Depth Estimation in Endoscopy by Mixture of Lightweight Experts and Intrinsic Image Alignment](https://arxiv.org/abs/2608.00415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoostLLM: Boosting-inspired LLM Fine-tuning for Few-shot Tabular Classification](https://arxiv.org/abs/2605.06117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,7 +99,7 @@
 | [Complexity-Aware Surgical Video Reasoning Segmentation with Digital Twin and Context Memory](https://arxiv.org/abs/2610.28776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Trinity: Exploring Sparsity, Quantization, and Low-Rank Approximations for LLM Compression](https://arxiv.org/abs/2608.24070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compress Then Adapt? No, Do It Together via Task-aware Union of Subspaces](https://arxiv.org/abs/2605.02829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conceptual Plasticity for Online Domain-Incremental Vision Learning](https://arxiv.org/abs/2612.28597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conceptual Plasticity for Online Domain-Incremental Vision Learning](https://arxiv.org/abs/2612.28597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Concession Aversion: Why Skeptical Language Model Personas Reject True Claims](https://arxiv.org/abs/2612.25095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Calibration and Failure Detection of Deep Semantic Segmentation Models Under Domain Shift: A Systematic Review with Subgroup Synthesis for Vision-Foundation-Model Adaptation](https://doi.org/10.17605/osf.io/4xe2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Config2Weights: Generating LLM Initializations from Architecture Configurations](https://arxiv.org/abs/2612.18451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +108,7 @@
 | [Consistency-Preserving Concept Erasure via Unsafe-Safe Pairing and Directional Fisher-Weighted Adaptation](https://arxiv.org/abs/2602.05339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constitutional adapters: Inference-time interventions for misalignment and misuse](https://arxiv.org/abs/2609.36657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Construction of Intelligent Assessment Models for English Learning Text Comprehension Powered by Large Language Models](https://doi.org/10.4018/ijdet.431149) | 2026 | International Journal of Distance Education Technologies | — | — | Metadata verified | metadata_api |
 | [Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection](https://arxiv.org/abs/2611.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Humanoid Motion Learning](https://arxiv.org/abs/2610.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual pretraining Prostate MRI ViT Encoder for task alignment](https://doi.org/10.1109/isbi61048.2026.11515320) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -120,6 +127,7 @@
 | [Cross-Attention Multimodal Learning for Predicting Response to Neoadjuvant Imatinib in Gastrointestinal Stromal Tumors: A Multicenter Retrospective Study](https://arxiv.org/abs/2606.25579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attentive Bayesian Low-Rank Adaptation for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Contextual Vision-Language Adaptation with LoRA for Personalized Severe Adverse Event Detection in Clinical Wound Monitoring](https://arxiv.org/abs/2607.05625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-domain federated fine-tuning of large language models under client dropout](https://doi.org/10.5281/zenodo.25315399) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Lingual Transfer and Parameter-Efficient Adaptation in the Turkic Language Family: A Theoretical Framework for Low-Resource Language Models](https://arxiv.org/abs/2604.06202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossMambaTuning: Synergistic Spatial and Cross-Layer Adaptation for Machine Vision Compression](https://doi.org/10.1145/3767308.3835353) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Dopamine: Brain Modes, Not Brains](https://arxiv.org/abs/2602.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-SAPF: Saliency-Aware Parameter Fine-tuning of Public Models for Differentially Private Image Synthesis](https://arxiv.org/abs/2605.30312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DP-SelFT: Differentially Private Selective Fine-Tuning for Large Language Models](https://arxiv.org/abs/2605.17432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DQN-Driven Adaptive Neighbor Discovery for Directional Aerial Networks](https://doi.org/10.1109/icc59461.2026.11587297) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dream at SemEval-2026 Task 13: SALSA for Single-Pass Machine-Generated Code Detection](https://arxiv.org/abs/2606.25102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DreamStyle: A Unified Framework for Video Stylization](https://arxiv.org/abs/2601.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DR-LoRA: Dynamic Rank LoRA for Fine-Tuning Mixture-of-Experts Models](https://arxiv.org/abs/2601.04823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DroneFINE: Domain-Aware Parameter-Efficient Fine-Tuning of Vision-Language Detectors for Drone Images](https://arxiv.org/abs/2607.00338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D-TAIA: Domain-Aware LLM Adaptation for Multi-Task Predictive Process Monitoring](https://arxiv.org/abs/2608.28236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation](https://arxiv.org/abs/2610.17730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

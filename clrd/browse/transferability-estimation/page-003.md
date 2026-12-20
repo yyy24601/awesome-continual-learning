@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Continuous to Fully Discrete Carleman Estimates: A Transfer Principle for Parabolic Schemes](https://arxiv.org/abs/2610.02983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Failing to Passing: Evolving Natural Language Prompt Optimization Rules for LLM Code Generation](https://arxiv.org/abs/2607.05121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +132,7 @@
 | [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](https://arxiv.org/abs/2612.14277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Atomic-Resolution Electron Phase Imaging without Probe Calibration via Ptychography-Supervised Learning](https://arxiv.org/abs/2609.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Localisation of Dorsal Anatomical Regions on Dairy Cows in Commercial Rotary Parlours from RGB-D](https://arxiv.org/abs/2610.32174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation](https://arxiv.org/abs/2612.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation](https://arxiv.org/abs/2612.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving](https://doi.org/10.22105/scfa.v3i4.116) | 2026 | Soft Computing Fusion with Applications | — | — | Metadata verified | metadata_api |
 | [Replication package for DMTO: task similarity and community partitioning for edge task offloading](https://doi.org/10.17632/9d6yvs9g5x) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Representation-Aligned Auxiliary Supervision for Language Model Adaptation](https://arxiv.org/abs/2610.04098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](https://arxiv.org/abs/2611.09129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Adaptive Grid Resilience: A Gradient-Free Meta-RL Framework for Critical Load Restoration](https://arxiv.org/abs/2601.10973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Universal Physical Adversarial Attacks via a Joint Multi-Objective and Multi-Model Optimization Framework](https://arxiv.org/abs/2605.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

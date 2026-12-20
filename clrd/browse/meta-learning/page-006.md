@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Panorama: Unveiling Latent Dependencies for Microservice Autoscaling via Meta-learning](https://doi.org/10.1145/3832783.3837485) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6) | 2026 | Ocean Science Journal | — | — | Metadata verified | metadata_api |
 | [Parent-Guided Adaptive Reliability (PGAR): A Behavioural Meta-Learning Framework for Stable and Trustworthy AI](https://arxiv.org/abs/2601.06167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction](https://arxiv.org/abs/2604.00074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Path-Based Quantum Meta-Learning for Adaptive Optimization of Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/lwc.2026.3704904) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -20,11 +23,13 @@
 | [Physics-Inspired Optimizers beyond the Edge of Stability: Period-Two Orbits and Delayed Instability](https://arxiv.org/abs/2610.27321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PINEAPPLE: Physics-Informed Neuro-Evolution Algorithm for Prognostic Parameter Inference in Lithium-Ion Battery Electrodes](https://doi.org/10.1016/j.est.2026.120944) | 2026 | Journal of Energy Storage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pixel-Level and Feature-Level Joint Adversarial Meta-Learning for Cross-Scene Adaptive Chip Defect Inspection](https://doi.org/10.3390/chips5040049) | 2026 | Chips | — | — | Metadata verified | metadata_api |
 | [Planning Under Observation Mismatch for Traffic Signal Control via Adaptive Modular World Models](https://doi.org/10.1609/icaps.v36i1.42880) | 2026 | Proceedings of the International Conference on Automated Planning and Scheduling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pmeta-TLA: Backdoor Attacks for Speech Classification Models via Meta-Learning with Timbre Leakage Attack](https://arxiv.org/abs/2607.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Point Cloud Sequence Encoding for Material-conditioned Graph Network Simulators](https://arxiv.org/abs/2605.20978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolarAPP: Beyond Polarization Demosaicking for Polarimetric Applications](https://arxiv.org/abs/2603.23071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POLARIS: Is Multi-Agentic Reasoning the Next Wave in Engineering Self-Adaptive Systems?](https://doi.org/10.1145/3788550.3794881) | 2026 | Proceedings of the 21st International Conference on Software Engineering for Adaptive and Self-Managing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [POLIMADAPTAS: A Proposed Concept of Human Cognitive and Adaptive Abilities](https://doi.org/10.5281/zenodo.25379075) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PolyMon: A Unified Framework for Polymer Property Prediction](https://arxiv.org/abs/2603.13303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POP: Prior-Fitted First-Order Optimization Policies](https://arxiv.org/abs/2602.15473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Trust Region Continual Learning as an Implicit Meta-Learner](https://arxiv.org/abs/2602.02417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UCLIR: Unsupervised Continual Learning using Independent Representations](https://arxiv.org/abs/2611.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNATE: UNsupervised ATomic Embedding for crystal structures property prediction](https://arxiv.org/abs/2605.25866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware Multi-fidelity Closure via Conditional Normalizing Flows](https://arxiv.org/abs/2606.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference](https://arxiv.org/abs/2602.04596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Generalization Requires Universal Induction](https://arxiv.org/abs/2609.34458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding the Curse of Unrolling](https://arxiv.org/abs/2602.19733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Adversarial Attacks against Closed-Source MLLMs via Target-View Routed Meta Optimization](https://arxiv.org/abs/2601.23179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

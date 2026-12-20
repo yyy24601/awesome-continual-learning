@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum entanglement provides a competitive advantage in adversarial games](https://arxiv.org/abs/2603.10289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Parameterized Self-Attention Network for Image Classification](https://arxiv.org/abs/2605.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query Rewriting for Complex Object Segmentation in 4D Gaussian Representations](https://arxiv.org/abs/2609.02664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R and SPSS Syntax and Supplementary Materials for &quot;A Methodological Tutorial on Canonical Correlation Analysis&quot;](https://doi.org/10.5281/zenodo.25200632) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Readable, Faithful, Used: Three Dissociable Properties of Demographic Identity in a Language Model](https://arxiv.org/abs/2608.18768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reduced rank regression for neural communication: a tutorial for neuroscientists](https://doi.org/10.51628/001c.175442) | 2026 | Neurons, Behavior, Data analysis, and Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reducing the Gap Between Spatial and Space-Filling Curve Neighbors in 3D Point Cloud Segmentation](https://arxiv.org/abs/2610.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reference-based Category Discovery: Unsupervised Object Detection with Category Awareness](https://arxiv.org/abs/2605.04606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RegGraft: Region-Aware Block Reuse in Diffusion Transformers](https://arxiv.org/abs/2612.10774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational Alignment between Deep Neural Networks and Human Brain in Speech Processing under Audiovisual Noise](https://arxiv.org/abs/2611.12291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational alignment yields generalizable safety in language models](https://arxiv.org/abs/2609.04022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,6 +105,7 @@
 | [Towards Robust Text-to-Image Person Retrieval: Multi-View Reformulation for Semantic Compensation](https://arxiv.org/abs/2604.18376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Traceprop: Training Data Attribution in a Single Pass](https://arxiv.org/abs/2609.32380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing distinguishability through transformer processing with stochastic LayerNorm](https://arxiv.org/abs/2608.30720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformation of Programming Education Methodology in the Context of Artificial Intelligence: A Literature Review, Conceptual Model, Kazakh-Language Pilot Study and Morphology-Aware Answer Selection](https://doi.org/10.3390/educsci16122107) | 2026 | Education Sciences | — | — | Metadata verified | metadata_api |
 | [Transformer Geometry Observatory TGO-II: Representational Similarity Observatory](https://arxiv.org/abs/2607.02386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transient Entity Filtering for TLS Panoramas via Self-Supervised Vision-Language Priors](https://doi.org/10.5194/isprs-archives-l-2-w2-2026-365-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
 | [Transient laser-induced periodic surface structures revealed by time-resolved EUV diffuse scattering](https://doi.org/10.1002/lpor.71817) | 2026 | Laser &amp;amp; Photonics Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -108,7 +118,7 @@
 | [UniCorrn: Unified Correspondence Transformer Across 2D and 3D](https://arxiv.org/abs/2605.04044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unity Before Completion: Merging by Similarity and the Unfinished Whole](https://doi.org/10.5281/zenodo.24782127) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Universal Graph Backdoor Defense: A Feature-based Homophily Perspective](https://arxiv.org/abs/2605.16815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universality in LLM representations](https://arxiv.org/abs/2612.11262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universality in LLM representations](https://arxiv.org/abs/2612.11262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unlocking Cross-Attention in Label-Scarce Regimes: A Weakly Supervised Approach for Video Semantic Segmentation](https://arxiv.org/abs/2611.18324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unpaired Canonical Correlation Analysis](https://arxiv.org/abs/2610.09530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Synthetic Image Attribution: Alignment and Disentanglement](https://arxiv.org/abs/2601.22663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Efficiently Disentangling CLIP for Multi-Object Perception](https://arxiv.org/abs/2502.02977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embodied World Models Emerge from Navigational Task in Open-Ended Environments](https://arxiv.org/abs/2504.11419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Evaluation of Progressive Coding for Sparse Autoencoders](https://arxiv.org/abs/2505.00190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Diagnostic Fidelity in Pathology Whole Slide Image Compression via Deep Learning](https://doi.org/10.1007/978-3-031-45676-3_43) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhance GNNs with Reliable Confidence Estimation via Adversarial Calibration Learning](https://arxiv.org/abs/2503.18235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Dialogue Systems with Discourse-Level Understanding Using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2504.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Neural Representation Alignment from Sparsely Sampled Inputs and Features](https://doi.org/10.32470/eqns0q0) | 2025 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluate Bias without Manual Test Sets: A Concept Representation Perspective for LLMs](https://arxiv.org/abs/2505.15524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Identity Leakage in Speaker De-Identification Systems](https://arxiv.org/abs/2508.14012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Representational Similarity Measures from the Lens of Functional Correspondence](https://doi.org/10.32470/06dl1ph1) | 2025 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Examining Imbalance Effects on Performance and Demographic Fairness of Clinical Language Models](https://doi.org/10.1109/ichi64645.2025.00016) | 2025 | IEEE 13th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploiting the Structure of Two Graphs with Graph Neural Networks](https://doi.org/10.1109/tsipn.2025.3611264) | 2025 | IEEE Transactions on Signal and Information Processing over Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring Representation Invariance in Finetuning](https://arxiv.org/abs/2503.07399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

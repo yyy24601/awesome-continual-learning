@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalized Matheron Variational Implicit Processes](https://arxiv.org/abs/2610.07938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized reparametrized variational Bayes with skew-symmetric normalization](https://arxiv.org/abs/2607.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence models and their applications in digital agriculture](https://doi.org/10.26898/0370-8799-2026-11-1) | 2026 | Siberian Herald of Agricultural Science | — | — | Metadata verified | metadata_api |
 | [Generative Recursive Reasoning](https://arxiv.org/abs/2605.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GHZ is All You Need: Quantum Sensing with VISTA](https://arxiv.org/abs/2605.04203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,6 +182,7 @@
 | [Spiking Sensory Networks](https://arxiv.org/abs/2611.10359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Finite-Batch Particle Mean-Field Variational Inference Beyond Strong Convexity](https://arxiv.org/abs/2608.11486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Sequential and Parallel Coordinate Ascent Variational Inference](https://arxiv.org/abs/2603.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stage-stratified single-cell transcriptomic analysis of caprine granulosa cells identifies candidate immunometabolic signatures associated with prolificacy](https://doi.org/10.14202/vetworld.2026.5681-5706) | 2026 | Veterinary World | — | — | Metadata verified | metadata_api |
 | [StanBKT: Rethinking Parameter Estimation in Bayesian Knowledge Tracing](https://arxiv.org/abs/2605.23048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State estimations and noise identifications with intermittent corrupted observations via Bayesian variational inference](https://arxiv.org/abs/2604.02738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Geometry of Group Actions: Symmetry, Transport, Estimation](https://arxiv.org/abs/2611.10111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Symmetry Guarantees Statistic Recovery in Variational Inference](https://arxiv.org/abs/2604.18310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The balance between feature learning and collapse in dynamical systems-based generative models](https://arxiv.org/abs/2611.12156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bayesian Gaussian Process Latent Variable Model for Spatio-Temporal Stream Networks](https://arxiv.org/abs/2605.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

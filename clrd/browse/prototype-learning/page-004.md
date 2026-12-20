@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SAERec: Constructing Fine-grained Interpretable Intents Priors via Sparse Autoencoders for Recommendation](https://arxiv.org/abs/2606.18897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCAN: Site-Aware Collaborative Privacy-Preserving Adaptation of Vision-Language Models for Neurological Disease Classification](https://arxiv.org/abs/2611.21955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCKAN: Structural Consensus-based KAN Prototype Learning for Semi-Supervised Pancreas Segmentation](https://arxiv.org/abs/2605.27032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation](https://doi.org/10.1109/ijcnn64981.2025.11228872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation](https://arxiv.org/abs/2611.07063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +22,7 @@
 | [Synthetic Speech Attribution via Prototypical Networks](https://arxiv.org/abs/2609.39722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2603.08075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teachers’ voices in TALIS 2024: A human-in-the-loop approach to machine-assisted qualitative analysis](https://doi.org/10.1007/s35834-026-00590-0) | 2026 | Zeitschrift für Bildungsforschung | — | — | Metadata verified | metadata_api |
 | [Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery](https://arxiv.org/abs/2608.02883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition](https://arxiv.org/abs/2608.06467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TFB-Net: A Texture-Aware Few-Shot Bayesian Framework for Interpretable Malware Classification on MalNet](https://doi.org/10.31253/rubin.v5i1.5087) | 2026 | Rubinstein | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration of CMB Telescopes with PROTOCALC](https://doi.org/10.1117/12.3015040) | 2024 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Novel Class Discovery via Feature Enhancement and Adaptation](https://arxiv.org/abs/2405.06389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

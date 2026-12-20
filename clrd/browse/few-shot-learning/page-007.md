@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages](https://arxiv.org/abs/2503.11384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overcoming classic challenges for artificial neural networks by providing incentives and practice](https://doi.org/10.1038/s42256-025-01121-8) | 2025 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Overcoming Labelled Data Scarcity for Defect Classification in Scanning Tunneling Microscopy](https://arxiv.org/abs/2506.01678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods](https://arxiv.org/abs/2410.17222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware SQL Error Correction Using Few-Shot Learning -- A Novel Approach Based on NLQ, Error, and SQL Similarity](https://arxiv.org/abs/2410.09174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery](https://arxiv.org/abs/2410.20711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Learning of Transformer-based Audio Deepfake Detection](https://arxiv.org/abs/2409.05924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous max-flow augmentation of self-supervised few-shot learning on SPECT left ventricles](https://doi.org/10.1109/isbi56570.2024.10635433) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [COOL: Comprehensive Knowledge Enhanced Prompt Learning for Domain Adaptive Few-shot Fake News Detection](https://arxiv.org/abs/2406.10870) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

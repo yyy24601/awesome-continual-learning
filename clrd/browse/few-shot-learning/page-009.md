@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Transfer in Classification: How Well do Subsets of Classes Generalize?](https://doi.org/10.23919/eusipco63174.2024.10715243) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning](https://arxiv.org/abs/2409.02850) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data](https://arxiv.org/abs/2402.12913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-SQL Framework: Enhancing Text-to-SQL on Open-source Large Language Models](https://arxiv.org/abs/2405.06674) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing High-Level Synthesis Designs with Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2410.07356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OxML Challenge 2023: Carcinoma classification using data augmentation](https://doi.org/10.1049/icp.2024.3319) | 2024 | IET Conference Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy](https://arxiv.org/abs/2301.13082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://doi.org/10.1145/3560815) | 2023 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-Based Approach for Czech Sentiment Analysis](https://doi.org/10.26615/978-954-452-092-2_118) | 2023 | Proceedings of the Conference Recent Advances in Natural Language Processing - Large Language Models for Natural Language Processings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

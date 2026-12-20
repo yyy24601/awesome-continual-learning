@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Open Temporal Graph Neural Networks](https://arxiv.org/abs/2303.15015) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Towards Robust Graph Incremental Learning on Evolving Graphs](https://proceedings.mlr.press/v202/su23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Traj-MAE: Masked Autoencoders for Trajectory Prediction](https://openaccess.thecvf.com/content/ICCV2023/html/Chen_Traj-MAE_Masked_Autoencoders_for_Trajectory_Prediction_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Transformers learn through gradual rank increase](https://proceedings.neurips.cc/paper_files/paper/2023/hash/4d69c1c057a8bd570ba4a7b71aae8331-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TriRE: A Multi-Mechanism Learning Paradigm for Continual Knowledge Retention and Promotion](https://proceedings.neurips.cc/paper_files/paper/2023/hash/e991e5587c1daa49bbf9a818b3f02f9a-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -56,6 +58,7 @@
 | [The dormant neuron phenomenon in deep reinforcement learning](https://proceedings.mlr.press/v202/sokar23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [VQACL: A Novel Visual Question Answering Continual Learning Setting](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_VQACL_A_Novel_Visual_Question_Answering_Continual_Learning_Setting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Warping the Space: Weight Space Rotation for Class-Incremental Few-Shot Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [ACIL: Analytic Class-Incremental Learning with Absolute Memorization and Privacy Protection](https://proceedings.neurips.cc/paper_files/paper/2022/hash/4b74a42fc81fc7ee252f6bcb6e26c8be-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive orthogonal projection for batch and online continual learning](https://doi.org/10.1609/aaai.v36i6.20634) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2022 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/5d516fc09b53e9a7fade4fbad703e686-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -161,7 +164,6 @@
 | [Towards Continual Knowledge Learning of Language Models](https://arxiv.org/abs/2110.03215) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Transfer without forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7950_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [vCLIMB: A Novel Video Class Incremental Learning Benchmark](https://openaccess.thecvf.com/content/CVPR2022/html/Villa_vCLIMB_A_Novel_Video_Class_Incremental_Learning_Benchmark_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [ACIL: Analytic Class-Incremental Learning with Absolute Memorization and Privacy Protection](https://proceedings.neurips.cc/paper_files/paper/2022/hash/4b74a42fc81fc7ee252f6bcb6e26c8be-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Balancing between Forgetting and Acquisition in Incremental Subpopulation Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3551_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Bring evanescent representations to life in lifelong class incremental learning](https://openaccess.thecvf.com/content/CVPR2022/html/Toldo_Bring_Evanescent_Representations_to_Life_in_Lifelong_Class_Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [CGLB: Benchmark Tasks for Continual Graph Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/548a41b9cac6f50dccf7e63e9e1b1b9b-Abstract-Datasets_and_Benchmarks.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [BooVAE: Boosting Approach for Continual Learning of VAE](https://arxiv.org/abs/1908.11853) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Bridging Non Co-occurrence with Unlabeled In-the-wild Data for Incremental Object Detection](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ffc58105bf6f8a91aba0fa2d99e6f106-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CAM-GAN: Continual Adaptation Modules for Generative Adversarial Networks](https://proceedings.neurips.cc/paper_files/paper/2021/hash/8073bd4ed0fe0c330290c58056a2cd5e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.02714) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [Class-Incremental Instance Segmentation via Multi-Teacher Networks](https://doi.org/10.1609/aaai.v35i2.16238) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hyperspectral Unmixing Under Endmember Variability: A Variational Inference Framework](https://arxiv.org/abs/2407.14899) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Generative Prior for Bayesian Neural Networks](https://arxiv.org/abs/2404.18008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Depth Estimation of Bayesian Neural Networks](https://arxiv.org/abs/2410.10395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved predictions of phenomenological nuclear charge radius formulae with Bayesian optimization approach](https://arxiv.org/abs/2405.12936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Variational Inference in Discrete VAEs using Error Correcting Codes](https://arxiv.org/abs/2410.07840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

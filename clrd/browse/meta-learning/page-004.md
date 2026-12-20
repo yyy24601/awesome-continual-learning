@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://doi.org/10.1109/tbiom.2026.3738547) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination](https://arxiv.org/abs/2610.38314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CI-Meta-RL: Cognitive Intention-Aware Meta-Reinforcement Learning for Mixed-Vehicle Platooning](https://doi.org/10.5281/zenodo.25238996) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -98,7 +99,7 @@
 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMSEdit: Efficient Multi-Step Meta-Learning-based Model Editing](https://doi.org/10.1145/3774904.3792357) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enactive Drift Regulation and the Emergence Machine: A Framework for Coherent Adaptation Through Regulated Interaction](https://arxiv.org/abs/2607.03834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Test-Time Training for Object Navigation](https://arxiv.org/abs/2612.27496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Test-Time Training for Object Navigation](https://arxiv.org/abs/2612.27496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhanced Multi-Class DDoS Attack Identification using a Meta-Learning Ensemble](https://arxiv.org/abs/2607.16521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Web Application Firewalls with Machine Learning for SQL Injection Detection](https://arxiv.org/abs/2608.28889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,6 +121,7 @@
 | [Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency](https://arxiv.org/abs/2612.14109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast-Convergent Meta-RL via Gradient-Clustered BS Sampling for Edge Caching](https://arxiv.org/abs/2609.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedAgain: A Trust-Based and Robust Federated Learning Strategy for an Automated Kidney Stone Identification in Ureteroscopy](https://arxiv.org/abs/2603.19512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCross-Net: A federated cross-modal meta-learning framework for fault diagnosis of harmonic drives in industrial robots](https://doi.org/10.1016/j.rcim.2026.103475) | 2026 | Robotics and Computer-Integrated Manufacturing | — | — | Metadata verified | metadata_api |
 | [Federated Compositional Muon Optimizer for Matrix-Wise Models](https://arxiv.org/abs/2608.12710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Domain-Invariant Meta-Optimization for Adaptive Multimodal Disease Pattern Detection](https://doi.org/10.70645/3078-3437.1081) | 2026 | AUIQ Technical Engineering Science | — | — | Metadata verified | metadata_api |
 | [Federated Ensemble Forecasting Under Supply-Chain Market Volatility](https://arxiv.org/abs/2608.21399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +200,7 @@
 | [Instability of Meta-Learning Intrinsic Rewards for Policy Gradient Reinforcement Learning](https://arxiv.org/abs/2612.00694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Meta-Features with Knowledge Graph Embeddings for Meta-Learning](https://arxiv.org/abs/2603.19888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integration of Deep Reinforcement Learning and Agent-based Simulation to Explore Strategies Counteracting Information Disorder](https://arxiv.org/abs/2604.13047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning](https://doi.org/10.1177/10775463261516259) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
 | [Intelligent Three Level Learning Architecture for Autonomous UAV Swarms in Search and Rescue](https://arxiv.org/abs/2607.14093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interactive Inverse Reinforcement Learning of Interaction Scenarios via Bi-level Optimization](https://arxiv.org/abs/2605.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpolation of GEDI Biomass Estimates with Calibrated Uncertainty Quantification](https://arxiv.org/abs/2601.16834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Meta-Learning for Multi-Objective Chemical Search](https://arxiv.org/abs/2606.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpreting adversarial evidence in risk-based assurance of complex models](https://arxiv.org/abs/2612.13586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intrinsic Green&#x27;s Learning: Supervised Learning on Manifolds via Inverse PDE](https://arxiv.org/abs/2607.07034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Label Phase Diagram Prediction in Complex Alloys via Physics-Informed Graph Attention Networks](https://arxiv.org/abs/2604.16468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multilateral Resistance-Guided Graph Message Passing for Trade Flow Prediction](https://arxiv.org/abs/2612.08356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Level Graph Attention Network Contrastive Learning for Knowledge-Aware Recommendation](https://arxiv.org/abs/2605.08499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multilevel Graph Wavelet Compressed Sensing with Scale-Aware Neural Recovery](https://arxiv.org/abs/2607.20857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Level Temporal Graph Networks with Local-Global Fusion for Industrial Fault Diagnosis](https://doi.org/10.1088/1361-6501/ae739a) | 2026 | Measurement Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multimodal Connectome Fusion via Cross-Attention for Autism Spectrum Disorder Classification Using Graph Learning](https://arxiv.org/abs/2603.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Modal Enhanced Graph Transfer Learning for Digital Finance Fraud Detection](https://doi.org/10.1145/3774904.3792946) | 2026 | International World Wide Web Conference (WWW) | — | — | Metadata verified | metadata_api |
+| [Multimodal Graph-based Classification of Esophageal Motility Disorders](https://doi.org/10.1007/s11548-026-03760-7) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Modal Graph Neural Network with Transformer-Guided Adaptive Diffusion for Preclinical Alzheimer Classification](https://arxiv.org/abs/2606.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Molecular Representation Learning with Graph Neural Networks, Deep &amp; Cross Networks, and SMILES Embeddings](https://arxiv.org/abs/2607.05736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Signal Restoration with Signed Twofold Graph Learning](https://doi.org/10.1108/atsip-05-2026-0040) | 2026 | APSIPA Transactions on Signal and Information Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Modal Spatio-Temporal Graph Neural Network with Mixture of Experts for Soil Organic Carbon Prediction](https://arxiv.org/abs/2606.16580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +90,7 @@
 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OceanLight: Efficient Global Ocean Forecasting via Geometry-Adaptive Unstructured Mesh Representation](https://arxiv.org/abs/2608.16070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model](https://arxiv.org/abs/2607.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OdorGrapher: long-tail-aware graph learning for multi-label molecular odor prediction](https://doi.org/10.1186/s13321-026-01357-5) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | metadata_api |
 | [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://doi.org/10.1145/3774904.3792537) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [PLANET v2.0: A comprehensive Protein-Ligand Affinity Prediction Model Based on Mixture Density Network](https://arxiv.org/abs/2601.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Platonic Graph Alignment with Joint-Embedding Predictive Architectures for Cold-Start Inductive Link Prediction](https://doi.org/10.5281/zenodo.25229678) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PLATO: Pointer Learner for Agent and Task Openness](https://arxiv.org/abs/2607.25082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PLGC: Pseudo-Labeled Graph Condensation](https://arxiv.org/abs/2601.10358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PLMGH: What Matters in PLM-GNN Hybrids for Code Classification and Vulnerability Detection](https://arxiv.org/abs/2604.25599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Point Group Equivariant Graph Neural Networks for Materials](https://arxiv.org/abs/2607.16871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://doi.org/10.1127/metz/202615) | 2026 | Meteorologische Zeitschrift | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](https://arxiv.org/abs/2608.16407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Poisoning the Inner Prediction Logic of Graph Neural Networks for Clean-Label Backdoor Attacks](https://arxiv.org/abs/2603.05004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polarforming-Enabled Power-Splitting SWIPT: A GNN-Based Optimization Approach](https://arxiv.org/abs/2609.14014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polarity-Asymmetric Structural Calibration for Link Sign Prediction](https://arxiv.org/abs/2609.05896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polarized Direct Cross-Attention Message Passing in GNNs for Machinery Fault Diagnosis](https://arxiv.org/abs/2603.06303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PolyDiscover: an integrated trust-aware platform for multi-objective polymer discovery and simulation validation](https://arxiv.org/abs/2610.38843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Streamlining Resilient Kubernetes Autoscaling with Multi-Agent Systems via an Automated Online Design Framework](https://arxiv.org/abs/2505.21559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structural Alignment in Link Prediction](https://arxiv.org/abs/2505.04939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surrogate-based multiscale analysis of experiments on thermoplastic composites under off-axis loading](https://arxiv.org/abs/2501.10193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey Transfer Learning: Recycling Data with Silicon Responses](https://arxiv.org/abs/2501.06577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sustainable Smart Farm Networks: Enhancing Resilience and Efficiency with Decision Theory-Guided Deep Reinforcement Learning](https://arxiv.org/abs/2505.03721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SVD Based Least Squares for X-Ray Pneumonia Classification Using Deep Features](https://arxiv.org/abs/2504.20970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SWIPTNet: A Unified Deep Learning Framework for SWIPT based on GNN and Transfer Learning](https://arxiv.org/abs/2502.03928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tab2Visual: Overcoming Limited Data in Tabular Data Classification Using Deep Learning with Visual Representations](https://arxiv.org/abs/2502.07181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TabKAN: Advancing Tabular Data Analysis using Kolmogorov-Arnold Network](https://doi.org/10.1007/s44379-025-00042-y) | 2025 | Machine Learning for Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Target Speaker Lipreading by Audio-Visual Self-Distillation Pretraining and Speaker Adaptation](https://arxiv.org/abs/2502.05758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [tCURLoRA: Tensor CUR Decomposition Based Low-Rank Parameter Adaptation and Its Application in Medical Image Segmentation](https://doi.org/10.1007/978-3-032-05325-1_55) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching AI to Handle Exceptions: Supervised Fine-Tuning with Human-Aligned Judgment](https://arxiv.org/abs/2503.02976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TEM^3-Learning: Time-Efficient Multimodal Multi-Task Learning for Advanced Assistive Driving](https://arxiv.org/abs/2506.18084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Unsupervised Cross-domain Image Generation](https://arxiv.org/abs/1611.02200) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks](https://arxiv.org/abs/1612.05424) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Classifiers from Synthetic Data Using a Multichannel Autoencoder](https://arxiv.org/abs/1503.03163) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Synthetic Data Using a Stacked Multichannel Autoencoder](https://arxiv.org/abs/1509.05463) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Features with Deep Adaptation Networks](https://arxiv.org/abs/1502.02791) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Return of Frustratingly Easy Domain Adaptation](https://arxiv.org/abs/1511.05547) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptative Discriminative Domain Adaptation](https://arxiv.org/abs/1702.05464) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Simple Approach for Unsupervised Domain Adaptation](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7899860) | 2016 (hint) | Unknown | — | — | Candidate | — |
-| [A Survey of transfer learning](https://link.springer.com/article/10.1186/s40537-016-0043-6) | 2016 (hint) | Unknown | — | — | Candidate | — |
-| [Augmented Cyclic Adversarial Learning for Domain Adaptation](https://arxiv.org/abs/1807.00374) | 2018 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Autoencoder-based Unsupervised Domain Adaptation for Speech Emotion Recognition](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6817520) | 2014 (hint) | Unknown | — | — | Candidate | — |

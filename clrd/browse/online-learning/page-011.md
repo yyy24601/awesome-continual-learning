@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Wavelet-Like Transform-Based Technology in Response to the Call for Proposals on Neural Network-Based Image Coding](https://arxiv.org/abs/2403.05937) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whack-a-mole Online Learning: Physics-Informed Neural Network for Intraday Implied Volatility Surface](https://arxiv.org/abs/2411.02375) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Online Reinforcement Learning is Causal](https://arxiv.org/abs/2403.04221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero123-6D: Zero-shot Novel View Synthesis for RGB Category-level 6D Pose Estimation](https://arxiv.org/abs/2403.14279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Generalization in Inventory Management: Train, then Estimate and Decide](https://arxiv.org/abs/2411.00515) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Best-of-Both-Worlds Algorithm for Constrained MDPs with Long-Term Constraints](https://arxiv.org/abs/2304.14326) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Blackbox Approach to Best of Both Worlds in Bandits and Beyond](https://arxiv.org/abs/2302.09739) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerated Rates between Stochastic and Adversarial Online Convex Optimization](https://arxiv.org/abs/2303.03272) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Achieving Better Regret against Strategic Adversaries](https://arxiv.org/abs/2302.06652) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Communication-Efficient Adaptive Algorithm for Federated Learning under Cumulative Regret](https://arxiv.org/abs/2301.08869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Probing and Influencing Human Behaviors Via Autonomous Agents](https://arxiv.org/abs/2304.11817) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Velocity Estimation using Light Curtains via Self-Supervised Multi-Armed Bandits](https://arxiv.org/abs/2302.12597) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Actor-Critic learning for mean-field control in continuous time](https://arxiv.org/abs/2303.06993) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Deep Reinforcement Learning Framework for Optimizing Congestion Control in Data Centers](https://doi.org/10.1109/noms56928.2023.10154411) | 2023 | NOMS - IEEE/IFIP Network Operations and Management Symposium | — | — | Metadata verified | metadata_api |
+| [A Distributed Online Optimization Strategy for Cooperative Robotic Surveillance](https://arxiv.org/abs/2304.14016) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Attacks on Online Learning to Rank with Stochastic Click Models](https://arxiv.org/abs/2305.19218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Rewards in Universal Learning for Contextual Bandits](https://arxiv.org/abs/2302.07186) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithm Design for Online Meta-Learning with Task Boundary Detection](https://arxiv.org/abs/2302.00857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alloprof: a new French question-answer education dataset and its use in an information retrieval case study](https://arxiv.org/abs/2302.07738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

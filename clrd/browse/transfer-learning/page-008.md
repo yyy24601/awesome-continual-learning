@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks](https://arxiv.org/abs/2610.28638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TALD: Transferability-Aware Logit Disentanglement for Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2611.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://doi.org/10.1109/isbi61048.2026.11516023) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Targeted learning of heterogeneous sources by informative feature sharing](https://doi.org/10.1093/jrsssb/qkag152) | 2026 | Journal of the Royal Statistical Society Series B (Statistical Methodology) | — | — | Metadata verified | metadata_api |
+| [Task-Aligned Self-Supervised Learning for Medical Image Analysis: A Task-Oriented Review with Practical Design Guidelines](https://arxiv.org/abs/2605.23995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Induced Representational Invariances Depend on Learning Objective in Deep RL](https://arxiv.org/abs/2606.01868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Oriented Rank Adaptation for Continual Learning in Text Classification](https://arxiv.org/abs/2610.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Parameter Extrapolation via Learning Inverse Tasks from Forward Demonstrations](https://doi.org/10.1109/lra.2026.3732891) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Scarcity and Label Leakage in Relational Transfer Learning](https://arxiv.org/abs/2603.29914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-specific Subnetwork Discovery in Reinforcement Learning for Autonomous Underwater Navigation](https://doi.org/10.1109/oceans66983.2026.11616787) | 2026 | OCEANS  Sanya | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts](https://arxiv.org/abs/2605.07256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,7 +131,7 @@
 | [Transfer Learning in Clinical NLP: Past, Present, and Future in the LLM Era](https://doi.org/10.21203/rs.3.rs-12081294/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Transfer Learning in High-Dimensional Clustering: Minimax Thresholds and Applications in Single-Cell Data](https://arxiv.org/abs/2607.25031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Meets Embedded Correlated Wavefunction Theory for Chemically Accurate Molecular Simulations: Application to Calcium Carbonate Ion-Pairing](https://doi.org/10.1021/acs.jctc.6c00403) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transfer Learning of Keystroke Dynamics for Cross-Device User Authentication](https://arxiv.org/abs/2608.16334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Linear Regression with Multiple Pretrained Models: Benefiting from More Pretrained Models via Overparameterization Debiasing](https://arxiv.org/abs/2602.16531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Multiobjective Indirect Low-Thrust Trajectories Using Diffusion Models and Markov Chain Monte Carlo](https://doi.org/10.1007/s40295-026-00630-x) | 2026 | The Journal of the Astronautical Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models](https://arxiv.org/abs/2611.35605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Adaptation Hurts: Split Sensitivity and Person-Level Negative Transfer in Federated Wearable Onboarding](https://arxiv.org/abs/2609.27819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting](https://arxiv.org/abs/2611.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Fine-Tuning Changes the Evidence: Architecture-Dependent Semantic Drift in Chest X-Ray Explanations](https://arxiv.org/abs/2604.08513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Forgetting Looks Like Improvement: Metric Masking in Streaming Diarizer Adaptation and the Price of Rehearsal](https://arxiv.org/abs/2610.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Fusion Helps and When It Breaks: View-Aligned Robustness in Same-Source Financial Imaging](https://arxiv.org/abs/2602.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training](https://arxiv.org/abs/2606.14629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

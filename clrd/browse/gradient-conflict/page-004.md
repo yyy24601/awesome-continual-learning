@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is Complex Training Necessary for Long-Tailed OOD Detection? A Re-think from Feature Geometry](https://arxiv.org/abs/2605.17799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Issue Information](https://doi.org/10.1002/rnc.70851) | 2026 | International Journal of Robust and Nonlinear Control | — | — | Metadata verified | metadata_api |
 | [JevRec: Linguistic Encoding with Jev-like Decision Modeling for LLM-based Generative Recommendation](https://arxiv.org/abs/2610.36937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint 3D Trajectory Planning and Task Offloading in Multi-UAV MEC Systems: A Stackelberg Game and Decomposed MARL Approach](https://doi.org/10.21203/rs.3.rs-11625340/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://doi.org/10.1016/j.ejor.2026.04.017) | 2026 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

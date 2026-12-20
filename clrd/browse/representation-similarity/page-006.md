@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Measurement of the production and elliptic flow of (anti)nuclei in Xe-Xe collisions at $\sqrt{s_{\rm NN}}$ = 5.44 TeV](https://doi.org/10.1103/physrevc.110.064901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metric Learning Encoding Models: A Multivariate Framework for Interpreting Neural Representations](https://arxiv.org/abs/2402.11608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mid-Infrared Spectrum of the Disk around the Forming Companion GQ Lup B Revealed by JWST/MIRI](https://doi.org/10.3847/2041-8213/ad3cbc) | 2024 | The Astrophysical Journal Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MPruner: Optimizing Neural Network Size with CKA-Based Mutual Information Pruning](https://arxiv.org/abs/2408.13482) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Hardware Aware Neural Architecture Search using Hardware Cost Diversity](https://arxiv.org/abs/2404.12403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-scale Unified Network for Image Classification](https://arxiv.org/abs/2403.18294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multivariate brain-cognition associations in euthymic bipolar disorder](https://doi.org/10.1111/bdi.13484) | 2024 | Bipolar Disorders | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Musical Systems with $\mathbb{Z}_n$ -- Cayley Graphs](https://arxiv.org/abs/2402.06833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Negative Prototypes Guided Contrastive Learning for WSOD](https://arxiv.org/abs/2406.18576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [New vector transport operators extending a Riemannian CG algorithm to generalized Stiefel manifold with low-rank applications](https://doi.org/10.1016/j.cam.2024.116024) | 2024 | Journal of Computational and Applied Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Nonlinear optical responses and quantum geometry in rhombohedral trilayer graphene](https://doi.org/10.1103/physrevb.110.245122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not So Robust After All: Evaluating the Robustness of Deep Neural Networks to Unseen Adversarial Attacks](https://doi.org/10.3390/a17040162) | 2024 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization](https://arxiv.org/abs/2404.05121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

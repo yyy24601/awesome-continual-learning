@@ -187,7 +187,7 @@
 | [GRAM: Group-wise Rank-Aware Model Merging via Subspace Alignment](https://arxiv.org/abs/2610.29110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Higher-Order Weight Writers: A Code-Blind Degree Law, an Algebra of Models, and Zeta Functions of Writer Dynamics](https://doi.org/10.5281/zenodo.25306377) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [HimmBO: High-Dimensional Interactive Model-Merging Bayesian Optimization for Image Generation](https://arxiv.org/abs/2610.30875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/abs/2612.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/abs/2612.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How to train your model organism](https://arxiv.org/abs/2610.10203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/abs/2611.27377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperFix: Combinatorial Nonlinear Correction for Task Vector Merging](https://arxiv.org/abs/2608.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

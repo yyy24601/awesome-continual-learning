@@ -154,7 +154,7 @@
 | [D2.3 – Storage of organisational knowledge for model transferability](https://doi.org/10.5281/zenodo.25289854) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-efficient crack quantification in lithium-ion cathodes using foundation model transfer](https://arxiv.org/abs/2608.27162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DataProphet: Demystifying Supervision Data Generalization in Multimodal LLMs](https://arxiv.org/abs/2603.19688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Selection for Continual Learning: A Theoretical Analysis of Sample Scoring under Task Similarity](https://arxiv.org/abs/2612.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Selection for Continual Learning: A Theoretical Analysis of Sample Scoring under Task Similarity](https://arxiv.org/abs/2612.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dataset and Computational Code for Predictive Energy Flexibility Management in Dairy Farms Based on Machine Learning and Simulation-Based Optimization](https://doi.org/10.5281/zenodo.25091920) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Debye Relaxation in Model-Based Multi-Dimensional Magnetic Particle Imaging](https://arxiv.org/abs/2603.11708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Latent Optimization of Diffusion Models for Full Waveform Inversion](https://arxiv.org/abs/2606.14139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,6 +190,7 @@
 | [Evaluating Mechanical Property Prediction across Material Classes using Molecular Dynamics Simulations with Universal Machine-Learned Interatomic Potentials](https://doi.org/10.1038/s42004-026-02057-9) | 2026 | Communications Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Real-World Generalizability of Algorithm Selection Models](https://doi.org/10.1145/3795101.3805348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers](https://arxiv.org/abs/2612.28092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FACE-IISER Kolkata](https://doi.org/10.5281/zenodo.25368433) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Federated Learning in Active STARS-Aided Uplink Networks](https://doi.org/10.1109/tvt.2025.3590980) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FEVessel: Mesh-Independent Analysis of 3D Pressure Vessels with the Label-Free Pretrained Finite Element Method](https://arxiv.org/abs/2607.17318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Formalizing Forgetting: Theory of Forgetting for Online Continual Learning](https://arxiv.org/abs/2610.14787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fourier Decay for Aperiodic Gibbs Measures Under $C^{1+ε}$ IFS Projection](https://arxiv.org/abs/2612.25744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching](https://arxiv.org/abs/2611.08128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

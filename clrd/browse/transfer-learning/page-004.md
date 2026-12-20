@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Vessel Segmentation via Latent Similarity Mining and Iterative Co-Optimization](https://doi.org/10.1109/isbi61048.2026.11515774) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents](https://arxiv.org/abs/2606.02204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires](https://arxiv.org/abs/2608.06662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-geometry transfer and model collapse in point cloud calorimeter shower generation](https://arxiv.org/abs/2609.28661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +54,7 @@
 | [Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN](https://doi.org/10.1088/1741-4326/aec614) | 2026 | Nuclear Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning for Brain MRI Classification](https://doi.org/10.5281/zenodo.25164751) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Learning for Deepfake Image Detection: Comparative Model Evaluation and Gradient-Based Visual Attribution](https://arxiv.org/abs/2610.22676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning frameworks for semiconductor defect detection and yield prediction](https://doi.org/10.61173/stecep16402) | 2026 | Science and Technology of Engineering Chemistry and Environmental Protection | — | — | Metadata verified | metadata_api |
 | [Deep learning from the crowd Fundamentals of morphological galaxy classification](https://doi.org/10.1051/0004-6361/202660502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Imputation of Missing Radius of Maximum Winds (Rmax) Values in Tropical Cyclone Best-Track Data](https://arxiv.org/abs/2608.09683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Paradigms of Land Use and Land Cover Classification: A Comprehensive Review of Architectural Development, Transfer Learning, and Future Prespectivies](https://doi.org/10.4018/979-8-3373-9828-0.ch002) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
@@ -113,6 +116,7 @@
 | [EEG-Based Emotion Recognition Using CWT Scalograms and MobileNetV2 Transfer Learning](https://doi.org/10.55041/ijsmt.v2i12.030) | 2026 | International Journal of Science Strategic Management and Technology | — | — | Metadata verified | metadata_api |
 | [EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification](https://doi.org/10.3389/fnhum.2026.1971412) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | metadata_api |
 | [Effective-dimension estimation of a minimal turbulent channel flow via IRMAE-WD](https://arxiv.org/abs/2611.25631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of different types of feedback on text-based learning with practice tests.](https://doi.org/10.1037/edu0001120) | 2026 | Journal of Educational Psychology | — | — | Metadata verified | metadata_api |
 | [Efficient Data Selection for Multimodal Models via Incremental Optimization Utility](https://doi.org/10.1145/3767308.3836581) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient, Equivariant Predictions of Distributed Charge Models](https://arxiv.org/abs/2602.07234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -122,6 +126,7 @@
 | [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy transfer in poor man’s magnetohydrodynamic simulations](https://doi.org/10.3389/fspas.2026.2008380) | 2026 | Frontiers in Astronomy and Space Sciences | — | — | Metadata verified | metadata_api |
 | [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
 | [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +172,7 @@
 | [Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software](https://arxiv.org/abs/2602.04894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://doi.org/10.1016/j.commatsci.2026.114902) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Facial beauty prediction fusing transfer learning and broad learning system](https://doi.org/10.1007/s00500-022-07563-1%28012345678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness, Bias and Transferability in Agricultural Artificial Intelligence: A Systematic Review of Evidence, Data Gaps and Implications for Smallholder Farming](https://doi.org/10.59543/vnbd3n56) | 2026 | Knowledge and Decision Systems with Applications | — | — | Metadata verified | metadata_api |
 | [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F-crest: feature centric chewing rate estimation via stable analytical representations and transfer learning](https://doi.org/10.1007/s11760-026-05971-6) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
 | [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis](https://doi.org/10.1016/j.ecoinf.2026.103741) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Frequency-attentive domain transfer for electronic-nose screening of geosmin and 2-methylisoborneol in water.](https://doi.org/10.1016/j.envres.2026.126414) | 2026 | PubMed | — | — | Metadata verified | metadata_api |
-| [Frequency-Corrupt Based Graph Self-Supervised Learning](https://doi.org/10.1145/3774904.3792492) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fringe Projection Based Vision Pipeline for Autonomous Hard Drive Disassembly](https://arxiv.org/abs/2604.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.16621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation](https://arxiv.org/abs/2611.05192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Passive Delegates to Strategic Negotiators: Reinforcing Social Reasoning in Small Language Models with SocialRL](https://arxiv.org/abs/2608.13787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

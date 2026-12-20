@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous-Time Quantum Walks based Graph Neural Network](https://doi.org/10.1145/3799682.3840936) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Contrastive Adversarial Training for Robust Graph Neural Networks under Label Poisoning](https://arxiv.org/abs/2610.24685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning Boosts Deterministic and Generative Models for Weather Data](https://arxiv.org/abs/2603.24744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors](https://doi.org/10.1103/tsc6-gn3r) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Representation Learning of Longitudinal Disease Trajectories on Temporal Graphs](https://arxiv.org/abs/2607.25609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ControBench: An Interaction-Aware Benchmark for Controversial Discourse Analysis on Social Networks](https://arxiv.org/abs/2605.00513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Foundation Models across Changing Block Diagrams: Generalizing Time-Series Prediction to Dynamic Graphs](https://arxiv.org/abs/2611.02900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,6 +165,7 @@
 | [Duality-Guided Graph Learning for Real-Time Joint Connectivity and Routing in LEO Mega-Constellations](https://arxiv.org/abs/2601.21921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Level Atomic and Coordination Geometry Learning for Crystal Property Prediction Using Graph Neural Networks](https://arxiv.org/abs/2607.24818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dual tensor-guided consistent bipartite graph learning for incomplete multi-view clustering](https://doi.org/10.1016/j.asoc.2026.117111) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [DuConTE: Dual-Granularity Text Encoder with Topology-Constrained Attention for Text-attributed Graphs](https://arxiv.org/abs/2604.17411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Learning with Residual Stacked Gated Recurrent Unit for Remaining Useful Life Prediction of Rolling Bearings](https://doi.org/10.37965/jdmd.2026.1804) | 2026 | Journal of Dynamics Monitoring and Diagnostics | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Neural Network with Adaptive Features Selection for RGB-D Based Indoor Scene Recognition](https://arxiv.org/abs/2604.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,6 +180,7 @@
 | [DySR-GNN: Dynamic Sensor-Relationship Graph Neural Network for Root Cause Analysis in Automotive HiL Multivariate Time Series](https://arxiv.org/abs/2611.16623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking](https://arxiv.org/abs/2612.06652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning](https://arxiv.org/abs/2612.03745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Detection of Malicious Activities in Blockchain Networks with Explainable Temporal Graph Learning: A Review and Research Roadmap](https://doi.org/10.5281/zenodo.25400485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Early-Exit Graph Neural Networks for Link Prediction](https://arxiv.org/abs/2606.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early Rug Pull Detection on Solana](https://arxiv.org/abs/2611.13342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECENet: An Edge Cluster Expansion Line-Graph Neural Network](https://arxiv.org/abs/2609.23134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Efficient Analog-Initialized Latent Transport for Spatially Coherent Probabilistic Downscaling from Global to Kilometer Scales](https://arxiv.org/abs/2610.03736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Dynamic Algorithms for Graph Neural Networks with Non-Linear Propagation](https://arxiv.org/abs/2609.32929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Higher-order Subgraph Attribution via Message Passing](https://arxiv.org/abs/2605.22385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Lookahead Encoding and Abstracted Width for Learning General Policies in Classical Planning](https://arxiv.org/abs/2605.18674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts](https://arxiv.org/abs/2610.02795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient model-order reduction via graph autoencoders and operator learning for systems with sharp gradients using a novel point cloud error metric for performance assessment](https://arxiv.org/abs/2606.23834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient NPN Classification for Large Functions using Graph Neural Network](https://doi.org/10.1145/3831252.3834266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Personalized PageRank Computation for Arbitrary Damping Factors: A Gradient-Based Approach](https://doi.org/10.1145/3856336) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |

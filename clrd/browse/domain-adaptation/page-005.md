@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Adaptive Pretraining Enhances Water Treatment Semantic Representation for Large-Scale Structured Literature Mining](https://arxiv.org/abs/2609.26034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-adaptive Zero-Shot Image Enhancement via Locality-Constrained Diffusion Guidance](https://doi.org/10.1016/j.cag.2026.104607) | 2026 | Computers &amp;amp; Graphics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain Fine-Tuning vs. Retrieval-Augmented Generation for Medical Multiple-Choice Question Answering: A Controlled Comparison at the 4B-Parameter Scale](https://arxiv.org/abs/2604.23801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning](https://arxiv.org/abs/2606.18472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Incremental Remote Sensing Change Detection via Difference-Guided Adaptation and Frequency-Decoupled Distillation](https://arxiv.org/abs/2607.12934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](https://arxiv.org/abs/2606.28446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Shift Aware Neural Networks for Unbalance Characterization in Rotating Systems](https://arxiv.org/abs/2606.18882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Specific Data Synthesis for LLMs via Minimal Sufficient Representation Learning](https://arxiv.org/abs/2605.30039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Specific Specialization in Low-Resource Settings: The Efficacy of Offline Response-Based Knowledge Distillation in Large Language Models](https://arxiv.org/abs/2601.16219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Tuned Diffusion Super-Resolution for 4K Facial Asset Maps](https://doi.org/10.1145/3829339.3847845) | 2026 | Proceedings of the SIGGRAPH Asia  Art Gallery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Do Open-Vocabulary Detectors Transfer to Aerial Imagery? A Comparative Evaluation](https://arxiv.org/abs/2601.22164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,6 +32,7 @@
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early machine learning operations results from Mission Persistence](https://doi.org/10.1117/12.3134369) | 2026 | Small Satellites Systems and Services Symposium (4S) | — | — | Metadata verified | metadata_api |
 | [EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis](https://arxiv.org/abs/2612.14933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Economic and Reliability Impact of Domain-Adapted Predictive Maintenance on Nigerian Refinery Operations: Stochastic Monte Carlo Evidence for Cost Reduction, Tail-Risk Mitigation, and Asset Availability](https://doi.org/10.5281/zenodo.25433433) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Efficient and Robust Speaker Diarization via Structured Pruning of Self-Supervised Models](https://doi.org/10.1109/taslpro.2026.3675801) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Domain Adaptation for Text Line Recognition via Decoupled Language Models](https://doi.org/10.1109/mita69365.2026.11582759) | 2026 | 13th International Conference on Machine Intelligence Theory and Applications (MiTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient domain-adaptation of Whisper on resource constrained devices](https://arxiv.org/abs/2611.36405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,6 +68,7 @@
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control](https://arxiv.org/abs/2606.28476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Efficient Bin Picking: Occlusion-Aware Vacuum Grasping and Active Learning for Sim-to-Real Domain Adaptation](https://doi.org/10.5445/ir/1000200896) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
 | [Fast and scalable transformer pipeline for binary black hole detection](https://doi.org/10.1103/3j8j-tl1z) | 2026 | Physical Review D | — | — | Metadata verified | metadata_api |
 | [Fast Generative Grasping via Lie Group-Constrained MeanFlow](https://arxiv.org/abs/2608.26076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Gradient-Based Approximation of Continuous Dynamic Time Warping](https://arxiv.org/abs/2610.13129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +123,7 @@
 | [GMM-COMET: Continual Source-Free Universal Domain Adaptation via a Mean Teacher and Gaussian Mixture Model-Based Pseudo-Labeling](https://arxiv.org/abs/2601.11161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GMN4AD: Graph Matching Network for Alzheimer&#x27;s Disease Diagnosis with Test-Time Domain Adaptation using Multi-centered Structure Magnetic Resonance Imaging](https://arxiv.org/abs/2606.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GOLD-BEV: GrOund and aeriaL Data for Dense Semantic BEV Mapping of Dynamic Scenes](https://arxiv.org/abs/2604.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Governed Cross-Tool Learning Data Reuse in Personal English Learning Infrastructure: Semantic Preservation, Authoritative Admission, and Bounded Engineering Evaluation](https://doi.org/10.5281/zenodo.25425741) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grounded-WaterRS: Mismatched-Task Post-Training for Water Body Segmentation in Remote Sensing Imagery](https://doi.org/10.3390/jmse14242436) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
@@ -193,14 +204,3 @@
 | [Is SAM3 ready for pathology segmentation?](https://doi.org/10.1109/icip61757.2026.11630039) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ixi-sLM: On-Device sLM for AI Call Agent Service](https://arxiv.org/abs/2610.19382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Contrastive-Adversarial Representation Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2610.15613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Distribution Alignment for Universal Domain Adaptation](https://arxiv.org/abs/2608.24429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://arxiv.org/abs/2612.16321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J-PAS: Semi-Supervised Sim-to-Obs Transfer for Robust Star--Galaxy--Quasar Classification](https://doi.org/10.3847/1538-4357/ae915c) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [JustLLMGRPO: Radiographic Control for Chest X-Ray Generation](https://arxiv.org/abs/2608.08046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JUÁ -- A Benchmark for Information Retrieval in Brazilian Legal Text Collections](https://doi.org/10.1007/s10579-026-09977-x) | 2026 | Language Resources and Evaluation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [KIRA: Knowledge-Intensive Image Retrieval and Reasoning Architecture for Specialized Visual Domains](https://arxiv.org/abs/2604.16915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [kNNGuard: Turning LLM Hidden Activations into a Training-Free Configurable Guardrail](https://arxiv.org/abs/2607.02072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$k$NNProxy: Efficient Training-Free Proxy Alignment for Black-Box Zero-Shot LLM-Generated Text Detection](https://arxiv.org/abs/2604.02008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowing but Not Saying: Preventing Factual Access Failures in LLM SFT via Recall-Anchored Distillation](https://arxiv.org/abs/2608.20794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Graph Enhanced Memory-Augmented Retrieval for Long Context Modeling](https://arxiv.org/abs/2606.14047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

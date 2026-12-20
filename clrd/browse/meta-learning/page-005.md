@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Interpretable Meta-Learning for Multi-Objective Chemical Search](https://arxiv.org/abs/2606.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting adversarial evidence in risk-based assurance of complex models](https://arxiv.org/abs/2612.13586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intrinsic Green&#x27;s Learning: Supervised Learning on Manifolds via Inverse PDE](https://arxiv.org/abs/2607.07034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IP-Basis PINNs: Efficient Multi-Query Inverse Parameter Estimation](https://doi.org/10.1088/1361-6420/ae8622) | 2026 | Inverse Problems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IRAH: Hierarchical Agentic Tree Search for Retrieval Pipeline Optimization](https://arxiv.org/abs/2610.30167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Class Signal Clustered or Routed in Task-Induced Implicit Neural Representation Weight Spaces?](https://arxiv.org/abs/2605.08281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Overtaught, Underlearned: Learner-Centered Distillation from Multi-Agent Discussion](https://arxiv.org/abs/2610.16543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAC-Bayesian Meta-Learning for Few-Shot Identification of Linear Dynamical Systems](https://arxiv.org/abs/2609.24117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PackLab: A Comprehensive Framework for Developing, Training, and Evaluating MLLMs in Robotic Bin Packing](https://arxiv.org/abs/2609.23784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Panorama: Unveiling Latent Dependencies for Microservice Autoscaling via Meta-learning](https://doi.org/10.1145/3832783.3837485) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6) | 2026 | Ocean Science Journal | — | — | Metadata verified | metadata_api |

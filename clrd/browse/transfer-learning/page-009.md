@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting](https://arxiv.org/abs/2611.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Fine-Tuning Changes the Evidence: Architecture-Dependent Semantic Drift in Chest X-Ray Explanations](https://arxiv.org/abs/2604.08513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Forgetting Looks Like Improvement: Metric Masking in Streaming Diarizer Adaptation and the Price of Rehearsal](https://arxiv.org/abs/2610.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Fusion Helps and When It Breaks: View-Aligned Robustness in Same-Source Financial Imaging](https://arxiv.org/abs/2602.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training](https://arxiv.org/abs/2606.14629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Less Is More: A Controlled Benchmark of Lightweight CNNs for Satellite Land-Cover Segmentation on DeepGlobe](https://arxiv.org/abs/2607.23024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Online Adaptation Hurts: Parameter-Frozen Test-Time Ensembling for Continual Medical Image Segmentation](https://arxiv.org/abs/2609.21412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer](https://arxiv.org/abs/2605.29190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +23,7 @@
 | [WiLoc: Massive Measured Dataset of Wi-Fi Channel State Information with Application to Machine-Learning Based Localization](https://doi.org/10.1109/infocom59046.2026.11571288) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Within-Family EfficientNet Scaling under Fixed-Resolution Transfer Learning for Spectral-Domain Optical Coherence Tomography Retinal Disease Classification](https://arxiv.org/abs/2611.06452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World Models in LLM-Based Agents: Substrates, Coupling, Consumption, and Evidence](https://doi.org/10.20944/preprints202612.1878.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [xApp Empowered Resource Management for Non-Terrestrial Users in 5G O-RAN Networks](https://doi.org/10.1109/tmlcn.2026.3693224) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [X-Beat: An Explainable Framework for ECG Image Classification](https://arxiv.org/abs/2609.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation](https://arxiv.org/abs/2601.14477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +34,7 @@
 | [ZeroGAR: Benchmarking the Adversarial Robustness of Zero-Shot Graph Models](https://arxiv.org/abs/2609.33314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Morphological Discovery in Low-Resource Bantu Languages via Cross-Lingual Transfer and Unsupervised Clustering](https://arxiv.org/abs/2604.22723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children&#x27;s ASR](https://arxiv.org/abs/2611.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [泰国萱素南他皇家大学汉语专业学生汉语感谢语语用倾向和教学建议研究](https://so02.tci-thaijo.org/index.php/clcjn/article/view/289411) | 2026 | Chinese Language and Culture Journal | — | — | Metadata verified | metadata_api |
 | [2-Tier SimCSE: Elevating BERT for Robust Sentence Embeddings](https://arxiv.org/abs/2501.13758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abacus-SQL: A Text-to-SQL System Empowering Cross-Domain and Open-Domain Database Retrieval](https://arxiv.org/abs/2504.09824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Hierarchical Model for Generating Synthetic Unbalanced Power Distribution Grids](https://doi.org/10.1109/powertech59965.2025.11180712) | 2025 | IEEE Kiel PowerTech | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [Deepfake Detection of Face Images based on a Convolutional Neural Network](https://arxiv.org/abs/2503.11389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Based Transfer Learning for Classification of Cassava Disease](https://doi.org/10.5753/eniac.2024.244378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Powered Classification of Thoracic Diseases in Chest X-Rays](https://arxiv.org/abs/2501.14279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Day-to-day Dynamic Tolling in Tradable Credit Schemes](https://arxiv.org/abs/2504.08074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Transfer $Q$-Learning for Offline Non-Stationary Reinforcement Learning](https://arxiv.org/abs/2501.04870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepVIVONet: Using deep neural operators to optimize sensor locations with application to vortex-induced vibrations](https://arxiv.org/abs/2501.04105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DELPHYNE: A Pre-Trained Model for General and Financial Time Series](https://arxiv.org/abs/2506.06288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Densely Connected Parameter-Efficient Tuning for Referring Image Segmentation](https://arxiv.org/abs/2501.08580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Depth Transfer: Learning to See Like a Simulator for Real-World Drone Navigation](https://arxiv.org/abs/2505.12428) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DES to HSC: Detecting low surface brightness galaxies in the Abell 194 cluster using transfer learning](https://doi.org/10.1051/0004-6361/202452934) | 2025 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detecting Cadastral Boundary from Satellite Images Using U-Net model](https://arxiv.org/abs/2502.11044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Glioma, Meningioma, and Pituitary Tumors, and Normal Brain Tissues based on Yolov11 and Yolov8 Deep Learning Models](https://arxiv.org/abs/2504.00189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Wildfire Flame and Smoke through Edge Computing using Transfer Learning Enhanced Deep Learning Models](https://arxiv.org/abs/2501.08639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

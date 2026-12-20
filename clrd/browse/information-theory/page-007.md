@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Information Bottleneck for Deep Multi-View Subspace Clustering](https://doi.org/10.1109/tip.2023.3246802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Information Recovery in Wireless Networks](https://doi.org/10.3390/s23146347) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Short Blocklength Wiretap Channel Codes via Deep Learning: Design and Performance Evaluation](https://arxiv.org/abs/2206.03477) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shortest Path Networks for Graph Property Prediction](https://arxiv.org/abs/2206.01003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity-Inducing Categorical Prior Improves Robustness of the Information Bottleneck](https://arxiv.org/abs/2203.02592) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Autoregressive Coding for Graph Neural Recommendation](https://arxiv.org/abs/2205.09489) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

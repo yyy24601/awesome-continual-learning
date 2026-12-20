@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand](https://doi.org/10.1109/tcds.2024.3406730) | 2024 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models](https://doi.org/10.1145/3664647.3686835) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scaling Laws for Black box Adversarial Attacks](https://arxiv.org/abs/2411.16782) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Target Model Agnostic Adversarial Attacks with Query Budgets on Language Understanding Models](https://arxiv.org/abs/2106.07047) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Fingerprinting for Meta Learning in Biomedical Image Analysis](https://arxiv.org/abs/2107.03949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Sensor Data Abstraction of Autonomous Vehicle Perception Systems](https://doi.org/10.1109/isc253183.2021.9562912) | 2021 | IEEE International Smart Cities Conference (ISC2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transferability Estimation for Semantic Segmentation Task](https://arxiv.org/abs/2109.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

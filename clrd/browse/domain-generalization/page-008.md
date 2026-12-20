@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EvoLM: In Search of Lost Language Model Training Dynamics](https://arxiv.org/abs/2506.16029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolving Graph Learning for Out-of-Distribution Generalization in Non-stationary Environments](https://arxiv.org/abs/2511.02354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://doi.org/10.1109/icdm65498.2025.00171) | 2025 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring Graph-Transformer Out-of-Distribution Generalization Abilities](https://arxiv.org/abs/2506.20575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Scale Shift in Crowd Localization under the Context of Domain Generalization](https://arxiv.org/abs/2510.19330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Single Domain Generalization of LiDAR-based Semantic Segmentation under Imperfect Labels](https://arxiv.org/abs/2510.09035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Task-Solving Paradigm for Generalized Cross-Domain Face Anti-Spoofing via Reinforcement Fine-Tuning](https://arxiv.org/abs/2506.21895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Face4FairShifts: A Large Image Benchmark for Fairness and Robust Learning across Visual Domains](https://arxiv.org/abs/2509.00658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Face, Whole-Person, and Object Classification in a Unified Space Via The Interleaved Multi-Domain Identity Curriculum](https://arxiv.org/abs/2511.19846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair Domain Generalization: An Information-Theoretic View](https://arxiv.org/abs/2507.05823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software](https://arxiv.org/abs/2512.21348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedAlign: Federated Domain Generalization with Cross-Client Feature Alignment](https://arxiv.org/abs/2501.15486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Moment Alignment: Unifying Gradient and Hessian Matching for Domain Generalization](https://arxiv.org/abs/2506.07378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monet: Reasoning in Latent Visual Space Beyond Images and Language](https://arxiv.org/abs/2511.21395) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mono2D: A Trainable Monogenic Layer for Robust Knee Cartilage Segmentation on Out-of-Distribution 2D Ultrasound Data](https://arxiv.org/abs/2503.09050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOOT: a Repository of Many Multi-Objective Optimization Tasks](https://arxiv.org/abs/2511.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MorphGen: Morphology-Guided Representation Learning for Robust Single-Domain Generalization in Histopathological Cancer Classification](https://arxiv.org/abs/2509.00311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Morphology-driven single-domain generalization for cross-cohort Alzheimer&#x27;s disease detection using 3D MRIs](https://arxiv.org/abs/2505.22465) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoTM: Towards a Foundation Model for Time Series Imputation based on Continuous Modeling](https://arxiv.org/abs/2507.13207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSGCoOp: Multiple Semantic-Guided Context Optimization for Few-Shot Learning](https://doi.org/10.1109/icvrv67992.2025.00073) | 2025 | International Conference on Virtual Reality and Visualization (ICVRV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Channel Uncertainty-Weighted Score Matching for Conditional Diffusion in Medical UDA](https://arxiv.org/abs/2509.22476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Domain Explainability of Preferences](https://arxiv.org/abs/2505.20088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Granularity Feature Calibration via VFM for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2508.03007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2508.05008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

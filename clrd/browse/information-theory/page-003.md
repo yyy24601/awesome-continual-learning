@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information-Theoretic Grid Topology Reconstruction using Low-Precision Smart Meter Data](https://doi.org/10.1038/s41598-026-54490-4) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Information-Theoretic Spectroscopy: Universal Sparsity of Extinction Manifold and Optimal Sensing across Scattering Regimes](https://arxiv.org/abs/2603.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoSculpt: Sculpting the Latent Space for Generalized Category Discovery](https://arxiv.org/abs/2601.10098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoTok: Information-Theoretic Regularization for Capacity-Constrained Shared Visual Tokenization in Unified MLLMs](https://arxiv.org/abs/2602.01554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalizing Temporal Consistency in Video Object-Centric Learning without Explicit Regularization](https://arxiv.org/abs/2605.31508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,7 +33,7 @@
 | [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs](https://arxiv.org/abs/2612.28783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs](https://arxiv.org/abs/2612.28783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Massive MIMO CSI Feedback with Spiking Neural Networks](https://doi.org/10.1109/lwc.2026.3725921) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mean Masked Autoencoder with Flow-Mixing for Encrypted Traffic Classification](https://arxiv.org/abs/2603.29537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,7 +150,7 @@
 | [Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach](https://arxiv.org/abs/2608.02698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning](https://arxiv.org/abs/2605.18851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [String-Level Ground Fault Localization for TN-Earthed Three-Phase Photovoltaic Systems](https://arxiv.org/abs/2602.12289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Cross-Modal Bottleneck for Robust Active Speaker Detection](https://arxiv.org/abs/2612.26002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Cross-Modal Bottleneck for Robust Active Speaker Detection](https://arxiv.org/abs/2612.26002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Superadditivity of Entanglement Distillation with Limited Forward Classical Communication](https://arxiv.org/abs/2611.40660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Support sufficiency as action-sufficient compression: a single-cycle rate-regret formulation](https://arxiv.org/abs/2606.09858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology](https://arxiv.org/abs/2609.02118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Garrote for Sparse Inverse Problems](https://doi.org/10.1016/j.jocs.2026.102980) | 2026 | Journal of Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational Information Bottleneck Networks for Hyperspectral Retrieval of Phytoplankton Optical Properties from PACE-OCI in Coastal and Inland Waters](https://doi.org/10.20944/preprints202612.1470.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [VBO-MI: A Differentiable Black-Box Optimization Framework via Variational Mutual Information Estimation](https://arxiv.org/abs/2610.24491) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
-| [Vector Quantized Information Bottleneck Mitigation of Adversarial Attacks on Modulation Classifiers](https://arxiv.org/abs/2611.33456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

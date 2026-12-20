@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transferability Estimation for Semantic Segmentation Task](https://arxiv.org/abs/2109.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Node Regression Applied to Spreading Prediction](https://doi.org/10.25088/complexsystems.30.4.457) | 2021 | Complex Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Why Do Self-Supervised Models Transfer? Investigating the Impact of Invariance on Downstream Tasks](https://arxiv.org/abs/2111.11398) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [2nd Place Scheme on Action Recognition Track of ECCV 2020 VIPriors Challenges: An Efficient Optical Flow Stream Guided Framework](https://arxiv.org/abs/2008.03996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

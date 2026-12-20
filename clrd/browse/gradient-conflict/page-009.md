@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective Optimal Trade-off Between V2G Activities and Battery Degradation in Electric Mobility-as-a-Service Systems](https://arxiv.org/abs/2405.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective optimisation using expected quantile improvement for decision making in disease outbreaks](https://arxiv.org/abs/2401.12031) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization-based Transmit Beamforming for Multi-Target and Multi-User MIMO-ISAC Systems](https://doi.org/10.1109/jiot.2024.3413687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization-Based Waveform Design for Multi-User and Multi-Target MIMO-ISAC Systems](https://doi.org/10.1109/twc.2024.3428705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Common-Centroid Placement of Analog Transistors](https://doi.org/10.1109/tcad.2024.3520521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

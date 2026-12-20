@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Query-centric Audio-Visual Cognition Network for Moment Retrieval, Segmentation and Step-Captioning](https://arxiv.org/abs/2412.13543) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Readability-guided Idiom-aware Sentence Simplification (RISS) for Chinese](https://arxiv.org/abs/2406.02974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-time Accident Anticipation for Autonomous Driving Through Monocular Depth-Enhanced 3D Modeling](https://arxiv.org/abs/2409.01256) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-time equilibrium reconstruction by neural network based on HL-3 tokamak](https://arxiv.org/abs/2405.11221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-time Monitoring of Lower Limb Movement Resistance Based on Deep Learning](https://arxiv.org/abs/2410.19769) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoner Outperforms: Generative Stance Detection with Rationalization for Social Media](https://arxiv.org/abs/2412.10266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Feature Partitioning for Efficient Multi-Task Architectures](https://arxiv.org/abs/1908.04339) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible Multi-task Networks by Learning Parameter Allocation](https://arxiv.org/abs/1910.04915) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Sparse Sharing Architectures for Multiple Tasks](https://arxiv.org/abs/1911.05034) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Many Task Learning With Task Routing](https://arxiv.org/abs/1903.12117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning](https://arxiv.org/abs/1904.08492) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-Task Deep Neural Networks for Natural Language Understanding](https://arxiv.org/abs/1901.11504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GCFX: Generative Counterfactual Explanations for Deep Graph Models at the Model Level](https://arxiv.org/abs/2601.18447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking](https://arxiv.org/abs/2605.04449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeMi: A Graph-based, Multimodal Recommendation System for Narrative Scroll Paintings](https://arxiv.org/abs/2603.00854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeneFacet: Contextual gene representations in heterogeneous biological graphs](https://doi.org/10.64898/2026.12.15.774177) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
+| [Generalising Travel Time Prediction To Varying Route Choices In Urban Networks](https://arxiv.org/abs/2605.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Physics Simulation through Compositional Energy Minimization](https://arxiv.org/abs/2612.09746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalization Bounds for Spectral GNNs via Fourier Domain Analysis](https://arxiv.org/abs/2604.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalized Linear Graph Representation: A Compact Operator Space for Graph Signal Processing and Graph Neural Networks](https://arxiv.org/abs/2606.14107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Deformation and Force Prediction Across Material Stiffness and Geometry Using Soft Tissue Phantoms](https://arxiv.org/abs/2608.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Graph Signal Diffusion Models for Wireless Resource Allocation](https://arxiv.org/abs/2604.05175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphSVR: q-Space--Aware Graph-Based Slice-to-Volume Registration for Diffusion MRI](https://arxiv.org/abs/2609.24732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Symbolic Distillation: Decoding Graph Data into Interpretable Formulas across Materials and Chemistry](https://arxiv.org/abs/2611.07719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphToolbox: A Configurable Framework for Controlled Benchmarking of Graph Neural Network Forecasting](https://arxiv.org/abs/2609.24609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Topology Information Enhanced Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2604.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GraphVLM: Benchmarking Vision Language Models for Multimodal Graph Learning](https://arxiv.org/abs/2603.13370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grappa: Gradient-Only Communication for Scalable Graph Neural Network Training](https://arxiv.org/abs/2602.01872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses](https://arxiv.org/abs/2602.14676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GreenGNN: Energy-Aware Windowed Communication Optimization for Distributed GNN Training](https://doi.org/10.1109/cloud72782.2026.00065) | 2026 | IEEE 19th International Conference on Cloud Computing (CLOUD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

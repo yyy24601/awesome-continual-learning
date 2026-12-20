@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PLGC: Pseudo-Labeled Graph Condensation](https://arxiv.org/abs/2601.10358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PLMGH: What Matters in PLM-GNN Hybrids for Code Classification and Vulnerability Detection](https://arxiv.org/abs/2604.25599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Point Group Equivariant Graph Neural Networks for Materials](https://arxiv.org/abs/2607.16871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pointwise is Pointless? A Multimodal Ablation Study for Precipitation Nowcasting with Graph Neural Networks](https://doi.org/10.1127/metz/202615) | 2026 | Meteorologische Zeitschrift | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](https://arxiv.org/abs/2608.16407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Poisoning the Inner Prediction Logic of Graph Neural Networks for Clean-Label Backdoor Attacks](https://arxiv.org/abs/2603.05004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polarforming-Enabled Power-Splitting SWIPT: A GNN-Based Optimization Approach](https://arxiv.org/abs/2609.14014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polarity-Asymmetric Structural Calibration for Link Sign Prediction](https://arxiv.org/abs/2609.05896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polarized Direct Cross-Attention Message Passing in GNNs for Machinery Fault Diagnosis](https://arxiv.org/abs/2603.06303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Policy-guided spatiotemporal graph learning: Direction-aware information fusion for urban mobility resource allocation](https://doi.org/10.1016/j.ipm.2026.105399) | 2026 | Information Processing &amp; Management | — | — | Metadata verified | metadata_api |
+| [PolyDiscover: an integrated trust-aware platform for multi-objective polymer discovery and simulation validation](https://arxiv.org/abs/2610.38843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolyGraphPy: A unified Python framework for atomistic simulation and machine learning-driven polymer design](https://doi.org/10.1016/j.commatsci.2026.114985) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PolyMon: A Unified Framework for Polymer Property Prediction](https://arxiv.org/abs/2603.13303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Positional Attention-based Graph Neural Network for Learning Permutation Non-equivariant Wireless Policies](https://arxiv.org/abs/2607.12744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -129,6 +140,7 @@
 | [ReLaGS: Relational Language Gaussian Splatting](https://arxiv.org/abs/2603.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Database Data Lineage Ontology](https://arxiv.org/abs/2605.16068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Graph Modeling for Credit Default Prediction: Heterogeneous GNNs and Hybrid Ensemble Learning](https://arxiv.org/abs/2601.14633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relation-Aware Hierarchical Adaptive Graph Convolutional Network for Air-Route Demand Forecasting](https://doi.org/10.53941/tgina.2027.100006) | 2026 | Transactions on Graph Intelligence and Network Applications | — | — | Metadata verified | metadata_api |
 | [Relevant Walk Search for Explaining Graph Neural Networks](https://arxiv.org/abs/2605.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RelGT-AC: A Relational Graph Transformer for Autocomplete Tasks in Relational Databases](https://arxiv.org/abs/2606.03040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReLIC-SGG: Relation Lattice Completion for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2604.22546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,9 +185,11 @@
 | [Riemannian Deep Learning: Modules, Networks, and Geometries](https://arxiv.org/abs/2607.19305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Liquid Spatio-Temporal Graph Network](https://doi.org/10.1145/3774904.3792090) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RIGEL: Real-time Optical Anomaly Diagnosis with Stateful In-Network Inference based on Distributed On-switch GNNs](https://arxiv.org/abs/2607.29306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RingLens: Uncertainty-Weighted Transaction Graphs for Risk Ranking under Ring-Signature Privacy](https://doi.org/10.5281/zenodo.25399008) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [RIPPLE++: An Incremental Framework for Efficient GNN Inference on Evolving Graphs](https://arxiv.org/abs/2601.12347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RISC-V Functional Safety for Autonomous Automotive Systems: An Analytical Framework and Research Roadmap for ML-Assisted Certification](https://arxiv.org/abs/2604.17391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Risk propagation modelling and early identification in complex systems via causality-enhanced graph neural networks](https://doi.org/10.1080/23335777.2026.2772111) | 2026 | Cyber-Physical Systems | — | — | Metadata verified | metadata_api |
+| [RiverGraphNet: Physically informed graph-based routing of gridded runoff through directed river networks](https://doi.org/10.5194/hess-30-7985-2026) | 2026 | Hydrology and earth system sciences | — | — | Metadata verified | metadata_api |
 | [RL based Beamforming Optimization for 3D Pinching Antenna assisted ISAC Systems](https://doi.org/10.1109/tvt.2026.3675352) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RLMiner: Finding the Most Frequent k-sized Subgraph via Reinforcement Learning](https://arxiv.org/abs/2601.12416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction](https://arxiv.org/abs/2609.17646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Role-Aware Morgan Fingerprints for Reaction Yield Prediction](https://arxiv.org/abs/2609.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RopeDreamer: A Kinematic Recurrent State Space Model for Dynamics of Flexible Deformable Linear Objects](https://arxiv.org/abs/2604.28161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RQ-SAFE: Coupled Request-Resource Scheduling for Online Edge SFC-DAGs](https://arxiv.org/abs/2606.25467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RTL Fault Injection of a Deployed Graph Neural Network Trigger for Belle II](https://doi.org/10.1109/socc71045.2026.11773926) | 2026 | IEEE 39th International System-on-Chip Conference (SOCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents](https://doi.org/10.1145/3797905.3800542) | 2026 | Proceedings of the 40th ACM International Conference on Supercomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation](https://doi.org/10.1109/vts69484.2026.11563378) | 2026 | IEEE 44th VLSI Test Symposium (VTS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SAGA: Synthetic Agentic Graph Architecture for Temporal Benchmark Generation](https://doi.org/10.14778/3827998.3828134) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud Detection](https://arxiv.org/abs/2606.08146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction](https://arxiv.org/abs/2607.22271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection](https://arxiv.org/abs/2604.19031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition](https://doi.org/10.1109/smc63593.2026.11788742) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SALT-GNN: Handling Dense Neighborhoods in Anti-Money Laundering Graphs via Statistics-Aware Attention](https://arxiv.org/abs/2607.10131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SatQNet: Satellite-assisted Quantum Network Entanglement Routing Using Directed Line Graph Neural Networks](https://arxiv.org/abs/2604.09306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SBM With Multiple Samples: Improved Spectral Recovery](https://arxiv.org/abs/2606.24141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaffold: Support Graph Theory Based Sparsification for Graph Neural Networks](https://arxiv.org/abs/2609.31466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ScaGNN: a Graph Neural Network for Multiple Scattering Simulations](https://arxiv.org/abs/2609.37509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

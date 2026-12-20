@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Zero-dimensional multi-physics-constrained parameter design and optimization for advanced quasi-isodynamic stellarators](https://arxiv.org/abs/2608.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D Optimization for AI Inference Scaling: Balancing Accuracy, Cost, and Latency](https://arxiv.org/abs/2510.18905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Suite for Multi-Objective Optimization in Battery Thermal Management System Design](https://arxiv.org/abs/2510.25219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparison-Relationship-Surrogate Evolutionary Algorithm for Multi-Objective Optimization](https://doi.org/10.1016/j.swevo.2025.101947) | 2025 | Swarm and Evolutionary Computation | — | — | Metadata verified | metadata_api |
 | [A Computationally Aware Multi Objective Framework for Camera LiDAR Calibration](https://arxiv.org/abs/2506.20636) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Graph Coloring for Multi-Task Learning](https://arxiv.org/abs/2509.16959) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRASP: Guided Residual Adapters with Sample-wise Partitioning](https://arxiv.org/abs/2512.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green-LLM: Optimal Workload Allocation for Environmentally-Aware Distributed Inference](https://doi.org/10.5281/zenodo.19341218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grokked Models are Better Unlearners](https://arxiv.org/abs/2512.03437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

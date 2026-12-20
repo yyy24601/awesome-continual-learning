@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
+| [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://doi.org/10.1364/eceoc.2026.we2_c5) | 2026 | European Conference on Optical Communications (ECOC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid Feedback-Guided Optimal Learning for Wireless Interactive Panoramic Scene Delivery](https://arxiv.org/abs/2602.07273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid NEMO-FABM-ERSEM machine-learning reproducibility workflows](https://doi.org/10.5281/zenodo.23083707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Implementation, Acceptability, and Learner Experience of an Interactive Online Skills Learning Module in Nursing Education: Mixed Methods Exploratory Study](https://doi.org/10.2196/105030) | 2026 | JMIR Medical Education | — | — | Metadata verified | metadata_api |
+| [Implicit Midpoint Gradient Descent: Fast and Learning rate free convergence for Zero-Sum Games](https://arxiv.org/abs/2607.09950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Target Shift in Online Learning: Characterization and Correction](https://arxiv.org/abs/2605.07886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Approximate Regret for Decentralized Online Continuous Submodular Maximization via Reductions](https://arxiv.org/abs/2602.09502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Dimension Dependence for Bandit Convex Optimization with Gradient Variations](https://arxiv.org/abs/2602.04761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,6 +26,7 @@
 | [Input-Constrained Spatiotemporal Tubes for Safe Navigation of Unknown Euler-Lagrange Systems in Dynamic Environments](https://arxiv.org/abs/2607.08189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Dependent Regret for CMDPs with Step-Wise Constraints](https://arxiv.org/abs/2610.02520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instantaneous Planning, Control and Safety for Navigation in Unknown Underwater Spaces](https://doi.org/10.1016/j.oceaneng.2026.126627) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Institutional Policy Transformation Islamic Education in Andalus Singapore in Response to the Dynamics of Multicultural Society](https://doi.org/10.19109/td.v31i2.38825) | 2026 | Ta dib Jurnal Pendidikan Islam | — | — | Metadata verified | metadata_api |
 | [Instructor-Created Custom GPTs as Pedagogical Partners Fostering Immersion in Online Higher Education: Two Case Studies](https://doi.org/10.56198/s7usij83k) | 2026 | 12th International Conference of the Immersive Learning Research Network (iLRN) Proceedings - Selected Academic Contributions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Integrating a one-dimensional convolutional neural network with nonlinear model predictive control for slug flow modeling and control](https://arxiv.org/abs/2611.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating digital technologies into English language teaching: opportunities and challenges](https://doi.org/10.5281/zenodo.25166741) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -52,6 +62,7 @@
 | [Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications](https://arxiv.org/abs/2609.04787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning CARD online with only a finite second moment](https://doi.org/10.5281/zenodo.25216364) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning Depth-3 Circuits with Polynomial Savings](https://arxiv.org/abs/2609.18166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning efficient and fair policies for uncertainty-aware collaborative human-robot order picking](https://doi.org/10.1016/j.cor.2026.107766) | 2026 | Computers &amp; Operations Research | — | — | Metadata verified | metadata_api |
 | [Learning Engagement in Online Continuing Education Among Clinical Nurses: A Network Analysis of Associated Factors](https://doi.org/10.21203/rs.3.rs-11760592/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning from Yesterday&#x27;s Error: An Efficient Online Learning Method for Traffic Demand Prediction](https://arxiv.org/abs/2602.21757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Online LLM Selection via Constrained Bandits with Time-Varying Demand](https://arxiv.org/abs/2606.17489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Market Making and the Value of Observing the Order Book](https://arxiv.org/abs/2605.19584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online monotone density estimation and log-optimal calibration](https://arxiv.org/abs/2602.08927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Nonstochastic Prediction: Logarithmic Regret via Predictive Online Least Squares](https://arxiv.org/abs/2605.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization for Controlling HVAC Systems](https://arxiv.org/abs/2611.07777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization of a Medium Voltage Dual Active Bridge](https://doi.org/10.5445/ir/1000200092) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
-| [Online Optimization of Difference-of-Convex Compositions with Smooth Mappings](https://arxiv.org/abs/2607.19553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://doi.org/10.1103/4ywh-g2cq) | 2026 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Optimization with Unknown Time-Varying Parameters Using Noisy Gradient Measurements](https://doi.org/10.1109/lcsys.2026.3737992) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Planning of Power Flows for Power Systems Against Bushfires Using Spatial Context](https://doi.org/10.1016/j.automatica.2026.112985) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Policy Evaluation for MDPs with Dynamic UBSR Measures](https://arxiv.org/abs/2607.23030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Prediction System for Proactive Autoscaling](https://arxiv.org/abs/2611.33332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Quantile Regression for Nonparametric Additive Models](https://arxiv.org/abs/2604.08969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

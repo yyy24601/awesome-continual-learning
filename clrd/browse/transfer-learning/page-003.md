@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Are Foundation Models the Route to Full-Stack Transfer in Robotics?](https://arxiv.org/abs/2602.22001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Resource-Efficient Training Framework for Remote Sensing Text--Image Retrieval](https://doi.org/10.1016/j.jag.2026.105174) | 2026 | International Journal of Applied Earth Observation and Geoinformation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Review of AI and Machine Learning Applications in Wind Turbine Performance Prediction](https://doi.org/10.5281/zenodo.25180143) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AR-MAP: Are Autoregressive Large Language Models Implicit Teachers for Diffusion Large Language Models?](https://arxiv.org/abs/2602.02178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -83,6 +84,7 @@
 | [Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation](https://arxiv.org/abs/2603.22985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Prediction Accuracy: Transfer Learning and Surrogate Modelling for Data-Efficient and Reliable Manufacturing and Materials Processing](https://doi.org/10.56578/jii050101) | 2026 | Journal of Industrial Intelligence | — | — | Metadata verified | metadata_api |
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Representation Transfer: An Empirical Study of Strict Zero-Shot Intrusion Detection Across Heterogeneous Operating-System Logs](https://doi.org/10.3390/electronics15245762) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs](https://arxiv.org/abs/2601.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Cross-Domain Transfer of Hyperspectral Foundation Models](https://arxiv.org/abs/2604.26478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Transfer with Particle Physics Foundation Models: From Jets to Neutrino Interactions](https://arxiv.org/abs/2604.12364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Vessel Segmentation via Latent Similarity Mining and Iterative Co-Optimization](https://doi.org/10.1109/isbi61048.2026.11515774) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explicit Correspondence Matching for Generalizable Neural Radiance Fields](https://doi.org/10.1109/tpami.2025.3598711) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feature Augmentation based Test-Time Adaptation](https://doi.org/10.1109/wacv61041.2025.00665) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [L2COcc: Lightweight Camera-Centric Semantic Scene Completion via Distillation of LiDAR Model](https://doi.org/10.1109/iros60139.2025.11245916) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LIX: Implicitly Infusing Spatial Geometric Prior Knowledge into Visual Semantic Segmentation for Autonomous Driving](https://doi.org/10.1109/tip.2025.3618378) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Localized Evaluation for Constructing Discrete Vector Fields](https://doi.org/10.1109/tvcg.2024.3456355) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -56,6 +58,7 @@
 | [Multi-label Image Classification using Adaptive Graph Convolutional Networks: from a Single Domain to Multiple Domains](https://doi.org/10.1016/j.cviu.2024.104062) | 2024 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FETNet: Feature Erasing and Transferring Network for Scene Text Removal](https://doi.org/10.1016/j.patcog.2023.109531) | 2023 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SimDiff: Depth Pruning via Similarity and Difference](https://doi.org/10.1016/j.eswa.2026.133944) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A multimodal deep learning framework for retinal analysis in sickle cell disease](https://doi.org/10.1016/j.artmed.2026.103594) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | metadata_api |
 | [Are We Truly Forgetting? A Critical Re-examination of Machine Unlearning Evaluation Protocols](https://doi.org/10.1016/j.engappai.2026.113785) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Assessing transfer admissibility from directional multi-view environmental support under leakage-safe, domain-aware inference](https://doi.org/10.1016/j.knosys.2026.117435) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Enhancing Unsupervised Feature Selection via Double Sparsity Constrained Optimization](https://doi.org/10.1016/j.knosys.2026.116924) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -95,6 +98,7 @@
 | [ARD-REFSM: Enhancing Reflection Symmetry Detection with Asymmetric Denoising and Rotation Equivariance](https://arxiv.org/abs/2607.27927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Around the &#x27;Fundamental Theorem of Algebra&#x27; (extended version)](https://arxiv.org/abs/2601.01458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artifact for &quot;AMMA: Attribute-Mediated Meta-Model Attribution for Fine-Grained Text-to-Video Source Identification&quot;](https://doi.org/10.5281/zenodo.25077043) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Artificial intelligence-driven advances in medicinal chemistry: integrating molecular docking, QSAR modelling, cheminformatics and predictive drug design for next-generation therapeutics](https://doi.org/10.5281/zenodo.24679050) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Shared Valence Axis Across Modern LLMs and Human EEG: The Saturation Regularity](https://arxiv.org/abs/2606.00129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Smooth Locally Exact Penalty Method for Optimization Problems over Generalized Stiefel Manifolds](https://arxiv.org/abs/2602.05631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spiking Neural Model of the Mental Lexicon: Representations, Similarity Structure, and Associative Retrieval in Perception and Production](https://arxiv.org/abs/2611.09402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,10 +146,12 @@
 | [Canonical Correlation Neural Networks](https://arxiv.org/abs/2611.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASC: Causal Adversarial Subspace Clustering for Multivariate Spatiotemporal Data](https://arxiv.org/abs/2607.21088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries](https://arxiv.org/abs/2603.28258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25364436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25362207) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Causality $\neq$ Invariance: Function and Concept Vectors in LLMs](https://arxiv.org/abs/2602.22424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally-Aware Information Bottleneck for Domain Adaptation](https://arxiv.org/abs/2601.04361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCDiff: Inverse Canonical Correlation Analysis for Discovering Visual Differences in Natural Language](https://arxiv.org/abs/2612.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking](https://arxiv.org/abs/2611.40710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking](https://arxiv.org/abs/2611.40710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.6084/m9.figshare.35268449) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2026 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations](https://arxiv.org/abs/2611.33447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -184,12 +190,13 @@
 | [Cross-modal Steering Vectors Exist Across Both Image and Text Generation](https://arxiv.org/abs/2610.36269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-View Yaw Estimation in Location Uncertainty with Line-Aligning Yaw Scoring](https://arxiv.org/abs/2606.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation](https://arxiv.org/abs/2612.11489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DEEP LEARNING – BASED SPEAKER VERIFICATION FOR KAZAKH SPEECH USING MFCC AND X-VECTOR EMBEDDINGS](https://doi.org/10.32014/2026.2518-1726.497) | 2026 | NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN | — | — | Metadata verified | metadata_api |
 | [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Spectral Learning of Embedded Latent Transfer Operators for Stochastic Dynamical Systems](https://arxiv.org/abs/2606.14079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Quantitative Evaluation of an Embedded EEG Instrumentation Platform for Real-Time SSVEP Decoding](https://doi.org/10.1109/tim.2026.3712961) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diagnosing Zero-Shot Forgetting in CLIP Fine-Tuning: Attention Drift Characterizes Adaptation, Representation Drift Predicts Transfer Degradation](https://arxiv.org/abs/2611.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosis of Alzheimer&#x27;s Disease Based on Multimodal MRI and Amyloid/Tau PET Fusion: Quantification of Modality Complementarity and Interpretability Analysis](https://doi.org/10.21203/rs.3.rs-11288631/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [DiE-VL: Robust and Transferable Defense against Image Editing via VLM Perturbation](https://arxiv.org/abs/2611.38794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiE-VL: Robust and Transferable Defense against Image Editing via VLM Perturbation](https://arxiv.org/abs/2611.38794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Digital Skin, Digital Bias: Uncovering Tone-Based Biases in LLMs and Emoji Embeddings](https://doi.org/10.1145/3774904.3792508) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dilepton emission assists the search for the QCD critical point](https://doi.org/10.1103/nmsb-hw7w) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dimensionality-Aware Anomaly Detection in Learned Representations of Self-Supervised Speech Models](https://arxiv.org/abs/2605.02715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [DisCo: World Models with Discrete Camera Motion Control](https://arxiv.org/abs/2606.07967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discretizing Group-Convolutional Neural Networks for 3D Geometry in Feature Space](https://arxiv.org/abs/2605.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Power of a Dual-Layer Network Measure for Fatty Liver: A Methodological Validation on a Public Tongue-Image Dataset](https://doi.org/10.5281/zenodo.25039357) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Diversity-Aware Client Selection for Communication-Efficient Federated Learning](https://arxiv.org/abs/2611.09278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DLS: Dual-Logic Graph Neural Networks with Chaos-Fuzzy Residuals for Robust Link Prediction](https://arxiv.org/abs/2611.22607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples](https://doi.org/10.1587/transinf.2026edp7008) | 2026 | IEICE Transactions on Information and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Do 3D Medical Foundation Models See Through MRI Artifacts? A Controlled Study of Representation Robustness](https://arxiv.org/abs/2608.06613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Audio Representations Compose Additively?](https://arxiv.org/abs/2609.27187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?](https://arxiv.org/abs/2612.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement](https://arxiv.org/abs/2603.06459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learning of Long Topic Sequences in Neural Information Retrieval](https://dl.acm.org/doi/10.1007/978-3-030-99736-6_17) | 2022 | ECIR | C | A | Candidate | curated_label |
+| [Overcoming Catastrophic Forgetting During Domain Adaptation of Seq2seq Language Generation](https://aclanthology.org/2022.naacl-main.398.pdf) | 2022 | NAACL | B | A | Candidate | curated_label |
+| [A continual learning survey: Defying forgetting in classification tasks](https://doi.org/10.1109/tpami.2021.3057446) | 2021 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Adapting BERT for Continual Learning of a Sequence of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.03271) | 2021 | NAACL | B | A | Metadata verified | curated_label |
+| [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2021 | AISTATS | C | A | Metadata verified | curated_label |
+| [Behavior Self-Organization Supports Task Inference for Continual Robot Learning](https://doi.org/10.1109/iros51168.2021.9636297) | 2021 | IROS | C | A | Conflict | metadata_api |
+| [Continual Learning for Fake Audio Detection](https://doi.org/10.21437/interspeech.2021-794) | 2021 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Continual Learning for Text Classification with Information Disentanglement Based Regularization](https://arxiv.org/abs/2104.05489) | 2021 | NAACL | B | A | Metadata verified | curated_label |
 | [Continual Learning using a Bayesian Nonparametric Dictionary of Weight Factors](https://arxiv.org/abs/2004.10098) | 2021 | AISTATS | C | A | Conflict | curated_label |
 | [CRIL: Continual Robot Imitation Learning via Generative and Prediction Model](https://arxiv.org/abs/2106.09422) | 2021 | IROS | C | A | Metadata verified | curated_label |
@@ -75,6 +82,7 @@
 | [FGGM: Fisher-Guided Gradient Masking for Continual Learning](https://doi.org/10.1109/icassp55912.2026.11462111) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid-Field Sparse Channel Representation and Recovery for XL-RIS-Assisted mmWave MIMO Systems](https://doi.org/10.1109/twc.2026.3746249) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IA-TIGRIS: An Incremental and Adaptive Sampling-Based Planner for Online Informative Path Planning](https://doi.org/10.1109/tro.2026.3672542) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | metadata_api |
 | [Incomplete cross-modality class-incremental learning in visible-thermal recognition](https://doi.org/10.1016/j.patcog.2026.113681) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Incremental Learning for Audio Classification with Hebbian Deep Neural Networks](https://doi.org/10.1109/icassp55912.2026.11463166) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -125,6 +133,7 @@
 | [FedCTTA: A Collaborative Approach to Continual Test-Time Adaptation in Federated Learning](https://doi.org/10.1109/ijcnn64981.2025.11228519) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Keyword-incremental Learning Using Compositional Information](https://doi.org/10.1109/icassp49660.2025.10889790) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10889357) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Improving Forward Compatibility in Class Incremental Learning by Increasing Representation Rank and Feature Richness](https://doi.org/10.1016/j.neunet.2024.106969) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Personalized Federated Class-Incremental Learning through Critical Parameter Transfer](https://doi.org/10.1109/icassp49660.2025.10887681) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
 | [PKI: Prior Knowledge-Infused Neural Network for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neunet.2025.107724) | 2025 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SacFL: Self-Adaptive Federated Continual Learning for Resource-Constrained End Devices](https://doi.org/10.1109/tnnls.2025.3565827) | 2025 | TNNLS | B | — | Metadata verified | metadata_api |
@@ -150,6 +159,7 @@
 | [FusDom: Combining in-Domain and Out-of-Domain Knowledge for Continuous Self-Supervised Learning](https://doi.org/10.1109/icassp48485.2024.10448147) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
 | [GLIDE-RL: Grounded Language Instruction through DEmonstration in RL](https://doi.org/10.65109/jspm5155) | 2024 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Continual Learning of Acoustic Scene Classification via Mutual Information Optimization](https://doi.org/10.1109/icassp48485.2024.10446846) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Incremental Learning with Concept Drift Detection and Prototype-based Embeddings for Graph Stream Classification](https://doi.org/10.1109/ijcnn60899.2024.10650724) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
 | [InfRS: Incremental Few-Shot Object Detection in Remote Sensing Images](https://doi.org/10.1109/tgrs.2024.3475482) | 2024 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning a Low-Rank Feature Representation: Achieving Better Trade-Off between Stability and Plasticity in Continual Learning](https://arxiv.org/abs/2312.08740) | 2024 | ICASSP | B | — | Metadata verified | curated_label |
 | [Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning](https://arxiv.org/abs/2407.01397) | 2024 | ICPR | C | B | Metadata verified | curated_label |
@@ -161,6 +171,7 @@
 | [Vision-Sensor Attention Based Continual Multimodal Egocentric Activity Recognition](https://ieeexplore.ieee.org/document/10446924) | 2024 | ICASSP | B | — | Candidate | curated_label |
 | [A Domain-Agnostic Approach for Characterization of Lifelong Learning Systems](https://doi.org/10.1016/j.neunet.2023.01.007) | 2023 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Autoencoder-based Anomaly Detection in Streaming Data with Incremental Learning and Concept Drift Adaptation](https://doi.org/10.1109/ijcnn54540.2023.10191328) | 2023 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A wholistic view of continual learning with deep neural networks: Forgotten lessons and the bridge to active and open world learning](https://doi.org/10.1016/j.neunet.2023.01.014) | 2023 | Neural Networks | B | — | Conflict | metadata_api |
 | [Continual Learning for On-Device Speech Recognition Using Disentangled Conformers](https://doi.org/10.1109/icassp49357.2023.10095484) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Domain-Incremental Continual Learning for Mitigating Bias in Facial Expression and Action Unit Recognition](https://doi.org/10.1109/taffc.2022.3181033) | 2023 | IEEE Transactions on Affective Computing | B | — | Metadata verified | metadata_api |
 | [Emphasizing Unseen Words: New Vocabulary Acquisition for End-to-End Speech Recognition](https://doi.org/10.1016/j.neunet.2023.01.027) | 2023 | Neural Networks | B | — | Metadata verified | metadata_api |
@@ -171,7 +182,6 @@
 | [Quantifying Catastrophic Forgetting in Continual Federated Learning](https://doi.org/10.1109/icassp49357.2023.10097140) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Using Adapters to Overcome Catastrophic Forgetting in End-to-End Automatic Speech Recognition](https://doi.org/10.1109/icassp49357.2023.10095837) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Weight Averaging: A Simple Yet Effective Method to Overcome Catastrophic Forgetting in Automatic Speech Recognition](https://doi.org/10.1109/icassp49357.2023.10095147) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
-| [A wholistic view of continual learning with deep neural networks: Forgotten lessons and the bridge to active and open world learning](https://www.sciencedirect.com/science/article/pii/S089360802300014X) | 2023 | Neural Networks | B | — | Conflict | curated_label |
 | [CL2R: Compatible Lifelong Learning Representations](https://dl.acm.org/doi/pdf/10.1145/3564786) | 2023 | TOMM | B | — | Candidate | curated_label |
 | [An Adapter Based Pre-Training for Efficient and Scalable Self-Supervised Speech Representation Learning](https://doi.org/10.1109/icassp43922.2022.9747374) | 2022 | ICASSP | B | — | Conflict | metadata_api |
 | [Balanced softmax cross-entropy for incremental learning with and without memory](https://doi.org/10.1016/j.cviu.2022.103582) | 2022 | Computer Vision and Image Understanding | B | — | Metadata verified | metadata_api |
@@ -185,6 +195,8 @@
 | [Dynamic Dialogue Policy for Continual Reinforcement Learning](https://arxiv.org/abs/2204.05928) | 2022 | COLING | B | B | Metadata verified | curated_label |
 | [Effects of Auxiliary Knowledge on Continual Learning](https://arxiv.org/abs/2206.02577) | 2022 | ICPR | C | B | Conflict | curated_label |
 | [Exploring DeshuffleGANs in Self-Supervised Generative Adversarial Networks](https://doi.org/10.1016/j.patcog.2021.108244) | 2022 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [How do I update my model? On the resilience of Predictive Process Monitoring models to change](https://doi.org/10.1007/s10115-022-01666-9) | 2022 | Knowledge and Information Systems | B | — | Metadata verified | metadata_api |
+| [Incremental Deep Neural Network Learning using Classification Confidence Thresholding](https://doi.org/10.1109/tnnls.2021.3087104) | 2022 | TNNLS | B | — | Metadata verified | metadata_api |
 | [lpSpikeCon: Enabling Low-Precision Spiking Neural Network Processing for Efficient Unsupervised Continual Learning on Autonomous Agents](https://doi.org/10.1109/ijcnn55064.2022.9892948) | 2022 | IJCNN | C | B | Metadata verified | metadata_api |
 | [Progressive Continual Learning for Spoken Keyword Spotting](https://doi.org/10.1109/icassp43922.2022.9746488) | 2022 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Self-training for class-incremental semantic segmentation](https://arxiv.org/abs/2012.03362) | 2022 | TNNLS | B | — | Metadata verified | curated_label |
@@ -192,15 +204,3 @@
 | [Towards continual reinforcement learning: A review and perspectives](https://arxiv.org/abs/2012.13490) | 2022 | Journal of Artificial Intelligence Research | B | — | Conflict | curated_label |
 | [Towards Lifelong Learning of Multilingual Text-to-Speech Synthesis](https://doi.org/10.1109/icassp43922.2022.9746968) | 2022 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Triple-Memory Networks: A Brain-Inspired Method for Continual Learning](https://doi.org/10.1109/tnnls.2021.3111019) | 2022 | TNNLS | B | — | Metadata verified | metadata_api |
-| [Continual Few-shot Intent Detection](https://aclanthology.org/2022.coling-1.26/) | 2022 | COLING | B | B | Candidate | curated_label |
-| [Continual Learning in Robotics: Definition, Framework, Learning Strategies, Opportunities and Challenges](https://doi.org/10.1016/j.neunet.2022.02.016) | 2022 | Neural Networks | B | — | Conflict | curated_label |
-| [Efficient Perturbation Inference and Expandable Network for Continual Learning](https://www.sciencedirect.com/science/article/abs/pii/S0893608022004269) | 2022 | Neural Networks | B | — | Candidate | curated_label |
-| [Towards Continual Reinforcement Learning](https://arxiv.org/abs/2012.13490) | 2022 | JAIR | B | — | Conflict | curated_label |
-| [A Biologically Plausible Audio-Visual Integration Model for Continual Learning](https://arxiv.org/abs/2007.08855) | 2021 | IJCNN | C | B | Metadata verified | curated_label |
-| [A Comprehensive Study of Class Incremental Learning Algorithms for Visual Tasks](https://doi.org/10.1016/j.neunet.2020.12.003) | 2021 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [An Investigation of Replay-based Approaches for Continual Learning](https://doi.org/10.1109/ijcnn52387.2021.9533862) | 2021 | IJCNN | C | B | Metadata verified | metadata_api |
-| [ARCADe: A Rapid Continual Anomaly Detector](https://doi.org/10.1109/icpr48806.2021.9412627) | 2021 | ICPR | C | B | Metadata verified | metadata_api |
-| [Class-incremental Learning with Pre-allocated Fixed Classifiers](https://doi.org/10.1109/icpr48806.2021.9413299) | 2021 | ICPR | C | B | Metadata verified | metadata_api |
-| [Continual Learning for Recurrent Neural Networks: An Empirical Evaluation](https://doi.org/10.1016/j.neunet.2021.07.021) | 2021 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Continual Learning in Sensor-based Human Activity Recognition: an Empirical Benchmark Analysis](https://doi.org/10.1016/j.ins.2021.04.062) | 2021 | Information Sciences | B | — | Metadata verified | metadata_api |
-| [Few-Shot Continual Learning for Audio Classification](https://doi.org/10.1109/icassp39728.2021.9413584) | 2021 | ICASSP | B | — | Metadata verified | metadata_api |

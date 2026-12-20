@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RQ-SAFE: Coupled Request-Resource Scheduling for Online Edge SFC-DAGs](https://arxiv.org/abs/2606.25467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RTL Fault Injection of a Deployed Graph Neural Network Trigger for Belle II](https://doi.org/10.1109/socc71045.2026.11773926) | 2026 | IEEE 39th International System-on-Chip Conference (SOCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents](https://doi.org/10.1145/3797905.3800542) | 2026 | Proceedings of the 40th ACM International Conference on Supercomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation](https://doi.org/10.1109/vts69484.2026.11563378) | 2026 | IEEE 44th VLSI Test Symposium (VTS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAGA: Synthetic Agentic Graph Architecture for Temporal Benchmark Generation](https://doi.org/10.14778/3827998.3828134) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud Detection](https://arxiv.org/abs/2606.08146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction](https://arxiv.org/abs/2607.22271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection](https://arxiv.org/abs/2604.19031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition](https://doi.org/10.1109/smc63593.2026.11788742) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SALT-GNN: Handling Dense Neighborhoods in Anti-Money Laundering Graphs via Statistics-Aware Attention](https://arxiv.org/abs/2607.10131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SatQNet: Satellite-assisted Quantum Network Entanglement Routing Using Directed Line Graph Neural Networks](https://arxiv.org/abs/2604.09306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SBM With Multiple Samples: Improved Spectral Recovery](https://arxiv.org/abs/2606.24141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaffold: Support Graph Theory Based Sparsification for Graph Neural Networks](https://arxiv.org/abs/2609.31466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ScaGNN: a Graph Neural Network for Multiple Scattering Simulations](https://arxiv.org/abs/2609.37509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalability of Graph Neural Network Policies in Wireless Communication Networks](https://arxiv.org/abs/2609.06066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable and Efficient Joint Spiking Embedding Predictive Architecture for Large-Scale Dynamic Graphs](https://arxiv.org/abs/2607.18412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable and Reliable State-Aware Inference of High-Impact N-k Contingencies](https://arxiv.org/abs/2602.09461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Surprisingly Simple and Effective Multi-Domain Graph Foundation Model through Graph-to-Table Alignment](https://arxiv.org/abs/2607.11374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Swarm-Inspired Generation of Collective Behaviors in Graph Dynamical Systems](https://arxiv.org/abs/2606.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT](https://doi.org/10.1109/tce.2025.3634160) | 2026 | IEEE Transactions on Consumer Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Symmetry-guided and AI-accelerated design of intercalated transition metal dichalcogenides for antiferromagnetic spintronics](https://arxiv.org/abs/2604.07689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SymTorch: Symbolic Distillation of Neural Networks](https://arxiv.org/abs/2602.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synchronization-Safe Dynamic Microgrid Formation for DER-Led Distribution System Restoration With Constraint-Aware Graph Learning](https://arxiv.org/abs/2604.16705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynCo: Synthetic Community-Aware Attributed Graph Generator for Graph Neural Network Benchmarking](https://arxiv.org/abs/2609.10742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction](https://arxiv.org/abs/2611.22140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [T3R: Deeper Test-Time Adaptation for Graph Neural Networks via Gradient Rotation](https://arxiv.org/abs/2606.30011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction](https://arxiv.org/abs/2612.11366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TACENR: Task-Agnostic Contrastive Explanations for Node Representations](https://arxiv.org/abs/2604.19372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAG-DLM: Diffusion Language Models for Text-Attributed Graph Learning](https://arxiv.org/abs/2606.31166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks](https://doi.org/10.1109/mercon71835.2026.11691316) | 2026 | Moratuwa Engineering Research Conference (MERCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA](https://arxiv.org/abs/2612.02074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TANGCO: Learning Topology-Aware Capacity Allocation for Overload-driven Cascading Failures](https://arxiv.org/abs/2608.13212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target-Aware Data Augmentation for SAT Prediction](https://arxiv.org/abs/2605.06931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

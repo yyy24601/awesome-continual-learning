@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mind Your Manners! A Dataset and A Continual Learning Approach for Assessing Social Appropriateness of Robot Actions](https://arxiv.org/abs/2007.12506) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Modular-Relatedness for Continual Learning](https://arxiv.org/abs/2011.01272) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Monitoring multimode processes: a modified PCA algorithm with continual learning ability](https://arxiv.org/abs/2012.07044) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Move-to-Data: A new Continual Learning approach with Deep CNNs, Application for image-class recognition](https://arxiv.org/abs/2006.07152) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-Domain Multi-Task Rehearsal for Lifelong Learning](https://arxiv.org/abs/2012.07236) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multilingual Machine Translation: Closing the Gap between Shared and Language-specific Encoder-Decoders](https://arxiv.org/abs/2004.06575) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multimodal and multiview distillation for real-time player detection on a football field](https://arxiv.org/abs/2004.07544) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-objective Neural Architecture Search via Non-stationary Policy Gradient](https://arxiv.org/abs/2001.08437) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multiple-timescale Neural Networks: Generation of Context-dependent Sequences and Inference through Autonomous Bifurcations](https://arxiv.org/abs/2006.03887) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-Task Incremental Learning for Object Detection](https://arxiv.org/abs/2002.05347) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Natural Way to Overcome the Catastrophic Forgetting in Neural Networks](https://arxiv.org/abs/2005.07107) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Neural Network Retraining for Model Serving](https://arxiv.org/abs/2004.14203) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Neurocoder: Learning General-Purpose Computation Using Stored Neural Programs](https://arxiv.org/abs/2009.11443) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Neuromodulated Neural Architectures with Local Error Signals for Memory-Constrained Online Continual Learning](https://arxiv.org/abs/2007.08159) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Never Stop Learning: The Effectiveness of Fine-Tuning in Robotic Reinforcement Learning](https://arxiv.org/abs/2004.10190) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [New Perspectives on the Use of Online Learning for Congestion Level Prediction over Traffic Data](https://arxiv.org/abs/2003.14304) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Numerical simulations of shear-induced consecutive coronal mass ejections](https://arxiv.org/abs/2004.07654) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Object Tracking through Residual and Dense LSTMs](https://arxiv.org/abs/2006.12061) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On Class Orderings for Incremental Learning](https://arxiv.org/abs/2007.02145) | 2020 | ICML Workshop | — | — | Metadata verified | curated_label |
+| [One Person, One Model, One World: Learning Continual User Representation without Forgetting](https://arxiv.org/abs/2009.13724) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Online Continual Learning on Sequences](https://doi.org/10.1007/978-3-030-43883-8_8) | 2020 | Studies in Computational Intelligence | — | — | Metadata verified | metadata_api |
+| [Online Fast Adaptation and Knowledge Accumulation: A New Approach to Continual Learning](https://arxiv.org/abs/2003.05856) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Online Spatio-Temporal Learning in Deep Neural Networks](https://arxiv.org/abs/2007.12723) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On robot compliance. A cerebellar control approach](https://arxiv.org/abs/2003.01033) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the Exploration of Incremental Learning for Fine-grained Image Retrieval](https://arxiv.org/abs/2010.08020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the model-based stochastic value gradient for continuous reinforcement learning](https://arxiv.org/abs/2008.12775) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -93,7 +116,6 @@
 | [What&#x27;s a Good Prediction? Challenges in evaluating an agent&#x27;s knowledge](https://arxiv.org/abs/2001.08823) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Whom to Test? Active Sampling Strategies for Managing COVID-19](https://arxiv.org/abs/2012.13483) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A General Framework for Continual Learning of Compositional Structures](https://www.cis.upenn.edu/~eeaton/papers/Mendez2020General.pdf) | 2020 | ICML Workshop | — | — | Candidate | curated_label |
-| [A Review of Off-Line Mode Dataset Shifts](https://ieeexplore.ieee.org/document/9141463/) | 2020 | IEEE Computational Intelligence Magazine | — | — | Candidate | curated_label |
 | [Bayesian Nonparametric Weight Factorization for Continual Learning](https://arxiv.org/abs/2004.10098) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Brain-inspired replay for continual learning with artificial neural networks](https://www.nature.com/articles/s41467-020-17866-2) | 2020 | Unknown | — | — | Candidate | — |
 | [Brain-like Replay for Continual Learning with Artificial Neural Networks](https://baicsworkshop.github.io/pdf/BAICS_8.pdf) | 2020 | ICLR Workshop | — | — | Candidate | curated_label |
@@ -138,6 +160,7 @@
 | [An end-to-end Neural Network Framework for Text Clustering](https://arxiv.org/abs/1903.09424) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Online Incremental Learning Intrusion Prevention System](https://doi.org/10.1109/ntms.2019.8763842) | 2019 | 10th IFIP International Conference on New Technologies, Mobility and Security (NTMS) | — | — | Metadata verified | metadata_api |
 | [A Story of Two Streams: Reinforcement Learning Models from Human Behavior and Neuropsychiatry](https://arxiv.org/abs/1906.11286) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Study on Catastrophic Forgetting in Deep LSTM Networks](https://doi.org/10.1007/978-3-030-30484-3_56) | 2019 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [A Temporal Clustering Algorithm for Achieving the trade-off between the User Experience and the Equipment Economy in the Context of IoT](https://arxiv.org/abs/1907.13246) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Tractable Algorithm For Finite-Horizon Continuous Reinforcement Learning](https://doi.org/10.1109/icoias.2019.00018) | 2019 | 2nd International Conference on Intelligent Autonomous Systems (ICoIAS) | — | — | Metadata verified | metadata_api |
 | [Attention-Based Structural-Plasticity](https://arxiv.org/abs/1903.06070) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -181,26 +204,3 @@
 | [Deep Autoencoders with Value-at-Risk Thresholding for Unsupervised Anomaly Detection](https://arxiv.org/abs/1912.04418) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Convolutional Spiking Neural Networks for Image Classification](https://arxiv.org/abs/1903.12272) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Learning for RF Signal Classification in Unknown and Dynamic Spectrum Environments](https://arxiv.org/abs/1909.11800) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deep Neural Linear Bandits: Overcoming Catastrophic Forgetting through Likelihood Matching](https://arxiv.org/abs/1901.08612) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DeeSIL: Deep-Shallow Incremental Learning](https://doi.org/10.1007/978-3-030-11012-3_11) | 2019 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [DeGAN : Data-Enriching GAN for Retrieving Representative Samples from a Trained Classifier](https://arxiv.org/abs/1912.11960) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Demonstration of a Neural Machine Translation System with Online Learning for Translators](https://arxiv.org/abs/1906.09000) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Development of a Robotic System for Automatic Wheel Removal and Fitting](https://arxiv.org/abs/1908.09009) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Differentially Private Continual Learning](https://arxiv.org/abs/1902.06497) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DISCORL: Continual reinforcement learning via policy distillation](https://arxiv.org/abs/1907.05855) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Domain Expansion in DNN-Based Acoustic Models for Robust Speech Recognition](https://doi.org/10.1109/asru46091.2019.9003769) | 2019 | IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) | — | — | Metadata verified | metadata_api |
-| [Dynamic Weight-Based Collaborative Optimization for Power Grid Voltage Regulation](https://doi.org/10.18086/swc.2019.15.01) | 2019 | Proceedings of the ISES Solar World Congress | — | — | Metadata verified | metadata_api |
-| [Dynamic-Weighted Simplex Strategy for Learning Enabled Cyber Physical Systems](https://arxiv.org/abs/1902.02432) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Decremental Learning Algorithms for Broad Learning System](https://arxiv.org/abs/1912.13169) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Hardware Implementation of Incremental Learning and Inference on Chip](https://arxiv.org/abs/1911.07847) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Network Construction through Structural Plasticity](https://arxiv.org/abs/1905.11530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EILearn: Learning Incrementally Using Previous Knowledge Obtained From an Ensemble of Classifiers](https://arxiv.org/abs/1902.02948) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Embodiment dictates learnability in neural controllers](https://arxiv.org/abs/1910.07487) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Event Detection in Noisy Streaming Data with Combination of Corroborative and Probabilistic Sources](https://arxiv.org/abs/1911.09281) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Extending Pretrained Segmentation Networks with Additional Anatomical Structures](https://doi.org/10.1007/s11548-019-01984-4) | 2019 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | metadata_api |
-| [Facilitating Bayesian Continual Learning by Natural Gradients and Stein Gradients](https://arxiv.org/abs/1904.10644) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fast Task-Adaptation for Tasks Labeled Using Natural Language in Reinforcement Learning](https://arxiv.org/abs/1910.04040) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FILDNE: A Framework for Incremental Learning of Dynamic Networks Embeddings](https://arxiv.org/abs/1904.03423) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Forget Me Not: Reducing Catastrophic Forgetting for Domain Adaptation in Reading Comprehension](https://arxiv.org/abs/1911.00202) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Forward and Backward Knowledge Transfer for Sentiment Classification](https://arxiv.org/abs/1906.03506) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [From Crystallized Adaptivity to Fluid Adaptivity in Deep Reinforcement Learning -- Insights from Biological Systems on Adaptive Flexibility](https://arxiv.org/abs/1908.05348) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

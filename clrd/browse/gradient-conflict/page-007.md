@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grokked Models are Better Unlearners](https://arxiv.org/abs/2512.03437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GTA: Supervised-Guided Reinforcement Learning for Text Classification with Large Language Models](https://arxiv.org/abs/2509.12108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GWT: Scalable Optimizer State Compression for Large Language Model Training](https://arxiv.org/abs/2501.07237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Algorithm Co-Optimization of Early-Exit Neural Networks for Multi-Core Edge Accelerators](https://doi.org/10.1109/ojcs.2026.3739209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [REMoH: A Reflective Evolution of Multi-objective Heuristics approach via Large Language Models](https://arxiv.org/abs/2506.07759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Core Loss of Direct-drive 75kW Tidal Current Generator Using Machine Learning and Multi-objective Optimization Algorithms](https://arxiv.org/abs/2505.15097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Sectionalizing Switches Placement Problem of Distribution System Automation Based on Multi-Objective Optimization Analysis](https://arxiv.org/abs/2507.19029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resource Allocation in Cooperative Mid-band/THz Networks in the Presence of Mobility](https://arxiv.org/abs/2509.23065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Crystal Symmetry Prediction: A Decoupled Perspective](https://arxiv.org/abs/2511.06976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

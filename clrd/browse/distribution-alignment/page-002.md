@@ -80,6 +80,7 @@
 | [Inverse Stochastic Control via Generalized Schrödinger Problems](https://doi.org/10.1016/j.sysconle.2026.106614) | 2027 | Systems &amp;amp; Control Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pairwise comparisons meet optimal transport theory](https://doi.org/10.1016/j.ejor.2026.10.026) | 2027 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://doi.org/10.1016/j.rse.2026.115744) | 2027 | Remote Sensing of Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [360° Simplicial Sheaf Calibration, Zhegalkin Quantum Triad Puzzles, and Topological-Quantum Fiber Certificates on SU(2)⋉ℝ³ for Adverse-Weather Autonomous Driving](https://doi.org/10.5281/zenodo.25335687) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image](https://arxiv.org/abs/2604.04406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Transport-based Morphometry (3D-TBM) for medical image analysis](https://arxiv.org/abs/2602.07260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [4DGS-JEPA: Temporally Compositional Joint-Embedding Prediction for Dynamic Gaussian Splatting](https://arxiv.org/abs/2609.25036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,6 +109,7 @@
 | [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Barycenters of Gaussian Processes](https://arxiv.org/abs/2604.22453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Transfer Deep Convolutional Partial Least Squares for Soft Sensor Modeling in Multi‐Condition and Time‐Varying Industrial Processes](https://doi.org/10.1002/qre.70561) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [A dictionary learning framework for graphs via filters and optimal transport](https://arxiv.org/abs/2609.05919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A discrete Benamou-Brenier formulation of Optimal Transport on graphs](https://doi.org/10.1109/isit62367.2026.11653843) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Discrete Cumulative Distribution Transform via Optimal Transport](https://arxiv.org/abs/2606.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A Review of Recommendation Methods for Item Cold Start](https://doi.org/10.70267/cai.v3n7.121143) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence](https://arxiv.org/abs/2610.22139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Riemannian Approach to Low-Rank Optimal Transport](https://arxiv.org/abs/2606.12120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArmSSL: Adversarial Robust Black-Box Watermarking for Self-Supervised Learning Pre-trained Encoders](https://arxiv.org/abs/2604.22550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

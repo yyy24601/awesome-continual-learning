@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MSANet: Multi-Similarity and Attention Guidance for Boosting Few-Shot Segmentation](https://arxiv.org/abs/2206.09667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations](https://arxiv.org/abs/2210.14358) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No Reason for No Supervision: Improved Generalization in Supervised Models](https://arxiv.org/abs/2206.15369) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Number-Adaptive Prototype Learning for 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2210.09948) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Handwritten Amharic Character Recognition Using Few-shot Learning](https://arxiv.org/abs/2210.00275) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Hyperbolic Embeddings in 2D Object Detection](https://arxiv.org/abs/2203.08049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

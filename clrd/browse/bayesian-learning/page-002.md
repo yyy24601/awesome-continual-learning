@@ -31,6 +31,7 @@
 | [Adaptive Functional Clustering with Structured Dependence via Variational Inference](https://arxiv.org/abs/2608.29619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-kernel Correntropy Kalman Filter: A Variational Bayesian Approach](https://arxiv.org/abs/2611.32679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive prediction intervals for concrete compressive strength by integrating Bayesian neural networks with conformal calibration](https://doi.org/10.1016/j.cscm.2026.e06843) | 2026 | Case Studies in Construction Materials | — | — | Metadata verified | metadata_api |
 | [Adaptive regularization parameter selection for high-dimensional inverse problems: A Bayesian approach with Tucker low-rank constraints](https://arxiv.org/abs/2603.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation](https://arxiv.org/abs/2609.21821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A deep learning approach to member identification and mass estimation in galaxy clusters](https://doi.org/10.1051/0004-6361/202662195) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -99,6 +100,7 @@
 | [Bayesian Tensor Train Kernel Machines with Automatic Model Complexity Inference](https://arxiv.org/abs/2611.07129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian three-dimensional seismic travel-time tomography for active- and passive-source seismic data using physics-informed neural network](https://arxiv.org/abs/2606.21789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian variable selection via collapsed importance-weighted variational inference over discrete model spaces](https://arxiv.org/abs/2611.20683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesiläinen variaatiopäättely koneoppimisessa](https://aaltodoc.aalto.fi/handle/123456789/150845) | 2026 | Aaltodoc (Aalto University) | — | — | Metadata verified | metadata_api |
 | [Bayes-PD: Exploring a Sequence to Binding Bayesian Neural Network model trained on Phage Display data](https://arxiv.org/abs/2601.03930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking probabilistic neural networks and their uncertainty for groundwater exploration screening in Eastern Rwanda](https://doi.org/10.5281/zenodo.24756176) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [B-ExposNet: Bayesian Deep Learning for EMF Exposure Mapping with Uncertainty Quantification](https://arxiv.org/abs/2610.41913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Function-Space Empirical Bayes Regularisation with Student&#x27;s t Priors](https://arxiv.org/abs/2602.22015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Function-Space Priors for Bayesian Neural ODEs with Application to Vessel Trajectory Prediction](https://doi.org/10.1109/case69030.2026.11704443) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gaussian Processes for Machine Learning (Rasmussen and Williams, 2006): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976681) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Generalized Matheron Variational Implicit Processes](https://arxiv.org/abs/2610.07938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized reparametrized variational Bayes with skew-symmetric normalization](https://arxiv.org/abs/2607.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

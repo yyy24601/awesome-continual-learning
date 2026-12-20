@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts](https://doi.org/10.1145/3745756.3809211) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AdaWeather: Adaptively Mixing Probabilistic Weather Forecasts with Logarithmic Regret](https://arxiv.org/abs/2606.02663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](https://arxiv.org/abs/2612.28368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Addressing Missing and Noisy Modalities in One Solution: Unified Modality-Quality Framework for Low-quality Multimodal Data](https://arxiv.org/abs/2603.02695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Declarative-Procedural Perspective on Expert Routing in Bilingual Mixture-of-Experts Language Models](https://arxiv.org/abs/2608.15102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving](https://arxiv.org/abs/2608.16947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,6 +97,8 @@
 | [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](https://arxiv.org/abs/2612.16084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Arcee Trinity Large Technical Report](https://arxiv.org/abs/2602.17004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architectural Stability in Artificial Intelligence: Orthogonal Grounding, Modular Decoupling, and Inverse Boundary Engineering](https://doi.org/10.5281/zenodo.25024817) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Architectures of Open-Weight Large Language Models (2019–2026)](https://doi.org/10.48366/r2004350) | 2026 | Open Research Knowledge Graph (ORKG) | — | — | Conflict | metadata_api |
+| [Architectures of Open-Weight Large Language Models (2019–2026)](https://doi.org/10.48366/r2004530) | 2026 | Open Research Knowledge Graph (ORKG) | — | — | Conflict | metadata_api |
 | [ARC-SQ: Calibration-Free 3D Analytical Spherical Vector Quantization for Dense, MoE, and Diffusion Models](https://doi.org/10.6084/m9.figshare.35357518) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Area-Efficient In-Memory Computing for Mixture-of-Experts via Multiplexing and Caching](https://doi.org/10.1109/iscas66217.2026.11562485) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A real-time multimodal soft-computing framework for physical education motion correction using PoseNet and mixture-of-experts fusion](https://doi.org/10.1016/j.sasc.2026.200668) | 2026 | Systems and Soft Computing | — | — | Metadata verified | metadata_api |
@@ -187,6 +192,7 @@
 | [BODHI: Precise OS Kernel Specification Inference](https://arxiv.org/abs/2605.23931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters](https://arxiv.org/abs/2612.24309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Boundary-aware Mixture-of-Experts with Calibrated Bayesian Uncertainty for Skin Cancer Detection and Multi-class Classification](https://doi.org/10.22266/ijies2026.1130.12) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
+| [Bounded-Depth O(log_16 L) Context Screening, 0xEB Host-KV Hysteresis, and Lock-Free On-GPU Particle Scheduling for Hybrid MoE Serving](https://doi.org/10.5281/zenodo.25429265) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control](https://doi.org/10.1162/isal.a.1033) | 2026 | ALIFE : Proceedings of the  Artificial Life Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BrainFIBRE: A Foundation Model via Information Decomposition for Brain Microstructure](https://arxiv.org/abs/2607.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG](https://arxiv.org/abs/2602.23410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing](https://arxiv.org/abs/2603.15541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Multimodal Fusion and Expert Routing via Spectral Reliability Descriptors for Robust Object Detection](https://doi.org/10.1145/3767308.3835857) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Broadcast, Don&#x27;t Replicate: Eliminating Weight HBM in Datacenter LLM Serving](https://arxiv.org/abs/2611.17097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Broadcast Rate Limits in Wi-Fi: A Forgotten Bottleneck for Collaborative Edge LLM Inference](https://arxiv.org/abs/2608.02341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Broken gauge invariance and a single activation code in a quantized mixture of experts](https://doi.org/10.5281/zenodo.25144533) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [BrownoutMoE: Learning Structure-Aware Expert Grouping for Adaptive Mixture-of-Experts Model Serving](https://arxiv.org/abs/2607.04164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Budget-Aware Recurrent-Depth Mixture-of-Experts for Diabetic Retinopathy Grading from Fundus Images](https://doi.org/10.13140/rg.2.2.36805.90087) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Budgeted Attention Allocation: Cost-Conditioned Compute Control for Efficient Transformers](https://arxiv.org/abs/2605.05697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](https://arxiv.org/abs/2612.23217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

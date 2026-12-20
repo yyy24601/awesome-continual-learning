@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous Learning of Transformer-based Audio Deepfake Detection](https://arxiv.org/abs/2409.05924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous max-flow augmentation of self-supervised few-shot learning on SPECT left ventricles](https://doi.org/10.1109/isbi56570.2024.10635433) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [COOL: Comprehensive Knowledge Enhanced Prompt Learning for Domain Adaptive Few-shot Fake News Detection](https://arxiv.org/abs/2406.10870) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Core Knowledge Learning Framework for Graph Adaptation and Scalability Learning](https://arxiv.org/abs/2407.01886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation Weighted Prototype-based Self-Supervised One-Shot Segmentation of Medical Images](https://arxiv.org/abs/2408.06235) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRoF: CLIP-based Robust Few-shot Learning on Noisy Labels](https://arxiv.org/abs/2412.12793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [On the low-shot transferability of &#91;V&#93;-Mamba](https://arxiv.org/abs/2403.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On The Relationship between Visual Anomaly-free and Anomalous Representations](https://arxiv.org/abs/2410.06576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Transferability of Large-Scale Self-Supervision to Few-Shot Audio Classification](https://arxiv.org/abs/2402.01274) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Transfer in Classification: How Well do Subsets of Classes Generalize?](https://doi.org/10.23919/eusipco63174.2024.10715243) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning](https://arxiv.org/abs/2409.02850) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data](https://arxiv.org/abs/2402.12913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

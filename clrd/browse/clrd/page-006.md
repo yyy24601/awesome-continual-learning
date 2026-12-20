@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SAPT: AShared Attention Framework for Parameter-Efficient Continual Learning of Large Language Models](https://arxiv.org/abs/2401.08295) | 2024 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [SaulLM-54B &amp; SaulLM-141B: Scaling Up Domain Adaptation for the Legal Domain](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea3f85a33f9ba072058e3df233cf6cca-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Scalable Data Ablation Approximations for Language Models through Modular Training and Merging](https://doi.org/10.18653/v1/2024.emnlp-main.1176) | 2024 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Scalable Language Model with Generalized Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/79fe2c290c0566f88617e9c5bd593441-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -39,7 +40,6 @@
 | [Adapting Large Language Models via Reading Comprehension](https://arxiv.org/abs/2309.09530) | 2024 | ICLR | A | A&#42; | Conflict | curated_label |
 | [Addressing Catastrophic Forgetting and Loss of Plasticity in Neural Networks](https://openreview.net/attachment?id=sKPzAXoylB&name=pdf) | 2024 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Advancing Cross-domain Discriminability in Continual Learning of Vision-Language Models (RAIL)](https://arxiv.org/abs/2406.18868) | 2024 | NeurIPS | A | A&#42; | Conflict | curated_label |
-| [AIDE: An Automatic Data Engine for Object Detection in Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2024/html/Liang_AIDE_An_Automatic_Data_Engine_for_Object_Detection_in_Autonomous_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eae7fa3e1584f46253c891bcb61846b8-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Calibrating Prompt from History for Continual Vision-Language Retrieval and Grounding](https://dl.acm.org/doi/10.1145/3664647.3681387) | 2024 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Class-Incremental Learning: Cross-Class Feature Augmentation for Class Incremental Learning](https://arxiv.org/abs/2304.01899) | 2024 | AAAI | A | A&#42; | Conflict | curated_label |
@@ -147,8 +147,10 @@
 | [Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages](https://doi.org/10.18653/v1/2023.acl-long.61) | 2023 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [GradMA: A Gradient-Memory-based Accelerated Federated Learning with Alleviated Catastrophic Forgetting](https://openaccess.thecvf.com/content/CVPR2023/html/Luo_GradMA_A_Gradient-Memory-Based_Accelerated_Federated_Learning_With_Alleviated_Catastrophic_Forgetting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Heterogeneous Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Madaan_Heterogeneous_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Human Inspired Progressive Alignment and Comparative Learning for Grounded Word Acquisition](https://doi.org/10.18653/v1/2023.acl-long.863) | 2023 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [HumanSD: A Native Skeleton-Guided Diffusion Model for Human Image Generation](https://openaccess.thecvf.com/content/ICCV2023/html/Ju_HumanSD_A_Native_Skeleton-Guided_Diffusion_Model_for_Human_Image_Generation_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improved Visual Fine-tuning with Natural Language Supervision](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Improved_Visual_Fine-tuning_with_Natural_Language_Supervision_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach](https://doi.org/10.1109/icra48891.2023.10160283) | 2023 | ICRA | B | A&#42; | Metadata verified | metadata_api |
 | [Is Forgetting Less a Good Inductive Bias for Forward Transfer?](https://arxiv.org/abs/2303.08207) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Knowledge Restore and Transfer for Multi-label Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Dong_Knowledge_Restore_and_Transfer_for_Multi-Label_Class-Incremental_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learnability and Algorithm for Continual Learning](https://proceedings.mlr.press/v202/kim23x.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Theory on Forgetting and Generalization of Continual Learning](https://proceedings.mlr.press/v202/lin23f.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Tunnel Effect: Building Data Representations in Deep Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f249db9ab5975586f36df46f8958c008-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Towards Geospatial Foundation Models via Continual Pretraining](https://openaccess.thecvf.com/content/ICCV2023/html/Mendieta_Towards_Geospatial_Foundation_Models_via_Continual_Pretraining_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Towards Open Temporal Graph Neural Networks](https://arxiv.org/abs/2303.15015) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Towards Robust Graph Incremental Learning on Evolving Graphs](https://proceedings.mlr.press/v202/su23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

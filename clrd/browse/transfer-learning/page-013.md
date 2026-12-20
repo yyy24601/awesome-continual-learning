@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Classifiers from Synthetic Data Using a Multichannel Autoencoder](https://arxiv.org/abs/1503.03163) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from Synthetic Data Using a Stacked Multichannel Autoencoder](https://arxiv.org/abs/1509.05463) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Transferable Features with Deep Adaptation Networks](https://arxiv.org/abs/1502.02791) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Return of Frustratingly Easy Domain Adaptation](https://arxiv.org/abs/1511.05547) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptative Discriminative Domain Adaptation](https://arxiv.org/abs/1702.05464) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Simple Approach for Unsupervised Domain Adaptation](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7899860) | 2016 (hint) | Unknown | — | — | Candidate | — |
+| [A Survey of transfer learning](https://link.springer.com/article/10.1186/s40537-016-0043-6) | 2016 (hint) | Unknown | — | — | Candidate | — |
+| [Augmented Cyclic Adversarial Learning for Domain Adaptation](https://arxiv.org/abs/1807.00374) | 2018 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Autoencoder-based Unsupervised Domain Adaptation for Speech Emotion Recognition](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6817520) | 2014 (hint) | Unknown | — | — | Candidate | — |
 | [CyCADA: Cycle-Consistent Adversarial Domain Adaptation](http://proceedings.mlr.press/v80/hoffman18a/hoffman18a.pdf) | 2017 (hint) | Unknown | — | — | Candidate | — |
 | [Duplex Generative Adversarial Network for Unsupervised Domain Adaptation](http://openaccess.thecvf.com/content_cvpr_2018/papers/Hu_Duplex_Generative_Adversarial_CVPR_2018_paper.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |
 | [Emerging Disentanglement in Auto-Encoder Based Unsupervised Image Content Transfer](https://openreview.net/pdf?id=BylE1205Fm) | 2019 (hint) | Unknown | — | — | Candidate | — |

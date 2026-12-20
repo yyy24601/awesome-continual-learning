@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Learning and Unlearning](https://arxiv.org/abs/2505.08557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning-based Adaptive Beam Switching for 6G Networks: Enhancing Efficiency and Resilience](https://arxiv.org/abs/2505.08032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning Based Efficient Resource Allocation for LoRaWAN Network](https://arxiv.org/abs/2509.10493) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning-Based Predictive Control for Nonlinear System](https://arxiv.org/abs/2503.11014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning Control Strategies for Industrial Processes with Application for Loosening and Conditioning](https://arxiv.org/abs/2506.08983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning Defense against Iterative Jailbreak Attacks via Prompt Optimization](https://arxiv.org/abs/2510.17006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning-Enhanced High Order Adaptive Safety Control](https://arxiv.org/abs/2511.19651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Approximately-Convex Functions with Long-term Adversarial Constraints](https://arxiv.org/abs/2508.16992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Dynamic Vickrey-Clarke-Groves Mechanism in Unknown Environments](https://arxiv.org/abs/2506.19038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Nonlinear Dynamical Systems without the I.I.D. Condition](https://arxiv.org/abs/2504.02995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Optimizing AoI-Energy Tradeoff under Unknown Channel Statistics](https://doi.org/10.1145/3704413.3764460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Vibration Suppression in Physical Robot Interaction using Power Tools](https://arxiv.org/abs/2508.03559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning-guided Learning Rate Adaptation via Gradient Alignment](https://arxiv.org/abs/2506.08419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning in Stabilized Linear Dynamical Games with Adversarial Disturbances](https://arxiv.org/abs/2506.18814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of a panoply of quantum objects](https://doi.org/10.1007/s42484-025-00300-5) | 2025 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Online Learning of Counter Categories and Ratings in PvP Games](https://arxiv.org/abs/2502.03998) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Danger Avoidance for Complex Structures of Musculoskeletal Humanoids and Its Applications](https://doi.org/10.1109/humanoids47582.2021.9555792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Deceptive Policies under Intermittent Observation](https://arxiv.org/abs/2509.14453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Functional Principal Component Analysis for Multidimensional Functional Data](https://arxiv.org/abs/2505.02131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [A Learnable Agent Collaboration Network Framework for Personalized Multimodal AI Search Engine](https://arxiv.org/abs/2409.00636) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithm Configuration for Structured Pfaffian Settings](https://arxiv.org/abs/2409.04367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithm Design for Continual Learning in IoT Networks](https://arxiv.org/abs/2412.16830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Algorithmic Content Selection and the Impact of User Disengagement](https://arxiv.org/abs/2410.13108) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-Label EEG Dataset for Mental Attention State Classification in Online Learning](https://arxiv.org/abs/2411.09879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Adaptable, Safe, and Portable Robot-Assisted Feeding System](https://arxiv.org/abs/2403.04134) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An adaptive transfer learning perspective on classification in non-stationary environments](https://arxiv.org/abs/2405.18091) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analyzing Fitts&#x27; Law using Offline and Online Optimal Control with Motor Noise](https://arxiv.org/abs/2410.02966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Axiomatic Approach to Loss Aggregation and an Adapted Aggregating Algorithm](https://arxiv.org/abs/2406.02292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Empirical Study of the Impact of Test Strategies on Online Optimization for Ensemble-Learning Defect Prediction](https://arxiv.org/abs/2409.06264) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Invariant Information Geometric Method for High-Dimensional Online Optimization](https://arxiv.org/abs/2401.01579) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Online Feasible Point Method for Benign Generalized Nash Equilibrium Problems](https://arxiv.org/abs/2410.02400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Online Gradient-Based Caching Policy with Logarithmic Complexity and Regret Guarantees](https://arxiv.org/abs/2405.01263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An online optimization algorithm for tracking a linearly varying optimal point with zero steady-state error](https://arxiv.org/abs/2411.01826) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A note on continuous-time online learning](https://arxiv.org/abs/2405.10399) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Personalized MOOC Learning Group and Course Recommendation Method Based on Graph Neural Network and Social Network Analysis](https://arxiv.org/abs/2410.10658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Primal-Dual Online Learning Approach for Dynamic Pricing of Sequentially Displayed Complementary Items under Sale Constraints](https://arxiv.org/abs/2407.05793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are LLMs Capable of Data-based Statistical and Causal Reasoning? Benchmarking Advanced Quantitative Reasoning with Data](https://arxiv.org/abs/2402.17644) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Risk-Averse Just-In-Time Scheme for Learning-Based Operation of Microgrids with Coupled Electricity-Hydrogen-Ammonia under Uncertainties](https://arxiv.org/abs/2410.20485) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

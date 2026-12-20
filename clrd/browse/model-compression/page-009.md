@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Where Do Legal Factors Live in LLMs?](https://arxiv.org/abs/2610.28799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Where to spend scene tokens in 3D large multimodal models](https://arxiv.org/abs/2612.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WIDE: Boosting Adaptive LLM Inference via Token-level Dynamic Width Pruning](https://arxiv.org/abs/2607.28418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Width Expansion as a Method for Class Incremental Learning](https://arxiv.org/abs/2609.37702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless Physical-Layer Foundation Models: Architectures, Learning Paradigms, Applications, and Deployment](https://arxiv.org/abs/2608.20486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling](https://arxiv.org/abs/2608.02829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Write What Matters: Disentangling Token Selection from Slot Allocation in Recurrent Memory](https://arxiv.org/abs/2610.34180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wrong Before Right: Late Rescue and Interface Failure in Aligned Language Models](https://arxiv.org/abs/2607.04640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WUSPruner: Second-Moment-Optimal Transforms for Structured Pruning](https://arxiv.org/abs/2610.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning](https://doi.org/10.1109/lra.2026.3711479) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [xModel-KD: Cross-modal Knowledge Distillation for 3D Scene Perception using LiDAR](https://arxiv.org/abs/2605.30111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XTinyU-Net: Training-Free U-Net Scaling via Initialization-Time Sensitivity](https://arxiv.org/abs/2605.09639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [X-Token: Projection-Guided Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2605.21699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Yalda-Embedding: Open Development of a Competitive Persian Retrieval Model](https://arxiv.org/abs/2610.32933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YOLO-Orchid: A lightweight detection model for Phalaenopsis orchid based on modified YOLOv11 by deploying edge computing system](https://doi.org/10.1016/j.atech.2026.102780) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
+| [You Don&#x27;t Need Aligned Representations: Knowledge Distillation via Random Prototype Spaces](https://arxiv.org/abs/2610.37937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Your &quot;Pro&quot; LLM Subscription May Actually Be &quot;Free&quot;: Exposing Fingerprint Spoofing Risks in LLM Inference Services](https://arxiv.org/abs/2606.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YouZhi: Towards High-Concurrency Financial LLMs via Adaptive GQA-to-MLA Transition](https://arxiv.org/abs/2606.05868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZipDepth: Bringing Lightweight Zero-Shot Monocular Depth Anywhere, on Any Device](https://arxiv.org/abs/2607.08771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZipServ: Fast and Memory-Efficient LLM Inference with Hardware-Aware Lossless Compression](https://arxiv.org/abs/2603.17435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients](https://arxiv.org/abs/2606.18216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZooClaw-FashionSigLIP2: Distilled Fine-tuning for Robust Fashion Retrieval](https://arxiv.org/abs/2606.27708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZOPGA-KD: Zeroth Order PGA Guided Data Free Knowledge Distillation](https://arxiv.org/abs/2611.00908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

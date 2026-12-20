@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PP-Net: A Hybrid Physical-Prior Neural Network for Scattered Light Removal in Biomedical Images on Embedded Devices](https://arxiv.org/abs/2609.26474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Precise assessment model for adolescent epiphyseal closure status based on multimodal fusion deep learning](https://doi.org/10.1186/s12880-026-03167-5) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
+| [PRECOCIAL: Pretraining with Code Curriculums via Iterative Search for Accelerated Learning](https://arxiv.org/abs/2610.24970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Deep Neural Network Training Outcomes from Early Training Telemetry](https://arxiv.org/abs/2608.03709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Steel Fatigue Life from Micrographs Using Physics-Informed Deep Learning](https://arxiv.org/abs/2607.28695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Therapeutic Outcome via Aligning Patient-Specific Knowledge Graph and Gene-Level Perturbation Representations](https://arxiv.org/abs/2607.04557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prediction of paediatric pneumonia using neural networks.](https://doi.org/10.21203/rs.3.rs-12088831/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Prediction-Oriented Transfer Learning for Survival Analysis](https://doi.org/10.1093/biomtc/ujag209) | 2026 | Biometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Predictive degradation of CNNs with transfer learning under environmental variability in wheat leaf images: A systematic review](https://doi.org/10.5281/zenodo.25028687) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Preferences Order, Ratings Anchor: From Fused Expert Aesthetic Ground Truth to Self-Distillation](https://arxiv.org/abs/2605.19776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,7 +177,7 @@
 | [Sports on the Moon](https://doi.org/10.4324/9781042003921-4) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
 | [SPOT-IC: Improving prediction for interval-censored data via survival probability transfer](https://arxiv.org/abs/2607.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPRKD: Effective Knowledge Distillation for Deep Neural Networks via Saddle Region Approximation](https://arxiv.org/abs/2607.23346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Stability of Differential Stochastic Variational Inequalities with History-Dependent Responses and Transfer Learning](https://arxiv.org/abs/2608.06923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Unsupervised Continual Chunking with Sheaf SyncMap](https://arxiv.org/abs/2609.25143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STAIR: Multiple Testing via Screening, Transferring, and Aggregating Inverse Regression Estimators](https://arxiv.org/abs/2612.24739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Synthetic-to-Real Code-Switched ASR: A Spontaneous Nepali-English Podcast Benchmark](https://arxiv.org/abs/2610.30860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tabular Foundation Models for Clinical Survival Analysis via Survival-Aware Adaptation](https://doi.org/10.1007/978-3-032-35387-0_23) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TaFD: Threat-Aware Frequency Decoupling for Adversarial Robustness against Heterogeneous Attacks](https://arxiv.org/abs/2606.17540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks](https://arxiv.org/abs/2610.28638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TALD: Transferability-Aware Logit Disentanglement for Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2611.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://doi.org/10.1109/isbi61048.2026.11516023) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task-Aligned Self-Supervised Learning for Medical Image Analysis: A Task-Oriented Review with Practical Design Guidelines](https://arxiv.org/abs/2605.23995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Induced Representational Invariances Depend on Learning Objective in Deep RL](https://arxiv.org/abs/2606.01868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Oriented Rank Adaptation for Continual Learning in Text Classification](https://arxiv.org/abs/2610.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Parameter Extrapolation via Learning Inverse Tasks from Forward Demonstrations](https://doi.org/10.1109/lra.2026.3732891) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

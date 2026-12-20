@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fitting Coarse-Grained Models to Macroscopic Experimental Data via Automatic Differentiation](https://arxiv.org/abs/2411.09216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlexCare: Leveraging Cross-Task Synergy for Flexible Multimodal Healthcare Prediction](https://doi.org/10.1145/3637528.3671974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecasting Smog Clouds With Deep Learning](https://arxiv.org/abs/2410.02759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [For the Misgendered Chinese in Gender Bias Research: Multi-Task Learning with Knowledge Distillation for Pinyin Name-Gender Prediction](https://arxiv.org/abs/2405.06221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From FDG to PSMA: A Hitchhiker&#x27;s Guide to Multitracer, Multicenter Lesion Segmentation in PET/CT Imaging](https://arxiv.org/abs/2409.09478) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gait Patterns as Biomarkers: A Video-Based Approach for Classifying Scoliosis](https://arxiv.org/abs/2407.05726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Proximity QA: Unleashing the Power of Multi-Modal Large Language Models for Spatial Proximity Analysis](https://arxiv.org/abs/2401.17862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSMGD: Periodic Stochastic Multi-Gradient Descent for Fast Multi-Objective Optimization](https://arxiv.org/abs/2412.10961) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuadBEV: An Efficient Quadruple-Task Perception Framework via Bird&#x27;s-Eye-View Representation](https://arxiv.org/abs/2410.06516) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Query-centric Audio-Visual Cognition Network for Moment Retrieval, Segmentation and Step-Captioning](https://arxiv.org/abs/2412.13543) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Readability-guided Idiom-aware Sentence Simplification (RISS) for Chinese](https://arxiv.org/abs/2406.02974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-time Accident Anticipation for Autonomous Driving Through Monocular Depth-Enhanced 3D Modeling](https://arxiv.org/abs/2409.01256) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

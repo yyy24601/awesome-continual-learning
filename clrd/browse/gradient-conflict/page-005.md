@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://doi.org/10.1016/j.ejor.2026.04.017) | 2026 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control](https://arxiv.org/abs/2610.41884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization](https://arxiv.org/abs/2602.07764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreferRec: Learning and Transferring Pareto Preferences for Multi-objective Re-ranking](https://arxiv.org/abs/2603.22073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,6 +44,7 @@
 | [Reinforcement Learning-Guided NSGA-II Enhanced with Gray Relational Coefficient for Multi-Objective Optimization: Application to NASDAQ Portfolio Optimization](https://doi.org/10.3390/math14020296) | 2026 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement learning to design near-perfect acoustic absorbers](https://arxiv.org/abs/2611.15422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReJEPA: Bounded Predictive Regulation for Latent World Models](https://arxiv.org/abs/2611.31910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Relational Semiotics for Latent Spaces Interpretability. Conditions and Gaps for Computational Semiosis](https://doi.org/10.5281/zenodo.25366576) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ReMedI: Inference-Time Refinement and Self-Distillation for Controllable Molecular Optimization](https://arxiv.org/abs/2610.32103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation-Level Adversarial Regularization for Clinically Aligned Multitask Thyroid Ultrasound Assessment](https://arxiv.org/abs/2603.21095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representing the Non-dominated Set of Multi-objective Optimization Problems with Polyhedral Ordering Cones](https://arxiv.org/abs/2610.13141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management](https://arxiv.org/abs/2608.07529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLOE-26: Integrating YOLO26 with YOLOE for Real-Time Open-Vocabulary Instance Segmentation](https://arxiv.org/abs/2602.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-dimensional multi-physics-constrained parameter design and optimization for advanced quasi-isodynamic stellarators](https://arxiv.org/abs/2608.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [3D Optimization for AI Inference Scaling: Balancing Accuracy, Cost, and Latency](https://arxiv.org/abs/2510.18905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

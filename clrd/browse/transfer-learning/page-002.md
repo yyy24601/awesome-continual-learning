@@ -199,8 +199,8 @@
 | [A Physics-Informed Computational Framework for Forward Prediction and Inverse Closure Learning of Pore-Scale Biofilm Growth](https://doi.org/10.1007/s11242-026-02372-8) | 2026 | Transport in Porous Media | — | — | Metadata verified | metadata_api |
 | [A physics-informed inverse modeling framework for Moose-Wolf dynamics from limited and noisy data in Isle Royale National Park](https://arxiv.org/abs/2609.20793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Apple Fruit Disease Detection Using Vision Transformer](https://doi.org/10.5281/zenodo.25037900) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Application research of a three-layer deep learning model based on particle swarm optimization in bone x-ray fracture detection](https://doi.org/10.3389/fmed.2026.2031717) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Applied bifidelity material response model construction and uncertainty quantification with a sampling hypernetwork](https://arxiv.org/abs/2611.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Privacy-Aware Deep Learning Benchmark for Facial Emotion Recognition](https://arxiv.org/abs/2611.10097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Quad-Step Approach to Uncertainty-Aware Deep Learning for Skin Cancer Classification](https://doi.org/10.1007/s42235-026-00876-z) | 2026 | Journal of Bionic Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Rate-Adaptive Estimator using External Data](https://arxiv.org/abs/2612.05030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are Foundation Models the Route to Full-Stack Transfer in Robotics?](https://arxiv.org/abs/2602.22001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

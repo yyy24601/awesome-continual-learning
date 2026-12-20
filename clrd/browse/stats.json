@@ -1,45 +1,45 @@
 {
   "clrd": {
-    "records": 9209,
-    "ranked": 2320,
-    "official_publication_matches": 1599,
+    "records": 9227,
+    "ranked": 2335,
+    "official_publication_matches": 1598,
     "unknown_year": 133,
-    "formal_venue_unconfirmed": 6168
+    "formal_venue_unconfirmed": 6144
   },
   "multi-task-learning": {
-    "records": 1918,
+    "records": 1921,
     "ranked": 296,
     "official_publication_matches": 382,
     "unknown_year": 81,
     "formal_venue_unconfirmed": 1462
   },
   "few-shot-learning": {
-    "records": 1883,
+    "records": 1886,
     "ranked": 536,
     "official_publication_matches": 836,
     "unknown_year": 22,
     "formal_venue_unconfirmed": 993
   },
   "transfer-learning": {
-    "records": 2413,
+    "records": 2423,
     "ranked": 284,
     "official_publication_matches": 543,
     "unknown_year": 22,
     "formal_venue_unconfirmed": 1672
   },
   "meta-learning": {
-    "records": 2025,
-    "ranked": 477,
+    "records": 2030,
+    "ranked": 478,
     "official_publication_matches": 774,
     "unknown_year": 8,
     "formal_venue_unconfirmed": 1201
   },
   "domain-adaptation": {
-    "records": 2932,
-    "ranked": 410,
+    "records": 2952,
+    "ranked": 411,
     "official_publication_matches": 583,
     "unknown_year": 84,
-    "formal_venue_unconfirmed": 2201
+    "formal_venue_unconfirmed": 2202
   },
   "federated-learning": {
     "records": 3766,
@@ -49,43 +49,43 @@
     "formal_venue_unconfirmed": 2795
   },
   "online-learning": {
-    "records": 2184,
+    "records": 2200,
     "ranked": 281,
     "official_publication_matches": 402,
     "unknown_year": 12,
     "formal_venue_unconfirmed": 1681
   },
   "self-supervised-learning": {
-    "records": 2764,
-    "ranked": 523,
+    "records": 2797,
+    "ranked": 526,
     "official_publication_matches": 720,
     "unknown_year": 0,
-    "formal_venue_unconfirmed": 1936
+    "formal_venue_unconfirmed": 1945
   },
   "reinforcement-learning": {
-    "records": 2922,
-    "ranked": 708,
+    "records": 2978,
+    "ranked": 712,
     "official_publication_matches": 963,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 1705
   },
   "graph-learning": {
-    "records": 2889,
-    "ranked": 367,
+    "records": 2904,
+    "ranked": 369,
     "official_publication_matches": 678,
     "unknown_year": 0,
-    "formal_venue_unconfirmed": 2041
+    "formal_venue_unconfirmed": 2042
   },
   "transferability-estimation": {
-    "records": 1057,
+    "records": 1058,
     "ranked": 257,
     "official_publication_matches": 374,
     "unknown_year": 19,
     "formal_venue_unconfirmed": 635
   },
   "parameter-efficient-adaptation": {
-    "records": 1870,
-    "ranked": 226,
+    "records": 1886,
+    "ranked": 228,
     "official_publication_matches": 330,
     "unknown_year": 86,
     "formal_venue_unconfirmed": 1459
@@ -98,53 +98,53 @@
     "formal_venue_unconfirmed": 219
   },
   "prototype-learning": {
-    "records": 1080,
+    "records": 1083,
     "ranked": 370,
     "official_publication_matches": 473,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 564
   },
   "expert-routing": {
-    "records": 2267,
-    "ranked": 359,
+    "records": 2287,
+    "ranked": 362,
     "official_publication_matches": 457,
     "unknown_year": 16,
-    "formal_venue_unconfirmed": 1595
+    "formal_venue_unconfirmed": 1594
   },
   "model-compression": {
-    "records": 1676,
-    "ranked": 256,
+    "records": 1697,
+    "ranked": 257,
     "official_publication_matches": 369,
     "unknown_year": 8,
     "formal_venue_unconfirmed": 1198
   },
   "uncertainty-estimation": {
-    "records": 2058,
-    "ranked": 204,
+    "records": 2124,
+    "ranked": 205,
     "official_publication_matches": 403,
     "unknown_year": 11,
     "formal_venue_unconfirmed": 1519
   },
   "representation-similarity": {
-    "records": 1147,
-    "ranked": 266,
+    "records": 1157,
+    "ranked": 269,
     "official_publication_matches": 428,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 649
   },
   "gradient-conflict": {
-    "records": 1666,
+    "records": 1668,
     "ranked": 211,
     "official_publication_matches": 347,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 1157
   },
   "distribution-alignment": {
-    "records": 2176,
+    "records": 2202,
     "ranked": 272,
     "official_publication_matches": 319,
     "unknown_year": 114,
-    "formal_venue_unconfirmed": 1709
+    "formal_venue_unconfirmed": 1708
   },
   "covariance-estimation": {
     "records": 825,
@@ -161,31 +161,31 @@
     "formal_venue_unconfirmed": 981
   },
   "bayesian-learning": {
-    "records": 1376,
+    "records": 1380,
     "ranked": 206,
     "official_publication_matches": 295,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 1020
   },
   "information-theory": {
-    "records": 1327,
-    "ranked": 247,
+    "records": 1330,
+    "ranked": 249,
     "official_publication_matches": 298,
     "unknown_year": 1,
     "formal_venue_unconfirmed": 968
   },
   "representation-learning": {
-    "records": 2210,
-    "ranked": 364,
+    "records": 2248,
+    "ranked": 365,
     "official_publication_matches": 518,
     "unknown_year": 0,
     "formal_venue_unconfirmed": 1507
   },
   "domain-generalization": {
-    "records": 1913,
-    "ranked": 318,
+    "records": 1922,
+    "ranked": 321,
     "official_publication_matches": 397,
     "unknown_year": 0,
-    "formal_venue_unconfirmed": 1430
+    "formal_venue_unconfirmed": 1428
   }
 }

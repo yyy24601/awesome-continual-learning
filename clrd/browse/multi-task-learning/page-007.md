@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection](https://arxiv.org/abs/2501.09687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniAud: A Unified Auditing Framework for High Auditing Power and Utility with One Training Run](https://arxiv.org/abs/2507.04457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Acoustic Representations for Screening Neurological and Respiratory Pathologies from Voice](https://arxiv.org/abs/2508.20717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Multi-Task Learning &amp; Model Fusion for Efficient Language Model Guardrailing](https://arxiv.org/abs/2504.19333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities](https://arxiv.org/abs/2509.24391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Kernel Prober](https://arxiv.org/abs/2502.07369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Federated Multi-Task Learning on Non-IID Data Silos: An Experimental Study](https://arxiv.org/abs/2402.12876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Language Models on Multiple Datasets for Citation Intention Classification](https://arxiv.org/abs/2410.13332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher Mask Nodes for Language Model Merging](https://arxiv.org/abs/2403.09891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fitting Coarse-Grained Models to Macroscopic Experimental Data via Automatic Differentiation](https://arxiv.org/abs/2411.09216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexCare: Leveraging Cross-Task Synergy for Flexible Multimodal Healthcare Prediction](https://doi.org/10.1145/3637528.3671974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecasting Smog Clouds With Deep Learning](https://arxiv.org/abs/2410.02759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

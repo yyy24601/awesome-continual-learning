@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Universal Physical Adversarial Attacks via a Joint Multi-Objective and Multi-Model Optimization Framework](https://arxiv.org/abs/2605.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing Subliminal Learning Through Pretraining](https://arxiv.org/abs/2610.30884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Small Language Models for Transferable Tool Selection](https://arxiv.org/abs/2610.31483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferability of Knowledge-Distilled Lottery Tickets Across Object Classification Tasks in Images](https://doi.org/10.1145/3799682.3839880) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [On dataset transferability in medical image classification](https://arxiv.org/abs/2412.20172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications](https://doi.org/10.1186/s13321-024-00884-3) | 2024 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy-Preserving Federated Learning via Homomorphic Adversarial Networks](https://arxiv.org/abs/2412.01650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand](https://doi.org/10.1109/tcds.2024.3406730) | 2024 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

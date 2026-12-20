@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhanced Diagnostic Fidelity in Pathology Whole Slide Image Compression via Deep Learning](https://doi.org/10.1007/978-3-031-45676-3_43) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhance GNNs with Reliable Confidence Estimation via Adversarial Calibration Learning](https://arxiv.org/abs/2503.18235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Dialogue Systems with Discourse-Level Understanding Using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2504.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Neural Representation Alignment from Sparsely Sampled Inputs and Features](https://doi.org/10.32470/eqns0q0) | 2025 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evaluate Bias without Manual Test Sets: A Concept Representation Perspective for LLMs](https://arxiv.org/abs/2505.15524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Identity Leakage in Speaker De-Identification Systems](https://arxiv.org/abs/2508.14012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Representational Similarity Measures from the Lens of Functional Correspondence](https://doi.org/10.32470/06dl1ph1) | 2025 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Examining Imbalance Effects on Performance and Demographic Fairness of Clinical Language Models](https://doi.org/10.1109/ichi64645.2025.00016) | 2025 | IEEE 13th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploiting the Structure of Two Graphs with Graph Neural Networks](https://doi.org/10.1109/tsipn.2025.3611264) | 2025 | IEEE Transactions on Signal and Information Processing over Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring Representation Invariance in Finetuning](https://arxiv.org/abs/2503.07399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Similarity between Neural and LLM Trajectories in Language Processing](https://arxiv.org/abs/2509.24307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair CCA for Fair Representation Learning: An ADNI Study](https://doi.org/10.1145/3765612.3767215) | 2025 | Proceedings of the 16th ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Frankenstein Optimizer: Harnessing the Potential by Revisiting Optimization Tricks](https://arxiv.org/abs/2503.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://arxiv.org/abs/2406.11048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-cone thermodynamics: purification of the Minkowski vacuum](https://doi.org/10.1103/physrevd.109.125012) | 2024 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MaFreeI2P: A Matching-Free Image-to-Point Cloud Registration Paradigm with Active Camera Pose Retrieval](https://doi.org/10.1109/icme57554.2024.10687475) | 2024 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Measurement of the production and elliptic flow of (anti)nuclei in Xe-Xe collisions at $\sqrt{s_{\rm NN}}$ = 5.44 TeV](https://doi.org/10.1103/physrevc.110.064901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metric Learning Encoding Models: A Multivariate Framework for Interpreting Neural Representations](https://arxiv.org/abs/2402.11608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mid-Infrared Spectrum of the Disk around the Forming Companion GQ Lup B Revealed by JWST/MIRI](https://doi.org/10.3847/2041-8213/ad3cbc) | 2024 | The Astrophysical Journal Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MPruner: Optimizing Neural Network Size with CKA-Based Mutual Information Pruning](https://arxiv.org/abs/2408.13482) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Hardware Aware Neural Architecture Search using Hardware Cost Diversity](https://arxiv.org/abs/2404.12403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-scale Unified Network for Image Classification](https://arxiv.org/abs/2403.18294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multivariate brain-cognition associations in euthymic bipolar disorder](https://doi.org/10.1111/bdi.13484) | 2024 | Bipolar Disorders | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Musical Systems with $\mathbb{Z}_n$ -- Cayley Graphs](https://arxiv.org/abs/2402.06833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Negative Prototypes Guided Contrastive Learning for WSOD](https://arxiv.org/abs/2406.18576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [New vector transport operators extending a Riemannian CG algorithm to generalized Stiefel manifold with low-rank applications](https://doi.org/10.1016/j.cam.2024.116024) | 2024 | Journal of Computational and Applied Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

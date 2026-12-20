@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompting Visual-Language Models for Efficient Video Understanding](https://arxiv.org/abs/2112.04478) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VL-Adapter: Parameter-Efficient Transfer Learning for Vision-and-Language Tasks](https://arxiv.org/abs/2112.06825) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adrian Bulat, Georgios Tzimiropoulos](https://arxiv.org/abs/2210.01115) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Antoine Yang, Antoine Miech, Josef Sivic, Ivan Laptev, Cordelia Schmid](https://arxiv.org/abs/2206.08155) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Aochuan Chen, Yuguang Yao, Pin-Yu Chen, Yihua Zhang, Sijia Liu](https://arxiv.org/abs/2211.11635) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Binjie Zhang, Yixiao Ge, Xuyuan Xu, Ying Shan, Mike Zheng Shou](https://arxiv.org/abs/2306.12642) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bowen Zhang, Xiaojie Jin, Weibo Gong, Kai Xu, Zhao Zhang, Peng Wang, Xiaohui Shen, Jiashi Feng](https://arxiv.org/abs/2301.07868) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chendong Xiang, Fan Bao, Chongxuan Li, Hang Su, Jun Zhu](https://arxiv.org/abs/2303.18181) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cheng-Hao Tu, Zheda Mai, Wei-Lun Chao](https://arxiv.org/abs/2212.03220) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chen Ju, Tengda Han, Kunhao Zheng, Ya Zhang, Weidi Xie](https://arxiv.org/abs/2112.04478) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chen Ju, Zeqian Li, Peisen Zhao, Ya Zhang, Xiaopeng Zhang, Qi Tian, Yanfeng Wang, Weidi Xie](https://arxiv.org/abs/2303.11732) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chong Mou, Xintao Wang, Liangbin Xie, Jian Zhang, Zhongang Qi, Ying Shan, Xiaohu Qie](https://arxiv.org/abs/2302.08453) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chunjiang Ge, Rui Huang, Mixue Xie, Zihang Lai, Shiji Song, Shuang Li, Gao Huang](https://arxiv.org/abs/2202.06687) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Deepti Hegde, Jeya Maria Jose Valanarasu, Vishal M. Patel](https://arxiv.org/abs/2303.11313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Dongze Lian, Daquan Zhou, Jiashi Feng, Xinchao Wang](https://arxiv.org/abs/2210.08823) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gen Luo, Minglang Huang, Yiyi Zhou, Xiaoshuai Sun, Guannan Jiang, Zhiyu Wang, Rongrong Ji](https://arxiv.org/abs/2302.08106) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Guangxuan Xiao, Ji Lin, Song Han](https://arxiv.org/abs/2302.04870) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Epistemic Wrapping for Uncertainty Quantification](https://arxiv.org/abs/2505.02277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Euclid Quick Data Release (Q1). LEMON -- Lens Modelling with Neural networks. Automated and fast modelling of Euclid gravitational lenses with a singular isothermal ellipsoid mass profile](https://doi.org/10.1051/0004-6361/202554538) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolving Voices Based on Temporal Poisson Factorisation](https://doi.org/10.1177/1471082x251355682) | 2025 | Statistical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Expected Free Energy-based Planning as Variational Inference](https://arxiv.org/abs/2504.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Explore How to Inject Beneficial Noise in MLLMs](https://arxiv.org/abs/2511.12917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Efficient Quantification of Modeling Uncertainties with Differentiable Physics-Informed Machine Learning Architectures](https://arxiv.org/abs/2506.18247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factor Analysis with Correlated Topic Model for Multi-Modal Data](https://arxiv.org/abs/2504.18914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [The Use of Variational Inference for Lifetime Data with Spatial Correlations](https://arxiv.org/abs/2507.09559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tight Bounds for Jensen&#x27;s Gap with Applications to Variational Inference](https://doi.org/10.1145/3746252.3761065) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Time Series Domain Adaptation via Latent Invariant Causal Mechanism](https://arxiv.org/abs/2502.16637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To MCMC or not to MCMC: Evaluating non-MCMC methods for Bayesian penalized regression](https://arxiv.org/abs/2510.20947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Instance-wise Personalized Federated Learning via Semi-Implicit Bayesian Prompt Tuning](https://doi.org/10.1145/3746252.3761097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards real-time surrogate-free Bayesian inversion for neutron reflectometry](https://arxiv.org/abs/2509.06924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Scalable Bayesian Optimization via Gradient-Informed Bayesian Neural Networks](https://arxiv.org/abs/2504.10076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

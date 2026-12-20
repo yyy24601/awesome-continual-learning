@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [XAI-MeD: Explainable Knowledge Guided Neuro-Symbolic Framework for Domain Generalization and Rare Class Detection in Medical Imaging](https://arxiv.org/abs/2601.02008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments](https://arxiv.org/abs/2604.18484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [X-Palm: Paired Multispectral-to-Smartphone Dataset for Cross-Domain Palmprint Authentication](https://arxiv.org/abs/2606.08437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XPASS-Vis: A Dataset for Cross-Domain Personalized Image Aesthetic Assessment](https://arxiv.org/abs/2606.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XrayClaw: Cooperative-Competitive Multi-Agent Alignment for Trustworthy Chest X-ray Diagnosis](https://arxiv.org/abs/2604.02695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XSearch: Explainable Code Search via Concept-to-Code Alignment](https://doi.org/10.1145/3832095) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [XSeg: A Large-scale X-ray Contraband Segmentation Benchmark For Real-World Security Screening](https://arxiv.org/abs/2604.03706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Yanasse: Finding New Proofs from Deep Vision&#x27;s Analogies, Part 1](https://arxiv.org/abs/2604.17229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YUV20K: A Complexity-Driven Benchmark and Trajectory-Aware Alignment Model for Video Camouflaged Object Detection](https://doi.org/10.1007/s44267-026-00132-2) | 2026 | Visual Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ZAS-SQL: Distilling Rules from Failures for Zero-Shot Text-to-SQL](https://arxiv.org/abs/2606.08245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials](https://arxiv.org/abs/2602.22251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Entailed Opinion Matters: Improving the Fact-Checking Performance of Language Models by Relying on their Entailment Ability](https://arxiv.org/abs/2505.15050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EReLiFM: Evidential Reliability-Aware Residual Flow Meta-Learning for Open-Set Domain Generalization under Noisy Labels](https://arxiv.org/abs/2510.12687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations](https://arxiv.org/abs/2502.13310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoLM: In Search of Lost Language Model Training Dynamics](https://arxiv.org/abs/2506.16029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Graph Learning for Out-of-Distribution Generalization in Non-stationary Environments](https://arxiv.org/abs/2511.02354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://doi.org/10.1109/icdm65498.2025.00171) | 2025 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring Graph-Transformer Out-of-Distribution Generalization Abilities](https://arxiv.org/abs/2506.20575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Scale Shift in Crowd Localization under the Context of Domain Generalization](https://arxiv.org/abs/2510.19330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Single Domain Generalization of LiDAR-based Semantic Segmentation under Imperfect Labels](https://arxiv.org/abs/2510.09035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Task-Solving Paradigm for Generalized Cross-Domain Face Anti-Spoofing via Reinforcement Fine-Tuning](https://arxiv.org/abs/2506.21895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Face4FairShifts: A Large Image Benchmark for Fairness and Robust Learning across Visual Domains](https://arxiv.org/abs/2509.00658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Face, Whole-Person, and Object Classification in a Unified Space Via The Interleaved Multi-Domain Identity Curriculum](https://arxiv.org/abs/2511.19846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

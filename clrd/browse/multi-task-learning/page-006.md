@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Monotonic Transformation Invariant Multi-task Learning](https://arxiv.org/abs/2509.23948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning](https://arxiv.org/abs/2505.22694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [More diverse more adaptive: Comprehensive Multi-task Learning for Improved LLM Domain Adaptation in E-commerce](https://arxiv.org/abs/2504.08002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models](https://arxiv.org/abs/2503.08007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTMD: A Multi-Task Multi-Domain Framework for Unified Ad Lightweight Ranking at Pinterest](https://arxiv.org/abs/2510.09857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTMed3D: A Multi-Task Transformer-Based Model for 3D Medical Imaging](https://arxiv.org/abs/2511.12373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [TriForecaster: A Mixture of Experts Framework for Multi-Region Electric Load Forecasting with Tri-dimensional Specialization](https://arxiv.org/abs/2508.09753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-MTL: A Triple Multitask Learning Approach for Respiratory Disease Diagnosis](https://arxiv.org/abs/2505.06271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two Birds with One Stone: Multi-Task Detection and Attribution of LLM-Generated Text](https://arxiv.org/abs/2508.14190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection](https://arxiv.org/abs/2501.09687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniAud: A Unified Auditing Framework for High Auditing Power and Utility with One Training Run](https://arxiv.org/abs/2507.04457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Acoustic Representations for Screening Neurological and Respiratory Pathologies from Voice](https://arxiv.org/abs/2508.20717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

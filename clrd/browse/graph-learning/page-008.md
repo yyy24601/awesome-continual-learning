@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GraphToolbox: A Configurable Framework for Controlled Benchmarking of Graph Neural Network Forecasting](https://arxiv.org/abs/2609.24609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Topology Information Enhanced Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2604.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GraphVLM: Benchmarking Vision Language Models for Multimodal Graph Learning](https://arxiv.org/abs/2603.13370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grappa: Gradient-Only Communication for Scalable Graph Neural Network Training](https://arxiv.org/abs/2602.01872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses](https://arxiv.org/abs/2602.14676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GreenGNN: Energy-Aware Windowed Communication Optimization for Distributed GNN Training](https://doi.org/10.1109/cloud72782.2026.00065) | 2026 | IEEE 19th International Conference on Cloud Computing (CLOUD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GRID: Graph Representation of Intelligence Data for Security Text Knowledge Graph Construction](https://arxiv.org/abs/2605.16714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GridSFM: A Foundation Model for Solving AC Optimal Power Flow](https://arxiv.org/abs/2609.30173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GriNNder: Breaking the Memory Capacity Wall in Full-Graph GNN Training with Storage Offloading](https://arxiv.org/abs/2605.11517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Learning-based Directed Graph Abstraction of Combinatorial Spaces for Order-Preserving Search in Mixed-Combinatorial Nonlinear Optimization](https://doi.org/10.1115/detc2026-194228) | 2026 | Volume 3A: 52nd Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning based Scalable Multi-Objective Scheduling of Workflows across UD-IaaS-FaaS Systems](https://arxiv.org/abs/2610.15886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning coarse-step dynamics and internal mechanical response with graph networks](https://arxiv.org/abs/2609.30344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Emergent Many-Body Defect Interactions through Equivariant Graph Neural Networks](https://arxiv.org/abs/2612.10808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Equivariant Neural-Augmented Object Dynamics From Few Interactions](https://arxiv.org/abs/2605.02699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning-Free Attribute Hypergraphs for Relational Retrieval](https://arxiv.org/abs/2612.15128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Global Camera Poses from Noisy View-Graphs for Structure from Motion](https://arxiv.org/abs/2609.09491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Graphs through Continuous Information Entropy Fields](https://arxiv.org/abs/2606.22895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Graph Topology with Functional Priors via Bilevel Optimization](https://doi.org/10.1109/tsp.2026.3727897) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning How Much to Think: Difficulty-Aware Dynamic MoEs for Graph Node Classification](https://arxiv.org/abs/2604.11473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

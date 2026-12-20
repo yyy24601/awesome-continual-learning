@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Teaching Dense Retrieval Models to Specialize with Listwise Distillation and LLM Data Augmentation](https://arxiv.org/abs/2502.19712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Team Westwood Solution for MIDOG 2025 Challenge: An Ensemble-CNN-Based Approach For Mitosis Detection And Classification](https://arxiv.org/abs/2509.02600) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Technical report on label-informed logit redistribution for better domain generalization in low-shot classification with foundation models](https://arxiv.org/abs/2501.17595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TemplateRL: Structured Template-Guided Reinforcement Learning for LLM Reasoning](https://arxiv.org/abs/2505.15692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temp-SCONE: A Novel Out-of-Distribution Detection and Domain Generalization Framework for Wild Data with Temporal Shift](https://arxiv.org/abs/2512.04571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TestDG: Test-time Domain Generalization for Continual Test-time Adaptation](https://arxiv.org/abs/2504.04981) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Testing for Spillovers in Resource Conservation: Evidence from a Natural Field Experiment](https://arxiv.org/abs/2508.04371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Modality Generalization for Medical Image Segmentation](https://arxiv.org/abs/2502.19671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Modification: Inverse Domain Transformation for Robust Perception](https://arxiv.org/abs/2512.13454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-conditioned State Space Model For Domain-generalized Change Detection Visual Question Answering](https://arxiv.org/abs/2508.08974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Driven Causal Representation Learning for Source-Free Domain Generalization](https://arxiv.org/abs/2507.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Textual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3746027.3755772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

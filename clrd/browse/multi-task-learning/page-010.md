@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Many Task Learning With Task Routing](https://arxiv.org/abs/1903.12117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning](https://arxiv.org/abs/1904.08492) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-Task Deep Neural Networks for Natural Language Understanding](https://arxiv.org/abs/1901.11504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Semi-Supervised Adversarial Autoencoding for Speech Emotion Recognition](https://arxiv.org/abs/1907.06078) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniNet: A unified architecture for multi-modal multi-task learning](https://arxiv.org/abs/1907.07804) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ray Interference: A Source of Plateaus in Deep Reinforcement Learning](https://arxiv.org/abs/1904.11455) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

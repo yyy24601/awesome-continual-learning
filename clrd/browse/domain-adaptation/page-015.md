@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tackling Partial Domain Adaptation with Self-Supervision](https://arxiv.org/abs/1906.05199) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Temporal Attentive Alignment for Video Domain Adaptation](https://arxiv.org/abs/1905.10861) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Self-similarity Consistency and Feature Discrimination for Unsupervised Domain Adaptation](https://arxiv.org/abs/1904.06490) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards Shape Biased Unsupervised Representation Learning for Domain Generalization](https://arxiv.org/abs/1909.08245) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Adaptation Learning: A Decade Survey](https://arxiv.org/abs/1903.04687) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning with Dynamic Adversarial Adaptation Network](https://arxiv.org/abs/1909.08184) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Unsupervised Domain Adaptation and Zero-Shot Visual Recognition](https://arxiv.org/abs/1903.10601) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation for Object Detection via Cross-Domain Semi-Supervised Learning](https://arxiv.org/abs/1911.07158) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation through Self-Supervision](https://arxiv.org/abs/1909.11825) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Domain Adaptation using Deep Networks with Cross-Grafted Stacks](https://arxiv.org/abs/1902.06328) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Domain Adaptation via Disentangled Representations: Application to Cross-Modality Liver Segmentation](https://arxiv.org/abs/1907.13590) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Domain Adaptation via Structured Prediction Based Selective Pseudo-Labeling](https://arxiv.org/abs/1911.07982) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Open Domain Recognition by Semantic Discrepancy Minimization](https://arxiv.org/abs/1904.08631) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Scene Adaptation with Memory Regularization in vivo](https://doi.org/10.24963/ijcai.2020/150) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoDG: Generalizing Temporal Relations in Videos to Novel Domains](https://arxiv.org/abs/1912.03716) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Virtual Mixup Training for Unsupervised Domain Adaptation](https://arxiv.org/abs/1905.04215) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Weakly Supervised Adversarial Domain Adaptation for Semantic Segmentation in Urban Scenes](https://doi.org/10.1109/tip.2019.2910667) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [xMUDA: Cross-Modal Unsupervised Domain Adaptation for 3D Semantic Segmentation](https://arxiv.org/abs/1911.12676) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Curriculum Domain Adaptation Approach to the Semantic Segmentation of Urban Scenes](https://arxiv.org/abs/1812.09953) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An introduction to domain adaptation and transfer learning](https://arxiv.org/abs/1812.11806) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Unsupervised Deep Domain Adaptation](https://arxiv.org/abs/1812.02849) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Deep Transfer Learning](https://arxiv.org/abs/1808.01974) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Domain Adaptation: Unseen Domain Encapsulation via Universal Non-volume Preserving Models](https://arxiv.org/abs/1812.03407) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

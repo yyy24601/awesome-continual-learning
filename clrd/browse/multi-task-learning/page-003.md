@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dimension-Specific Imbalance and an Adaptive Hybrid Label Strategy for Multi-Task Affective State Recognition in Classroom Video](https://arxiv.org/abs/2609.31750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentanglement from Nonlinear Task Sparsity](https://arxiv.org/abs/2612.17731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disentangling Computation in Multi-Task Neural Networks with the Green&#x27;s Operator](https://arxiv.org/abs/2609.40292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,6 +93,7 @@
 | [Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-\texorpdfstring{$δ$}{delta} Alignment](https://doi.org/10.1145/3770855.3817938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iSight: Towards expert-AI co-assessment for improved immunohistochemistry staining interpretation](https://arxiv.org/abs/2602.04063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Inference of Trip Purpose and Travel Mode via Origin–Destination Semantic Modeling and Frequency-Enhanced Multitask Learning](https://doi.org/10.3390/sym18122105) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
 | [Joint Interference Detection and Identification via Adversarial Multi-task Learning](https://doi.org/10.1109/ojcoms.2026.3751098) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KAD-Net: Kinematics-Aware Decoupled Learning for Robust 3D Hand Pose Estimation from a Single Depth Image](https://arxiv.org/abs/2609.12559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Klasifikasi Multi-Task Penyakit Daun Jagung Menggunakan Hybrid MobileNetV2 dan Vision Transformer (MobileNetV2-ViT)](https://doi.org/10.26760/mindjournal.v11i2.203-218) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Privacy-Preserving Industrial Ergonomics: mmWave-Based Automated REBA Scoring and Pose Estimation](https://doi.org/10.1109/icac70325.2026.11712521) | 2026 | 31st International Conference on Automation and Computing (ICAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quality-Controlled Active Learning via Gaussian Processes for Robust Structure-Property Learning in Autonomous Microscopy](https://doi.org/10.1038/s41524-026-02248-x) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Radar-Camera BEV Multi-Task Learning with Cross-Task Attention Bridge for Joint 3D Detection and Segmentation](https://arxiv.org/abs/2604.12918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAMS-Spine: reliability-aware multi-task learning for opportunistic spinal CT screening under acquisition shift](https://doi.org/10.1038/s41746-026-03525-1) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
-| [Real-time Appearance-based Gaze Estimation for Open Domains](https://arxiv.org/abs/2603.26945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
