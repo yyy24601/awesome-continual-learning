@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Vision and Language Prompt Learning](https://arxiv.org/abs/2210.07225) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unleashing the Power of Visual Prompting At the Pixel Level](https://arxiv.org/abs/2212.10556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Vision Transformers are Parameter-Efficient Audio-Visual Learners](https://arxiv.org/abs/2212.07983) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Visual Prompt Tuning](https://arxiv.org/abs/2203.12119) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Visual Query Tuning: Towards Effective Usage of Intermediate Representations for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2212.03220) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VoP: Text-Video Co-operative Prompt Tuning for Cross-Modal Retrieval](https://arxiv.org/abs/2211.12764) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models](https://arxiv.org/abs/2206.08155) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learning to Prompt for Vision-Language Models](https://doi.org/10.1007/s11263-022-01653-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompting Visual-Language Models for Efficient Video Understanding](https://arxiv.org/abs/2112.04478) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

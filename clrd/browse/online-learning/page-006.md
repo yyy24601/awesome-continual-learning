@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SOP: A Scalable Online Post-Training System for Vision-Language-Action Models](https://arxiv.org/abs/2601.03044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sound Field Interpolation Using Physics-Informed Extreme Learning Machine with Pre-Training](https://arxiv.org/abs/2606.08435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spectral bandits](https://arxiv.org/abs/2604.25272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spectral bandits for smooth graph functions](https://arxiv.org/abs/2604.18420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spectral bandits for smooth graph functions with applications in recommender systems](https://arxiv.org/abs/2605.20552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spiker-LL: An Energy-Efficient FPGA Accelerator Enabling Adaptive Local Learning in Spiking Neural Networks](https://arxiv.org/abs/2605.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning](https://doi.org/10.1145/3816440.3818553) | 2026 | Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SPIN: Decentralized Swarm Control via Tensorized Policy Coordination](https://arxiv.org/abs/2606.07557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPLIT: Sparse Incremental Learning of Error Dynamics for Control-Oriented Modeling in Autonomous Vehicles](https://arxiv.org/abs/2602.13641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL](https://arxiv.org/abs/2608.24870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPPAM: Signature Pattern Prediction and Access-Map Prefetcher](https://arxiv.org/abs/2602.04100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -37,6 +45,7 @@
 | [The First-Order Oracle Complexity of Lipschitz Convex Optimization in Nondual Settings](https://arxiv.org/abs/2609.20687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Fundamental Limits of Fraud Detection in Card Payment Networks](https://arxiv.org/abs/2605.27557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Computer Education on Students’ Academic Performance at Technical College, Stella Maris Polytechnic University, Monrovia, Liberia](https://doi.org/10.26524/ijdst.3.8) | 2026 | International Journal for Development of Science and Technology | — | — | Metadata verified | metadata_api |
+| [The Impact of ELTT Program on the English Teachers Professional Development in Indonesian Islamic School in Kendari](https://doi.org/10.58578/mikailalsys.v4i3.13167) | 2026 | Journal of Multidisciplinary Science: MIKAILALSYS | — | — | Metadata verified | metadata_api |
 | [THE INSTRUCTIONAL BENEFITS OF ONLINE LEARNING PLATFORMS IN PRIMARY EDUCATION](https://doi.org/10.5281/zenodo.25097471) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The mediating role of self-efficacy in the relationship between Big Five personality traits and student engagement in online discussions: a two-wave longitudinal study](https://doi.org/10.3389/fpsyg.2026.2005995) | 2026 | Frontiers in Psychology | — | — | Metadata verified | metadata_api |
 | [Theoretical Foundations and Effective Algorithms for Policy-Aware Simulator Learning](https://arxiv.org/abs/2605.29032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,6 +73,7 @@
 | [Trajectory Optimization for Unknown Maneuvering Target Tracking with Bearing-only Measurements](https://doi.org/10.1016/j.oceaneng.2025.123308) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trajectory-Triggered Sparse Collaborative Decoding](https://arxiv.org/abs/2610.23613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Approach to Predicting Operating Conditions During Wind Tunnel Tests](https://doi.org/10.2514/1.j066225) | 2026 | AIAA Journal | — | — | Metadata verified | metadata_api |
+| [Transformasi Digital dalam Pendidikan Pesantren: Tantangan dan Transformasi Peran Kiai di Era Teknologi](https://doi.org/10.58578/alsys.v7i1.13166) | 2026 | ALSYS | — | — | Metadata verified | metadata_api |
 | [TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution](https://arxiv.org/abs/2609.01428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trivium: Temporal Regret as a First-Class Objective for Causal-Memory Controllers](https://arxiv.org/abs/2606.04421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tropical Gaussian Anticoncentration: Optimal Instance-Dependent Bounds for Online Learning in Extensive-Form Games](https://arxiv.org/abs/2611.11877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [CogRec: A Cognitive Recommender Agent Fusing Large Language Models and Soar for Explainable Recommendation](https://arxiv.org/abs/2512.24113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative-Online-Learning-Enabled Distributionally Robust Motion Control for Multi-Robot Systems](https://arxiv.org/abs/2508.17173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CollaPipe: Adaptive Segment-Optimized Pipeline Parallelism for Collaborative LLM Training in Heterogeneous Edge Networks](https://arxiv.org/abs/2509.19855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computational Intractability of Strategizing against Online Learners](https://arxiv.org/abs/2503.04202) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computation- and Communication-Efficient Online FL for Resource-Constrained Aerial Vehicles](https://arxiv.org/abs/2506.02972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Parameter Update Law for Adaptive Control](https://arxiv.org/abs/2504.19412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Control Pneumatic Soft Bending Actuator with Online Learning Pneumatic Physical Reservoir Computing](https://doi.org/10.1109/robosoft63089.2025.11020910) | 2025 | IEEE 8th International Conference on Soft Robotics (RoboSoft) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Convergence Analysis of Real-time Recurrent Learning (RTRL) for a class of Recurrent Neural Networks](https://arxiv.org/abs/2501.08040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-optimize condenser water temperature and cooling tower fan using high-fidelity synthetic data](https://arxiv.org/abs/2505.15041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterexample-Guided Synthesis of Robust Discrete-Time Control Barrier Functions](https://doi.org/10.1109/lcsys.2025.3578971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counting Hours, Counting Losses: The Toll of Unpredictable Work Schedules on Financial Security](https://arxiv.org/abs/2504.07719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cumulative Learning Rate Adaptation: Revisiting Path-Based Schedules for SGD and Adam](https://arxiv.org/abs/2508.05408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CVChess: A Deep Learning Framework for Converting Chessboard Images to Forsyth-Edwards Notation](https://arxiv.org/abs/2511.11522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

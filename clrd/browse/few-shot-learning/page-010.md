@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://doi.org/10.1145/3560815) | 2023 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt-Based Approach for Czech Sentiment Analysis](https://doi.org/10.26615/978-954-452-092-2_118) | 2023 | Proceedings of the Conference Recent Advances in Natural Language Processing - Large Language Models for Natural Language Processings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

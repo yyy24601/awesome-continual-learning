@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AmbientFM: A Foundation Model for Ambient Sensing](https://arxiv.org/abs/2602.11200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A method to automatically discover symbolic local learning rules](https://arxiv.org/abs/2611.12248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multimodal Approach to Star--Galaxy Separation using SPHEREx Spectrophotometry and DESI Legacy Survey Imaging](https://arxiv.org/abs/2607.20797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multimodal Machine Learning Framework Integrating Genomic, Epidemiological, Environmental, and Clinical Imaging Data for Accelerated Measles Detection and Transmission Inference](https://arxiv.org/abs/2610.32996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multimodal vision foundation model for generalizable knee pathology](https://arxiv.org/abs/2601.18250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Causally Disentangled Contrastive Learning for Multilingual Speaker Embeddings](https://arxiv.org/abs/2602.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal-prior-constrained deep learning for rapid-intensification warning of western North Pacific tropical cyclones](https://arxiv.org/abs/2610.40304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Representation Learning with Instantaneous and Lagged Relations via Nonstationarity](https://arxiv.org/abs/2610.03452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCKS: Consensus-based Communication and Knowledge Sharing](https://doi.org/10.1109/case69030.2026.11704343) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CEFR Level Assessment across Languages and Text Granularities](https://arxiv.org/abs/2610.41553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

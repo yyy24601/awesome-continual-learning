@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole](https://arxiv.org/abs/2504.02674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linguistic Knowledge Transfer Learning for Speech Enhancement](https://arxiv.org/abs/2503.07078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linux Kernel Configurations at Scale: A Dataset for Performance and Evolution Analysis](https://doi.org/10.1145/3756681.3757004) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LLM4WM: Adapting LLM for Wireless Multi-Tasking](https://arxiv.org/abs/2501.12983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMPR: A Novel LLM-Driven Transfer Learning based Petition Ranking Model](https://arxiv.org/abs/2505.21689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Load Forecasting for Households and Energy Communities: Are Deep Learning Models Worth the Effort?](https://arxiv.org/abs/2501.05000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Herb Identification Using Transfer Learning: A CNN-Powered Mobile Application for Nepalese Flora](https://arxiv.org/abs/2505.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LOD1 3D City Model from LiDAR: The Impact of Segmentation Accuracy on Quality of Urban 3D Modeling and Morphology Extraction](https://doi.org/10.1016/j.rsase.2025.101534) | 2025 | Remote Sensing Applications: Society and Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Long-term simulation of physical and mechanical behaviors using curriculum-transfer-learning based physics-informed neural networks](https://arxiv.org/abs/2502.07325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Complexity Acoustic Scene Classification with Device Information in the DCASE 2025 Challenge](https://arxiv.org/abs/2505.01747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-resource Information Extraction with the European Clinical Case Corpus](https://arxiv.org/abs/2503.20568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Resource Neural Machine Translation Using Recurrent Neural Networks and Transfer Learning: A Case Study on English-to-Igbo](https://arxiv.org/abs/2504.17252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [SparseJEPA: Sparse Representation Learning of Joint Embedding Predictive Architectures](https://arxiv.org/abs/2504.16140) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Optimization for Transfer Learning: A L0-Regularized Framework for Multi-Source Domain Adaptation](https://arxiv.org/abs/2504.04812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Distillation based Distribution Alignment (SDDA) for Cross-Headset EEG Classification](https://doi.org/10.1109/tbme.2025.3631604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Attention Learning Framework for Event-Driven Object Recognition](https://arxiv.org/abs/2504.00370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speaker Diarization for Low-Resource Languages Through Wav2vec Fine-Tuning](https://arxiv.org/abs/2504.18582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpecPT (Spectroscopy Pre-trained Transformer) Model for Extragalactic Spectroscopy: I. Architecture and Automated Redshift Measurement](https://doi.org/10.3847/1538-4357/ade053) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpectroFusion-ViT: A Lightweight Transformer for Speech Emotion Recognition Using Harmonic Mel-Chroma Fusion](https://doi.org/10.1109/iccit68739.2025.11491231) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPIRIT: Short-term Prediction of solar IRradIance for zero-shot Transfer learning using Foundation Models](https://arxiv.org/abs/2502.10307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StARS DCM: A Sleep Stage-Decoding Forehead EEG Patch for Real-time Modulation of Sleep Physiology](https://arxiv.org/abs/2506.03442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stiff Transfer Learning for Physics-Informed Neural Networks](https://arxiv.org/abs/2501.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stream Automatic Detection with Convolutional Neural Network (SAD-CNN)](https://arxiv.org/abs/2503.17202) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Retrieval: Scaffolding Children&#x27;s Online Learning](https://arxiv.org/abs/2609.15568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Big data-driven intelligent scheduling and dynamic optimization algorithms for cultural digital resources](https://doi.org/10.1117/12.3136716) | 2026 | International Conference on Communication, Information, and Digital Technologies (CIDT) | — | — | Metadata verified | metadata_api |
 | [Black-Box Comparator-Adaptive Network Regret](https://arxiv.org/abs/2611.31032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,6 +85,7 @@
 | [Designing Adaptive Affective Chatbots for Online Learning: Trade-offs Between User Control, Automation, and Transparency](https://arxiv.org/abs/2610.03803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing and Evaluating Instructor Training for an Online Machine Learning Course](https://doi.org/10.18260/1-2--58628) | 2026 | ASEE Annual Conference &amp; Exposition | — | — | Metadata verified | metadata_api |
 | [Designing Human-GenAI Interaction for cMOOC Discussion Facilitation: Effects of a Collaborative AI-in-the-Loop Workflow on Social and Cognitive Presence](https://arxiv.org/abs/2603.29285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Determinants of learner intentions to adopt Metaverse platforms: An empirical assessment based on UTAUT-2](https://doi.org/10.1080/30680433.2026.2779103) | 2026 | Immersive Technologies | — | — | Metadata verified | metadata_api |
 | [Digital Competence and Online Learning Readiness among Generation Z Students in Ho Chi Minh City: Implications for Digital Education Transformation](https://doi.org/10.2991/978-94-6239-893-1_15) | 2026 | Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research | — | — | Metadata verified | metadata_api |
 | [DIGITAL EDUCATION: NEW SKILLS IN THE HIGHER EDUCATION SYSTEM IN THE 21ST CENTURY](https://doi.org/10.5281/zenodo.25412539) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Digital Era and Yoga: The Role of Yogic Practices in Managing Screen-Related Stress](https://doi.org/10.5281/zenodo.25180895) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -120,6 +122,7 @@
 | [Educational Influencers, Brand Trust, and Online Learning Apps Using Intent: The Role of Positive Attitude Mediation](https://doi.org/10.23960/e3j.v9.i1.156-166) | 2026 | Economic Education and Entrepreneurship Journal | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Synchronous vs. Asynchronous Communication on Student Outcomes](https://doi.org/10.4018/979-8-3373-9068-0.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
+| [Effectiveness of Using Blended Learning in Teaching English Language for Students of English Department at Badakhshan University](https://doi.org/10.63810/mg8ggs39) | 2026 | Pamir International Journal of Social Science | — | — | Metadata verified | metadata_api |
 | [Efficient and Robust Online Learning to Rank in Decentralized Systems](https://arxiv.org/abs/2606.12246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Exploration at Scale](https://arxiv.org/abs/2603.17378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient learning by implicit exploration in bandit problems with side observations](https://arxiv.org/abs/2604.24555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning](https://arxiv.org/abs/2611.31884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA](https://doi.org/10.1007/978-3-032-25311-8_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heteroskedastic Signals in Budgeted LLM Verification: Structural Heterogeneity Limits Optimization Gains](https://arxiv.org/abs/2606.15841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hey Chat, Can You Teach Me? Structuring Socratic Dialogue for Human Learning in the Wild](https://arxiv.org/abs/2606.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond](https://arxiv.org/abs/2603.20696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

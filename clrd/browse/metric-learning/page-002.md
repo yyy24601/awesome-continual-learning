@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Modal Deep Metric Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2509.12540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Framework for Adversarial Malware Generation and Detection](https://doi.org/10.12732/ijam.v38i12s.1586) | 2025 | International Journal of Apllied Mathematics | — | — | Metadata verified | metadata_api |
 | [DynaECG-Net: Dynamic Margin Metric Learning for Arrhythmia Classification using Single-Lead Electrocardiogram](https://doi.org/10.22489/cinc.2025.226) | 2025 | Computing in cardiology | — | — | Metadata verified | metadata_api |
 | [FrameEOL: Semantic Frame Induction using Causal Language Models](https://arxiv.org/abs/2510.09097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Metric Learning vs Classification for Disentangled Music Representation Learning](https://arxiv.org/abs/2008.03729) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetricUNet: Synergistic Image- and Voxel-Level Learning for Precise CT Prostate Segmentation via Online Sampling](https://arxiv.org/abs/2005.07462) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitosis Detection Under Limited Annotation: A Joint Learning Approach](https://doi.org/10.1109/isbi45749.2020.9098431) | 2020 | IEEE 17th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MLAS: Metric Learning on Attributed Sequences](https://doi.org/10.1109/bigdata50022.2020.9378490) | 2020 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,12 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DenseTwins: Dense Modality Decoupling for Multimodal Self-Supervision](https://arxiv.org/abs/2611.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deploying Self-Supervised Learning for Real Seismic Data Denoising](https://arxiv.org/abs/2605.11109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-Guided Contrastive Learning for 2D Representations with 3D Spatial Awareness](https://arxiv.org/abs/2609.28159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-Wise Representation Development Under Blockwise Self-Supervised Learning for Video Vision Transformers](https://arxiv.org/abs/2601.09040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing AI-Enabled Neonatal Early-Warning Systems with Backbone-Agnostic Self-Supervised Learning](https://doi.org/10.21872/annual2026_17516) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Design of an integrated unified framework for multimodal prostate cancer risk stratification using fusion strategies and personalized classifier architectures](https://doi.org/10.1007/s12672-026-06468-x) | 2026 | Discover Oncology | — | — | Metadata verified | metadata_api |
+| [Detection and Identification of Penguins Using Appearance and Motion Features](https://arxiv.org/abs/2603.03603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosis-Conditioned Spatial Gating and Decoder-Level Supervised Contrastive Learning for Radiology Report Generation](https://arxiv.org/abs/2610.04159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DialogueSidon: Recovering Full-Duplex Dialogue Tracks from In-the-Wild Dialogue Audio](https://doi.org/10.18653/v1/2026.sigdial-1.1) | 2026 | Proceedings of the 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Did Junhan Sun Solve JEPA? The Bet on an AI That Learns from the World Rather Than from Language](https://doi.org/10.5281/zenodo.25394631) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DiffCold: A Diffusion-based Generative Model for Cold-Start Item Recommendation](https://arxiv.org/abs/2606.12245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Difference in Task Performance on Sparse Speech Representations](https://arxiv.org/abs/2612.18817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Koopman Operator for Contrastive Learning on Dynamic Graphs](https://arxiv.org/abs/2610.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Contrastive Learning via Bounding Group-level Contribution](https://arxiv.org/abs/2604.26467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features](https://arxiv.org/abs/2603.20012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,6 +96,7 @@
 | [Effective Biological Representation Learning by Masking Gene Expression](https://arxiv.org/abs/2605.31562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Application of Machine Learning to Biomedical Time-Series Data](https://trepo.tuni.fi/handle/10024/242564) | 2026 | Tampere University Institutional Repository (Tampere University) | — | — | Metadata verified | metadata_api |
 | [Efficient Chest X-ray Representation Learning via Semantic-Partitioned Contrastive Learning](https://arxiv.org/abs/2603.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation](https://arxiv.org/abs/2612.20326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation](https://doi.org/10.1145/3803437.3805560) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Generative Retrieval for E-commerce Search with Semantic Cluster IDs and Expert-Guided RL](https://doi.org/10.1145/3799682.3840110) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models](https://arxiv.org/abs/2609.16689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +107,8 @@
 | [EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving](https://arxiv.org/abs/2611.35159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding NDRE Trajectories into Contrastive Learning for Label-Free, Physiology-Aware Crop-Stress Staging and DSS Outputs](https://arxiv.org/abs/2608.25888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection](https://arxiv.org/abs/2611.09521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](https://arxiv.org/abs/2612.30935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry](https://arxiv.org/abs/2612.17606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emerging Flexible Designs for Geospatial Multimodal Foundation Models](https://doi.org/10.1145/3828541) | 2026 | ACM Transactions on Spatial Algorithms and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Emotion Collider: Dual Hyperbolic Mirror Manifolds for Sentiment Recovery via Anti Emotion Reflection](https://arxiv.org/abs/2602.16161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmoWatch: Investigating the Impact of Sleep Physiology on In-the-Wild Affect Prediction](https://doi.org/10.1145/3857996) | 2026 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | — | — | Metadata verified | metadata_api |
@@ -146,7 +157,8 @@
 | [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring complementarity towards enhanced remote sensing foundation models](https://doi.org/10.1080/15481603.2026.2775164) | 2026 | GIScience &amp; Remote Sensing | — | — | Metadata verified | metadata_api |
-| [Exploring Geometric Pretraining for Unified X-ray Prohibited Item Detection](https://arxiv.org/abs/2612.28437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exploring Geometric Pretraining for Unified X-ray Prohibited Item Detection](https://arxiv.org/abs/2612.28437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Exploring Geometric Pretraining for X-ray Prohibited Item Detection](https://arxiv.org/abs/2612.28437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Representation Autoencoders for Text-to-Audio Generation](https://arxiv.org/abs/2610.26881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data](https://arxiv.org/abs/2609.03391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [FLOWSTEP: A Framework for Learning to Predict GitHub Actions Workflow STEPs](https://arxiv.org/abs/2610.35650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [fMRI-TAMCL: Text-Anchored Supervised Multimodal Contrastive Learning for fMRI-Based Brain Disorder Classification](https://arxiv.org/abs/2610.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis](https://arxiv.org/abs/2612.15949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Following the TRAIL: Predicting and Explaining Tomorrow&#x27;s Hits with a Fine-Tuned LLM](https://arxiv.org/abs/2602.04225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction](https://arxiv.org/abs/2604.08766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation model for particle collision data analysis](https://doi.org/10.1038/s42256-026-01322-9) | 2026 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fourier Self-Supervision for Fine-Grained Generalized Category Discovery](https://arxiv.org/abs/2608.08963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FreqCondNorm: Towards Cross-domain Predictive Maintenance through a Frequency-Conditioned Transformer Foundation Model](https://arxiv.org/abs/2609.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-aware Adaptive Contrastive Learning for Sequential Recommendation](https://arxiv.org/abs/2601.17057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Aware Self-Supervised Music Representation Learning](https://arxiv.org/abs/2606.25713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Corrupt Based Graph Self-Supervised Learning](https://doi.org/10.1145/3774904.3792492) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From 2.1M Hours of Raw Broadcast Audio to Finnish Speech SSL: Confidence Filtering and Architectural Analysis at Scale](https://arxiv.org/abs/2610.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification](https://doi.org/10.1016/j.foar.2025.11.004) | 2026 | Frontiers of Architectural Research | — | — | Metadata verified | metadata_api |
-| [From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning](https://arxiv.org/abs/2609.38402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data and models for &quot;Analytical Modeling and Multi-Objective Optimization of the Circumferential Seal for a Subsea Umbilical Repair Connector Based on the Mooney-Rivlin Model&quot;](https://doi.org/10.5281/zenodo.25109266) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Decision Support for Modern Industrial Systems](https://hdl.handle.net/11572/511967) | 2026 | Institutional Research Information System (Università degli Studi di Trento) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Design Optimization of Streaming-Potential-Mediated Electrokinetic Transport of Viscoelastic Fluids in Microchannels](https://arxiv.org/abs/2608.29939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven multi-objective optimization for alloy recycling using factorization machines and quantum annealing](https://arxiv.org/abs/2607.03208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Investigation and Multi-objective Optimization of Abrasive Water Jet Machining of Hybrid Aluminium Composites Using Machine Learning Algorithm](https://doi.org/10.1201/9781003641179-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning](https://arxiv.org/abs/2604.07951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

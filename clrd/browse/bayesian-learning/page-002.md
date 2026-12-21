@@ -94,6 +94,7 @@
 | [Bayesian Neural Networks via Dirichlet Process Priors on the Data-Generating Distribution for Randomized Value Functions in Deep Reinforcement Learning](https://arxiv.org/abs/2610.27570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian neural network with autoencoder for model-based description of $α$-particle preformation factor](https://doi.org/10.1103/m1zc-cl7k) | 2026 | Physical Review C | — | — | Metadata verified | metadata_api |
 | [Bayesian Nonparametric Clustering to Support Medical Decision-Making: A Variational Inference Approach](https://arxiv.org/abs/2605.31511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Physics-Informed Neural Networks in Fire Front Prediction](https://arxiv.org/abs/2612.30068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bayesian PINNs for uncertainty-aware inverse problems (BPINN-IP)](https://arxiv.org/abs/2602.04459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Preference Learning for Test-Time Steerable Reward Models](https://arxiv.org/abs/2602.08819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Profile Regression using Variational Inference to Identify Clusters of Multiple Long-Term Conditions Conditioning on Mortality in Population-Scale Data](https://arxiv.org/abs/2602.24038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors](https://arxiv.org/abs/2602.03119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Function-Space Empirical Bayes Regularisation with Student&#x27;s t Priors](https://arxiv.org/abs/2602.22015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Function-Space Priors for Bayesian Neural ODEs with Application to Vessel Trajectory Prediction](https://doi.org/10.1109/case69030.2026.11704443) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Gaussian Processes for Machine Learning (Rasmussen and Williams, 2006): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976681) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

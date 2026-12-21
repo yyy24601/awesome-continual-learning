@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Structure Learning with Interpretable Bayesian Neural Networks](https://arxiv.org/abs/2406.14786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Half-VAE: An Encoder-Free VAE to Bypass Explicit Inverse Mapping](https://arxiv.org/abs/2409.04140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-Aware Neural Dropout Search for Reliable Uncertainty Prediction on FPGA](https://arxiv.org/abs/2406.16198) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Homodyned K-Distribution Parameter Estimation in Quantitative Ultrasound: Autoencoder and Bayesian Neural Network Approaches](https://arxiv.org/abs/2401.11006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperspectral Unmixing Under Endmember Variability: A Variational Inference Framework](https://arxiv.org/abs/2407.14899) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Generative Prior for Bayesian Neural Networks](https://arxiv.org/abs/2404.18008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Depth Estimation of Bayesian Neural Networks](https://arxiv.org/abs/2410.10395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatiotemporal Attention Learning Framework for Event-Driven Object Recognition](https://arxiv.org/abs/2504.00370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speaker Diarization for Low-Resource Languages Through Wav2vec Fine-Tuning](https://arxiv.org/abs/2504.18582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpecPT (Spectroscopy Pre-trained Transformer) Model for Extragalactic Spectroscopy: I. Architecture and Automated Redshift Measurement](https://doi.org/10.3847/1538-4357/ade053) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpectroFusion-ViT: A Lightweight Transformer for Speech Emotion Recognition Using Harmonic Mel-Chroma Fusion](https://doi.org/10.1109/iccit68739.2025.11491231) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SPIRIT: Short-term Prediction of solar IRradIance for zero-shot Transfer learning using Foundation Models](https://arxiv.org/abs/2502.10307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StARS DCM: A Sleep Stage-Decoding Forehead EEG Patch for Real-time Modulation of Sleep Physiology](https://arxiv.org/abs/2506.03442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stiff Transfer Learning for Physics-Informed Neural Networks](https://arxiv.org/abs/2501.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stream Automatic Detection with Convolutional Neural Network (SAD-CNN)](https://arxiv.org/abs/2503.17202) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streamlining Resilient Kubernetes Autoscaling with Multi-Agent Systems via an Automated Online Design Framework](https://arxiv.org/abs/2505.21559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Alignment in Link Prediction](https://arxiv.org/abs/2505.04939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surrogate-based multiscale analysis of experiments on thermoplastic composites under off-axis loading](https://arxiv.org/abs/2501.10193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Deep Identity-aware Transfer of Facial Attributes](https://arxiv.org/abs/1610.05586) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reconstruction-Classification Networks for Unsupervised Domain Adaptation](https://arxiv.org/abs/1607.03516) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Image-to-Image Translation with Conditional Adversarial Networks](https://arxiv.org/abs/1611.07004) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning an Invariant Hilbert Space for Domain Adaptation](https://arxiv.org/abs/1611.08350) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Simulated and Unsupervised Images through Adversarial Training](https://arxiv.org/abs/1612.07828) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning without forgetting](https://arxiv.org/abs/1606.09282) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Revisiting Batch Normalization for Practical Domain Adaptation](https://arxiv.org/abs/1603.04779) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Theoretical Analysis of Domain Adaptation with Optimal Transport](https://arxiv.org/abs/1610.04420) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Cross-domain Image Generation](https://arxiv.org/abs/1611.02200) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks](https://arxiv.org/abs/1612.05424) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

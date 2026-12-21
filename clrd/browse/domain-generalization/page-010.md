@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Target-Oriented Single Domain Generalization](https://arxiv.org/abs/2509.00351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TASU: Text-Only Alignment for Speech Understanding](https://arxiv.org/abs/2511.03310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching Dense Retrieval Models to Specialize with Listwise Distillation and LLM Data Augmentation](https://arxiv.org/abs/2502.19712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Team Westwood Solution for MIDOG 2025 Challenge: An Ensemble-CNN-Based Approach For Mitosis Detection And Classification](https://arxiv.org/abs/2509.02600) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Technical report on label-informed logit redistribution for better domain generalization in low-shot classification with foundation models](https://arxiv.org/abs/2501.17595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

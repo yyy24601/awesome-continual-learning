@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tokens-to-Token ViT: Training Vision Transformers from Scratch on ImageNet](https://arxiv.org/abs/2101.11986) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrackFormer: Multi-Object Tracking with Transformers](https://arxiv.org/abs/2101.02702) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Vision Transformers for Image Retrieval](https://arxiv.org/abs/2102.05644) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformers in Vision: A Survey](https://doi.org/10.1145/3505244) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

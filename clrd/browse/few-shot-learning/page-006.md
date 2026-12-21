@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DAS-MAE: A self-supervised pre-training framework for universal and high-performance representation learning of distributed fiber-optic acoustic sensing](https://doi.org/10.1109/jlt.2025.3630138.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dataset Creation and Baseline Models for Sexism Detection in Hausa](https://arxiv.org/abs/2510.27038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepAndes: A Self-Supervised Vision Foundation Model for Multi-Spectral Remote Sensing Imagery of the Andes](https://doi.org/10.1109/jstars.2025.3619423) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning for Cross-Domain Few-Shot Visual Recognition: A Survey](https://doi.org/10.1145/3718362) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Object-Centric Cropping for Visual Few-Shot Classification](https://arxiv.org/abs/2508.00218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Chip Learning via Transformer In-Context Learning](https://doi.org/10.1109/aicas64808.2025.11173092) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning](https://arxiv.org/abs/2501.16720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

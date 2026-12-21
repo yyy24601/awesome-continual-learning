@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Entailed Opinion Matters: Improving the Fact-Checking Performance of Language Models by Relying on their Entailment Ability](https://arxiv.org/abs/2505.15050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EReLiFM: Evidential Reliability-Aware Residual Flow Meta-Learning for Open-Set Domain Generalization under Noisy Labels](https://arxiv.org/abs/2510.12687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations](https://arxiv.org/abs/2502.13310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoLM: In Search of Lost Language Model Training Dynamics](https://arxiv.org/abs/2506.16029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Graph Learning for Out-of-Distribution Generalization in Non-stationary Environments](https://arxiv.org/abs/2511.02354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://doi.org/10.1109/icdm65498.2025.00171) | 2025 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Modeling Professionalism in Expert Questioning through Linguistic Differentiation](https://arxiv.org/abs/2507.20249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mod $p$ Poincaré duality for $p$-adic period domains](https://arxiv.org/abs/2512.25029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MolmoAct: Action Reasoning Models that can Reason in Space](https://arxiv.org/abs/2508.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moment Alignment: Unifying Gradient and Hessian Matching for Domain Generalization](https://arxiv.org/abs/2506.07378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monet: Reasoning in Latent Visual Space Beyond Images and Language](https://arxiv.org/abs/2511.21395) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mono2D: A Trainable Monogenic Layer for Robust Knee Cartilage Segmentation on Out-of-Distribution 2D Ultrasound Data](https://arxiv.org/abs/2503.09050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

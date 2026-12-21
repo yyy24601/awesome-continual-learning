@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches](https://doi.org/10.1371/journal.pone.0364093) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
+| [Generative Models are Generalist Multi-Task Dense Predictors](https://arxiv.org/abs/2611.41576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues](https://arxiv.org/abs/2612.25920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoCR: Learning a Generalist Cloud Removal Prior from Heterogeneous Observations](https://arxiv.org/abs/2609.32510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoDiff-SAR II: 3D-Driven Foundation Diffusion Models for SAR Generation via Decoupled Control](https://arxiv.org/abs/2605.21116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,6 +59,7 @@
 | [How Far Can the Gemma 4 Speech Encoder Go Without Changing Its Weights? Saudi and Gulf Arabic Speech Recognition with a Frozen and an Adapter-Augmented Encoder](https://arxiv.org/abs/2610.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape](https://arxiv.org/abs/2610.23343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How LoRA Remembers? A Parametric Memory Law for LLM Finetuning](https://arxiv.org/abs/2605.30260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving](https://arxiv.org/abs/2612.29764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How Many Ranks Does a Token Need? A Noise-Floor Squelch for Rank-One LoRA Experts](https://arxiv.org/abs/2610.19033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Meta-Learning Shapes LoRA Adapter Geometry in Speech Deepfake Detection](https://arxiv.org/abs/2607.22010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Harness Does a Tool-Using Model Need? Benchmarking Skills-in-Weights and Policy-Gated Tool Routing](https://doi.org/10.5281/zenodo.25219987) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -72,6 +76,7 @@
 | [HyperAlign: Hypernetwork for Efficient Test-Time Alignment of Diffusion Models](https://arxiv.org/abs/2601.15968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning](https://doi.org/10.1109/icme66108.2026.11791596) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperCT: Low-Rank Hypernet for Unified Chest CT Analysis](https://arxiv.org/abs/2604.03224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://arxiv.org/abs/2612.30038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Identification of Bivariate Causal Directionality Based on Anticipated Asymmetric Geometries](https://arxiv.org/abs/2603.26024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Introspection From the Inside](https://arxiv.org/abs/2610.07186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ID-LoRA: Efficient Low-Rank Adaptation Inspired by Matrix Interpolative Decomposition](https://arxiv.org/abs/2602.20727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -80,6 +85,7 @@
 | [iGSP:Implicit Gradient Subspace Projection for Efficient Continual Learning of Vision-Language Models](https://arxiv.org/abs/2605.19301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImIR: Image-Instruction Tuning for All-in-One Image Restoration](https://arxiv.org/abs/2609.25267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Pretraining Length, Model Size, and Annotation Budget on Downstream Clinical Tasks of Foundation Models in Radiotherapy](https://arxiv.org/abs/2611.22896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Imparare il minimo indispensabile: anatomia del fine-tuning efficiente dei modelli linguistici](https://doi.org/10.5281/zenodo.25371579) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Implicit Orthogonal Routing in LoRA Merging](https://arxiv.org/abs/2612.16644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving Heart-Focused Medical Question Answering in LLMs via Variance-Aware Rubric Rewards with GRPO](https://arxiv.org/abs/2606.05174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Parameter-Efficient Federated Learning with Differentially Private Refactorization](https://arxiv.org/abs/2605.08443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [LoRA-Diffusion: Parameter-Efficient Fine-Tuning via Low-Rank Trajectory Decomposition](https://arxiv.org/abs/2608.12328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA Enhanced Contrastive Learning with SAS Vision Transformers](https://arxiv.org/abs/2609.21061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA for Gender-Inclusive Rewriting and Activation Steering for Counter-Narrative Generation](https://arxiv.org/abs/2607.23083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-GA$^2$: Low Rank Adaptation with Multi-step Gradient Adaptive Alignment](https://arxiv.org/abs/2608.19800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-generating hypernetworks for efficient on-device LLM generative personalization](https://arxiv.org/abs/2609.24979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-Key: User-Centric LoRA Watermarking for Text-to-Image Diffusion Models](https://arxiv.org/abs/2605.29569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-MME: Multi-Model Ensemble of LoRA-Tuned Encoders for Code Comment Classification](https://doi.org/10.1145/3786164.3794837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-Muon: Spectral Steepest Descent on the Low-Rank Manifold](https://arxiv.org/abs/2606.12921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRango: It Takes Two LoRAs to Unlock Hidden Behaviors in Diffusion Models](https://arxiv.org/abs/2609.25884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

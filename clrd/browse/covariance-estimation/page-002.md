@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://doi.org/10.1175/aies-d-26-0013.1) | 2026 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hedging market risk and uncertainty via a robust portfolio approach](https://arxiv.org/abs/2604.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,6 +46,7 @@
 | [LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation](https://arxiv.org/abs/2610.34901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Sparsity to Improve No-U-Turn Sampling Efficiency for Hierarchical Bayesian Models](https://arxiv.org/abs/2603.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Matrix Recovery via Heavy-Tailed Quadratic Sampling](https://arxiv.org/abs/2607.08671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine-Vision Inspection of Weak Scratches on Reflective Aluminium Surfaces via Layer-Difference-Guided Cross-Scale Feature Fusion](https://doi.org/10.3390/s26247996) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [Mahalanobis PatchCore: Covariance-Aware and Streaming-Compatible Industrial Anomaly Detection](https://arxiv.org/abs/2605.27748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAPCast: A Convection Allowing MPAS Emulator for Ensemble-based Background Error Covariance Estimation Toward Multi-Scale Data Assimilation](https://arxiv.org/abs/2607.21917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MarketGANs: Multivariate financial time-series data augmentation using generative adversarial networks](https://arxiv.org/abs/2601.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,6 +144,7 @@
 | [Screening-Off Information and Conditional Risk in Portfolio Choice](https://arxiv.org/abs/2607.05320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Normalizing Denominators in Rational Covariance Estimators](https://arxiv.org/abs/2608.20223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shifting Efficient Frontiers in Contemporary Stock Markets: Evidence on the Time-Varying Mean–Variance Opportunity Set of the Indian Equity Market, 2005–2026](https://restitutionlawreview.co.uk/index.php/rlr/article/view/446) | 2026 | Restitution Law Review | — | — | Metadata verified | metadata_api |
 | [Shrinkage Estimators for Mean and Covariance: Evidence on Portfolio Efficiency Across Market Dimensions](https://arxiv.org/abs/2601.20643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-pass Possibilistic Clustering with Damped Window Footprints](https://arxiv.org/abs/2603.06889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Covariance Neural Networks](https://doi.org/10.1109/tsp.2026.3714283) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [An Autocovariance Least-Squares-Based Data-Driven Kalman Filter for Unknown Systems](https://arxiv.org/abs/2505.19077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Thermodynamic Framework for Third-Order Galaxy Correlation Functions: A Physically Motivated Closure and Observational Test](https://arxiv.org/abs/2506.23829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A novel smoothing-based goodness-of-fit test of covariance for multivariate sparse functional data](https://arxiv.org/abs/2503.21913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sparse Linear Model for Positive Definite Estimation of Covariance Matrices](https://arxiv.org/abs/2503.09026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Covariance Uncertainty for Adaptive Pilot-Sampling Termination in Multi-fidelity Uncertainty Quantification](https://arxiv.org/abs/2508.18490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Low Rank: Fast Low-Rank + Diagonal Decomposition with a Spectral Approach](https://arxiv.org/abs/2512.17120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

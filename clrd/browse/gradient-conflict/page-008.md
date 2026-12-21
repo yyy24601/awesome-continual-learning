@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Research on Sectionalizing Switches Placement Problem of Distribution System Automation Based on Multi-Objective Optimization Analysis](https://arxiv.org/abs/2507.19029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource Allocation in Cooperative Mid-band/THz Networks in the Presence of Mobility](https://arxiv.org/abs/2509.23065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Crystal Symmetry Prediction: A Decoupled Perspective](https://arxiv.org/abs/2511.06976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Inference Placement for Deep Learning across Edge and Cloud Platforms: A Multi-Objective Optimization Perspective and Future Directions](https://arxiv.org/abs/2510.22909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Multi-objective Generative Design Framework and Realization for Quasi-serial Manipulator: Considering Kinematic and Dynamic Performance](https://arxiv.org/abs/2402.00032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Neural Architecture Search by Learning Search Space Partitions](https://arxiv.org/abs/2406.00291) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Offloading Optimization in MEC and Vehicular-Fog Systems: A Distributed-TD3 Approach](https://arxiv.org/abs/2404.12584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Optimal Roadside Units Deployment in Urban Vehicular Networks](https://doi.org/10.1109/tvt.2024.3490704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

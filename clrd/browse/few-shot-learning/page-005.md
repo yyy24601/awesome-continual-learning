@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prompt-Anchored Residual Adaptation for Biomedical Vision-Language Models](https://arxiv.org/abs/2609.33701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proposal Refinement for Few-Shot Object Detection](https://arxiv.org/abs/2606.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging](https://arxiv.org/abs/2609.13340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoRAG: Prototype-Based Retrieval Augmentation for Few-Shot Fine-Grained Remote Sensing Object Detection](https://arxiv.org/abs/2609.05953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Cross-lingual Few-shot Learning for Persian Sentiment Analysis with Incremental Adaptation](https://arxiv.org/abs/2507.11634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Aware Safety Restoration In LLMs Fine-Tuning](https://arxiv.org/abs/2511.18039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAOpt: Modeling and Evaluation of Data-Driven Optimization under Uncertainty with LLMs](https://arxiv.org/abs/2511.11576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAS-MAE: A self-supervised pre-training framework for universal and high-performance representation learning of distributed fiber-optic acoustic sensing](https://doi.org/10.1109/jlt.2025.3630138.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

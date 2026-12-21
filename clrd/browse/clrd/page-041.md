@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Legged Robots that Keep on Learning: Fine-Tuning Locomotion Policies in the Real World](https://arxiv.org/abs/2110.05457) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong 3D Object Recognition and Grasp Synthesis Using Dual Memory Recurrent Self-Organization Networks](https://arxiv.org/abs/2109.11544) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Intent Detection via Multi-Strategy Rebalancing](https://arxiv.org/abs/2108.04445) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning based Disease Diagnosis on Clinical Notes](https://arxiv.org/abs/2103.00165) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning for Minimizing Age of Information in Internet of Things Networks](https://arxiv.org/abs/2103.15374) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning from Event-based Data](https://arxiv.org/abs/2111.08458) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning of Hate Speech Classification on Social Media](https://arxiv.org/abs/2106.02821) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning with Sketched Structural Regularization](https://arxiv.org/abs/2104.08604) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Mixture of Variational Autoencoders](https://arxiv.org/abs/2107.04694) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Life-Long Multi-Task Learning of Adaptive Path Tracking Policy for Autonomous Vehicle](https://arxiv.org/abs/2109.07210) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Reinforcement Learning with Temporal Logic Formulas and Reward Machines](https://arxiv.org/abs/2111.09475) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Robotic Reinforcement Learning by Retaining Experiences](https://arxiv.org/abs/2109.09180) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Teacher-Student Network Learning](https://arxiv.org/abs/2107.04689) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Twin Generative Adversarial Networks](https://arxiv.org/abs/2107.04708) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Vehicle Trajectory Prediction Framework Based on Generative Replay](https://arxiv.org/abs/2111.07511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lightweight machine unlearning in neural network](https://arxiv.org/abs/2111.05528) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LIQA: Lifelong Blind Image Quality Assessment](https://arxiv.org/abs/2104.14115) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Low-Memory Implementations of Ridge Solutions for Broad Learning System with Incremental Learning](https://arxiv.org/abs/2105.10424) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Machine Learning for the Detection and Identification of Internet of Things (IoT) Devices: A Survey](https://arxiv.org/abs/2101.10181) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MARISA: A Self-configuring Metasurfaces Absorption and Reflection Solution Towards 6G](https://arxiv.org/abs/2112.01949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Memory-Based Optimization Methods for Model-Agnostic Meta-Learning and Personalized Federated Learning](https://arxiv.org/abs/2106.04911) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -179,28 +197,10 @@
 | [Multimodal Continual Learning Using Online Dictionary Updating](https://ieeexplore.ieee.org/document/8994101) | 2021 | IEEE Trans. Cogn. Dev. Syst | — | — | Candidate | curated_label |
 | [Neural Inhibition for Continual Learning and Memory](https://www.sciencedirect.com/science/article/pii/S0959438820301343) | 2021 | Current Opinion in Neurobiology | — | — | Candidate | curated_label |
 | [Reduce the Difficulty of Incremental Learning With Self-Supervised Learning](https://ieeexplore.ieee.org/document/9537773) | 2021 | IEEE Access | — | — | Candidate | curated_label |
+| [Synaptic Metaplasticity in Binarized Neural Networks](https://www.nature.com/articles/s41467-021-22768-y) | 2021 | Nature Communications | — | — | Conflict | curated_label |
 | [The Traffic Flow Prediction Method Using the Incremental Learning-Based CNN-LTSM Model: The Solution of Mobile Application](https://www.hindawi.com/journals/misy/2021/5579451/) | 2021 | Mobile Information Systems | — | — | Candidate | curated_label |
 | [3D_DEN: Open-ended 3D Object Recognition using Dynamically Expandable Networks](https://arxiv.org/abs/2009.07213) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AbdomenCT-1K: Is Abdominal Organ Segmentation A Solved Problem?](https://arxiv.org/abs/2010.14808) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Brief Look at Generalization in Visual Meta-Reinforcement Learning](https://arxiv.org/abs/2006.07262) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A CNN-based Feature Space for Semi-supervised Incremental Learning in Assisted Living Applications](https://doi.org/10.5220/0008871302170224) | 2020 | Proceedings of the 15th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications | — | — | Metadata verified | metadata_api |
 | [A Cognitive Approach based on the Actionable Knowledge Graph for supporting Maintenance Operations](https://doi.org/10.1109/eais48028.2020.9122759) | 2020 | IEEE Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Active and Incremental Learning with Weak Supervision](https://doi.org/10.1007/s13218-020-00631-4) | 2020 | KI - Künstliche Intelligenz | — | — | Metadata verified | metadata_api |
-| [Active Class Incremental Learning for Imbalanced Datasets](https://doi.org/10.1007/978-3-030-65414-6_12) | 2020 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Active Tuning](https://arxiv.org/abs/2010.03958) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting to Unseen Environments through Explicit Representation of Context](https://arxiv.org/abs/2002.05640) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Approximate Policy Iteration](https://arxiv.org/abs/2002.03069) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Control of Time-Varying Parameter Systems with Asymptotic Tracking](https://arxiv.org/abs/2007.11801) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Learning of Hybrid Models for Nonlinear Model Predictive Control of Distillation Columns](https://arxiv.org/abs/2011.12798) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive machine learning strategies for network calibration of IoT smart air quality monitoring devices](https://arxiv.org/abs/2003.12011) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adversarial Concept Drift Detection under Poisoning Attacks for Robust Data Stream Mining](https://arxiv.org/abs/2009.09497) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adversarial Incremental Learning](https://arxiv.org/abs/2001.11152) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adversarial Validation Approach to Concept Drift Problem in User Targeting Automation Systems at Uber](https://arxiv.org/abs/2004.03045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Dynamic Holding Approach to Stabilizing a Bus Line Based on the Q-learning Algorithm with Multistage Look-ahead](https://arxiv.org/abs/2006.08706) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AE-Netv2: Optimization of Image Fusion Efficiency and Network Architecture](https://arxiv.org/abs/2010.01863) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AI Driven Heterogeneous MEC System with UAV Assistance for Dynamic Environment -- Challenges and Solutions](https://arxiv.org/abs/2002.05020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AILearn: An Adaptive Incremental Learning Model for Spoof Fingerprint Detection](https://arxiv.org/abs/2012.14639) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Lifelong Learning Approach to Mobile Robot Navigation](https://arxiv.org/abs/2007.14486) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Machine Learning Application for Raising WASH Awareness in the Times of COVID-19 Pandemic](https://arxiv.org/abs/2003.07074) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Metamodel and Framework for AGI](https://arxiv.org/abs/2008.12879) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Multi-Task Incremental Learning Framework with Category Name Embedding for Aspect-Category Sentiment Analysis](https://arxiv.org/abs/2010.02784) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

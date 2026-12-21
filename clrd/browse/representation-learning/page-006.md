@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explainable attention-driven hybrid deep learning framework with optuna-based hyperparameter optimization and test-time augmentation for cardiomegaly classification](https://doi.org/10.1177/09287329261516355) | 2026 | Technology and Health Care | — | — | Metadata verified | metadata_api |
 | [Explainable Music Emotion Recognition for Stress-Relief-Oriented Music Recommendation Using Multi-Representation Learning](https://doi.org/10.32877/bt.v9i2.4329) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring cognitive levels in learning objectives: an analysis of CSM 2024 educational sessions](https://doi.org/10.1186/s12909-026-10859-7) | 2026 | BMC Medical Education | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Hybrid LSTM–XGBoost Model for Multi-Horizon Weather Nowcasting at Formula 1 Circuits](https://doi.org/10.32877/bt.v9i2.4287) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
 | [Hybrid Quantum-MambaVision: A Quantum-enhanced State Space Model for Calibrated Mixed-type Wafer Defect Detection](https://arxiv.org/abs/2605.16404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid ShuffleNet–SwiftFormer Architecture with Multiscale Feature Extraction for Lightweight Crop Disease Classification](https://doi.org/10.21203/rs.3.rs-12149047/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [HyNeuralMap: Hyperbolic Mapping of Visual Semantics to Neural Hierarchies](https://arxiv.org/abs/2605.09392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

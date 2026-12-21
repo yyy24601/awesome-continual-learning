@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multisource Semisupervised Adversarial Domain Generalization Network for Cross-Scene Sea-Land Clutter Classification](https://arxiv.org/abs/2402.06315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Networkwide Traffic State Forecasting Using Exogenous Information: A Multi-Dimensional Graph Attention-Based Approach](https://doi.org/10.1177/03611981241247050) | 2024 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On $C^1$ regularity for degenerate elliptic equations in the plane](https://arxiv.org/abs/2407.00775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On dataset transferability in medical image classification](https://arxiv.org/abs/2412.20172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications](https://doi.org/10.1186/s13321-024-00884-3) | 2024 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Privacy-Preserving Federated Learning via Homomorphic Adversarial Networks](https://arxiv.org/abs/2412.01650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand](https://doi.org/10.1109/tcds.2024.3406730) | 2024 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models](https://doi.org/10.1145/3664647.3686835) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Practical Transferability Estimation for Image Classification Tasks](https://arxiv.org/abs/2106.10479) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Procedural Content Generation: Better Benchmarks for Transfer Reinforcement Learning](https://doi.org/10.1109/cog52621.2021.9619000) | 2021 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting McFadden&#x27;s correction factor for sampling of alternatives in multinomial logit and mixed multinomial logit models](https://arxiv.org/abs/2101.06211) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Tumor Segmentation through Layer Decomposition](https://arxiv.org/abs/2109.03230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://doi.org/10.24251/hicss.2021.851) | 2021 | Proceedings of the Annual Hawaii International Conference on System Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Similarity of Classification Tasks](https://arxiv.org/abs/2101.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target Model Agnostic Adversarial Attacks with Query Budgets on Language Understanding Models](https://arxiv.org/abs/2106.07047) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Fingerprinting for Meta Learning in Biomedical Image Analysis](https://arxiv.org/abs/2107.03949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Sensor Data Abstraction of Autonomous Vehicle Perception Systems](https://doi.org/10.1109/isc253183.2021.9562912) | 2021 | IEEE International Smart Cities Conference (ISC2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

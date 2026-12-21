@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MLAS: Metric Learning on Attributed Sequences](https://doi.org/10.1109/bigdata50022.2020.9378490) | 2020 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Person Re-identification with Adversarial Triplet Embedding](https://arxiv.org/abs/2012.14057) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PyTorch Metric Learning](https://arxiv.org/abs/2008.09164) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

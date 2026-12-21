@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiScale-GTR: Fragment-Aware Graph Transformers for Multi-Scale Molecular Representation Learning](https://arxiv.org/abs/2604.06336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiST: A Gold Standard Bangla-English Bilingual Corpus for Sentence Structure and Tense Classification with Inter-Annotator Agreement](https://doi.org/10.63317/45p9gc5atu9s) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bi-TEAM: A Unified Cross-Scale Representation Learning Framework for Chemically Modified Biomolecules](https://doi.org/10.1002/advs.79010) | 2026 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Curvature-Aware PCA with Geodesic Tangent Space Aggregation for Semi-Supervised Learning](https://arxiv.org/abs/2604.18816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D2LDM: A Dual-Stage Latent Diffusion Framework for Transferable Demand Forecasting](https://doi.org/10.21872/annual2026_17064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [D3LM: A Discrete DNA Diffusion Language Model for Bidirectional DNA Understanding and Generation](https://arxiv.org/abs/2603.01780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DALI: LLM-Agent Enhanced Dual-Stream Adaptive Leadership Identification for Group Recommendations](https://arxiv.org/abs/2603.19909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

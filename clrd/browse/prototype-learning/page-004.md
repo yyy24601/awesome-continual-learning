@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations](https://arxiv.org/abs/2607.24706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAERec: Constructing Fine-grained Interpretable Intents Priors via Sparse Autoencoders for Recommendation](https://arxiv.org/abs/2606.18897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCAN: Site-Aware Collaborative Privacy-Preserving Adaptation of Vision-Language Models for Neurological Disease Classification](https://arxiv.org/abs/2611.21955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCKAN: Structural Consensus-based KAN Prototype Learning for Semi-Supervised Pancreas Segmentation](https://arxiv.org/abs/2605.27032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration of CMB Telescopes with PROTOCALC](https://doi.org/10.1117/12.3015040) | 2024 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

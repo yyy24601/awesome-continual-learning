@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Low-complexity subspace-descent over symmetric positive definite manifold](https://arxiv.org/abs/2305.02041) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimax rate for multivariate data under componentwise local differential privacy constraints](https://arxiv.org/abs/2305.10416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimum regularized covariance trace estimator and outlier detection for functional data](https://doi.org/10.1080/00401706.2024.2336542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Agnostic Covariate-Assisted Inference on Partially Identified Causal Effects](https://arxiv.org/abs/2310.08115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-assisted analysis of covariance estimators for stepped wedge cluster randomized experiments](https://doi.org/10.1111/sjos.12755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multifidelity Covariance Estimation via Regression on the Manifold of Symmetric Positive Definite Matrices](https://arxiv.org/abs/2307.12438) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Mean and Covariance Estimation for Functional Snippets](https://doi.org/10.1080/01621459.2020.1777138) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M-estimators of scatter with eigenvalue shrinkage](https://arxiv.org/abs/2002.04996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model error covariance estimation in particle and ensemble Kalman filters using an online expectation-maximization algorithm](https://doi.org/10.1002/qj.3931) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nearly Optimal Robust Mean Estimation via Empirical Characteristic Function](https://arxiv.org/abs/2004.02287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Robust Linear Regression in Nearly Linear Time](https://arxiv.org/abs/2007.08137) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orthogonal Impulse Response Analysis in Presence of Time-Varying Covariance](https://arxiv.org/abs/2003.11188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

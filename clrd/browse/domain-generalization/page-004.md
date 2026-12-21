@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction](https://arxiv.org/abs/2612.23929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization](https://arxiv.org/abs/2608.11746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space](https://doi.org/10.5281/zenodo.20544025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESTAR: Early-Stopping Token-Aware Reasoning For Efficient Inference](https://arxiv.org/abs/2602.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,7 +25,7 @@
 | [FailBench: How Reliable are VLMs at Judging Robot Task Success?](https://arxiv.org/abs/2609.03611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment](https://doi.org/10.1145/3776574.3831199) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fake News and Rumor Detection on Social Media: A Review of Machine Learning and Deep Learning Approaches](https://doi.org/10.5281/zenodo.25033831) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace](https://arxiv.org/abs/2612.28068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace](https://arxiv.org/abs/2612.28068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fast Time-Varying Exponentiated Convolution Methods for Generative Direction Dependent Reverberation](https://arxiv.org/abs/2609.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FCUS-rPPG: A Fast-Converging Unsupervised Framework for Remote Photoplethysmography via Gradient Oscillation Suppression](https://arxiv.org/abs/2606.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts](https://arxiv.org/abs/2603.12912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Making Foresight Actionable: Repurposing Representation Alignment in World Action Models](https://arxiv.org/abs/2606.12217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding](https://arxiv.org/abs/2603.20739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation](https://arxiv.org/abs/2604.20286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Manifold-Orthogonal Dual-spectrum Extrapolation for Parameterized Physics-Informed Neural Networks](https://arxiv.org/abs/2603.13751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

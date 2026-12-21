@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Nearly Optimal Robust Mean Estimation via Empirical Characteristic Function](https://arxiv.org/abs/2004.02287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Robust Linear Regression in Nearly Linear Time](https://arxiv.org/abs/2007.08137) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orthogonal Impulse Response Analysis in Presence of Time-Varying Covariance](https://arxiv.org/abs/2003.11188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P3-LOAM: PPP/LiDAR Loosely Coupled SLAM with Accurate Covariance Estimation and Robust RAIM in Urban Canyon Environment](https://arxiv.org/abs/2012.02399) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointNetKL: Deep Inference for GICP Covariance Estimation in Bathymetric SLAM](https://doi.org/10.1109/lra.2020.2988180) | 2020 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust covariance estimation for distributed principal component analysis](https://arxiv.org/abs/2010.06851) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

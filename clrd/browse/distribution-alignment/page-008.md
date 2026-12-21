@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OTAP: Structure-Aware Optimal Transport for Evaluating Planning and Execution in Agent Trajectories](https://arxiv.org/abs/2607.17082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-BLS: Optimal-Transport-based Backbone Layer Selection for Frozen DINOv3 in Cross-Domain Few-Shot Segmentation](https://arxiv.org/abs/2611.15187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models](https://arxiv.org/abs/2606.31026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-CAL: Optimal-Transport-Guided Adaptive Sample Selection for Efficient Visual Learning](https://arxiv.org/abs/2610.41677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification](https://arxiv.org/abs/2606.19838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-DETECT: Optimal Transport-Driven Attack Detection in Cyber-Physical Systems](https://arxiv.org/abs/2603.16588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-Drive: Out-of-Distribution Off-Road Traversable Area Segmentation via Optimal Transport](https://arxiv.org/abs/2601.09952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data](https://arxiv.org/abs/2607.28014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT-FlowRec: Optimal Transport-Guided Multi-Bridge Flow for Multimodal Sequential Recommendation](https://arxiv.org/abs/2610.16038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTLesMix: Wasserstein Barycenter and Optimal Transport Map for Synthetic Lesion Generation with Diverse Shapes and Locations](https://arxiv.org/abs/2608.06264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTPL-VIO: Robust Visual-Inertial Odometry with Optimal Transport Line Association and Adaptive Uncertainty](https://doi.org/10.1109/lra.2026.3728335) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -102,6 +111,7 @@
 | [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadratic Regularization and Penalization of the Kantorovich Problem](https://arxiv.org/abs/2612.24631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP](https://arxiv.org/abs/2612.29880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Reward-guided Fine-Tuning of One-Step Generative Models via Wasserstein Gradient Flow](https://arxiv.org/abs/2608.29647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reward Transport: Property Control in Flow Matching via Noise-Space Alignment](https://arxiv.org/abs/2607.08781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting](https://arxiv.org/abs/2609.13851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RFM-Pose:Reinforcement-Guided Flow Matching for Fast Category-Level 6D Pose Estimation](https://arxiv.org/abs/2602.05257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RHEA: Reliability-Harmonized Reconstruction and Assignment for Robust Multimodal-Attributed Graph Clustering](https://arxiv.org/abs/2608.00621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds](https://arxiv.org/abs/2610.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RIFT: Reward Improvement Field Transfer for Cross-Domain Offline RL](https://arxiv.org/abs/2611.19681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Right Answer, Wrong Mechanism: Detecting Pernicious Divergence in Causal Interventions](https://arxiv.org/abs/2609.39243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rigidity and Quantitative Stability of the Sliced Wasserstein Deficit](https://arxiv.org/abs/2605.25453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RISE: Reasoning with Implicit State Embeddings for GUI Agents](https://arxiv.org/abs/2611.32102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ROA-YOLO: Multimodal UAV Detection with Reliable Soft Alignment and Local Mean-Preserving Upsampling](https://doi.org/10.5281/zenodo.25381734) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Robust blind unmixing: A geometric approach to overcoming basis variation](https://arxiv.org/abs/2610.04091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust bounds for American fixed-strike lookback puts](https://arxiv.org/abs/2611.30980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

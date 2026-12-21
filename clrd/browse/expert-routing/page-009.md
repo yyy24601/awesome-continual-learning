@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2603.24047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving](https://arxiv.org/abs/2612.26609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft](https://arxiv.org/abs/2605.27762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence](https://arxiv.org/abs/2609.12036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control](https://arxiv.org/abs/2611.16188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PerceptDrive: Perception Prior World-Action Modeling with Adaptive Expert Routing for End-to-End Autonomous Driving](https://arxiv.org/abs/2607.20175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover](https://doi.org/10.3389/fncom.2026.1845213) | 2026 | Frontiers in Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models](https://arxiv.org/abs/2611.14083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning](https://doi.org/10.1145/3770743.3804013) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Safe Reinforcement Learning of Autonomous Highway Driving: A Unified Framework for Safety and Efficiency](https://arxiv.org/abs/2606.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Oriented Routing Analysis of Mixtral MoE Under Benign and Harmful Prompts](https://arxiv.org/abs/2605.24270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sage S2.1 Flash Technical Report](https://arxiv.org/abs/2611.21072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Saliency-Aware Regularized Quantization Calibration for Large Language Models](https://arxiv.org/abs/2605.05693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

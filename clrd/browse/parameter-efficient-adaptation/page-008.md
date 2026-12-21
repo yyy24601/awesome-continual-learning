@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain](https://arxiv.org/abs/2605.08589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE-PAIR: Source-Pretrained Routed Residual Adaptation for Sparse-Feedback Recommendation](https://arxiv.org/abs/2611.09728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE-QA: Semantic-Aware, Grounded Evaluation for Closed-Context Question Answering on SQuAD 2.0](https://arxiv.org/abs/2611.16300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia](https://arxiv.org/abs/2603.19931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SALT: State-Aligned Low-Rank Transfer for Single-Temporal Cross-Dataset Structural Localization in Remote Sensing](https://arxiv.org/abs/2611.17077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAM3-LoRA: Parameter-Efficient Adaptation of a Concept-Promptable Foundation Model for Multi-Class Structural Defect Segmentation](https://arxiv.org/abs/2609.00469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SaMA: Morpho Adaptation via Asymmetric Expansion of Kronecker Product](https://arxiv.org/abs/2611.04462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM+D: Parameter-Efficient Dimensional Lifting of SAM-Family Models via Depth-Routed LoRA and Depth Shifting](https://arxiv.org/abs/2607.29033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups](https://arxiv.org/abs/2612.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Toward Federated Large Language Models in Medicine: A Parameter-Efficient Framework for Privacy-Preserving, Multi-Institutional Adaptation](https://doi.org/10.1038/s41746-026-03064-9) | 2026 | npj Digital Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Data-Parameter Correspondence for LLMs: A Preliminary Discussion](https://arxiv.org/abs/2604.17384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Autonomous Aircraft Surveillance from Nanosatellites through On-Board Inference and Generative Data Augmentation](https://arxiv.org/abs/2607.28470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Continual Motion-Language Agents: LoRA Variants for Incremental Motion Understanding and Generation](https://arxiv.org/abs/2606.30266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Secure and Reliable PDDL Formalization of Large Language Models with Planner-in-the-Loop Feedback](https://doi.org/10.1109/isi69914.2026.11685833) | 2026 | IEEE International Conference on Intelligence and Security Informatics (ISI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Efficient Multimodal and Multilingual Opinion Extraction for STI: A QLoRA-Based Fine-Tuning Approach](https://arxiv.org/abs/2608.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs](https://arxiv.org/abs/2607.27122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Label-Efficient Geospatial Foundation Model Adaptation via Positive-Unlabeled Learning for Building Damage Mapping](https://arxiv.org/abs/2611.08561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports](https://arxiv.org/abs/2607.01908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust Continual Learning with Semantic-Gradient Coherence](https://arxiv.org/abs/2612.16430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning](https://arxiv.org/abs/2501.16720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,7 +135,7 @@
 | [A Cross-Lingual Meta-Learning Method Based on Domain Adaptation for Speech Emotion Recognition](https://arxiv.org/abs/2410.04633) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Use of Latent Constituency Representation in both Humans and Large Language Models](https://arxiv.org/abs/2405.18241) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Masking Enhances Visual Grounding](https://arxiv.org/abs/2410.03161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A deep learning-enabled smart garment for accurate and versatile sleep conditions monitoring in daily life](https://doi.org/10.1073/pnas.2420498122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A deep learning-enabled smart garment for accurate and versatile sleep conditions monitoring in daily life](https://doi.org/10.1073/pnas.2420498122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Advancing Prompt Learning through an External Layer](https://doi.org/10.1145/3664647.3680953) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Feature Generator for Few-Shot Learning](https://arxiv.org/abs/2409.14141) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Few Hypocrites: Few-Shot Learning and Subtype Definitions for Detecting Hypocrisy Accusations in Online Climate Change Debates](https://arxiv.org/abs/2409.16807) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Consistency Based Weakly Self-Supervised Learning for Human Activity Recognition with Wearables](https://arxiv.org/abs/2408.07282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods](https://arxiv.org/abs/2410.17222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware SQL Error Correction Using Few-Shot Learning -- A Novel Approach Based on NLQ, Error, and SQL Similarity](https://arxiv.org/abs/2410.09174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery](https://arxiv.org/abs/2410.20711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

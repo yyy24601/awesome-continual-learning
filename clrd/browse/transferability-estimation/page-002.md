@@ -95,6 +95,7 @@
 | [Are Multilingual Models Actually Improving? Revisiting Cross-Lingual Transfer](https://arxiv.org/abs/2606.21954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Roadmap for MEG Foundation Models](https://arxiv.org/abs/2609.04461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence and biosecurity: capabilities, threat pathways, and defense-in-depth governance](https://arxiv.org/abs/2609.16213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial intelligence-enabled key technologies and development pathways for highway transportation and energy integration](https://doi.org/10.1117/12.3139527) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence, Machine Learning, Deep Learning, and Internet of Things for Crop Yield Prediction and Yield Gap Assessment: Advances, Applications, Challenges, and Future Perspectives](https://doi.org/10.9734/ajaar/2026/v26i12782) | 2026 | Asian Journal of Advances in Agricultural Research | — | — | Metadata verified | metadata_api |
 | [A Shared Vocabulary for Latent Thoughts: Training-Free Cross-Model Transfer of Intermediate Representations via Jacobian-Lens Directions](https://arxiv.org/abs/2612.24054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic stability of the degree-one vortex in the abelian Yang-Mills-Higgs model](https://arxiv.org/abs/2608.10610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,6 +131,7 @@
 | [CellPlex: Benchmarking Single-Cell Spatial Proteomics Prediction from H&amp;E](https://arxiv.org/abs/2611.02506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChangeT$^3$: Evaluating Vision Test-Time Training for Remote Sensing Change Detection](https://arxiv.org/abs/2610.15813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Datasets to Anticipate Unsupervised Domain Adaptation Performance for Radiographic Pneumonia Detection](https://arxiv.org/abs/2611.32360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chick image weighing system based on the integrated model of YOLOv8-seg and temporal AdaBoost](https://doi.org/10.3389/fanim.2026.1931340) | 2026 | Frontiers in Animal Science | — | — | Metadata verified | metadata_api |
 | [CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling](https://arxiv.org/abs/2610.06829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate downscaling with likelihood functional flow matching](https://arxiv.org/abs/2610.33482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CNN-Based Online Trigger for QGP Event Selection](https://arxiv.org/abs/2605.26280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Flow Matching with Missing Data](https://arxiv.org/abs/2607.28698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Force convergence in Monte Carlo Lyman-alpha radiative transfer](https://arxiv.org/abs/2607.08726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formalizing Forgetting: Theory of Forgetting for Online Continual Learning](https://arxiv.org/abs/2610.14787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fourier Decay for Aperiodic Gibbs Measures Under $C^{1+ε}$ IFS Projection](https://arxiv.org/abs/2612.25744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching](https://arxiv.org/abs/2611.08128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

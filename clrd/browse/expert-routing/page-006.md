@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Semantic to Token Communication: The Next Paradigm for Large-Model-Driven 6G Intelligent Connectivity](https://arxiv.org/abs/2609.10714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Static Firebase Based Site to Dynamic Next.js SSR Platform: Evolution of AureliaHealth](https://doi.org/10.5281/zenodo.25077121) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [From Urban Mobility to Epidemic Dynamics: A Mixture-of-Experts Framework with Preference Alignment for Policy Scenario Simulation](https://arxiv.org/abs/2608.20512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](https://arxiv.org/abs/2612.16993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Frugal Knowledge Graph Construction with Local LLMs: A Zero-Shot Pipeline, Self-Consistency and Wisdom of Artificial Crowds](https://arxiv.org/abs/2604.11104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Pipeline Inference Optimization for MiMo-V2.5 Series: Pushing Hybrid SWA Efficiency to the Limit](https://arxiv.org/abs/2607.13095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,6 +82,7 @@
 | [Half the Experts, All the Code: One-Shot Domain Pruning of Mixture-of-Experts LLMs for Coding](https://arxiv.org/abs/2607.16721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](https://arxiv.org/abs/2606.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment](https://arxiv.org/abs/2612.19629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hardware–Software–Formalism Co-Design for Structurally Self-Evolving Neuromorphic Machines: Reconfigurable Micro-ISAs, Dynamic Routing, and Competitive Wall-Plug Energy Accounting](https://doi.org/10.17613/pg5bv-ftb33) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning](https://arxiv.org/abs/2611.38620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts](https://doi.org/10.1145/3767308.3835205) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Harnessing Routing Foresight for Micro-step-level MoE load balancing in RL Post-training](https://arxiv.org/abs/2606.11867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [K-EXAONE 2.0 Technical Report](https://arxiv.org/abs/2608.04505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [K-EXAONE Technical Report](https://arxiv.org/abs/2601.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-Constrained Shape Optimization with a Mixture-of-Experts Neural Operator for High-Confidence Design](https://arxiv.org/abs/2607.09763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency](https://arxiv.org/abs/2603.17102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://arxiv.org/abs/2612.13730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KVShareArena: KV-Cache Reuse Across Contexts and Model Checkpoints](https://arxiv.org/abs/2609.10266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

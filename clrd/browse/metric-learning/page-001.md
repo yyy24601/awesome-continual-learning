@@ -169,6 +169,7 @@
 | [Automated Palynological Analysis System: Integrating Deep Metric Learning, Detection and Classification in Bright Field Microscopy](https://arxiv.org/abs/2604.16743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Euclidean: A Conceptual Review of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning](https://doi.org/10.30958/ajs.13-4-4) | 2026 | Athens Journal of Sciences | — | — | Metadata verified | metadata_api |
 | [BLENDER: Blended Text Embeddings and Diffusion Residuals for Intra-Class Image Synthesis in Deep Metric Learning](https://arxiv.org/abs/2601.20246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2612.30511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBIR Indonesian Traditional Attire: Multi-Feature Fusion &amp; Deep Metric Learning](https://doi.org/10.24433/co.7316470.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Channel-Informed Neural Network for Physical Layer Key Generation](https://doi.org/10.1109/milcom67113.2026.11820169) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cluster Purge Loss: Structuring Transformer Embeddings for Equivalent Mutants Detection](https://doi.org/10.5220/0014451700004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [CodeFormer++: Blind Face Restoration Using Deformable Registration and Deep Metric Learning](https://arxiv.org/abs/2510.04410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combined Hyperbolic and Euclidean Soft Triple Loss Beyond the Single Space Deep Metric Learning](https://arxiv.org/abs/2510.05643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing Contrastive and Triplet Loss: Variance Analysis and Optimization Behavior](https://arxiv.org/abs/2510.02161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Deep Metric Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2509.12540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

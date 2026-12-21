@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning from Variation for Open-Domain Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=g9vhU6LEl9) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning Task-Invariant Properties via Dreamer: Enabling Efficient Policy Transfer for Quadruped Robots](https://doi.org/10.1109/icra57385.2026.11697167) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Discover at Test Time](https://proceedings.mlr.press/v306/yuksekgonul26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning to Manage Memory for Domain Incremental Learning via Adaptive Replay](https://openreview.net/forum?id=cG1GoJCyXp) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [ViSurf: Visual Supervised-and-Reinforcement Fine-Tuning for Large Vision-and-Language Models](https://proceedings.mlr.press/v306/liu26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VSCD: Video-based Scene Change Detection in Unaligned Scenes](https://proceedings.mlr.press/v306/yoon26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [WAVE: Optimal-Transport-based Domain-Incremental Learning and Generalization for Cross-Subject EEG Decoding](https://openreview.net/forum?id=JZEQ8LEIcT) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8cbcfde8edbe295ab6f83adb03a2e20f-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

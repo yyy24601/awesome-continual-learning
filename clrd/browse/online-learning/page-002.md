@@ -146,6 +146,7 @@
 | [An Efficient Black-Box Reduction from Online Learning to Multicalibration, and a New Route to $Φ$-Regret Minimization](https://arxiv.org/abs/2604.19592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Predictive Sliding-Mode Control Framework for Stable and Energy-Efficient Connected Truck Platooning](https://doi.org/10.26599/jicv.2026.9210114) | 2026 | Journal of Intelligent and Connected Vehicles | — | — | Metadata verified | metadata_api |
 | [An Exponential Deterministic--Randomized Gap in ERM-Oracle Complexity for Thresholds on an Unknown Order](https://arxiv.org/abs/2609.10196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Annotation-free Online Adaption for Sensor-based Hand-Signal Recognition in Crane Operations](https://doi.org/10.66408/sasbe.2026.27067) | 2026 | Proceedings of Smart and Sustainable Built Environment Conference Series | — | — | Metadata verified | metadata_api |
 | [Anomaly Detection in Networked Bandits](https://doi.org/10.1109/tsp.2025.3649010) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Learning Approach for Two-Player Zero-Sum Linear Quadratic Games](https://arxiv.org/abs/2604.02619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Antecedents of Online Learning](https://doi.org/10.4324/9781003623601-3) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Beyond Decision Boundaries: Relational Geometry Attacks on Contrastive Embedding Manifolds](https://arxiv.org/abs/2608.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Monotonicity: Stochastic Online Optimization under Semi-Bandit Feedback](https://arxiv.org/abs/2611.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors](https://arxiv.org/abs/2606.25527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Retrieval: Scaffolding Children&#x27;s Online Learning](https://arxiv.org/abs/2609.15568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

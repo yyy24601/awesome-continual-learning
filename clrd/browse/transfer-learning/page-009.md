@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Volumetric Optical Scattering Neural Networks](https://arxiv.org/abs/2605.13177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VQ-VAD: Vector-quantized Motion Representation Learning for Human-centric Video Anomaly Detection](https://arxiv.org/abs/2608.05069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Waste Image Classification Using EfficientNet-B3 Transfer Learning with Non-Waste Rejection](https://doi.org/10.32877/bt.v9i2.4408) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
+| [Wear Classification of Abrasive Flap Wheels using a Hierarchical Deep Learning Approach](https://arxiv.org/abs/2603.12852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Makes Graph Unified? Principles and Generative Sliding-Window Transformer for Graph Foundation Models](https://arxiv.org/abs/2607.27966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Tracks Hard-Negative Transfer? A Study of Lexical and Semantic Signals](https://arxiv.org/abs/2603.20990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models](https://arxiv.org/abs/2611.35605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Adaptation Hurts: Split Sensitivity and Person-Level Negative Transfer in Federated Wearable Onboarding](https://arxiv.org/abs/2609.27819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting](https://arxiv.org/abs/2611.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Data-driven inventory management for new products: An adjusted Dyna-$Q$ approach with transfer learning](https://arxiv.org/abs/2501.08109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Optimization and Transfer Learning for Cellular Network Antenna Configurations](https://arxiv.org/abs/2504.00825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Efficient Challenges in Visual Inductive Priors: A Retrospective](https://arxiv.org/abs/2506.08612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Efficient Deep Operator Network for Unsteady Flow: A Multi-Fidelity Approach with Physics-Guided Subsampling](https://arxiv.org/abs/2503.17941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Efficient Hate Speech Detection via Cross-Lingual Nearest Neighbor Retrieval with Limited Labeled Data](https://arxiv.org/abs/2505.14272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Fusion of Deep Learned Molecular Embeddings for Property Prediction](https://doi.org/10.1021/acs.jcim.5c01728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Brain Net: An Optimized Deep Learning Model for Brain tumor Detection in MRI Images Using EfficientNetB0 and ResNet50 with Transfer Learning](https://arxiv.org/abs/2507.07011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-ray Classification](https://arxiv.org/abs/2505.23595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Convolutional Neural Networks for Palm Fruit Maturity Classification](https://arxiv.org/abs/2502.20223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake Detection of Face Images based on a Convolutional Neural Network](https://arxiv.org/abs/2503.11389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning-Based Transfer Learning for Classification of Cassava Disease](https://doi.org/10.5753/eniac.2024.244378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning-Powered Classification of Thoracic Diseases in Chest X-Rays](https://arxiv.org/abs/2501.14279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

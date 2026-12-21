@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PALoRA: Projection-Adaptive LoRA for Preserving Reasoning in Large Language Models](https://arxiv.org/abs/2605.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of Large-Scale Pretrained Diffusion Models for Medical Image Segmentation](https://doi.org/10.21203/rs.3.rs-11890284/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Parameter-Efficient Adaptation of Multilingual Pretrained Speech Models Under Extreme Data Scarcity: A Systematic Scaling and Representation Stability Study](https://doi.org/10.3390/app162412211) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [Parameter-Efficient Adaptation of Pre-Trained Vision Foundation Models for Active and Passive Seismic Data Denoising](https://arxiv.org/abs/2605.10953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of Qwen3-VL for Handwritten Mathematical Expression Recognition](https://arxiv.org/abs/2611.27208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of SAM 3 for Automated ITV Generation from 4DCT Images](https://arxiv.org/abs/2606.15604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of SAM3 for Prompt-Driven Surgical Concept Segmentation](https://arxiv.org/abs/2607.23694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net](https://arxiv.org/abs/2612.22134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Parameter-Efficient Adaptation of Self-supervised Vision Backbones Survives Distribution Shift in Radar Micro-Doppler HAR](https://arxiv.org/abs/2611.25874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -16,6 +22,7 @@
 | [Parameter Efficient Fine-tuning for Domain-specific Gastrointestinal Disease Recognition](https://arxiv.org/abs/2604.10451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Fine-Tuning for Medical Text Summarization: A Comparative Study of Lora, Prompt Tuning, and Full Fine-Tuning](https://doi.org/10.5121/csit.2026.160601) | 2026 | NLP &amp;amp; Text Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Fine-Tuning for Spiking Point Cloud Models](https://arxiv.org/abs/2607.29048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-efficient fine-tuning method for large language models in ear-nose-throat assisted diagnosis based on anchor-enhanced merge-reset incremental tuning framework and coupled decomposed adapter](https://doi.org/10.1117/12.3142751) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Parameter-efficient fine-tuning of a billion-parameter vision model improves dairy cattle behavior classification under a 1:98 train-to-test ratio](https://doi.org/10.21203/rs.3.rs-11307306/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Parameter-Efficient Fine-Tuning of DINOv2 for Large-Scale Font Classification](https://arxiv.org/abs/2602.13889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Fine-Tuning of Foundation Models for Liver Tumor Segmentation in CT](https://doi.org/10.1117/12.3087835) | 2026 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](https://arxiv.org/abs/2609.23466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSRA: Training-Free Probing of Representation Sensitivity for Efficient LoRA Rank Allocation](https://arxiv.org/abs/2607.09757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RW-LoRA: Communication-Efficient Decentralized LoRA Fine-Tuning via Random Walks](https://arxiv.org/abs/2609.00078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain](https://arxiv.org/abs/2605.08589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE-PAIR: Source-Pretrained Routed Residual Adaptation for Sparse-Feedback Recommendation](https://arxiv.org/abs/2611.09728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE-QA: Semantic-Aware, Grounded Evaluation for Closed-Context Question Answering on SQuAD 2.0](https://arxiv.org/abs/2611.16300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia](https://arxiv.org/abs/2603.19931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SALT: State-Aligned Low-Rank Transfer for Single-Temporal Cross-Dataset Structural Localization in Remote Sensing](https://arxiv.org/abs/2611.17077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAM3-LoRA: Parameter-Efficient Adaptation of a Concept-Promptable Foundation Model for Multi-Class Structural Defect Segmentation](https://arxiv.org/abs/2609.00469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

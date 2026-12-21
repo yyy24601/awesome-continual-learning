@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Manifold Fairness: Enforcing Geometric Invariance in Representation Learning](https://arxiv.org/abs/2601.03032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://doi.org/10.1109/tbiom.2026.3738547) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination](https://arxiv.org/abs/2610.38314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +22,7 @@
 | [Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys](https://doi.org/10.1038/s41598-026-77390-z) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Comparing Corrupted Constrained Learning Problems](https://arxiv.org/abs/2608.25745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of Image Processing Models in Quark Gluon Jet Classification](https://doi.org/10.1088/1402-4896/aea827) | 2026 | Physica Scripta | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Competências socioemocionais e campos de experiência: o que a BNCC quer ensinar às crianças? WHAT DOES THE BNCC (BRAZILIAN NATIONAL CURRICULUM BASE) AIM TO TEACH CHILDREN?](https://periodicos.unesc.net/ojs/index.php/lendu/article/view/11084) | 2026 | Revista Linguagem, Ensino e Educação - Lendu | — | — | Metadata verified | metadata_api |
 | [ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval](https://arxiv.org/abs/2604.20358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conflict Management in Autonomous Radio Access Networks: A Lifecycle Perspective from SON to AI-Native 6G](https://arxiv.org/abs/2611.38917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,6 +157,7 @@
 | [FunPRM: Function-as-Step Process Reward Model with Meta Reward Correction for Code Generation](https://arxiv.org/abs/2601.22249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Future Mining: Learning for Safety and Security](https://doi.org/10.1109/comsnets67989.2026.11418131) | 2026 | 18th International Conference on COMmunication Systems and NETworks (COMSNETS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [G2MAF: Test-Time Gradient Guidance for Multi-Agent Flow Policies](https://arxiv.org/abs/2609.31286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GCSL from Pixels: Geometric Regularization for Navigable Visual Goal Spaces](https://arxiv.org/abs/2612.29731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeM-EA: A Generative and Meta-learning Enhanced Evolutionary Algorithm for Streaming Data-Driven Optimization](https://doi.org/10.1145/3795101.3805285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Operator Learning with MNO Networks](https://arxiv.org/abs/2604.01961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Guarantees on Data-Driven Tuning of Gradient Descent with Langevin Updates](https://arxiv.org/abs/2604.13130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Integrating Meta-Features with Knowledge Graph Embeddings for Meta-Learning](https://arxiv.org/abs/2603.19888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integration of Deep Reinforcement Learning and Agent-based Simulation to Explore Strategies Counteracting Information Disorder](https://arxiv.org/abs/2604.13047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent motor fault diagnosis under unseen operating conditions via multi-representation feature extraction and prototype-based meta-learning](https://doi.org/10.1177/10775463261516259) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
-| [Intelligent Three Level Learning Architecture for Autonomous UAV Swarms in Search and Rescue](https://arxiv.org/abs/2607.14093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interactive Inverse Reinforcement Learning of Interaction Scenarios via Bi-level Optimization](https://arxiv.org/abs/2605.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpolation of GEDI Biomass Estimates with Calibrated Uncertainty Quantification](https://arxiv.org/abs/2601.16834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Information Bottleneck for Task-Oriented Communication with Digital Modulation](https://arxiv.org/abs/2209.10382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Information Bottleneck for Deep Multi-View Subspace Clustering](https://doi.org/10.1109/tip.2023.3246802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Information Recovery in Wireless Networks](https://doi.org/10.3390/s23146347) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Short Blocklength Wiretap Channel Codes via Deep Learning: Design and Performance Evaluation](https://arxiv.org/abs/2206.03477) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

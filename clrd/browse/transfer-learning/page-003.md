@@ -138,6 +138,7 @@
 | [CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection](https://arxiv.org/abs/2612.24561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CF-LoRA: Decoupled Factor Aggregation and Adaptation-Aware Client Clustering for Federated LoRA Fine-Tuning](https://arxiv.org/abs/2609.36986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel-Free Human Activity Recognition via Inductive-Bias-Aware Fusion Design for Heterogeneous IoT Sensor Environments](https://arxiv.org/abs/2604.21369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies](https://arxiv.org/abs/2612.30271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chebyshev-Augmented One-Shot Transfer Learning for PINNs on Nonlinear Differential Equations](https://arxiv.org/abs/2605.01634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHUQUR O‘QITISH MODELLARI YORDAMIDA KO‘Z TUBI TASVIRLARI BO‘YICHA DIABETIK RETINOPATIYA DARAJASINI BAHOLASH](https://al-fargoniy.uz/index.php/journal/article/view/1483) | 2026 | Потомки Аль-Фаргани | — | — | Metadata verified | metadata_api |
 | [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,6 +149,7 @@
 | [Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models](https://arxiv.org/abs/2605.07194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning](https://arxiv.org/abs/2606.17591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLRNet: Targetless Extrinsic Calibration for Camera, Lidar and 4D Radar Using Deep Learning](https://doi.org/10.1109/tiv.2026.3750779) | 2026 | IEEE Transactions on Intelligent Vehicles | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Clustering based Pseudo Labeling Strategy for Class Incremental Unsupervised Domain Adaptation](https://arxiv.org/abs/2612.29888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Clustering-Enhanced Domain Adaptation for Cross-Domain Intrusion Detection in Industrial Control Systems](https://arxiv.org/abs/2604.12183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CNN-Based Retinal OCT Classification: Research Gap Analysis and a From-Scratch Baseline, ED126-A](https://arxiv.org/abs/2611.02114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Cross-Domain Offshore Wind Power Forecasting: Transfer Learning Through Meteorological Clusters](https://doi.org/10.1017/eds.2026.10055) | 2026 | Environmental Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross domain Persistent Monitoring for Hybrid Aerial Underwater Vehicles](https://doi.org/10.1109/cros69211.2026.11565775) | 2026 | Brazilian Conference on Robotics (CROS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Transfer of Hyperspectral Foundation Models](https://arxiv.org/abs/2604.26478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Transfer with Particle Physics Foundation Models: From Jets to Neutrino Interactions](https://arxiv.org/abs/2604.12364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

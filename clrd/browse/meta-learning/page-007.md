@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Trapped by Their Own Rollouts: Understanding Aggregation--Rollout Feedback in Federated On-Policy Distillation](https://arxiv.org/abs/2609.32573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trends in AI and Human-AI Interaction in Clinical Trials -- A Hybrid Human-AI Exploration](https://arxiv.org/abs/2605.29096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust, Don&#x27;t Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust Region Continual Learning as an Implicit Meta-Learner](https://arxiv.org/abs/2602.02417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UCLIR: Unsupervised Continual Learning using Independent Representations](https://arxiv.org/abs/2611.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNATE: UNsupervised ATomic Embedding for crystal structures property prediction](https://arxiv.org/abs/2605.25866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-aware Multi-fidelity Closure via Conditional Normalizing Flows](https://arxiv.org/abs/2606.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference](https://arxiv.org/abs/2602.04596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Generalization Requires Universal Induction](https://arxiv.org/abs/2609.34458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,6 +37,7 @@
 | [When Complexity Becomes Elementary: How Intelligence Evolves by Transforming the Fundamental Units of Its Own Reasoning](https://doi.org/10.5281/zenodo.24973587) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Labels Are Scarce: Rethinking GitHub Issue Classification](https://arxiv.org/abs/2612.04975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques](https://arxiv.org/abs/2612.30534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where, How, and When: Query-Guided Grounding for Video Understanding](https://arxiv.org/abs/2610.21422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://doi.org/10.1109/cicn70047.2026.11594255) | 2026 | IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Which Tasks Survive Self-Supervised Learning?](https://arxiv.org/abs/2609.38393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Efficient Visual Appearance Optimization by Learning from Prior Preferences](https://doi.org/10.1145/3746059.3747622) | 2025 | Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Elevating Intrusion Detection and Security Fortification in Intelligent Networks through Cutting-Edge Machine Learning Paradigms](https://doi.org/10.1038/s41598-025-23754-w) | 2025 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Embodied Intelligence: The Key to Unblocking Generalized Artificial Intelligence](https://arxiv.org/abs/2505.06897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Supervised Hierarchical Graph Clustering for Speaker Diarization](https://doi.org/10.1109/taslpro.2025.3525967) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [End-to-End Test-Time Training for Long Context](https://arxiv.org/abs/2512.23675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced geometry prediction in laser directed energy deposition using meta-learning](https://arxiv.org/abs/2512.22241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Fractional Gradient Descent with Learned Optimizers](https://arxiv.org/abs/2510.18783) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Robot Navigation Policies with Task-Specific Uncertainty Managements](https://arxiv.org/abs/2505.13837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropic learning enables skilful forecasts of ENSO phase at up to two years lead time](https://arxiv.org/abs/2503.01412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Episode-specific Fine-tuning for Metric-based Few-shot Learners with Optimization-based Training](https://arxiv.org/abs/2506.17499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

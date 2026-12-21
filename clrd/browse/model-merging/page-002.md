@@ -180,6 +180,7 @@
 | [Functionality-Oriented LLM Merging on the Fisher–Rao Manifold](https://arxiv.org/abs/2603.04972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Similarity Metric for Neural Networks: Overcoming Parametric Ambiguity via Activation Region Analysis](https://arxiv.org/abs/2604.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fundamentele uitdagingen van incrementeel in-weight leren in kaart gebracht op weg naar echt voortdurend leren](https://lirias.kuleuven.be/handle/20.500.12942/797814) | 2026 | Lirias | — | — | Metadata verified | metadata_api |
+| [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/abs/2612.30663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing the Geometry of Model Merging Through Frechet Averages](https://arxiv.org/abs/2604.27155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric predictors of heterogeneous model merging (mean-width expansion Δw and tidal stripping)](https://doi.org/10.17605/osf.io/e3u2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training](https://arxiv.org/abs/2605.09608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

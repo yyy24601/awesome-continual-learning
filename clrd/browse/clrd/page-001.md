@@ -21,6 +21,7 @@
 | [All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Analyzing and Internalizing Complex Policy Documents for LLM Agents](https://doi.org/10.18653/v1/2026.acl-long.767) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning](https://doi.org/10.18653/v1/2026.findings-acl.1287) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An Optimal Transport-driven Approach for Cultivating Latent Space in Online Incremental Learning](https://doi.org/10.1109/cvpr54509.2026.01015) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [ANTIC: Adaptive Neural Temporal In-situ Compressor](https://proceedings.mlr.press/v306/cranganore26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | SIGIR | A | A&#42; | Conflict | metadata_api |
 | [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | SIGIR | A | A&#42; | Conflict | metadata_api |
@@ -203,4 +204,3 @@
 | [LCA: Local Classifier Alignment for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cf427ba6643464db0feae58734adb00c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization](https://doi.org/10.18653/v1/2026.acl-long.2088) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning from Research: Toward Lifelong Agent Harness Evolution](https://openreview.net/forum?id=2OlT5tjxRq) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning from Variation for Open-Domain Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=g9vhU6LEl9) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |

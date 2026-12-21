@@ -4,11 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Evaluation Framework for Trustworthy Large Language Models, Agentic AI, and Multimodal Systems](https://arxiv.org/abs/2609.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Hierarchical Multi-Task Multi-Fidelity Framework for Data-Efficient Surrogate Modeling in Manufacturing](https://arxiv.org/abs/2603.09842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Perspective on Conformal Prediction and Wasserstein Distributionally Robust Optimization for Uncertainty Quantification](https://arxiv.org/abs/2608.29789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Point-and-Interval Prediction Model for Dam Seepage Discharge Based on HBA-SBL](https://doi.org/10.3390/app162412208) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [A Unified Theory of Conditional Coverage in Conformal Prediction with Applications](https://arxiv.org/abs/2605.11602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Uncertainty-Aware Back-End for Speaker Verification: Scoring, Normalization, and Calibration](https://arxiv.org/abs/2609.01221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Variance-Based Gaussian Framework for Sequential and Batch Design of Computer Experiments](https://doi.org/10.5269/bspm.86234) | 2026 | Boletim da Sociedade Paranaense de Matemática | — | — | Metadata verified | metadata_api |
 | [AURA: Adaptive Uncertainty-Routed Analysis for Email Threat Detection](https://arxiv.org/abs/2609.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHealth: An Uncertainty-Aware Multi-Agent System for Autonomous Health Data Modeling](https://arxiv.org/abs/2602.01078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated HER2 scoring with uncertainty quantification using lensfree holography and deep learning](https://doi.org/10.34133/bmef.0278) | 2026 | BME Frontiers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -46,6 +49,7 @@
 | [Bayesian NB-GARMA Count Time Series](https://doi.org/10.5281/zenodo.24457307) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Neural Networks and Conventional Machine Learning for High-Entropy Alloy Phase Classification under Alloy-System Validation](https://doi.org/10.5281/zenodo.25036483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Optimization of a Multi-Product Chemical Reactor Using Composite Models and Partial Physics Knowledge](https://arxiv.org/abs/2606.08611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Physics-Informed Neural Networks in Fire Front Prediction](https://arxiv.org/abs/2612.30068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bayesian Rate Inference for Sequence Motif Dynamics in Systems of Reactive Nucleic Acids](https://arxiv.org/abs/2604.25701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures](https://doi.org/10.1063/5.0349150) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Scattering: A Principled Baseline for Uncertainty on Image Data](https://arxiv.org/abs/2603.20908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies](https://arxiv.org/abs/2611.26855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [coherentSurv: Coherent Survival Modelling and Dynamic Forecasting for Recurrent and Terminal Events in R and Python](https://arxiv.org/abs/2611.32075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COINS: Any-Stage-Valid and Utility-Oriented Sequential Conformal Prediction](https://arxiv.org/abs/2609.07112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Weighting with Pessimistic Critic for Mitigating Overestimation in Off-Policy Reinforcement Learning](https://arxiv.org/abs/2607.26509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collective energy transport in the Schwinger model from tensor networks](https://arxiv.org/abs/2612.09134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combining gravitational wave search pipelines to find subthreshold signals in GWTC-5.0](https://doi.org/10.1103/x9zk-lszn) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoMet: Context and Multiplicity Decomposition for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2606.32012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

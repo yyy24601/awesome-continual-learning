@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [(MGS)$^2$-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization](https://arxiv.org/abs/2602.10704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mimicking Volatilities under Marginal Constraints via $q_x$-Bass Martingales: A Parallel Computing Approach](https://arxiv.org/abs/2610.31825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MindLoom: Composing Thought Modes for Frontier-Level Reasoning Data Synthesis](https://arxiv.org/abs/2605.21630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIND: Monge Inception Distance for Generative Models Evaluation](https://arxiv.org/abs/2605.06797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the Gaps: Multi-Robot Feedback-Driven Ergodic Coverage in Unknown Environments](https://arxiv.org/abs/2605.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the Residual Gap: Probabilistic Downscaling under Real-World Bias](https://arxiv.org/abs/2606.30821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport](https://arxiv.org/abs/2605.08705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits](https://arxiv.org/abs/2611.38654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Private Estimation of Smooth Optimal-Transport Maps](https://arxiv.org/abs/2606.04683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax rates for estimating optimal transport distances with vanishing separation](https://arxiv.org/abs/2611.37713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +203,4 @@
 | [Ordinal Prompt-Regularized Graph Optimal Transport for Image Ordinal Estimation](https://doi.org/10.1109/mis.2024.3519586) | 2026 | IEEE Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Ordinary differential equations for regularized variational problems involving semi-discrete optimal transport](https://arxiv.org/abs/2604.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonal Decomposition of Discretization-Induced Transport-Information Cost under Rank-Deficient Parametrizations](https://arxiv.org/abs/2605.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTAP: Structure-Aware Optimal Transport for Evaluating Planning and Execution in Agent Trajectories](https://arxiv.org/abs/2607.17082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-BLS: Optimal-Transport-based Backbone Layer Selection for Frozen DINOv3 in Cross-Domain Few-Shot Segmentation](https://arxiv.org/abs/2611.15187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models](https://arxiv.org/abs/2606.31026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-CAL: Optimal-Transport-Guided Adaptive Sample Selection for Efficient Visual Learning](https://arxiv.org/abs/2610.41677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification](https://arxiv.org/abs/2606.19838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-DETECT: Optimal Transport-Driven Attack Detection in Cyber-Physical Systems](https://arxiv.org/abs/2603.16588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-Drive: Out-of-Distribution Off-Road Traversable Area Segmentation via Optimal Transport](https://arxiv.org/abs/2601.09952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data](https://arxiv.org/abs/2607.28014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-FlowRec: Optimal Transport-Guided Multi-Bridge Flow for Multimodal Sequential Recommendation](https://arxiv.org/abs/2610.16038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

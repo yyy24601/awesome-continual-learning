@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Statistical Learning: Supervised Learning of Statistical Estimators](https://arxiv.org/abs/2502.12088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaSTH-Sleep: Towards Effective Few-Shot Sleep Stage Classification for Health Management with Spatial-Temporal Hypergraph Enhanced Meta-Learning](https://arxiv.org/abs/2505.17142) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-SurDiff: Classification Diffusion Model Optimized by Meta Learning is Reliable for Online Surgical Phase Recognition](https://arxiv.org/abs/2506.14181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaSym: A Symplectic Meta-learning Framework for Physical Intelligence](https://arxiv.org/abs/2502.16667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaTPT: Meta Test-time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2512.12268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaVLA: Unified Meta Co-training For Efficient Embodied Adaption](https://arxiv.org/abs/2510.05580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaXCR: Reinforcement-Based Meta-Transfer Learning for Cross-Lingual Commonsense Reasoning](https://arxiv.org/abs/2503.06531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MH-1M: A 1.34 Million-Sample Comprehensive Multi-Feature Android Malware Dataset for Machine Learning, Deep Learning, Large Language Models, and Threat Intelligence Research](https://arxiv.org/abs/2511.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIMIC: Integrating Diverse Personality Traits for Better Game Testing Using Large Language Model](https://doi.org/10.1109/ase63991.2025.00012) | 2025 | 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [A Cost-Sensitive Meta-Learning Strategy for Fair Provider Exposure in Recommendation](https://arxiv.org/abs/2401.13566) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active learning for efficient annotation in precision agriculture: a use-case on crop-weed semantic segmentation](https://arxiv.org/abs/2404.02580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Mental Health Prediction Tasks for Cross-lingual Learning via Meta-Training and In-context Learning with Large Language Model](https://arxiv.org/abs/2404.09045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing Extrapolative Predictions of Material Properties through Learning to Learn](https://arxiv.org/abs/2404.08657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agnostic Sharpness-Aware Minimization](https://arxiv.org/abs/2406.07107) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Lightweight Randomized Nonlinear Dictionary Learning Method using Random Vector Functional Link](https://arxiv.org/abs/2402.03833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Alzheimer&#x27;s Magnetic Resonance Imaging Classification Using Deep and Meta-Learning Models](https://arxiv.org/abs/2405.12126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Moreau Envelope Approach for LQR Meta-Policy Estimation](https://doi.org/10.1109/cdc56724.2024.10885883) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Novel Benchmark for Few-Shot Semantic Segmentation in the Era of Foundation Models](https://arxiv.org/abs/2401.11311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Strong Baseline for Molecular Few-Shot Learning](https://arxiv.org/abs/2404.02314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

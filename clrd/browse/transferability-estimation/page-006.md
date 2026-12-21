@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-supervised Tumor Segmentation through Layer Decomposition](https://arxiv.org/abs/2109.03230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://doi.org/10.24251/hicss.2021.851) | 2021 | Proceedings of the Annual Hawaii International Conference on System Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Similarity of Classification Tasks](https://arxiv.org/abs/2101.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Target Model Agnostic Adversarial Attacks with Query Budgets on Language Understanding Models](https://arxiv.org/abs/2106.07047) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Fingerprinting for Meta Learning in Biomedical Image Analysis](https://arxiv.org/abs/2107.03949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Sensor Data Abstraction of Autonomous Vehicle Perception Systems](https://doi.org/10.1109/isc253183.2021.9562912) | 2021 | IEEE International Smart Cities Conference (ISC2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferability Estimation for Semantic Segmentation Task](https://arxiv.org/abs/2109.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Node Regression Applied to Spreading Prediction](https://doi.org/10.25088/complexsystems.30.4.457) | 2021 | Complex Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Why Do Self-Supervised Models Transfer? Investigating the Impact of Invariance on Downstream Tasks](https://arxiv.org/abs/2111.11398) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

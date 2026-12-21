@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SyncDiff: Diffusion-based Talking Head Synthesis with Bottlenecked Temporal Visual Prior for Improved Synchronization](https://arxiv.org/abs/2503.13371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Co-Design of Communication, Computing, and Control for Edge-Enabled Industrial Cyber-Physical Systems](https://arxiv.org/abs/2503.08661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Low-Label Semantic Communication With Self-Supervised Learning](https://arxiv.org/abs/2505.19940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Semantic Compression for Localization at the Network Edge](https://arxiv.org/abs/2504.18317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [An inverse modeling method to estimate undertain spatial configurations from 2d information and time-based visual discriminations](https://doi.org/10.52842/conf.caadria.2023.1.261) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate information maximization for bandit games](https://arxiv.org/abs/2310.12563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Refining Underlying Information Framework for Monaural Speech Enhancement](https://arxiv.org/abs/2312.11201) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A robust estimator of mutual information for deep learning interpretability](https://doi.org/10.1088/2632-2153/acc444) | 2023 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety-Oriented Routing Analysis of Mixtral MoE Under Benign and Harmful Prompts](https://arxiv.org/abs/2605.24270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sage S2.1 Flash Technical Report](https://arxiv.org/abs/2611.21072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Saliency-Aware Regularized Quantization Calibration for Large Language Models](https://arxiv.org/abs/2605.05693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Saliency-Guided Scale-Adaptive UAV Infrared Image Instance Segmentation](https://doi.org/10.3390/drones10120939) | 2026 | Drones | — | — | Metadata verified | metadata_api |
 | [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAMoE-VLA: A Scene Adaptive Mixture-of-Experts Vision-Language-Action Model for Autonomous Driving](https://arxiv.org/abs/2603.08113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,6 +124,7 @@
 | [Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts](https://arxiv.org/abs/2612.03136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpecMoE: A Fast and Efficient Mixture-of-Experts Inference via Self-Assisted Speculative Decoding](https://doi.org/10.1145/3770743.3803936) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SpecMoE: Spectral Mixture-of-Experts Foundation Model for Cross-Species EEG Decoding](https://arxiv.org/abs/2603.16739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SP-ECO: Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding](https://arxiv.org/abs/2612.16465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [SpecPhys-MoE: Robust Monocular Depth Estimation via HVI-FFT Integration and Scene-Prior-Guided Experts](https://doi.org/10.1145/3862739.3863239) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [SpecPrefetch: Parameter-Efficient Expert Prefetching for Sparse MoE Foundation Models](https://arxiv.org/abs/2607.24787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpecTrack: Spectral Prompt Guided Adaptive Experts for Multispectral Object Tracking](https://arxiv.org/abs/2607.05988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TensorLDM: A Component-Wise Latent Diffusion Model for Volumetric DTI Reconstruction from Sparse DWIs](https://arxiv.org/abs/2606.25545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TerraceMoE: A Cost Model for Hierarchical MoE All-to-All Communication](https://arxiv.org/abs/2608.27874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget](https://arxiv.org/abs/2608.00916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEXAS: Task-Expert-Aware Supervision for Downstream Mixture-of-Experts LLM Adaptation](https://arxiv.org/abs/2608.06396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-Conditioned Multi-Expert Regression Framework for Fully Automated Multi-Abutment Design](https://arxiv.org/abs/2604.09047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation](https://arxiv.org/abs/2611.39830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ThAME: 3D Memory-Enabled Heterogeneous Accelerator for LLM Mixture of Experts](https://arxiv.org/abs/2607.17074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

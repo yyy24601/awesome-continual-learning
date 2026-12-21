@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware](https://arxiv.org/abs/2606.21868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WoE Wrote It? Watermarking Mixture-of-Experts LLMs for Black-Box Text Provenance](https://arxiv.org/abs/2608.29151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World-Ego Modeling for Embodied Video Generation in Long-Horizon Navigation-Manipulation Tasks](https://arxiv.org/abs/2605.19957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control](https://arxiv.org/abs/2607.03964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WPG-MoE: Weak-Prior-Guided Dense Mixture-of-Experts for User-Level Social Media Depression Detection](https://arxiv.org/abs/2607.04350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://doi.org/10.21203/rs.3.rs-11961883/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Xiaomi-TabLDM: A Tabular Foundation Model Technical Report](https://arxiv.org/abs/2609.03880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

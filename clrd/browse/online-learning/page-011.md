@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards a Systems Theory of Algorithms](https://doi.org/10.1109/lcsys.2024.3406943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fast Safe Online Reinforcement Learning via Policy Finetuning](https://arxiv.org/abs/2412.04426) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trading Volume Maximization with Online Learning](https://arxiv.org/abs/2405.13102) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer-based Adversarial Poisoning Attacks for Online (MIMO-)Deep Receviers](https://arxiv.org/abs/2409.02430) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UDCR: Unsupervised Aortic DSA/CTA Rigid Registration Using Deep Reinforcement Learning and Overlap Degree Calculation](https://arxiv.org/abs/2403.05753) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling Statistical Significance of Online Regression over Multiple Datasets](https://doi.org/10.1109/mipr62202.2024.00051) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VAAD: Visual Attention Analysis Dashboard applied to e-Learning](https://arxiv.org/abs/2405.20091) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Value-based Proactive Caching for Sensing Data in Vehicular Networks: An Operator&#x27;s Perspective](https://arxiv.org/abs/2408.05996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Virtual Reality in Teacher Education: Insights from Pre-Service Teachers in Resource-limited Regions](https://arxiv.org/abs/2411.10225) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VT-MRF-SPF: Variable Target Markov Random Field Scalable Particle Filter](https://arxiv.org/abs/2404.18857) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wavelet-Like Transform-Based Technology in Response to the Call for Proposals on Neural Network-Based Image Coding](https://arxiv.org/abs/2403.05937) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Whack-a-mole Online Learning: Physics-Informed Neural Network for Intraday Implied Volatility Surface](https://arxiv.org/abs/2411.02375) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Online Reinforcement Learning is Causal](https://arxiv.org/abs/2403.04221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Online Learning for Time Series Prediction](https://arxiv.org/abs/1302.6927) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Optimal One Pass Large Scale Learning with Averaged Stochastic Gradient Descent](https://arxiv.org/abs/1107.2490) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online EM Algorithm for Latent Data Models](https://doi.org/10.1111/j.1467-9868.2009.00698.x) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A New Approximate Maximal Margin Classification Algorithm](http://www.jmlr.org/papers/volume2/gentile01a/gentile01a.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [A survey on online active learning](https://arxiv.org/ftp/arxiv/papers/2302/2302.08893.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Delayed labelling evaluation for data streams](https://link.springer.com/article/10.1007/s10618-019-00654-y) | Unknown | Unknown | — | — | Candidate | — |
-| [Efficient Online Evaluation of Big Data Stream Classifiers](https://dl.acm.org/doi/pdf/10.1145/2783258.2783372) | Unknown | Unknown | — | — | Candidate | — |
-| [Fast Anomaly Detection for Streaming Data](https://www.ijcai.org/Proceedings/11/Papers/254.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Issues in Evaluation of Stream Learning Algorithms](https://dl.acm.org/doi/pdf/10.1145/1557019.1557060) | Unknown | Unknown | — | — | Candidate | — |
-| [Online Clustering: Algorithms, Evaluation, Metrics, Applications and Benchmarking](https://dl.acm.org/doi/pdf/10.1145/3534678.3542600) | Unknown | Unknown | — | — | Candidate | — |
-| [Online Latent Dirichlet Allocation with Infinite Vocabulary](http://proceedings.mlr.press/v28/zhai13.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Optimal and Adaptive Algorithms for Online Boosting](http://proceedings.mlr.press/v37/beygelzimer15.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [StreamAI: Dealing with Challenges of Continual Learning Systems for Serving AI in Production](https://ieeexplore.ieee.org/abstract/document/10172871) | Unknown | Unknown | — | — | Candidate | — |

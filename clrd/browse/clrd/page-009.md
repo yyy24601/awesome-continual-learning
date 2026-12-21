@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Continual Learning has Perfect Memory and is NP-HARD](https://proceedings.mlr.press/v119/knoblauch20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Overcoming catastrophic forgetting by neuron-level plasticity control](https://arxiv.org/abs/1907.13322) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3751_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Podnet: Pooled outputs distillation for small-tasks incremental learning](https://arxiv.org/abs/2004.13513) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
+| [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Remind your neural network to prevent catastrophic forgetting](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/609_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reparameterizing convolutions for incremental multi-task learning without task interference](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3590_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reset-Free Lifelong Learning with Skill-Space Planning](https://arxiv.org/abs/2012.03548) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Residual Continual Learning](https://arxiv.org/abs/2002.06774) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Scalable and Order-robust Continual Learning with Additive Parameter Decomposition](https://arxiv.org/abs/1902.09432) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Semantic drift compensation for class-incremental learning](https://arxiv.org/abs/2004.00440) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Sequential Mastery of Multiple Visual Tasks: Networks Naturally Learn to Learn and Forget to Forget](https://arxiv.org/abs/1905.10837) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Side-tuning: a baseline for network adaptation via additive side networks](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1104_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Steady State Analysis of Episodic Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/69bfa2aa2b7b139ff581a806abf0a886-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task-Agnostic Online Reinforcement Learning with an Infinite Mixture of Gaussian Processes](https://proceedings.neurips.cc/paper_files/paper/2020/hash/47951a40efc0d2f7da8ff1ecbfde80f4-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -162,17 +175,15 @@
 | [Is Learning The N-Th Thing Any Easier Than Learning The First?](http://papers.nips.cc/paper/1034-is-learning-the-n-th-thing-any-easier-than-learning-the-first.pdf) | 1996 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [Explanation-Based Neural Network Learning for Robot Control](https://papers.nips.cc/paper/614-explanation-based-neural-network-learning-for-robot-control.pdf) | 1993 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | AdaNet: Adaptive Structural Learning of Artificial Neural Networks | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Adaptive Plasticity Improvement for Continual Learning | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | [AndroidControl-CL / Android-CL Benchmark](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
-| Annealing-based Label-Transfer Learning for Open World Object Detection | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | [&#96;BiC&#96;: Large Scale Incremental Learning. CVPR2019](https://arxiv.org/abs/1905.13260) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | Bilateral Memory Consolidation for Continual Learning | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| BMU-MoCo: Bidirectional Momentum Update for Continual Video-Language Modeling | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
 | Class-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Class Similarity Weighted Knowledge Distillation for Continual Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Cloud-Device Collaborative Adaptation to Continual Changing Environments in the Real-world | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | CoMFormer: Continual Learning in Semantic and Panoptic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | Unknown | ICML | A | A&#42; | Conflict | curated_label |
 | Continual Semantic Segmentation via Structure Preserving and Projected Feature Alignment | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | Continual Test-Time Domain Adaptation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | [&#91;&#42;&#42;CVPR&#x27;21 Workshop&#42;&#42;&#93; Continual learning in cross-modal retrieval](https://openaccess.thecvf.com/content/CVPR2021W/CLVision/Papers/Wang_Continual_Learning_in_Cross-Modal_Retrieval_CVPRW_2021_Paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
@@ -193,14 +204,3 @@
 | Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | GFM: Building Geospatial Foundation Models via Continual Pretraining | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Label-Efficient Online Continual Object Detection in Streaming Video | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
-| Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| Learning Multiple Dense Prediction Tasks from Partially Annotated Data | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Lifelong Graph Learning | Unknown | CVPR | A | A&#42; | Conflict | curated_label |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Continual Motion-Language Agents: LoRA Variants for Incremental Motion Understanding and Generation](https://arxiv.org/abs/2606.30266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Secure and Reliable PDDL Formalization of Large Language Models with Planner-in-the-Loop Feedback](https://doi.org/10.1109/isi69914.2026.11685833) | 2026 | IEEE International Conference on Intelligence and Security Informatics (ISI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Efficient Multimodal and Multilingual Opinion Extraction for STI: A QLoRA-Based Fine-Tuning Approach](https://arxiv.org/abs/2608.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs](https://arxiv.org/abs/2607.27122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Label-Efficient Geospatial Foundation Model Adaptation via Positive-Unlabeled Learning for Building Damage Mapping](https://arxiv.org/abs/2611.08561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports](https://arxiv.org/abs/2607.01908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Continual Learning with Semantic-Gradient Coherence](https://arxiv.org/abs/2612.16430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Specialized Generalists: A Multi-Task MoE-LoRA Framework for Domain-Specific LLM Adaptation](https://arxiv.org/abs/2601.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards the Next Frontier of LLMs, Training on Private Data: A Cross-Domain Benchmark for Federated Fine-Tuning](https://arxiv.org/abs/2605.13936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Unified Multi-task EEG Analysis with Low-Rank Adaptation](https://arxiv.org/abs/2604.25131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +88,7 @@
 | [When Does AI Supervision Help? A Role-Aware Study of Network Fraud Decision Management with Blockchain Auditability](https://arxiv.org/abs/2610.07434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks](https://arxiv.org/abs/2612.05231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Geometric View Synthesis Help Wine Label Retrieval? A Public One-Shot Benchmark Across Self-Supervised and Vision-Language Backbones](https://arxiv.org/abs/2609.33359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Parameter-Efficient Fine-Tuning Pay Off for Remote Sensing Image Captioning? A LoRA Study on BLIP-base with Reference-Based and Reference-Free Evaluation](https://doi.org/10.21203/rs.3.rs-12150607/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Adaptation for Camouflaged and Marine Animal Segmentation](https://arxiv.org/abs/2607.02708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Efficiency Leaks: Privacy Backdoor in Federated Language Model Fine-Tuning](https://arxiv.org/abs/2606.20553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Generative Augmentation Hurts: A Benchmark Study of GAN and Diffusion Models for Bias Correction in AI Classification Systems](https://arxiv.org/abs/2603.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [SVL-Adapter: Self-Supervised Adapter for Vision-Language Pretrained Models](https://arxiv.org/abs/2210.03794) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Texts as Images in Prompt Tuning for Multi-Label Image Recognition](https://arxiv.org/abs/2211.12739) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Understanding and Improving Visual Prompting: A Label-Mapping Perspective](https://arxiv.org/abs/2211.11635) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unified Vision and Language Prompt Learning](https://arxiv.org/abs/2210.07225) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unleashing the Power of Visual Prompting At the Pixel Level](https://arxiv.org/abs/2212.10556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Vision Transformers are Parameter-Efficient Audio-Visual Learners](https://arxiv.org/abs/2212.07983) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Visual Prompt Tuning](https://arxiv.org/abs/2203.12119) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Visual Query Tuning: Towards Effective Usage of Intermediate Representations for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2212.03220) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [VoP: Text-Video Co-operative Prompt Tuning for Cross-Modal Retrieval](https://arxiv.org/abs/2211.12764) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models](https://arxiv.org/abs/2206.08155) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Prompt for Vision-Language Models](https://doi.org/10.1007/s11263-022-01653-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

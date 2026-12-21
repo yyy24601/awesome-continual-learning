@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning What to Keep: Transfer-Aware Personal Skill Learning from User Feedback](https://arxiv.org/abs/2610.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning What to Transfer: Reasoning-Guided Multimodal Representation Learning for Cross-Domain Recommendation](https://arxiv.org/abs/2606.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning When to Transfer: Reinforcement Learning for Carbon-Footprint Modeling in New Manufacturing Domains](https://arxiv.org/abs/2610.18730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning Without Training](https://arxiv.org/abs/2602.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging biological sequence language models for taxonomic classification and regulatory engineering in non-model microbes](https://doi.org/10.3389/fmicb.2026.2024933) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
 | [Leveraging Convolutional Sparse Autoencoders for Robust Movement Classification from Low-Density sEMG](https://doi.org/10.1038/s41598-026-47492-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging High-Activity Post-Therapeutic I-131 Scans for Deep Learning Reconstruction of Extremely Sparse Planar Images in Differentiated Thyroid Cancer](https://arxiv.org/abs/2611.12044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,6 +71,7 @@
 | [Minimax optimal adaptive structured transfer learning through semi-parametric domain-varying coefficient model](https://arxiv.org/abs/2602.17967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax-Optimal Generalization Bounds for Smooth Deep Neural Networks Trained by (Stochastic) Gradient Descent](https://arxiv.org/abs/2606.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax-optimal Scaling Laws in Ridge Regression via Transfer Learning](https://arxiv.org/abs/2610.23337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimum-Sufficient Cross-Day iBCI Recalibration: Structured Affine Ladders, Low-Rank Input-Space Artifacts, and Prespecified Held-Out Evaluation](https://doi.org/10.5281/zenodo.25456936) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Mixed data-source transfer learning for a turbulence model augmented physics-informed neural network](https://doi.org/10.1017/dce.2026.10054) | 2026 | Data-Centric Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixture of Channel Experts: Static Sparse Supports with Input-Adaptive Mixing for Pointwise Projections](https://arxiv.org/abs/2608.23794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Experts with Token-Level Cross-Attention Fusion for Implicit Emotion Recognition](https://doi.org/10.3390/bdcc10120433) | 2026 | Big Data and Cognitive Computing | — | — | Metadata verified | metadata_api |
@@ -103,6 +108,7 @@
 | [Multi-model approach for autonomous driving: A comprehensive study on traffic sign-, vehicle- and lane detection and behavioral cloning](https://doi.org/10.13052/jmm1550-4646.2253) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
 | [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiscale Lempel-Ziv Complexity and Sparse Prototype Alignment Mechanism for Cross-Condition and Cross-Device Fault Diagnosis](https://doi.org/10.3390/e28121425) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
 | [Multi-Scale Multi-Kernel Domain Adaptation Network For Fault Diagnosis with Variable Working Conditions](https://doi.org/10.1088/2631-8695/aecf1c) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
 | [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation](https://arxiv.org/abs/2601.03782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poisoning the corpora of protein design systems during pre-training and retrieval](https://arxiv.org/abs/2610.21200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poison-then-Hide: Finetuning-Activated Backdoor Attack on Pretrained Vision Encoders](https://arxiv.org/abs/2611.14970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polyp-D2ATL: Deep Domain-Adaptive Transfer Learning for Colorectal Polyp Classification under Label Distribution Shift](https://arxiv.org/abs/2606.15000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PolypVision: A Three-Stage Hierarchical Deep Learning Framework for Classification and Segmentation of Colorectal Polyps](https://arxiv.org/abs/2608.10649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Portable Semantics, Private Dialects: Reuse and Negative Transfer in Latent Communication Between Language-Model Cells](https://arxiv.org/abs/2609.11365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer](https://arxiv.org/abs/2608.01604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Power Line Detection in Point Clouds with Point-SAM and RANSAC](https://arxiv.org/abs/2611.21438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

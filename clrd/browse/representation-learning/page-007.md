@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HyNeuralMap: Hyperbolic Mapping of Visual Semantics to Neural Hierarchies](https://arxiv.org/abs/2605.09392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HypCBC: Domain-Invariant Hyperbolic Cross-Branch Consistency for Generalizable Medical Image Analysis](https://arxiv.org/abs/2602.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Enhanced Representation Learning for Incomplete Multi-view Clustering](https://arxiv.org/abs/2604.16959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Graph Neural Networks Under the Microscope: The Role of Geometry-Task Alignment](https://arxiv.org/abs/2602.01828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Machine Learning for Fault Diagnosis and Condition Monitoring in Power Electronics: A Critical Review](https://doi.org/10.70267/ic-ccet.2026.25.235243) | 2026 | Exploring Science Academic Conference Series | — | — | Metadata verified | metadata_api |
 | [MAD: Microenvironment-Aware Distillation -- A Pretraining Strategy for Virtual Spatial Omics from Microscopy](https://arxiv.org/abs/2603.13401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MahaVar: OOD Detection via Class-wise Mahalanobis Distance Variance under Neural Collapse](https://arxiv.org/abs/2605.14413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Future-Predictive Representations Actionable](https://arxiv.org/abs/2611.22994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

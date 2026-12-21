@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Determinantal point process sampling for bioacoustic active learning](https://arxiv.org/abs/2607.06063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Determination of fundamental properties of nitrogen from first principles. I. Atomic polarizabilities and long-range dispersion coefficients](https://doi.org/10.1063/5.0353668) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Determination of Nuclear PDFs using Markov Chain Monte Carlo Methods](https://doi.org/10.1103/6bpd-yrm4) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://doi.org/10.1088/2632-2153/aead48) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DGRNet: Disagreement-Guided Refinement for Uncertainty-Aware Brain Tumor Segmentation](https://arxiv.org/abs/2603.21086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing](https://arxiv.org/abs/2612.06068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing Conformal Prediction Failures Under Distribution Shift: A COVID-19 Case Study](https://arxiv.org/abs/2601.00908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing Epistemic Uncertainty in Neural Operators: Effects of Initialization, Discretization, and Function Sampling](https://arxiv.org/abs/2611.31526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,6 +73,7 @@
 | [Dual-space posterior sampling for Bayesian inference in constrained inverse problems](https://arxiv.org/abs/2603.00393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualStake: Dual-Path Confidence Calibration in Deep Research Agents](https://arxiv.org/abs/2609.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualTCN: A Physics-Constrained Temporal Convolutional Network for 2 Time-Domain Marine CSEM Inversion](https://arxiv.org/abs/2605.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-view BI-RADS score classification in mammography using deep learning with Monte Carlo-dropout](https://doi.org/10.1186/s12880-026-03168-4) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
 | [DVD: Discrete Voxel Diffusion for 3D Generation and Editing](https://arxiv.org/abs/2605.07971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://doi.org/10.1145/3767308.3836486) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic optimization algorithm and application for construction progress based on internet of things and neural networks](https://doi.org/10.1007/s42452-026-09968-1) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [Fisher8: Stabilizing Neural Heteroscedastic Regression via Output-Layer Fisher Geometry](https://arxiv.org/abs/2608.10374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Protocol Amortized MPS Tomography with Conformalized Predictive Uncertainty](https://arxiv.org/abs/2607.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Spectral-Normalized Neural Gaussian Process for Dynamic Aperture Prediction](https://arxiv.org/abs/2609.08620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow-Based Conformal Predictive Distributions](https://arxiv.org/abs/2602.07633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowMLLab: An open-source framework for reproducible computational-fluid-dynamics and scientific-machine-learning experiments](https://arxiv.org/abs/2609.27975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOCUS: Bridging Fine-Grained Recognition and Open-World Discovery across Domains](https://arxiv.org/abs/2603.14240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding](https://arxiv.org/abs/2606.16158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -62,6 +62,7 @@
 | [CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](https://arxiv.org/abs/2612.09833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATeye: Coupled Attribute-Topology Invariance Learning for Voucher Abuse Detection](https://doi.org/10.1145/3799682.3840105) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2612.30511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality as the Statistical Conscience of Artificial Intelligence: From Pearl&#x27;s Ladder to Trustworthy Machines](https://arxiv.org/abs/2605.24076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.23276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CellPath-Bench: A Multidimensional Benchmark for Whole-Slide Cellular Representations in Pathology Foundation Models](https://arxiv.org/abs/2608.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Enhancing Domain Generalization in 3D Human Pose Estimation through Controllable Generative Augmentation](https://arxiv.org/abs/2605.12198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Prostate Cancer Segmentation for Multi-Domain Generalization using a novel Parallel-Route Coherent Mixup Regularization Training](https://arxiv.org/abs/2607.00370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Environment-Conditioned Tail Reweighting for Invariant Learning under Mixed Shifts](https://arxiv.org/abs/2601.22944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction](https://arxiv.org/abs/2612.23929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph-Regularized Deep Learning for EEG-Based Emotion Recognition with Psychologically-Grounded Label Structure](https://arxiv.org/abs/2607.07773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Similarity Meets Optimal Transport](https://arxiv.org/abs/2611.05048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Green-Function and Information-Geometric Correspondences Between Inverse Eigenvalue Loci of Generalized Lucas Sequences and the Mandelbrot Set](https://doi.org/10.1016/j.chaos.2026.118191) | 2026 | Chaos, Solitons &amp;amp; Fractals | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Gromov-Wasserstein Distillation for Inductive Multi-View Embedding](https://arxiv.org/abs/2609.40047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gromov Wasserstein Optimal Transport for Semantic Correspondences](https://arxiv.org/abs/2602.03105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://arxiv.org/abs/2611.41506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guerra Interpolation and Optimal Transport: Kantorovich Bounds, Brenier Maps and the Replicon](https://arxiv.org/abs/2611.18373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guidance Without Labels: Flow Matching from Coupled Gaussian Mixtures](https://arxiv.org/abs/2610.16654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +120,7 @@
 | [Learning Multimodal One-step Flow Policy via Value-weighted Optimal Transport](https://arxiv.org/abs/2609.15883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Optimal Transport Plans Via Autoregressive Token Regression](https://arxiv.org/abs/2611.22218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Probabilistic Embeddings for Unsupervised Action Segmentation](https://arxiv.org/abs/2607.05263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation](https://arxiv.org/abs/2612.30465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Structurally Consistent Representations for Multi-View Radar Semantic Segmentation](https://arxiv.org/abs/2606.31609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning sufficient low-dimensional structures through conditional optimal transport](https://arxiv.org/abs/2607.18861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Energy Landscapes of Dynamical Systems via Energetic Variational Optimal Transport under Data Quantity--Quality Trade-offs](https://arxiv.org/abs/2607.07919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Memorization Control in Diffusion Models from Denoising-centric Perspective](https://arxiv.org/abs/2601.21348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MeshFlow: Mesh Generation with Equivariant Flow Matching](https://doi.org/10.1145/3799902.3811195) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metricity of separable quantum optimal transport with the Hilbert-Schmidt cost](https://arxiv.org/abs/2609.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [(MGS)$^2$-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization](https://arxiv.org/abs/2602.10704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mimicking Volatilities under Marginal Constraints via $q_x$-Bass Martingales: A Parallel Computing Approach](https://arxiv.org/abs/2610.31825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MindLoom: Composing Thought Modes for Frontier-Level Reasoning Data Synthesis](https://arxiv.org/abs/2605.21630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIND: Monge Inception Distance for Generative Models Evaluation](https://arxiv.org/abs/2605.06797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mind the Gaps: Multi-Robot Feedback-Driven Ergodic Coverage in Unknown Environments](https://arxiv.org/abs/2605.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mind the Residual Gap: Probabilistic Downscaling under Real-World Bias](https://arxiv.org/abs/2606.30821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport](https://arxiv.org/abs/2605.08705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Following the TRAIL: Predicting and Explaining Tomorrow&#x27;s Hits with a Fine-Tuned LLM](https://arxiv.org/abs/2602.04225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction](https://arxiv.org/abs/2604.08766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation model for particle collision data analysis](https://doi.org/10.1038/s42256-026-01322-9) | 2026 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fourier Self-Supervision for Fine-Grained Generalized Category Discovery](https://arxiv.org/abs/2608.08963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FreqCondNorm: Towards Cross-domain Predictive Maintenance through a Frequency-Conditioned Transformer Foundation Model](https://arxiv.org/abs/2609.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-aware Adaptive Contrastive Learning for Sequential Recommendation](https://arxiv.org/abs/2601.17057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Aware Self-Supervised Music Representation Learning](https://arxiv.org/abs/2606.25713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Corrupt Based Graph Self-Supervised Learning](https://doi.org/10.1145/3774904.3792492) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From 2.1M Hours of Raw Broadcast Audio to Finnish Speech SSL: Confidence Filtering and Architectural Analysis at Scale](https://arxiv.org/abs/2610.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification](https://doi.org/10.1016/j.foar.2025.11.004) | 2026 | Frontiers of Architectural Research | — | — | Metadata verified | metadata_api |
+| [From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning](https://arxiv.org/abs/2609.38402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Common Information to Canonical Correlation Analysis and Beyond: Bridging Information Theory, Signal Processing, and Machine Learning](https://doi.org/10.3390/e28101161) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Field to Planning: Learning Temporal Polar Gradient Fields for Vision-based AAV Trajectory Planning in Dynamic Environments](https://arxiv.org/abs/2610.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings](https://arxiv.org/abs/2611.00172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,6 +52,7 @@
 | [Gemini Embedding 2: A Native Multimodal Embedding Model from Gemini](https://arxiv.org/abs/2605.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Social Bot Detection via Multi-Granularity Summarization and Domain-Invariant Learning](https://arxiv.org/abs/2603.27928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization of Self-Supervised Vision Transformers for Protein Localization Across Microscopy Domains](https://arxiv.org/abs/2602.05527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalized Synthetic Image Detection with Enhanced RGB-Noise Representation Learning](https://arxiv.org/abs/2607.06354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning](https://arxiv.org/abs/2604.06824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Industry 5.0 Artificial Intelligence](https://doi.org/10.1201/9781003675594-14) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [Joint Embedding Variational Bayes](https://arxiv.org/abs/2602.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Text-Audio Alignment for EEG-to-Text Decoding in Chinese Speech Production and Perception](https://arxiv.org/abs/2607.25626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jolia: Concept-Level Vision-Language Alignment for 3D CT Contrastive Learning](https://arxiv.org/abs/2606.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KairosHope: A Next-Generation Time-Series Foundation Model for Specialized Classification via Dual-Memory Architecture](https://arxiv.org/abs/2605.18657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KanAdapter: A Kolmogorov-Arnold Network-based Plug-and-Play Module for Efficient Fine-tuning of Foundation Speech Models](https://arxiv.org/abs/2609.05281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KEEG-CL: large vision–language model knowledge-enhanced contrastive fusion for seizure and harmful brain activity EEG classification](https://doi.org/10.3389/fninf.2026.1971044) | 2026 | Frontiers in Neuroinformatics | — | — | Metadata verified | metadata_api |
-| [Kelix Technical Report](https://arxiv.org/abs/2602.09843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KinEMbed: Decoding Kinematics from Electromyography via Cross-Modal Contrastive Learning](https://arxiv.org/abs/2607.04820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation During Mid-Training Favors Reasoning over Factual Recall](https://arxiv.org/abs/2609.01532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-Guided Cross-Modal Fusion for Adult-to-Pediatric ECG Transfer via Label-Conditioned Contrastive Alignment](https://arxiv.org/abs/2607.15928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kraken: LLM-based Speech-to-Speech Translation via Low-bitrate VQ and Dual-path Source Conditioning](https://arxiv.org/abs/2609.13045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K-SENSE: A Knowledge-Guided Self-Augmented Encoder for Neuro-Semantic Evaluation of Mental Health Conditions on Social Media](https://doi.org/10.1109/iisa71656.2026.11705465) | 2026 | 17th International Conference on Information, Intelligence, Systems &amp;amp; Applications (IISA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [L2GSSL: Label-Efficient Local-to-Global Self-Supervised Learning for Volumetric Healthcare Data](https://arxiv.org/abs/2610.21356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Label-Conditioned Cross-Modal Fusion for Adult-to-Pediatric ECG Transfer via Curriculum-Gated Contrastive Alignment](https://arxiv.org/abs/2605.00647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LACE: Latent Visual Representation for Cross-Embodiment Learning](https://arxiv.org/abs/2605.16743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LaCoVL-FER: Landmark-Guided Contrastive Learning Network with Vision-Language Enhancement for Facial Expression Recognition](https://arxiv.org/abs/2605.19821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

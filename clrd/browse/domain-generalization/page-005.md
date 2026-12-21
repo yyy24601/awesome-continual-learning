@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Manifold-Orthogonal Dual-spectrum Extrapolation for Parameterized Physics-Informed Neural Networks](https://arxiv.org/abs/2603.13751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MARD: A Multi-Agent Framework for Robust Android Malware Detection](https://arxiv.org/abs/2604.25264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MarkovTS: Pretrained State-Transition Representations for Zero-Shot Time Series Generation](https://arxiv.org/abs/2611.00941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MD-ProTector: Positioning Multiple Data-Driven Prototypes for LLM-Generated Text Detection](https://arxiv.org/abs/2608.10459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +90,7 @@
 | [Out-of-Distribution Generalization of Risk Aversion in Language Models](https://arxiv.org/abs/2607.02755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overview of HIPE-2026: Person-Place Relation Extraction from Multilingual Historical Texts](https://arxiv.org/abs/2606.25935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Paired Structured-Statistics Intervention for Joint Subject– Stimulus Generalization in EEG–EMG Emotion Recognition](https://doi.org/10.3390/s26247953) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation](https://arxiv.org/abs/2612.30473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pangram 4 Technical Report](https://arxiv.org/abs/2607.27183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanoDP: Learning Collision-Free Navigation with Panoramic Depth and Differentiable Physics](https://arxiv.org/abs/2603.07644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery](https://arxiv.org/abs/2603.17571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [SAM2Matting: Generalized Image and Video Matting](https://arxiv.org/abs/2606.27339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SARIF: Segment Anything for Robust Image Forensics](https://arxiv.org/abs/2606.21108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3767308.3835662) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SatoyamaCT: A Multi-Axis Night-IR Camera-Trap Benchmark for Monitoring Crop-Damaging Wildlife in Japanese Agroforestry](https://arxiv.org/abs/2609.30278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Token-Level Hallucination Detection in Large Language Models](https://arxiv.org/abs/2605.12384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

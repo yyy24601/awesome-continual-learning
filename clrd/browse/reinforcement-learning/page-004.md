@@ -122,12 +122,14 @@
 | [1D-Bench: A Benchmark for Iterative UI Code Generation with Visual Feedback in Real-World](https://arxiv.org/abs/2602.18548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AAVGen: Precision Engineering of Adeno-associated Viral Capsids for Renal Selective Targeting](https://arxiv.org/abs/2602.18915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Behavior-first approach to Multi-Intention Inverse Reinforcement Learning](https://arxiv.org/abs/2602.07496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance](https://arxiv.org/abs/2611.30636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Brain-like Synergistic Core in LLMs Drives Behaviour and Learning](https://arxiv.org/abs/2601.06851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A brief review of evolutionary game dynamics in the reinforcement learning paradigm](https://doi.org/10.1088/1572-9494/ae503e) | 2026 | Communications in Theoretical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Abstractive Red-Teaming of Language Model Character](https://arxiv.org/abs/2602.12318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years](https://arxiv.org/abs/2611.11718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating PDE Surrogates via RL-Guided Mesh Optimization](https://arxiv.org/abs/2603.02066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Robotic Reinforcement Learning with Agent Guidance](https://arxiv.org/abs/2602.11978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding](https://arxiv.org/abs/2611.30320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation](https://arxiv.org/abs/2603.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACDZero: MCTS Agent for Mastering Automated Cyber Defense](https://arxiv.org/abs/2601.02196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AceGRPO: Adaptive Curriculum Enhanced Group Relative Policy Optimization for Autonomous Machine Learning Engineering](https://arxiv.org/abs/2602.07906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,6 +182,8 @@
 | [A Deep Reinforcement Learning (DRL) Based Transformer Method for Solving the Open Shop Scheduling Problem](https://doi.org/10.21872/annual2026_16904) | 2026 | IISE Annual Conference &amp;amp; Expo | — | — | Metadata verified | metadata_api |
 | [A Distributionally Robust Multi-Objective Reinforcement Learning Model for Adaptive Carbon Pricing Under Economic and Environmental Uncertainty](https://doi.org/10.3390/math14244615) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [AdNanny: One Reasoning LLM for All Offline Ads Recommendation Tasks](https://arxiv.org/abs/2602.01563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework](https://arxiv.org/abs/2611.30200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdProducer: Towards Agentic Advertising Video Generation](https://arxiv.org/abs/2611.31466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A DQN-based model for intelligent network selection in heterogeneous wireless systems](https://arxiv.org/abs/2601.04978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Manufacturing with Renewable and Bio-based Materials: AI/ML workflows and Process Optimization](https://arxiv.org/abs/2601.10382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey](https://arxiv.org/abs/2601.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +202,5 @@
 | [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | metadata_api |
 | [Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive](https://arxiv.org/abs/2602.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas](https://arxiv.org/abs/2611.31797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Genetic Algorithm-Based Adaptive Coverage Method Using Hexagonal Areas for WSN with Deep Reinforcement Learning](https://doi.org/10.71317/jgst.2.12.2026.1278) | 2026 | Journal of Global Social Transformation | — | — | Metadata verified | metadata_api |
-| [Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading](https://arxiv.org/abs/2611.12269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agent-Centric Analysis of Role Specialization and Cooperative Behavior in Multi-agent Reinforcement Learning](https://doi.org/10.1007/978-3-032-46902-1_45) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
-| [AgentCPM-Explore: Realizing Long-Horizon Deep Exploration for Edge-Scale Agents](https://arxiv.org/abs/2602.06485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic AI for Intent-driven Optimization in Cell-free O-RAN](https://doi.org/10.1109/icc59461.2026.11586920) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Agentic AI for Self-Driving Laboratories in Soft Matter: Taxonomy, Benchmarks,and Open Challenges](https://arxiv.org/abs/2601.17920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

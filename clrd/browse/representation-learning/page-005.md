@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DALI: LLM-Agent Enhanced Dual-Stream Adaptive Leadership Identification for Group Recommendations](https://arxiv.org/abs/2603.19909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAQ: Decision-Aligned Post-Training Quantization for Spiking Transformers](https://arxiv.org/abs/2611.22611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARE: Aligning LLM Agents with the R Statistical Ecosystem via Distribution-Aware Retrieval](https://arxiv.org/abs/2603.04743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARE-EEG: A Foundation Model for Mining Dual-Aligned Representation of EEG](https://arxiv.org/abs/2605.18298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -109,7 +110,7 @@
 | [Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores](https://arxiv.org/abs/2605.12491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval](https://arxiv.org/abs/2606.19062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRGW: Learning Disentangled Representations for Robust Graph Watermarking](https://doi.org/10.1145/3774904.3792543) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DriftNC: Controlling New-Family Discovery for Long-Term Malware Adaptation](https://arxiv.org/abs/2612.20775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DriftNC: Controlling New-Family Discovery for Long-Term Malware Adaptation](https://arxiv.org/abs/2612.20775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DSBA: Dynamic Stealthy Backdoor Attack with Collaborative Optimization in Self-Supervised Learning](https://arxiv.org/abs/2603.02849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DSXFormer: Dual-Pooling Spectral Squeeze-Expansion and Dynamic Context Attention Transformer for Hyperspectral Image Classification](https://arxiv.org/abs/2602.01906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DT-BEHRT: Disease Trajectory-aware Transformer for Interpretable Patient Representation Learning](https://arxiv.org/abs/2603.10180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Experimental Analysis of Neural Network-Based Image Classification on the CIFAR-10 Dataset](https://arxiv.org/abs/2606.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experimental Evidence for Cached-Embedding Low-Rank Hamiltonian Bayesian Graph Learning for Scalable Uncertainty-Aware IoT Intrusion Detection](https://doi.org/10.5281/zenodo.25226154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Explainable anatomy-guided regnety–swin transformer framework for multi-label detection and classification of thoracic diseases in chest radiographs](https://doi.org/10.1038/s41598-026-82283-2) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Explainable attention-driven hybrid deep learning framework with optuna-based hyperparameter optimization and test-time augmentation for cardiomegaly classification](https://doi.org/10.1177/09287329261516355) | 2026 | Technology and Health Care | — | — | Metadata verified | metadata_api |

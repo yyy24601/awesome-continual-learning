@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hey Chat, Can You Teach Me? Structuring Socratic Dialogue for Human Learning in the Wild](https://arxiv.org/abs/2606.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond](https://arxiv.org/abs/2603.20696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
@@ -51,6 +54,7 @@
 | [Language Learning Principles](https://doi.org/10.1017/9781009875325.004) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
 | [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://doi.org/10.1109/lra.2026.3699255) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation](https://doi.org/10.1109/iros61738.2026.11776721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
@@ -96,6 +100,7 @@
 | [Machine learning of quantum data using optimal similarity measurements](https://doi.org/10.1364/quantum.2026.qw4a.6) | 2026 | Quantum 2.0 Conference and Exhibition | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MA-FPPO: Multi-Agent Flow-Pretrained Policy Optimization](https://arxiv.org/abs/2609.32594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Numbers: Multimodal Storytelling and the Flipped Classroom in University Finance Education](https://doi.org/10.24197/hmrxfk82) | 2026 | Nudos Revista Transdisciplinar de Sociología Teoría y Didáctica de la Literatura | — | — | Metadata verified | metadata_api |
+| [Mapping Student Engagement Factors in Contemporary Education: A Global Bibliometric Analysis (2016–2026)](https://doi.org/10.58421/gehu.v5i6.1711) | 2026 | Journal of General Education and Humanities | — | — | Metadata verified | metadata_api |
 | [Massive Redundancy in Gradient Transport Enables Sparse Online Learning](https://arxiv.org/abs/2603.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Match Made with Matrix Completion: Efficient Learning under Matching Interference](https://arxiv.org/abs/2601.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MATO: Multi-objective Personalized Alignment with Test-time Optimization for Large Language Models](https://arxiv.org/abs/2605.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -109,6 +114,7 @@
 | [Mental health and well-being experiences of international university students living and studying in North East England, UK during the COVID-19 restrictions: a qualitative study](https://doi.org/10.4081/mw.2026.85) | 2026 | Mental Wellness | — | — | Metadata verified | metadata_api |
 | [Meta-Frieren: Beyond Single Level Online Learning](https://arxiv.org/abs/2611.07169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LinEXP3: Online-within-Online Learning for Adversarial Linear Contextual Bandits](https://arxiv.org/abs/2609.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [METHODOLOGY FOR IMPROVING VOCATIONAL EDUCATION TEXTBOOKS THROUGH DIGITAL TECHNOLOGIES](https://doi.org/10.5281/zenodo.25445682) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning](https://doi.org/10.1145/3776574.3832485) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions](https://arxiv.org/abs/2611.36511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Modality Quantity and Quality Imbalance in Multimodal Online Federated Learning](https://doi.org/10.1109/tsp.2026.3712709) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Online Learning with Gradient-Variation Interval Regret](https://arxiv.org/abs/2606.03831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning with Improving Agents: Multiclass, Budgeted Agents and Bandit Learners](https://arxiv.org/abs/2602.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning with Limited Information in the Sliding Window Model](https://arxiv.org/abs/2601.03533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with LLM Experts from Limited Feedback](https://arxiv.org/abs/2609.05820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning with noisy side observations](https://arxiv.org/abs/2604.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Ordered Experts (via Two-point Feedback)](https://arxiv.org/abs/2611.07629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online LLM Selection via Constrained Bandits with Time-Varying Demand](https://arxiv.org/abs/2606.17489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Market Making and the Value of Observing the Order Book](https://arxiv.org/abs/2605.19584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

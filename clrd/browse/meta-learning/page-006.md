@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimization Encoders: Rethinking Second-Order Meta-Learning for Neural Fields](https://arxiv.org/abs/2610.08075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orion-Bix: Bi-Axial Attention for Tabular In-Context Learning](https://doi.org/10.1145/3774904.3792937) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Overtaught, Underlearned: Learner-Centered Distillation from Multi-Agent Discussion](https://arxiv.org/abs/2610.16543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAC-Bayesian Meta-Learning for Few-Shot Identification of Linear Dynamical Systems](https://arxiv.org/abs/2609.24117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PackLab: A Comprehensive Framework for Developing, Training, and Evaluating MLLMs in Robotic Bin Packing](https://arxiv.org/abs/2609.23784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Panorama: Unveiling Latent Dependencies for Microservice Autoscaling via Meta-learning](https://doi.org/10.1145/3832783.3837485) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6) | 2026 | Ocean Science Journal | — | — | Metadata verified | metadata_api |
@@ -66,6 +71,7 @@
 | [Quantum-Based Self-Attention Mechanism for Hardware-Aware Differentiable Quantum Architecture Search](https://doi.org/10.1103/qnld-73pk) | 2026 | Physical Review Applied | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum-Correlation-Based Multi-Emitter Localization in Information-Limited Regimes via Learned Inference](https://arxiv.org/abs/2610.24457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum resources constrain function approximation](https://arxiv.org/abs/2611.30789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry](https://arxiv.org/abs/2612.30001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Race to Recovery: Designing Advanced Safety Systems for Autonomous Driving via Learning Autonomous Racing](https://arxiv.org/abs/2610.20873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R-APS: Compositional Reasoning and In-Context Meta-Learning for Constrained Design via Reflective Adversarial Pareto Search](https://arxiv.org/abs/2606.04823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Readability-Robust Code Summarization via Meta Curriculum Learning](https://arxiv.org/abs/2601.05485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Transfer Meta-Learning for State Space Autoencoders](https://arxiv.org/abs/2610.31318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization](https://arxiv.org/abs/2612.12209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer See, Transformer Do: Copying as an Intermediate Step in Learning Analogical Reasoning](https://arxiv.org/abs/2604.06501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trapped by Their Own Rollouts: Understanding Aggregation--Rollout Feedback in Federated On-Policy Distillation](https://arxiv.org/abs/2609.32573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trends in AI and Human-AI Interaction in Clinical Trials -- A Hybrid Human-AI Exploration](https://arxiv.org/abs/2605.29096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust, Don&#x27;t Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust Region Continual Learning as an Implicit Meta-Learner](https://arxiv.org/abs/2602.02417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UCLIR: Unsupervised Continual Learning using Independent Representations](https://arxiv.org/abs/2611.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNATE: UNsupervised ATomic Embedding for crystal structures property prediction](https://arxiv.org/abs/2605.25866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

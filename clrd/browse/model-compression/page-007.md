@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Post-Training Neural Network Pruning using Graph Curvature](https://arxiv.org/abs/2601.16366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential Distillation](https://arxiv.org/abs/2602.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Powerful Teachers Matter: Text-Guided Multi-view Knowledge Distillation with Visual Prior Enhancement](https://arxiv.org/abs/2603.24208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PQuantML: A Tool for End-to-End Hardware-aware Model Compression](https://doi.org/10.1088/2632-2153/ae94e3) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Sparsification of Single-Hidden-Layer Neural Network via Mixed-Integer Programming](https://digital.library.wisc.edu/1793/97769) | 2026 | Minds at UW (University of Wisconsin) | — | — | Metadata verified | metadata_api |
 | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](https://doi.org/10.1609/aaai.v40i33.40062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPAR: Structural Pruning and Action Recovery for Vision-Language-Action Models](https://arxiv.org/abs/2610.26487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Distillation via Recurrent Bottlenecks for Aortic Tracking](https://arxiv.org/abs/2608.23879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

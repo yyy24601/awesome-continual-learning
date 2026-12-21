@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A robust estimator of mutual information for deep learning interpretability](https://doi.org/10.1088/2632-2153/acc444) | 2023 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Unified Framework of Graph Information Bottleneck for Robustness and Membership Privacy](https://arxiv.org/abs/2306.08604) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Renormalization](https://doi.org/10.1088/2632-2153/ad0102) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Sim-to-Real Gap from the Information Bottleneck Perspective](https://arxiv.org/abs/2305.18464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Representation Learning with Information Theory for COVID-19 Detection](https://arxiv.org/abs/2207.01437) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generative Methods for Image Restoration in Physics-based Vision: A Theoretical Analysis from the Perspective of Information](https://arxiv.org/abs/2212.02198) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RevUp: Revise and Update Information Bottleneck for Event Representation](https://arxiv.org/abs/2205.12248) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Information Bottleneck for Task-Oriented Communication with Digital Modulation](https://arxiv.org/abs/2209.10382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

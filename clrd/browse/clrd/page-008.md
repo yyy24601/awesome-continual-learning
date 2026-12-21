@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Achieving Forgetting Prevention and Knowledge Transfer in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/bcd0049c35799cdf57d06eaf2eb3cff6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Continual Learning Framework for Uncertainty-Aware Interactive Image Segmentation](https://doi.org/10.1609/aaai.v35i7.16752) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [AdapterFusion: Non-Destructive Task Composition for Transfer Learning](https://doi.org/10.18653/v1/2021.eacl-main.39) | 2021 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Aggregation Networks for Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Liu_Adaptive_Aggregation_Networks_for_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Addressing Catastrophic Forgetting in Few-Shot Problems](https://proceedings.mlr.press/v139/yap21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Afec: Active forgetting of negative transfer in continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/bc6dc48b743dc5d013b1abaebd2faed2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Always Be Dreaming: A New Approach for Data-Free Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Smith_Always_Be_Dreaming_A_New_Approach_for_Data-Free_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [An EM Framework for Online Incremental Learning of Semantic Segmentation](https://arxiv.org/abs/2108.03613) | 2021 | ACM MM | A | A&#42; | Metadata verified | curated_label |
+| [A Procedural World Generation Framework for Systematic Evaluation of Continual Learning](https://arxiv.org/abs/2106.02585) | 2021 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
+| [BooVAE: Boosting Approach for Continual Learning of VAE](https://arxiv.org/abs/1908.11853) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
+| [Bridging Non Co-occurrence with Unlabeled In-the-wild Data for Incremental Object Detection](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ffc58105bf6f8a91aba0fa2d99e6f106-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [CAM-GAN: Continual Adaptation Modules for Generative Adversarial Networks](https://proceedings.neurips.cc/paper_files/paper/2021/hash/8073bd4ed0fe0c330290c58056a2cd5e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.02714) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
 | [Class-Incremental Instance Segmentation via Multi-Teacher Networks](https://doi.org/10.1609/aaai.v35i2.16238) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Class-Incremental Learning for Action Recognition in Videos](https://openaccess.thecvf.com/content/ICCV2021/html/Park_Class-Incremental_Learning_for_Action_Recognition_in_Videos_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -56,6 +68,7 @@
 | [IIRC: Incremental Implicitly-Refined Classification](https://openaccess.thecvf.com/content/CVPR2021/html/Abdelsalam_IIRC_Incremental_Implicitly-Refined_Classification_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Few-Shot Instance Segmentation](https://openaccess.thecvf.com/content/CVPR2021/html/Ganea_Incremental_Few-Shot_Instance_Segmentation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Learning via Rate Reduction](https://openaccess.thecvf.com/content/CVPR2021/html/Wu_Incremental_Learning_via_Rate_Reduction_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Iterative Network Pruning with Uncertainty Regularization for Lifelong Sentiment Classification](https://doi.org/10.1145/3404835.3462902) | 2021 | SIGIR | A | A&#42; | Metadata verified | metadata_api |
 | [Kernel Continual Learning](https://proceedings.mlr.press/v139/derakhshani21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Knowledge Consolidation based Class Incremental Online Learning with Limited Data](https://arxiv.org/abs/2106.06795) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
 | [KSM: Fast Multiple Task Adaption via Kernel-wise Soft Mask Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Yang_KSM_Fast_Multiple_Task_Adaption_via_Kernel-Wise_Soft_Mask_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -191,16 +204,3 @@
 | [Neural Topic Modeling with Continual Lifelong Learning](https://proceedings.mlr.press/v119/gupta20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Continual Learning under Extreme Memory Constraints](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6425_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online learned continual compression with adaptive quantization modules](https://proceedings.mlr.press/v119/caccia20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Optimal Continual Learning has Perfect Memory and is NP-HARD](https://proceedings.mlr.press/v119/knoblauch20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Overcoming catastrophic forgetting by neuron-level plasticity control](https://arxiv.org/abs/1907.13322) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3751_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Podnet: Pooled outputs distillation for small-tasks incremental learning](https://arxiv.org/abs/2004.13513) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
-| [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Remind your neural network to prevent catastrophic forgetting](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/609_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Reparameterizing convolutions for incremental multi-task learning without task interference](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3590_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Reset-Free Lifelong Learning with Skill-Space Planning](https://arxiv.org/abs/2012.03548) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Residual Continual Learning](https://arxiv.org/abs/2002.06774) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Scalable and Order-robust Continual Learning with Additive Parameter Decomposition](https://arxiv.org/abs/1902.09432) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Semantic drift compensation for class-incremental learning](https://arxiv.org/abs/2004.00440) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Sequential Mastery of Multiple Visual Tasks: Networks Naturally Learn to Learn and Forget to Forget](https://arxiv.org/abs/1905.10837) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |

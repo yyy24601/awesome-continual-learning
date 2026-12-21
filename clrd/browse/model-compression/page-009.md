@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Do Legal Factors Live in LLMs?](https://arxiv.org/abs/2610.28799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Where to spend scene tokens in 3D large multimodal models](https://arxiv.org/abs/2612.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

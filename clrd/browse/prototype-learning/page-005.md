@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Novel Class Discovery via Feature Enhancement and Adaptation](https://arxiv.org/abs/2405.06389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [IPNET:Influential Prototypical Networks for Few Shot Learning](https://arxiv.org/abs/2208.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation to Ensemble Global and Interpretable Prototype-Based Mammogram Classification Models](https://doi.org/10.1007/978-3-031-16437-8_2) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lagrangian Density Space-Time Deep Neural Network Topology](https://arxiv.org/abs/2207.12209) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifelong Adaptive Machine Learning for Sensor-based Human Activity Recognition Using Prototypical Networks](https://doi.org/10.3390/s22186881) | 2022 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

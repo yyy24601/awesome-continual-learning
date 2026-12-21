@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Efficient Deep Operator Network for Unsteady Flow: A Multi-Fidelity Approach with Physics-Guided Subsampling](https://arxiv.org/abs/2503.17941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient Hate Speech Detection via Cross-Lingual Nearest Neighbor Retrieval with Limited Labeled Data](https://arxiv.org/abs/2505.14272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Fusion of Deep Learned Molecular Embeddings for Property Prediction](https://doi.org/10.1021/acs.jcim.5c01728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Brain Net: An Optimized Deep Learning Model for Brain tumor Detection in MRI Images Using EfficientNetB0 and ResNet50 with Transfer Learning](https://arxiv.org/abs/2507.07011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-ray Classification](https://arxiv.org/abs/2505.23595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Convolutional Neural Networks for Palm Fruit Maturity Classification](https://arxiv.org/abs/2502.20223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deepfake Detection of Face Images based on a Convolutional Neural Network](https://arxiv.org/abs/2503.11389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Based Transfer Learning for Classification of Cassava Disease](https://doi.org/10.5753/eniac.2024.244378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Powered Classification of Thoracic Diseases in Chest X-Rays](https://arxiv.org/abs/2501.14279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning for Day-to-day Dynamic Tolling in Tradable Credit Schemes](https://arxiv.org/abs/2504.08074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Transfer $Q$-Learning for Offline Non-Stationary Reinforcement Learning](https://arxiv.org/abs/2501.04870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepVIVONet: Using deep neural operators to optimize sensor locations with application to vortex-induced vibrations](https://arxiv.org/abs/2501.04105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Leveraging Transfer Learning to Overcome Data Limitations in Czochralski Crystal Growth](https://arxiv.org/abs/2506.18774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Transfer Learning with Class-Specific Decoders for Laparoscopic Segmentation](https://doi.org/10.1109/bigdata66926.2025.11401034) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Convolutional Neural Networks for Retinal Disease Classification](https://arxiv.org/abs/2506.03186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole](https://arxiv.org/abs/2504.02674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linguistic Knowledge Transfer Learning for Speech Enhancement](https://arxiv.org/abs/2503.07078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linux Kernel Configurations at Scale: A Dataset for Performance and Evolution Analysis](https://doi.org/10.1145/3756681.3757004) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LLM4WM: Adapting LLM for Wireless Multi-Tasking](https://arxiv.org/abs/2501.12983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLMPR: A Novel LLM-Driven Transfer Learning based Petition Ranking Model](https://arxiv.org/abs/2505.21689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Load Forecasting for Households and Energy Communities: Are Deep Learning Models Worth the Effort?](https://arxiv.org/abs/2501.05000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Herb Identification Using Transfer Learning: A CNN-Powered Mobile Application for Nepalese Flora](https://arxiv.org/abs/2505.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LOD1 3D City Model from LiDAR: The Impact of Segmentation Accuracy on Quality of Urban 3D Modeling and Morphology Extraction](https://doi.org/10.1016/j.rsase.2025.101534) | 2025 | Remote Sensing Applications: Society and Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Long-term simulation of physical and mechanical behaviors using curriculum-transfer-learning based physics-informed neural networks](https://arxiv.org/abs/2502.07325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,10 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget](https://arxiv.org/abs/2608.00916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEXAS: Task-Expert-Aware Supervision for Downstream Mixture-of-Experts LLM Adaptation](https://arxiv.org/abs/2608.06396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Text-Conditioned Multi-Expert Regression Framework for Fully Automated Multi-Abutment Design](https://arxiv.org/abs/2604.09047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation](https://arxiv.org/abs/2611.39830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ThAME: 3D Memory-Enabled Heterogeneous Accelerator for LLM Mixture of Experts](https://arxiv.org/abs/2607.17074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Architecture of Redundancy: Harmonic Structure, Relational Compression and Computational Navigation](https://doi.org/10.5281/zenodo.24907423) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Attribution Contract for Generative Language Models](https://arxiv.org/abs/2605.23080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models](https://arxiv.org/abs/2604.04857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Brain That Goes Quiet: Serving a Large Model&#x27;s Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path](https://arxiv.org/abs/2606.12154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The CA-M2P Method: A Formal Model and Automated System for Multi-Source Metadata Preparation in Scientific Articles](https://doi.org/10.20295/2413-2527-2026-448-69-75) | 2026 | Intellectual Technologies on Transport | — | — | Metadata verified | metadata_api |
 | [The Decision-Byte Lego Set: Composable Frozen-Byte Primitives for Modular, Auditable Edge Capability](https://doi.org/10.5281/zenodo.25401801) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Diminishing Returns of Early-Exit Decoding in Modern LLMs](https://arxiv.org/abs/2603.23701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Economics of AI Decoding Chips: Rebalancing Compute, Capacity, and Bandwidth for Efficient LLM Inference](https://arxiv.org/abs/2607.13068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +31,7 @@
 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The $qs$ Inequality: Quantifying the Double Penalty of Mixture-of-Experts at Inference](https://arxiv.org/abs/2603.08960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Therapeutic hybrid intelligence with neural and knowledge-based expert reasoning for SRS (THINKERS): a mixture-of-experts AI model for brain arteriovenous malformations](https://doi.org/10.1007/s10143-026-04656-5) | 2026 | Neurosurgical Review | — | — | Metadata verified | metadata_api |
+| [THE ROLE OF AI IN OPTIMIZING LAST-MILE DELIVERY FOR E-COMMERCE LOGISTICS](https://doi.org/10.21872/annual2026_16683) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [THESIS-MoE: Trainable Hierarchical Extraction and SteerIng of Sycophancy in Mixture-of-Experts](https://arxiv.org/abs/2608.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Von-Neumann State-Space Transformer for neural decoding](https://arxiv.org/abs/2608.25088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See](https://arxiv.org/abs/2608.17744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [WiFo-E: A Scalable Wireless Foundation Model for End-to-End FDD Precoding in Communication Networks](https://arxiv.org/abs/2601.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](https://arxiv.org/abs/2604.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware](https://arxiv.org/abs/2606.21868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WoE Wrote It? Watermarking Mixture-of-Experts LLMs for Black-Box Text Provenance](https://arxiv.org/abs/2608.29151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [World-Ego Modeling for Embodied Video Generation in Long-Horizon Navigation-Manipulation Tasks](https://arxiv.org/abs/2605.19957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control](https://arxiv.org/abs/2607.03964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

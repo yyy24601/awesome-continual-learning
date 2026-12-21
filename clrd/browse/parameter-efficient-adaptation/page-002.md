@@ -121,6 +121,7 @@
 | [An Empirical Study of Parameter-Efficient Fine-Tuning for Mixture-of-Experts LLMs](https://arxiv.org/abs/2610.26370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study of SFT-DPO Interaction and Parameterization in Small Language Models](https://arxiv.org/abs/2603.20100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An End-to-End Pipeline for CAE Surrogates: Out-of-Distribution Detection, Uncertainty Quantification and Transfer Learning on SimJEB and DeepJEB](https://arxiv.org/abs/2612.12282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Evaluation of Hypernetwork-Based Parameter-Efficient Fine- Tuning for Hungarian and English Dysarthric ASR](https://doi.org/10.61782/fa.2026.0213) | 2026 | Convention of the European Acoustics Association Forum Acusticum | — | — | Metadata verified | metadata_api |
 | [An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code](https://arxiv.org/abs/2604.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A note on data-efficient finetuning of vision foundation models](https://arxiv.org/abs/2610.37510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any2Any: Efficient Cross-Embodiment Transfer for Humanoid Whole-Body Tracking](https://arxiv.org/abs/2605.23733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,6 +170,7 @@
 | [A Vision-and-Knowledge Enhanced Large Language Model for Generalizable Pedestrian Crossing Behavior Inference](https://arxiv.org/abs/2601.00694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Awaken, Then Scale: Tiny Adaptation for MRI Reconstruction](https://arxiv.org/abs/2609.31813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A WDLoRA-Based Multimodal Generative Framework for Clinically Guided Corneal Confocal Microscopy Image Synthesis in Diabetic Neuropathy](https://arxiv.org/abs/2602.13693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A YOLOv11–SAM2 Cascaded Intelligent Landslide Recognition Method Enhanced by BiFPN and SCDown](https://doi.org/10.3390/rs18244408) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Backbone-Specific LoRA Geometry: Orthogonality, Superposition, and Provenance](https://arxiv.org/abs/2611.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdooring Masked Diffusion Language Models](https://arxiv.org/abs/2605.19262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection](https://arxiv.org/abs/2610.00685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents](https://arxiv.org/abs/2611.35882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond SGD, Without SVD: Proximal Subspace Iteration LoRA with Diagonal Fractional K-FAC](https://arxiv.org/abs/2602.16456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Basics: Leveraging Large Language Model for Fine-Grained Medical Entity Recognition](https://arxiv.org/abs/2604.17214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Training from Scratch: Foundation Models for Data-Efficient and Generalizable Cardiac MRI Reconstruction](https://arxiv.org/abs/2610.08109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

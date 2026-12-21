@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Learning with LLM Experts from Limited Feedback](https://arxiv.org/abs/2609.05820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning with noisy side observations](https://arxiv.org/abs/2604.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning with Ordered Experts (via Two-point Feedback)](https://arxiv.org/abs/2611.07629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online LLM Selection via Constrained Bandits with Time-Varying Demand](https://arxiv.org/abs/2606.17489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Market Making and the Value of Observing the Order Book](https://arxiv.org/abs/2605.19584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online monotone density estimation and log-optimal calibration](https://arxiv.org/abs/2602.08927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Nonstochastic Prediction: Logarithmic Regret via Predictive Online Least Squares](https://arxiv.org/abs/2605.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization for Controlling HVAC Systems](https://arxiv.org/abs/2611.07777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,6 +50,7 @@
 | [Optimally Pacing Budget Spending and Learning](https://arxiv.org/abs/2610.11074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Multiclass Online Regret with Arbitrary Label Spaces](https://arxiv.org/abs/2610.32339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Online Learning in Bilateral Trade Through Interest](https://arxiv.org/abs/2611.01999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Online Learning of Halfspaces with Subquadratic Memory](https://doi.org/10.5281/zenodo.25440830) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Optimal Posterior Sampling for Policy Identification in Tabular Markov Decision Processes](https://arxiv.org/abs/2605.03921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Randomized Proper Online Learning](https://arxiv.org/abs/2609.21445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Rates for Learning with Monotone Adversaries](https://arxiv.org/abs/2608.06337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +139,7 @@
 | [Regret Minimization with Adaptive Opponents in Repeated Games](https://arxiv.org/abs/2606.06486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret-Oracle Complexity Tradeoffs in Agnostic Online Learning](https://arxiv.org/abs/2605.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning in the Real World: A Survey of Statistical Challenges and Future Directions](https://arxiv.org/abs/2601.15353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning: Lecture Slides, By-Hand Worksheet and Python Demo on Markov Decision Processes, the Q-Function and Q-Learning (teaching material, LaTeX source, companion to the Dictionary of Applied Machine Learning)](https://doi.org/10.5281/zenodo.25425937) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Relationships Among Social, Cognitive, and Teaching Presence in Online Learning](https://doi.org/10.47772/ijriss.2026.102100269) | 2026 | International Journal of Research and Innovation in Social Science | — | — | Metadata verified | metadata_api |
 | [Reliable Abstention under Adversarial Injections: Tight Lower Bounds and New Upper Bounds](https://arxiv.org/abs/2602.20111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replacing Tunable Parameters in Weather and Climate Models with State-Dependent Functions using Reinforcement Learning](https://doi.org/10.1029/2026ms005745) | 2026 | Journal of Advances in Modeling Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [SOLAR: A State-Driven Online Learning Rate Scheduler for LLM Pretraining](https://arxiv.org/abs/2609.34681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solver-Free and Cost-Aware Online Scheduling of AI Data Center Tasks](https://arxiv.org/abs/2611.22239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving Sparse SDPs in Sublinear Time: A Classical Algorithm Inspired by the Quantum OR Lemma](https://arxiv.org/abs/2609.40302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SOP: A Scalable Online Post-Training System for Vision-Language-Action Models](https://arxiv.org/abs/2601.03044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sound Field Interpolation Using Physics-Informed Extreme Learning Machine with Pre-Training](https://arxiv.org/abs/2606.08435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral bandits](https://arxiv.org/abs/2604.25272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral bandits for smooth graph functions](https://arxiv.org/abs/2604.18420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral bandits for smooth graph functions with applications in recommender systems](https://arxiv.org/abs/2605.20552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiker-LL: An Energy-Efficient FPGA Accelerator Enabling Adaptive Local Learning in Spiking Neural Networks](https://arxiv.org/abs/2605.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning](https://doi.org/10.1145/3816440.3818553) | 2026 | Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPIN: Decentralized Swarm Control via Tensorized Policy Coordination](https://arxiv.org/abs/2606.07557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

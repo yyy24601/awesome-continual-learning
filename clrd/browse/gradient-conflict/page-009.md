@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective Optimal Roadside Units Deployment in Urban Vehicular Networks](https://doi.org/10.1109/tvt.2024.3490704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Optimal Trade-off Between V2G Activities and Battery Degradation in Electric Mobility-as-a-Service Systems](https://arxiv.org/abs/2405.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimisation using expected quantile improvement for decision making in disease outbreaks](https://arxiv.org/abs/2401.12031) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization-based Transmit Beamforming for Multi-Target and Multi-User MIMO-ISAC Systems](https://doi.org/10.1109/jiot.2024.3413687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

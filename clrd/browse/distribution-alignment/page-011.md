@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UniStream: Multi-Expert Residual Vector Quantization for 48 kHz Causal Streaming Audio Coding](https://arxiv.org/abs/2609.09866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNITY: Attention Flow Networks for Adaptive Conditioning in Diffusion](https://arxiv.org/abs/2606.20971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding](https://arxiv.org/abs/2605.04543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uni-XAS: Alignment-Driven Bidirectional Multimodal Learning for X-ray Absorption Spectroscopy](https://doi.org/10.1145/3767308.3835923) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unlearning for One-Step Generative Models via Unbalanced Optimal Transport](https://arxiv.org/abs/2603.16489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Geodesic Gromov-Wasserstein Distances for 3D Modeling](https://arxiv.org/abs/2609.32824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning](https://arxiv.org/abs/2605.13835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking the Potential of Contrastive Regularization for Diffusion Transformer Training](https://arxiv.org/abs/2611.02921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://arxiv.org/abs/2612.22726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unraveling the Brown Dwarf Desert: Four New Discoveries and a Unifying, Period-Coded Picture](https://doi.org/10.1051/0004-6361/202558244) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised domain adaptation for radioisotope identification in gamma spectroscopy](https://doi.org/10.1016/j.nima.2026.171643) | 2026 | Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Domain Adaptation for Subject-Specific sEMG-Based Knee Joint Moment Estimation Under Muscle Fatigue](https://doi.org/10.3390/bios16120726) | 2026 | Biosensors | — | — | Metadata verified | metadata_api |
 | [Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment](https://arxiv.org/abs/2608.29635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Neuronal Matching with Spontaneous Neuronal Activity](https://doi.org/10.64898/2026.12.07.771768) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
@@ -69,6 +82,7 @@
 | [Weighted persistence intensity regression](https://arxiv.org/abs/2609.01387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration](https://arxiv.org/abs/2611.17902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeNLEX: Weakly Supervised Natural Language Explanations for Multilabel Chest X-ray Classification](https://arxiv.org/abs/2603.18752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](https://arxiv.org/abs/2612.31067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does Fréchet Distance Measure? A Directional Decomposition](https://arxiv.org/abs/2610.05518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Is Arithmetic Exchange Geometry? Part III — Infinite Galois Exchange Geometry: Arithmetic Cancellation, Dark-Mode Localization, and Spectral Criticality](https://doi.org/10.5281/zenodo.25116515) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects](https://arxiv.org/abs/2611.30599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [ICML 2021&#93; Sinkhorn label allocation: Semi-supervised classification via annealed self-training&#91;&#91;pdf](https://proceedings.mlr.press/v139/tai21a/tai21a.pdf) | Unknown | Unknown | — | — | Candidate | — |
 | [ICML 2021&#93; Unbalanced minibatch Optimal Transport; applications to Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/2103.03606) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ICML 2022&#93; Improving minibatch optimal transport via partial transportation &#91;&#91;pdf](https://arxiv.org/abs/2108.09645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICML 2022&#93; Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering &#91;&#91;pdf](https://arxiv.org/abs/2205.11506) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [IJCAI 2018&#93; Semi-Supervised Optimal Transport for Heterogeneous Domain Adaptation&#91;&#91;pdf](https://www.ijcai.org/Proceedings/2018/0412.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2020&#93; Evaluating Natural Language Generation via Unbalanced Optimal Transport&#91;&#91;pdf](https://www.ijcai.org/proceedings/2020/0516.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2021&#93; Bipartite Matching for Crowd Counting with Point Supervision &#91;&#91;pdf](https://www.ijcai.org/proceedings/2021/0119.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2022&#93; Posistive-Unlabeled Learning via Optimal Transport and Margin Distribution&#91;&#91;pdf](https://www.ijcai.org/proceedings/2022/0393.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCV 2023&#93; An Optimal Transport View of Class-Imbalanced Visual Recognition&#91;&#91;pdf](https://link.springer.com/article/10.1007/s11263-023-01831-9) | Unknown | Unknown | — | — | Candidate | — |
-| [KDD 2021&#93; Open Set Domain Adaptation using Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2010.01045) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Mathematics of Computation 2018&#93; Scaling algorithms for unbalanced optimal transport problems &#91;&#91;pdf](https://arxiv.org/abs/1607.05816) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [NeurIPS 2022&#93; Unified optimal transport framework for universal domain adaptation &#91;&#91;pdf](https://openreview.net/forum?id=RTan64GlCLV) | Unknown | Unknown | — | — | Candidate | — |
-| [NeurIPS 2023&#93; Characterizing Out-of-Distribution Error via Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2305.15640) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [NeurIPS Workshop 2023&#93; Understanding Reward Ambiguity Through Optimal Transport Theory in Inverse Reinforcement Learning&#91;&#91;pdf](https://openreview.net/pdf?id=L7c0hEWO2m) | Unknown | Unknown | — | — | Candidate | — |
-| [NIPS 2017&#93; Joint distribution optimal transportation for domain adaptation &#91;&#91;pdf](https://arxiv.org/abs/1705.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SIAM Journal on Scientific Computing 2015&#93; Iterative Bregman Projections for Regularized Transportation Problems &#91;&#91;pdf](https://arxiv.org/abs/1412.5154) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [TMLR 2023&#93; Novel class discovery for long-tailed recognition&#91;&#91;pdf](https://arxiv.org/abs/2308.02989) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

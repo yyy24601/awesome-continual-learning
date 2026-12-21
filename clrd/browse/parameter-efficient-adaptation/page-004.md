@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dopamine: Brain Modes, Not Brains](https://arxiv.org/abs/2602.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DP-SAPF: Saliency-Aware Parameter Fine-tuning of Public Models for Differentially Private Image Synthesis](https://arxiv.org/abs/2605.30312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-SelFT: Differentially Private Selective Fine-Tuning for Large Language Models](https://arxiv.org/abs/2605.17432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DQN-Driven Adaptive Neighbor Discovery for Directional Aerial Networks](https://doi.org/10.1109/icc59461.2026.11587297) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dream at SemEval-2026 Task 13: SALSA for Single-Pass Machine-Generated Code Detection](https://arxiv.org/abs/2606.25102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,7 +64,7 @@
 | [Evaluating Fine-Tuned and Base Language Models in Maternal and Vaccination Healthcare for African Settings](https://arxiv.org/abs/2609.22110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Parameter-Efficient Fine-Tuning of Large Language Models for Fake News Detection Across Balanced and Imbalanced Datasets](https://doi.org/10.35377/saucis...2003053) | 2026 | Sakarya University Journal of Computer and Information Sciences | — | — | Metadata verified | metadata_api |
 | [Evaluating QLoRA Fine-Tuning of Llama 3.2-3B for Medical Question Answering](https://doi.org/10.7759/s44389-025-00090-8) | 2026 | Cureus Journal of Computer Science | — | — | Metadata verified | metadata_api |
-| [Evaluating the Potential of Small Language Models to Support Mathematics Education](https://arxiv.org/abs/2612.28878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating the Potential of Small Language Models to Support Mathematics Education](https://arxiv.org/abs/2612.28878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EventFace: Event-Based Face Recognition via Structure-Driven Spatiotemporal Modeling](https://arxiv.org/abs/2604.06782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Events as Triggers for Behavioral Diversity in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.12388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Generalizing the Geometry of Model Merging Through Frechet Averages](https://arxiv.org/abs/2604.27155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Realistic, Protocol-Compliant Maritime Radio Dialogues using Self-Instruct and Low-Rank Adaptation](https://arxiv.org/abs/2603.04423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generation-Augmented Generation: A Plug-and-Play Framework for Private Knowledge Injection in Large Language Models](https://arxiv.org/abs/2601.08209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches](https://doi.org/10.1371/journal.pone.0364093) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
-| [Generative Models are Generalist Multi-Task Dense Predictors](https://arxiv.org/abs/2611.41576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues](https://arxiv.org/abs/2612.25920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

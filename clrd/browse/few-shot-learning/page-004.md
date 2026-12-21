@@ -120,6 +120,7 @@
 | [Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation](https://arxiv.org/abs/2612.24493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions](https://doi.org/10.1002/aisy.70682) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Hyperspectral Imaging-Based Grain Quality Assessment With Limited Labelled Data](https://doi.org/10.1109/tetc.2026.3703954) | 2026 | IEEE Transactions on Emerging Topics in Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Imbalance-Aware Fine-Tuning versus LLM Prompting for Racial Hoax Detection in Code-Mixed Hindi-English Social Media](https://doi.org/10.61467/2007.1558.2027.v18i2.1665) | 2026 | International Journal of Combinatorial Optimization Problems and Informatics | — | — | Metadata verified | metadata_api |
 | [Improving Automatic Summarization of Radiology Reports through Mid-Training of Large Language Models](https://arxiv.org/abs/2603.19275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Graph Few-shot Learning with Hyperbolic Space and Denoising Diffusion](https://arxiv.org/abs/2604.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving MPI Error Detection and Repair with Large Language Models and Bug References](https://doi.org/10.1016/j.jpdc.2026.105255.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Preliminary Exploration of Large Models Based on Self-Supervised Learning for Health Monitoring of Power Electronic Converters](https://arxiv.org/abs/2610.18138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pretrained tabular foundation models predictions](https://doi.org/10.5281/zenodo.24946887) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Project and Mix: Task-Semantic Prototypes for Few-Shot Image Classification](https://arxiv.org/abs/2603.24528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-Anchored Residual Adaptation for Biomedical Vision-Language Models](https://arxiv.org/abs/2609.33701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

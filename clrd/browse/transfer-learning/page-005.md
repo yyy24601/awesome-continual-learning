@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis](https://doi.org/10.1016/j.ecoinf.2026.103741) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Frequency-attentive domain transfer for electronic-nose screening of geosmin and 2-methylisoborneol in water.](https://doi.org/10.1016/j.envres.2026.126414) | 2026 | PubMed | — | — | Metadata verified | metadata_api |
 | [Frequency-Corrupt Based Graph Self-Supervised Learning](https://doi.org/10.1145/3774904.3792492) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fringe Projection Based Vision Pipeline for Autonomous Hard Drive Disassembly](https://arxiv.org/abs/2604.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -95,6 +98,7 @@
 | [Hyperspherical Forward-Forward with Prototypical Representations](https://arxiv.org/abs/2605.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IAT: Instance-As-Token Compression for Historical User Sequence Modeling in Industrial Recommender Systems](https://arxiv.org/abs/2604.08933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://arxiv.org/abs/2612.30038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](https://doi.org/10.1145/3799682.3839274) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information Retrieval](https://arxiv.org/abs/2607.26072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Learning to Dock: Geometric Deep Learning for Predicting Supramolecular Host-Guest Complexes](https://arxiv.org/abs/2601.12268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Select Source Domains: Proxy-Rewarded Policy Optimization for Molecular OOD Generalization](https://arxiv.org/abs/2605.13932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Undo: Transfer Reinforcement Learning under State Space Transformations](https://arxiv.org/abs/2611.23081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning What to Keep: Transfer-Aware Personal Skill Learning from User Feedback](https://arxiv.org/abs/2610.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning What to Transfer: Reasoning-Guided Multimodal Representation Learning for Cross-Domain Recommendation](https://arxiv.org/abs/2606.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning When to Transfer: Reinforcement Learning for Carbon-Footprint Modeling in New Manufacturing Domains](https://arxiv.org/abs/2610.18730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning Without Training](https://arxiv.org/abs/2602.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

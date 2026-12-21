@@ -176,6 +176,7 @@
 | [Aerial-ground LiDAR place recognition with patch-level self-supervised learning and expanded reciprocal re-ranking](https://doi.org/10.1016/j.isprsjprs.2026.07.018) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A few-shot class-incremental fault diagnosis model for non-analytical indicator diagrams based on serialization and contrastive learning](https://doi.org/10.1088/1361-6501/aec0b8) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [Affinity Contrastive Learning for Skeleton-based Human Activity Understanding](https://doi.org/10.1109/tbiom.2026.3652637) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A four-branch contrastive learning framework for metabolite identification from tandem mass spectra](https://arxiv.org/abs/2612.30890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fully nonlinear structural vector autoregressive model identified via independent innovation analysis](https://arxiv.org/abs/2608.03486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Gated Hybrid Contrastive Collaborative Filtering Recommendation](https://arxiv.org/abs/2604.27117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGE: Adaptive-masking for Graph Embedding in Graph Retrieval-Augmented Generation](https://arxiv.org/abs/2607.00052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +200,7 @@
 | [Aligning LLMs with Sparse Retrieval via Adaptive Sparse Supervision](https://arxiv.org/abs/2610.21877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment](https://arxiv.org/abs/2612.03213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignUS: MRI-Guided Ultrasound Representation Learning for ALS Classification from Tongue Images](https://arxiv.org/abs/2609.15285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://doi.org/10.1109/tmm.2026.3751969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlphaFree: Recommendation Free from Users, IDs, and GNNs](https://doi.org/10.1145/3774904.3792355) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlphaRAD: Grounded Zero-Shot Classification in Chest Radiology via $α$-Corrected Binary Cross Entropy and Factorized Latent Supervision](https://arxiv.org/abs/2609.01757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine Learning Framework for Turbofan Health Estimation via Inverse Problem Formulation](https://arxiv.org/abs/2604.08460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AmbientFM: A Foundation Model for Ambient Sensing](https://arxiv.org/abs/2602.11200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A method to automatically discover symbolic local learning rules](https://arxiv.org/abs/2611.12248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

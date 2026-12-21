@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information](https://arxiv.org/abs/2611.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive spectral-frequency and spatial feature learning for automated electronic waste classification](https://doi.org/10.1080/00387010.2026.2773086) | 2026 | Spectroscopy Letters | — | — | Metadata verified | metadata_api |
 | [Adaptive Texture-aware Masking for Self-Supervised Learning in 3D Dental CBCT Analysis](https://arxiv.org/abs/2605.01741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A data- and compute-efficient chest X-ray foundation model beyond aggressive scaling](https://arxiv.org/abs/2602.22843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Binary Latent Protein Fitness Landscapes for Quantum Annealing Optimization](https://arxiv.org/abs/2603.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-inspired Color Constancy: From Gray Anchoring Theory to Gray Pixel Methods](https://arxiv.org/abs/2604.20243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biological Knowledge-Guided Foundation Models: Design and Applications in Human Disease Studies](https://scholar.smu.edu/hum_sci_statisticalscience_etds/59) | 2026 | SMU Scholar (Southern Methodist University) | — | — | Metadata verified | metadata_api |
-| [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

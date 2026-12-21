@@ -141,6 +141,7 @@
 | [Design-based theory for causal inference from adaptive experiments](https://arxiv.org/abs/2602.21998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Independent Variation: A Guided Iteration Methodology for Price Experiments in Short, Correlated Panels](https://arxiv.org/abs/2610.17481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Structural Changes in High-Dimensional Multivariate Regression Models](https://arxiv.org/abs/2609.28462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection of Unusual Variations in Solar Wind Conditions Using Statistical and Machine Learning Techniques](https://doi.org/10.5281/zenodo.25392934) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Diagnosing Prototype Estimation in Few-Shot Class-Incremental Learning: Training-Free Geometry Selection and Unlabeled-Query Prototype Rectification](https://arxiv.org/abs/2611.00022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Difference-Based High-Dimensional Long-Run Covariance Matrix Estimation for Mean-shift Time Series](https://arxiv.org/abs/2603.17226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Inference for Longitudinal Linear Regression](https://arxiv.org/abs/2601.10626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [gamME: Semiparametric Generalized Additive Models with Measurement Error](https://doi.org/10.32614/cran.package.gamme) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Gaussian comparison above the median](https://arxiv.org/abs/2607.06874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian quantum reservoir computing with a hybrid cavity magnomechanical system](https://arxiv.org/abs/2609.22791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://doi.org/10.1175/aies-d-26-0013.1) | 2026 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

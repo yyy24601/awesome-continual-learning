@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Green-LLM: Optimal Workload Allocation for Environmentally-Aware Distributed Inference](https://doi.org/10.5281/zenodo.19341218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grokked Models are Better Unlearners](https://arxiv.org/abs/2512.03437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GTA: Supervised-Guided Reinforcement Learning for Text Classification with Large Language Models](https://arxiv.org/abs/2509.12108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Reinforcement Learning Foundations for Deep Research Systems: A Survey](https://arxiv.org/abs/2509.06733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REMoH: A Reflective Evolution of Multi-objective Heuristics approach via Large Language Models](https://arxiv.org/abs/2506.07759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Core Loss of Direct-drive 75kW Tidal Current Generator Using Machine Learning and Multi-objective Optimization Algorithms](https://arxiv.org/abs/2505.15097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Research on Sectionalizing Switches Placement Problem of Distribution System Automation Based on Multi-Objective Optimization Analysis](https://arxiv.org/abs/2507.19029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

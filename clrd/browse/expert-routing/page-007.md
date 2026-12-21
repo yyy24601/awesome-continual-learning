@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge-Constrained Shape Optimization with a Mixture-of-Experts Neural Operator for High-Confidence Design](https://arxiv.org/abs/2607.09763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency](https://arxiv.org/abs/2603.17102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://arxiv.org/abs/2612.13730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KVShareArena: KV-Cache Reuse Across Contexts and Model Checkpoints](https://arxiv.org/abs/2609.10266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kwai Keye-VL-2.0 Technical Report](https://arxiv.org/abs/2606.10651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [L2R: Low-Rank and Lipschitz-Controlled Routing for Mixture-of-Experts](https://arxiv.org/abs/2601.21349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [La arquitectura de inferencia como determinante del coste: precio por token, routing de modelos y coste por tarea resuelta en cargas agentivas (2024–2026) / Inference architecture as the determinant of cost: price per token, model routing and cost per resolved task in agentic workloads (2024–2026)](https://doi.org/10.5281/zenodo.24787777) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Mixture-of-Top-k Attention: Efficient Attention via Scalable Fast Weights](https://arxiv.org/abs/2602.01219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates](https://arxiv.org/abs/2611.03655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification](https://arxiv.org/abs/2608.13463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMA-Former: Multi-Window Mixture-of-Head Attention Transformer for Adaptive PNI Prediction in 3D MRI](https://doi.org/10.1109/isbi61048.2026.11515401) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&amp;A](https://arxiv.org/abs/2606.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MME: Mixture of Mesh Experts with Random Walk Transformer Gating](https://arxiv.org/abs/2603.00828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

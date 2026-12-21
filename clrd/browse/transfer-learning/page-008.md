@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sustainable Transfer Learning for Adaptive Robot Skills](https://doi.org/10.1007/978-3-032-02106-9_43) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Symbolic Ensemble Learning Enables Discovery of Fast Accurate Physics-Based Interatomic Potentials](https://doi.org/10.1103/gkpd-gtzp) | 2026 | Physical Review Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Symbolic Regression for Shared Expressions: Introducing Partial Parameter Sharing](https://arxiv.org/abs/2601.04051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Symmetry-guided and AI-accelerated design of intercalated transition metal dichalcogenides for antiferromagnetic spintronics](https://arxiv.org/abs/2604.07689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Data Augmentation for Multi-Task Chinese Porcelain Classification: A Stable Diffusion Approach](https://arxiv.org/abs/2601.14791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Leprosy Image Generation Using Mask-Conditioned Latent Diffusion and Transfer Learning from Large Chronic Wound Datasets](https://arxiv.org/abs/2609.13226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic-to-Real Code-Switched ASR: A Spontaneous Nepali-English Podcast Benchmark](https://arxiv.org/abs/2610.30860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tabular Foundation Models for Clinical Survival Analysis via Survival-Aware Adaptation](https://doi.org/10.1007/978-3-032-35387-0_23) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TaFD: Threat-Aware Frequency Decoupling for Adversarial Robustness against Heterogeneous Attacks](https://arxiv.org/abs/2606.17540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks](https://arxiv.org/abs/2610.28638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TALD: Transferability-Aware Logit Disentanglement for Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2611.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://doi.org/10.1109/isbi61048.2026.11516023) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Visual Chart Representations for Cryptocurrency Regime Prediction: A Systematic Deep Learning Study](https://arxiv.org/abs/2605.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIVID-Med: LLM-Supervised Structured Pretraining for Deployable Medical ViTs](https://arxiv.org/abs/2603.09109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Volumetric Optical Scattering Neural Networks](https://arxiv.org/abs/2605.13177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VQ-VAD: Vector-quantized Motion Representation Learning for Human-centric Video Anomaly Detection](https://arxiv.org/abs/2608.05069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Waste Image Classification Using EfficientNet-B3 Transfer Learning with Non-Waste Rejection](https://doi.org/10.32877/bt.v9i2.4408) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
-| [Wear Classification of Abrasive Flap Wheels using a Hierarchical Deep Learning Approach](https://arxiv.org/abs/2603.12852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Makes Graph Unified? Principles and Generative Sliding-Window Transformer for Graph Foundation Models](https://arxiv.org/abs/2607.27966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Tracks Hard-Negative Transfer? A Study of Lexical and Semantic Signals](https://arxiv.org/abs/2603.20990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models](https://arxiv.org/abs/2611.35605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When a better baseline makes delta learning worse: separating residual scale from learnability to guide target design](https://arxiv.org/abs/2609.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Adaptation Hurts: Split Sensitivity and Person-Level Negative Transfer in Federated Wearable Onboarding](https://arxiv.org/abs/2609.27819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

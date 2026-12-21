@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Computational Intractability of Strategizing against Online Learners](https://arxiv.org/abs/2503.04202) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computation- and Communication-Efficient Online FL for Resource-Constrained Aerial Vehicles](https://arxiv.org/abs/2506.02972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained Parameter Update Law for Adaptive Control](https://arxiv.org/abs/2504.19412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control Pneumatic Soft Bending Actuator with Online Learning Pneumatic Physical Reservoir Computing](https://doi.org/10.1109/robosoft63089.2025.11020910) | 2025 | IEEE 8th International Conference on Soft Robotics (RoboSoft) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Convergence Analysis of Real-time Recurrent Learning (RTRL) for a class of Recurrent Neural Networks](https://arxiv.org/abs/2501.08040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-optimize condenser water temperature and cooling tower fan using high-fidelity synthetic data](https://arxiv.org/abs/2505.15041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterexample-Guided Synthesis of Robust Discrete-Time Control Barrier Functions](https://doi.org/10.1109/lcsys.2025.3578971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counting Hours, Counting Losses: The Toll of Unpredictable Work Schedules on Financial Security](https://arxiv.org/abs/2504.07719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cumulative Learning Rate Adaptation: Revisiting Path-Based Schedules for SGD and Adam](https://arxiv.org/abs/2508.05408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CVChess: A Deep Learning Framework for Converting Chessboard Images to Forsyth-Edwards Notation](https://arxiv.org/abs/2511.11522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D3D-VLP: Dynamic 3D Vision-Language-Planning Model for Embodied Grounding and Navigation](https://arxiv.org/abs/2512.12622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DART$^3$: Leveraging Distance for Test Time Adaptation in Person Re-Identification](https://arxiv.org/abs/2505.18337) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-dependent Bounds with $T$-Optimal Best-of-Both-Worlds Guarantees in Multi-Armed Bandits using Stability-Penalty Matching](https://arxiv.org/abs/2502.08143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [One-Point Residual Feedback Algorithms for Distributed Online Convex and Non-convex Optimization](https://arxiv.org/abs/2503.16845) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Aging-Aware Energy Optimization for Vehicle-Home-Grid Integration](https://arxiv.org/abs/2504.09657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Bernstein-von Mises theorem](https://arxiv.org/abs/2504.05661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online-BLS: An Accurate and Efficient Online Broad Learning System for Data Stream Classification](https://arxiv.org/abs/2501.16932) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Conformal Abstention Under Adversarial Bandit Feedback](https://arxiv.org/abs/2506.14067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Conformal Prediction with Efficiency Guarantees](https://arxiv.org/abs/2507.02496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Conformal Probabilistic Numerics via Adaptive Edge-Cloud Offloading](https://arxiv.org/abs/2503.14453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Discovery of Simulation Models for Evolving Business Processes (Extended Version)](https://arxiv.org/abs/2506.10049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Dynamic Pricing of Complementary Products](https://arxiv.org/abs/2511.22291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Full ZVS Optimization for Modular Multi-Active Bridge Converter in MV PET](https://arxiv.org/abs/2512.12017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Generalized Method of Moments for Time Series](https://arxiv.org/abs/2502.00751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Gradient Boosting Decision Tree: In-Place Updates for Efficient Adding/Deleting Data](https://arxiv.org/abs/2502.01634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning and Coverage of Unknown Fields Using Random-Feature Gaussian Processes](https://arxiv.org/abs/2509.08117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

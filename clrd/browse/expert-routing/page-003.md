@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition](https://arxiv.org/abs/2612.28615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts](https://doi.org/10.1145/3745756.3809211) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdaWeather: Adaptively Mixing Probabilistic Weather Forecasts with Logarithmic Regret](https://arxiv.org/abs/2606.02663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](https://arxiv.org/abs/2612.28368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -92,6 +93,7 @@
 | [APEX: Adaptive Expert Prefetching for Memory-Efficient Edge MoE Inference](https://arxiv.org/abs/2608.11688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physically-Grounded Attack and Adaptive Defense Framework for Real-World Low-Light Image Enhancement](https://arxiv.org/abs/2603.14304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A physics-guided mixture-of-experts bidirectional mamba for sea surface wind speed retrieval using GNSS-R data](https://doi.org/10.1016/j.measurement.2026.124238) | 2026 | Measurement | — | — | Metadata verified | metadata_api |
+| [Application-Centric Cross-Layer Verification: Tracing Policy Conflicts from Domain Name to Backend Pool](https://doi.org/10.32628/cseit2612661) | 2026 | International Journal of Scientific Research in Computer Science, Engineering and Information Technology | — | — | Metadata verified | metadata_api |
 | [Application of a Mixture of Experts-based Foundation Model to the GlueX DIRC Detector](https://doi.org/10.1088/1748-0221/21/10/p10019) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Pressure-Robust Immersed Interface Method for Discrete Surfaces](https://arxiv.org/abs/2603.07248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](https://arxiv.org/abs/2612.16084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Breaking the Training Barrier of Billion-Parameter Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2604.15821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge Damage Detection from Low-Light UAV Imagery via Degradation-Aware Mixture-of-Experts Enhancement](https://arxiv.org/abs/2608.23136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing](https://arxiv.org/abs/2603.15541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Multimodal Fusion and Expert Routing via Spectral Reliability Descriptors for Robust Object Detection](https://doi.org/10.1145/3767308.3835857) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Broadcast, Don&#x27;t Replicate: Eliminating Weight HBM in Datacenter LLM Serving](https://arxiv.org/abs/2611.17097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

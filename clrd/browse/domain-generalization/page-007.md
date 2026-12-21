@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It](https://arxiv.org/abs/2604.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control](https://arxiv.org/abs/2607.03964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-MeD: Explainable Knowledge Guided Neuro-Symbolic Framework for Domain Generalization and Rare Class Detection in Medical Imaging](https://arxiv.org/abs/2601.02008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments](https://arxiv.org/abs/2604.18484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-Palm: Paired Multispectral-to-Smartphone Dataset for Cross-Domain Palmprint Authentication](https://arxiv.org/abs/2606.08437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Enhancing Learnable Descriptive Convolutional Vision Transformer for Face Anti-Spoofing](https://arxiv.org/abs/2503.22936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Transformers for Generalizable First-Order Logical Entailment](https://arxiv.org/abs/2501.00759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enriching Patent Claim Generation with European Patent Dataset](https://arxiv.org/abs/2505.12568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entailed Opinion Matters: Improving the Fact-Checking Performance of Language Models by Relying on their Entailment Ability](https://arxiv.org/abs/2505.15050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EReLiFM: Evidential Reliability-Aware Residual Flow Meta-Learning for Open-Set Domain Generalization under Noisy Labels](https://arxiv.org/abs/2510.12687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations](https://arxiv.org/abs/2502.13310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

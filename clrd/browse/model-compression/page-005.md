@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gram alignment objectives for training-free pruning of vision transformers: a spectral family and an attribution study](https://doi.org/10.21203/rs.3.rs-10943930/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](https://arxiv.org/abs/2612.05204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Normalization: Fast Binarizing Dynamics for Differentiable MWIS](https://arxiv.org/abs/2605.05330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Linear-Time Non-Local Codec Placement for Machine Learning Model Compression](https://arxiv.org/abs/2610.14703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LinguDistill: Recovering Linguistic Ability in Vision-Language Models via Selective Cross-Modal Distillation](https://arxiv.org/abs/2604.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiSC: Lesion-Size-Stratified Compression Analysis Shows Small Lesions Vanish While Dice Stays Flat in White Matter Hyperintensity Segmentation](https://arxiv.org/abs/2612.01194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lite Any Stereo V2: Faster and Stronger Efficient Zero-Shot Stereo Matching](https://arxiv.org/abs/2606.24457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [No Train but Gain: Language Arithmetic for training-free Language Adapters enhancement](https://arxiv.org/abs/2404.15737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Merging Optimizers for Boosting Rewards and Mitigating Tax in Alignment](https://arxiv.org/abs/2405.17931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the effects of similarity metrics in decentralized deep learning under distributional shift](https://arxiv.org/abs/2409.10720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Emergence of Cross-Task Linearity in the Pretraining-Finetuning Paradigm](https://arxiv.org/abs/2402.03660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PAFT: A Parallel Training Paradigm for Effective LLM Fine-Tuning](https://arxiv.org/abs/2406.17923) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Interventions for Enhanced Model Merging](https://arxiv.org/abs/2412.17023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Merging: Multi-Objective Optimization for Preference-Aware Model Merging](https://arxiv.org/abs/2408.12105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [PLeaS--Merging Models with Permutations and Least Squares](https://arxiv.org/abs/2407.02447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [HAM: Hierarchical Adapter Merging for Scalable Continual Learning](https://arxiv.org/abs/2509.13211) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [How to Weight Multitask Finetuning? Fast Previews via Bayesian Model-Merging](https://arxiv.org/abs/2412.08147) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Interpolated Layer-Wise Merging for NeurIPS 2024 LLM Merging Competition](https://openreview.net/attachment?id=taHV1M0KlB&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Jointly training large autoregressive multimodal models](https://openreview.net/pdf?id=5jcav5RcKw) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Knowledge fusion of large language models](https://openreview.net/pdf?id=jiDsk12qcz) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Layerwise linear mode connectivity](https://openreview.net/pdf?id=LfmZh91tDI) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Learn from Downstream and Be Yourself in Multimodal Large Language Models Fine-Tuning](https://openreview.net/pdf?id=FKqmIAnkrb) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Learn From Model Beyond Fine-Tuning: A Survey](https://arxiv.org/abs/2310.08184) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

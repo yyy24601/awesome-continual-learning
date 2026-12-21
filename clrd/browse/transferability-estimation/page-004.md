@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tokenizer Fertility and Zero-Shot Performance of Foundation Models on Ukrainian Legal Text: A Comparative Study](https://arxiv.org/abs/2605.14890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Driven Transferability Estimation for 3D Medical Vision Foundation Models](https://arxiv.org/abs/2607.04199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Topology-Driven Transferability Estimation of Medical Foundation Models for Segmentation](https://doi.org/10.1007/978-3-032-38082-1_62) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
+| [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](https://arxiv.org/abs/2611.09129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Adaptive Grid Resilience: A Gradient-Free Meta-RL Framework for Critical Load Restoration](https://arxiv.org/abs/2601.10973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Universal Physical Adversarial Attacks via a Joint Multi-Objective and Multi-Model Optimization Framework](https://arxiv.org/abs/2605.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing Subliminal Learning Through Pretraining](https://arxiv.org/abs/2610.30884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Small Language Models for Transferable Tool Selection](https://arxiv.org/abs/2610.31483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Model Reprogramming Outperforms Fine-tuning on Out-of-distribution Data in Text-Image Encoders](https://doi.org/10.1109/satml59370.2024.00034) | 2024 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MolMetaLM: a Physicochemical Knowledge-Guided Molecular Meta Language Model](https://arxiv.org/abs/2411.15500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoPE: Mixture of Prefix Experts for Zero-Shot Dialogue State Tracking](https://doi.org/10.63317/5a5virig9go3) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multisource Semisupervised Adversarial Domain Generalization Network for Cross-Scene Sea-Land Clutter Classification](https://arxiv.org/abs/2402.06315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Networkwide Traffic State Forecasting Using Exogenous Information: A Multi-Dimensional Graph Attention-Based Approach](https://doi.org/10.1177/03611981241247050) | 2024 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On $C^1$ regularity for degenerate elliptic equations in the plane](https://arxiv.org/abs/2407.00775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On dataset transferability in medical image classification](https://arxiv.org/abs/2412.20172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications](https://doi.org/10.1186/s13321-024-00884-3) | 2024 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Privacy-Preserving Federated Learning via Homomorphic Adversarial Networks](https://arxiv.org/abs/2412.01650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

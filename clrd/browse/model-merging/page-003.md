@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,6 +19,7 @@
 | [Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](https://arxiv.org/abs/2604.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Low-Rank Hierarchical Merging for Efficient Long-to-Short Reasoning](https://arxiv.org/abs/2611.03834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M2A: Synergizing Mathematical and Agentic Reasoning in Large Language Models](https://arxiv.org/abs/2605.09879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/abs/2612.21671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Unlearning for Speech Question Answering in Large Audio-Language Models](https://arxiv.org/abs/2609.13195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Open-Source Text LLM Watermarks Durable Against Merging](https://arxiv.org/abs/2607.20435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marginal utility, matrix factorization, and the Key-Value (KV) cache: a unified information-economic framework for sovereign geo-mining inference](https://arxiv.org/abs/2609.20068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,6 +67,7 @@
 | [Nemotron ColEmbed V2: Top-Performing Late Interaction Embedding Models for Visual Document Retrieval](https://arxiv.org/abs/2602.03992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models](https://arxiv.org/abs/2610.23271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroLoRA: Context-Aware Neuromodulation for Parameter-Efficient Multi-Task Adaptation](https://arxiv.org/abs/2603.12378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not All Attention Weights Interfere Alike: A Role-Aware Analysis of LoRA Merging](https://arxiv.org/abs/2612.30167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Ranks Are Equal: Budget-Aware LoRA Merging Across Tasks](https://arxiv.org/abs/2609.22237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Task Vectors Need Equal Rank: Energy-Proportional Allocation for Model Merging](https://arxiv.org/abs/2609.24517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation](https://arxiv.org/abs/2609.39405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +84,7 @@
 | [Orthogonal Yet Coupled: Decoupling Geometric Components for Model Merging](https://arxiv.org/abs/2609.37564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P$^2$-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors](https://arxiv.org/abs/2611.03953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PACT: Preserving Anchored Cores in Task-vectors for Model Merging](https://arxiv.org/abs/2606.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models](https://arxiv.org/abs/2611.39813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Permutation-Based Pre-trained Model Merging via Reciprocal Orthogonality](https://arxiv.org/abs/2611.13016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-parameter Task Arithmetic for Unlearning in Large Language Models](https://arxiv.org/abs/2601.22030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Image Aesthetic Assessment via Preference-rich Sample Mining and Cohort Merging](https://doi.org/10.1145/3767308.3835792) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -189,6 +193,7 @@
 | [Video2Skill: From Streaming Experience to Reusable Embodied Skills](https://arxiv.org/abs/2609.36691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WARP: Weight-Space Analysis for Recovering Training Data Portfolios](https://arxiv.org/abs/2607.01686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Patching: Toward Source-Level Mechanistic Localization in LLMs](https://arxiv.org/abs/2604.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Can Low Resource Languages Learn From Each Other?](https://arxiv.org/abs/2608.27753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What does RL improve for Visual Reasoning? A Frankenstein-Style Analysis](https://arxiv.org/abs/2602.12395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging](https://arxiv.org/abs/2608.27518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy](https://arxiv.org/abs/2608.26655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Prompts Interact: Assessing Prompt Arithmetic for Deconfounding under Distribution Shift](https://arxiv.org/abs/2605.03096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Safe Models Merge into Danger: Exploiting Latent Vulnerabilities in LLM Fusion](https://arxiv.org/abs/2604.00627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Skills Meet Safety: Benchmarking and Characterizing the Adaptive Jailbreak Robustness of Skill-Merged LLMs](https://arxiv.org/abs/2608.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Wolof-Adapted Industry-Ready Open-Weight Language Models](https://arxiv.org/abs/2610.20824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Yuanbao-Reranker: Document-Grounded Synthesis and Preference Distillation for Text Reranking](https://arxiv.org/abs/2611.10405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

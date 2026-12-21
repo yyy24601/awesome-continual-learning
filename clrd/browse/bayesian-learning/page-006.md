@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Sensitivity of Variational Bayesian Neural Network Performance to Hyperparameters](https://arxiv.org/abs/2509.20574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Use of Variational Inference for Lifetime Data with Spatial Correlations](https://arxiv.org/abs/2507.09559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tight Bounds for Jensen&#x27;s Gap with Applications to Variational Inference](https://doi.org/10.1145/3746252.3761065) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Time Series Domain Adaptation via Latent Invariant Causal Mechanism](https://arxiv.org/abs/2502.16637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To MCMC or not to MCMC: Evaluating non-MCMC methods for Bayesian penalized regression](https://arxiv.org/abs/2510.20947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Instance-wise Personalized Federated Learning via Semi-Implicit Bayesian Prompt Tuning](https://doi.org/10.1145/3746252.3761097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards real-time surrogate-free Bayesian inversion for neutron reflectometry](https://arxiv.org/abs/2509.06924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-free variational learning with conditional mixture networks](https://arxiv.org/abs/2408.16429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Representation Learning via Causal Diffusion for Out-of-Distribution Recommendation](https://arxiv.org/abs/2408.00490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Structure Learning with Interpretable Bayesian Neural Networks](https://arxiv.org/abs/2406.14786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Half-VAE: An Encoder-Free VAE to Bypass Explicit Inverse Mapping](https://arxiv.org/abs/2409.04140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hardware-Aware Neural Dropout Search for Reliable Uncertainty Prediction on FPGA](https://arxiv.org/abs/2406.16198) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Homodyned K-Distribution Parameter Estimation in Quantitative Ultrasound: Autoencoder and Bayesian Neural Network Approaches](https://arxiv.org/abs/2401.11006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

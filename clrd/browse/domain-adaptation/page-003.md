@@ -107,6 +107,7 @@
 | [Appendices: Beyond Speaking Gains: Motivational, Affective, and Linguistic Development in AI-Mediated EFL Speaking Practice](https://doi.org/10.5281/zenodo.25207501) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL-MedSeg: A Modular Medical Image Segmentation Toolbox Embracing Modern Paradigms](https://arxiv.org/abs/2606.30577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architecture-Adaptive Uncertainty Fusion for Deepfake Detection](https://arxiv.org/abs/2606.06666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Realizability-Based Kinetic-Fluid Domain Decomposition Method for Single-Temperature Gas Mixtures](https://arxiv.org/abs/2611.18068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reinforcement Learning-based Intrusion Detection System using PPO with Cross-Domain Adaptation](https://doi.org/10.18080/jtde.v14n4.1590) | 2026 | Journal of Telecommunications and the Digital Economy | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Cataract-LMM Large-Scale Multi-Source Multi-Task Benchmark for Deep Learning in Surgical Video Analysis](https://doi.org/10.1038/s41597-026-07464-0) | 2026 | Scientific Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CataractSAM-2: A Domain-Adapted Model for Anterior Segment Surgery Segmentation and Scalable Ground-Truth Annotation](https://arxiv.org/abs/2603.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAT-Free: Calibration-, Annotation-, and Target-Training-Free Multi-View BEV Pedestrian Detection and Tracking](https://arxiv.org/abs/2609.34302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2026 | AgriEngineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

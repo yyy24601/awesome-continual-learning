@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Entropic optimal transport need not select a zero-temperature limit](https://arxiv.org/abs/2607.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic Partial Optimal Transport and Partial Gromov--Wasserstein Distance between Gaussian Mixtures](https://arxiv.org/abs/2608.09265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic regularization of Monge&#x27;s problem](https://arxiv.org/abs/2604.21578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic Ricci bounds at conic singularities and boundaries](https://arxiv.org/abs/2611.15796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic Riemannian Neural Optimal Transport](https://arxiv.org/abs/2605.04255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic Semi-Martingale Optimal Transport](https://doi.org/10.1137/24m1719499) | 2026 | SIAM Journal on Control and Optimization | — | — | Metadata verified | metadata_api |
+| [Entropic vector quantile regression: Duality and Gaussian case](https://arxiv.org/abs/2602.11290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Regularized Optimal Transport for Time-Varying Multi-Agent Coverage Control](https://arxiv.org/abs/2609.09829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Envelopes of upper bounds for nonbinary constant-weight and constant-composition codes](https://arxiv.org/abs/2609.23869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Environmental Control Extends Beyond Quantum Dephasing in Exciton Energy Transfer](https://arxiv.org/abs/2608.23423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Graphical Modeling from Marginal Information via Optimal Transport](https://arxiv.org/abs/2610.40070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Informed Adversarial Modeling: Infimal Subadditivity of Interpolative Divergences](https://arxiv.org/abs/2603.20025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Matching Relaxations and Amortization for Supervised Graph Prediction](https://arxiv.org/abs/2609.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Regularized Deep Learning for EEG-Based Emotion Recognition with Psychologically-Grounded Label Structure](https://arxiv.org/abs/2607.07773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Similarity Meets Optimal Transport](https://arxiv.org/abs/2611.05048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Green-Function and Information-Geometric Correspondences Between Inverse Eigenvalue Loci of Generalized Lucas Sequences and the Mandelbrot Set](https://doi.org/10.1016/j.chaos.2026.118191) | 2026 | Chaos, Solitons &amp;amp; Fractals | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Gromov-Wasserstein Distillation for Inductive Multi-View Embedding](https://arxiv.org/abs/2609.40047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gromov Wasserstein Optimal Transport for Semantic Correspondences](https://arxiv.org/abs/2602.03105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Moment Alignment: Unifying Gradient and Hessian Matching for Domain Generalization](https://arxiv.org/abs/2506.07378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Monet: Reasoning in Latent Visual Space Beyond Images and Language](https://arxiv.org/abs/2511.21395) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mono2D: A Trainable Monogenic Layer for Robust Knee Cartilage Segmentation on Out-of-Distribution 2D Ultrasound Data](https://arxiv.org/abs/2503.09050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOOT: a Repository of Many Multi-Objective Optimization Tasks](https://arxiv.org/abs/2511.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MorphGen: Morphology-Guided Representation Learning for Robust Single-Domain Generalization in Histopathological Cancer Classification](https://arxiv.org/abs/2509.00311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morphology-driven single-domain generalization for cross-cohort Alzheimer&#x27;s disease detection using 3D MRIs](https://arxiv.org/abs/2505.22465) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [SynthGenNet: a self-supervised approach for test-time generalization using synthetic multi-source domain mixing of street view images](https://arxiv.org/abs/2509.02287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic Abductive Reasoning via Diverse Relation Representations in Vector-symbolic Architecture](https://arxiv.org/abs/2501.11896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAPS : Frustratingly Simple Test Time Active Learning for VLMs](https://arxiv.org/abs/2507.20028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target-Oriented Single Domain Generalization](https://arxiv.org/abs/2509.00351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TASU: Text-Only Alignment for Speech Understanding](https://arxiv.org/abs/2511.03310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

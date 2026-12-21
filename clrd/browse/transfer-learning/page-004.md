@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Domain Transfer with Particle Physics Foundation Models: From Jets to Neutrino Interactions](https://arxiv.org/abs/2604.12364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Vessel Segmentation via Latent Similarity Mining and Iterative Co-Optimization](https://doi.org/10.1109/isbi61048.2026.11515774) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents](https://arxiv.org/abs/2606.02204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -83,6 +85,7 @@
 | [Directional Noise-Domain Transfer in Data-Driven Diesel Engine Fault Diagnosis: A Cross-SNR Benchmark on the 3500-DEFault Database](https://doi.org/10.64808/engineeringperspective.2011517) | 2026 | Engineering Perspective | — | — | Metadata verified | metadata_api |
 | [DISC: Domain-Integrated Similarity Cost for Time-Series Dataset](https://arxiv.org/abs/2610.31288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory](https://arxiv.org/abs/2607.16256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovery of Adversarial Endgame Chess Positions](https://arxiv.org/abs/2612.31237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Bridges for Mutual Information Estimation](https://arxiv.org/abs/2602.08894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminant-Preserving Causal Riemannian Alignment for Zero-Calibration Online Motor Imagery Decoding](https://doi.org/10.21203/rs.3.rs-11912618/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Forecasting Epileptic Seizures from Contactless Camera via Cross-Species Transfer Learning](https://arxiv.org/abs/2603.12887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Multivariate Time Series under Predictive Heterogeneity: A Validation-Driven Clustering Framework](https://arxiv.org/abs/2604.13748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicNet: Lightweight Attention-Enhanced MobileNetV2 for Automated Face Identification](https://doi.org/10.48084/etasr.18636) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis](https://doi.org/10.1016/j.ecoinf.2026.103741) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Frequency-attentive domain transfer for electronic-nose screening of geosmin and 2-methylisoborneol in water.](https://doi.org/10.1016/j.envres.2026.126414) | 2026 | PubMed | — | — | Metadata verified | metadata_api |

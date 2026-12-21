@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HoMM: Higher-order Moment Matching for Unsupervised Domain Adaptation](https://arxiv.org/abs/1912.11976) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image to Video Domain Adaptation Using Web Supervision](https://arxiv.org/abs/1908.01449) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Unsupervised Domain Adaptation with Variational Information Bottleneck](https://arxiv.org/abs/1911.09310) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariance Matters: Exemplar Memory for Domain Adaptive Person Re-identification](https://arxiv.org/abs/1904.01990) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Semantic Domain Alignment and Target Classifier Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/1906.04053) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Known-class Aware Self-ensemble for Open Set Domain Adaptation](https://arxiv.org/abs/1905.01068) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Domain Adaptive Features with Unlabeled Domain Bridges](https://arxiv.org/abs/1912.05004) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Smooth Representation for Unsupervised Domain Adaptation](https://arxiv.org/abs/1905.10748) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Looking back at Labels: A Class based Domain Adaptation Technique](https://arxiv.org/abs/1904.01341) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Matching Embeddings for Domain Adaptation](https://arxiv.org/abs/1909.11651) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MLSL: Multi-Level Self-Supervised Learning for Domain Adaptation with Spatially Independent and Semantically Consistent Labeling](https://arxiv.org/abs/1909.13776) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-adversarial Faster-RCNN for Unrestricted Object Detection](https://arxiv.org/abs/1907.10343) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-source Distilling Domain Adaptation](https://arxiv.org/abs/1911.11554) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Domain Adaptation and Semi-Supervised Domain Adaptation with Focus on Visual Domain Adaptation Challenge 2019](https://arxiv.org/abs/1910.03548) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Learning Invariant Representation for Domain Adaptation](https://arxiv.org/abs/1901.09453) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Open Compound Domain Adaptation](https://arxiv.org/abs/1909.03403) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Open-Ended Visual Question Answering by Multi-Modal Domain Adaptation](https://arxiv.org/abs/1911.04058) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prior-based Domain Adaptive Object Detection for Hazy and Rainy Conditions](https://arxiv.org/abs/1912.00070) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Progressive Domain Adaptation for Object Detection](https://arxiv.org/abs/1910.11319) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reducing Domain Gap by Reducing Style Bias](https://arxiv.org/abs/1910.11645) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SALT: Subspace Alignment as an Auxiliary Learning Task for Domain Adaptation](https://arxiv.org/abs/1906.04338) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SCL: Towards Accurate Domain Adaptive Object Detection via Gradient Detach Based Stacked Complementary Losses](https://arxiv.org/abs/1911.02559) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Training and Adversarial Background Regularization for Unsupervised Domain Adaptive One-Stage Object Detection](https://arxiv.org/abs/1909.00597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synergistic Image and Feature Adaptation: Towards Cross-Modality Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/1901.08211) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Tackling Partial Domain Adaptation with Self-Supervision](https://arxiv.org/abs/1906.05199) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Temporal Attentive Alignment for Video Domain Adaptation](https://arxiv.org/abs/1905.10861) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Self-similarity Consistency and Feature Discrimination for Unsupervised Domain Adaptation](https://arxiv.org/abs/1904.06490) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

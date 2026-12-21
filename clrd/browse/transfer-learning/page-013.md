@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Image-to-Image Translation with Conditional Adversarial Networks](https://arxiv.org/abs/1611.07004) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning an Invariant Hilbert Space for Domain Adaptation](https://arxiv.org/abs/1611.08350) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from Simulated and Unsupervised Images through Adversarial Training](https://arxiv.org/abs/1612.07828) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning without forgetting](https://arxiv.org/abs/1606.09282) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Revisiting Batch Normalization for Practical Domain Adaptation](https://arxiv.org/abs/1603.04779) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Theoretical Analysis of Domain Adaptation with Optimal Transport](https://arxiv.org/abs/1610.04420) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Cross-domain Image Generation](https://arxiv.org/abs/1611.02200) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Pixel–Level Domain Adaptation with Generative Adversarial Networks](https://arxiv.org/abs/1612.05424) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Classifiers from Synthetic Data Using a Multichannel Autoencoder](https://arxiv.org/abs/1503.03163) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Synthetic Data Using a Stacked Multichannel Autoencoder](https://arxiv.org/abs/1509.05463) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Features with Deep Adaptation Networks](https://arxiv.org/abs/1502.02791) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

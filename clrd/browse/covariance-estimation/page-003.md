@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Sparse Linear Model for Positive Definite Estimation of Covariance Matrices](https://arxiv.org/abs/2503.09026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Covariance Uncertainty for Adaptive Pilot-Sampling Termination in Multi-fidelity Uncertainty Quantification](https://arxiv.org/abs/2508.18490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Low Rank: Fast Low-Rank + Diagonal Decomposition with a Spectral Approach](https://arxiv.org/abs/2512.17120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Outcome Models with Extreme Covariates: Estimation and Prediction](https://arxiv.org/abs/2502.16041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://arxiv.org/abs/2505.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -201,6 +204,3 @@
 | [Generalized Automatic Least Squares: Efficiency Gains from Misspecified Heteroscedasticity Models](https://arxiv.org/abs/2304.07331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-dimensional statistical inference for linkage disequilibrium score regression and its cross-ancestry extensions](https://arxiv.org/abs/2306.15779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized covariance estimation: A Bayesian perspective](https://arxiv.org/abs/2301.04828) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-complexity subspace-descent over symmetric positive definite manifold](https://arxiv.org/abs/2305.02041) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimax rate for multivariate data under componentwise local differential privacy constraints](https://arxiv.org/abs/2305.10416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimum regularized covariance trace estimator and outlier detection for functional data](https://doi.org/10.1080/00401706.2024.2336542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

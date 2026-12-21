@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Information Bottleneck Networks for Hyperspectral Retrieval of Phytoplankton Optical Properties from PACE-OCI in Coastal and Inland Waters](https://doi.org/10.20944/preprints202612.1470.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [VBO-MI: A Differentiable Black-Box Optimization Framework via Variational Mutual Information Estimation](https://arxiv.org/abs/2610.24491) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Vector Quantized Information Bottleneck Mitigation of Adversarial Attacks on Modulation Classifiers](https://arxiv.org/abs/2611.33456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Spiking Vocos: An Energy-Efficient Neural Vocoder](https://arxiv.org/abs/2509.13049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and Convexified Information Bottleneck Optimization via Symbolic Continuation and Entropy-Regularized Trajectories](https://arxiv.org/abs/2505.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject Disentanglement Neural Network for Speech Envelope Reconstruction from EEG](https://arxiv.org/abs/2501.08693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SyncDiff: Diffusion-based Talking Head Synthesis with Bottlenecked Temporal Visual Prior for Improved Synchronization](https://arxiv.org/abs/2503.13371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

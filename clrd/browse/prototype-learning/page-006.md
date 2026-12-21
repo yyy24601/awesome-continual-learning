@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lifelong Adaptive Machine Learning for Sensor-based Human Activity Recognition Using Prototypical Networks](https://doi.org/10.3390/s22186881) | 2022 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MSANet: Multi-Similarity and Attention Guidance for Boosting Few-Shot Segmentation](https://arxiv.org/abs/2206.09667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations](https://arxiv.org/abs/2210.14358) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Reason for No Supervision: Improved Generalization in Supervised Models](https://arxiv.org/abs/2206.15369) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Contrastive Skill Learning with State-Transition Based Skill Clustering and Dynamic Length Adjustment](https://openreview.net/forum?id=8egnwady4b) | Unknown | Unknown | — | — | Candidate | — |
+| [ELLE: Efficient Lifelong Pre-training for Emerging Data (ACL 2022 Findings)](https://arxiv.org/abs/2203.06311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [&#91;&#42;&#42;EMNLP&#x27;25 Findings&#42;&#42;&#93; MRAG: A modular retrieval framework for time-sensitive question answering](https://aclanthology.org/2025.findings-emnlp.167) | Unknown | Unknown | — | — | Candidate | — |
+| [Enhancing Continual Learning with Global Prototypes: Counteracting Negative Representation Drift](https://arxiv.org/abs/2205.12186) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Evaluating Continual Learning on a Home Robot](https://arxiv.org/abs/2205.04020) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [&#96;EWC&#96;: Overcoming catastrophic forgetting in neural networks. PNAS2017](https://arxiv.org/abs/1612.00796) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Exploring Continual Fine-Tuning for Enhancing Language Ability in Large Language Model](https://openreview.net/forum?id=lUl3Iz4k64) | Unknown | Unknown | — | — | Candidate | — |
+| [&#91;&#42;&#42;Foundations and Trends® in IR&#42;&#42;&#93; Temporal Information Retrieval](https://dl.acm.org/doi/abs/10.1561/1500000043) | Unknown | Unknown | — | — | Candidate | — |
+| Handling Label Uncertainty for Camera Incremental Person Re-Identification | Unknown | ACM MM 23 | — | — | Candidate | curated_label |
+| [Han I, Park S, Oh S, et al. &#42;&#42;FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability-Plasticity Tradeoff&#42;&#42; (Oral)&#91;J&#93;. arXiv preprint arXiv:2602.08040, 2026](https://openreview.net/forum?id=CfZLxT3zIZ) | Unknown | Unknown | — | — | Candidate | — |
+| [Implicit Under-Parameterization Inhibits Data-Efficient Deep Reinforcement Learning](https://openreview.net/forum?id=O9bnihsFfXU) | Unknown | Unknown | — | — | Candidate | — |
+| [Large Language Model Can Continue Evolving From Mistakes](https://arxiv.org/abs/2404.08707) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learning on the Job: Online Lifelong and Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/7079) | Unknown | Unknown | — | — | Candidate | — |
+| [Learning to Solve NLP Tasks in an Incremental Number of Languages](https://aclanthology.org/2021.acl-short.106/) | Unknown | Unknown | — | — | Candidate | — |
+| [Lee D, Lee D, Kwack T Y, et al. &#42;&#42;Policy Compatible Skill Incremental Learning via Lazy Learning Interface&#42;&#42;(Spotlight)&#91;J&#93;. arXiv preprint arXiv:2509.20612, 2025](https://arxiv.org/abs/2509.20612) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Lifelong and Continual Learning Dialogue System](https://books.google.com.sg/books?hl=en&lr=&id=qvzsEAAAQBAJ&oi=fnd&pg=PR7&dq=Lifelong+and+Continual+Learning+Dialogue+System&ots=124YNrCIxl&sig=Gt0IXvSOQmIXZbcHXsn0Ct7XHDE&redir_esc=y#v=onepage&q=Lifelong%20and%20Continual%20Learning%20Dialogue%20System&f=false) | Unknown | Unknown | — | — | Candidate | — |
 | [Liu Z, Fu G, Du C, et al. &#42;&#42;Continual Bench: Continual Reinforcement Learning by Planning with Online World Models&#42;&#42; (Spotlight)&#91;J&#93;. arXiv preprint arXiv:2507.09177, 2025](https://arxiv.org/abs/2507.09177) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LKGE](https://arxiv.org/abs/2211.15845) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Long Sequence Benchmark](https://arxiv.org/abs/2301.12314) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

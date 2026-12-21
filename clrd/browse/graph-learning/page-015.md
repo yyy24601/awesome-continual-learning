@@ -4,6 +4,70 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous-Time Sequential Recommendation with Temporal Graph Collaborative Transformer](https://arxiv.org/abs/2108.06625) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discrete-time Temporal Network Embedding via Implicit Hierarchical Learning in Hyperbolic Space](https://doi.org/10.1145/3447548.3467422) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Graph Collaborative Filtering](https://arxiv.org/abs/2101.02844) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation Metrics for Graph Generative Models: Problems, Pitfalls, and Practical Solutions](https://arxiv.org/abs/2106.01098) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extract the Knowledge of Graph Neural Networks and Go Beyond it: An Effective Knowledge Distillation Framework](https://arxiv.org/abs/2103.02885) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finding a Concise, Precise, and Exhaustive Set of Near Bi-Cliques in Dynamic Graphs](https://arxiv.org/abs/2110.14875) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Guided Network for Irregularly Sampled Multivariate Time Series](https://arxiv.org/abs/2110.05357) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HDMI: High-order Deep Multiplex Infomax](https://doi.org/10.1145/3442381.3449971) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hop-Count Based Self-Supervised Anomaly Detection on Attributed Networks](https://arxiv.org/abs/2104.07917) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperbolic Variational Graph Neural Network for Modeling Dynamic Graphs](https://arxiv.org/abs/2104.02228) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identity-aware Graph Neural Networks](https://arxiv.org/abs/2101.10320) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImGAGN:Imbalanced Network Embedding via Generative Adversarial Graph Networks](https://arxiv.org/abs/2106.02817) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Homophily a Necessity for Graph Neural Networks?](https://arxiv.org/abs/2106.06134) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iterative Refinement Graph Neural Network for Antibody Sequence-Structure Co-design](https://arxiv.org/abs/2110.04624) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Label Contrastive Coding based Graph Neural Network for Graph Classification](https://arxiv.org/abs/2101.05486) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large-Scale Representation Learning on Graphs via Bootstrapping](https://arxiv.org/abs/2102.06514) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Graph Representation by Aggregating Subgraphs via Mutual Information Maximization](https://arxiv.org/abs/2103.13125) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Edge Dynamics and Opinion Polarization](https://doi.org/10.1145/3539597.3570442) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Predicting Higher-order Patterns in Temporal Networks](https://arxiv.org/abs/2106.06039) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Unreasonable Effectiveness of Feature propagation in Learning on Graphs with Missing Node Features](https://arxiv.org/abs/2111.12128) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pre-Training on Dynamic Graph Neural Networks](https://arxiv.org/abs/2102.12380) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ROD: Reception-aware Online Distillation for Sparse Graphs](https://doi.org/10.1145/3447548.3467221) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Graph Neural Networks without explicit negative sampling](https://arxiv.org/abs/2103.14958) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Heterogeneous Graph Neural Network with Co-contrastive Learning](https://arxiv.org/abs/2105.09111) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning of Contextual Embeddings for Link Prediction in Heterogeneous Networks](https://doi.org/10.1145/3442381.3450060) | 2021 | Proceedings of the Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-Supervised Learning of Graph Neural Networks: A Unified Review](https://arxiv.org/abs/2102.10757) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Learning on Graphs: Contrastive, Generative,or Predictive](https://arxiv.org/abs/2105.07342) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Multi-Channel Hypergraph Convolutional Network for Social Recommendation](https://arxiv.org/abs/2101.06448) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Socially-Aware Self-Supervised Tri-Training for Recommendation](https://arxiv.org/abs/2106.03569) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subset Node Representation Learning over Large Dynamic Graphs](https://arxiv.org/abs/2106.01570) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SUGAR: Subgraph Neural Network with Reinforcement Pooling and Self-Supervised Mutual Information Mechanism](https://arxiv.org/abs/2101.08170) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Knowledge Graph Reasoning Based on Evolutional Representation Learning](https://arxiv.org/abs/2104.10353) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion](https://arxiv.org/abs/2104.08419) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Graph Contrastive Learning](https://arxiv.org/abs/2102.13085) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Alleviating the Inconsistency Problem of Applying Graph Neural Network to Fraud Detection](https://doi.org/10.1145/3397271.3401253) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AM-GCN: Adaptive Multi-channel Graph Convolutional Networks](https://doi.org/10.1145/3394486.3403177) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAGNN: Cluster-Aware Graph Neural Networks for Unsupervised Graph Representation Learning](https://arxiv.org/abs/2009.01674) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Connecting the Dots: Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2005.11650) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Generative Graph Convolutional Networks for Graph-based Semi-Supervised Learning](https://arxiv.org/abs/2009.07111) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Self-supervised Learning for Graph Classification](https://arxiv.org/abs/2009.05923) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CopulaGNN: Towards Integrating Representational and Correlational Roles of Graphs in Graph Neural Networks](https://arxiv.org/abs/2010.02089) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Augmentation for Graph Neural Networks](https://arxiv.org/abs/2006.06830) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training](https://doi.org/10.1145/3394486.3403168) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geom-GCN: Geometric Graph Convolutional Networks](https://arxiv.org/abs/2002.05287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Neural Network Models with Multiple Self-Supervised Auxiliary Tasks](https://arxiv.org/abs/2011.07267) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Bert: Only Attention is Needed for Learning Graph Representations](https://arxiv.org/abs/2001.05140) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Contrastive Learning with Adaptive Augmentation](https://doi.org/10.1145/3442381.3449802) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph InfoClust: Leveraging cluster-level node information for unsupervised graph representation learning](https://arxiv.org/abs/2009.06946) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Random Neural Network for Semi-Supervised Learning on Graphs](https://arxiv.org/abs/2005.11079) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning via Graphical Mutual Information Maximization](https://arxiv.org/abs/2002.01169) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous Graph Transformer](https://arxiv.org/abs/2003.01332) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inductive Representation Learning on Temporal Graphs](https://arxiv.org/abs/2002.07962) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iterative Graph Self-Distillation](https://arxiv.org/abs/2010.12609) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Motif-Driven Contrastive Learning of Graph Representations](https://arxiv.org/abs/2012.12533) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Bottleneck of Graph Neural Networks and its Practical Implications](https://arxiv.org/abs/2006.05205) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Overcoming Catastrophic Forgetting in Graph Neural Networks with Experience Replay](https://arxiv.org/abs/2003.09908) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAIL: Self-Augmented Graph Contrastive Learning](https://arxiv.org/abs/2009.00934) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised edge features for improved Graph Neural Network training](https://arxiv.org/abs/2007.04777) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Graph Representation Learning via Global Context Prediction](https://doi.org/10.1016/j.ins.2022.06.046) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Learning on Graphs: Deep Insights and New Direction](https://arxiv.org/abs/2006.10141) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Training of Graph Convolutional Networks](https://arxiv.org/abs/2006.02380) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streaming Graph Neural Networks via Continual Learning](https://doi.org/10.1145/3340531.3411963) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Temporal Graph Neural Networks for Anomaly Detection in Dynamic Graphs](https://arxiv.org/abs/2005.07427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sub-graph Contrast for Scalable Self-Supervised Graph Representation Learning](https://arxiv.org/abs/2009.10273) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

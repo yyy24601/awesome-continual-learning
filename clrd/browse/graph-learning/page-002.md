@@ -198,9 +198,9 @@
 | [A Causal Perspective for Enhancing Jailbreak Attack and Defense](https://doi.org/10.14722/ndss.2026.240797) | 2026 | Proceedings  Network and Distributed System Security Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning](https://arxiv.org/abs/2612.01854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated descriptor-free path sampling for protein-ligand binding kinetics](https://arxiv.org/abs/2607.15101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating 3D Non-LTE Synthesis with Graph Neural Networks](https://doi.org/10.1051/0004-6361/202660077) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating dynamic polarizability calculations of organic molecules using equivariant graph neural networks](https://arxiv.org/abs/2610.09389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating gas-network feasibility screening with a physics-informed graph neural network surrogate](https://doi.org/10.1016/j.egyai.2026.100876) | 2026 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating SO(2)-Equivariant Materials Models through Low-Precision Emulation](https://arxiv.org/abs/2610.35164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acceleration of an algebraic multigrid pressure solver using graph neural networks](https://arxiv.org/abs/2606.19251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accurate and Auditable ECG Classification via Visibility Graph Neural Networks](https://arxiv.org/abs/2610.41795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

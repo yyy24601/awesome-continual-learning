@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RegCL: Compact Continual SAM Adaptation for Visual Grounding in Multi-Sensorial Media](https://arxiv.org/abs/2507.12297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [RegMean++: Enhancing Effectiveness and Generalization of Regression Mean for Model Merging](https://arxiv.org/abs/2508.03121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforced Model Merging](https://arxiv.org/abs/2503.21272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Inter-LoRA Orthogonality in Adapter Merging: Insights from Orthogonal Monte Carlo Dropout](https://arxiv.org/abs/2510.03262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Layer-wise Model Merging through Chain of Merges](https://arxiv.org/abs/2508.21421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Model Interpolation for Efficient Reasoning](https://arxiv.org/abs/2510.10977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Efficient Finetuning of Vision Foundation Models via Implicit Ensembling](https://arxiv.org/abs/2510.06982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust fine-tuning of speech recognition models via model merging: application to disordered speech](https://arxiv.org/abs/2505.20477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Multi-turn Response Selection with Commonsense-enhanced Language Models](https://arxiv.org/abs/2407.18479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NegMerge: Sign-Consensual Weight Merging for Machine Unlearning](https://arxiv.org/abs/2410.05583) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Non-Uniform Parameter-Wise Model Merging](https://arxiv.org/abs/2412.15467) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No Train but Gain: Language Arithmetic for training-free Language Adapters enhancement](https://arxiv.org/abs/2404.15737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Merging Optimizers for Boosting Rewards and Mitigating Tax in Alignment](https://arxiv.org/abs/2405.17931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the effects of similarity metrics in decentralized deep learning under distributional shift](https://arxiv.org/abs/2409.10720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Emergence of Cross-Task Linearity in the Pretraining-Finetuning Paradigm](https://arxiv.org/abs/2402.03660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [PAFT: A Parallel Training Paradigm for Effective LLM Fine-Tuning](https://arxiv.org/abs/2406.17923) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

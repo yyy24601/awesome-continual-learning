@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing Extrapolative Predictions of Material Properties through Learning to Learn](https://arxiv.org/abs/2404.08657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agnostic Sharpness-Aware Minimization](https://arxiv.org/abs/2406.07107) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight Randomized Nonlinear Dictionary Learning Method using Random Vector Functional Link](https://arxiv.org/abs/2402.03833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alzheimer&#x27;s Magnetic Resonance Imaging Classification Using Deep and Meta-Learning Models](https://arxiv.org/abs/2405.12126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Moreau Envelope Approach for LQR Meta-Policy Estimation](https://doi.org/10.1109/cdc56724.2024.10885883) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Novel Benchmark for Few-Shot Semantic Segmentation in the Era of Foundation Models](https://arxiv.org/abs/2401.11311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Strong Baseline for Molecular Few-Shot Learning](https://arxiv.org/abs/2404.02314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Structured Review of Literature on Uncertainty in Machine Learning &amp; Deep Learning](https://arxiv.org/abs/2406.00332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Study on Stock Forecasting Using Deep Learning and Statistical Models](https://arxiv.org/abs/2402.06689) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Few-Shot Learning on Graphs: from Meta-Learning to Pre-Training and Prompt Learning](https://arxiv.org/abs/2402.01440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Vision Superalignment: Weak-to-Strong Generalization for Vision Foundation Models](https://arxiv.org/abs/2402.03749) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Window Stacking Meta-Models for Clinical EEG Classification](https://arxiv.org/abs/2401.10283) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XB-MAML: Learning Expandable Basis Parameters for Effective Meta-Learning with Wide Task Coverage](https://arxiv.org/abs/2403.06768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XCoOp: Explainable Prompt Learning for Computer-Aided Diagnosis via Concept-guided Context Optimization](https://arxiv.org/abs/2403.09410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot domain adaptation based on dual-level mix and contrast](https://doi.org/10.1109/cai59869.2024.00281) | 2024 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Combining Forecasts using Meta-Learning: A Comparative Study for Complex Seasonality](https://doi.org/10.1109/dsaa60987.2023.10302585) | 2023 | IEEE 10th International Conference on Data Science and Advanced Analytics (DSAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Eco-driving Intelligent Systems and Algorithms: A Patent Review](https://doi.org/10.1109/icpre59655.2023.10353603) | 2023 | 8th International Conference on Power and Renewable Energy (ICPRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluating the Effectiveness of Artificial Intelligence in Predicting Adverse Drug Reactions among Cancer Patients: A Systematic Review and Meta-Analysis](https://doi.org/10.1109/i2cit57984.2023.11004405) | 2023 | IEEE International Conference Challenges and Innovations on TIC (I2CIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast and Efficient Local Search for Genetic Programming Based Loss Function Learning](https://doi.org/10.1145/3583131.3590361) | 2023 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [G-Meta: Distributed Meta Learning in GPU Clusters for Large-Scale Recommender Systems](https://doi.org/10.1145/3583780.3615208) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

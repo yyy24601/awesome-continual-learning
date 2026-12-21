@@ -69,6 +69,7 @@
 | [An Alphabet-Size Bound for the Information Bottleneck Function](https://doi.org/10.1109/isit44484.2020.9174416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A neuromorphic vision system for open-world visual intelligence](https://arxiv.org/abs/2607.10066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck for Post-hoc Memorization Mitigation in LLMs](https://arxiv.org/abs/2611.07669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Information Bottleneck in Pairwise Neural Distance Estimation: From Simulation Success to Biological Data](https://arxiv.org/abs/2612.30157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An information-theoretic framework for quantifying coherence in the cosmic density field](https://arxiv.org/abs/2601.02351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information-Theoretic Framework for Robust Large Language Model Editing](https://doi.org/10.1038/s44387-026-00114-1) | 2026 | npj Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ANTIOCH-VS: From Sequence to Hits with Modular, Open-Source Ensemble Virtual Screening](https://arxiv.org/abs/2611.14287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Information Bottleneck Meets Quantization: Finite Rate Analysis and Optimal Designs](https://arxiv.org/abs/2606.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck under Perfect Privacy](https://arxiv.org/abs/2608.11003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Filtering via Variational Regularization for Robot Manipulation](https://arxiv.org/abs/2601.21926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Decoupled Prompt Tuning for Continual Learning](https://arxiv.org/abs/2609.26257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

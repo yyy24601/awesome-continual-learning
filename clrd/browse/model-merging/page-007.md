@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Jointly training large autoregressive multimodal models](https://openreview.net/pdf?id=5jcav5RcKw) | 2024 (hint) | Unknown | — | — | Candidate | — |
+| [Knowledge fusion of large language models](https://openreview.net/pdf?id=jiDsk12qcz) | 2024 (hint) | Unknown | — | — | Candidate | — |
+| [Layerwise linear mode connectivity](https://openreview.net/pdf?id=LfmZh91tDI) | 2024 (hint) | Unknown | — | — | Candidate | — |
+| [Learn from Downstream and Be Yourself in Multimodal Large Language Models Fine-Tuning](https://openreview.net/pdf?id=FKqmIAnkrb) | 2025 (hint) | Unknown | — | — | Candidate | — |
+| [Learn From Model Beyond Fine-Tuning: A Survey](https://arxiv.org/abs/2310.08184) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models](https://aclanthology.org/2024.findings-emnlp.38.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Less Finetuning, Better Retrieval: Rethinking LLM Adaptation for Biomedical Retrievers via Synthetic Data and Model Merging](https://arxiv.org/abs/2602.04731) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Linear Mode Connectivity and the Lottery Ticket Hypothesis](https://proceedings.mlr.press/v119/frankle20a/frankle20a.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |

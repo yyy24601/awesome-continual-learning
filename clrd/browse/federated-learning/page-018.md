@@ -4,6 +4,42 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Differentially Private Federated Variational Inference](https://arxiv.org/abs/1911.10563) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differential Privacy-enabled Federated Learning for Sensitive Health Data](https://arxiv.org/abs/1910.02578) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Fixed Point Methods with Compressed Iterates](https://arxiv.org/abs/1912.09925) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Doc2EDAG: An End-to-End Document-level Framework for Chinese Financial Event Extraction](https://arxiv.org/abs/1904.07535) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](https://arxiv.org/abs/1903.00161) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DÏoT: A Federated Self-learning Anomaly Detection System for IoT](https://doi.org/10.1109/icdcs.2019.00080) | 2019 | IEEE 39th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Eavesdrop the Composition Proportion of Training Labels in Federated Learning](https://arxiv.org/abs/1910.06044) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Edge AIBench: Towards Comprehensive End-to-end Edge Computing Benchmarking](https://arxiv.org/abs/1908.01924) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Aware Analog Aggregation for Federated Learning with Redundant Data](https://arxiv.org/abs/1911.00188) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Demand Prediction with Federated Learning for Electric Vehicle Networks](https://arxiv.org/abs/1909.00907) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Efficient Federated Learning Over Wireless Communication Networks](https://arxiv.org/abs/1911.02417) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Radio Resource Allocation for Federated Edge Learning](https://arxiv.org/abs/1907.06040) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing the Privacy of Federated Learning with Sketching](https://arxiv.org/abs/1911.01812) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Fair Resource Allocation in Federated Learning](https://arxiv.org/abs/1905.10497) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Adversarial Domain Adaptation](https://arxiv.org/abs/1911.02054) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated AI lets a team imagine together: Federated Learning of GANs](https://arxiv.org/abs/1906.03595) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated and Differentially Private Learning for Electronic Health Records](https://arxiv.org/abs/1911.05861) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Collaborative Filtering for Privacy-Preserving Personalized Recommendation System](https://arxiv.org/abs/1901.09888) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Deep Reinforcement Learning](https://arxiv.org/abs/1901.08277) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Evaluation of On-device Personalization](https://arxiv.org/abs/1910.10252) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Forest](https://doi.org/10.1109/tbdata.2020.2992755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Generative Privacy](https://arxiv.org/abs/1910.08385) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Hierarchical Hybrid Networks for Clickbait Detection](https://arxiv.org/abs/1906.00638) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Imitation Learning: A Privacy Considered Imitation Learning Framework for Cloud Robotic Systems with Heterogeneous Sensor Data](https://arxiv.org/abs/1909.00895) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning: Challenges, Methods, and Future Directions](https://doi.org/10.1109/msp.2020.2975749) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Coalition Operations](https://arxiv.org/abs/1910.06799) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Edge Networks: Resource Optimization and Incentive Mechanism](https://arxiv.org/abs/1911.05642) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Emoji Prediction in a Mobile Keyboard](https://arxiv.org/abs/1906.04329) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Healthcare Informatics](https://arxiv.org/abs/1911.06270) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Ranking Browser History Suggestions](https://arxiv.org/abs/1911.11807) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Wireless Communications: Motivation, Opportunities and Challenges](https://arxiv.org/abs/1908.06847) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning in Mobile Edge Networks: A Comprehensive Survey](https://arxiv.org/abs/1909.11875) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning Of Out-Of-Vocabulary Words](https://arxiv.org/abs/1903.10635) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning over Wireless Fading Channels](https://arxiv.org/abs/1907.09769) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning over Wireless Networks: Convergence Analysis and Resource Allocation](https://doi.org/10.1109/tnet.2020.3035770) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Additional Mechanisms on Clients to Reduce Communication Costs](https://arxiv.org/abs/1908.05891) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Autotuned Communication-Efficient Secure Aggregation](https://arxiv.org/abs/1912.00131) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Bayesian Differential Privacy](https://doi.org/10.1109/bigdata47090.2019.9005465) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Learning with Cooperating Devices: A Consensus Approach for Massive IoT Networks](https://doi.org/10.1109/jiot.2020.2964162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -168,39 +204,3 @@
 | [Private federated learning on vertically partitioned data via entity resolution and additively homomorphic encryption](https://arxiv.org/abs/1711.10677) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic, Distributed and Federated Optimization for Machine Learning](https://arxiv.org/abs/1707.01155) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Communication-Efficient Learning of Deep Networks from Decentralized Data](https://arxiv.org/abs/1602.05629) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Decentralized Collaborative Learning of Personalized Models over Networks](https://arxiv.org/abs/1610.05202) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning: Strategies for Improving Communication Efficiency](https://arxiv.org/abs/1610.05492) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Optimization: Distributed Machine Learning for On-Device Intelligence](https://arxiv.org/abs/1610.02527) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical Secure Aggregation for Federated Learning on User-Held Data](https://arxiv.org/abs/1611.04482) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data](https://arxiv.org/abs/1610.05755) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Optimization:Distributed Optimization Beyond the Datacenter](https://arxiv.org/abs/1511.03575) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Good Debt or Bad Debt: Detecting Semantic Orientations in Economic Texts](https://arxiv.org/abs/1307.5336) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Better Alternative to Error Feedback for Communication-Efficient Distributed Learning. 2020-06-19](https://arxiv.org/abs/2006.11077) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Abnormal Client Behavior Detection in Federated Learning. 2019-10-22](https://arxiv.org/abs/1910.09933) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Accelerating DNN Training in Wireless Federated Edge Learning System](https://arxiv.org/abs/1905.09712) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Acceleration for Compressed Gradient Descent in Distributed and Federated Optimization. ICML 2020](https://arxiv.org/abs/2002.11364) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adaptive Federated Optimization. ICLR 2021 (Under Review). 2020-02-29](https://arxiv.org/abs/2003.00295) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adaptive Gradient Sparsification for Efficient Federated Learning: An Online Learning Approach. ICDCS 2020 (2020 International Conference on Distributed Computing Systems)](https://arxiv.org/abs/2001.04756) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Distributed Trust Framework for Privacy-Preserving Machine Learning. 2020-06-03](https://arxiv.org/abs/2006.02456) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(&#42;) A Framework for Evaluating Gradient Leakage Attacks in Federated Learning. 2020-04-22](https://arxiv.org/abs/2004.10397) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A generic framework for privacy preserving deep learning. PPML 2018. 2018-11-09](https://arxiv.org/abs/1811.04017) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Hybrid Approach to Privacy-Preserving Federated Learning. AISec 2019. 2018-12-07](https://arxiv.org/abs/1812.03224) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Analyzing Federated Learning through an Adversarial Lens. ICML 2019](https://arxiv.org/abs/1811.12470) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An End-to-End Encrypted Neural Network for Gradient Updates Transmission in Federated Learning. 2019-08-22](https://arxiv.org/abs/1908.08340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Anonymizing Data for Privacy-Preserving Federated Learning. 2020-02-21](https://arxiv.org/abs/2002.09096) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Anonymizing Data for Privacy-Preserving Federated Learning. ECAI 2020](https://arxiv.org/abs/2002.09096) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An Overview of Federated Deep Learning Privacy Attacks and Defensive Strategies. 2020-04-01](https://arxiv.org/abs/2004.04676) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Review of Privacy Preserving Federated Learning for Private IoT Analytics](https://arxiv.org/abs/2004.11794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing. 2020-06-08](https://arxiv.org/abs/2006.04593) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Asynchronous Online Federated Learning for Edge Devices](https://arxiv.org/abs/1911.02134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Asynchronous Task Allocation for Federated and Parallelized Mobile Edge Learning](https://arxiv.org/abs/1905.01656) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Attack-Resistant Federated Learning with Residual-based Reweighting. 2019-12-23](https://arxiv.org/abs/1912.11464) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [BASGD: Buffered Asynchronous SGD for Byzantine Learning. 2020-03-02](https://arxiv.org/abs/2003.00937) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bayesian Nonparametric Federated Learning of Neural Networks. ICLR 2019](https://arxiv.org/abs/1905.12022) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond Inferring Class Representatives: User-Level Privacy Leakage From Federated Learning. INFOCOM 2019](https://arxiv.org/abs/1812.00535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond privacy regulations: an ethical approach to data usage in transportation. TomTom. 2020-04-01](https://arxiv.org/abs/2004.00491) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Broadband Analog Aggregation for Low-Latency Federated Edge Learning](https://arxiv.org/abs/1812.11494) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Byzantine-Resilient High-Dimensional SGD with Local Iterations on Heterogeneous Data. 2020-06-22](https://arxiv.org/abs/2006.13041) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Byzantine-Robust Federated Machine Learning through Adaptive Model Averaging. 2019-09-11](https://arxiv.org/abs/1909.05125) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Can You Really Backdoor Federated Learning?. NeruIPS 2019. 2019-11-18](https://arxiv.org/abs/1911.07963) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(Clustering) Federated Clustering via Matrix Factorization Models: From Model Averaging to Gradient Sharing](https://arxiv.org/abs/2002.04930) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
