@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://doi.org/10.1016/j.ejor.2026.04.017) | 2026 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control](https://arxiv.org/abs/2610.41884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +170,7 @@
 | [Truncated backpropagation through time induces a two-sided gradient turnpike property](https://arxiv.org/abs/2611.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing](https://arxiv.org/abs/2602.02386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRUST-TAEA: A trustworthiness-guided two-archive evolutionary algorithm with variable-grouping sparse search for large-scale multi-objective optimization](https://arxiv.org/abs/2605.13324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TS-GINE: A Two-Stage Edge-Enhanced Graph Isomorphism Network for Automated Isobath Generalization](https://doi.org/10.1109/jstars.2026.3756680) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [TurboAgent: An LLM-Driven Autonomous Multi-Agent Framework for Turbomachinery Aerodynamic Design](https://doi.org/10.1016/j.cja.2026.104607) | 2026 | Chinese Journal of Aeronautics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TWICE: Traceable Watermarking and Image Cloaking against Generative Editing](https://arxiv.org/abs/2612.03810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Two For The Price Of One: Curvature-Aware Pruning Preserves Influence Functions Too](https://arxiv.org/abs/2610.18516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [When the implementation matters more than the algorithm: NSGA-II and other multi-objective optimizers in engineering design tools](https://arxiv.org/abs/2610.22397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which and When to Admit: Gradient Admission for Data-Centric Small Language Model Finetuning](https://arxiv.org/abs/2610.07553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training](https://arxiv.org/abs/2610.17285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Muon Outperforms Adam: A Curvature Perspective](https://arxiv.org/abs/2606.04662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management](https://arxiv.org/abs/2608.07529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

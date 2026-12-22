@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Visual Attribution for Chest X-ray Reasoning in Large Vision Language Models](https://arxiv.org/abs/2605.20158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Label Inference Attacks in Vertical Federated Learning: Why They Are Vulnerable and How to Defend](https://arxiv.org/abs/2603.18680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting On-policy Adversarial Black-Box Distillation: Calibrating Groupwise Reward Geometry for Effective Advantage Construction](https://arxiv.org/abs/2609.39757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting the Sliced Wasserstein Kernel for persistence diagrams: a Figalli-Gigli approach](https://arxiv.org/abs/2602.06539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward Fine-tuning of One-step Generators via Backward Drifting](https://arxiv.org/abs/2612.03760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward-guided Fine-Tuning of One-Step Generative Models via Wasserstein Gradient Flow](https://arxiv.org/abs/2608.29647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward Transport: Property Control in Flow Matching via Noise-Space Alignment](https://arxiv.org/abs/2607.08781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting](https://arxiv.org/abs/2609.13851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RFM-Pose:Reinforcement-Guided Flow Matching for Fast Category-Level 6D Pose Estimation](https://arxiv.org/abs/2602.05257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RHEA: Reliability-Harmonized Reconstruction and Assignment for Robust Multimodal-Attributed Graph Clustering](https://arxiv.org/abs/2608.00621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds](https://arxiv.org/abs/2610.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +19,7 @@
 | [Right Answer, Wrong Mechanism: Detecting Pernicious Divergence in Causal Interventions](https://arxiv.org/abs/2609.39243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rigidity and Quantitative Stability of the Sliced Wasserstein Deficit](https://arxiv.org/abs/2605.25453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RISE: Reasoning with Implicit State Embeddings for GUI Agents](https://arxiv.org/abs/2611.32102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RITE: Relation-Informed Teacher Evidence-based Continual Multi-Teacher Distillation for Field Robot Onboard Perception](https://arxiv.org/abs/2612.31749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ROA-YOLO: Multimodal UAV Detection with Reliable Soft Alignment and Local Mean-Preserving Upsampling](https://doi.org/10.5281/zenodo.25381734) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Robust blind unmixing: A geometric approach to overcoming basis variation](https://arxiv.org/abs/2610.04091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust bounds for American fixed-strike lookback puts](https://arxiv.org/abs/2611.30980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Stability of the Monge Map in Semi-Dual Optimal Transport](https://arxiv.org/abs/2605.05569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Two-Stage Stochastic Programs Under Problem-Dependent Costs](https://arxiv.org/abs/2603.08087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stabilizing, Scaling &amp; Enhancing MeanFlow for Large-scale Diffusion Distillation](https://arxiv.org/abs/2605.17834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stable Causal Estimation with Optimal Transport](https://arxiv.org/abs/2610.15212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Static and Dynamic Approaches to Computing Barycenters of Probability Measures on Graphs](https://arxiv.org/abs/2603.26940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stationary Random Iterations of Lipschitz Maps: A Generalized Displacement Condition for the Existence of Invariant Structures](https://arxiv.org/abs/2610.33829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Estimation of Monge Transport Maps via Brenier Potentials](https://arxiv.org/abs/2604.22366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Guarantees for Distributionally Robust Optimization with Optimal Transport and OT-Regularized Divergences](https://arxiv.org/abs/2603.27871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Guarantees for Reasoning Probes on Looped Boolean Circuits](https://arxiv.org/abs/2602.03970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference for Adversarial Training: Central Limit Theorems via Optimal Transport](https://arxiv.org/abs/2609.22240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference in Causal Partial Identification with Smooth Densities](https://arxiv.org/abs/2602.20681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Mechanics of the Sub-Optimal Transport](https://doi.org/10.1016/j.physa.2026.131998) | 2026 | Physica A: Statistical Mechanics and its Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

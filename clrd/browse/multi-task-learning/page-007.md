@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TIGER: A Topology-Agnostic, Hierarchical Graph Network for Event Reconstruction](https://doi.org/10.1103/z57h-y3rx) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TokenVerse++: Towards Flexible Multitask Learning with Dynamic Task Activation](https://arxiv.org/abs/2508.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Robust EEG-based Intention Decoding during Misarticulated Speech in Dysarthria](https://arxiv.org/abs/2511.07895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Attribution of Generators and Emotional Manipulation in Cross-Lingual Synthetic Speech using Geometric Learning](https://arxiv.org/abs/2511.10790) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Scalable and Robust White Matter Lesion Localization via Multimodal Deep Learning](https://arxiv.org/abs/2506.22041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Transparent and Accurate Plasma State Monitoring at JET](https://arxiv.org/abs/2502.12182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unified Modeling in Federated Multi-Task Learning via Subspace Decoupling](https://arxiv.org/abs/2505.24185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unified Music Emotion Recognition across Dimensional and Categorical Models](https://arxiv.org/abs/2502.03979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Universal Material Property Prediction with Deep Learning and Single-Descriptor electronic Density](https://arxiv.org/abs/2510.13207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Traceable Drug Recommendation over Medical Knowledge Graphs](https://arxiv.org/abs/2510.27274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Paediatric Sleep Apnoea Detection Using Physiology-Guided Acoustic Models](https://arxiv.org/abs/2509.15008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | IEEE 19th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transforming Vision Transformer: Towards Efficient Multi-Task Asynchronous Learning](https://arxiv.org/abs/2501.06884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trend-Aware Multi-Task Learning for Short-Term Energy Forecasting](https://arxiv.org/abs/2511.09789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TriForecaster: A Mixture of Experts Framework for Multi-Region Electric Load Forecasting with Tri-dimensional Specialization](https://arxiv.org/abs/2508.09753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tri-MTL: A Triple Multitask Learning Approach for Respiratory Disease Diagnosis](https://arxiv.org/abs/2505.06271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two Birds with One Stone: Multi-Task Detection and Attribution of LLM-Generated Text](https://arxiv.org/abs/2508.14190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection](https://arxiv.org/abs/2501.09687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniAud: A Unified Auditing Framework for High Auditing Power and Utility with One Training Run](https://arxiv.org/abs/2507.04457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Acoustic Representations for Screening Neurological and Respiratory Pathologies from Voice](https://arxiv.org/abs/2508.20717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Enhancing Function Name Prediction using Votes-Based Name Tokenization and Multi-Task Learning](https://doi.org/10.1145/3660782) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Modal Fusion by Alignment and Label Matching for Multimodal Emotion Recognition](https://arxiv.org/abs/2408.09438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Romanian Offensive Language Detection through Knowledge Distillation, Multi-Task Learning, and Data Augmentation](https://doi.org/10.1007/978-3-031-70239-6_22) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ESALE: Enhancing Code-Summary Alignment Learning for Source Code Summarization](https://arxiv.org/abs/2407.01646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoSampling: A Granular Ball-based Evolutionary Hybrid Sampling with Knowledge Transfer for Imbalanced Learning](https://arxiv.org/abs/2412.10461) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EXCGEC: A Benchmark for Edit-Wise Explainable Chinese Grammatical Error Correction](https://arxiv.org/abs/2407.00924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Multi-Agent Reinforcement Learning for Extended Reality Codec Adaptation](https://arxiv.org/abs/2411.14264) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Multilingual Unseen Speaker Emotion Recognition: Leveraging Co-Attention Cues in Multitask Learning](https://arxiv.org/abs/2406.08931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Query Understanding for Amazon Product Search](https://arxiv.org/abs/2408.02215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring transfer learning for Deep NLP systems on rarely annotated languages](https://arxiv.org/abs/2410.12879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extreme Multi-label Completion for Semantic Document Labelling with Taxonomy-Aware Parallel Learning](https://arxiv.org/abs/2412.13809) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FACTOID: FACtual enTailment fOr hallucInation Detection](https://arxiv.org/abs/2403.19113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair Resource Allocation in Multi-Task Learning](https://arxiv.org/abs/2402.15638) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FastCAR: Fast Classification And Regression Multi-Task Learning via Task Consolidation for Modelling a Continuous Property Variable of Object Classes](https://arxiv.org/abs/2403.17926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedAuxHMTL: Federated Auxiliary Hard-Parameter Sharing Multi-Task Learning for Network Edge Traffic Classification](https://arxiv.org/abs/2404.08028) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedCoT: Federated Chain-of-Thought Distillation for Large Language Models](https://arxiv.org/abs/2406.12403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Estimating Heterogeneous Treatment Effects](https://arxiv.org/abs/2402.17705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Multi-Task Learning on Non-IID Data Silos: An Experimental Study](https://arxiv.org/abs/2402.12876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Language Models on Multiple Datasets for Citation Intention Classification](https://arxiv.org/abs/2410.13332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fisher Mask Nodes for Language Model Merging](https://arxiv.org/abs/2403.09891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

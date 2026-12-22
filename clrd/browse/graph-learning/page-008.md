@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Neural Networks for RFID-Based Spatial Geometry Inference in Spatial AI Systems](https://arxiv.org/abs/2607.10822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph neural networks for sampling-invariant embeddings of organized signal sets](https://arxiv.org/abs/2609.35934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Scalable and Transferable Node Centrality Approximation](https://arxiv.org/abs/2607.09372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Semi-Supervised Image Classification with Multi-Feature Aggregation](https://doi.org/10.5753/jbcs.2026.5880) | 2026 | Journal of the Brazilian Computer Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GRAPH NEURAL NETWORKS FOR SENSOR-LEVEL DAMAGE LOCALIZATION IN IRREGULAR REINFORCED CONCRETE BUILDINGS USING SPARSE VIBRATION MEASUREMENTS](https://doi.org/10.5281/zenodo.25080586) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Graph Neural Networks for the Graphical Bootstrap](https://doi.org/10.5281/zenodo.21156571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks in the Wilson Loop Representation of Abelian Lattice Gauge Theories](https://doi.org/10.1103/9lf3-7p6p) | 2026 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Neural Networks Meet Quantum Chemistry: Geometry- Aware 3D GNNs for Predicting HOMO–LUMO Gaps in the QM9 Benchmark](https://doi.org/10.21203/rs.3.rs-11933516/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Graph Neural Networks Trained on Null Signal for Angle Reconstruction in X-ray Polarimetry](https://doi.org/10.1088/2632-2153/ae7d88) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph neural networks uncover structure and functions underlying the activity of simulated neural assemblies](https://arxiv.org/abs/2602.13325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,6 +182,7 @@
 | [Interpretable Network-assisted Random Forest +](https://doi.org/10.1080/10618600.2026.2776102) | 2026 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Interpretable Network-assisted Random Forest+](https://doi.org/10.6084/m9.figshare.35280949) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Interpretable structural temperature scaling for calibrating graph neural networks and point-cloud segmentation](https://arxiv.org/abs/2611.00175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting block-level urban resilience through flood-disrupted road network performance: Insights from an explainable graph-learning framework](https://doi.org/10.1016/j.apgeog.2026.104290) | 2026 | Applied Geography | — | — | Metadata verified | metadata_api |
 | [Interpreting Manifolds and Graph Neural Embeddings from Internet of Things Traffic Flows](https://arxiv.org/abs/2602.05817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interturn Short-Circuit Fault Diagnosis of a BLDC Hub Motor via Graph Neural Networks With Multiscale Feature Distillation](https://doi.org/10.1109/tec.2026.3698150) | 2026 | IEEE Transactions on Energy Conversion | — | — | Metadata verified | metadata_api |
 | [Inverse Cross-spectral Neural Networks for Multivariate Time Series](https://arxiv.org/abs/2610.06630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [JointMatch: A Unified Heterogeneous Graph Neural Solver for Large-Scale Ride-Sharing Matching](https://arxiv.org/abs/2609.20200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN](https://arxiv.org/abs/2611.19178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Precision Neural Networks: Task-Aware Dependency and Predictive Learning](https://arxiv.org/abs/2610.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Semantic Coding and Routing for Multi-Hop Semantic Transmission in LEO Satellite Networks](https://arxiv.org/abs/2604.13361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Temporal-Structural Representation Learning for Distributed Fault Discrimination in Microservice Architectures](https://doi.org/10.1109/cisce69494.2026.11504875) | 2026 | IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Kernel Alignment-based Multi-view Unsupervised Feature Selection with Sample-level Adaptive Graph Learning](https://arxiv.org/abs/2601.07288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kernel-Complexity Edge Sanitization for Training-Free Defense against Structural Graph Attacks](https://doi.org/10.1145/3799682.3841029) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Key Principles of Graph Machine Learning: Representation, Robustness, and Generalization](https://arxiv.org/abs/2602.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kirchhoff-inspired Graph Neural Network for Building Energy Modeling](https://arxiv.org/abs/2612.22185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS](https://arxiv.org/abs/2604.03815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model](https://doi.org/10.1021/acs.jctc.6c00574) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

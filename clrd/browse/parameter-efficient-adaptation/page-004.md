@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference](https://arxiv.org/abs/2611.30825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Adaptation through Synthetic Data: Fine-Tuning Large Language Models for German Law](https://arxiv.org/abs/2601.14160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation Without the Compute Burden for Efficient Whole Slide Image Analysis](https://arxiv.org/abs/2603.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Incremental Learning for Generative Speech Enhancement](https://arxiv.org/abs/2609.34901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Specific Quality Estimation for Machine Translation in Low-Resource Scenarios](https://arxiv.org/abs/2603.07372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Motion Representations Actually Capture Motion?](https://arxiv.org/abs/2612.16199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Break the Boundary: Continual Unlearning for OOD Detection Based on Free Energy Repulsion](https://arxiv.org/abs/2602.06331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons](https://arxiv.org/abs/2610.31846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Retrain, Remix: Adaptation of Web Agents using Mixture Hypernetworks](https://arxiv.org/abs/2610.22539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dopamine: Brain Modes, Not Brains](https://arxiv.org/abs/2602.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-SAPF: Saliency-Aware Parameter Fine-tuning of Public Models for Differentially Private Image Synthesis](https://arxiv.org/abs/2605.30312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,7 +28,8 @@
 | [DualSight: Learning to Disentangle Artifact and Semantic Features for Detection of Diffusion-Generated Images](https://arxiv.org/abs/2612.01533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaMesh: Dynamic 3D Texture Generation](https://arxiv.org/abs/2610.05529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic LoRA-Experts and Prototype-Ensemble Matching for Class-Incremental Learning](https://doi.org/10.3390/app16126153) | 2026 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation](https://doi.org/10.20944/preprints202612.0976.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation](https://doi.org/10.20944/preprints202612.0976.v1) | 2026 | Preprints.org | — | — | Conflict | metadata_api |
+| [Dynamic Multi-Agent Evidence Assessment and Claim Verification for Trustworthy Scientific Knowledge Generation](https://doi.org/10.3390/electronics15245975) | 2026 | Electronics | — | — | Conflict | metadata_api |
 | [Dysco: Dynamic Subspace Boosting to Mitigate LoRA Interference in Federated Learning](https://arxiv.org/abs/2607.14367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Earth-Agent-Pro: Towards Real-World Full-Chain Earth Observation with Agents](https://arxiv.org/abs/2609.12533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Easy to anticipate, hard to compute: boundary dependence finds the computed outputs that entropy patching misses](https://arxiv.org/abs/2610.11790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,12 +98,15 @@
 | [Factored Levenberg-Marquardt for Diffeomorphic Image Registration: An efficient optimizer for FireANTs](https://arxiv.org/abs/2603.19371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADE: Frame-Aware Diffusion-Transformer-based Multi-Concept Erasure for Video Unlearning](https://arxiv.org/abs/2610.03980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairLLaVA: Fairness-Aware Parameter-Efficient Fine-Tuning for Large Vision-Language Assistants](https://arxiv.org/abs/2603.26008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning](https://arxiv.org/abs/2612.29898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fair outputs, Biased Internals: Causal Potency and Asymmetry of Latent Bias in LLMs for High-Stakes Decisions](https://arxiv.org/abs/2605.15217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA](https://arxiv.org/abs/2612.30441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Accurate: Improving Personalized LLM Performance by Semantic Concentration Inspired Workload Split between RAG and Fine-Tuning](https://arxiv.org/abs/2610.15921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast, faithful and photorealistic diffusion-based image super-resolution with enhanced Flow Map models](https://arxiv.org/abs/2601.16660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://doi.org/10.1109/lra.2026.3701575) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FCDP: Fully Cached Data Parallel for Communication-Avoiding Large-Scale Training](https://arxiv.org/abs/2602.06499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Geometry of LoRA Adapters: A Sparse Autoencoder Analysis of Representational Divergence in Fine-Tuned Language Models](https://arxiv.org/abs/2605.28896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedAHZO: Module-Aware Federated Fine-Tuning without Backbone Backpropagation](https://arxiv.org/abs/2612.32838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCC: A Low-Resource Federated Adaptation of Foundation Models for Robust Corpus Callosum localization in Fetal Ultrasound Images](https://arxiv.org/abs/2607.18283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedChronos: Federated Fine-Tuning of Time-Series Foundation Models for Privacy-Preserving Commodity Price Forecasting](https://arxiv.org/abs/2608.01290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://doi.org/10.1109/tvt.2026.3688509) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -191,16 +204,3 @@
 | [From Specialist to Generalist: Unlocking SAM&#x27;s Learning Potential on Unlabeled Medical Images](https://doi.org/10.1109/isbi61048.2026.11515917) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Tokens to Files: Multi-Granularity Detection and Localization of AI-Involved Code](https://arxiv.org/abs/2610.27863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From What Is Used to What Is Missing: Rethinking Dynamic Rank in LoRA](https://arxiv.org/abs/2611.07349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frozen Task Modules as Router Views for Rehearsal-Free Class-Incremental Learning](https://arxiv.org/abs/2612.05306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FSVL: Taxonomic Fast-Slow Vision-to-Language Collaborative Framework for Interpretable Confusable Fish Species Identification and Knowledge Generation in the Middle Yangtze River](https://arxiv.org/abs/2610.31880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full Fine-Tuning is not the Problem: Why Adam Fails and SGD Succeeds in Few-Shot CLIP Adaptation](https://arxiv.org/abs/2611.11152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FuRA: Full-Rank Parameter-Efficient Fine-Tuning with Spectral Preconditioning](https://arxiv.org/abs/2605.22869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FuseAdapt: Parameter-Efficient Multimodal Fusion for Semantic Segmentation with Missing Modalities](https://arxiv.org/abs/2610.21779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [G2LoRA: Gradient Orthogonal Low-Rank Adaptation Framework for Graph Continual Learning on Text-Attributed Graphs](https://arxiv.org/abs/2606.01873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Core LoRA: Distribution-Aware Dynamic Adaptation for Broad Concept Erasure](https://arxiv.org/abs/2609.01433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GazeQwen: Lightweight Gaze-Conditioned LLM Modulation for Streaming Video Understanding](https://arxiv.org/abs/2603.25841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GEM-Style Constraints for PEFT with Dual Gradient Projection in LoRA](https://arxiv.org/abs/2601.02500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Foundation Models for Calorimetry via Mixtures-of-Experts and Parameter Efficient Fine Tuning](https://doi.org/10.1088/2632-2153/ae91b2) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalizing the Geometry of Model Merging Through Frechet Averages](https://arxiv.org/abs/2604.27155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generating Realistic, Protocol-Compliant Maritime Radio Dialogues using Self-Instruct and Low-Rank Adaptation](https://arxiv.org/abs/2603.04423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generation-Augmented Generation: A Plug-and-Play Framework for Private Knowledge Injection in Large Language Models](https://arxiv.org/abs/2601.08209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

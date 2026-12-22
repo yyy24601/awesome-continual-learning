@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Joint Semantic Coding and Routing for Multi-Hop Semantic Transmission in LEO Satellite Networks](https://arxiv.org/abs/2604.13361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Temporal-Structural Representation Learning for Distributed Fault Discrimination in Microservice Architectures](https://doi.org/10.1109/cisce69494.2026.11504875) | 2026 | IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Kernel Alignment-based Multi-view Unsupervised Feature Selection with Sample-level Adaptive Graph Learning](https://arxiv.org/abs/2601.07288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kernel-Complexity Edge Sanitization for Training-Free Defense against Structural Graph Attacks](https://doi.org/10.1145/3799682.3841029) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Key Principles of Graph Machine Learning: Representation, Robustness, and Generalization](https://arxiv.org/abs/2602.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kirchhoff-inspired Graph Neural Network for Building Energy Modeling](https://arxiv.org/abs/2612.22185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS](https://arxiv.org/abs/2604.03815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model](https://doi.org/10.1021/acs.jctc.6c00574) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Graphs Meet Graph Neural Networks: A Comprehensive Survey](https://doi.org/10.1145/3814608) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge-Integrated Representation Learning for Crypto Anomaly Detection under Extreme Label Scarcity; Relational Domain-Logic Integration with Retrieval-Grounded Context and Path-Level Explanations](https://arxiv.org/abs/2601.12839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge recommendation model based on graph data model for ultra-large scale power customer service data asset graph](https://doi.org/10.1117/12.3138149) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis](https://arxiv.org/abs/2612.10283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGDiff: Multi-Interest Sequence Recommendation with Masking GNN-Guided Diffusion](https://arxiv.org/abs/2609.01619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [mHC-GNN: Manifold-Constrained Hyper-Connections for Graph Neural Networks](https://arxiv.org/abs/2601.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MiCA: A Mobility-Informed Causal Adapter for Lightweight Epidemic Forecasting](https://arxiv.org/abs/2601.11089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Microseismic Source Localization via a Permutation-Invariant Set Network: Methodology and Sensitivity Analysis](https://doi.org/10.3390/pr14244042) | 2026 | Processes | — | — | Metadata verified | metadata_api |
-| [Middle-mile logistics through the lens of goal-conditioned reinforcement learning](https://arxiv.org/abs/2605.02461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MileStone: A Multi-Objective Compiler Phase Ordering Framework for Graph-based IR-Level Optimization](https://arxiv.org/abs/2605.23435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning](https://arxiv.org/abs/2602.21442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mini-Batch Class Composition Bias in Link Prediction](https://arxiv.org/abs/2604.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MINT: Mitigating Structural Inconsistency via Attentive Message Passing for Financial Anomaly Detection](https://doi.org/10.1145/3799682.3839912) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MISApp: Multi-Hop Intent-Aware Session Graph Learning for Next App Prediction](https://arxiv.org/abs/2603.21653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

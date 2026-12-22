@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BRAIN: Bayesian Reasoning via Active Inference for Agentic and Embodied Intelligence in Mobile Networks](https://arxiv.org/abs/2602.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BrainIAC: Interactive 3D Brain Lesion Segmentation across Heterogeneous MRI Modalities with Online Adaptation](https://arxiv.org/abs/2609.23026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Brain-Inspired Hierarchical Modularity for General Continual Learning](https://arxiv.org/abs/2609.25146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Breaking and Defending LLM-Powered Social Media Bot Detection Systems](https://doi.org/10.53941/pc.2026.100010) | 2026 | Pragmatic Cybersecurity | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics](https://arxiv.org/abs/2601.16985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bridging Data Trials and Task Barriers: A Unified Framework for Sketch Biometric Identification](https://arxiv.org/abs/2605.17367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -53,6 +56,7 @@
 | [Catastrophic forgetting as a dynamical phenomenon: Understanding parameter evolution under sequential task exposure](https://doi.org/10.1177/1088467x261491030) | 2026 | Intelligent Data Analysis: An International Journal | — | — | Metadata verified | metadata_api |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Catastrophic health expenditure for acute heart failure hospitalisation in sub-Saharan Africa](https://doi.org/10.1093/ejhf/xuag193.873) | 2026 | European Journal of Heart Failure | — | — | Metadata verified | metadata_api |
 | [Catastrophic health expenditures associated with single admission for paediatric surgery in a low-resource setting: a multicentre study](https://doi.org/10.1136/bmjgh-2025-022894) | 2026 | BMJ Global Health | — | — | Metadata verified | metadata_api |
 | [Catastrophic Learning: A New Attack Vector on Continual Learning Networks](https://arxiv.org/abs/2608.18976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds](https://arxiv.org/abs/2603.15184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-Domain Virtual IHC Staining](https://arxiv.org/abs/2607.03851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Controllable Concept Bottleneck Models](https://arxiv.org/abs/2601.00451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Controlled subspace fusion for language model continual learning](https://doi.org/10.1016/j.inffus.2026.104184) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation](https://arxiv.org/abs/2611.12242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cooperative Multi-UAV Navigation in Complex Environments via Systematic Multi-Agent Deep Reinforcement Learning](https://arxiv.org/abs/2607.25754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [COOPO: Cyclic Offline-Online Policy Optimization Algorithm](https://arxiv.org/abs/2605.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

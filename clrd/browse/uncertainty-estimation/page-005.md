@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Degeneracy-Resilient Teach and Repeat for Geometrically Challenging Environments Using FMCW Lidar](https://arxiv.org/abs/2603.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demand-Conditioned Conformal Prediction for Multi-Horizon Household Electricity Load Forecasting](https://doi.org/10.5281/zenodo.25498249) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning](https://arxiv.org/abs/2602.01477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deployment-Oriented Uncertainty Quantification Should be Designed Around the Human-AI-UQ Interaction and its Downstream Consequences](https://arxiv.org/abs/2612.18563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-Only Open-Vocabulary 3D Semantic Segmentation For Privacy-Preserving Robotic Applications](https://arxiv.org/abs/2607.00978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing Solutions to Geophysical Inverse Problems by Changing Variables](https://arxiv.org/abs/2604.26937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting and Mitigating Shape-Induced Bias in Scattering-Based Microplastic Characterization](https://arxiv.org/abs/2612.12756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Explanatory Insufficiency in Learned Representations: A Framework for Representational Vigilance](https://arxiv.org/abs/2606.13172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Hallucinations in Large Language Models via Internal Attention Divergence Signals](https://arxiv.org/abs/2605.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection-Efficient Watermarking for Vision--Language Agents via Risk-Constrained Strength Allocation](https://arxiv.org/abs/2611.21488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determinantal point process sampling for bioacoustic active learning](https://arxiv.org/abs/2607.06063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determination of fundamental properties of nitrogen from first principles. I. Atomic polarizabilities and long-range dispersion coefficients](https://doi.org/10.1063/5.0353668) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Determination of Nuclear PDFs using Markov Chain Monte Carlo Methods](https://doi.org/10.1103/6bpd-yrm4) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -98,6 +109,7 @@
 | [Efficient Online Conformal Selection with Limited Feedback](https://arxiv.org/abs/2605.14953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Post-hoc Calibration in Object Detection without Held-Out Data](https://arxiv.org/abs/2612.01529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Robust Optimization via an Adaptive Mono-Level Gaussian Process Surrogate](https://arxiv.org/abs/2611.22467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electricity Consumption Forecasting: Comprehensive Review of Methods, Challenges, and Research Directions](https://doi.org/10.3390/math14244700) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Electromagnetic Twin: From Sparse Measurements to Persistent Wireless Intelligence](https://arxiv.org/abs/2609.27895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elements of Conformal Prediction](https://doi.org/10.1146/annurev-statistics-042925-071657) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction](https://arxiv.org/abs/2608.28763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -140,6 +152,7 @@
 | [Evaluating Conformal Reliability of Pathway-Level Transcriptomic Signatures Under Cross-Cohort Shift in Sepsis Mortality Prediction](https://arxiv.org/abs/2607.17405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Epistemic Uncertainty: Beyond OOD Detection and Active Learning](https://arxiv.org/abs/2607.14817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Prediction Uncertainty Estimates from BatchEnsemble](https://arxiv.org/abs/2601.21581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation of FUTURE-AI safeguards against critical under- triage in breast density classification across mammography sites](https://doi.org/10.21203/rs.3.rs-12083425/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [EVD-Bench: A Comprehensive Benchmark for EEG-to-Image Decoding](https://arxiv.org/abs/2611.30061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviATTA: Evidential Active Test-Time Adaptation for Medical Segment Anything Models](https://arxiv.org/abs/2603.14666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Deep Learning for Multi-Modal Anti-UAV Detection](https://arxiv.org/abs/2609.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,6 +177,7 @@
 | [Experimental data and R code for the characterization of physicochemical properties, anaerobic degradation kinetics and biochemical methane potential of manure obtained from indigenous Boran cattle](https://doi.org/10.17632/yxmcs624cb) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Expert Knowledge-Guided Decision Calibration for Accurate Fine-Grained Tree Species Classification](https://doi.org/10.1016/j.isprsjprs.2026.09.013) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable and Uncertainty-Aware Deep Learning for Pneumonia Detection and Localization in Chest X-Ray Images](https://doi.org/10.32877/bt.v9i2.4030) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
+| [Explainable and Uncertainty-Aware Machine Learning for Molecular–Clinical Classification of Glioma Grades with Reduced Biomarker Requirements](https://doi.org/10.3390/biomedicines14123049) | 2026 | Biomedicines | — | — | Metadata verified | metadata_api |
 | [Explainable Flood Segmentation on Sentinel-1 SAR1 Imagery Using CNN and Transformer Architectures](https://arxiv.org/abs/2606.16302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Uncertainty Estimation for Reliable Medical AI](https://arxiv.org/abs/2608.28052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Uncertainty Quantification for Wastewater Treatment Energy Prediction via Interval Type-2 Neuro-Fuzzy System](https://doi.org/10.1007/978-3-032-28997-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Federated Language Models Under Bandwidth Budgets: Distillation Rates and Conformal Coverage](https://arxiv.org/abs/2605.09986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Uncertainty Quantification on Pseudo Label Exchange](https://arxiv.org/abs/2611.33395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedEU: Evidential Uncertainty-Driven Federated Fine-Tuning of Vision Foundation Models for Remote Sensing Image Segmentation](https://arxiv.org/abs/2603.07468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FERA: Uncertainty-Aware Federated Reasoning for Large Language Models](https://arxiv.org/abs/2605.10082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FERN: Fourier Evidential Regression Network for Robotic Information Gathering](https://arxiv.org/abs/2612.04879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FFR: Forward-Forward Learning for Regression](https://arxiv.org/abs/2606.03927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Filtered Conformal Ellipsoids for Graph-Native Time Series](https://arxiv.org/abs/2606.17014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting](https://arxiv.org/abs/2607.24875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-grained Approaches for Confidence Calibration of LLMs in Automated Code Revision](https://arxiv.org/abs/2604.06723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Without Forgetting via Loss-Adaptive Learning Rates](https://arxiv.org/abs/2605.20005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-Sample Conformal Coverage Recovery via Fusion under Degraded Local Guarantees in Occupancy Map Estimation](https://arxiv.org/abs/2607.14906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinShield AI: Intelligent Digital Banking and Behavioural Fraud Detection Platform](https://doi.org/10.5281/zenodo.25368965) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [FiReIQ: Field-Level Confidence Estimation with Reasoning and Image Quality in Document Extraction](https://arxiv.org/abs/2611.18865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fisher8: Stabilizing Neural Heteroscedastic Regression via Output-Layer Fisher Geometry](https://arxiv.org/abs/2608.10374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fixed-Protocol Amortized MPS Tomography with Conformalized Predictive Uncertainty](https://arxiv.org/abs/2607.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

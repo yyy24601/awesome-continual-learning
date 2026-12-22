@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Token Compression Breaks: Structural Pruning vs. Token Reduction for Robust ViT Segmentation under High Compression](https://arxiv.org/abs/2607.02237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Do Legal Factors Live in LLMs?](https://arxiv.org/abs/2610.28799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

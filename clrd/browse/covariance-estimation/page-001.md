@@ -128,6 +128,7 @@
 | [Covariance-adapting algorithm for semi-bandits with application to sparse rewards](https://arxiv.org/abs/2604.13738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance-Adjusted Spatial Depth Functions in Classification of High Data Dimensional Classification: Regularized, Diagonalized and Eigenvalue-Weighted Approaches](https://doi.org/10.48198/njpas/26.a31) | 2026 | Nigerian Journal of Pure and Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Covariance estimation for derivatives of functional data using an additive penalty in P-splines](https://arxiv.org/abs/2602.20029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Shrinkage and Weight Regularization in Mean–Variance Portfolio Optimization: Evidence from U.S. Equities](https://doi.org/10.47260/jafb/1712) | 2026 | Journal of Applied Finance and Banking | — | — | Metadata verified | metadata_api |
 | [Covariance shrinkage for cosmological inference with Sellentin-Heavens-type likelihoods](https://arxiv.org/abs/2606.18446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Shrinkage via Stochastic Interpolation](https://arxiv.org/abs/2606.07382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Credibility-Aware Learning and Control for Safe USV Navigation under Perception Uncertainty](https://arxiv.org/abs/2605.26974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +136,7 @@
 | [Cross-Fitted Clipped Covariance Estimation with a Data-Driven Tail-Energy Criterion](https://arxiv.org/abs/2602.14020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRPS-Var: Variational data assimilation of noisy and extremely sparse observations](https://arxiv.org/abs/2612.06593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models](https://arxiv.org/abs/2612.18930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curved Oppenheim Trickle-Down, Accelerated Down-Up Random-Walk Mixing, Exact Multinomial Covariance Shrinkage, and Quantitative Curved Mason III Ultra-Log-Concavity](https://doi.org/10.5281/zenodo.25456812) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven LQR with Uncertainty Refinement and Domain Randomization---Part&#126;I: Certified Uncertainty Refinement](https://arxiv.org/abs/2610.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Focused Covariance Hybrid for Portfolio Optimization](https://arxiv.org/abs/2611.35766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Focused Learning of the Gerber Threshold](https://doi.org/10.1145/3858063.3858807) | 2026 | ACM International Conference on AI in Finance (ICAIF) | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters](https://arxiv.org/abs/2612.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond](https://arxiv.org/abs/2611.24228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [gamME: Semiparametric Generalized Additive Models with Measurement Error](https://doi.org/10.32614/cran.package.gamme) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Gaussian comparison above the median](https://arxiv.org/abs/2607.06874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian quantum reservoir computing with a hybrid cavity magnomechanical system](https://arxiv.org/abs/2609.22791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Strategic Usage in a Multi-Learner Setting](https://arxiv.org/abs/2401.16422) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StreamBench: Towards Benchmarking Continuous Improvement of Language Agents](https://arxiv.org/abs/2406.08747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Prediction in Online Learning](https://arxiv.org/abs/2406.12366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Targeted aspect-based emotion analysis to detect opportunities and precaution in financial Twitter messages](https://doi.org/10.1016/j.eswa.2023.119611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Benefit of Being Bayesian in Online Conformal Prediction](https://arxiv.org/abs/2410.02561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Dimension of Self-Directed Learning](https://arxiv.org/abs/2402.13400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The D-Subspace Algorithm for Online Learning over Distributed Networks](https://arxiv.org/abs/2410.21320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Illusion of Collusion](https://arxiv.org/abs/2411.16574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Impact of Virtual Achievements on Online Learning Applications](https://arxiv.org/abs/2409.05877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The SMART approach to instance-optimal online learning](https://arxiv.org/abs/2402.17720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-Series Forecasting and Sequence Learning Using Memristor-based Reservoir System](https://arxiv.org/abs/2405.13347) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [To Spend or to Gain: Online Learning in Repeated Karma Auctions](https://doi.org/10.5555/3709347.3743542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Digital Twin Framework in Additive Manufacturing: Machine Learning and Bayesian Optimization for Time Series Process Optimization](https://arxiv.org/abs/2402.17718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards An Online Incremental Approach to Predict Students Performance](https://arxiv.org/abs/2407.10256) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Systems Theory of Algorithms](https://doi.org/10.1109/lcsys.2024.3406943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Fast Safe Online Reinforcement Learning via Policy Finetuning](https://arxiv.org/abs/2412.04426) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trading Volume Maximization with Online Learning](https://arxiv.org/abs/2405.13102) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Virtual Fidgets: Opportunities and Design Principles for Bringing Fidgeting to Online Learning](https://arxiv.org/abs/2304.09299) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative study of regression vs pairwise models for surrogate-based heuristic optimisation](https://doi.org/10.1016/j.swevo.2022.101176) | 2022 | Swarm and Evolutionary Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Filtering over Expanding Graphs](https://doi.org/10.1109/ieeeconf56349.2022.10052045) | 2022 | 56th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Interpretable Anomaly Detection with Mondrian Pólya Forests on Data Streams](https://arxiv.org/abs/2008.01505) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AMF: Aggregated Mondrian Forests for Online Learning](https://arxiv.org/abs/1906.10529) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online hierarchical clustering approximations](https://arxiv.org/abs/1909.09667) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three scenarios for continual learning](https://arxiv.org/abs/1904.07734) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning: A Comprehensive Survey](https://arxiv.org/abs/1802.02871) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Machine Learning in Big Data Streams](https://arxiv.org/abs/1802.05872) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the optimality of the Hedge algorithm in the stochastic regime](https://arxiv.org/abs/1809.01382) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Gradient, Subgradient, and Proximal Methods for Convex Optimization: A Survey](https://arxiv.org/abs/1507.01030) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepWalk: Online Learning of Social Representations](https://doi.org/10.1145/2623330.2623732) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mondrian Forests: Efficient Online Random Forests](https://arxiv.org/abs/1406.2673) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Normalized online learning](https://arxiv.org/abs/1305.6646) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning for Time Series Prediction](https://arxiv.org/abs/1302.6927) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Optimal One Pass Large Scale Learning with Averaged Stochastic Gradient Descent](https://arxiv.org/abs/1107.2490) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online EM Algorithm for Latent Data Models](https://doi.org/10.1111/j.1467-9868.2009.00698.x) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Malliavin-Mancino estimators implemented with non-uniform fast Fourier transforms](https://doi.org/10.1137/20m1325903) | 2020 | SIAM Journal on Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mean and Covariance Estimation for Functional Snippets](https://doi.org/10.1080/01621459.2020.1777138) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-estimators of scatter with eigenvalue shrinkage](https://arxiv.org/abs/2002.04996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model error covariance estimation in particle and ensemble Kalman filters using an online expectation-maximization algorithm](https://doi.org/10.1002/qj.3931) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nearly Optimal Robust Mean Estimation via Empirical Characteristic Function](https://arxiv.org/abs/2004.02287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Robust Linear Regression in Nearly Linear Time](https://arxiv.org/abs/2007.08137) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonal Impulse Response Analysis in Presence of Time-Varying Covariance](https://arxiv.org/abs/2003.11188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

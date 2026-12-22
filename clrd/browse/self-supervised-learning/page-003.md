@@ -161,6 +161,7 @@
 | [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdaptiveEmbed: Sample-Adaptive Multi-Vector Representation for Multimodal Retrieval](https://arxiv.org/abs/2608.25412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Preference Modeling via Explicit Indirect Relational Learning for Personalized Fashion Matching](https://arxiv.org/abs/2609.21475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive prototype and context reasoning for self-supervised few-shot medical image segmentation](https://doi.org/10.1038/s41598-026-82907-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Adaptive-Scene-Preparation-and-Self-Supervised-Learning-for-Content-Based-Video-Retrieval](https://doi.org/10.6084/m9.figshare.35262862) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Adaptive Self-Supervised Surface-Related Multiple Suppression](https://arxiv.org/abs/2604.27069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive SLM-Based Guardrails via Hybrid Loss LoRA Fine-tuning for Adversarial Robustness](https://arxiv.org/abs/2612.12682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://doi.org/10.1109/tmm.2026.3751969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlphaFree: Recommendation Free from Users, IDs, and GNNs](https://doi.org/10.1145/3774904.3792355) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlphaRAD: Grounded Zero-Shot Classification in Chest Radiology via $α$-Corrected Binary Cross Entropy and Factorized Latent Supervision](https://arxiv.org/abs/2609.01757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Machine Learning Framework for Turbofan Health Estimation via Inverse Problem Formulation](https://arxiv.org/abs/2604.08460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

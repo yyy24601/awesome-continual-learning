@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information Filtering via Variational Regularization for Robot Manipulation](https://arxiv.org/abs/2601.21926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Decoupled Prompt Tuning for Continual Learning](https://arxiv.org/abs/2609.26257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Grid Topology Reconstruction using Low-Precision Smart Meter Data](https://doi.org/10.1038/s41598-026-54490-4) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Spectroscopy: Universal Sparsity of Extinction Manifold and Optimal Sensing across Scattering Regimes](https://arxiv.org/abs/2603.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +168,7 @@
 | [The Anatomy of the CTC Oracle Gap: Acoustic Exhaustion and Linguistic Recovery](https://arxiv.org/abs/2606.23306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Architectural AI Information Cocoon: JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models](https://doi.org/10.67037/epinova.rc.2026.001) | 2026 | Unknown | — | — | Metadata verified | — |
 | [The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling](https://arxiv.org/abs/2604.03191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Illusion of Visual Erasure: What Survives Redaction Across Editors, PDFs, and Messaging Apps](https://doi.org/10.5281/zenodo.25345620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Informational Singularity as Dual-Usable Compression: Boundary Alignment, Honest Loss Functions, and Empirical Discriminators](https://doi.org/10.5281/zenodo.25168197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Information Bottleneck and the Privacy Funnel are NP-hard](https://arxiv.org/abs/2610.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Layer Mystery of VLA: An Information-Theoretical Analysis of VLA Latent Interface](https://arxiv.org/abs/2609.36118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [URMF: Uncertainty-aware Robust Multimodal Fusion for Multimodal Sarcasm Detection](https://arxiv.org/abs/2604.06728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable Input Masked Autoencoders for Wrist-Worn Accelerometry](https://arxiv.org/abs/2610.17383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Garrote for Sparse Inverse Problems](https://doi.org/10.1016/j.jocs.2026.102980) | 2026 | Journal of Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fisher Contrastive Learning to Mitigate Feature Suppression: A Case Study in Acute Promyelocytic Leukemia Diagnosis](https://arxiv.org/abs/2610.40162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLINT: Fast Lightweight Inference for Traversability](https://arxiv.org/abs/2609.26857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLOWSTEP: A Framework for Learning to Predict GitHub Actions Workflow STEPs](https://arxiv.org/abs/2610.35650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [fMRI-TAMCL: Text-Anchored Supervised Multimodal Contrastive Learning for fMRI-Based Brain Disorder Classification](https://arxiv.org/abs/2610.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis](https://arxiv.org/abs/2612.15949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Following the TRAIL: Predicting and Explaining Tomorrow&#x27;s Hits with a Fine-Tuned LLM](https://arxiv.org/abs/2602.04225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction](https://arxiv.org/abs/2604.08766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Foundation model for particle collision data analysis](https://doi.org/10.1038/s42256-026-01322-9) | 2026 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [JASPER: Joint Audio and Speech Pre-trained Encoder Representations](https://arxiv.org/abs/2609.27260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [jBOT: Semantic Jet Representation Clustering Emerges from Self-Distillation](https://doi.org/10.21468/scipostphys.21.3.053) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [JEPA-VLA: Video Predictive Embedding is Needed for VLA Models](https://arxiv.org/abs/2602.11832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Contrastive-Adversarial Representation Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2610.15613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint-Embedding Prediction of Masked Point Tubes for Self-Supervised Learning on 4D Point Cloud Videos](https://arxiv.org/abs/2608.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Embedding Variational Bayes](https://arxiv.org/abs/2602.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Text-Audio Alignment for EEG-to-Text Decoding in Chinese Speech Production and Perception](https://arxiv.org/abs/2607.25626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jolia: Concept-Level Vision-Language Alignment for 3D CT Contrastive Learning](https://arxiv.org/abs/2606.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

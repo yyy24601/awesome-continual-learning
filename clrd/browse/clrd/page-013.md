@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Intrusion Detection for Evolving RPL IoT Attacks Using Incremental Learning](https://doi.org/10.1109/ccnc65079.2026.11366367) | 2026 | IEEE 23rd Consumer Communications &amp;amp;amp; Networking Conference (CCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Intrusion Detection System using Transformer-Based Neural Networks and Continual Learning Approach with Adversarial Investigation](https://arxiv.org/abs/2608.04602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Memory Crystallization for Autonomous AI Agent Learning in Dynamic Environments](https://arxiv.org/abs/2604.13085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive metamaterial resonators: a discrete and continuous mechanism](https://arxiv.org/abs/2609.34632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Multi-Discriminator WGAN Framework for Resource-Constrained Internet of Vehicles Using Reinforcement Learning and Game Theory](https://arxiv.org/abs/2610.10926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -109,6 +111,7 @@
 | [A Sovereign, Indic-First, Reasoning Model](https://arxiv.org/abs/2610.15371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Spectral Perspective on Catastrophic Forgetting](https://arxiv.org/abs/2611.38717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems](https://doi.org/10.1007/978-3-032-45236-8_34) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Assessing the potential for catastrophic failure in dynamic post-training quantization](https://doi.org/10.1117/12.3093399) | 2026 | Assurance and Security for AI-enabled Systems | — | — | Metadata verified | metadata_api |
 | [Assessment of 1000-year and catastrophic flood waves for the Liptovská Mara reservoir (Slovakia) using historical data and rainfall-runoff modeling](https://doi.org/10.1016/j.ejrh.2026.103841) | 2026 | Journal of Hydrology: Regional Studies | — | — | Metadata verified | metadata_api |
 | [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +202,5 @@
 | [Blockchain Meets Adaptive Honeypots: A Trust-Aware Approach to Next-Gen IoT Security](https://doi.org/10.1109/tnse.2025.3611954) | 2026 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | metadata_api |
 | [BluePixel: Toward Native 4K Agentic Image Editing](https://arxiv.org/abs/2610.19882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BOBA: Dynamic Bayesian Optimization through Bayesian Active Inference](https://arxiv.org/abs/2609.26021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Boundary-Free Continual Reinforcement Learning via Online Task-Shift Detection](https://openreview.net/forum?id=Sdd4jFgE63) | 2026 | CoLLAs | — | — | Metadata verified | curated_label |
+| [Boundary-Free Continual Reinforcement Learning via Online Task-Shift Detection](https://openreview.net/forum?id=Sdd4jFgE63) | 2026 | Unknown | — | — | Metadata verified | — |
 | [BPG: Balancing Plasticity and Generalization for Domain Incremental Learning](https://arxiv.org/abs/2608.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BRAIN: Bayesian Reasoning via Active Inference for Agentic and Embodied Intelligence in Mobile Networks](https://arxiv.org/abs/2602.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BrainIAC: Interactive 3D Brain Lesion Segmentation across Heterogeneous MRI Modalities with Online Adaptation](https://arxiv.org/abs/2609.23026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Brain-Inspired Hierarchical Modularity for General Continual Learning](https://arxiv.org/abs/2609.25146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

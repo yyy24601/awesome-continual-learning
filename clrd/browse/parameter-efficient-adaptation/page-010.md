@@ -4,6 +4,36 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Visual Prompt Multi-Modal Tracking](https://arxiv.org/abs/2303.10826) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VL-PET: Vision-and-Language Parameter-Efficient Tuning via Granularity Control](https://arxiv.org/abs/2308.09804) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zero-shot Generative Model Adaptation via Image-specific Prompt Learning](https://arxiv.org/abs/2304.03119) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AdaptFormer: Adapting Vision Transformers for Scalable Visual Recognition](https://arxiv.org/abs/2205.13535) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Conditional Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2203.05557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets](https://arxiv.org/abs/2208.07463) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Convolutional Bypasses Are Better Vision Transformer Adapters](https://arxiv.org/abs/2207.07039) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CPL: Counterfactual Prompt Learning for Vision and Language Models](https://arxiv.org/abs/2210.10362) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cross-Modal Adapter for Vision-Language Retrieval](https://doi.org/10.1016/j.patcog.2024.111144) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Domain Adaptation via Prompt Learning](https://arxiv.org/abs/2202.06687) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dual Modality Prompt Tuning for Vision-Language Pre-Trained Model](https://doi.org/10.1109/tmm.2023.3291588) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Effective Adaptation in Multi-Task Co-Training for Unified Autonomous Driving](https://arxiv.org/abs/2209.08953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Exploring Visual Prompts for Adapting Large-Scale Models](https://arxiv.org/abs/2203.17274) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FacT: Factor-Tuning for Lightweight Adaptation on Vision Transformer](https://arxiv.org/abs/2212.03145) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LASP: Text-to-Text Optimization for Language-Aware Soft Prompting of Vision &amp; Language Models](https://arxiv.org/abs/2210.01115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2206.06522) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MaPLe: Multi-modal Prompt Learning](https://arxiv.org/abs/2210.03117) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Neural Prompt Search](https://arxiv.org/abs/2206.04673) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [P2P: Tuning Pre-trained Image Models for Point Cloud Analysis with Point-to-Pixel Prompting](https://arxiv.org/abs/2208.02812) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-efficient Model Adaptation for Vision Transformers](https://arxiv.org/abs/2203.16329) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PLOT: Prompt Learning with Optimal Transport for Vision-Language Models](https://arxiv.org/abs/2210.01253) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Polyhistor: Parameter-Efficient Multi-Task Adaptation for Dense Vision Tasks](https://arxiv.org/abs/2210.03265) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Prompt Tuning with Soft Context Sharing for Vision-Language Models](https://doi.org/10.1016/j.neucom.2024.128290) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Pro-tuning: Unified Prompt Tuning for Vision Tasks](https://arxiv.org/abs/2207.14381) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Scaling &amp; Shifting Your Features: A New Baseline for Efficient Model Tuning](https://arxiv.org/abs/2210.08823) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SparseAdapter: An Easy Approach for Improving the Parameter-Efficiency of Adapters](https://arxiv.org/abs/2210.04284) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ST-Adapter: Parameter-Efficient Image-to-Video Transfer Learning](https://arxiv.org/abs/2206.13559) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SVL-Adapter: Self-Supervised Adapter for Vision-Language Pretrained Models](https://arxiv.org/abs/2210.03794) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Texts as Images in Prompt Tuning for Multi-Label Image Recognition](https://arxiv.org/abs/2211.12739) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Understanding and Improving Visual Prompting: A Label-Mapping Perspective](https://arxiv.org/abs/2211.11635) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Unified Vision and Language Prompt Learning](https://arxiv.org/abs/2210.07225) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Unleashing the Power of Visual Prompting At the Pixel Level](https://arxiv.org/abs/2212.10556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Vision Transformers are Parameter-Efficient Audio-Visual Learners](https://arxiv.org/abs/2212.07983) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

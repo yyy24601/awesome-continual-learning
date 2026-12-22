@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Optimal Continual Learning has Perfect Memory and is NP-HARD](https://proceedings.mlr.press/v119/knoblauch20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Overcoming catastrophic forgetting by neuron-level plasticity control](https://arxiv.org/abs/1907.13322) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3751_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Podnet: Pooled outputs distillation for small-tasks incremental learning](https://arxiv.org/abs/2004.13513) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -177,13 +174,11 @@
 | AdaNet: Adaptive Structural Learning of Artificial Neural Networks | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | [AndroidControl-CL / Android-CL Benchmark](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [&#96;BiC&#96;: Large Scale Incremental Learning. CVPR2019](https://arxiv.org/abs/1905.13260) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| Bilateral Memory Consolidation for Continual Learning | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Class-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Class Similarity Weighted Knowledge Distillation for Continual Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Cloud-Device Collaborative Adaptation to Continual Changing Environments in the Real-world | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | CoMFormer: Continual Learning in Semantic and Panoptic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | Unknown | ICML | A | A&#42; | Conflict | curated_label |
 | Continual Semantic Segmentation via Structure Preserving and Projected Feature Alignment | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | Continual Test-Time Domain Adaptation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | [&#91;&#42;&#42;CVPR&#x27;21 Workshop&#42;&#42;&#93; Continual learning in cross-modal retrieval](https://openaccess.thecvf.com/content/CVPR2021W/CLVision/Papers/Wang_Continual_Learning_in_Cross-Modal_Retrieval_CVPRW_2021_Paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
@@ -204,3 +199,8 @@
 | Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | GFM: Building Geospatial Foundation Models via Continual Pretraining | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
+| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |

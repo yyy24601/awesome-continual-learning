@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-path Neural Networks for On-device Multi-domain Visual Classification](https://arxiv.org/abs/2010.04904) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Adversarial Attack](https://arxiv.org/abs/2011.09824) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Dense Prediction Tasks: A Survey](https://doi.org/10.1109/tpami.2021.3054719) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/2009.09796) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Negative Interference in Multilingual Models: Findings and A Meta-Learning Treatment](https://arxiv.org/abs/2010.03017) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Learning Through Cross-Task Consistency](https://arxiv.org/abs/2006.04096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Improving Information Transfer in Multi-Task Learning](https://arxiv.org/abs/2005.00944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and mitigating gradient pathologies in physics-informed neural networks](https://arxiv.org/abs/2001.04536) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [When and why PINNs fail to train: A neural tangent kernel perspective](https://arxiv.org/abs/2007.14527) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [12-in-1: Multi-Task Vision and Language Representation Learning](https://arxiv.org/abs/1912.02315) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attentive Single-Tasking of Multiple Tasks](https://arxiv.org/abs/1904.08918) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoSeM: Automatic Task Selection and Mixing in Multi-Task Learning](https://arxiv.org/abs/1904.04153) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Branched Multi-Task Networks: Deciding What Layers To Share](https://arxiv.org/abs/1904.02920) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Elastic Networks with Model Selection for Multi-Task Learning](https://arxiv.org/abs/1909.04860) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Partitioning for Efficient Multi-Task Architectures](https://arxiv.org/abs/1908.04339) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Multi-task Networks by Learning Parameter Allocation](https://arxiv.org/abs/1910.04915) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Sparse Sharing Architectures for Multiple Tasks](https://arxiv.org/abs/1911.05034) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Many Task Learning With Task Routing](https://arxiv.org/abs/1903.12117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiNet++: Multi-Stream Feature Aggregation and Geometric Loss Strategy for Multi-Task Learning](https://arxiv.org/abs/1904.08492) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multi-Task Deep Neural Networks for Natural Language Understanding](https://arxiv.org/abs/1901.11504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

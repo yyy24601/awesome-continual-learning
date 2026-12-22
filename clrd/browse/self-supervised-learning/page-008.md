@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Joint Contrastive-Adversarial Representation Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2610.15613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint-Embedding Prediction of Masked Point Tubes for Self-Supervised Learning on 4D Point Cloud Videos](https://arxiv.org/abs/2608.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Embedding Variational Bayes](https://arxiv.org/abs/2602.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Text-Audio Alignment for EEG-to-Text Decoding in Chinese Speech Production and Perception](https://arxiv.org/abs/2607.25626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jolia: Concept-Level Vision-Language Alignment for 3D CT Contrastive Learning](https://arxiv.org/abs/2606.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KairosHope: A Next-Generation Time-Series Foundation Model for Specialized Classification via Dual-Memory Architecture](https://arxiv.org/abs/2605.18657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KanAdapter: A Kolmogorov-Arnold Network-based Plug-and-Play Module for Efficient Fine-tuning of Foundation Speech Models](https://arxiv.org/abs/2609.05281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KEEG-CL: large vision–language model knowledge-enhanced contrastive fusion for seizure and harmful brain activity EEG classification](https://doi.org/10.3389/fninf.2026.1971044) | 2026 | Frontiers in Neuroinformatics | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Morphology-Aware Multimodal Representation Learning for Insect Phylogenetic Reconstruction](https://arxiv.org/abs/2606.22077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morphology classification for galaxies in the Kilo Degree Survey using a label-efficient self-supervised learning framework](https://doi.org/10.3847/1538-4365/aea210) | 2026 | The Astrophysical Journal Supplement Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MorphologyFM: A Foundation Model for Morphology-Aware Representation Learning from ECG and Pulse Oximetry Waveforms](https://arxiv.org/abs/2607.09749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Morphology of Radio Sources in Representation Space](https://doi.org/10.1051/0004-6361/202660527) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores](https://arxiv.org/abs/2612.16096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MOTIF: Motivation-guided Topology Inference for Cold-start Multimodal Recommendation](https://arxiv.org/abs/2608.25381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoTIF-X: A Multimodal Tokenized Framework for Interpretable and Extensible Molecular Representation Learning](https://arxiv.org/abs/2609.37384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Motor, Cognitive, or Corpus? What Survives Cross-Lingual Transfer in Speech-Based Parkinsons Disease Detection](https://arxiv.org/abs/2608.13425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

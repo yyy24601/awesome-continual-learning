@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Constrained Shape Optimization with a Mixture-of-Experts Neural Operator for High-Confidence Design](https://arxiv.org/abs/2607.09763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency](https://arxiv.org/abs/2603.17102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://arxiv.org/abs/2612.13730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Mixture of Style Experts for Diverse Image Stylization](https://arxiv.org/abs/2603.16649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Top-k Attention: Efficient Attention via Scalable Fast Weights](https://arxiv.org/abs/2602.01219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates](https://arxiv.org/abs/2611.03655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

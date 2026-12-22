@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Diagnostic in 3D COVID-19 Pneumonia CT-scans through Explainable Uncertainty Bayesian Quantification](https://arxiv.org/abs/2501.10770) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Uncertainty Estimation and Interpretability via Bayesian Non-negative Decision Layer](https://arxiv.org/abs/2505.22199) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enriched text-guided variational multimodal knowledge distillation network (VMD) for automated diagnosis of plaque vulnerability in 3D carotid artery MRI](https://arxiv.org/abs/2509.11924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic and Aleatoric Uncertainty Quantification in Weather and Climate Models](https://arxiv.org/abs/2511.23448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Errors of Imperfect Multitask Learners When Distributions Shift](https://arxiv.org/abs/2505.23496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [The day-ahead scenario generation method for new energy based on an improved conditional generative diffusion model](https://doi.org/10.13335/j.1000-3673.pst.2024.1399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Illusion of Fit: Spatially Resolved Assessment of Constitutive Model Validity in Elastography and Physics-Based Inverse Problems](https://arxiv.org/abs/2502.07415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The inference of Fokker-Planck equations via transport maps](https://arxiv.org/abs/2507.15091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Odyssey of the Fittest: Can Agents Survive and Still Be Good?](https://arxiv.org/abs/2502.05442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Theory and computation for structured variational inference](https://arxiv.org/abs/2511.09897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Measurable Universality and Selection in Optimal Transport](https://arxiv.org/abs/2611.37551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Optimal Transport in Transformer Depth](https://arxiv.org/abs/2609.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Spatial Clustering via Metropolis-Hastings Diffusion Distance](https://arxiv.org/abs/2607.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring What is Repeated and Novel in Earnings Disclosures Using Optimal Transport](https://arxiv.org/abs/2610.04094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanistic Reaction Prediction via Discrete Flow Matching on Graph-Structured Electron Occupation](https://arxiv.org/abs/2608.27429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memorization Control in Diffusion Models from Denoising-centric Perspective](https://arxiv.org/abs/2601.21348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeshFlow: Mesh Generation with Equivariant Flow Matching](https://doi.org/10.1145/3799902.3811195) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Metricity of separable quantum optimal transport with the Hilbert-Schmidt cost](https://arxiv.org/abs/2609.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [(MGS)$^2$-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization](https://arxiv.org/abs/2602.10704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mimicking Volatilities under Marginal Constraints via $q_x$-Bass Martingales: A Parallel Computing Approach](https://arxiv.org/abs/2610.31825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [OptIMerge: Optimization-Based Merging of Diffusion Models](https://arxiv.org/abs/2611.07543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Optimizing Cell-Based Negative Weight Mitigation with Optimal Transport](https://arxiv.org/abs/2609.30357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Oracle-Based Distributionally Robust Optimization under Optimal Transport Ambiguity Sets](https://arxiv.org/abs/2608.03075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OR-Action: Multi-Role Video Understanding with Fine-Grained Actions](https://arxiv.org/abs/2606.13332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orbital Detection](https://arxiv.org/abs/2608.09362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrderFlowDiT: Transport-Regularized Diffusion Transformer for Probabilistic Limit-Order Supply Forecasting](https://arxiv.org/abs/2610.22727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORDERS: An Empirical Study of Norm-Rank Aggregation for Personalized Federated Learning](https://arxiv.org/abs/2610.10361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ordinal Prompt-Regularized Graph Optimal Transport for Image Ordinal Estimation](https://doi.org/10.1109/mis.2024.3519586) | 2026 | IEEE Intelligent Systems | — | — | Metadata verified | metadata_api |
-| [Ordinary differential equations for regularized variational problems involving semi-discrete optimal transport](https://arxiv.org/abs/2604.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orthogonal Decomposition of Discretization-Induced Transport-Information Cost under Rank-Deficient Parametrizations](https://arxiv.org/abs/2605.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

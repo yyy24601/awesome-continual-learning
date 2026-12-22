@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Survey on Monocular Metric Depth Estimation](https://arxiv.org/abs/2501.11841) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SVC 2025: the First Multimodal Deception Detection Challenge](https://arxiv.org/abs/2508.04129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Swin Transformer for Robust CGI Images Detection: Intra- and Inter-Dataset Analysis across Multiple Color Spaces](https://arxiv.org/abs/2505.16253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Symphony-MoE: Harmonizing Disparate Pre-trained Models into a Coherent Mixture-of-Experts](https://arxiv.org/abs/2509.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SynthGenNet: a self-supervised approach for test-time generalization using synthetic multi-source domain mixing of street view images](https://arxiv.org/abs/2509.02287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Systematic Abductive Reasoning via Diverse Relation Representations in Vector-symbolic Architecture](https://arxiv.org/abs/2501.11896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAPS : Frustratingly Simple Test Time Active Learning for VLMs](https://arxiv.org/abs/2507.20028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target-Oriented Single Domain Generalization](https://arxiv.org/abs/2509.00351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASU: Text-Only Alignment for Speech Understanding](https://arxiv.org/abs/2511.03310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

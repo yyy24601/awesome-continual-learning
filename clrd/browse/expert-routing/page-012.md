@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Who Should Own the Expert Cache? Kernel-Managed Tiering for Trillion-Parameter MoE Inference](https://arxiv.org/abs/2608.12103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WiFo-E: A Scalable Wireless Foundation Model for End-to-End FDD Precoding in Communication Networks](https://arxiv.org/abs/2601.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](https://arxiv.org/abs/2604.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware](https://arxiv.org/abs/2606.21868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

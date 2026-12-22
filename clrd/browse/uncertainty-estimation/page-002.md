@@ -25,6 +25,7 @@
 | [A Bayesian Perspective on the Role of Epistemic Uncertainty for Delayed Generalization in In-Context Learning](https://arxiv.org/abs/2604.12434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Black-Box Reduction from Regret to Multi-Level Coverage](https://arxiv.org/abs/2611.12059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abstention-Aware Personalized Object Rearrangement via Uncertainty-Guided LLM Assistance](https://doi.org/10.1109/ro-man72286.2026.11714618) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ACBUQ: Adaptive Conformal Prediction with Calibration-Conditional Safety Margins and Bayesian Coverage Certification (code and data)](https://doi.org/10.5281/zenodo.25477935) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Accelerated Discovery of Materials with Extreme Work Functions through Uncertainty-Aware Multi-Fidelity Screening](https://arxiv.org/abs/2608.11062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating battery research with an interoperable interface between FINALES and Kadi4Mat](https://arxiv.org/abs/2605.00909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Bayesian inverse design in computational fluid dynamics using neural operators](https://doi.org/10.1007/s44379-026-00062-2) | 2026 | Machine Learning for Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -84,9 +85,10 @@
 | [AETHER-P3 Nowcast v1.0: Model Description, Training-Data Construction, and Validation Technical report prepared in support of CCMC onboarding](https://arxiv.org/abs/2609.06777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A first application of split conformal prediction for dose prediction in knowledge-based radiotherapy planning](https://arxiv.org/abs/2611.14438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Framework for Post-Hoc Predictive Distributions on Fixed Regression Models via Local Error Distributions](https://arxiv.org/abs/2612.02727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General Probabilistic Framework for Correcting Hydrologic Model Discharge Predictions](https://doi.org/10.22541/essoar.15014266/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | curated_label |
+| [A General Probabilistic Framework for Correcting Hydrologic Model Discharge Predictions](https://doi.org/10.22541/essoar.15014266/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
 | [A general-purpose electron density model for molecular chemistry](https://arxiv.org/abs/2611.34732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGE-Net: Spectral--Spatial Fusion and Anatomical Graph Reasoning with Evidential Ordinal Regression for Knee Osteoarthritis Grading](https://arxiv.org/abs/2601.17336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy Framework with a Reliability, Safety and Cost Simulation](https://doi.org/10.21203/rs.3.rs-12126050/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Agentic multi-fidelity learning of quasiparticle and excitonic properties](https://arxiv.org/abs/2606.07836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aggregation of Statistical Evidence under Exchangeability](https://arxiv.org/abs/2607.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aging gracefully? Reliability profiling and temporal forensics of frozen and adapted text classifiers](https://doi.org/10.1016/j.array.2026.101561) | 2026 | Array | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Attractor-Keyed Memory](https://arxiv.org/abs/2603.17049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attribution and Uncertainty Behavior of Learned Residual Gyro Correction for Gyro-Stellar Estimation](https://arxiv.org/abs/2607.24608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases](https://arxiv.org/abs/2612.13116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Two-Step Spatio-Temporal Framework for Turbine-Height Wind Estimation at Unmonitored Sites from Sparse Meteorological Data](https://arxiv.org/abs/2602.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Audited Conformal Prediction for Classification under Unknown Distribution Shift](https://arxiv.org/abs/2606.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

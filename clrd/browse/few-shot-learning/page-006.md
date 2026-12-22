@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Curvature-Aware Safety Restoration In LLMs Fine-Tuning](https://arxiv.org/abs/2511.18039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DAOpt: Modeling and Evaluation of Data-Driven Optimization under Uncertainty with LLMs](https://arxiv.org/abs/2511.11576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAS-MAE: A self-supervised pre-training framework for universal and high-performance representation learning of distributed fiber-optic acoustic sensing](https://doi.org/10.1109/jlt.2025.3630138.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dataset Creation and Baseline Models for Sexism Detection in Hausa](https://arxiv.org/abs/2510.27038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepAndes: A Self-Supervised Vision Foundation Model for Multi-Spectral Remote Sensing Imagery of the Andes](https://doi.org/10.1109/jstars.2025.3619423) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [No time to train! Training-Free Reference-Based Instance Segmentation](https://arxiv.org/abs/2507.02798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [O$^3$Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation](https://arxiv.org/abs/2509.06233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-Centric Cropping for Visual Few-Shot Classification](https://arxiv.org/abs/2508.00218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-Chip Learning via Transformer In-Context Learning](https://doi.org/10.1109/aicas64808.2025.11173092) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

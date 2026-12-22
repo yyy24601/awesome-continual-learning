@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parametric Knowledge in RAG-SFT for Domain-Specific Document Generation](https://arxiv.org/abs/2603.23047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PaReGTA: A Temporally Aware LLM-Based Patient Representation Framework for EHR Analytics](https://doi.org/10.1080/24725579.2026.2740600) | 2026 | IISE Transactions on Healthcare Systems Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation](https://arxiv.org/abs/2605.06625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partial Domain Adaptation for Stable Neural Decoding in Disentangled Latent Subspaces](https://doi.org/10.1109/tbme.2025.3577222) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
+| [PATMT2: Two-stage domain adaptation for multilingual patent translation](https://arxiv.org/abs/2610.16466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEFT-MuTS: A Multivariate Parameter-Efficient Fine-Tuning Framework for Remaining Useful Life Prediction based on Cross-domain Time Series Representation Model](https://arxiv.org/abs/2601.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Perovskite-R1: a domain-specialized large language model for intelligent discovery of precursor additives and experimental design](https://doi.org/10.1038/s43246-026-01099-9) | 2026 | Communications Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Persistence of kinks in the NLS equation with competing nonlinearities](https://arxiv.org/abs/2610.02541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Perturbation-Aware Diffusion-Guided Hybrid Segmentation for Robust and Annotation-Efficient Plant Stress Phenotyping](https://arxiv.org/abs/2607.23680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEST: Physics-Enhanced Swin Transformer for 3D Turbulence Simulation](https://arxiv.org/abs/2602.10150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PET-Adapter: Test-Time Domain Adaptation for Full and Limited-Angle PET Image Reconstruction](https://arxiv.org/abs/2605.08030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PET-F2I: A Comprehensive Benchmark and Parameter-Efficient Fine-Tuning of LLMs for PET/CT Report Impression Generation](https://arxiv.org/abs/2603.10560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation](https://arxiv.org/abs/2606.24346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PGR-CEUS: Phase-Grounded Reasoning for Contrast-Enhanced Ultrasound Video Diagnosis](https://arxiv.org/abs/2612.09802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,6 +159,7 @@
 | [Semantics of Subterfuge: Benchmarking Legal Deception Detection Against General-domain State-of-the-Art](https://arxiv.org/abs/2607.29066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SensorWF: A FAIR Generalizable Workflow Framework for Scientific Time-Series Analysis](https://doi.org/10.1109/escience70237.2026.00189) | 2026 | IEEE International Conference on eScience (eScience) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SepLo-GCN: An open set domain adaptation for gas insulated switchgear partial discharge diagnosis](https://doi.org/10.1016/j.epsr.2026.114697) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
+| [Sequential kinase-domain adaptation and reward-guided autoregressive molecular generation for MKNK1/MKNK2-oriented design](https://doi.org/10.5281/zenodo.22806346) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sequential Reasoning in Ophthalmology using Large Language Models](https://arxiv.org/abs/2612.21321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SERA: Unsupervised domain adaptation via spectral-reference-guided feature recalibration and semantic–spectral target sample selection](https://doi.org/10.1016/j.dsp.2026.106645) | 2026 | Digital Signal Processing | — | — | Metadata verified | metadata_api |
 | [SerpentFlow: Generative Unpaired Domain Alignment via Shared-Structure Decomposition](https://arxiv.org/abs/2601.01979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,6 +174,7 @@
 | [Simple Linear Corrections for Compression in Late Interaction](https://arxiv.org/abs/2610.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple-OPD: Demystifying Warm-up for On-policy Distillation](https://arxiv.org/abs/2608.06802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple Supervision Is Hard to Beat: A Bitter Lesson from Sparse Target Labels in Domain-Adaptive Object Detection](https://arxiv.org/abs/2606.30795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-Driven Transfer Learning Framework for Process Optimization in USPL Surface Texturing](https://doi.org/10.20944/preprints202612.2182.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [SinBrief: A Hybrid Framework for Abstractive Text Summarisation of Sinhala Legal Documents](https://arxiv.org/abs/2609.32397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-channel EEG classification of sleep stage N1 under domain shift: a systematic review of adaptation, generalisation and transfer strategies](https://doi.org/10.17605/osf.io/ng8fw) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali](https://doi.org/10.63317/4tbdbjqmtfj6) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -191,16 +204,3 @@
 | [STELLAR-E: a Synthetic, Tailored, End-to-end LLM Application Rigorous Evaluator](https://arxiv.org/abs/2604.24544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SteuerLLM: Local specialized large language model for German tax law analysis](https://doi.org/10.1038/s41598-026-58485-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STINER: Automated Extraction of Strategic Cyber Threat Intelligence from X](https://arxiv.org/abs/2608.14418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stitching and dimensionality effects on large artificially generated volume datasets](https://arxiv.org/abs/2606.20095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreamHear: Domain-Adapted Pseudo-Labeling for Semi-Supervised Streaming Speech Recognition](https://arxiv.org/abs/2608.13717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Dilemmas and Developmental Pathways of Legal Argument Mining in the Era of Artificial Intelligence](https://arxiv.org/abs/2605.02308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-based anti-infective discovery using machine learning](https://doi.org/10.24355/dbbs.084-202612140802-0) | 2026 | Digitale Bibliothek Braunschweig (Verbundzentrale Göttingen (VZG)) | — | — | Metadata verified | metadata_api |
-| [Structured Neural Modeling of Daily Arctic Sea-Ice Concentration Evolution: Physical-Trajectory-Driven Learning and Forecast-Domain Adaptation](https://arxiv.org/abs/2610.03743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sub-Billion, Super-Frontier: Small Language Models Rival Zero-Shot Frontier LLMs on General and Literary Relation Extraction](https://arxiv.org/abs/2606.22606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Succeeding at Scale: Enterprise Retrieval Benchmark Construction and Index-Preserving Query Adaptation for Multi-Tenant Search](https://arxiv.org/abs/2601.04646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SupraBench: A Benchmark for Supramolecular Chemistry](https://arxiv.org/abs/2606.13477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SymmAdapt: Symmetrical Flow Matching for Source-Free Domain Adaptation in Medical Image Segmentation](https://arxiv.org/abs/2608.22532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SyMTRS: Benchmark Multi-Task Synthetic Dataset for Depth, Domain Adaptation and Super-Resolution in Aerial Imagery](https://arxiv.org/abs/2604.21801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Syn2RealTrack: Bridging the Gap Between Synthetic and Real-World Datasets for Online Multi-View Multi-Target Tracking](https://arxiv.org/abs/2608.24130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synergistic Learning in Domain Adaptation with a Known Link: A Minimax Understanding](https://arxiv.org/abs/2610.15576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthesizing Epileptic Seizures: Gaussian Processes for EEG Generation](https://arxiv.org/abs/2601.21752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

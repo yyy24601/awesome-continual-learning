@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ECENet: An Edge Cluster Expansion Line-Graph Neural Network](https://arxiv.org/abs/2609.23134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment](https://arxiv.org/abs/2608.06110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECHO: Encoding Communities via High-order Operators](https://doi.org/10.1016/j.mlwa.2026.100930) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Eddy-Resolving Global Ocean Forecasting with Multi-Scale Graph Neural Networks](https://arxiv.org/abs/2601.12775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction](https://arxiv.org/abs/2612.30612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Edge-Aware Curvature Modeling for Graph Understanding in Large Language Models](https://arxiv.org/abs/2606.06073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-centric Brain Transformer: An Edge-centric Functional Connectivity Learning Framework for fMRI-based Brain Disorder Diagnosis](https://arxiv.org/abs/2609.23782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Girth as a Structural Edge Feature for Graph Neural Networks](https://arxiv.org/abs/2609.01441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Level Automorphism in GNNs: A Quantitative Framework and Effective Designs For Link Prediction](https://arxiv.org/abs/2609.34729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -166,6 +172,7 @@
 | [FloodFusionNet: A Multi-Hybrid Explainable Framework Integrating a Temporal Transformer, Graph Attention, Weather Forecasting and a Bayesian Network for Multi-Day River Flood Risk Prediction in India](https://doi.org/10.5281/zenodo.24979675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage](https://arxiv.org/abs/2612.31805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries](https://doi.org/10.1016/j.cma.2026.119037) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fluid-DiT: Graph-Free Diffusion Transformers for Fluid Flow Simulations Learning](https://arxiv.org/abs/2608.07161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection](https://arxiv.org/abs/2612.16211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [From Observation to Intervention: Mastering Bus Holding Control from Historical Uncontrolled Trajectories with Offline Reinforcement Learning](https://arxiv.org/abs/2610.14632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions](https://arxiv.org/abs/2612.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Phase Transition to Systemic Failure: A Decoupled Analytics Framework for GNN Robustness](https://doi.org/10.1109/icccbda69573.2026.11676582) | 2026 | 11th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Proxy to Certificate: Two-Sided Ollivier-Ricci Bounds from Balanced Forman Curvature](https://arxiv.org/abs/2603.13535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values](https://arxiv.org/abs/2612.04786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Rainfall to Road-Network Functionality: Transferable Graph Forecasting for Flood-Disrupted Transportation Networks](https://arxiv.org/abs/2610.14622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Short Histories to Long Futures: Horizon-Aware Graph Neural Networks for Long Horizon Forecasting](https://arxiv.org/abs/2605.29952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From WSIs to Bulk, Spatial and Single-Cell Transcriptomics via Multi-Scale Graph Neural Networks](https://arxiv.org/abs/2610.41692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FrontGI: Architecture-Aware Parallel GNN Inference on Chiplet-Based Multicore Systems](https://arxiv.org/abs/2610.34911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FROST: Accelerating Temporal Graph Neural Network Training via a Unified Multi-GPU Framework](https://doi.org/10.1145/3856345) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |

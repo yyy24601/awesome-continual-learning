@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph-Based Learning of Spectro-Topographical EEG Representations with Gradient Alignment for Brain-Computer Interfaces](https://arxiv.org/abs/2512.07820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Coloring for Multi-Task Learning](https://arxiv.org/abs/2509.16959) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRASP: Guided Residual Adapters with Sample-wise Partitioning](https://arxiv.org/abs/2512.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green-LLM: Optimal Workload Allocation for Environmentally-Aware Distributed Inference](https://doi.org/10.5281/zenodo.19341218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grokked Models are Better Unlearners](https://arxiv.org/abs/2512.03437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Reconstruction of cosmic-ray muon events with CUORE](https://arxiv.org/abs/2509.05528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regionalized Metric Framework: A Novel Approach for Evaluating Multimodal Multi-Objective Optimization Algorithms](https://arxiv.org/abs/2506.00468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning-Based Heterogeneous Multi-Task Optimization in Semantic Broadcast Communications](https://arxiv.org/abs/2504.19806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning Foundations for Deep Research Systems: A Survey](https://arxiv.org/abs/2509.06733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REMoH: A Reflective Evolution of Multi-objective Heuristics approach via Large Language Models](https://arxiv.org/abs/2506.07759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Research on Core Loss of Direct-drive 75kW Tidal Current Generator Using Machine Learning and Multi-objective Optimization Algorithms](https://arxiv.org/abs/2505.15097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian Structure Adaptation for Continual Learning](https://arxiv.org/abs/1912.03624) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Beneficial perturbation network for continual learning](https://arxiv.org/abs/1906.10528) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Biologically inspired sleep algorithm for artificial neural networks](https://arxiv.org/abs/1908.02240) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Biologically-Inspired Spatial Neural Networks](https://arxiv.org/abs/1910.02776) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Broad Learning System Based on Maximum Correntropy Criterion](https://arxiv.org/abs/1912.11368) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cascade LSTM Based Visual-Inertial Navigation for Magnetic Levitation Haptic Interaction](https://arxiv.org/abs/1901.09224) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Comparative Evaluation of Multiagent Learning Algorithms in a Diverse Set of Ad Hoc Team Problems](https://arxiv.org/abs/1907.09189) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Comparison Network for One-Shot Conditional Object Detection](https://arxiv.org/abs/1904.02317) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Conditional Computation for Continual Learning](https://arxiv.org/abs/1906.06635) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ContCap: A scalable framework for continual image captioning](https://arxiv.org/abs/1909.08745) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Adaptation for Efficient Machine Communication](https://arxiv.org/abs/1911.09896) | 2019 | ICML Workshop | — | — | Metadata verified | curated_label |
+| [Continual and Multi-Task Architecture Search](https://arxiv.org/abs/1906.05226) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual and Multi-task Reinforcement Learning With Shared Episodic Memory](https://arxiv.org/abs/1905.02662) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Infinite Hierarchical Change-Point Detection](https://arxiv.org/abs/1910.10087) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning in Deep Neural Network by Using a Kalman Optimiser](https://arxiv.org/abs/1905.08119) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning in Neural Networks](https://arxiv.org/abs/1910.02718) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning in Practice](https://arxiv.org/abs/1903.05202) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual learning of context-dependent processing in neural networks](https://doi.org/10.1038/s42256-019-0080-x) | 2019 | Nature Machine Intelligence | — | — | Metadata verified | metadata_api |
@@ -94,6 +109,7 @@
 | [Learning and Evaluating General Linguistic Intelligence](https://arxiv.org/abs/1901.11373) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Continually from Low-shot Data Stream](https://arxiv.org/abs/1908.10223) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning from the Past: Continual Meta-Learning via Bayesian Graph Modeling](https://arxiv.org/abs/1911.04695) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning in Wireless Control Systems over Non-Stationary Channels](https://doi.org/10.1109/tsp.2018.2890056) | 2019 | IEEE Transactions on Signal Processing | — | — | Metadata verified | metadata_api |
 | [Learning to Adapt for Stereo](https://arxiv.org/abs/1904.02957) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Control Latent Representations for Few-Shot Learning of Named Entities](https://arxiv.org/abs/1911.08542) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Explore in Motion and Interaction Tasks](https://arxiv.org/abs/1908.03731) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -188,19 +204,3 @@
 | [Variational Bayes: A report on approaches and applications](https://arxiv.org/abs/1905.10744) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Variational Prototype Replays for Continual Learning](https://arxiv.org/abs/1905.09447) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [VEDAR: Accountable Behavioural Change Detection](https://arxiv.org/abs/1902.06663) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Visually Exploring Software Maintenance Activities](https://arxiv.org/abs/1910.08907) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Weight Friction: A Simple Method to Overcome Catastrophic Forgetting and Enable Continual Learning](https://arxiv.org/abs/1908.01052) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BooVAE: A Scalable Framework for Continual VAE Learning under Boosting Approach](https://arxiv.org/abs/1908.11853) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Can Sleep Protect Memories from Catastrophic Forgetting?](https://www.biorxiv.org/content/10.1101/569038v1) | 2019 | bioRxiv | — | — | Candidate | curated_label |
-| [Class-Incremental Learning Based on Feature Extraction of CNN With Optimized Softmax and One-Class Classifiers](https://ieeexplore.ieee.org/document/8666123/) | 2019 | IEEE Access | — | — | Candidate | curated_label |
-| [Continual Deep Learning via Progressive Learning](http://researchbank.rmit.edu.au/eserv/rmit:162646/Fayek.pdf) | 2019 | RMIT University | — | — | Candidate | curated_label |
-| [Continual Learning Exploiting Structure of Fractal Reservoir Computing](http://link.springer.com/10.1007/978-3-030-30493-5_4) | 2019 | Artificial Neural Networks and Machine Learning – ICANN : Workshop and Special Sessions | — | — | Candidate | curated_label |
-| [Continual Learning with Deep Architectures](http://amsdottorato.unibo.it/9073/) | 2019 | University of Bologna | — | — | Candidate | curated_label |
-| [Continual Learning with Neural Networks: A Review](https://dl.acm.org/doi/pdf/10.1145/3297001.3297062) | 2019 | Proceedings of the ACM India Joint International Conference on Data Science and Management of Data | — | — | Candidate | curated_label |
-| [Dynamically Constraining Connectionist Networks to Produce Distributed, Orthogonal Representations to Reduce Catastrophic Interference](https://www.taylorfrancis.com/books/9781317729266/chapters/10.4324/9781315789354-58) | 2019 | Proceedings of the Sixteenth Annual Conference of the Cognitive Science Society | — | — | Candidate | curated_label |
-| [Functional Regularisation for Continual Learning Using Gaussian Processes](https://arxiv.org/abs/1901.11356) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Increasingly Packing Multiple Facial-Informatics Modules in A Unified Deep-Learning Model via Lifelong Learning](https://dl.acm.org/doi/10.1145/3323873.3325053) | 2019 | Unknown | — | — | Candidate | — |
-| [Leaky Tiling Activations: A Simple Approach to Learning Sparse Representations Online](https://arxiv.org/abs/1911.08068) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Lifelong Neural Predictive Coding: Sparsity Yields Less Forgetting When Learning Cumulatively](https://arxiv.org/abs/1905.10696) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Overcoming catastrophic forgetting for continual learning via model adaptation](https://openreview.net/forum?id=ryGvcoA5YX) | 2019 | Unknown | — | — | Candidate | — |
-| [Prototype Reminding for Continual Learning](https://arxiv.org/abs/1905.09447) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |

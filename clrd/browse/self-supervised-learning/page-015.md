@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-supervised Deep Reinforcement Learning with Generalized Computation Graphs for Robot Navigation](https://arxiv.org/abs/1709.10489) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised learning of visual features through embedding images into text topic spaces](https://arxiv.org/abs/1705.08631) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Visual Planning with Temporal Skip Connections](https://arxiv.org/abs/1710.05268) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-Contrastive Networks: Self-Supervised Learning from Video](https://arxiv.org/abs/1704.06888) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transitive Invariance for Self-supervised Visual Representation Learning](https://arxiv.org/abs/1708.02901) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Learning of Depth and Ego-Motion from Video](https://arxiv.org/abs/1704.07813) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Learning of Long-Term Motion Dynamics for Videos](https://arxiv.org/abs/1701.01821) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Machine Translation Using Monolingual Corpora Only](https://arxiv.org/abs/1711.00043) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Representation Learning by Sorting Sequences](https://arxiv.org/abs/1708.01246) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Feature Learning](https://arxiv.org/abs/1605.09782) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ambient Sound Provides Supervision for Visual Learning](https://arxiv.org/abs/1608.07017) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

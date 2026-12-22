@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disentangling the Factors of Convergence between Brains and Computer Vision Models](https://arxiv.org/abs/2508.18226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Large Language Models know who did what to whom?](https://doi.org/10.1162/opmi.a.365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSGC-Net: A Dual-Stream Graph Convolutional Network for Crowd Counting via Feature Correlation Mining](https://arxiv.org/abs/2509.02261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual origin of effective axion response](https://doi.org/10.1038/s41467-025-61183-5) | 2025 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficiently Disentangling CLIP for Multi-Object Perception](https://arxiv.org/abs/2502.02977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embodied World Models Emerge from Navigational Task in Open-Ended Environments](https://arxiv.org/abs/2504.11419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empirical Evaluation of Progressive Coding for Sparse Autoencoders](https://arxiv.org/abs/2505.00190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced Diagnostic Fidelity in Pathology Whole Slide Image Compression via Deep Learning](https://doi.org/10.1007/978-3-031-45676-3_43) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhance GNNs with Reliable Confidence Estimation via Adversarial Calibration Learning](https://arxiv.org/abs/2503.18235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Dialogue Systems with Discourse-Level Understanding Using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2504.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretability for Time Series Transformers using A Concept Bottleneck Framework](https://arxiv.org/abs/2410.06070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating high redshift short GRBs: signatures of collapsars?](https://doi.org/10.25518/0037-9565.11833) | 2024 | Bulletin de la Société Royale des Sciences de Liège | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [KenCoh: A Ranked-Based Canonical Coherence](https://arxiv.org/abs/2412.10521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Space Perspicacity and Interpretation Enhancement (LS-PIE) Framework](https://doi.org/10.3390/mca29050085) | 2024 | Mathematical and Computational Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://arxiv.org/abs/2406.11048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Light-cone thermodynamics: purification of the Minkowski vacuum](https://doi.org/10.1103/physrevd.109.125012) | 2024 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MaFreeI2P: A Matching-Free Image-to-Point Cloud Registration Paradigm with Active Camera Pose Retrieval](https://doi.org/10.1109/icme57554.2024.10687475) | 2024 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

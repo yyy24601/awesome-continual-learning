@@ -4,6 +4,32 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Theoretical Foundations of Communication-Efficient, Robust, and Practical Distributed and Federated Optimization](https://arxiv.org/abs/2608.06563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Theory of Adaptation and Retention](https://arxiv.org/abs/2612.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Parts Are Greater Than the Sum: Automated Task Sequencing for Efficient Training of Multi-Policy LLMs](https://arxiv.org/abs/2607.29601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The PAU Survey: Self-supervised image denoising for flux-preserving photometry](https://arxiv.org/abs/2611.05447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model](https://arxiv.org/abs/2612.00967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Unbearable Weight: Scaling Models and Methods for UAV Audio Classification](https://arxiv.org/abs/2609.17884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Value of Adaptivity in LSM Bloom-Filter Tuning: A Log-Law and a Two-Clock Frontier](https://arxiv.org/abs/2606.18138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Three-Pronged Spectral Control for Federated Parameter Efficient Fine Tuning](https://arxiv.org/abs/2607.20914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tight PAC-Bayes Generalisation Guarantees for Large Language Model Judges](https://arxiv.org/abs/2611.20818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tight Sample Complexity for Low-Rank Adaptation: Matching Bounds and Rank Selection](https://arxiv.org/abs/2607.27680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models](https://doi.org/10.1109/icaace69793.2026.11508939) | 2026 | 9th International Conference on Advanced Algorithms and Control Engineering (ICAACE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation](https://doi.org/10.5220/0015234600004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TLoRA+: A Low-Rank Parameter-Efficient Fine-Tuning Method for Large Language Models](https://arxiv.org/abs/2604.13368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [tLoRA: Efficient Multi-LoRA Training with Elastic Shared Super-Models](https://arxiv.org/abs/2602.07263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Token-Budget Distillation: Transferring Full-Token Semantics to Compressed Video Vision-Language Models](https://doi.org/10.1145/3767308.3835088) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Token Encoding for Semantic Recovery](https://arxiv.org/abs/2604.12931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning](https://arxiv.org/abs/2610.26754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tokenized Key-Gated Adapter Routing: A Secure Access Control Mechanism Against Private Data Leakage in LLMs](https://doi.org/10.1109/tai.2026.3739259) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ToPA: Block-wise Toeplitz Adaptation for Expressive and Efficient Fine-Tuning](https://arxiv.org/abs/2610.22883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Parameter-Efficient Adaptation for Cross-Dataset Retinal Vessel Segmentation](https://arxiv.org/abs/2609.26189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TopoLoRA-SAM: Topology-Aware Parameter-Efficient Adaptation of Foundation Segmenters for Thin-Structure and Cross-Domain Binary Semantic Segmentation](https://arxiv.org/abs/2601.02273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward AI-Based Marine Accident Analysis: Efficient Domain Adaptation of a Large Language Model in a Korean-Language Setting](https://doi.org/10.3390/jmse14242483) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
+| [Toward Experimentation-as-a-Service in 5G/6G: The Plaza6G Prototype for AI-Assisted Trials](https://doi.org/10.23919/wons68803.2026.11501837) | 2026 | 21st Wireless On-Demand Network Systems and Services Conference (WONS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward Federated Large Language Models in Medicine: A Parameter-Efficient Framework for Privacy-Preserving, Multi-Institutional Adaptation](https://doi.org/10.1038/s41746-026-03064-9) | 2026 | npj Digital Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards a Data-Parameter Correspondence for LLMs: A Preliminary Discussion](https://arxiv.org/abs/2604.17384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Autonomous Aircraft Surveillance from Nanosatellites through On-Board Inference and Generative Data Augmentation](https://arxiv.org/abs/2607.28470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Continual Motion-Language Agents: LoRA Variants for Incremental Motion Understanding and Generation](https://arxiv.org/abs/2606.30266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Secure and Reliable PDDL Formalization of Large Language Models with Planner-in-the-Loop Feedback](https://doi.org/10.1109/isi69914.2026.11685833) | 2026 | IEEE International Conference on Intelligence and Security Informatics (ISI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Efficient Multimodal and Multilingual Opinion Extraction for STI: A QLoRA-Based Fine-Tuning Approach](https://arxiv.org/abs/2608.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +41,7 @@
 | [Towards the Next Frontier of LLMs, Training on Private Data: A Cross-Domain Benchmark for Federated Fine-Tuning](https://arxiv.org/abs/2605.13936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Unified Multi-task EEG Analysis with Low-Rank Adaptation](https://arxiv.org/abs/2604.25131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toxicity Assessment in Preclinical Histopathology via Class-Aware Mahalanobis Distance for Known and Novel Anomalies](https://doi.org/10.1038/s41598-026-56510-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads](https://arxiv.org/abs/2612.34027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrainDeeploy: Hardware-Accelerated Parameter-Efficient Fine-Tuning of Small Transformer Models at the Extreme Edge](https://doi.org/10.23919/date69613.2026.11539322) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Training-Free Multi-Concept LoRA Composition with Prompt-Aware Weighting](https://doi.org/10.1109/fg67764.2026.11557018) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Train Less, Infer Faster: Efficient Model Finetuning and Compression via Structured Sparsity](https://arxiv.org/abs/2602.09169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,6 +49,7 @@
 | [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy](https://arxiv.org/abs/2612.17593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TraRA: Trajectory-level Recognition Aggregation for Video Text Spotting in Urban Surveillance](https://doi.org/10.1109/avss69871.2026.11814979) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriSP: Tri-Signal Structured Pruning for Large Language Models](https://arxiv.org/abs/2607.22587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trustworthiness Costs of Domain Adaptation in Small Language Models:A Cross-Architecture Empirical Study](https://arxiv.org/abs/2608.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -75,12 +103,14 @@
 | [WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression](https://doi.org/10.14778/3849423.3849444) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Watermarkability: Measuring and Improving Language-Model Compatibility with Logit-Based Watermarks](https://arxiv.org/abs/2610.22810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Webcam-Based Classification of Hand Function Severity Using Joint Angles and Movement Metrics: Logistic Regression Versus a Fine-Tuned Large Language Model](https://doi.org/10.3390/app162412636) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget](https://arxiv.org/abs/2612.11733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation](https://arxiv.org/abs/2609.32002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should Federated LoRA Share? FedSAIL via Input-aware Subspace Alignment](https://arxiv.org/abs/2609.32485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models](https://arxiv.org/abs/2612.31557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What You Can&#x27;t See Is What You Learn: Slot-Selective Evidence Masking Favors Compositional Generalization in Shared-Genome Language-Model Societies](https://arxiv.org/abs/2608.20054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and What to Ask: Evidence-Gap-Aware Proactive Questioning in Chinese Medical Dialogue](https://doi.org/10.3390/electronics15245893) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
@@ -174,33 +204,3 @@
 | [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Troika: Multi-Path Cross-Modal Traction for Compositional Zero-Shot Learning](https://arxiv.org/abs/2303.15230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling](https://arxiv.org/abs/2302.06605) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Visual Prompt Multi-Modal Tracking](https://arxiv.org/abs/2303.10826) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [VL-PET: Vision-and-Language Parameter-Efficient Tuning via Granularity Control](https://arxiv.org/abs/2308.09804) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zero-shot Generative Model Adaptation via Image-specific Prompt Learning](https://arxiv.org/abs/2304.03119) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AdaptFormer: Adapting Vision Transformers for Scalable Visual Recognition](https://arxiv.org/abs/2205.13535) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Conditional Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2203.05557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets](https://arxiv.org/abs/2208.07463) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Convolutional Bypasses Are Better Vision Transformer Adapters](https://arxiv.org/abs/2207.07039) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CPL: Counterfactual Prompt Learning for Vision and Language Models](https://arxiv.org/abs/2210.10362) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-Modal Adapter for Vision-Language Retrieval](https://doi.org/10.1016/j.patcog.2024.111144) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Domain Adaptation via Prompt Learning](https://arxiv.org/abs/2202.06687) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dual Modality Prompt Tuning for Vision-Language Pre-Trained Model](https://doi.org/10.1109/tmm.2023.3291588) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Effective Adaptation in Multi-Task Co-Training for Unified Autonomous Driving](https://arxiv.org/abs/2209.08953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Exploring Visual Prompts for Adapting Large-Scale Models](https://arxiv.org/abs/2203.17274) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FacT: Factor-Tuning for Lightweight Adaptation on Vision Transformer](https://arxiv.org/abs/2212.03145) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LASP: Text-to-Text Optimization for Language-Aware Soft Prompting of Vision &amp; Language Models](https://arxiv.org/abs/2210.01115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2206.06522) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MaPLe: Multi-modal Prompt Learning](https://arxiv.org/abs/2210.03117) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Neural Prompt Search](https://arxiv.org/abs/2206.04673) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [P2P: Tuning Pre-trained Image Models for Point Cloud Analysis with Point-to-Pixel Prompting](https://arxiv.org/abs/2208.02812) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Parameter-efficient Model Adaptation for Vision Transformers](https://arxiv.org/abs/2203.16329) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [PLOT: Prompt Learning with Optimal Transport for Vision-Language Models](https://arxiv.org/abs/2210.01253) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Polyhistor: Parameter-Efficient Multi-Task Adaptation for Dense Vision Tasks](https://arxiv.org/abs/2210.03265) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Prompt Tuning with Soft Context Sharing for Vision-Language Models](https://doi.org/10.1016/j.neucom.2024.128290) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Pro-tuning: Unified Prompt Tuning for Vision Tasks](https://arxiv.org/abs/2207.14381) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scaling &amp; Shifting Your Features: A New Baseline for Efficient Model Tuning](https://arxiv.org/abs/2210.08823) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SparseAdapter: An Easy Approach for Improving the Parameter-Efficiency of Adapters](https://arxiv.org/abs/2210.04284) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ST-Adapter: Parameter-Efficient Image-to-Video Transfer Learning](https://arxiv.org/abs/2206.13559) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SVL-Adapter: Self-Supervised Adapter for Vision-Language Pretrained Models](https://arxiv.org/abs/2210.03794) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Texts as Images in Prompt Tuning for Multi-Label Image Recognition](https://arxiv.org/abs/2211.12739) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Understanding and Improving Visual Prompting: A Label-Mapping Perspective](https://arxiv.org/abs/2211.11635) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

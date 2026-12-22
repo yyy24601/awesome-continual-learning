@@ -185,6 +185,7 @@
 | [Pathway-Structured Privileged Distillation for Deployable Computational Pathology](https://arxiv.org/abs/2606.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCC: Pivotal Channel Compensation for Layer Pruning of Large Language Models](https://arxiv.org/abs/2611.30183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PDF: PUF-based DNN Fingerprinting for Knowledge Distillation Traceability](https://arxiv.org/abs/2602.23587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEAK: Pure Logit Distillation via Multi-Granularity Knowledge Transfer](https://doi.org/10.26599/tst.2026.9010008) | 2026 | Tsinghua Science and Technology | — | — | Metadata verified | metadata_api |
 | [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images](https://doi.org/10.3390/biomedinformatics6060131) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
 | [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Poisson Exchange Beyond Submodularity: Effective Approximation Algorithms for Offline and Online Subset Selection over Matroids](https://arxiv.org/abs/2609.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models](https://arxiv.org/abs/2602.06822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position Matters: Feature Inversion Attacks in ViT Split Inference with Token Reduction and Shuffling](https://arxiv.org/abs/2609.01232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Post-Hoc Guidance for Consistency Models by Joint Flow Distribution Learning](https://arxiv.org/abs/2604.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

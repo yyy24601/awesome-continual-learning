@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Post-Hoc Guidance for Consistency Models by Joint Flow Distribution Learning](https://arxiv.org/abs/2604.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training Neural Network Pruning using Graph Curvature](https://arxiv.org/abs/2601.16366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential Distillation](https://arxiv.org/abs/2602.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Powerful Teachers Matter: Text-Guided Multi-view Knowledge Distillation with Visual Prior Enhancement](https://arxiv.org/abs/2603.24208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Sparse, uncertainty-aware and explainable deep learning via Latent Binary Bayesian Neural Networks](https://nva.sikt.no/registration/01a05c0ca542-01db2293-fa24-405c-b638-88eb2c4aafb2) | 2026 | NVA (Nasjonalt vitenarkiv) | — | — | Metadata verified | metadata_api |
 | [Sparsification of Single-Hidden-Layer Neural Network via Mixed-Integer Programming](https://digital.library.wisc.edu/1793/97769) | 2026 | Minds at UW (University of Wisconsin) | — | — | Metadata verified | metadata_api |
 | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](https://doi.org/10.1609/aaai.v40i33.40062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPAR: Structural Pruning and Action Recovery for Vision-Language-Action Models](https://arxiv.org/abs/2610.26487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Feature-Weighted MMD-CORAL for Domain Adaptation in Power Transformer Fault Diagnosis](https://doi.org/10.1109/ccece64018.2025.11364516) | 2025 | IEEE Canadian Conference on Electrical and Computer Engineering (CCECE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedDAF: Federated Domain Adaptation Using Model Functional Distance](https://arxiv.org/abs/2509.11819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDA-TSformer: Federated Domain Adaptation with Vision TimeSformer for Left Ventricle Segmentation on Gated Myocardial Perfusion SPECT Image](https://arxiv.org/abs/2502.16709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for ICD Classification with Lightweight Models and Pretrained Embeddings](https://doi.org/10.1016/b978-0-44-344679-5.00011-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedFusion: Federated Learning with Diversity- and Cluster-Aware Encoders for Robust Adaptation under Label Scarcity](https://arxiv.org/abs/2509.19220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSCAl: Leveraging Server and Client Alignment for Unsupervised Federated Source-Free Domain Adaptation](https://arxiv.org/abs/2512.06738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FetalSleepNet: A Transfer Learning Framework with Spectral Equalisation Domain Adaptation for Fetal Sleep Stage Classification](https://doi.org/10.1109/jbhi.2026.3681572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Radar Signal Recognition through Self-Supervised Learning and Radio Frequency Domain Adaptation](https://arxiv.org/abs/2501.03461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FGNet: Leveraging Feature-Guided Attention to Refine SAM2 for 3D EM Neuron Segmentation](https://arxiv.org/abs/2511.13063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fieldable Low-Light Multi-Task Perception via Foundation-Model-Assisted Domain Adaptation](https://arxiv.org/abs/2509.23626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinAI-BERT: A Transformer-Based Model for Sentence-Level Detection of AI Disclosures in Financial Reports](https://arxiv.org/abs/2507.01991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning](https://arxiv.org/abs/2506.02515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FineMedLM-o1: Enhancing Medical Knowledge Reasoning Ability of LLM from Supervised Fine-Tuning to Test-Time Training](https://arxiv.org/abs/2501.09213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Strategies for Continual Online EEG Motor Imagery Decoding: Insights from a Large-Scale Longitudinal Study](https://arxiv.org/abs/2502.06828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fin-ExBERT: User Intent based Text Extraction in Financial Context using Graph-Augmented BERT and trainable Plugin](https://arxiv.org/abs/2509.23259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinMTEB: Finance Massive Text Embedding Benchmark](https://arxiv.org/abs/2502.10990) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First On-Orbit Demonstration of a Geospatial Foundation Model](https://arxiv.org/abs/2512.01181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FITS: Towards an AI-Driven Fashion Information Tool for Sustainability](https://doi.org/10.3233/faia250933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLAMES: Fine-tuning LLMs to Synthesize Invariants for Smart Contract Security](https://arxiv.org/abs/2510.21401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [LLM-Based Information Extraction to Support Scientific Literature Research and Publication Workflows](https://doi.org/10.1007/978-3-032-06136-2_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMs-based Augmentation for Domain Adaptation in Long-tailed Food Datasets](https://arxiv.org/abs/2511.16037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Pixel-Contrast and Global Gaussian Multiprototype Bidirectional Alignment for Unsupervised Domain Adaptation of Semantic Segmentation in Remote Sensing Imagery](https://doi.org/10.1109/jstars.2025.3647100) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
-| [Locating and Mitigating Gradient Conflicts in Point Cloud Domain Adaptation via Saliency Map Skewness](https://arxiv.org/abs/2504.15796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LogAction: Consistent Cross-system Anomaly Detection through Logs via Active Domain Adaptation](https://arxiv.org/abs/2510.03288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Logits Replay + MoClip: Stabilized, Low-Cost Post-Training with Minimal Forgetting](https://arxiv.org/abs/2510.09152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-PAR: A Flexible Dual-System LoRA Partitioning Approach to Efficient LLM Fine-Tuning](https://arxiv.org/abs/2507.20999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lost in Translation? Vocabulary Alignment for Source-Free Adaptation in Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2509.15225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Rank Expert Merging for Multi-Source Domain Adaptation in Person Re-Identification](https://arxiv.org/abs/2508.06831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Resource Domain Adaptation for Speech LLMs via Text-Only Fine-Tuning](https://arxiv.org/abs/2506.05671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-resource domain adaptation while minimizing energy and hardware resource consumption](https://arxiv.org/abs/2506.08433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Resource English-Tigrinya MT: Leveraging Multilingual Models, Custom Tokenizers, and Clean Evaluation Benchmarks](https://arxiv.org/abs/2509.20209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Resource Transliteration for Roman-Urdu and Urdu Using Transformer-Based Models](https://arxiv.org/abs/2503.21530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LTLf Adaptive Synthesis for Multi-Tier Goals in Nondeterministic Domains](https://arxiv.org/abs/2504.20983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LVLMs as inspectors: an agentic framework for category-level structural defect annotation](https://arxiv.org/abs/2510.00603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M3DA: Benchmark for Unsupervised Domain Adaptation in 3D Medical Image Segmentation](https://arxiv.org/abs/2502.17029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine-Learning Based Detection of Coronary Artery Calcification Using Synthetic Chest X-Rays](https://arxiv.org/abs/2511.11093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Understanding of Scientific Language](https://arxiv.org/abs/2506.23990) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Make me an Expert: Distilling from Generalist Black-Box Models into Specialized Models for Semantic Segmentation](https://arxiv.org/abs/2509.00509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

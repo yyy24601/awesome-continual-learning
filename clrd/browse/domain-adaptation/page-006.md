@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integration of Retrieval-Augmented Generation for Knowledge Access in the ELBE Accelerator Control System](https://arxiv.org/abs/2609.27579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [International Multi-Centre Validation of Unsupervised Domain Adaptation for Precise Discrimination between Normal and Abnormal Retinal Development](https://arxiv.org/abs/2610.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting Domain Adaptation in Cross-Subject EEG Classification Using Explainable AI](https://doi.org/10.5281/zenodo.25021908) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [IntraStyler: Intra-Domain Style Synthesis for Cross-Modality MRI Domain Adaptation](https://arxiv.org/abs/2601.00212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INTR++: INterpretable TRansformer with better Accuracy, Interpretability, and Adaptability](https://arxiv.org/abs/2610.37178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Bias and Fairness in Appearance-based Gaze Estimation](https://doi.org/10.1109/fg67764.2026.11557007) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Investigation on the Robustness of Acoustic Foundation Models on Post Exercise Speech](https://doi.org/10.1109/chase69719.2026.00060) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](https://arxiv.org/abs/2612.10844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection](https://arxiv.org/abs/2611.37092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ischemic Stroke Segmentation and Net Water Uptake Quantification on Multicenter Non-Contrast CT Using Supervised Target-Domain Adaptation](https://arxiv.org/abs/2609.20151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iScript: A Domain-Adapted Large Language Model and Benchmark for Physical Design Tcl Script Generation](https://arxiv.org/abs/2603.04476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,6 +38,7 @@
 | [Knowledge-Guided Cross-Modal Fusion for Adult-to-Pediatric ECG Transfer via Label-Conditioned Contrastive Alignment](https://arxiv.org/abs/2607.15928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KuaiRP Series Role-playing Models Technical Report](https://arxiv.org/abs/2609.11127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Conditioned Cross-Modal Fusion for Adult-to-Pediatric ECG Transfer via Curriculum-Gated Contrastive Alignment](https://arxiv.org/abs/2605.00647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Label-efficient phylloxera gall segmentation via 3D bottom-to-top leaf registration](https://doi.org/10.1371/journal.pone.0353598) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [Label-Free Adaptation of Indic Printed OCR](https://doi.org/10.1145/3774521.377453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation](https://doi.org/10.1145/3767308.3836054) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LabelMate: An LLM-Driven Framework for Refined Issue Report Labeling](https://arxiv.org/abs/2609.04055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,6 +157,7 @@
 | [Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI](https://arxiv.org/abs/2607.29531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multispectral Blind Image Super-Resolution for Standing Dead Tree Segmentation](https://arxiv.org/abs/2605.02471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Cross-modal Learning for Chest X-ray Image Retrieval](https://arxiv.org/abs/2601.05399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MusaMind 1.0: An integrated large language model for banana biology and breeding](https://doi.org/10.21203/rs.3.rs-12162084/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [MUSDA: Multi-source Multi-modality Unsupervised Domain Adaptive 3D Object Detection for Autonomous Driving](https://doi.org/10.1109/iv66570.2026.11624035) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NAS-UDA: Automated Neural Architecture Search for Unsupervised Domain Adaptation](https://doi.org/10.21872/annual2026_15598) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Native space based pipelines outperform template space based pipeline in subcortical segmentation](https://arxiv.org/abs/2606.21463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection](https://arxiv.org/abs/2612.14474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient Dual-encoder Architecture with Differentiable Choquet Integral Fusion for Underwater Acoustic Classification](https://arxiv.org/abs/2606.02341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Semantic Augmentation for Enhancing Open-Vocabulary Object Detection](https://arxiv.org/abs/2604.04444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parametric Knowledge in RAG-SFT for Domain-Specific Document Generation](https://arxiv.org/abs/2603.23047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PaReGTA: A Temporally Aware LLM-Based Patient Representation Framework for EHR Analytics](https://doi.org/10.1080/24725579.2026.2740600) | 2026 | IISE Transactions on Healthcare Systems Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation](https://arxiv.org/abs/2605.06625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Domain Adaptation for Stable Neural Decoding in Disentangled Latent Subspaces](https://doi.org/10.1109/tbme.2025.3577222) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
-| [PATMT2: Two-stage domain adaptation for multilingual patent translation](https://arxiv.org/abs/2610.16466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEFT-MuTS: A Multivariate Parameter-Efficient Fine-Tuning Framework for Remaining Useful Life Prediction based on Cross-domain Time Series Representation Model](https://arxiv.org/abs/2601.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perovskite-R1: a domain-specialized large language model for intelligent discovery of precursor additives and experimental design](https://doi.org/10.1038/s43246-026-01099-9) | 2026 | Communications Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Persistence of kinks in the NLS equation with competing nonlinearities](https://arxiv.org/abs/2610.02541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perturbation-Aware Diffusion-Guided Hybrid Segmentation for Robust and Annotation-Efficient Plant Stress Phenotyping](https://arxiv.org/abs/2607.23680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEST: Physics-Enhanced Swin Transformer for 3D Turbulence Simulation](https://arxiv.org/abs/2602.10150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PET-Adapter: Test-Time Domain Adaptation for Full and Limited-Angle PET Image Reconstruction](https://arxiv.org/abs/2605.08030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

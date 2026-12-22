@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models](https://arxiv.org/abs/2611.14083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning](https://doi.org/10.1145/3770743.3804013) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Safe Reinforcement Learning of Autonomous Highway Driving: A Unified Framework for Safety and Efficiency](https://arxiv.org/abs/2606.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safety-Oriented Routing Analysis of Mixtral MoE Under Benign and Harmful Prompts](https://arxiv.org/abs/2605.24270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sage S2.1 Flash Technical Report](https://arxiv.org/abs/2611.21072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Team RAS in 10th ABAW Competition: Multimodal Valence and Arousal Estimation Approach](https://arxiv.org/abs/2603.13056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Attention-Enhanced Mixture-of-Experts Guidance for Multi-Revolution Low-Thrust Rendezvous](https://arxiv.org/abs/2611.19226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](https://arxiv.org/abs/2611.36634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TensorLDM: A Component-Wise Latent Diffusion Model for Volumetric DTI Reconstruction from Sparse DWIs](https://arxiv.org/abs/2606.25545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TerraceMoE: A Cost Model for Hierarchical MoE All-to-All Communication](https://arxiv.org/abs/2608.27874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

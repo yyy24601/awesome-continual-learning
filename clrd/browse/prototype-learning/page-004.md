@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Activation Map Rectification for Weakly Supervised Volumetric Segmentation: Temporal Coherence as a Free Lunch](https://arxiv.org/abs/2607.19877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Prototypical Networks for Few-Shot Sensor Fault Diagnosis](https://arxiv.org/abs/2609.12287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations](https://arxiv.org/abs/2607.24706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAERec: Constructing Fine-grained Interpretable Intents Priors via Sparse Autoencoders for Recommendation](https://arxiv.org/abs/2606.18897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCAN: Site-Aware Collaborative Privacy-Preserving Adaptation of Vision-Language Models for Neurological Disease Classification](https://arxiv.org/abs/2611.21955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning](https://arxiv.org/abs/2405.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Known Clusters: Probe New Prototypes for Efficient Generalized Class Discovery](https://arxiv.org/abs/2404.08995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Known: Novel Class Discovery for Open-world Graph Learning](https://arxiv.org/abs/2403.19907) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration of CMB Telescopes with PROTOCALC](https://doi.org/10.1117/12.3015040) | 2024 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

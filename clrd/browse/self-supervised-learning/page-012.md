@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TotalFM: An Organ-Separated 3D-CT Foundation Model Leveraging Large-Scale Routine Clinical Radiology Data](https://arxiv.org/abs/2601.00260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing](https://arxiv.org/abs/2609.15921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance](https://doi.org/10.15607/rss.2026.xxii.078) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward a foundation model for forest point clouds](https://arxiv.org/abs/2609.24787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach](https://doi.org/10.1109/smc63593.2026.11788315) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Adaptive Federated Graph Clustering: A Global Community-aware Contrastive Learning-based Approach](https://arxiv.org/abs/2609.26063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Unified Theoretical Framework for Splitting-based Self-Supervised MRI Reconstruction](https://arxiv.org/abs/2601.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Brain MRI Foundation Models for the Clinic: Findings from the FOMO25 Challenge](https://arxiv.org/abs/2604.11679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Effective Federated Multimodal Graph Learning via Navigating Multifaceted Heterogeneity](https://arxiv.org/abs/2608.00623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Foundation Models for 3D Scene Understanding: Instance-Aware Self-Supervised Learning for Point Clouds](https://arxiv.org/abs/2603.25165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +40,7 @@
 | [Transcending the Annotation Bottleneck: AI-Powered Discovery in Biology and Medicine](https://doi.org/10.1007/978-3-032-17216-7_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransECG-SSL: Hybrid Self-Supervised Representation Learning for ECG Arrhythmia Classification](https://arxiv.org/abs/2610.35378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TreeGaussian: Tree-Guided Cascaded Contrastive Learning for Hierarchical Consistent 3D Gaussian Scene Segmentation and Understanding](https://arxiv.org/abs/2604.03309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tree Species Classification from Airborne LiDAR Data: A Systematic Review of Machine Learning and Deep Learning Approaches](https://doi.org/10.5194/isprs-annals-xii-5-w1-2026-17-2026) | 2026 | ISPRS annals of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriFit: Trimodal Fusion with Protein Dynamics for Mutation Fitness Prediction](https://arxiv.org/abs/2604.12026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRIMMER: A New Paradigm for Video Summarization through Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2605.01659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [xPRT: Cross-Passage Retrieval Pretraining](https://arxiv.org/abs/2610.40122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Xray-Visual Models: Scaling Vision models on Industry Scale Data](https://arxiv.org/abs/2602.16918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XuanJian-DINOSAR: A SAR Foundation Model Based on Global and Local Semantic Consistency](https://arxiv.org/abs/2611.06105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You Don&#x27;t Need Strong Assumptions: Visual Representation Learning via Temporal Differences](https://arxiv.org/abs/2606.15956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Your Self-Supervised Projection Head Captures Object Co-Occurrence Statistics](https://arxiv.org/abs/2610.23915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZAYAN: Disentangled Contrastive Transformer for Tabular Remote Sensing Data](https://arxiv.org/abs/2604.27606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations](https://arxiv.org/abs/2611.09880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Day Malware Detection via Self-Supervised Learning](https://doi.org/10.55041/ijcope.ngtdac.096) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [ZeroR@CHiPSAL 2026: Two-Stage Vision-Language Adaptation with Contrastive Learning for Nepali Meme Classification](https://doi.org/10.63317/5nypaugdk6kz) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Zero-Shot Adaptation to Robot Structural Damage via Natural Language-Informed Kinodynamics Modeling](https://arxiv.org/abs/2602.12385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot Tweet-Level Stance Detection Enhanced by External Knowledge and Reflective Chain-of-Thought Reasoning](https://arxiv.org/abs/2606.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

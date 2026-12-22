@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods](https://arxiv.org/abs/2410.17222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Aware SQL Error Correction Using Few-Shot Learning -- A Novel Approach Based on NLQ, Error, and SQL Similarity](https://arxiv.org/abs/2410.09174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery](https://arxiv.org/abs/2410.20711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Learning of Transformer-based Audio Deepfake Detection](https://arxiv.org/abs/2409.05924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous max-flow augmentation of self-supervised few-shot learning on SPECT left ventricles](https://doi.org/10.1109/isbi56570.2024.10635433) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [One-shot Learning for MIPs with SOS1 Constraints](https://doi.org/10.1007/s43069-024-00336-6) | 2024 | Operations Research Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning Meets Depth Diffusion in Multi-Object Videos](https://arxiv.org/abs/2408.16704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization](https://arxiv.org/abs/2405.18751) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the low-shot transferability of &#91;V&#93;-Mamba](https://arxiv.org/abs/2403.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On The Relationship between Visual Anomaly-free and Anomalous Representations](https://arxiv.org/abs/2410.06576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

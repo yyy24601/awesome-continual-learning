@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Investigation and Multi-objective Optimization of Abrasive Water Jet Machining of Hybrid Aluminium Composites Using Machine Learning Algorithm](https://doi.org/10.1201/9781003641179-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning](https://arxiv.org/abs/2604.07951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Complex Training Necessary for Long-Tailed OOD Detection? A Re-think from Feature Geometry](https://arxiv.org/abs/2605.17799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Issue Information](https://doi.org/10.1002/rnc.70851) | 2026 | International Journal of Robust and Nonlinear Control | — | — | Metadata verified | metadata_api |
@@ -64,7 +65,7 @@
 | [Mix design of ultra-high-performance concrete (UHPC): A review of particle packing theories and optimization strategies](https://doi.org/10.1016/j.mtcomm.2026.116898) | 2026 | Materials Today Communications | — | — | Metadata verified | metadata_api |
 | [ML for the hKLM at the 2nd Detector](https://doi.org/10.1088/1748-0221/21/07/c07016) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [mlr3mbo: Bayesian Optimization in R](https://doi.org/10.1016/j.patter.2026.101614) | 2026 | Patterns | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment](https://arxiv.org/abs/2612.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment](https://arxiv.org/abs/2612.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MODULE: A Mutual-Promoting Deep Unfolding Framework Towards Degradation-Robust Multi-modal Image Fusion](https://arxiv.org/abs/2611.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-ELA: Rigorously Expanding Exploratory Landscape Features for Automated Algorithm Selection in Continuous Multi-Objective Optimisation](https://arxiv.org/abs/2602.00098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOELIGA: a multi-objective evolutionary approach for feature selection with local improvement](https://arxiv.org/abs/2603.20934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,6 +196,7 @@
 | [Per-Loss Adapters for Gradient Conflict in Physics-Informed Neural Networks](https://arxiv.org/abs/2605.10136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Constrained Adaptive Flow Matching for Climate Downscaling](https://arxiv.org/abs/2604.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-driven spectrum-wise parameter identification of PEMFC equivalent-circuit models from EIS](https://doi.org/10.1016/j.rineng.2026.114857) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
 | [Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced $γ&#x27;$ solvus temperature](https://arxiv.org/abs/2609.27405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions](https://arxiv.org/abs/2611.21933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Infused Neural MPC of a DC-DC Boost Converter with Adaptive Transient Recovery and Enhanced Dynamic Stability](https://doi.org/10.1109/idcd69431.2026.11519470) | 2026 | IEEE International Conference on Intelligent Design and Control of Automation and Drive Systems (IDCD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PID-Guided Partial Alignment for Multimodal Decentralized Federated Learning](https://arxiv.org/abs/2601.10012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Population-Based Multi-Objective Training of Discriminators for Semi-Supervised GANs](https://doi.org/10.1109/flics70075.2026.11621885) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attack by Unlearning: Unlearning-Induced Adversarial Attacks on Graph Neural Networks](https://arxiv.org/abs/2603.18570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attacking Graph Foundation Models Through Their Shared Representation](https://arxiv.org/abs/2607.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AttackPathGNN: Cross-function vulnerability detection in smart contracts using state interference graphs and conjunction pooling](https://arxiv.org/abs/2606.05986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention at Absolute Zero](https://arxiv.org/abs/2611.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention-based graph neural networks: a survey](https://doi.org/10.1007/s10462-023-10577-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attribute-Enriched Crystal Graph Learning for Optical-Spectrum Prediction and Photovoltaic Materials Discovery](https://arxiv.org/abs/2611.40041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness](https://doi.org/10.1109/comst.2026.3761906) | 2026 | IEEE Communications Surveys &amp;amp; Tutorials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Auditable AI for Cross-Border Suspicious Transaction Detection:An Explainable and Traceable Framework for Anti-Money Laundering Monitoring](https://doi.org/10.21203/rs.3.rs-11969058/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Complex-Valued GNNs for Distributed Basis-Invariant Control of Planar Systems](https://arxiv.org/abs/2604.02615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Quantum Heuristics for Max-Clique Detection](https://doi.org/10.1088/2058-9565/aeaf7b) | 2026 | Quantum Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Computing the Metric Dimension of a Graph by Sparse ILP Formulation](https://arxiv.org/abs/2612.18294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Concept Graph Convolutions: Message Passing in the Concept Space](https://arxiv.org/abs/2604.20082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concomitant DAG Learning: On the Roles of Noise Adaptivity, Sparsity, and Non-negativity](https://arxiv.org/abs/2605.23537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concurrent Task Orchestration: Hierarchical Trusted Collaborator Group Formation for Constrained Resource Allocation](https://arxiv.org/abs/2610.33295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CondenseGraph: Communication-Efficient Distributed GNN Training via On-the-Fly Graph Condensation](https://doi.org/10.1109/emc68537.2026.11441785) | 2026 | International Conference on Embedded Systems, Mobile Communication and Computing (EMC²) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conditional effects of FlyWire topology on learning efficiency and graph routing in a mushroom body GraphSAGE benchmark](https://doi.org/10.64898/2026.12.09.772337) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |

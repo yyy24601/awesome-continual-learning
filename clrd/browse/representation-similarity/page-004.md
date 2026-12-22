@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quality-Ensured In-Situ Process Monitoring with Deep Canonical Correlation Analysis](https://doi.org/10.1080/00401706.2026.2719486) | 2026 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum entanglement provides a competitive advantage in adversarial games](https://arxiv.org/abs/2603.10289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Parameterized Self-Attention Network for Image Classification](https://arxiv.org/abs/2605.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Query Rewriting for Complex Object Segmentation in 4D Gaussian Representations](https://arxiv.org/abs/2609.02664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,6 +18,7 @@
 | [Representational Alignment between Deep Neural Networks and Human Brain in Speech Processing under Audiovisual Noise](https://arxiv.org/abs/2611.12291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational alignment yields generalizable safety in language models](https://arxiv.org/abs/2609.04022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational and Functional Similarity of Nominally Equivalent Deep Learning Models Across Frameworks](http://hdl.handle.net/10362/207414) | 2026 | Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT) | — | — | Metadata verified | metadata_api |
+| [Representational Similarity Across AI Weather Models](https://arxiv.org/abs/2612.30599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational Similarity Alignment of Figurative Language in Humans and Large Language Models](https://arxiv.org/abs/2601.09041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation-Guided Discrete Molecular Graph Retrosynthesis](https://arxiv.org/abs/2605.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Homogeneity and Systemic Instability in AI-Dominated Financial Markets: A Structural Approach](https://arxiv.org/abs/2604.22818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +74,7 @@
 | [Stress-Testing Plato&#x27;s Key Across Training Corpora](https://arxiv.org/abs/2612.12233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Striatal dopamine receptor binding imbalance in opioid use disorder](https://doi.org/10.1172/jci211068) | 2026 | Journal of Clinical Investigation | — | — | Metadata verified | metadata_api |
 | [Structural Change Detection in High-Dimensional Transformed Factor Models via Canonical Correlation Analysis](https://arxiv.org/abs/2606.01553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models](https://arxiv.org/abs/2612.32939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subspace Clustering of Subspaces: Unifying Canonical Correlation Analysis and Subspace Clustering](https://doi.org/10.1109/tsp.2026.3687742) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Supervised Training Rapidly Degrades Early Visual Cortex Alignment Across Biologically Plausible Learning Rules](https://arxiv.org/abs/2605.30556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supplementary material from &quot;Canonical correlation analysis and multi-channel cardiography improve artefact cleaning in heartbeat-locked analyses&quot;](https://doi.org/10.6084/m9.figshare.c.8890373) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -105,6 +108,7 @@
 | [Towards Robust Text-to-Image Person Retrieval: Multi-View Reformulation for Semantic Compensation](https://arxiv.org/abs/2604.18376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Traceprop: Training Data Attribution in a Single Pass](https://arxiv.org/abs/2609.32380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing distinguishability through transformer processing with stochastic LayerNorm](https://arxiv.org/abs/2608.30720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring EEG-Aligned Visual Geometry to Unseen Concepts](https://arxiv.org/abs/2612.33841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformation of Programming Education Methodology in the Context of Artificial Intelligence: A Literature Review, Conceptual Model, Kazakh-Language Pilot Study and Morphology-Aware Answer Selection](https://doi.org/10.3390/educsci16122107) | 2026 | Education Sciences | — | — | Metadata verified | metadata_api |
 | [Transformer Geometry Observatory TGO-II: Representational Similarity Observatory](https://arxiv.org/abs/2607.02386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transient Entity Filtering for TLS Panoramas via Self-Supervised Vision-Language Priors](https://doi.org/10.5194/isprs-archives-l-2-w2-2026-365-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
@@ -125,10 +129,13 @@
 | [Untrained CNNs Exceed Backpropagation in V1 Alignment at High Evaluation Resolution: A Systematic RSA Comparison of Four Learning Rules Against Human fMRI](https://arxiv.org/abs/2604.16875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Urban Representation Learning for Identifying Potential Disparities in Crime Reporting](https://arxiv.org/abs/2611.21825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models](https://arxiv.org/abs/2610.25001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vector Autoregression with Attention for High-Dimensional Time-Series](https://arxiv.org/abs/2612.32814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vermicompost Promotes Yield Increase by Enriching Acinetobacter to Improve Phosphorus and Potassium Supply at the Soybean Seedling Stage and Regulate Invertase Response at the Podding Stage](https://doi.org/10.3390/plants15233750) | 2026 | Plants | — | — | Metadata verified | metadata_api |
 | [Video Codec-Guided Training-Free Token Compression for Video Large Language Models](https://arxiv.org/abs/2610.12959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video KV Cache Compression via Coverage-Aware Selection](https://arxiv.org/abs/2612.31482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Models Capture Complementary Representations in Children That Converge in Adults](https://arxiv.org/abs/2610.16860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weber&#x27;s Law in Transformer Magnitude Representations: Efficient Coding, Representational Geometry, and Psychophysical Laws in Language Models](https://arxiv.org/abs/2603.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Shapes Brain Alignment of Large Language Models during Dialogue? Insights from Language Production and Comprehension](https://arxiv.org/abs/2610.22961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Visual Generators Need from Teachers: Rethinking Representation Alignment](https://arxiv.org/abs/2609.34732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Adaptation Hurts: Connecting Representational Drift to OOD Failures in MedSAM Fine-Tuning](https://arxiv.org/abs/2608.21300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Deep Learning Architectures for Code-Modulated Visual Evoked Potentials Detection](https://arxiv.org/abs/2511.21940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable NMS via Sinkhorn Matching for End-to-End Fabric Defect Detection](https://arxiv.org/abs/2505.07040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimensionality Reduction Techniques for Statistical Inference in Cosmology](https://doi.org/10.1103/physrevd.111.063523) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Disentangling the Factors of Convergence between Brains and Computer Vision Models](https://arxiv.org/abs/2508.18226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Large Language Models know who did what to whom?](https://doi.org/10.1162/opmi.a.365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSGC-Net: A Dual-Stream Graph Convolutional Network for Crowd Counting via Feature Correlation Mining](https://arxiv.org/abs/2509.02261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual origin of effective axion response](https://doi.org/10.1038/s41467-025-61183-5) | 2025 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficiently Disentangling CLIP for Multi-Object Perception](https://arxiv.org/abs/2502.02977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embodied World Models Emerge from Navigational Task in Open-Ended Environments](https://arxiv.org/abs/2504.11419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empirical Evaluation of Progressive Coding for Sparse Autoencoders](https://arxiv.org/abs/2505.00190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

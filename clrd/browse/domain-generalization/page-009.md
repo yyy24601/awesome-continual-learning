@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MME-RAG: Multi-Manager-Expert Retrieval-Augmented Generation for Fine-Grained Entity Recognition in Task-Oriented Dialogues](https://arxiv.org/abs/2511.12213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMOC: Self-Supervised EEG Emotion Recognition Framework with Multi-Model Online Collaboration](https://arxiv.org/abs/2507.03977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mocap-2-to-3: Multi-view Lifting for Monocular Motion Recovery with 2D Pretraining](https://arxiv.org/abs/2503.03222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modality-Balanced Collaborative Distillation for Multi-Modal Domain Generalization](https://arxiv.org/abs/2511.20258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling Professionalism in Expert Questioning through Linguistic Differentiation](https://arxiv.org/abs/2507.20249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mod $p$ Poincaré duality for $p$-adic period domains](https://arxiv.org/abs/2512.25029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MolmoAct: Action Reasoning Models that can Reason in Space](https://arxiv.org/abs/2508.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moment Alignment: Unifying Gradient and Hessian Matching for Domain Generalization](https://arxiv.org/abs/2506.07378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monet: Reasoning in Latent Visual Space Beyond Images and Language](https://arxiv.org/abs/2511.21395) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mono2D: A Trainable Monogenic Layer for Robust Knee Cartilage Segmentation on Out-of-Distribution 2D Ultrasound Data](https://arxiv.org/abs/2503.09050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [SurgBench: A Unified Large-Scale Benchmark for Surgical Video Analysis](https://arxiv.org/abs/2506.07603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture](https://arxiv.org/abs/2512.11350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges](https://arxiv.org/abs/2510.22964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey on Monocular Metric Depth Estimation](https://arxiv.org/abs/2501.11841) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SVC 2025: the First Multimodal Deception Detection Challenge](https://arxiv.org/abs/2508.04129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Swin Transformer for Robust CGI Images Detection: Intra- and Inter-Dataset Analysis across Multiple Color Spaces](https://arxiv.org/abs/2505.16253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Symphony-MoE: Harmonizing Disparate Pre-trained Models into a Coherent Mixture-of-Experts](https://arxiv.org/abs/2509.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynthGenNet: a self-supervised approach for test-time generalization using synthetic multi-source domain mixing of street view images](https://arxiv.org/abs/2509.02287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Systematic Abductive Reasoning via Diverse Relation Representations in Vector-symbolic Architecture](https://arxiv.org/abs/2501.11896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAPS : Frustratingly Simple Test Time Active Learning for VLMs](https://arxiv.org/abs/2507.20028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

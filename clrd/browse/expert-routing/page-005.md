@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distributed MoE-based Uplink Detection for Cell-Free Communication Systems](https://doi.org/10.1109/icc59461.2026.11587094) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization](https://arxiv.org/abs/2612.01273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiT2MoE: Learnable Non-Exclusive MoEfication for Diffusion Transformers](https://arxiv.org/abs/2611.38039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training](https://arxiv.org/abs/2612.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [From Local Prediction Error to Final Outputs: A Theory of Expert Sharing in Multi-Step Reasoning](https://arxiv.org/abs/2611.17879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models](https://arxiv.org/abs/2606.10703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Scalars to Time Series: Rethinking Implicit Neural Representations for Time-Varying Volumetric Data](https://arxiv.org/abs/2607.20970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Self-Supervised Speech Models to Mixture-of-Experts for Robust Anti-Spoofing](https://doi.org/10.21437/odyssey.2026-40) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

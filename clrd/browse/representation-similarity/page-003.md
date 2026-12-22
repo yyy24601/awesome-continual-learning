@@ -203,4 +203,4 @@
 | [PromptShift-CRC: What Drift-Aware Weighting Adds to Online Conformal Risk Control for Foundation Models](https://arxiv.org/abs/2606.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provable Subspace Identification of Nonlinear Multi-view CCA](https://arxiv.org/abs/2602.23785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSF-CGDN mitigates spatially variant blur in magnetic focusing pulse-dilation framing camera](https://doi.org/10.1063/5.0356066) | 2026 | Applied Physics Letters | — | — | Metadata verified | metadata_api |
-| [Quality-Ensured In-Situ Process Monitoring with Deep Canonical Correlation Analysis](https://doi.org/10.1080/00401706.2026.2719486) | 2026 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment](https://arxiv.org/abs/2612.34418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

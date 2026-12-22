@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradual Fine-Tuning for Flow Matching Models](https://arxiv.org/abs/2601.22495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Aware Group Testing with Locally Clustered Infections](https://arxiv.org/abs/2609.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphCAD: Geometry-Aware Diffusion on Edge-Adjacency Graphs for CAD Generation](https://doi.org/10.1145/3767308.3836073) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Causal Optimal Transport and Wasserstein Distances](https://arxiv.org/abs/2608.13716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graphical Modeling from Marginal Information via Optimal Transport](https://arxiv.org/abs/2610.40070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Informed Adversarial Modeling: Infimal Subadditivity of Interpolative Divergences](https://arxiv.org/abs/2603.20025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Matching Relaxations and Amortization for Supervised Graph Prediction](https://arxiv.org/abs/2609.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Regularized Deep Learning for EEG-Based Emotion Recognition with Psychologically-Grounded Label Structure](https://arxiv.org/abs/2607.07773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Similarity Meets Optimal Transport](https://arxiv.org/abs/2611.05048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](https://arxiv.org/abs/2612.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -120,7 +128,7 @@
 | [Learning Multimodal One-step Flow Policy via Value-weighted Optimal Transport](https://arxiv.org/abs/2609.15883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Optimal Transport Plans Via Autoregressive Token Regression](https://arxiv.org/abs/2611.22218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Probabilistic Embeddings for Unsupervised Action Segmentation](https://arxiv.org/abs/2607.05263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation](https://arxiv.org/abs/2612.30465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation](https://arxiv.org/abs/2612.30465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Structurally Consistent Representations for Multi-View Radar Semantic Segmentation](https://arxiv.org/abs/2606.31609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning sufficient low-dimensional structures through conditional optimal transport](https://arxiv.org/abs/2607.18861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Energy Landscapes of Dynamical Systems via Energetic Variational Optimal Transport under Data Quantity--Quality Trade-offs](https://arxiv.org/abs/2607.07919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Mean Field Game Problem with Kantorovich Potential Coupling: An Attrition model](https://arxiv.org/abs/2611.01616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean-Field Oscillator Ising Machines: Gradient Flows and Classification of Limit Solutions](https://arxiv.org/abs/2608.16025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean-Field Path-Integral Diffusion: From Samples to Interacting Agents](https://doi.org/10.1038/s42005-026-02750-0) | 2026 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Measurable Universality and Selection in Optimal Transport](https://arxiv.org/abs/2611.37551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring Optimal Transport in Transformer Depth](https://arxiv.org/abs/2609.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring Spatial Clustering via Metropolis-Hastings Diffusion Distance](https://arxiv.org/abs/2607.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring What is Repeated and Novel in Earnings Disclosures Using Optimal Transport](https://arxiv.org/abs/2610.04094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanistic Reaction Prediction via Discrete Flow Matching on Graph-Structured Electron Occupation](https://arxiv.org/abs/2608.27429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memorization Control in Diffusion Models from Denoising-centric Perspective](https://arxiv.org/abs/2601.21348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeshFlow: Mesh Generation with Equivariant Flow Matching](https://doi.org/10.1145/3799902.3811195) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Metricity of separable quantum optimal transport with the Hilbert-Schmidt cost](https://arxiv.org/abs/2609.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Domain Attribute Alignment with CLIP: A Rehearsal-Free Approach for Class-Incremental Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.11264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Conditional Diffusion Models for Time Series Imputation](https://arxiv.org/abs/2506.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Data Selection and Augmentation for Automatic Compliance Detection](https://doi.org/10.1109/bigdata66926.2025.11401435) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Domain Few-Shot Segmentation via Ordinary Differential Equations over Time Intervals](https://arxiv.org/abs/2509.01299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-domain Hyperspectral Image Classification based on Bi-directional Domain Adaptation](https://doi.org/10.1109/tcsvt.2025.3586282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Multi-Person Human Activity Recognition via Near-Field Wi-Fi Sensing](https://arxiv.org/abs/2510.17816) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [crossMoDA Challenge: Evolution of Cross-Modality Domain Adaptation Techniques for Vestibular Schwannoma and Cochlea Segmentation from 2021 to 2023](https://doi.org/10.1016/j.media.2026.104282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-platform Prediction of Depression Treatment Outcome Using Location Sensory Data on Smartphones](https://arxiv.org/abs/2503.07883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Resolution SAR Target Detection Using Structural Hierarchy Adaptation and Reliable Adjacency Alignment](https://arxiv.org/abs/2507.08290) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-View Cross-Modal Unsupervised Domain Adaptation for Driver Monitoring System](https://arxiv.org/abs/2511.12196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrunchLLM: Multitask LLMs for Structured Business Reasoning and Outcome Prediction](https://arxiv.org/abs/2509.10698) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CTTA-T: Continual Test-Time Adaptation for Text Understanding via Teacher-Student with a Domain-aware and Generalized Teacher](https://arxiv.org/abs/2512.18321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CU-ICU: Customizing Unsupervised Instruction-Finetuned Language Models for ICU Datasets via Text-to-Text Transfer Transformer](https://arxiv.org/abs/2507.13655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvilinear Structure-preserving Unpaired Cross-domain Medical Image Translation](https://arxiv.org/abs/2510.19679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Customizing Speech Recognition Model with Large Language Model Feedback](https://arxiv.org/abs/2506.11091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cyber-Physical Steganography in Robotic Motion Control](https://arxiv.org/abs/2501.04541) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle Training with Semi-Supervised Domain Adaptation: Bridging Accuracy and Efficiency for Real-Time Mobile Scene Detection](https://arxiv.org/abs/2504.09297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DACIP-RC: Domain Adaptive Continual Instruction Pre-Training via Reading Comprehension on Business Conversations](https://arxiv.org/abs/2510.08152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DACP: Domain-Adaptive Continual Pre-Training of Large Language Models for Phone Conversation Summarization](https://arxiv.org/abs/2510.05858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [FEAT: A Multi-Agent Forensic AI System with Domain-Adapted Large Language Model for Automated Cause-of-Death Analysis](https://arxiv.org/abs/2508.07950) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Fusion and Knowledge-Distilled Multi-Modal Multi-Target Detection](https://arxiv.org/abs/2506.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-Space Planes Searcher: A Universal Domain Adaptation Framework for Interpretability and Computational Efficiency](https://arxiv.org/abs/2508.18693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature-Weighted MMD-CORAL for Domain Adaptation in Power Transformer Fault Diagnosis](https://doi.org/10.1109/ccece64018.2025.11364516) | 2025 | IEEE Canadian Conference on Electrical and Computer Engineering (CCECE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedDAF: Federated Domain Adaptation Using Model Functional Distance](https://arxiv.org/abs/2509.11819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDA-TSformer: Federated Domain Adaptation with Vision TimeSformer for Left Ventricle Segmentation on Gated Myocardial Perfusion SPECT Image](https://arxiv.org/abs/2502.16709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for ICD Classification with Lightweight Models and Pretrained Embeddings](https://doi.org/10.1016/b978-0-44-344679-5.00011-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedFusion: Federated Learning with Diversity- and Cluster-Aware Encoders for Robust Adaptation under Label Scarcity](https://arxiv.org/abs/2509.19220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSCAl: Leveraging Server and Client Alignment for Unsupervised Federated Source-Free Domain Adaptation](https://arxiv.org/abs/2512.06738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FetalSleepNet: A Transfer Learning Framework with Spectral Equalisation Domain Adaptation for Fetal Sleep Stage Classification](https://doi.org/10.1109/jbhi.2026.3681572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Radar Signal Recognition through Self-Supervised Learning and Radio Frequency Domain Adaptation](https://arxiv.org/abs/2501.03461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FGNet: Leveraging Feature-Guided Attention to Refine SAM2 for 3D EM Neuron Segmentation](https://arxiv.org/abs/2511.13063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fieldable Low-Light Multi-Task Perception via Foundation-Model-Assisted Domain Adaptation](https://arxiv.org/abs/2509.23626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinAI-BERT: A Transformer-Based Model for Sentence-Level Detection of AI Disclosures in Financial Reports](https://arxiv.org/abs/2507.01991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning](https://arxiv.org/abs/2506.02515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FineMedLM-o1: Enhancing Medical Knowledge Reasoning Ability of LLM from Supervised Fine-Tuning to Test-Time Training](https://arxiv.org/abs/2501.09213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Strategies for Continual Online EEG Motor Imagery Decoding: Insights from a Large-Scale Longitudinal Study](https://arxiv.org/abs/2502.06828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fin-ExBERT: User Intent based Text Extraction in Financial Context using Graph-Augmented BERT and trainable Plugin](https://arxiv.org/abs/2509.23259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinMTEB: Finance Massive Text Embedding Benchmark](https://arxiv.org/abs/2502.10990) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

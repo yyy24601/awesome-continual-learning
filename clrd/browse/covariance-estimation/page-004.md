@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Functional Principal Component Analysis for Continuous non-Gaussian, Truncated, and Discrete Functional Data](https://arxiv.org/abs/2306.15084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Automatic Least Squares: Efficiency Gains from Misspecified Heteroscedasticity Models](https://arxiv.org/abs/2304.07331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-dimensional statistical inference for linkage disequilibrium score regression and its cross-ancestry extensions](https://arxiv.org/abs/2306.15779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Localized covariance estimation: A Bayesian perspective](https://arxiv.org/abs/2301.04828) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-complexity subspace-descent over symmetric positive definite manifold](https://arxiv.org/abs/2305.02041) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax rate for multivariate data under componentwise local differential privacy constraints](https://arxiv.org/abs/2305.10416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimum regularized covariance trace estimator and outlier detection for functional data](https://doi.org/10.1080/00401706.2024.2336542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [HSFM-$Σ$nn: Combining a Feedforward Motion Prediction Network and Covariance Prediction](https://arxiv.org/abs/2009.04299) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Limits for the Matrix Tensor Product](https://arxiv.org/abs/2005.11273) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning How to Trade-Off Safety with Agility Using Deep Covariance Estimation for Perception Driven UAV Motion Planning](https://arxiv.org/abs/2012.06410) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Malliavin-Mancino estimators implemented with non-uniform fast Fourier transforms](https://doi.org/10.1137/20m1325903) | 2020 | SIAM Journal on Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mean and Covariance Estimation for Functional Snippets](https://doi.org/10.1080/01621459.2020.1777138) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-estimators of scatter with eigenvalue shrinkage](https://arxiv.org/abs/2002.04996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model error covariance estimation in particle and ensemble Kalman filters using an online expectation-maximization algorithm](https://doi.org/10.1002/qj.3931) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

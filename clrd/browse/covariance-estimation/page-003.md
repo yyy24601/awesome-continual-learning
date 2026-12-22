@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Analysis of the Unscented Transform for Cooperative Localization with Ranging-Only Information](https://arxiv.org/abs/2504.07242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Autocovariance Least-Squares-Based Data-Driven Kalman Filter for Unknown Systems](https://arxiv.org/abs/2505.19077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Enhanced Thermodynamic Framework for Third-Order Galaxy Correlation Functions: A Physically Motivated Closure and Observational Test](https://arxiv.org/abs/2506.23829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A novel smoothing-based goodness-of-fit test of covariance for multivariate sparse functional data](https://arxiv.org/abs/2503.21913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sparse Linear Model for Positive Definite Estimation of Covariance Matrices](https://arxiv.org/abs/2503.09026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Covariance Uncertainty for Adaptive Pilot-Sampling Termination in Multi-fidelity Uncertainty Quantification](https://arxiv.org/abs/2508.18490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Low Rank: Fast Low-Rank + Diagonal Decomposition with a Spectral Approach](https://arxiv.org/abs/2512.17120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Ellipsoid fitting up to constant via empirical covariance estimation](https://arxiv.org/abs/2307.10941) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Bayesian High-Dimensional Gaussian Graphical Model Estimation](https://arxiv.org/abs/2308.02713) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions](https://arxiv.org/abs/2301.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional Principal Component Analysis for Continuous non-Gaussian, Truncated, and Discrete Functional Data](https://arxiv.org/abs/2306.15084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Automatic Least Squares: Efficiency Gains from Misspecified Heteroscedasticity Models](https://arxiv.org/abs/2304.07331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-dimensional statistical inference for linkage disequilibrium score regression and its cross-ancestry extensions](https://arxiv.org/abs/2306.15779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Localized covariance estimation: A Bayesian perspective](https://arxiv.org/abs/2301.04828) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [S3-CoT: Self-Sampled Succinct Reasoning Enables Efficient Chain-of-Thought LLMs](https://arxiv.org/abs/2602.01982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAM2Matting: Generalized Image and Video Matting](https://arxiv.org/abs/2606.27339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SARIF: Segment Anything for Robust Image Forensics](https://arxiv.org/abs/2606.21108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3767308.3835662) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SatoyamaCT: A Multi-Axis Night-IR Camera-Trap Benchmark for Monitoring Crop-Damaging Wildlife in Japanese Agroforestry](https://arxiv.org/abs/2609.30278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Token-Level Hallucination Detection in Large Language Models](https://arxiv.org/abs/2605.12384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Vision Foundation Models for Toxicologic Pathology](https://arxiv.org/abs/2610.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,7 +64,8 @@
 | [Steering Out-of-Distribution Generalization of Learned Cognitive Patterns](https://doi.org/10.5281/zenodo.25308100) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models](https://arxiv.org/abs/2603.06828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stereo Compression Benchmark: code and per-scene results](https://doi.org/10.5281/zenodo.25289223) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Stereo Compression Benchmark: trained weights (v1.0)](https://doi.org/10.5281/zenodo.25290000) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Stereo Compression Benchmark: trained weights](https://doi.org/10.5281/zenodo.25290000) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Stereo Compression Benchmark: trained weights (v1.0)](https://doi.org/10.5281/zenodo.25290000) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [STIndex: A Context-Aware Multi-Dimensional Spatiotemporal Information Extraction System](https://arxiv.org/abs/2604.08597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stress-Testing Visual Recognition and Reasoning in the Goldilocks Zone](https://arxiv.org/abs/2611.39918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Priors Enhance Gait Recognition with Large Vision Models](https://arxiv.org/abs/2612.08814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,6 +100,7 @@
 | [The Mean is the Mirage: Entropy-Adaptive Model Merging under Heterogeneous Domain Shifts in Medical Imaging](https://arxiv.org/abs/2602.21372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THE META-LEVEL ACCESS-CAUSAL TRANSFORMATION LIMITATION THEORY (MACTL)](https://doi.org/10.5281/zenodo.25062360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Multipath Blind Spot: $K$-Agnostic Robust Calibration for Sparse-Anchor Metric Depth from Frozen Foundations](https://arxiv.org/abs/2607.04101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [THE OPPOSITE WORD&#x27;S SEQUENCE PARADOX (OWSP)](https://doi.org/10.5281/zenodo.25451919) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Optimization of Intelligence Through Structural Generalization: Relational Mechanisms as Units of AI Improvement](https://doi.org/10.5281/zenodo.25282526) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Theoretical Grounding of Out-Of-Distribution Detection With Reinforcement Learning Optimizer](https://arxiv.org/abs/2606.17477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Paradigm Shift: A Comprehensive Survey on Large Vision Language Models for Multimodal Fake News Detection](https://doi.org/10.1016/j.cosrev.2026.100893) | 2026 | Computer Science Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -142,6 +148,7 @@
 | [Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation](https://arxiv.org/abs/2612.16931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TrajectoryMover: Generative Movement of Object Trajectories in Videos](https://arxiv.org/abs/2603.29092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferability of Data Augmentation for Single-Domain Generalized Object Detection from Street-View to Remote Sensing Imagery](https://doi.org/10.3390/s26247859) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [Transferable hippocampal map-like knowledge representations between abstract and spatial domains](https://doi.org/10.64898/2026.12.18.775131) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Transfer Learning for Evolving Domains](https://arxiv.org/abs/2609.13039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning from One Cancer to Another via Deep Learning Domain Adaptation](https://arxiv.org/abs/2601.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [When Answers Stray from Questions: Hallucination Detection via Question-Answer Orthogonal Decomposition](https://arxiv.org/abs/2605.14449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift](https://arxiv.org/abs/2602.14161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR](https://arxiv.org/abs/2611.41510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When does meta-learning help spoofing-aware speaker verification? A controlled study of domain-generalisation objectives on frozen embeddings](https://doi.org/10.5281/zenodo.24714954) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning](https://arxiv.org/abs/2602.01365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Is Prosocial Behavior Intuitive? The Moderating Role of Empathic Perspective Taking](https://arxiv.org/abs/2611.10155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where Do CoT Training Gains Land in LLM based Agents?](https://arxiv.org/abs/2606.26935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video-LLMs](https://arxiv.org/abs/2605.22823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory](https://doi.org/10.1016/j.isprsjprs.2026.02.011) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Why Domain Matters: Domain-Aware Benchmarking of Underwater Object Detection and Annotation Quality](https://arxiv.org/abs/2607.10575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

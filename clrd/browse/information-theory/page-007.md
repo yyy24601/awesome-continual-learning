@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Generative Methods for Image Restoration in Physics-based Vision: A Theoretical Analysis from the Perspective of Information](https://arxiv.org/abs/2212.02198) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RevUp: Revise and Update Information Bottleneck for Event Representation](https://arxiv.org/abs/2205.12248) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Information Bottleneck for Task-Oriented Communication with Digital Modulation](https://arxiv.org/abs/2209.10382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Information Bottleneck for Deep Multi-View Subspace Clustering](https://doi.org/10.1109/tip.2023.3246802) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Information Recovery in Wireless Networks](https://doi.org/10.3390/s23146347) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

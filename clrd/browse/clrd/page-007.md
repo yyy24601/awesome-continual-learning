@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Sparse Distributed Memory is a Continual Learner](https://arxiv.org/abs/2303.11934) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Sub-network Discovery and Soft-masking for Continual Learning of Mixed Tasks](https://arxiv.org/abs/2310.09436) | 2023 | EMNLP | B | A&#42; | Metadata verified | curated_label |
 | [Symbolic Replay: Scene Graph as Prompt for Continual Learning on VQA Task](https://arxiv.org/abs/2208.12037) | 2023 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [TARGET: Federated Class-Continual Learning via Exemplar-Free Distillation](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_TARGET_Federated_Class-Continual_Learning_via_Exemplar-Free_Distillation_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -27,7 +26,6 @@
 | 3EF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | BEEF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a0251e494a7e75d59e06d37e646f46b7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Building a Subspace of Policies for Scalable Continual Reinforcement Learning](https://arxiv.org/abs/2211.10445) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
 | [CL-NeRF: Continual Learning of Neural Radiance Fields for Evolving Scene Representation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6c7154e394e24c69409256ccf8bf0804-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Continual evaluation for lifelong learning: Identifying the stability gap | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -132,7 +130,6 @@
 | [Learning with Recoverable Forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/798_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LFPT5: A Unified Framework for Lifelong Few-shot Language Learning Based on Prompt Tuning of T5](https://arxiv.org/abs/2110.07298) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
-| [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Lifelong Neural Predictive Coding: Learning Cumulatively Online without Forgetting](https://arxiv.org/abs/1905.10696) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Lifelong Unsupervised Domain Adaptive Person Re-identification with Coordinated Anti-forgetting and Adaptation](https://openaccess.thecvf.com/content/CVPR2022/html/Huang_Lifelong_Unsupervised_Domain_Adaptive_Person_Re-Identification_With_Coordinated_Anti-Forgetting_and_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Long-Tailed Class Incremental Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1243_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +201,6 @@
 | [Training language models to follow instructions with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Uncertainty-guided semi-supervised few-shot class-incremental learning with knowledge distillation | 2022 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [VariGrow: Variational Architecture Growing for Task-Agnostic Continual Learning based on Bayesian Novelty](https://proceedings.mlr.press/v162/ardywibowo22a.html) | 2022 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Achieving Forgetting Prevention and Knowledge Transfer in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/bcd0049c35799cdf57d06eaf2eb3cff6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Continual Learning Framework for Uncertainty-Aware Interactive Image Segmentation](https://doi.org/10.1609/aaai.v35i7.16752) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [AdapterFusion: Non-Destructive Task Composition for Transfer Learning](https://doi.org/10.18653/v1/2021.eacl-main.39) | 2021 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |

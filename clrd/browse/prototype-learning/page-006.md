@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IPNET:Influential Prototypical Networks for Few Shot Learning](https://arxiv.org/abs/2208.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation to Ensemble Global and Interpretable Prototype-Based Mammogram Classification Models](https://doi.org/10.1007/978-3-031-16437-8_2) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lagrangian Density Space-Time Deep Neural Network Topology](https://arxiv.org/abs/2207.12209) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifelong Adaptive Machine Learning for Sensor-based Human Activity Recognition Using Prototypical Networks](https://doi.org/10.3390/s22186881) | 2022 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MSANet: Multi-Similarity and Attention Guidance for Boosting Few-Shot Segmentation](https://arxiv.org/abs/2206.09667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations](https://arxiv.org/abs/2210.14358) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration of CMB Telescopes with PROTOCALC](https://doi.org/10.1117/12.3015040) | 2024 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Intermediate Entity-based Sparse Interpretable Representation Learning](https://arxiv.org/abs/2212.01641) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Concept-based Prototypical Networks for Few-Shot Learning](https://doi.org/10.1109/icip46576.2022.9897572) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Interpretable ML for Imbalanced Data](https://arxiv.org/abs/2212.07743) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IPNET:Influential Prototypical Networks for Few Shot Learning](https://arxiv.org/abs/2208.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation to Ensemble Global and Interpretable Prototype-Based Mammogram Classification Models](https://doi.org/10.1007/978-3-031-16437-8_2) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lagrangian Density Space-Time Deep Neural Network Topology](https://arxiv.org/abs/2207.12209) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

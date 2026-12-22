@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Relational Graph Modeling for Credit Default Prediction: Heterogeneous GNNs and Hybrid Ensemble Learning](https://arxiv.org/abs/2601.14633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relation-Aware Hierarchical Adaptive Graph Convolutional Network for Air-Route Demand Forecasting](https://doi.org/10.53941/tgina.2027.100006) | 2026 | Transactions on Graph Intelligence and Network Applications | — | — | Metadata verified | metadata_api |
+| [Relevant Walk Search for Explaining Graph Neural Networks](https://arxiv.org/abs/2605.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RelGT-AC: A Relational Graph Transformer for Autocomplete Tasks in Relational Databases](https://arxiv.org/abs/2606.03040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReLIC-SGG: Relation Lattice Completion for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2604.22546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remedying Coarsening-Based GNN Training under Heterophily via Adaptive Complementary Enhancement](https://arxiv.org/abs/2607.21885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replication Failure and Trivial Baselines in Road-Level Crash Prediction](https://arxiv.org/abs/2609.35917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Report for NSF Workshop on AI for Electronic Design Automation](https://doi.org/10.1109/mcas.2026.3662307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representable but Unlearned: Encoding Rank and the Interaction-Prediction Floor](https://arxiv.org/abs/2609.36208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection](https://arxiv.org/abs/2612.27236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representations + Lie Algebra = Explanations](https://arxiv.org/abs/2612.00439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Repurposing Unified Topological Signatures for Graph Representation Learning](https://arxiv.org/abs/2609.17061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research data and reproducibility materials for stoichiometric null-space auxiliary supervision for crystal formation energy prediction](https://doi.org/10.5281/zenodo.25220653) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [SpecReuse: Spectral Graph Reuse for Efficient Vision GNN Inference on FPGAs](https://doi.org/10.1109/hpec72120.2026.11802147) | 2026 | IEEE High Performance Extreme Computing Conference (HPEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spectral- and Energy-efficient Multi-BS Multi-RIS Pinching-antenna Systems: A GNN-based Approach](https://arxiv.org/abs/2605.01307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Braids: A Topological Descriptor for Dynamic Directed Networks](https://arxiv.org/abs/2610.37580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Convergence of Sparse Bipartite Graphs via the Line-Graphon](https://arxiv.org/abs/2611.08246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Embeddings Leak Graph Topology: Theory, Benchmark, and Adaptive Reconstruction](https://arxiv.org/abs/2604.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Fingerprints of Street-Network Morphology: A Size-Adjusted Graph-Laplacian Descriptor of Urban Fabric](https://arxiv.org/abs/2608.16758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Flow Certificates for Depth-Aware Long-Range Propagation in Graph Neural Networks](https://arxiv.org/abs/2607.21607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study](https://arxiv.org/abs/2609.28979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Graph Sparsification Preserves Representation Geometry in Graph Neural Networks](https://arxiv.org/abs/2605.01136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Higher-Order Neural Networks](https://arxiv.org/abs/2603.28420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Reversal: Counteracting Singular Value Bias for Graph Prompting](https://arxiv.org/abs/2609.32143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Sparsification of Laplacian-Constrained Gaussian and Hüsler-Reiss Graphical Models](https://arxiv.org/abs/2606.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral symmetry fingerprints in equivariant representations](https://arxiv.org/abs/2611.07410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

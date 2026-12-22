@@ -4,9 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Acceleration of an algebraic multigrid pressure solver using graph neural networks](https://arxiv.org/abs/2606.19251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate and Auditable ECG Classification via Visibility Graph Neural Networks](https://arxiv.org/abs/2610.41795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Thermophysical Properties of Water using Machine-Learned Potentials](https://doi.org/10.1063/5.0325444) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ACDZero: MCTS Agent for Mastering Automated Cyber Defense](https://arxiv.org/abs/2601.02196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Chemistry-Informed Multiscale Graph Learning Framework for Protein Function Prediction](https://doi.org/10.5281/zenodo.25476633) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Achieving Robust Extrapolation in Materials Property Prediction via Decoupled Transfer Learning](https://doi.org/10.1103/pbrg-x848) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Closer Look at the Application of Causal Inference in Graph Representation Learning](https://arxiv.org/abs/2604.08890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model](https://arxiv.org/abs/2610.01683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,6 +16,7 @@
 | [A Comparative Study of Graph Neural Network Layer Selection for Interaction Modelling in Driving Trajectory Prediction](https://doi.org/10.1109/ivworkshops71735.2026.11624111) | 2026 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
 | [A complete discussion on fully reconfigurable, digital, scalable, graph and sparsity-aware near-memory accelerator for graph neural networks](https://arxiv.org/abs/2605.19405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Review of Graph-Based Anomaly Detection Algorithms for Complex Data Environments](https://doi.org/10.2174/0126662558383302250922190426) | 2026 | Recent Advances in Computer Science and Communications | — | — | Metadata verified | metadata_api |
 | [A Constraint-Aware Generative Framework for Synthetic Origin-Destination Demand in Logistics Networks](https://arxiv.org/abs/2609.04345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AcOrch: Accelerating Sampling-based GNN Training under CPU-NPU Heterogeneous Environments](https://doi.org/10.1007/s11704-025-50893-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A covariance-based reduced-order framework for solving acoustic scattering problems](https://arxiv.org/abs/2609.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +113,7 @@
 | [An Accurate and Interpretable Hyper Graph Neural Network for GBM Survival Prediction](https://arxiv.org/abs/2609.25088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive-Horizon Graph Neural Operator for coupled surrogate morphodynamic modelling](https://arxiv.org/abs/2610.22432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Additive MLP-GNN Framework for Characterizing Chemical and Structural Contributions to Aqueous Solubility](https://arxiv.org/abs/2607.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Advanced Graph Neural Network Approach for Detecting Malicious Network Traffic and Cyber Intrusions](https://ijerst.org/index.php/ijerst/article/view/5085) | 2026 | International Journal of Engineering Research and Science &amp; Technology | — | — | Metadata verified | metadata_api |
 | [An Algorithm for Fast Assembling Large-Scale Defect-Free Atom Arrays](https://arxiv.org/abs/2604.08669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog quantum approximate optimization algorithm for solving the weighted MaxCut problem on three-dimensional single-atom Rydberg array](https://arxiv.org/abs/2611.13796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog Quantum Asynchronous Event-Based Graph Neural Network](https://arxiv.org/abs/2606.11000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,6 +160,7 @@
 | [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMARecon: An ARMA Convolutional Filter based Graph Neural Network for Neurodegenerative Dementias Classification](https://doi.org/10.1109/isbi61048.2026.11515798) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A robust graph attention multimodal model for groundnut defect classification in Industry 4.0 digital twin systems](https://doi.org/10.1038/s41598-026-82494-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [A Robust Watermark-based Fingerprint Framework for GNNs Ownership Verification](https://arxiv.org/abs/2609.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artemis: Anatomy-Resolved inTervention for Eliminating Multimodal NeuroImage confounderS](https://arxiv.org/abs/2606.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction](https://doi.org/10.1021/acs.jcim.6c03221) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Topological Characterization of Graph Neural Networks via Stochastic Block Model Embeddings on the n-Sphere](https://arxiv.org/abs/2606.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attack by Unlearning: Unlearning-Induced Adversarial Attacks on Graph Neural Networks](https://arxiv.org/abs/2603.18570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attacking Graph Foundation Models Through Their Shared Representation](https://arxiv.org/abs/2607.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AttackPathGNN: Cross-function vulnerability detection in smart contracts using state interference graphs and conjunction pooling](https://arxiv.org/abs/2606.05986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention at Absolute Zero](https://arxiv.org/abs/2611.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention-based graph neural networks: a survey](https://doi.org/10.1007/s10462-023-10577-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

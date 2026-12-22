@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://doi.org/10.1145/3830454.3832747) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PathMoE: Interpretable Multimodal Interaction Experts for Pediatric Brain Tumor Classification](https://arxiv.org/abs/2603.01547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pattern Selectivity is Not Task-Causal Structure: A Cross-Architecture Mechanistic Study of Composed-Task Circuits in 1B-Class Language Models](https://arxiv.org/abs/2606.05378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2603.24047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving](https://arxiv.org/abs/2612.26609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft](https://arxiv.org/abs/2605.27762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Running a GGUF Model Registry on Google TPUs: A 23-Model Benchmark of gguf-tpu](https://doi.org/10.5281/zenodo.25129464) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Runoff regime-aware mixture of experts (RR-MoE) for interpretable and robust streamflow prediction](https://doi.org/10.1016/j.jhydrol.2026.136640) | 2026 | Journal of Hydrology | — | — | Metadata verified | metadata_api |
 | [S2-MoE: Enabling Efficient Self-Speculative Decoding for Mixture-of-Experts on Edge Devices](https://arxiv.org/abs/2608.15018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models](https://arxiv.org/abs/2611.14083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning](https://doi.org/10.1145/3770743.3804013) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Safe Reinforcement Learning of Autonomous Highway Driving: A Unified Framework for Safety and Efficiency](https://arxiv.org/abs/2606.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

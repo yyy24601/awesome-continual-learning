@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the low-shot transferability of &#91;V&#93;-Mamba](https://arxiv.org/abs/2403.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On The Relationship between Visual Anomaly-free and Anomalous Representations](https://arxiv.org/abs/2410.06576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Transferability of Large-Scale Self-Supervision to Few-Shot Audio Classification](https://arxiv.org/abs/2402.01274) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Transfer in Classification: How Well do Subsets of Classes Generalize?](https://doi.org/10.23919/eusipco63174.2024.10715243) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning](https://arxiv.org/abs/2409.02850) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://doi.org/10.1109/msr59073.2023.00033) | 2023 | IEEE/ACM 20th International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence](https://arxiv.org/abs/2304.06798) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning](https://arxiv.org/abs/2304.06309) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy](https://arxiv.org/abs/2301.13082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

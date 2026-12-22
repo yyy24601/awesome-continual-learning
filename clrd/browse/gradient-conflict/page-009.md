@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective Generative Design Framework and Realization for Quasi-serial Manipulator: Considering Kinematic and Dynamic Performance](https://arxiv.org/abs/2402.00032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Neural Architecture Search by Learning Search Space Partitions](https://arxiv.org/abs/2406.00291) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Offloading Optimization in MEC and Vehicular-Fog Systems: A Distributed-TD3 Approach](https://arxiv.org/abs/2404.12584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Optimal Roadside Units Deployment in Urban Vehicular Networks](https://doi.org/10.1109/tvt.2024.3490704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Optimal Trade-off Between V2G Activities and Battery Degradation in Electric Mobility-as-a-Service Systems](https://arxiv.org/abs/2405.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimisation using expected quantile improvement for decision making in disease outbreaks](https://arxiv.org/abs/2401.12031) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

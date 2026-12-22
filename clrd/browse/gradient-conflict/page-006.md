@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Why Muon Outperforms Adam: A Curvature Perspective](https://arxiv.org/abs/2606.04662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management](https://arxiv.org/abs/2608.07529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLOE-26: Integrating YOLO26 with YOLOE for Real-Time Open-Vocabulary Instance Segmentation](https://arxiv.org/abs/2602.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-dimensional multi-physics-constrained parameter design and optimization for advanced quasi-isodynamic stellarators](https://arxiv.org/abs/2608.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Optimization for AI Inference Scaling: Balancing Accuracy, Cost, and Latency](https://arxiv.org/abs/2510.18905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Gradient-Based Multi-Objective Deep Learning: Algorithms, Theories, Applications, and Beyond](https://arxiv.org/abs/2501.10945) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Similarity Surgery in Multi-Task Deep Learning](https://arxiv.org/abs/2506.06130) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Surgery for Safe LLM Fine-Tuning](https://arxiv.org/abs/2508.07172) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Based Learning of Spectro-Topographical EEG Representations with Gradient Alignment for Brain-Computer Interfaces](https://arxiv.org/abs/2512.07820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Coloring for Multi-Task Learning](https://arxiv.org/abs/2509.16959) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRASP: Guided Residual Adapters with Sample-wise Partitioning](https://arxiv.org/abs/2512.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

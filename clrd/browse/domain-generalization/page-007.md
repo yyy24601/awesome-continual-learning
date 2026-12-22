@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When does meta-learning help spoofing-aware speaker verification? A controlled study of domain-generalisation objectives on frozen embeddings](https://doi.org/10.5281/zenodo.24714954) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning](https://arxiv.org/abs/2602.01365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Is Prosocial Behavior Intuitive? The Moderating Role of Empathic Perspective Taking](https://arxiv.org/abs/2611.10155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Do CoT Training Gains Land in LLM based Agents?](https://arxiv.org/abs/2606.26935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video-LLMs](https://arxiv.org/abs/2605.22823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory](https://doi.org/10.1016/j.isprsjprs.2026.02.011) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Why Domain Matters: Domain-Aware Benchmarking of Underwater Object Detection and Annotation Quality](https://arxiv.org/abs/2607.10575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It](https://arxiv.org/abs/2604.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control](https://arxiv.org/abs/2607.03964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Efficient Domain Generalization in Wireless Networks with Scarce Multi-Modal Data](https://arxiv.org/abs/2510.04359) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Fine-Tuning of DINOv3 Pretrained on Natural Images for Atypical Mitotic Figure Classification](https://doi.org/10.1007/978-3-032-25180-0_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoCross: Benchmarking Multimodal Large Language Models for Cross-Domain Egocentric Video Question Answering](https://arxiv.org/abs/2508.10729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection](https://arxiv.org/abs/2504.04517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Cross-View Geo-Localization Generalization via Global-Local Consistency and Geometric Equivariance](https://arxiv.org/abs/2509.20684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Distribution and Label Consistency for Graph Out-of-Distribution Generalization](https://arxiv.org/abs/2501.04102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Latent Computation in Transformers with Latent Tokens](https://arxiv.org/abs/2505.12629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Learnable Descriptive Convolutional Vision Transformer for Face Anti-Spoofing](https://arxiv.org/abs/2503.22936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Transformers for Generalizable First-Order Logical Entailment](https://arxiv.org/abs/2501.00759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enriching Patent Claim Generation with European Patent Dataset](https://arxiv.org/abs/2505.12568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

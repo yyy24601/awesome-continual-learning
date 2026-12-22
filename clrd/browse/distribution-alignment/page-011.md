@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified formulas for conditional quantities and transportation functionals](https://arxiv.org/abs/2606.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniform Lorden-type bounds for overshoot moments for standard exponential families: small drift and an exponential correction](https://arxiv.org/abs/2603.09504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniform Statistical Convergence of Empirical Sinkhorn Potentials with Exponential and Polynomial Dependence on the Regularization Parameter](https://arxiv.org/abs/2608.29152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Distributional Training for One-Step Visual Generation](https://arxiv.org/abs/2609.35763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unimodal, Calibrated, and Order-Aware: A Deep Architecture for Reliable Ordinal Regression](https://arxiv.org/abs/2612.05653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uni-Nutri: A Unified Framework for Food Nutrition Estimation with Arbitrary RGB-Anchored Modality Combinations](https://arxiv.org/abs/2612.14380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [UniOMA: Unified Optimal-Transport Multi-Modal Structural Alignment for Robot Perception](https://arxiv.org/abs/2611.12351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniPROT: Uniform Prototype Selection via Partial Optimal Transport with Submodular Guarantees](https://arxiv.org/abs/2604.10952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniqueness of the maximal solution of the supercooled Stefan problem in 1D](https://arxiv.org/abs/2601.00234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniStream: Multi-Expert Residual Vector Quantization for 48 kHz Causal Streaming Audio Coding](https://arxiv.org/abs/2609.09866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNITY: Attention Flow Networks for Adaptive Conditioning in Diffusion](https://arxiv.org/abs/2606.20971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,9 +23,11 @@
 | [Unlocking Geodesic Gromov-Wasserstein Distances for 3D Modeling](https://arxiv.org/abs/2609.32824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning](https://arxiv.org/abs/2605.13835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking the Potential of Contrastive Regularization for Diffusion Transformer Training](https://arxiv.org/abs/2611.02921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://arxiv.org/abs/2612.22726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://arxiv.org/abs/2612.22726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unraveling the Brown Dwarf Desert: Four New Discoveries and a Unifying, Period-Coded Picture](https://doi.org/10.1051/0004-6361/202558244) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation Based on Dynamically Weighted Adversarial Framework for Fault Diagnosis of Rotating Machinery](https://doi.org/10.1002/qre.70545) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
+| [Unsupervised domain adaptation for cross-institutional chromosome segmentation: A unified framework integrating generative style transfer, feature alignment, and entropy-weighted self-training](https://doi.org/10.1016/j.bbe.2026.12.001) | 2026 | Journal of Applied Biomedicine | — | — | Metadata verified | metadata_api |
 | [Unsupervised domain adaptation for radioisotope identification in gamma spectroscopy](https://doi.org/10.1016/j.nima.2026.171643) | 2026 | Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Domain Adaptation for Subject-Specific sEMG-Based Knee Joint Moment Estimation Under Muscle Fatigue](https://doi.org/10.3390/bios16120726) | 2026 | Biosensors | — | — | Metadata verified | metadata_api |
 | [Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment](https://arxiv.org/abs/2608.29635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,9 +114,11 @@
 | [Which modelling choices shape your interpolation map? An Optimal Transport sensitivity analysis for groundwater sulfate concentration](https://arxiv.org/abs/2610.06101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation](https://arxiv.org/abs/2611.13135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions](https://arxiv.org/abs/2611.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM](https://doi.org/10.3390/app162412599) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps](https://arxiv.org/abs/2609.27033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XPos3R: Cross-Modal Transformer for Intraoperative 2D/3D Registration](https://arxiv.org/abs/2609.10733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Xéoryx II - Fundamental Limits of Classical Information Transfer: Exponential Quantum-Classical Search Separations, Verification Barriers, Sharp Sampling Laws, Compressed Record Reuse, and Communication-Retrieval Tradeoffs](https://doi.org/10.5281/zenodo.25159118) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [YOLO2MLLM: object-centric cross-architecture distillation for spatially aware multimodal large language models](https://doi.org/10.1117/12.3139380) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
 | [Your GFlowNet Secretly Learns an Optimal Transport Plan](https://arxiv.org/abs/2606.06272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Generalizable Graph Anomaly Detection with Mixture of Riemannian Experts](https://arxiv.org/abs/2602.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Low-Field MRI Enhancement via Diffusion-Based Adaptive Contrast Transport](https://arxiv.org/abs/2603.01913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [ICLR 2023 Spotlight&#93; PLOT: Prompt Learning with Optimal Transport for Vision-Language Models&#91;&#91;pdf](https://openreview.net/pdf?id=zqwryBoXYnh) | Unknown | Unknown | — | — | Candidate | — |
 | [ICLR 2024&#93; Analyzing and Improving OT-based Adversarial Networks&#91;&#91;pdf](https://openreview.net/pdf?id=jODehvtTDx) | Unknown | Unknown | — | — | Candidate | — |
 | [ICLR 2024&#93; Bridging Vision and Language Spaces with Assignment Prediction&#91;&#91;pdf](https://openreview.net/pdf?id=lK2V2E2MNv) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Energy-guided Entropic Neural Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2304.06094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICLR 2024&#93; Federated Wasserstein Distance&#91;&#91;pdf](https://openreview.net/pdf?id=rsg1mvUahT) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Neural Optimal Transport with General Cost Functionals &#91;&#91;pdf](https://arxiv.org/abs/2205.15403) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICLR 2024&#93; P^2OT: Progressive Partial Optimal Transport for Deep Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2401.09266) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICLR 2024&#93; Revisiting Deep Audio-Text Retrieval Through the Lens of Transportation&#91;&#91;pdf](https://openreview.net/pdf?id=l60EM8md3t) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; SAN: Inducing Metrizability of GAN with Discriminative Normalized Linear Layer&#91;&#91;pdf](https://openreview.net/pdf?id=eiF7TU1E8E) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Transformer Fusion with Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=LjeqMvQpen) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Transport meets Variational Inference: Controlled Monte Carlo Diffusions&#91;&#91;pdf](https://openreview.net/pdf?id=PP1rudnxiW) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Unbalancedness in Neural Monge Maps Improves Unpaired Domain Translation&#91;&#91;pdf](https://openreview.net/pdf?id=2UnCj3jeao) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2016&#93; Gromov-wasserstein averaging of kernel and distance matrices &#91;&#91;pdf](http://proceedings.mlr.press/v48/peyre16.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2020&#93; Graph optimal transport for cross-domain alignment&#91;&#91;pdf](https://proceedings.mlr.press/v119/chen20e/chen20e.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2021&#93; Sinkhorn label allocation: Semi-supervised classification via annealed self-training&#91;&#91;pdf](https://proceedings.mlr.press/v139/tai21a/tai21a.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2021&#93; Unbalanced minibatch Optimal Transport; applications to Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/2103.03606) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICML 2022&#93; Improving minibatch optimal transport via partial transportation &#91;&#91;pdf](https://arxiv.org/abs/2108.09645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy](https://arxiv.org/abs/2301.13082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://doi.org/10.1145/3560815) | 2023 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

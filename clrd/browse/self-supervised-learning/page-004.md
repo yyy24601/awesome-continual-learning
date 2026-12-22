@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Machine Learning Framework for Turbofan Health Estimation via Inverse Problem Formulation](https://arxiv.org/abs/2604.08460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AmbientFM: A Foundation Model for Ambient Sensing](https://arxiv.org/abs/2602.11200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A method to automatically discover symbolic local learning rules](https://arxiv.org/abs/2611.12248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multimodal Approach to Star--Galaxy Separation using SPHEREx Spectrophotometry and DESI Legacy Survey Imaging](https://arxiv.org/abs/2607.20797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,7 +25,9 @@
 | [Angular Gaussian Supervised Contrastive Learning for Long-Tailed Electrocardiogram Arrhythmia Diagnosis](https://arxiv.org/abs/2607.14613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code](https://arxiv.org/abs/2604.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Investigation of the Relation Between Immersion and Learning Across Three Domains](https://arxiv.org/abs/2603.01644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Annotation-free object detection from physical-world exploration and observation](https://doi.org/10.3389/frai.2026.1956435) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Annotation-Free Representation Learning for Polyp Retrieval in Colonoscopy Videos](https://arxiv.org/abs/2610.39648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A noise-resilient self-supervised SNMF framework with graph boosting for robust graph clustering](https://doi.org/10.1038/s41598-026-83601-4) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Anomalous Sound Detection Meets Noise-Aware Self-Supervised Learning](https://arxiv.org/abs/2608.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly Network Exploration: Self-Supervised Graph Anomaly Detection via Variational Learning](https://doi.org/10.5772/acrt.20250294) | 2026 | AI Computer Science and Robotics Technology | — | — | Metadata verified | metadata_api |
 | [A novel FFT and stacked co-attention mechanism to enhance the semantics of sentence representations](https://doi.org/10.1080/0952813x.2026.2772898) | 2026 | Journal of Experimental &amp; Theoretical Artificial Intelligence | — | — | Metadata verified | metadata_api |
@@ -66,6 +69,7 @@
 | [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASV3D: Adapting Diffusion-Based Single-View 3D Reconstruction with Extra Imagery](https://arxiv.org/abs/2608.08132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE](https://arxiv.org/abs/2603.12552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systems-Oriented Evaluation of Masked Autoencoder-Based Self-Supervised Learning for IoT Intrusion Detection Under Label Scarcity](https://doi.org/10.3390/systems14121652) | 2026 | Systems | — | — | Metadata verified | metadata_api |
 | [A texture-based framework for foundational ultrasound models](https://arxiv.org/abs/2602.01444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theoretical Framework for Masked Pretraining (MPT)](https://arxiv.org/abs/2609.06460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theoretical Framework for Self-Play Theorem Proving Algorithms](https://arxiv.org/abs/2606.01861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing](https://arxiv.org/abs/2611.03744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cascading Circle Loss: Order-Preserving Contrastive Learning for Graded Legal Retrieval](https://arxiv.org/abs/2611.10765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catching the Imposter: Self-Supervised Learning of Physical Coherence with Cross-Entity Feature Permutations](https://arxiv.org/abs/2608.14372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models](https://arxiv.org/abs/2607.09185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causally Disentangled Contrastive Learning for Multilingual Speaker Embeddings](https://arxiv.org/abs/2602.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal-prior-constrained deep learning for rapid-intensification warning of western North Pacific tropical cyclones](https://arxiv.org/abs/2610.40304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Representation Learning with Instantaneous and Lagged Relations via Nonstationarity](https://arxiv.org/abs/2610.03452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -164,6 +164,7 @@
 | [Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters](https://arxiv.org/abs/2611.20289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Best Practice Critic Optimization](https://arxiv.org/abs/2608.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Artifacts: Towards Generalizable Synthetic Song Detection via Music-Intrinsic Features](https://arxiv.org/abs/2606.16612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Assistance: Autonomous Forensic Partnership Intelligence (AFPI) — A Mathematical and Governance-Centric Framework for Verifiable Digital Forensic Investigations](https://doi.org/10.5281/zenodo.25398076) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Beyond Brute-Force Scaling: Why General Intelligence Has Not Arrived, Why Models Are Scaled the Way They Are, and Whether Idle GPU Compute Can Be Turned into Capability](https://doi.org/10.5281/zenodo.25297435) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths](https://arxiv.org/abs/2608.14333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Geometric Complementarity: Coherent Overlap in Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2607.28308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Breaking the Central Bias: Spatially Partitioned Experts for Coordinate-Based Neuroevolution](https://arxiv.org/abs/2609.11518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Training Barrier of Billion-Parameter Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2604.15821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge Damage Detection from Low-Light UAV Imagery via Degradation-Aware Mixture-of-Experts Enhancement](https://arxiv.org/abs/2608.23136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing](https://arxiv.org/abs/2603.15541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

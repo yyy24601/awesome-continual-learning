@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Investigating high redshift short GRBs: signatures of collapsars?](https://doi.org/10.25518/0037-9565.11833) | 2024 | Bulletin de la Société Royale des Sciences de Liège | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KenCoh: A Ranked-Based Canonical Coherence](https://arxiv.org/abs/2412.10521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Space Perspicacity and Interpretation Enhancement (LS-PIE) Framework](https://doi.org/10.3390/mca29050085) | 2024 | Mathematical and Computational Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://arxiv.org/abs/2406.11048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-cone thermodynamics: purification of the Minkowski vacuum](https://doi.org/10.1103/physrevd.109.125012) | 2024 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MaFreeI2P: A Matching-Free Image-to-Point Cloud Registration Paradigm with Active Camera Pose Retrieval](https://doi.org/10.1109/icme57554.2024.10687475) | 2024 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Measurement of the production and elliptic flow of (anti)nuclei in Xe-Xe collisions at $\sqrt{s_{\rm NN}}$ = 5.44 TeV](https://doi.org/10.1103/physrevc.110.064901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metric Learning Encoding Models: A Multivariate Framework for Interpreting Neural Representations](https://arxiv.org/abs/2402.11608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mid-Infrared Spectrum of the Disk around the Forming Companion GQ Lup B Revealed by JWST/MIRI](https://doi.org/10.3847/2041-8213/ad3cbc) | 2024 | The Astrophysical Journal Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -65,7 +72,7 @@
 | [3D View Prediction Models of the Dorsal Visual Stream](https://doi.org/10.32470/ccn.2023.1169-0) | 2023 | Conference on Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Bayesian Methodology for Estimation for Sparse Canonical Correlation](https://arxiv.org/abs/2310.19621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Data-efficient Framework for Robotics Large-scale LiDAR Scene Parsing](https://arxiv.org/abs/2312.02208) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A framework for interpretation and testing of sparse canonical correlations](https://doi.org/10.1093/bioadv/vbae021) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A framework for interpretation and testing of sparse canonical correlations](https://doi.org/10.1093/bioadv/vbae021) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Alert-ME: An Explainability-Driven Defense Against Adversarial Examples in Transformer-Based Text Classification](https://arxiv.org/abs/2307.01225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All Roads Lead to Rome? Exploring the Invariance of Transformers&#x27; Representations](https://arxiv.org/abs/2305.14555) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multimodal Learning Framework for Comprehensive 3D Mineral Prospectivity Modeling with Jointly Learned Structure-Fluid Relationships](https://arxiv.org/abs/2309.02911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

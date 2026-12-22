@@ -4,6 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring Continual Learning of Diffusion Models](https://arxiv.org/abs/2303.15342) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exploring Data Redundancy in Real-world Image Classification through Data Selection](https://arxiv.org/abs/2306.14113) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Extending Multilingual Machine Translation through Imitation Learning](https://arxiv.org/abs/2311.08538) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Failure-Sentient Composition For Swarm-Based Drone Services](https://arxiv.org/abs/2305.13892) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Context Adaptation in Cost-Aware Continual Learning](https://arxiv.org/abs/2306.03887) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [$FastDoc$: Domain-Specific Fast Continual Pre-training Technique using Document-Level Metadata and Taxonomy](https://arxiv.org/abs/2306.06190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Fast Traversability Estimation for Wild Visual Navigation](https://arxiv.org/abs/2305.08510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FDCNet: Feature Drift Compensation Network for Class-Incremental Weakly Supervised Object Localization](https://doi.org/10.1145/3581783.3612450) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
+| [FeCAM: Exploiting the Heterogeneity of Class Distributions in Exemplar-Free Continual Learning](https://arxiv.org/abs/2309.14062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedAL: Black-Box Federated Knowledge Distillation Enabled by Adversarial Learning](https://arxiv.org/abs/2311.16584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Fed-CPrompt: Contrastive Prompt for Rehearsal-Free Federated Continual Learning](https://arxiv.org/abs/2307.04869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Federated Continual Learning for Socially Aware Robotics](https://doi.org/10.1109/ro-man57019.2023.10309661) | 2023 | 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | metadata_api |
+| [Federated Foundation Models: Privacy-Preserving and Collaborative Learning for Large Models](https://arxiv.org/abs/2305.11414) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Federated Learning for Large-Scale Scene Modeling with Neural Radiance Fields](https://arxiv.org/abs/2309.06030) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Federated Self-Learning with Weak Supervision for Speech Recognition](https://arxiv.org/abs/2306.12015) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FedIL: Federated Incremental Learning from Decentralized Unlabeled Data with Convergence Analysis](https://arxiv.org/abs/2302.11823) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FedINC: An Exemplar-Free Continual Federated Learning Framework with Small Labeled Data](https://doi.org/10.1145/3625687.3625800) | 2023 | Proceedings of the 21st ACM Conference on Embedded Networked Sensor Systems | — | — | Metadata verified | metadata_api |
+| [FedJudge: Federated Legal Large Language Model](https://arxiv.org/abs/2309.08173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FedKNOW: Federated Continual Learning with Signature Task Knowledge Integration at Edge](https://doi.org/10.1109/icde55515.2023.00033) | 2023 | IEEE 39th International Conference on Data Engineering (ICDE) | — | — | Metadata verified | metadata_api |
+| [FedYolo: Augmenting Federated Learning with Pretrained Transformers](https://arxiv.org/abs/2307.04905) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FETCH: A Memory-Efficient Replay Approach for Continual Learning in Image Classification](https://doi.org/10.1007/978-3-031-48232-8_38) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Few-shot Class-incremental Learning for Classification and Object Detection: A Survey](https://arxiv.org/abs/2308.06764) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Few-shot Class-incremental Learning for Cross-domain Disease Classification](https://arxiv.org/abs/2304.05734) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Few-shot Class-Incremental Semantic Segmentation via Pseudo-Labeling and Knowledge Distillation](https://arxiv.org/abs/2308.02790) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Few-Shot Continual Learning via Flat-to-Wide Approaches](https://arxiv.org/abs/2306.14369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fine-tuning can cripple your foundation model; preserving features may be the solution](https://arxiv.org/abs/2308.13320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [First Session Adaptation: A Strong Replay-Free Baseline for Class-Incremental Learning](https://arxiv.org/abs/2303.13199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed Design Analysis of Regularization-Based Continual Learning](https://arxiv.org/abs/2303.10263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -125,42 +150,39 @@
 | [Learning to Adapt to Online Streams with Distribution Shifts](https://arxiv.org/abs/2303.01630) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Learn for Few-shot Continual Active Learning](https://arxiv.org/abs/2311.03732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Learn: How to Continuously Teach Humans and Machines](https://arxiv.org/abs/2211.15470) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Predict Navigational Patterns from Partial Observations](https://arxiv.org/abs/2304.13242) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning to Predict Navigational Patterns from Partial Observations](https://doi.org/10.1109/lra.2023.3291924) | 2023 | IEEE Robotics and Automation Letters | — | — | Metadata verified | metadata_api |
 | [Learn or Recall? Revisiting Incremental Learning with Pre-trained Language Models](https://arxiv.org/abs/2312.07887) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEDetection: A Simple Framework for Semi-Supervised Few-Shot Object Detection](https://arxiv.org/abs/2303.05739) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lero: A Learning-to-Rank Query Optimizer](https://arxiv.org/abs/2302.06873) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging dendritic properties to advance machine learning and neuro-inspired computing](https://arxiv.org/abs/2306.08007) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Hamilton-Jacobi PDEs with time-dependent Hamiltonians for continual scientific machine learning](https://arxiv.org/abs/2311.07790) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Multi-time Hamilton-Jacobi PDEs for Certain Scientific Machine Learning Problems](https://arxiv.org/abs/2303.12928) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Leveraging Old Knowledge to Continually Learn New Classes in Medical Images](https://arxiv.org/abs/2303.13752) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LFS-GAN: Lifelong Few-Shot Image Generation](https://arxiv.org/abs/2308.11917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LifeLearner: Hardware-Aware Meta Continual Learning System for Embedded Computing Platforms](https://arxiv.org/abs/2311.11420) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Continual Learning for Anomaly Detection: New Challenges, Perspectives, and Insights](https://arxiv.org/abs/2303.07557) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning for Fog Load Balancing: A Transfer Learning Approach](https://arxiv.org/abs/2310.05187) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Machine Learning Potentials](https://arxiv.org/abs/2303.05911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Machine Learning Potentials](https://doi.org/10.1021/acs.jctc.3c00279) | 2023 | Journal of Chemical Theory and Computation | — | — | Metadata verified | metadata_api |
 | [Lifelong-MonoDepth: Lifelong Learning for Multi-Domain Monocular Metric Depth Estimation](https://arxiv.org/abs/2303.05050) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Robot Learning with Human Assisted Language Planners](https://arxiv.org/abs/2309.14321) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Sequence Generation with Dynamic Module Expansion and Adaptation](https://arxiv.org/abs/2310.09886) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lightweight Learner for Shared Knowledge Lifelong Learning](https://arxiv.org/abs/2305.15591) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lightweight Transformers for Clinical Natural Language Processing](https://arxiv.org/abs/2302.04725) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LipLearner: Customizable Silent Speech Interactions on Mobile Devices](https://arxiv.org/abs/2302.05907) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LipLearner: Customizable Silent Speech Interactions on Mobile Devices](https://doi.org/10.1145/3544548.3581465) | 2023 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | metadata_api |
 | [LM-Cocktail: Resilient Tuning of Language Models via Model Merging](https://arxiv.org/abs/2311.13534) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LMFlow: An Extensible Toolkit for Finetuning and Inference of Large Foundation Models](https://arxiv.org/abs/2306.12420) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Long-Tailed Continual Learning For Visual Food Recognition](https://arxiv.org/abs/2307.00183) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Look-Ahead Selective Plasticity for Continual Learning of Visual Tasks](https://arxiv.org/abs/2311.01617) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Look At Me, No Replay! SurpriseNet: Anomaly Detection Inspired Class Incremental Learning](https://arxiv.org/abs/2310.20052) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Look At Me, No Replay! SurpriseNet: Anomaly Detection Inspired Class Incremental Learning](https://doi.org/10.1145/3583780.3615236) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | metadata_api |
 | [Looking through the past: better knowledge retention for generative replay in continual learning](https://arxiv.org/abs/2309.10012) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Loss of plasticity in continual deep reinforcement learning](https://arxiv.org/abs/2303.07507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-redundancy Distillation for Continual Learning](https://arxiv.org/abs/2309.16117) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LRDB: LSTM Raw data DNA Base-caller based on long-short term models in an active learning environment](https://arxiv.org/abs/2303.08915) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Maat: Performance Metric Anomaly Anticipation for Cloud Services with Conditional Diffusion](https://arxiv.org/abs/2308.07676) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Machine learning one-dimensional spinless trapped fermionic systems with neural-network quantum states](https://arxiv.org/abs/2304.04725) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Machine learning one-dimensional spinless trapped fermionic systems with neural-network quantum states](https://doi.org/10.1103/physreva.108.063320) | 2023 | Physical Review A | — | — | Metadata verified | metadata_api |
 | [MadEye: Boosting Live Video Analytics Accuracy with Adaptive Camera Configurations](https://arxiv.org/abs/2304.02101) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Maintaining Plasticity in Continual Learning via Regenerative Regularization](https://arxiv.org/abs/2308.11958) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Maintaining Plasticity in Deep Continual Learning](https://arxiv.org/abs/2306.13812) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Making Language Models Better Tool Learners with Execution Feedback](https://arxiv.org/abs/2305.13068) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ManyDG: Many-domain Generalization for Healthcare Applications](https://arxiv.org/abs/2301.08834) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Map-based Experience Replay: A Memory-Efficient Solution to Catastrophic Forgetting in Reinforcement Learning](https://arxiv.org/abs/2305.02054) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Map-based Experience Replay: A Memory-Efficient Solution to Catastrophic Forgetting in Reinforcement Learning](https://doi.org/10.3389/fnbot.2023.1127642) | 2023 | Frontiers in Neurorobotics | — | — | Metadata verified | metadata_api |
 | [MarineGPT: Unlocking Secrets of &quot;Ocean&quot; to the Public](https://arxiv.org/abs/2310.13596) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MASIL: Towards Maximum Separable Class Representation for Few Shot Class Incremental Learning](https://arxiv.org/abs/2304.05362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Masked Autoencoders are Efficient Class Incremental Learners](https://arxiv.org/abs/2308.12510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,25 +204,3 @@
 | [Mitigating Catastrophic Forgetting in Task-Incremental Continual Learning with Adaptive Classification Criterion](https://arxiv.org/abs/2305.12270) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mitigating the Alignment Tax of RLHF](https://arxiv.org/abs/2309.06256) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MLOps for Scarce Image Data: A Use Case in Microscopic Image Analysis](https://arxiv.org/abs/2309.15521) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MLP Based Continuous Gait Recognition of a Powered Ankle Prosthesis with Serial Elastic Actuator](https://arxiv.org/abs/2309.08323) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MM-NeRF: Multimodal-Guided 3D Multi-Style Transfer of Neural Radiance Field](https://arxiv.org/abs/2309.13607) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Mode-Aware Continual Learning for Conditional Generative Adversarial Networks](https://arxiv.org/abs/2305.11400) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ModuleFormer: Modularity Emerges from Mixture-of-Experts](https://arxiv.org/abs/2306.04640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Mole Recruitment: Poisoning of Image Classifiers via Selective Batch Sampling](https://arxiv.org/abs/2303.17080) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MoP-CLIP: A Mixture of Prompt-Tuned CLIP Models for Domain Incremental Learning](https://arxiv.org/abs/2307.05707) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Morse Neural Networks for Uncertainty Quantification](https://arxiv.org/abs/2307.00667) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MRN: Multiplexed Routing Network for Incremental Multilingual Text Recognition](https://arxiv.org/abs/2305.14758) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-agent Continual Coordination via Progressive Task Contextualization](https://arxiv.org/abs/2305.13937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-environment lifelong deep reinforcement learning for medical imaging](https://arxiv.org/abs/2306.00188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multimodal Parameter-Efficient Few-Shot Class Incremental Learning](https://doi.org/10.1109/iccvw60793.2023.00364) | 2023 | ICCV Workshop | — | — | Metadata verified | metadata_api |
-| [Multimodal Side-Tuning for Document Classification](https://arxiv.org/abs/2301.07502) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MultIOD: Rehearsal-free Multihead Incremental Object Detector](https://arxiv.org/abs/2309.05334) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-scale Feature Alignment for Continual Learning of Unlabeled Domains](https://arxiv.org/abs/2302.01287) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-View Class Incremental Learning](https://arxiv.org/abs/2306.09675) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [NAPA-VQ: Neighborhood Aware Prototype Augmentation with Vector Quantization for Continual Learning](https://arxiv.org/abs/2308.09297) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating Out-of-Distribution Electricity Load Forecasting during COVID-19: Benchmarking energy load forecasting models without and with continual learning](https://arxiv.org/abs/2309.04296) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Negotiated Representations to Prevent Forgetting in Machine Learning Applications](https://arxiv.org/abs/2312.00237) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Negotiated Representations to Prevent Overfitting in Machine Learning Applications](https://arxiv.org/abs/2311.11410) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [NEOLAF, an LLM-powered neural-symbolic cognitive architecture](https://arxiv.org/abs/2308.03990) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Nest-DGIL: Nesterov-optimized Deep Geometric Incremental Learning for CS Image Reconstruction](https://arxiv.org/abs/2308.03807) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Neural Collapse Terminus: A Unified Solution for Class Incremental Learning and Its Variants](https://arxiv.org/abs/2308.01746) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

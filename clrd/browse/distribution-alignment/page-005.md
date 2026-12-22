@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Empirical optimal transport potentials: fast rates and a functional central limit theorem](https://arxiv.org/abs/2608.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering Heterogeneous Graph Foundation Models via Decoupled Relation Alignment](https://arxiv.org/abs/2605.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EMS Coreset: An Efficient Expectation-Maximization Algorithm for Sinkhorn Coreset](https://arxiv.org/abs/2608.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Endpoint Curved Kakeya--Brascamp--Lieb Inequalities and Low Regularity](https://arxiv.org/abs/2612.20799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [End-to-end Feature Alignment: A Simple CNN with Intrinsic Class Attribution](https://arxiv.org/abs/2603.25798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing time-frequency resolution with optimal transport and barycentric fusion of multiple spectrogram](https://arxiv.org/abs/2604.15055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropic Martingale Optimal Transport with Wasserstein Relaxed Marginal Constraints](https://arxiv.org/abs/2611.08743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic optimal transport need not select a zero-temperature limit](https://arxiv.org/abs/2607.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Partial Optimal Transport and Partial Gromov--Wasserstein Distance between Gaussian Mixtures](https://arxiv.org/abs/2608.09265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic regularization of Monge&#x27;s problem](https://arxiv.org/abs/2604.21578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -69,6 +76,7 @@
 | [Feature Alignment Determines Fusion Strategy: A Comparative Study of Cross-Attention and Concatenation in Multimodal Learning](https://arxiv.org/abs/2606.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedE2E: One-Shot Federated Learning for End-to-End Autonomous Driving with Closed-Loop Evaluation](https://arxiv.org/abs/2611.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedeRage: Provably Convergent Agnostic Federated Learning under General Client Drift](https://arxiv.org/abs/2609.21057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Intelligence for Healthcare Cybersecurity:A Privacy-Compliant Intrusion Detection Approach under HIPAA, GDPR, and DPDP Act](https://doi.org/10.21203/rs.3.rs-11699312/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedFiOT: Fisher-Weighted Optimal Transport for Model Merging in One-Shot and Few-Round Federated Learning](https://arxiv.org/abs/2611.06783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGuide: Diffusion Prior Alignment and Value Baseline Guidance for Heterogeneous Federated Reinforcement Learning](https://arxiv.org/abs/2609.18964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [GPU-Accelerated Bregman Douglas-Rachford Splitting for Discrete Optimal Transport](https://arxiv.org/abs/2610.04715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GrabVG: Graph-Attentive Binding for Visual Grounding in UAV Imagery](https://arxiv.org/abs/2608.18996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Aware Optimal Transport for Flow Matching](https://arxiv.org/abs/2611.40590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradual Fine-Tuning for Flow Matching Models](https://arxiv.org/abs/2601.22495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Aware Group Testing with Locally Clustered Infections](https://arxiv.org/abs/2609.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphCAD: Geometry-Aware Diffusion on Edge-Adjacency Graphs for CAD Generation](https://doi.org/10.1145/3767308.3836073) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Graph Causal Optimal Transport and Wasserstein Distances](https://arxiv.org/abs/2608.13716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graphical Modeling from Marginal Information via Optimal Transport](https://arxiv.org/abs/2610.40070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Informed Adversarial Modeling: Infimal Subadditivity of Interpolative Divergences](https://arxiv.org/abs/2603.20025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Matching Relaxations and Amortization for Supervised Graph Prediction](https://arxiv.org/abs/2609.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

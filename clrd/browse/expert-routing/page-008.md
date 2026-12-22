@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates](https://arxiv.org/abs/2611.03655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification](https://arxiv.org/abs/2608.13463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMA-Former: Multi-Window Mixture-of-Head Attention Transformer for Adaptive PNI Prediction in 3D MRI](https://doi.org/10.1109/isbi61048.2026.11515401) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&amp;A](https://arxiv.org/abs/2606.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +42,7 @@
 | [MoEKD: Mixture-of-Experts Knowledge Distillation for Robust and High-Performing Compressed Code Models](https://arxiv.org/abs/2603.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoE Lens -- An Expert Is All You Need](https://arxiv.org/abs/2603.05806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEless: Efficient MoE LLM Serving with Serverless Experts](https://arxiv.org/abs/2603.06350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoELT: A Mixture-of-Experts Framework for Subject-Specific Literacy Tracing in Intelligent Learning Assessment](https://doi.org/10.1109/te.2026.3738125) | 2026 | IEEE Transactions on Education | — | — | Metadata verified | metadata_api |
 | [MoEMambaMIL: Structure-Aware Selective State Space Modeling for Whole-Slide Image Analysis](https://arxiv.org/abs/2603.06378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoE-Mamba: sparse mixture-of-experts state-space networks for federated alert triage in security operations centres](https://doi.org/10.1080/23742917.2026.2773414) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | metadata_api |
 | [MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models](https://arxiv.org/abs/2609.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -140,6 +142,7 @@
 | [Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models](https://arxiv.org/abs/2612.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](https://arxiv.org/abs/2611.34112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NOVA: Technology-Architecture Co-Design of Near-Memory Processing for Attention-SSM-MoE Hybrid LLM Inference](https://arxiv.org/abs/2608.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel Algorithms and Model Architectures for DeepLearning in Intelligent Systems: A ComprehensiveSurvey of Methods, Evaluation, and ScalableDeployment](https://doi.org/10.21203/rs.3.rs-12185036/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [NOWJ@COLIEE 2026: Adaptive Pipelines for Legal Retrieval and Reasoning](https://arxiv.org/abs/2607.16603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NS-RSI: Null-Space Recursive Self-Improvement for Continual Weight-Rewriting in Dense and Sparse MoE Language Models (v0.5.2)](https://doi.org/10.6084/m9.figshare.35308015) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Nucleus-Image: Sparse MoE for Image Generation](https://arxiv.org/abs/2604.12163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction](https://arxiv.org/abs/2604.00074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-MoE Mamba: A Patch-Ordered Mixture-of-Experts State Space Architecture for Medical Image Segmentation](https://doi.org/10.1109/chase69719.2026.00046) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Path-Constrained Mixture-of-Experts](https://arxiv.org/abs/2603.18297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://doi.org/10.1145/3830454.3832747) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PathMoE: Interpretable Multimodal Interaction Experts for Pediatric Brain Tumor Classification](https://arxiv.org/abs/2603.01547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pattern Selectivity is Not Task-Causal Structure: A Cross-Architecture Mechanistic Study of Composed-Task Circuits in 1B-Class Language Models](https://arxiv.org/abs/2606.05378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

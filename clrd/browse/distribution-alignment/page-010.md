@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stable Causal Estimation with Optimal Transport](https://arxiv.org/abs/2610.15212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Static and Dynamic Approaches to Computing Barycenters of Probability Measures on Graphs](https://arxiv.org/abs/2603.26940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stationary Random Iterations of Lipschitz Maps: A Generalized Displacement Condition for the Existence of Invariant Structures](https://arxiv.org/abs/2610.33829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Estimation of Monge Transport Maps via Brenier Potentials](https://arxiv.org/abs/2604.22366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Guarantees for Distributionally Robust Optimization with Optimal Transport and OT-Regularized Divergences](https://arxiv.org/abs/2603.27871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Guarantees for Reasoning Probes on Looped Boolean Circuits](https://arxiv.org/abs/2602.03970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference for Adversarial Training: Central Limit Theorems via Optimal Transport](https://arxiv.org/abs/2609.22240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference in Causal Partial Identification with Smooth Densities](https://arxiv.org/abs/2602.20681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Mechanics of the Sub-Optimal Transport](https://doi.org/10.1016/j.physa.2026.131998) | 2026 | Physica A: Statistical Mechanics and its Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Statistical Rates for Entropic Optimal Transport in the Discrete to SubGaussian Regime](https://arxiv.org/abs/2609.26647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StaX-Net: Stackelberg Interleaved Asymmetric Network for Cross-Modality Medical Image Translation](https://arxiv.org/abs/2610.34214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification](https://arxiv.org/abs/2605.06736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,6 +192,7 @@
 | [Unbalanced optimal transport via branching diffusion processes](https://arxiv.org/abs/2612.09735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbalanced W-Flow: Unbalanced Wasserstein Drifting under Finite-Batch Marginal Fluctuations](https://arxiv.org/abs/2610.18552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval](https://arxiv.org/abs/2612.08640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware open-set transfer diagnosis of rotating machinery via class-wise adaptive decision boundaries and enhanced target clustering](https://doi.org/10.1088/1361-6501/aec46b) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [Uncertainty Quantification Methods for Optimal Excitation Design in Parameter Identification](https://doi.org/10.1016/j.conengprac.2026.107133) | 2026 | Control Engineering Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncovering the Spatiotemporal Structure of Neural Avalanches Through Optimal Transport and Dynamic Time Warping](https://doi.org/10.1007/s10548-026-01286-4) | 2026 | Brain Topography | — | — | Metadata verified | metadata_api |
 | [UnDA: Unpaired Domain Alignment for Cross-Modal Knowledge Transfer in Medical Imaging](https://arxiv.org/abs/2607.21546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unfolding with a Wasserstein Loss](https://arxiv.org/abs/2603.20903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified CT and MRI Pancreas Segmentation for Label-Efficient Cross-Modality Subregion Transfer](https://arxiv.org/abs/2609.13043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified formulas for conditional quantities and transportation functionals](https://arxiv.org/abs/2606.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniform Lorden-type bounds for overshoot moments for standard exponential families: small drift and an exponential correction](https://arxiv.org/abs/2603.09504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniform Statistical Convergence of Empirical Sinkhorn Potentials with Exponential and Polynomial Dependence on the Regularization Parameter](https://arxiv.org/abs/2608.29152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unifying Distributional Training for One-Step Visual Generation](https://arxiv.org/abs/2609.35763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unimodal, Calibrated, and Order-Aware: A Deep Architecture for Reliable Ordinal Regression](https://arxiv.org/abs/2612.05653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uni-Nutri: A Unified Framework for Food Nutrition Estimation with Arbitrary RGB-Anchored Modality Combinations](https://arxiv.org/abs/2612.14380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [UniOMA: Unified Optimal-Transport Multi-Modal Structural Alignment for Robot Perception](https://arxiv.org/abs/2611.12351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniPROT: Uniform Prototype Selection via Partial Optimal Transport with Submodular Guarantees](https://arxiv.org/abs/2604.10952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniqueness of the maximal solution of the supercooled Stefan problem in 1D](https://arxiv.org/abs/2601.00234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

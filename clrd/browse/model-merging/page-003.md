@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,7 +194,7 @@
 | [Video2Skill: From Streaming Experience to Reusable Embodied Skills](https://arxiv.org/abs/2609.36691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WARP: Weight-Space Analysis for Recovering Training Data Portfolios](https://arxiv.org/abs/2607.01686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Weight Patching: Toward Source-Level Mechanistic Localization in LLMs](https://arxiv.org/abs/2604.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Can Low Resource Languages Learn From Each Other?](https://arxiv.org/abs/2608.27753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What does RL improve for Visual Reasoning? A Frankenstein-Style Analysis](https://arxiv.org/abs/2602.12395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis](https://arxiv.org/abs/2607.16062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging](https://arxiv.org/abs/2608.27518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy](https://arxiv.org/abs/2608.26655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Prompts Interact: Assessing Prompt Arithmetic for Deconfounding under Distribution Shift](https://arxiv.org/abs/2605.03096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

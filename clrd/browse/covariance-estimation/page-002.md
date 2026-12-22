@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gaussian comparison above the median](https://arxiv.org/abs/2607.06874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian quantum reservoir computing with a hybrid cavity magnomechanical system](https://arxiv.org/abs/2609.22791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://doi.org/10.1175/aies-d-26-0013.1) | 2026 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +129,7 @@
 | [REG3A and SAA1 in acute myocardial infarction: integrated risk versus ventricular dysfunction](https://doi.org/10.1016/j.ijcha.2026.102063) | 2026 | IJC Heart &amp; Vasculature | — | — | Metadata verified | metadata_api |
 | [Regularized covariance estimation from partially observed interferometric data](https://arxiv.org/abs/2606.19065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Improving Markowitz Portfolio Optimization](https://doi.org/10.54254/2754-1169/2026.38036) | 2026 | Advances in Economics Management and Political Sciences | — | — | Metadata verified | metadata_api |
+| [Resting-State EEG and WHOQOL-BREF Quality-of-Life Dataset: De-identified Recordings and Questionnaire Responses from 31 Adults (Version 2.0)](https://doi.org/10.6084/m9.figshare.34266555) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Riemannian Newton Methods with Statistical Inference](https://arxiv.org/abs/2611.00949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Simultaneous Inference for Tangent Vector Field Regression](https://arxiv.org/abs/2609.21910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Covariance Estimation for Entry-wise Contaminated and Partially Observed Data via Expectation Maximization Algorithm](https://arxiv.org/abs/2610.21709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -194,13 +197,10 @@
 | [Validation of harmonic-space likelihood methods for LiteBIRD B-mode polarisation analysis](https://arxiv.org/abs/2610.18036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile](https://doi.org/10.1186/s12889-026-29442-2) | 2026 | BMC Public Health | — | — | Metadata verified | metadata_api |
 | [Vine Copula VAR:From Recursive Margins to Joint Forecast Inference](https://arxiv.org/abs/2610.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vyntri: Analytic Adaptation of Frozen Pretrained Vision Representations for CPU-Constrained Image Classification](https://doi.org/10.5281/zenodo.25446420) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast Iterative Robust Principal Component Analysis Method](https://arxiv.org/abs/2506.16013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analysis of the Unscented Transform for Cooperative Localization with Ranging-Only Information](https://arxiv.org/abs/2504.07242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Autocovariance Least-Squares-Based Data-Driven Kalman Filter for Unknown Systems](https://arxiv.org/abs/2505.19077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Enhanced Thermodynamic Framework for Third-Order Galaxy Correlation Functions: A Physically Motivated Closure and Observational Test](https://arxiv.org/abs/2506.23829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A novel smoothing-based goodness-of-fit test of covariance for multivariate sparse functional data](https://arxiv.org/abs/2503.21913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

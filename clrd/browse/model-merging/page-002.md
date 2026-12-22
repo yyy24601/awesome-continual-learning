@@ -59,6 +59,7 @@
 | [HPE-CogVLM: Advancing Vision Language Models with a Head Pose Grounding Task](https://doi.org/10.1109/tcsvt.2026.3675940) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KinGuard: Hierarchical Kinship-Aware Fingerprinting to Defend Against Large Language Model Stealing](https://doi.org/10.1109/icassp55912.2026.11461731) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking generality in model merging: Task routing over unified label spaces](https://doi.org/10.1016/j.patcog.2026.115416) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation](https://doi.org/10.1162/coli.a.671) | 2025 | Computational Linguistics | B | — | Metadata verified | metadata_api |
 | [A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic](https://arxiv.org/abs/2610.07990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Access Sets Matter: Budgeting Expert Reads for Scalable Weight-Space Model Merging](https://arxiv.org/abs/2605.29489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE-Brain-0.5: A Unified Embodied Foundational Model for Physical Agentic AI](https://arxiv.org/abs/2607.04426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +181,7 @@
 | [Functionality-Oriented LLM Merging on the Fisher–Rao Manifold](https://arxiv.org/abs/2603.04972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Similarity Metric for Neural Networks: Overcoming Parametric Ambiguity via Activation Region Analysis](https://arxiv.org/abs/2604.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fundamentele uitdagingen van incrementeel in-weight leren in kaart gebracht op weg naar echt voortdurend leren](https://lirias.kuleuven.be/handle/20.500.12942/797814) | 2026 | Lirias | — | — | Metadata verified | metadata_api |
-| [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/abs/2612.30663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/abs/2612.30663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalizing the Geometry of Model Merging Through Frechet Averages](https://arxiv.org/abs/2604.27155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric predictors of heterogeneous model merging (mean-width expansion Δw and tidal stripping)](https://doi.org/10.17605/osf.io/e3u2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training](https://arxiv.org/abs/2605.09608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OR-Action: Multi-Role Video Understanding with Fine-Grained Actions](https://arxiv.org/abs/2606.13332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orbital Detection](https://arxiv.org/abs/2608.09362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OrderFlowDiT: Transport-Regularized Diffusion Transformer for Probabilistic Limit-Order Supply Forecasting](https://arxiv.org/abs/2610.22727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORDERS: An Empirical Study of Norm-Rank Aggregation for Personalized Federated Learning](https://arxiv.org/abs/2610.10361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ordinal Prompt-Regularized Graph Optimal Transport for Image Ordinal Estimation](https://doi.org/10.1109/mis.2024.3519586) | 2026 | IEEE Intelligent Systems | — | — | Metadata verified | metadata_api |
+| [Ordinary differential equations for regularized variational problems involving semi-discrete optimal transport](https://arxiv.org/abs/2604.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orthogonal Decomposition of Discretization-Induced Transport-Information Cost under Rank-Deficient Parametrizations](https://arxiv.org/abs/2605.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OTAP: Structure-Aware Optimal Transport for Evaluating Planning and Execution in Agent Trajectories](https://arxiv.org/abs/2607.17082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OT-BLS: Optimal-Transport-based Backbone Layer Selection for Frozen DINOv3 in Cross-Domain Few-Shot Segmentation](https://arxiv.org/abs/2611.15187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models](https://arxiv.org/abs/2606.31026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,7 +119,7 @@
 | [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadratic Regularization and Penalization of the Kantorovich Problem](https://arxiv.org/abs/2612.24631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP](https://arxiv.org/abs/2612.29880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP](https://arxiv.org/abs/2612.29880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Rethinking Heterogeneous LLM Merging: A Weighted Model Averaging Perspective](https://arxiv.org/abs/2607.18026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Privileged Information in On-Policy Self-Distillation](https://arxiv.org/abs/2608.18271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Projector Training in Multimodal LLMs](https://arxiv.org/abs/2610.18598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Visual Attribution for Chest X-ray Reasoning in Large Vision Language Models](https://arxiv.org/abs/2605.20158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Label Inference Attacks in Vertical Federated Learning: Why They Are Vulnerable and How to Defend](https://arxiv.org/abs/2603.18680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting On-policy Adversarial Black-Box Distillation: Calibrating Groupwise Reward Geometry for Effective Advantage Construction](https://arxiv.org/abs/2609.39757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting the Sliced Wasserstein Kernel for persistence diagrams: a Figalli-Gigli approach](https://arxiv.org/abs/2602.06539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reward Fine-tuning of One-step Generators via Backward Drifting](https://arxiv.org/abs/2612.03760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reward-guided Fine-Tuning of One-Step Generative Models via Wasserstein Gradient Flow](https://arxiv.org/abs/2608.29647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reward Transport: Property Control in Flow Matching via Noise-Space Alignment](https://arxiv.org/abs/2607.08781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting](https://arxiv.org/abs/2609.13851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models](https://arxiv.org/abs/2607.09185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causally Disentangled Contrastive Learning for Multilingual Speaker Embeddings](https://arxiv.org/abs/2602.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal-prior-constrained deep learning for rapid-intensification warning of western North Pacific tropical cyclones](https://arxiv.org/abs/2610.40304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Representation Learning with Instantaneous and Lagged Relations via Nonstationarity](https://arxiv.org/abs/2610.03452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCKS: Consensus-based Communication and Knowledge Sharing](https://doi.org/10.1109/case69030.2026.11704343) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CEFR Level Assessment across Languages and Text Granularities](https://arxiv.org/abs/2610.41553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CellDETR: A Detection-Guided Framework for Scalable Cell Representation Learning from Histopathology Images](https://arxiv.org/abs/2606.29463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,6 +65,7 @@
 | [Combating Visual Neglect and Semantic Drift in Large Multimodal Models for Enhanced Cross-Modal Retrieval](https://arxiv.org/abs/2604.25273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combining General and Domain-Specific Pretext Tasks for Brain MR Image Segmentation](https://arxiv.org/abs/2609.30708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combining Masked Language Modeling and Cross-Modal Contrastive Learning for Prosody-Aware TTS](https://arxiv.org/abs/2604.01247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining residual-aware and self-supervised learning to predict upper-limb recovery after tACS from EEG in stroke patients](https://doi.org/10.1088/1741-2552/aed18a) | 2026 | Journal of Neural Engineering | — | — | Metadata verified | metadata_api |
 | [COMET: Codebook-based Online-adaptive Multi-scale Embedding for Time-series Anomaly Detection](https://arxiv.org/abs/2602.01635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ComHymba: Low-Complexity Hierarchical Hybrid Foundation Model for Wireless Communications](https://arxiv.org/abs/2605.23468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Multi-Modal Edge Inference via Uncertainty-Aware Distributed Learning](https://arxiv.org/abs/2601.14942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Deficit-Driven Stratified Acquisition for Building STRATA-S12: An Open SAR-Optical Corpus for Self-Supervised Learning](https://arxiv.org/abs/2610.17680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models](https://arxiv.org/abs/2610.14497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEFUSE: Generalizable Backdoor Defense for Self-Supervised Encoders with Generative Priors](https://doi.org/10.1145/3767308.3835471) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Degradation-Aligned Self-Supervised Learning for State of Health Estimation of Lithium-Ion Batteries under Label Sparsity](https://doi.org/10.1016/j.egyai.2026.100884) | 2026 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DELBERT-2: Pretrained Fingerprint Language Models for DEL Protein Binder Prediction](https://arxiv.org/abs/2611.00281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG for Alzheimer&#x27;s Disease Detection](https://arxiv.org/abs/2608.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demographic-Guided Representation Learning with Diagnostic Consistency for Multi-Label Fundus Classification](https://arxiv.org/abs/2612.17882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

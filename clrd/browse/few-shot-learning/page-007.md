@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On-Chip Learning via Transformer In-Context Learning](https://doi.org/10.1109/aicas64808.2025.11173092) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning](https://arxiv.org/abs/2501.16720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://doi.org/10.1109/wcnc61545.2025.10978447) | 2025 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compressing Lengthy Context With UltraGist](https://arxiv.org/abs/2405.16635) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistency Based Weakly Self-Supervised Learning for Human Activity Recognition with Wearables](https://arxiv.org/abs/2408.07282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods](https://arxiv.org/abs/2410.17222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware SQL Error Correction Using Few-Shot Learning -- A Novel Approach Based on NLQ, Error, and SQL Similarity](https://arxiv.org/abs/2410.09174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

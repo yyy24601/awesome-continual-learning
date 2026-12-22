@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport](https://arxiv.org/abs/2602.07235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A reduced-order model for parametrized Optimal Transport problems](https://arxiv.org/abs/2604.09325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A reduction of the area law for three-dimensional SU(3) lattice Yang–Mills theory to a single-link transport bound, with numerical evidence up to β_W ≈ 2](https://doi.org/10.5281/zenodo.25462461) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Review of Recommendation Methods for Item Cold Start](https://doi.org/10.70267/cai.v3n7.121143) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence](https://arxiv.org/abs/2610.22139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Riemannian Approach to Low-Rank Optimal Transport](https://arxiv.org/abs/2606.12120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +28,7 @@
 | [Assessing and Improving the Representativeness of Code Generation Benchmarks Using Knowledge Units (KUs) of Programming Languages -- An Empirical Study](https://arxiv.org/abs/2601.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing LLM Reliability on Temporally Recent Open-Domain Questions](https://arxiv.org/abs/2602.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRA-Net: Anatomy-Specific Transfer and Representation Alignment for Drug-Induced Sleep Endoscopy Segmentation](https://arxiv.org/abs/2607.21370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Deep Learning in Medical Image Analysis Adaptation at Test Time: A Summary of a Decade of Research](https://doi.org/10.26706/ijceae.7.5.20261028) | 2026 | International Journal of Computational and Electronic Aspects in Engineering | — | — | Metadata verified | metadata_api |
 | [Asymptotic transportation cost of the optimal matching subject to different boundary conditions](https://arxiv.org/abs/2611.17066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asynchronous Joint Distribution Alignment: A New Domain Confusion Mechanism for Fault Transfer Diagnosis](https://doi.org/10.1109/tmech.2026.3669233) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
 | [A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models](https://arxiv.org/abs/2609.04409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,6 +101,7 @@
 | [Beyond Transport Cost: Routing Differences between Flow Matching and Optimal Transport](https://arxiv.org/abs/2610.05921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bid--Ask Martingale Optimal Transport](https://arxiv.org/abs/2603.24605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bidirectional value-of-information brain MRI surveillance for breast cancer CNS metastasis under missing modalities](https://doi.org/10.5281/zenodo.25440505) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Big data-driven intelligent student data governance framework with heterogeneous ensemble learning and closed-loop decision-making](https://doi.org/10.1117/12.3142732) | 2026 | Unknown | — | — | Metadata verified | — |
 | [BindCLIP: One Balanced Coupling For Compositional Vision Language Scoring](https://arxiv.org/abs/2609.23717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2603.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Block-Wise Differentiable Sinkhorn Attention: Tail-Refinement Gradients with a Gap-Aware Dustbin Bridge](https://arxiv.org/abs/2605.08123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +137,7 @@
 | [Can Optimal Transport Improve Federated Inverse Reinforcement Learning?](https://arxiv.org/abs/2601.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacitated Spatiotemporal Matching](https://arxiv.org/abs/2603.14226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting](https://arxiv.org/abs/2606.26754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPA-Net: Class-Conditional Adversarial Alignment with Meta Regularization for Unsupervised Bearing Fault Diagnosis Under Variable Operating Conditions](https://doi.org/10.3390/s26247878) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [CAP-IQA: Context-Aware Prompt-Guided CT Image Quality Assessment](https://arxiv.org/abs/2601.01613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARDEA: Auditable Reasoning Grounded in Spatial Evidence for End-to-End Coronary Angiography Interpretation](https://arxiv.org/abs/2609.06931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion](https://arxiv.org/abs/2602.19140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Composable Parametric Demographic Injection for Values Survey Simulation](https://arxiv.org/abs/2610.23867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational and Statistical Guarantees of the c-Rectified flow](https://arxiv.org/abs/2608.02487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computing All Optimal Partial $p$-Wasserstein Matchings on the Line](https://arxiv.org/abs/2608.18875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Flow Matching for Continuous Anomaly Detection in Autonomous Driving on a Manifold-Aware Spectral Space](https://arxiv.org/abs/2602.17586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Neural Optimal Transport for Predicting Cellular Phenotypes from Molecular Structure](https://arxiv.org/abs/2608.14293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Normalizing Flows for Forward and Backward Joint State and Parameter Estimation](https://doi.org/10.1615/jmachlearnmodelcomput.2026063312) | 2026 | Journal of Machine Learning for Modeling and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conditional Optimal Transport and Triangular Maps for Imitation Learning](https://arxiv.org/abs/2611.19815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional optimal transport with mean-variance constraints](https://arxiv.org/abs/2612.13787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Sampling via Wasserstein Autoencoders and Triangular Transport](https://arxiv.org/abs/2604.02644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

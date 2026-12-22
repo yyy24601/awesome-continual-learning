@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using Semi-Distributed Representations to Overcome Catastrophic Forgetting in Connectionist Networks](https://www.aaai.org/Papers/Symposia/Spring/1993/SS-93-06/SS93-06-007.pdf) | 1991 | In Proceedings of the 13th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
+| [Connectionist Models of Recognition Memory: Constraints Imposed by Learning and Forgetting Functions](https://europepmc.org/article/MED/2186426) | 1990 | Unknown | — | — | Candidate | — |
+| [Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0079742108605368) | 1989 | Unknown | — | — | Candidate | — |
+| [The ART of Adaptive Pattern Recognition by a Self-Organizing Neural Network](https://ieeexplore.ieee.org/document/33) | 1988 | Computer | — | — | Candidate | curated_label |
+| [How Does a Brain Build a Cognitive Code?](https://psycnet.apa.org/record/1980-06768-001) | 1980 | Psychological Review | — | — | Candidate | curated_label |
+| [&#91;&#42;&#42;ACL&#x27;25 Workshop&#42;&#42;&#93; Temporal information retrieval via time-specifier model merging](https://aclanthology.org/2025.knowllm-1.1) | Unknown | Unknown | — | — | Candidate | — |
+| [Amuro &amp; Char: Analyzing the Relationship between Pre-Training and Fine-Tuning of Large Language Models](https://arxiv.org/abs/2408.06663) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Aurora-M: The First Open Source Multilingual Language Model Red-teamed according to the U.S. Executive Order](https://arxiv.org/abs/2404.00399) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bottom-Up Skill Discovery from Unsegmented Demonstrations for Long-Horizon Robot Manipulation (RAL2022) ⚠️](https://arxiv.org/abs/2109.13779) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [&#96;Coil&#96;: Co-Transport for Class-Incremental Learning. ACM MM2021](https://arxiv.org/abs/2107.12654) | Unknown | ACM MM2021 | — | — | Conflict | curated_label |
+| [Continual Memorization of Factoids in Large Language Models](https://arxiv.org/abs/2411.07175) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Copf: Continual learning human preference through optimal policy fitting](https://arxiv.org/abs/2310.15694) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decouple knowledge from parameters for plug-and-play language modeling](https://aclanthology.org/2023.findings-acl.901/) | Unknown | Unknown | — | — | Candidate | — |
+| [Demystifying Forgetting in Language Model Fine-Tuning with Statistical Analysis of Example Associations](https://arxiv.org/abs/2406.14026) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [⭐ DesCLIP: Robust Continual Adaptation via General Attribute Descriptions for Pretrained Vision-Language Models](https://arxiv.org/abs/2502.00618) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Dynamic Contrastive Skill Learning with State-Transition Based Skill Clustering and Dynamic Length Adjustment](https://openreview.net/forum?id=8egnwady4b) | Unknown | Unknown | — | — | Candidate | — |
 | [ELLE: Efficient Lifelong Pre-training for Emerging Data (ACL 2022 Findings)](https://arxiv.org/abs/2203.06311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [&#91;&#42;&#42;EMNLP&#x27;25 Findings&#42;&#42;&#93; MRAG: A modular retrieval framework for time-sensitive question answering](https://aclanthology.org/2025.findings-emnlp.167) | Unknown | Unknown | — | — | Candidate | — |

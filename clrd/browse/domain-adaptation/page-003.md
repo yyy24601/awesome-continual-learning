@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation](https://doi.org/10.1007/s11042-026-21994-0) | 2026 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UP2D: Uncertainty-aware Progressive Pseudo-label Denoising for Source-Free Domain Adaptive Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.132659) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When Financial Fine-tuning Fails: A Three-Level Detectability Analysis of Numerical Hallucination in Domain-Adapted Language Models](https://doi.org/10.1016/j.neucom.2026.135011) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [X-SpindleFormer: An attention-guided hybrid CNN–transformer framework for explainable sleep spindle segmentation](https://doi.org/10.1016/j.neucom.2026.136006) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [A review of advancements in low-light image enhancement using deep learning](https://doi.org/10.1016/j.neucom.2025.131052) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -19,6 +22,7 @@
 | [Domain-Adapted Power Curve for Cross-Farm Applications](https://doi.org/10.1016/j.renene.2026.126796) | 2027 | Renewable Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Scientific Crop Imagery to Agronomic Reasoning: A Multimodal LLM Benchmark for Plant Phenotyping](https://doi.org/10.1016/j.compag.2026.112672) | 2027 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STRADAViT: Self-Supervised Domain Adaptation of Vision Transformer Backbones for Radio Astronomy](https://doi.org/10.1016/j.ascom.2026.101213) | 2027 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [01xianyi/BULL-KDD2027: BULL v1.0.0 — KDD 2027 Official Release](https://doi.org/10.5281/zenodo.25469636) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2611.03588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Cell Morphology--Clinical Text Contrastive Learning with Voxel Swin Transformer and Finding Encoder Domain-Adaptation](https://arxiv.org/abs/2611.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +76,7 @@
 | [Agents Should Replace Narrow Predictive AI as the Orchestrator in 6G AI-RAN](https://arxiv.org/abs/2605.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgriGov: A Structured Multilingual Dataset Curation for Indian Government Schemes for Farmers](https://arxiv.org/abs/2606.08272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A High-Resolution UAV Benchmark Dataset and Baseline Evaluation for Teak Crown Segmentation in Western Ghats Tropical Forests](https://arxiv.org/abs/2611.30888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A hospital-agnostic vision foundation model for coronary vessel segmentation and stenosis assessment on invasive coronary angiography](https://doi.org/10.3389/fcvm.2026.1919994) | 2026 | Frontiers in Cardiovascular Medicine | — | — | Metadata verified | metadata_api |
 | [A Human-Machine Hybrid Knowledge Recommendation Algorithm for Agriculture Based on Domain-Adaptive Large Language Models and Context-Aware Feature Fusion](https://doi.org/10.3390/app162412551) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [A hybrid multi-skip CNN–Transformer framework with CORAL-based domain adaptation for cross-domain and multi-source fault diagnosis with industrial validation](https://doi.org/10.1038/s41598-026-77132-1) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [AIDA-ReID: Adaptive Intermediate Domain Adaptation for Generalizable and Source-Free Person Re-Identification](https://arxiv.org/abs/2605.00111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +119,7 @@
 | [Are LLMs Ready for Conflict Monitoring? Empirical Evidence from West Africa](https://arxiv.org/abs/2605.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration?](https://arxiv.org/abs/2604.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Researcher&#x27;s Guide to Empirical Risk Minimization](https://arxiv.org/abs/2602.21501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Robust Unsupervised Domain Adaptation Framework for Medical Image Classification Using RKHS-MMD](https://arxiv.org/abs/2605.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Robust Unsupervised Domain Adaptation Framework for Medical Image Classification Using RKHS-MMD](https://doi.org/10.1007/978-3-032-48949-4_21) | 2026 | Communications in Computer and Information Science | — | — | Metadata verified | metadata_api |
 | [Arti-JEPA: Adapting Video World Model to Real-Time MRI of the Vocal Tract for Speech-Production Analysis](https://arxiv.org/abs/2609.09757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](https://arxiv.org/abs/2601.07160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASDA: Automated Skill Distillation and Adaptation for Financial Reasoning](https://arxiv.org/abs/2603.16112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Can LoRA Fusion Support Cross-Domain Tasks in Cloud-Edge Collaboration?](https://arxiv.org/abs/2605.23913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Multimodal Large Language Models Understand OCT?](https://arxiv.org/abs/2607.16609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [cantnlp@DravidianLangTech 2026: organic domain adaptation improves multi-class hope speech detection in Tulu](https://arxiv.org/abs/2605.09795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Vision-Language Models Understand Construction Workers? An Exploratory Study](https://doi.org/10.1109/access.2026.3661520) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training](https://arxiv.org/abs/2603.06610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cataract-LMM Large-Scale Multi-Source Multi-Task Benchmark for Deep Learning in Surgical Video Analysis](https://doi.org/10.1038/s41597-026-07464-0) | 2026 | Scientific Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CataractSAM-2: A Domain-Adapted Model for Anterior Segment Surgery Segmentation and Scalable Ground-Truth Annotation](https://arxiv.org/abs/2603.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAT-Free: Calibration-, Annotation-, and Target-Training-Free Multi-View BEV Pedestrian Detection and Tracking](https://arxiv.org/abs/2609.34302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection](https://arxiv.org/abs/2504.04517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Cross-View Geo-Localization Generalization via Global-Local Consistency and Geometric Equivariance](https://arxiv.org/abs/2509.20684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Distribution and Label Consistency for Graph Out-of-Distribution Generalization](https://arxiv.org/abs/2501.04102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Latent Computation in Transformers with Latent Tokens](https://arxiv.org/abs/2505.12629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Learnable Descriptive Convolutional Vision Transformer for Face Anti-Spoofing](https://arxiv.org/abs/2503.22936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Transformers for Generalizable First-Order Logical Entailment](https://arxiv.org/abs/2501.00759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enriching Patent Claim Generation with European Patent Dataset](https://arxiv.org/abs/2505.12568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entailed Opinion Matters: Improving the Fact-Checking Performance of Language Models by Relying on their Entailment Ability](https://arxiv.org/abs/2505.15050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EReLiFM: Evidential Reliability-Aware Residual Flow Meta-Learning for Open-Set Domain Generalization under Noisy Labels](https://arxiv.org/abs/2510.12687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations](https://arxiv.org/abs/2502.13310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Mitosis detection in domain shift scenarios: a Mamba-based approach](https://arxiv.org/abs/2508.21033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Experts for Personalized and Semantic-Aware Next Location Prediction](https://arxiv.org/abs/2505.24597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Shape-Experts (MoSE): End-to-End Shape Dictionary Framework to Prompt SAM for Generalizable Medical Segmentation](https://arxiv.org/abs/2504.09601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MME-RAG: Multi-Manager-Expert Retrieval-Augmented Generation for Fine-Grained Entity Recognition in Task-Oriented Dialogues](https://arxiv.org/abs/2511.12213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMOC: Self-Supervised EEG Emotion Recognition Framework with Multi-Model Online Collaboration](https://arxiv.org/abs/2507.03977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mocap-2-to-3: Multi-view Lifting for Monocular Motion Recovery with 2D Pretraining](https://arxiv.org/abs/2503.03222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modality-Balanced Collaborative Distillation for Multi-Modal Domain Generalization](https://arxiv.org/abs/2511.20258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling Professionalism in Expert Questioning through Linguistic Differentiation](https://arxiv.org/abs/2507.20249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mod $p$ Poincaré duality for $p$-adic period domains](https://arxiv.org/abs/2512.25029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MolmoAct: Action Reasoning Models that can Reason in Space](https://arxiv.org/abs/2508.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

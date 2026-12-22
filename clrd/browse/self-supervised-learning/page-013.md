@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [You Don&#x27;t Need Strong Assumptions: Visual Representation Learning via Temporal Differences](https://arxiv.org/abs/2606.15956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Your Self-Supervised Projection Head Captures Object Co-Occurrence Statistics](https://arxiv.org/abs/2610.23915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZAYAN: Disentangled Contrastive Transformer for Tabular Remote Sensing Data](https://arxiv.org/abs/2604.27606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations](https://arxiv.org/abs/2611.09880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Day Malware Detection via Self-Supervised Learning](https://doi.org/10.55041/ijcope.ngtdac.096) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
+| [ZeroR@CHiPSAL 2026: Two-Stage Vision-Language Adaptation with Contrastive Learning for Nepali Meme Classification](https://doi.org/10.63317/5nypaugdk6kz) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Zero-Shot Adaptation to Robot Structural Damage via Natural Language-Informed Kinodynamics Modeling](https://arxiv.org/abs/2602.12385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Tweet-Level Stance Detection Enhanced by External Knowledge and Reflective Chain-of-Thought Reasoning](https://arxiv.org/abs/2606.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$λ$-JEPA Spectral Anti-Collapse Regularization for Self-Supervised Learning](https://arxiv.org/abs/2609.35288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Автоматичне вилучення ключових слів для систем агрегування наукових публікацій: підхід на основі багатомовний ретривер на основі тонко двоенкодерної архітектури](https://doi.org/10.36910/6775-2524-0560-2026-65-22) | 2026 | COMPUTER-INTEGRATED TECHNOLOGIES: EDUCATION, SCIENCE, PRODUCTION | — | — | Metadata verified | metadata_api |
 | [2-Tier SimCSE: Elevating BERT for Robust Sentence Embeddings](https://arxiv.org/abs/2501.13758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Securing Contrastive mmWave-based Human Activity Recognition against Adversarial Label Flipping](https://doi.org/10.1145/3643833.3656123) | 2024 | Proceedings of the 17th ACM Conference on Security and Privacy in Wireless and Mobile Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-supervised Learning for Human Activity Recognition Using 700,000 Person-days of Wearable Data](https://doi.org/10.1038/s41746-024-01062-3) | 2024 | npj Digital Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards evolution of Deep Neural Networks through contrastive Self-Supervised learning](https://arxiv.org/abs/2406.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Self-Supervised Pose Estimation Approach for Construction Machines](https://doi.org/10.1007/978-3-031-47966-3_31) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Asymmetric Patch Sampling for Contrastive Learning](https://arxiv.org/abs/2306.02854) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extracting Training Data from Diffusion Models](https://arxiv.org/abs/2301.13188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fact-Preserved Personalized News Headline Generation](https://doi.org/10.1109/icdm58522.2023.00197) | 2023 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inter-Instance Similarity Modeling for Contrastive Learning](https://arxiv.org/abs/2306.12243) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PonderV2: Pave the Way for 3D Foundation Model with A Universal Pre-training Paradigm](https://arxiv.org/abs/2310.08586) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

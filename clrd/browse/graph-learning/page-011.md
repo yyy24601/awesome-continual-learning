@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning](https://arxiv.org/abs/2612.08859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PaletteSim: Fast Multi-Engine Neural Simulation](https://arxiv.org/abs/2611.38697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallelizing Node-Level Explainability in Graph Neural Networks](https://arxiv.org/abs/2601.04807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallel Noising in Neural Markov Logic Networks](https://arxiv.org/abs/2607.19126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Domain Adaptation of Physics-Informed Self-Attention based GNNs for AC Power Flow Prediction](https://arxiv.org/abs/2602.18227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ParasGB: A Graph Benchmark Suite for Parasitic Estimation on AMS Circuits](https://arxiv.org/abs/2607.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Particle Identification Studies using a Highly Granular Crystal Electromagnetic Calorimeter](https://arxiv.org/abs/2611.21011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Path-Based Gradient Boosting for Graph-Level Prediction](https://arxiv.org/abs/2605.08102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [path_boost: A Python Package for Interpretable Graph-Level Prediction using Path-Based Gradient Boosting](https://arxiv.org/abs/2607.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Path Laplacian Encodings for Directed Graphs](https://arxiv.org/abs/2610.04657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PathMoG: A Pathway-Centric Modular Graph Neural Network for Multi-Omics Survival Prediction](https://arxiv.org/abs/2604.24371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patients-like-me: A Variational LM--GNN Framework for Explainable Clinical Prediction](https://arxiv.org/abs/2608.04193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pattern-Aware Graph Neural Networks for Handling Missing Data](https://doi.org/10.1109/aaiml67890.2026.11498101) | 2026 | International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -48,7 +58,7 @@
 | [Physics Informed Reinforcement Learning with Gibbs Priors for Topology Control in Power Grids](https://arxiv.org/abs/2604.01830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Inspired Heterogeneous Graph Neural Networks for Multi-band Radio Map Prediction](https://arxiv.org/abs/2612.21515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physiologically Informed Deep Learning: A Multi-Scale Framework for Next-Generation PBPK Modeling](https://arxiv.org/abs/2602.18472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PIANO: Path-Integral Adaptive Neural ODEs on Graphs](https://arxiv.org/abs/2612.29808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PIANO: Path-Integral Adaptive Neural ODEs on Graphs](https://arxiv.org/abs/2612.29808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PiGRAND: Physics-informed Graph Neural Diffusion for Intelligent Additive Manufacturing](https://arxiv.org/abs/2603.15194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PING: physics informed graph neural network for advection-diffusion processes with applications to solar power forecasting](https://doi.org/10.1016/j.ijforecast.2026.10.004) | 2026 | International Journal of Forecasting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [RelAgent: LLM Agents as Data Scientists for Relational Learning](https://arxiv.org/abs/2605.07840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReLaGS: Relational Language Gaussian Splatting](https://arxiv.org/abs/2603.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Database Data Lineage Ontology](https://arxiv.org/abs/2605.16068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relational Graph Modeling for Credit Default Prediction: Heterogeneous GNNs and Hybrid Ensemble Learning](https://arxiv.org/abs/2601.14633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relation-Aware Hierarchical Adaptive Graph Convolutional Network for Air-Route Demand Forecasting](https://doi.org/10.53941/tgina.2027.100006) | 2026 | Transactions on Graph Intelligence and Network Applications | — | — | Metadata verified | metadata_api |
-| [Relevant Walk Search for Explaining Graph Neural Networks](https://arxiv.org/abs/2605.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RelGT-AC: A Relational Graph Transformer for Autocomplete Tasks in Relational Databases](https://arxiv.org/abs/2606.03040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReLIC-SGG: Relation Lattice Completion for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2604.22546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Remedying Coarsening-Based GNN Training under Heterophily via Adaptive Complementary Enhancement](https://arxiv.org/abs/2607.21885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replication Failure and Trivial Baselines in Road-Level Crash Prediction](https://arxiv.org/abs/2609.35917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Report for NSF Workshop on AI for Electronic Design Automation](https://doi.org/10.1109/mcas.2026.3662307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representable but Unlearned: Encoding Rank and the Interaction-Prediction Floor](https://arxiv.org/abs/2609.36208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection](https://arxiv.org/abs/2612.27236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

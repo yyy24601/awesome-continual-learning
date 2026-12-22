@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Odyssey of the Fittest: Can Agents Survive and Still Be Good?](https://arxiv.org/abs/2502.05442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Theory and computation for structured variational inference](https://arxiv.org/abs/2511.09897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Sensitivity of Variational Bayesian Neural Network Performance to Hyperparameters](https://arxiv.org/abs/2509.20574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Use of Variational Inference for Lifetime Data with Spatial Correlations](https://arxiv.org/abs/2507.09559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tight Bounds for Jensen&#x27;s Gap with Applications to Variational Inference](https://doi.org/10.1145/3746252.3761065) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Gradient-adjusted underdamped Langevin dynamics for sampling](https://arxiv.org/abs/2410.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-based inference of abstract task representations for generalization in neural networks](https://arxiv.org/abs/2407.17356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-free variational learning with conditional mixture networks](https://arxiv.org/abs/2408.16429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Representation Learning via Causal Diffusion for Out-of-Distribution Recommendation](https://arxiv.org/abs/2408.00490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

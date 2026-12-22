@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Proxy to Certificate: Two-Sided Ollivier-Ricci Bounds from Balanced Forman Curvature](https://arxiv.org/abs/2603.13535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values](https://arxiv.org/abs/2612.04786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Rainfall to Road-Network Functionality: Transferable Graph Forecasting for Flood-Disrupted Transportation Networks](https://arxiv.org/abs/2610.14622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Short Histories to Long Futures: Horizon-Aware Graph Neural Networks for Long Horizon Forecasting](https://arxiv.org/abs/2605.29952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From WSIs to Bulk, Spatial and Single-Cell Transcriptomics via Multi-Scale Graph Neural Networks](https://arxiv.org/abs/2610.41692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FrontGI: Architecture-Aware Parallel GNN Inference on Chiplet-Based Multicore Systems](https://arxiv.org/abs/2610.34911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FROST: Accelerating Temporal Graph Neural Network Training via a Unified Multi-GPU Framework](https://doi.org/10.1145/3856345) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |
 | [froth: Superbubble identification with graph neural networks](https://arxiv.org/abs/2612.26627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSX: Message Flow Sensitivity Enhanced Structural Explainer for Graph Neural Networks](https://arxiv.org/abs/2601.14730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F\textsuperscript{2}LP-AP: Fast \&amp; Flexible Label Propagation with Adaptive Propagation Kernel](https://arxiv.org/abs/2604.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Graph Neural Networks for Misinformation Detection: Performance-Efficiency Trade-offs](https://arxiv.org/abs/2604.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for Predicting Solvability of Finite Groups](https://arxiv.org/abs/2606.07619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for Resource Allocation in Integrated Sensing and Communication](https://arxiv.org/abs/2611.07277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks for RFID-Based Spatial Geometry Inference in Spatial AI Systems](https://arxiv.org/abs/2607.10822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph neural networks for sampling-invariant embeddings of organized signal sets](https://arxiv.org/abs/2609.35934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks for Scalable and Transferable Node Centrality Approximation](https://arxiv.org/abs/2607.09372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks for Semi-Supervised Image Classification with Multi-Feature Aggregation](https://doi.org/10.5753/jbcs.2026.5880) | 2026 | Journal of the Brazilian Computer Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GRAPH NEURAL NETWORKS FOR SENSOR-LEVEL DAMAGE LOCALIZATION IN IRREGULAR REINFORCED CONCRETE BUILDINGS USING SPARSE VIBRATION MEASUREMENTS](https://doi.org/10.5281/zenodo.25080586) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Graph Neural Networks for the Graphical Bootstrap](https://doi.org/10.5281/zenodo.21156571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks in the Wilson Loop Representation of Abelian Lattice Gauge Theories](https://doi.org/10.1103/9lf3-7p6p) | 2026 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

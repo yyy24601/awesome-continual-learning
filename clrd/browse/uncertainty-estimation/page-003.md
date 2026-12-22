@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Two-Step Spatio-Temporal Framework for Turbine-Height Wind Estimation at Unmonitored Sites from Sparse Meteorological Data](https://arxiv.org/abs/2602.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Audited Conformal Prediction for Classification under Unknown Distribution Shift](https://arxiv.org/abs/2606.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Evaluation Framework for Trustworthy Large Language Models, Agentic AI, and Multimodal Systems](https://arxiv.org/abs/2609.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Hierarchical Multi-Task Multi-Fidelity Framework for Data-Efficient Surrogate Modeling in Manufacturing](https://arxiv.org/abs/2603.09842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +22,7 @@
 | [A variational framework for Bayesian inversion in moving boundary Darcy flow](https://arxiv.org/abs/2608.05317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Variational Latent-Space Framework for Uncertainty-Aware Spectral Image Emulation](https://arxiv.org/abs/2603.21911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AVCG: A Generalized Variational Framework for Counterfactual Generation under Hypothesis Distributions](https://arxiv.org/abs/2609.07917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Average coverage is not enough: worst-class conformal coverage in federated IoT intrusion detection under non-IID data and differential privacy](https://doi.org/10.5281/zenodo.25492951) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Aware of Being Unaware: Are Artificial Intelligence Systems Conscious?](https://doi.org/10.5281/zenodo.25300936) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://doi.org/10.1109/access.2026.3748381) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -106,6 +109,7 @@
 | [Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty](https://arxiv.org/abs/2612.23997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Centric Clip-Budgeted Active Learning for Temporal Action Segmentation](https://arxiv.org/abs/2604.15173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain-PACE: A Deep Siamese MRI Framework for Modelling Longitudinal Brain Acceleration](https://arxiv.org/abs/2609.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain Tumor MRI Classification Under Dataset Shift: Patient-Level Reliability and Selective Prediction](https://doi.org/10.17605/osf.io/wsjba) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Breaking Diversity Collapse in Spiking Pseudo-Ensembles for Efficient OOD Detection in Remote Sensing](https://arxiv.org/abs/2608.01090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients](https://arxiv.org/abs/2603.03007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation](https://arxiv.org/abs/2603.19396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,6 +135,7 @@
 | [Calibrating the Evaluator: Does Probability Calibration Mitigate Preference Coupling in LLM Agent Feedback Loops?](https://arxiv.org/abs/2606.31371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating the Uncertainty of Self-Supervised Monocular Depth without Labels](https://arxiv.org/abs/2611.19188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks](https://arxiv.org/abs/2611.16821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration-Aware Monitoring of Churn Prediction Models Under Distribution Shift](https://doi.org/10.3390/info17121313) | 2026 | Information | — | — | Metadata verified | metadata_api |
 | [Calibration-First Cross-Cohort Multimodal Temporal Learning for Transferable Asthma-Risk Forecasting](https://arxiv.org/abs/2609.35795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,6 +194,7 @@
 | [CLUE: Correlated Latent Uncertainty for Single-Pass Deep Uncertainty Estimation](https://arxiv.org/abs/2612.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster Frequency Conformal Prediction for Local Coverage](https://arxiv.org/abs/2605.24872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCopula: Conformal Calibration and Copula Aggregation for Reliable Renewable Energy Forecasting](https://arxiv.org/abs/2602.02583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code and data for &quot;Seasonal and conditional coverage of conformal prediction intervals for gridded daily solar irradiation in five Turkish cities&quot;](https://doi.org/10.5281/zenodo.25463537) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code and validation data for geographical transferability and conformal uncertainty of groundwater contaminant predictions in the Middle Benue Trough, Nigeria](https://doi.org/10.5281/zenodo.25432209) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CODE: Cross-Modal Calibration and Dynamic Suppression for Open World Object Detection](https://doi.org/10.1145/3767308.3836545) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Code for: Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening](https://doi.org/10.5281/zenodo.25361598) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [Code for &quot;Rapid deployment of rooftop photovoltaics and its thermal effects across Chinese cities&quot;](https://doi.org/10.5281/zenodo.25096120) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code, frozen protocol, and results for: Forecaster-dependent reliability of conformal prediction for zero-inflated HVAC thermal loads: the role of operating-state calibration under temporal distribution shifts](https://doi.org/10.5281/zenodo.25406761) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code Is More Than Text: Uncertainty Estimation for Code Generation](https://arxiv.org/abs/2606.09577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Code-MUE: Measuring Code LLMs&#x27; Uncertainty through Execution-based Semantic Interaction Graphs](https://doi.org/10.1145/3832276) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoE: Collaborative Entropy for Uncertainty Quantification in Agentic Multi-LLM Systems](https://arxiv.org/abs/2603.28360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-GLANCE: Uncertainty-Aware Active Perception for Heterogeneous Robot Teaming](https://arxiv.org/abs/2606.09919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies](https://arxiv.org/abs/2611.26855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [coherentSurv: Coherent Survival Modelling and Dynamic Forecasting for Recurrent and Terminal Events in R and Python](https://arxiv.org/abs/2611.32075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COINS: Any-Stage-Valid and Utility-Oriented Sequential Conformal Prediction](https://arxiv.org/abs/2609.07112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Domain Generalization in 3D Human Pose Estimation through Controllable Generative Augmentation](https://arxiv.org/abs/2605.12198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing lane detection performance using a two-stage warm-started bandit optimization framework](https://doi.org/10.1016/j.mlwa.2026.101087) | 2026 | Machine Learning with Applications | — | — | Metadata verified | metadata_api |
+| [Enhancing Prostate Cancer Segmentation for Multi-Domain Generalization using a novel Parallel-Route Coherent Mixup Regularization Training](https://arxiv.org/abs/2607.00370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Environment-Conditioned Tail Reweighting for Invariant Learning under Mixed Shifts](https://arxiv.org/abs/2601.22944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction](https://arxiv.org/abs/2612.23929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization](https://arxiv.org/abs/2608.11746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space](https://doi.org/10.5281/zenodo.20544025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Machine Learning-Enabled Wireless Power Transfer: A Task-Oriented Review of Structural Optimization, State and Parameter Estimation, and Adaptive Control](https://arxiv.org/abs/2610.30101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Fault Diagnosis and Condition Monitoring in Power Electronics: A Critical Review](https://doi.org/10.70267/ic-ccet.2026.25.235243) | 2026 | Exploring Science Academic Conference Series | — | — | Metadata verified | metadata_api |
 | [MAGneT-3D: Monocular and Domain-Generalizable Temporal 3D Detection](https://arxiv.org/abs/2608.14282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Magnification-Invariant Image Classification via Domain Generalization and Stable Sparse Embedding Signatures](https://arxiv.org/abs/2604.25817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Foresight Actionable: Repurposing Representation Alignment in World Action Models](https://arxiv.org/abs/2606.12217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding](https://arxiv.org/abs/2603.20739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation](https://arxiv.org/abs/2604.20286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

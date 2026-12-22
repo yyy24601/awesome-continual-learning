@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards evolution of Deep Neural Networks through contrastive Self-Supervised learning](https://arxiv.org/abs/2406.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Self-Supervised Pose Estimation Approach for Construction Machines](https://doi.org/10.1007/978-3-031-47966-3_31) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Asymmetric Patch Sampling for Contrastive Learning](https://arxiv.org/abs/2306.02854) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extracting Training Data from Diffusion Models](https://arxiv.org/abs/2301.13188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fact-Preserved Personalized News Headline Generation](https://doi.org/10.1109/icdm58522.2023.00197) | 2023 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Inter-Instance Similarity Modeling for Contrastive Learning](https://arxiv.org/abs/2306.12243) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PonderV2: Pave the Way for 3D Foundation Model with A Universal Pre-training Paradigm](https://arxiv.org/abs/2310.08586) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Audiovisual Representation Learning for Remote Sensing Data](https://doi.org/10.1016/j.jag.2022.103130) | 2023 | International Journal of Applied Earth Observation and Geoinformation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Multimodal Learning: A Survey](https://arxiv.org/abs/2304.01008) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Contrastive Learning on Multimodal Transformer for Review Helpfulness Predictions](https://arxiv.org/abs/2211.03524) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Multimodal Machine Learning: A Survey and Taxonomy](https://arxiv.org/abs/1705.09406) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning by Learning to Count](https://arxiv.org/abs/1708.06734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Deep Reinforcement Learning with Generalized Computation Graphs for Robot Navigation](https://arxiv.org/abs/1709.10489) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised learning of visual features through embedding images into text topic spaces](https://arxiv.org/abs/1705.08631) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Visual Planning with Temporal Skip Connections](https://arxiv.org/abs/1710.05268) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Contrastive Networks: Self-Supervised Learning from Video](https://arxiv.org/abs/1704.06888) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transitive Invariance for Self-supervised Visual Representation Learning](https://arxiv.org/abs/1708.02901) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Learning of Depth and Ego-Motion from Video](https://arxiv.org/abs/1704.07813) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Learning of Long-Term Motion Dynamics for Videos](https://arxiv.org/abs/1701.01821) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Machine Translation Using Monolingual Corpora Only](https://arxiv.org/abs/1711.00043) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Iterative NLP Query Refinement for Enhancing Domain-Specific Information Retrieval: A Case Study in Career Services](https://arxiv.org/abs/2412.17075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jump Starting Bandits with LLM-Generated Prior Knowledge](https://arxiv.org/abs/2406.19317) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language Model Can Do Knowledge Tracing: Simple but Effective Method to Integrate Language Model and Knowledge Tracing Task](https://arxiv.org/abs/2406.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LASSE: Learning Active Sampling for Storm Tide Extremes in Non-Stationary Climate Regimes](https://arxiv.org/abs/2501.00149) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lattice piecewise affine approximation of explicit model predictive control with application to satellite attitude control](https://arxiv.org/abs/2403.13601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LEARN: An Invex Loss for Outlier Oblivious Robust Online Optimization](https://arxiv.org/abs/2408.06297) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learner Attentiveness and Engagement Analysis in Online Education Using Computer Vision](https://arxiv.org/abs/2412.00429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-Based Intermittent CSI Estimation with Adaptive Intervals in Integrated Sensing and Communication Systems](https://arxiv.org/abs/2405.14724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Constrained Markov Decision Processes With Non-stationary Rewards and Constraints](https://arxiv.org/abs/2405.14372) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning in Budgeted Auctions with Spacing Objectives](https://doi.org/10.1145/3736252.3742512) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Minimum Linear Arrangement of Cliques and Lines](https://doi.org/10.1109/icdcs60910.2024.00025) | 2024 | IEEE 44th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Optimal Stable Matches in Decentralized Markets with Unknown Preferences](https://arxiv.org/abs/2409.04669) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Style Identification Using Semi-Supervised Self-Taught Labeling](https://doi.org/10.1109/tlt.2024.3358864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Symbolic Task Representation from a Human-Led Demonstration: A Memory to Store, Retrieve, Consolidate, and Forget Experiences](https://arxiv.org/abs/2404.10591) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Cover: Online Learning and Optimization with Irreversible Decisions](https://arxiv.org/abs/2406.14777) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Defer in Congested Systems: The AI-Human Interplay](https://arxiv.org/abs/2402.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning with Adaptive Conservativeness for Distributionally Robust Optimization: Incentive Design for Voltage Regulation](https://arxiv.org/abs/2408.02765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Stochastic Gradient Descent with Adaptive Data](https://arxiv.org/abs/2410.01195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic models for online optimization](https://arxiv.org/abs/2411.19056) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Online Optimization for Cyber-Physical and Robotic Systems](https://arxiv.org/abs/2404.05318) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Strategic Usage in a Multi-Learner Setting](https://arxiv.org/abs/2401.16422) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreamBench: Towards Benchmarking Continuous Improvement of Language Agents](https://arxiv.org/abs/2406.08747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Prediction in Online Learning](https://arxiv.org/abs/2406.12366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Targeted aspect-based emotion analysis to detect opportunities and precaution in financial Twitter messages](https://doi.org/10.1016/j.eswa.2023.119611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Benefit of Being Bayesian in Online Conformal Prediction](https://arxiv.org/abs/2410.02561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Dimension of Self-Directed Learning](https://arxiv.org/abs/2402.13400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The D-Subspace Algorithm for Online Learning over Distributed Networks](https://arxiv.org/abs/2410.21320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Illusion of Collusion](https://arxiv.org/abs/2411.16574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Impact of Virtual Achievements on Online Learning Applications](https://arxiv.org/abs/2409.05877) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The SMART approach to instance-optimal online learning](https://arxiv.org/abs/2402.17720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Series Forecasting and Sequence Learning Using Memristor-based Reservoir System](https://arxiv.org/abs/2405.13347) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Spend or to Gain: Online Learning in Repeated Karma Auctions](https://doi.org/10.5555/3709347.3743542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards a Digital Twin Framework in Additive Manufacturing: Machine Learning and Bayesian Optimization for Time Series Process Optimization](https://arxiv.org/abs/2402.17718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards An Online Incremental Approach to Predict Students Performance](https://arxiv.org/abs/2407.10256) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

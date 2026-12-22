@@ -137,6 +137,7 @@
 | [AI Powered Attentiveness Monitor and Video Transcriber](https://doi.org/10.1201/9781042049844-37) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [A Koopman--Polynomial Chaos Framework for SMPC of Nonlinear Stochastic Processes](https://arxiv.org/abs/2610.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Linear Matching Bandit Approach to Online Multi-Human Multi-Robot Teaming](https://arxiv.org/abs/2606.29221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Allied Health Professionals’ Appraisal of Online Training to Support Exercise Prescription in Multiple Sclerosis: A Qualitative Study](https://doi.org/10.7224/1537-2073.2026-028) | 2026 | International Journal of MS Care | — | — | Metadata verified | metadata_api |
 | [Almost sure null bankruptcy of testing-by-betting strategies](https://arxiv.org/abs/2602.08888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mathematical Programming Approach to Computing and Learning Berk--Nash Equilibria in Infinite-Horizon MDPs](https://arxiv.org/abs/2603.13641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Memory Efficient Unified Algorithm for Online Learning of Linear Dynamical Systems](https://arxiv.org/abs/2607.02050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,6 +186,7 @@
 | [Augur: An Online Learning-based Hardware Data Prefetcher using Reservoir Computing](https://arxiv.org/abs/2611.10929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AUGUSTE: Online-Learning dApp for Predictive URLLC Scheduling](https://doi.org/10.1109/milcom67113.2026.11820190) | 2026 | IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | metadata_api |
 | [A Universal Policy Wrapper With Guarantees](https://doi.org/10.1109/access.2026.3747895) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Autistic students and online higher education: an investigation into equity and inclusion within a non-autistic majority group paradigm](https://doi.org/10.21954/ou.ro.00113354) | 2026 | Open Research Online (The Open University) | — | — | Metadata verified | metadata_api |
 | [Autodeleveraging as Online Learning](https://arxiv.org/abs/2602.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous atomistic-continuum coupling through uncertainty-aware active learning](https://doi.org/10.1007/s41939-026-01283-x) | 2026 | Multiscale and Multidisciplinary Modeling, Experiments and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Bet Imaginatively, not Historically in Independent-Data Sequential Testing](https://arxiv.org/abs/2611.15456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Access: Enhancing Disability Inclusion in Open, Distance and e-Learning in Kenyan Higher Education: Literature Review](https://doi.org/10.37284/eajes.9.4.6647) | 2026 | East African Journal of Education Studies | — | — | Metadata verified | metadata_api |
 | [Beyond Decision Boundaries: Relational Geometry Attacks on Contrastive Embedding Manifolds](https://arxiv.org/abs/2608.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Monotonicity: Stochastic Online Optimization under Semi-Bandit Feedback](https://arxiv.org/abs/2611.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors](https://arxiv.org/abs/2606.25527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

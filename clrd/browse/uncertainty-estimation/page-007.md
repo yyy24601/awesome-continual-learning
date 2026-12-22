@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Judgment-Grounded Expansion for Peer Review Generation](https://arxiv.org/abs/2606.23233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Just how sure are you? Improving Verbalized Uncertainty Calibration in Medical VQA](https://arxiv.org/abs/2606.27023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: Photometric Catalog](https://arxiv.org/abs/2601.15956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jyothirmayi42421/AutoMitigate-LDDoS: AutoMitigate-LDDoS: An Uncertainty-Aware Deep Learning and Reinforcement Learning Framework for Low-Rate DDoS Detection and Mitigation](https://doi.org/10.5281/zenodo.25234717) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Kalman Linear Attention: Parallel Bayesian Filtering For Efficient Language Modelling and State Tracking](https://arxiv.org/abs/2602.10743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KappaPlace: Learning Hyperspherical Uncertainty for Visual Place Recognition via Prototype-Anchored Supervision](https://arxiv.org/abs/2605.19435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction](https://arxiv.org/abs/2612.12893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification](https://arxiv.org/abs/2611.29944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KG-SoftMAP: Soft Knowledge-Graph Priors for Bayesian Network Structure Learning from Sparse Discrete Data](https://arxiv.org/abs/2606.10358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KMM-CP: Practical Conformal Prediction under Covariate Shift via Selective Kernel Mean Matching](https://arxiv.org/abs/2603.26415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Know Before You Act: A Survey on Rethinking Epistemic Control in Autonomous Agents](https://doi.org/10.20944/preprints202612.1785.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Knowledge-Constrained Shape Optimization with a Mixture-of-Experts Neural Operator for High-Confidence Design](https://arxiv.org/abs/2607.09763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Manifold: A Riemannian Geometric Framework for Semantic Mapping and Geodesic Analysis of Scientific Literature](https://arxiv.org/abs/2606.05907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Koopman-Based Robust Model Predictive Control for Nonlinear Systems with Stochastic Intermittent Measurements](https://arxiv.org/abs/2609.02079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kriging via variably scaled kernels](https://doi.org/10.1016/j.enganabound.2026.106890) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Laplace Approximation for Bayesian Tensor Network Kernel Machines](https://arxiv.org/abs/2604.26673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-Scale Continuous Occupancy Mapping via Variance-Weighted Submap Joining](https://arxiv.org/abs/2606.10442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laser-Induced Breakdown Spectroscopy for Quantitative Analysis of Complex Geochemical Solid Matrices with Emphasis on Soils and Ores](https://doi.org/10.1080/10408347.2026.2759154) | 2026 | Critical Reviews in Analytical Chemistry | — | — | Metadata verified | metadata_api |
 | [LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs](https://arxiv.org/abs/2602.17535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models](https://arxiv.org/abs/2607.04332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD Detection for EEG-based Machine Learning in High-Risk Environments](https://arxiv.org/abs/2608.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson&#x27;s Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention](https://arxiv.org/abs/2612.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-vocabulary 3D object detection with promptable segmentation](https://arxiv.org/abs/2609.19358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis](https://doi.org/10.1145/3767308.3836169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Operator learning for the 2D incompressible Navier-Stokes equations: a conformal prediction approach in the data-scarce regime](https://arxiv.org/abs/2606.08654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Sampling Designs for Spatio-Temporal Prediction](https://arxiv.org/abs/2612.18430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Spatio-Temporal Decoupling for Bayesian Conformal Prediction](https://arxiv.org/abs/2605.00432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal training-conditional regret for online conformal prediction](https://arxiv.org/abs/2602.16537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimistic World Models: Efficient Exploration in Model-Based Deep Reinforcement Learning](https://arxiv.org/abs/2602.10044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimization-Embedded Active Multi-Fidelity Surrogate Learning for Multi-Condition Airfoil Shape Optimization](https://arxiv.org/abs/2603.17057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimization of Deep Learning Models for Radio Galaxy Classification](https://arxiv.org/abs/2601.04773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Labeling Resource Allocation for Prediction-Assisted Inference via OPAL](https://arxiv.org/abs/2606.03211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORCE: Order-Aware Alignment of Verbalized Confidence in Large Language Models](https://arxiv.org/abs/2605.12446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2611.13898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Order Selection and Forecasting in Long-Memory Functional Time Series](https://doi.org/10.25949/35349106) | 2026 | Macquarie University | — | — | Metadata verified | metadata_api |
-| [Overconfidence and Calibration in Medical VQA: Empirical Findings and Hallucination-Aware Mitigation](https://arxiv.org/abs/2604.02543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PACE: Planning-aware curvature regularization with exemptions for long-horizon planning](https://arxiv.org/abs/2612.25724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAC-style Bounds on the Conditional Validity of Conformal Predictors](https://arxiv.org/abs/2611.33023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ICLR 2024&#93; Energy-guided Entropic Neural Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2304.06094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ICLR 2024&#93; Federated Wasserstein Distance&#91;&#91;pdf](https://openreview.net/pdf?id=rsg1mvUahT) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Neural Optimal Transport with General Cost Functionals &#91;&#91;pdf](https://arxiv.org/abs/2205.15403) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ICLR 2024&#93; P^2OT: Progressive Partial Optimal Transport for Deep Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2401.09266) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ICLR 2024&#93; Revisiting Deep Audio-Text Retrieval Through the Lens of Transportation&#91;&#91;pdf](https://openreview.net/pdf?id=l60EM8md3t) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; SAN: Inducing Metrizability of GAN with Discriminative Normalized Linear Layer&#91;&#91;pdf](https://openreview.net/pdf?id=eiF7TU1E8E) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Transformer Fusion with Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=LjeqMvQpen) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Transport meets Variational Inference: Controlled Monte Carlo Diffusions&#91;&#91;pdf](https://openreview.net/pdf?id=PP1rudnxiW) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Unbalancedness in Neural Monge Maps Improves Unpaired Domain Translation&#91;&#91;pdf](https://openreview.net/pdf?id=2UnCj3jeao) | Unknown | Unknown | — | — | Candidate | — |
+| [ICML 2016&#93; Gromov-wasserstein averaging of kernel and distance matrices &#91;&#91;pdf](http://proceedings.mlr.press/v48/peyre16.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [ICML 2020&#93; Graph optimal transport for cross-domain alignment&#91;&#91;pdf](https://proceedings.mlr.press/v119/chen20e/chen20e.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [ICML 2021&#93; Sinkhorn label allocation: Semi-supervised classification via annealed self-training&#91;&#91;pdf](https://proceedings.mlr.press/v139/tai21a/tai21a.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [ICML 2021&#93; Unbalanced minibatch Optimal Transport; applications to Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/2103.03606) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ICML 2022&#93; Improving minibatch optimal transport via partial transportation &#91;&#91;pdf](https://arxiv.org/abs/2108.09645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ICML 2022&#93; Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering &#91;&#91;pdf](https://arxiv.org/abs/2205.11506) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [IJCAI 2018&#93; Semi-Supervised Optimal Transport for Heterogeneous Domain Adaptation&#91;&#91;pdf](https://www.ijcai.org/Proceedings/2018/0412.pdf) | Unknown | Unknown | — | — | Candidate | — |
 | [IJCAI 2020&#93; Evaluating Natural Language Generation via Unbalanced Optimal Transport&#91;&#91;pdf](https://www.ijcai.org/proceedings/2020/0516.pdf) | Unknown | Unknown | — | — | Candidate | — |

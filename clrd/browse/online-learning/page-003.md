@@ -4,7 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Monotonicity: Stochastic Online Optimization under Semi-Bandit Feedback](https://arxiv.org/abs/2611.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors](https://arxiv.org/abs/2606.25527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Retrieval: Scaffolding Children&#x27;s Online Learning](https://arxiv.org/abs/2609.15568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Spectrum: When Identical Spectra and Identical Functions Yield Different Neural Plasticity](https://doi.org/10.5281/zenodo.25503950) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Big data-driven intelligent scheduling and dynamic optimization algorithms for cultural digital resources](https://doi.org/10.1117/12.3136716) | 2026 | International Conference on Communication, Information, and Digital Technologies (CIDT) | — | — | Metadata verified | metadata_api |
 | [Black-Box Comparator-Adaptive Network Regret](https://arxiv.org/abs/2611.31032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +39,7 @@
 | [Commentary: From online learning to dementia care practice - evidence on digital training for formal caregivers](https://doi.org/10.1177/17449871261499286) | 2026 | Journal of research in nursing | — | — | Metadata verified | metadata_api |
 | [Compositional Online Learning for Multi-Objective System Co-Design](https://arxiv.org/abs/2604.22624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Online Learning for Semantic Data Processing Systems](https://arxiv.org/abs/2608.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COMPREHENSIVE ASSESSMENT OF THE IMPACT OF THE BLENDED LEARNING MODEL ON THE DEVELOPMENT OF LANGUAGE SKILLS IN SECONDARY SCHOOLS](https://doi.org/10.5281/zenodo.25483652) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Computationally Efficient Reinforcement Learning under Linear Bellman Completeness](https://arxiv.org/abs/2612.08768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computationally Tractable Robust Nonlinear Model Predictive Control using DC Programming](https://arxiv.org/abs/2602.01164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compute-Aware Submodular Online Learning in Open Multi-Agent Systems](https://arxiv.org/abs/2611.34211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -118,6 +122,7 @@
 | [Dynamic Quantum-Assisted Co-Design of Controller and Lyapunov Candidate Parameters for Nonlinear Systems](https://doi.org/10.1109/tcst.2026.3746627) | 2026 | IEEE Transactions on Control Systems Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamics and Convergences for Markov Coevolutionary Opinion Formation Games in Dynamic Social Networks](https://arxiv.org/abs/2607.05580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EARCP: Self-Regulating Coherence-Aware Ensemble Architecture for Sequential Decision Making -- Ensemble Auto-Regule par Coherence et Performance](https://arxiv.org/abs/2603.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Education](https://doi.org/10.1079/9781836997047.0010) | 2026 | CABI eBooks | — | — | Metadata verified | metadata_api |
 | [Educational impact of a structured online learning program on ethics-related outcomes in physiotherapy students: A quasi-experimental study](https://doi.org/10.1097/md.0000000000051871) | 2026 | Medicine | — | — | Metadata verified | metadata_api |
 | [Educational Influencers, Brand Trust, and Online Learning Apps Using Intent: The Role of Positive Attitude Mediation](https://doi.org/10.23960/e3j.v9.i1.156-166) | 2026 | Economic Education and Entrepreneurship Journal | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
@@ -146,6 +151,7 @@
 | [Event-triggered Control and Online Learning for Networked Systems under Computational Delays](https://arxiv.org/abs/2608.29576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact-Form Regret for Gradient Descent, Mirror Descent and Follow-the-Regularized-Leader](https://arxiv.org/abs/2609.09466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experiences of Bachelor of Science in Nursing (BSN) Students on Nursing Care Management (NCM) 104 Related Learning Experience (RLE)](https://doi.org/10.47772/ijriss.2026.101200230) | 2026 | International Journal of Research and Innovation in Social Science | — | — | Metadata verified | metadata_api |
 | [Experimental Demonstration of Online Learning-Based Concept Drift Adaptation for Failure Detection in Optical Networks](https://doi.org/10.1364/ofc.2026.m3a.7) | 2026 | Optical Fiber Communication Conference (OFC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining Online Learner Success Through Engagement and Persistence Behaviors: An Incremental Logistic Regression Approach](https://doi.org/10.6084/m9.figshare.35314927) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Explaining Week-to-Week Student Risk Changes in Online Learning: A Cross-Course Transition Attribution Framework](https://doi.org/10.3390/higheredu5040162) | 2026 | Trends in Higher Education | — | — | Metadata verified | metadata_api |
@@ -153,6 +159,8 @@
 | [Exploration and Online Transfer with Behavioral Foundation Models](https://arxiv.org/abs/2606.29980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploratory Experience Shapes the Geometry of Predictive Representations](https://arxiv.org/abs/2605.27929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Faculty Adoption and Use of Course Design Standards in Community Colleges](https://doi.org/10.13023/etd.2026.507) | 2026 | UKnowledge (University of Kentucky) | — | — | Metadata verified | metadata_api |
+| [Exploring Perspectives of Parents, Teachers, and Learners in Implementing Modular Instruction Amidst the COVID-19 Pandemic: A Case Study in the Philippine Basic Education](https://doi.org/10.83869/2984-6641.1013) | 2026 | Magister-Journal of Educational Research | — | — | Metadata verified | metadata_api |
+| [EXPLORING SERVICE QUALITY IN ONLINE LEARNING: A SCHOLARLY PERSPECTIVE FROM FISIP STUDENTS AT THE UNIVERSITY OF LAMPUNG](https://doi.org/10.25077/rk.10.2.147-155.2026) | 2026 | Jurnal Ranah Komunikasi (JRK) | — | — | Metadata verified | metadata_api |
 | [Exploring Students perceptions of their learning experience and self efficacy in physics online class with project based learning](https://arxiv.org/abs/2602.13251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the factors influencing continuous use intention of extracurricular e-learning among university students: An empirical study using the UTAUT framework](https://doi.org/10.1080/14703297.2026.2775024) | 2026 | Innovations in Education and Teaching International | — | — | Metadata verified | metadata_api |
 | [FACTOR: Counterfactual Training-Free Test-Time Adaptation for Open-Vocabulary Object Detection](https://arxiv.org/abs/2605.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +198,9 @@
 | [Generalized Pinsker Inequality for Bregman Divergences of Negative Tsallis Entropies](https://arxiv.org/abs/2602.05744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Prediction Set with Bandit Feedback](https://arxiv.org/abs/2611.20387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains](https://doi.org/10.21125/edulearn.2026.1177) | 2026 | EDULEARN Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative Engine Optimization (GEO) in online education: an 11.81-fold increase in brand mention rate in AI-generated answers — A case study of an educational organization in Russia, February–June 2026](https://doi.org/10.5281/zenodo.25477339) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://doi.org/10.1109/vtc2026-fall68024.2026.11758068) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GPU-Parallel Linearization Error Bounds for Real-Time Robust Optimal Control of Nonlinear and Neural Network Dynamics](https://arxiv.org/abs/2607.01203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Only Online Convex Optimization with a Single Quadratic Leader](https://arxiv.org/abs/2610.00190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-Variation Regret Bounds for Unconstrained Online Learning](https://arxiv.org/abs/2604.11151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.27079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games](https://arxiv.org/abs/2612.05186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grid-Aware Real-Time Dispatch of Microgrid with Generalized Energy Storage: A Prediction-Free Online Optimization Approach](https://doi.org/10.1109/tsg.2025.3627407) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hardware-Enabled Fuzzy Inference: Architectures, Platforms, and Emerging Trends](https://arxiv.org/abs/2608.04031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HARTS: A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models](https://arxiv.org/abs/2608.28158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning](https://arxiv.org/abs/2611.31884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA](https://doi.org/10.1007/978-3-032-25311-8_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heteroskedastic Signals in Budgeted LLM Verification: Structural Heterogeneity Limits Optimization Gains](https://arxiv.org/abs/2606.15841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

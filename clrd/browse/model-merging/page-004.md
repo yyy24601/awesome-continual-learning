@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Prompts Interact: Assessing Prompt Arithmetic for Deconfounding under Distribution Shift](https://arxiv.org/abs/2605.03096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Safe Models Merge into Danger: Exploiting Latent Vulnerabilities in LLM Fusion](https://arxiv.org/abs/2604.00627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Skills Meet Safety: Benchmarking and Characterizing the Adaptive Jailbreak Robustness of Skill-Merged LLMs](https://arxiv.org/abs/2608.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -135,7 +136,6 @@
 | [MedForge: Building Medical Foundation Models Like Open Source Software Development](https://arxiv.org/abs/2502.16055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mediator: Memory-efficient LLM Merging with Less Parameter Conflicts and Uncertainty Based Routing](https://arxiv.org/abs/2502.04411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedSAMix: A Training-Free Model Merging Approach for Medical Image Segmentation](https://arxiv.org/abs/2508.11032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation](https://arxiv.org/abs/2510.03782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergeBench: A Benchmark for Merging Domain-Specialized LLMs](https://arxiv.org/abs/2505.10833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergeGuard: Efficient Thwarting of Trojan Attacks in Machine Learning Models](https://arxiv.org/abs/2505.04015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge Hijacking: Backdoor Attacks to Model Merging of Large Language Models](https://arxiv.org/abs/2505.23561) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

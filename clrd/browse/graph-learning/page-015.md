@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PaSca: a Graph Neural Architecture Search System under the Scalable Paradigm](https://doi.org/10.1145/3485447.3511986) | 2022 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ROLAND: Graph Learning Framework for Dynamic Graphs](https://arxiv.org/abs/2208.07239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Up Dynamic Graph Representation Learning via Spiking Neural Networks](https://arxiv.org/abs/2208.10364) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TGL: A General Framework for Temporal GNN Training on Billion-Scale Graphs](https://arxiv.org/abs/2203.14883) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unsupervised Deep Graph Structure Learning](https://arxiv.org/abs/2201.06367) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TREND: TempoRal Event and Node Dynamics for Graph Representation Learning](https://doi.org/10.1145/3485447.3512164) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Transfer Learning on Graph Neural Networks](https://arxiv.org/abs/2107.08765) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Embedding Dynamic Graphs](https://arxiv.org/abs/2101.01229) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Low-frequency Information in Graph Convolutional Networks](https://arxiv.org/abs/2101.00797) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating and Improving Graph Contrastive Learning](https://arxiv.org/abs/2101.11525) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cold Brew: Distilling Graph Node Representations with Incomplete or Missing Neighborhoods](https://arxiv.org/abs/2111.04840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Aware Sparse Deep Coordination Graphs](https://arxiv.org/abs/2106.02886) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-Time Sequential Recommendation with Temporal Graph Collaborative Transformer](https://arxiv.org/abs/2108.06625) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete-time Temporal Network Embedding via Implicit Hierarchical Learning in Hyperbolic Space](https://doi.org/10.1145/3447548.3467422) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Collaborative Filtering](https://arxiv.org/abs/2101.02844) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

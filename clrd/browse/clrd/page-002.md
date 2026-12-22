@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LatentMem: Customizing Latent Memory for Multi-Agent Systems](https://doi.org/10.18653/2026.emnlp-main.457) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LCA: Local Classifier Alignment for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cf427ba6643464db0feae58734adb00c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization](https://doi.org/10.18653/v1/2026.acl-long.2088) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning from Research: Toward Lifelong Agent Harness Evolution](https://openreview.net/forum?id=2OlT5tjxRq) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from Variation for Open-Domain Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=g9vhU6LEl9) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning Task-Invariant Properties via Dreamer: Enabling Efficient Policy Transfer for Quadruped Robots](https://doi.org/10.1109/icra57385.2026.11697167) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Discover at Test Time](https://proceedings.mlr.press/v306/yuksekgonul26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -40,6 +44,7 @@
 | [MergeTune: Continued Fine-Tuning of Vision-Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4267d84ca2f6fbb4aa5172b76b433aca-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Midtraining Bridges Pretraining and Posttraining Distributions](https://proceedings.mlr.press/v306/liu26cz.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIND: From Passive Mimicry to Active Reasoning through Capability-Aware Multi-Perspective CoT Distillation](https://doi.org/10.18653/v1/2026.acl-long.2020) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay](https://doi.org/10.1609/aaaiss.v9i1.42908) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning](https://proceedings.mlr.press/v306/forhad26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MixTTE: Multi-Level Mixture-of-Experts for Scalable and Adaptive Travel Time Estimation](https://doi.org/10.1145/3770854.3783940) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLP Memory: A Retriever-Pretrained Memory for Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d72ae75abaa70a3b19c5d4f436c680d1-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping](https://doi.org/10.1109/icra57385.2026.11697119) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VERDICT: Verifiable Evolving Reasoning with Directive-Informed Collegial Teams for Legal Judgment Prediction](https://doi.org/10.18653/2026.findings-emnlp.277) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VFA: Empowering Multilingual MLLMs via Vision-Free Adaptation](https://doi.org/10.18653/v1/2026.acl-long.407) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c78b7a0016da6bf5be2a0691c17943ee-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Video-As-Prompt: Unified Semantic Control for Video Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba8d1b46292c5e82cbfb3b3dc3b968af-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [ViSurf: Visual Supervised-and-Reinforcement Fine-Tuning for Large Vision-and-Language Models](https://proceedings.mlr.press/v306/liu26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [VSCD: Video-based Scene Change Detection in Unaligned Scenes](https://proceedings.mlr.press/v306/yoon26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [WAVE: Optimal-Transport-based Domain-Incremental Learning and Generalization for Cross-Subject EEG Decoding](https://openreview.net/forum?id=JZEQ8LEIcT) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |

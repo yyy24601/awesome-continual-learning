@@ -179,7 +179,7 @@
 | [A black-winged kite improved fuzzy clustering handling imbalanced uncertain data](https://doi.org/10.1371/journal.pone.0349753) | 2026 | PLOS One | — | — | Metadata verified | metadata_api |
 | [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Spectrum-Aware Feature Disentangled Network for Small Object Detection](https://arxiv.org/abs/2606.29029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification](https://doi.org/10.1088/2057-1976/aeb67b) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
+| [A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification](https://doi.org/10.1088/2057-1976/aeb67b) | 2026 | Biomedical Physics &amp;amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [AI-Based Culvert-Sewer Inspection](https://arxiv.org/abs/2601.15366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks](https://arxiv.org/abs/2605.14884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Plastic-Memory Framework for Graph Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2609.25781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
