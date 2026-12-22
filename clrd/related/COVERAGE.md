@@ -1,47 +1,47 @@
 # RRL & Mechanism Library — coverage
 
-Generated UTC: 2026-12-21T12:13:53.019138+00:00
+Generated UTC: 2026-12-22T12:04:39.682733+00:00
 
 | Metric | Count |
 |---|---:|
 | raw_seed_records | 5249 |
-| records | 46434 |
-| rrl_records | 26733 |
-| mechanism_records | 21916 |
-| overlap | 2215 |
-| exact_verified | 45566 |
-| identity_review | 1187 |
+| records | 46791 |
+| rrl_records | 27000 |
+| mechanism_records | 22013 |
+| overlap | 2222 |
+| exact_verified | 45923 |
+| identity_review | 1206 |
 | core_linked | 1135 |
 | core_identity_review | 27 |
 
 | Topic | Library | Priority | Candidates | Exact metadata |
 |---|---|---:|---:|---:|
-| multi-task-learning | RRL | 0 | 1921 | 1840 |
-| few-shot-learning | RRL | 0 | 1887 | 1865 |
-| transfer-learning | RRL | 0 | 2432 | 2410 |
+| multi-task-learning | RRL | 0 | 1938 | 1857 |
+| few-shot-learning | RRL | 0 | 1889 | 1867 |
+| transfer-learning | RRL | 0 | 2480 | 2458 |
 | meta-learning | RRL | 0 | 2037 | 2029 |
-| domain-adaptation | RRL | 1 | 2976 | 2892 |
-| federated-learning | RRL | 1 | 3802 | 3606 |
-| online-learning | RRL | 1 | 2210 | 2198 |
-| self-supervised-learning | RRL | 1 | 2824 | 2824 |
-| reinforcement-learning | RRL | 2 | 3176 | 3176 |
-| graph-learning | RRL | 2 | 2968 | 2968 |
+| domain-adaptation | RRL | 1 | 2992 | 2908 |
+| federated-learning | RRL | 1 | 3870 | 3674 |
+| online-learning | RRL | 1 | 2224 | 2212 |
+| self-supervised-learning | RRL | 1 | 2832 | 2832 |
+| reinforcement-learning | RRL | 2 | 3261 | 3261 |
+| graph-learning | RRL | 2 | 2980 | 2980 |
 | transferability-estimation | Mechanism | 0 | 1064 | 1045 |
-| parameter-efficient-adaptation | Mechanism | 0 | 1894 | 1808 |
+| parameter-efficient-adaptation | Mechanism | 0 | 1924 | 1838 |
 | metric-learning | Mechanism | 0 | 461 | 425 |
-| prototype-learning | Mechanism | 0 | 1084 | 1084 |
-| expert-routing | Mechanism | 0 | 2294 | 2278 |
-| model-compression | Mechanism | 0 | 1698 | 1690 |
-| uncertainty-estimation | Mechanism | 0 | 2145 | 2134 |
-| representation-similarity | Mechanism | 0 | 1157 | 1157 |
-| gradient-conflict | Mechanism | 0 | 1669 | 1669 |
-| distribution-alignment | Mechanism | 1 | 2216 | 2102 |
-| covariance-estimation | Mechanism | 0 | 828 | 828 |
+| prototype-learning | Mechanism | 0 | 1087 | 1087 |
+| expert-routing | Mechanism | 0 | 2298 | 2282 |
+| model-compression | Mechanism | 0 | 1699 | 1691 |
+| uncertainty-estimation | Mechanism | 0 | 2172 | 2161 |
+| representation-similarity | Mechanism | 0 | 1164 | 1164 |
+| gradient-conflict | Mechanism | 0 | 1672 | 1672 |
+| distribution-alignment | Mechanism | 1 | 2230 | 2116 |
+| covariance-estimation | Mechanism | 0 | 832 | 832 |
 | model-merging | Mechanism | 1 | 1285 | 1133 |
-| bayesian-learning | Mechanism | 1 | 1384 | 1384 |
-| information-theory | Mechanism | 1 | 1331 | 1330 |
+| bayesian-learning | Mechanism | 1 | 1386 | 1386 |
+| information-theory | Mechanism | 1 | 1333 | 1332 |
 | representation-learning | Mechanism | 0 | 2249 | 2249 |
-| domain-generalization | RRL | 0 | 1925 | 1925 |
+| domain-generalization | RRL | 0 | 1932 | 1932 |
 
 Topic membership is provisional. See status.json for live errors and query coverage. Unresolved identities are retained.
 
