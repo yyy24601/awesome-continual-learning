@@ -134,6 +134,7 @@
 | [Discretization-Aware Fine-Tuning for Quantum Machine Learning with Chemical Foundation Models](https://arxiv.org/abs/2609.03220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Reinforcement Learning with Information Bottleneck for Uncertainty-Aware DRAM Equalization](https://doi.org/10.1109/tcpmt.2026.3674506) | 2026 | IEEE Transactions on Components, Packaging and Manufacturing Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Divide and Conquer: Mixture-of-Bottleneck Experts in Informative Ordinal Space for Video-based Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.18470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://arxiv.org/abs/2612.35478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do as the Romans Do: Learning Universal Behaviors from Heterogeneous Agents](https://arxiv.org/abs/2606.18537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DODR: Deterministic Operator-Driven Reasoning in Latent Space](https://arxiv.org/abs/2609.04782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Compression Imply Generalization? A Minimum Description Length Perspective](https://arxiv.org/abs/2610.21376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://arxiv.org/abs/2609.37220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Learning for Faithful Time Series Forecasting Explanations](https://arxiv.org/abs/2607.28124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Meets Quantization: Finite Rate Analysis and Optimal Designs](https://arxiv.org/abs/2606.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Bottleneck under Perfect Privacy](https://arxiv.org/abs/2608.11003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reliability-Guaranteed, Iteration-Aware Provisioning of Uplink FEC Decoding Capacity in Open RAN: A Conformal Approach](https://doi.org/10.3390/electronics15245995) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Reliability of Deepfake Detection Under Unseen Conditions: A Review of Generalization, Robustness, Calibration, and Explainability](https://doi.org/10.5281/zenodo.24822809) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Reliability Scaling Laws for Quantized Large Language Models](https://arxiv.org/abs/2607.10855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification](https://doi.org/10.18653/v1/2026.bionlp-1.8) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliable Brain Tumor Segmentation Based on Spiking Neural Networks with Efficient Training](https://doi.org/10.1109/isbi61048.2026.11516057) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliable Conformal Prediction for Ordinal Classification Using the Ranked Probability Score](https://arxiv.org/abs/2606.24959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Structure-preserving variational neural fields: Uncertainty-quantified reduced-order modeling of nonlinear conservation laws](https://arxiv.org/abs/2607.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subjective Risk Decomposition: A New View for Uncertainty Quantification](https://arxiv.org/abs/2607.15196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale](https://arxiv.org/abs/2612.22238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention](https://doi.org/10.5281/zenodo.24974136) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Supervised inversion of Stokes profiles in Hanle-Zeeman regime](https://arxiv.org/abs/2612.22531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervised Learning of Functional Outcomes with Predictors at Different Scales: A Functional Gaussian Process Approach](https://arxiv.org/abs/2602.09351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

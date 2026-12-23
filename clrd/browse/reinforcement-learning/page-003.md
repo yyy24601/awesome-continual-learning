@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reinforcement Learning via Self-Distillation](https://proceedings.mlr.press/v306/hubotter26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue](https://proceedings.mlr.press/v306/gao26aj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RELATE: A Reinforcement Learning-Enhanced LLM Framework for Advertising Text Generation](https://doi.org/10.1145/3770855.3818469) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliable Use of Lemmas via Eligibility Reasoning and Section$-$Aware Reinforcement Learning](https://doi.org/10.18653/v1/2026.acl-short.20) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Fuz-RL: A Fuzzy-Guided Robust Framework for Safe Reinforcement Learning under Uncertainty](https://proceedings.neurips.cc/paper_files/paper/2025/hash/236b6a814a1d2c0ff504ca7bf380f7ff-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improving Regret Approximation for Unsupervised Dynamic Environment Generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f6b1d75736fd0fc308afb2e380c324d2-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [In-Context Reinforcement Learning From Suboptimal Historical Data](https://proceedings.mlr.press/v267/dong25d.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning Memory-Enhanced Improvement Heuristics for Flexible Job Shop Scheduling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/77629f2df5ef97ad967157c69cd8af7b-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

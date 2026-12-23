@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Real-World Applications of Federated Learning in Healthcare](https://doi.org/10.1201/9781003766612-10) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [Receiver-Domain Behavioral Probing for Backdoor-Resilient Federated GPS Spoofing Detection in UAV Networks](https://arxiv.org/abs/2610.10360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in CNN-Based Brain Tumor Classification Using MRI](https://doi.org/10.54254/2755-2721/2026.40144) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
+| [Recovering Clinical Utility Under Differential Privacy: Empirical Validation of Adaptive Federated Aggregation on Heterogeneous Cardiovascular Datasets](https://arxiv.org/abs/2607.19403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks](https://arxiv.org/abs/2612.10705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RefProtoFL: Communication-Efficient Federated Learning via External-Referenced Prototype Alignment](https://arxiv.org/abs/2601.14746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RegionFed: Federated Learning for Personalized Query Understanding in Heterogeneous Retail Environments](https://arxiv.org/abs/2609.05403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning for Scalable and Trustworthy Intelligent Systems](https://arxiv.org/abs/2605.08378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relative-Error Composite Federated Optimization with One Server-Side Proximal Step per Round](https://arxiv.org/abs/2611.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliability-Weighted Federated Optimization under Heterogeneous Client Distributions: Convergence and Stability Analysis](https://doi.org/10.56557/ajomcor/2026/v33i411525) | 2026 | Asian journal of mathematics and computer research | — | — | Metadata verified | metadata_api |
 | [Reliable Federated Learning in Distributed Systems](https://doi.org/10.5281/zenodo.25466618) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Reliable Federated Learning in Distributed Systems](https://doi.org/10.6084/m9.figshare.35445190) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Reliable Federated TinyML Deployment for IoT Security](https://arxiv.org/abs/2609.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)](https://arxiv.org/abs/2603.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Targeted Label-Flipping and Oversampling Attacks on Federated Conditional GANs](https://arxiv.org/abs/2608.09314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASER: Task-Aware Spectral Energy Refine for Backdoor Suppression in UAV Swarms Decentralized Federated Learning](https://arxiv.org/abs/2603.10075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task2vec Readiness: Diagnostics for Federated Learning from Pre-Training Embeddings](https://doi.org/10.5753/eniac.2026.31005) | 2026 | Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task-Centric Personalized Federated Fine-Tuning of Language Models](https://arxiv.org/abs/2604.00050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://doi.org/10.1109/miot.2026.3707892) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Temperature Scaling Attack Disrupting Model Confidence in Federated Learning](https://arxiv.org/abs/2602.06638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning](https://arxiv.org/abs/2611.33168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEMPORAL SOVEREIGNTY: FROM LEGISLATIVE LAG TO ADAPTIVE CONSTITUTIONALISM](https://doi.org/10.5281/zenodo.25482029) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [TEMPORAL SOVEREIGNTY FROM LEGISLATIVE LAG TO ADAPTIVE CONSTITUTIONALISM A Framework in Comparative Constitutional Engineering](https://doi.org/10.5281/zenodo.25483707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Temporal transformer CAN encoder with federated lightweight heads for anomaly detection](https://arxiv.org/abs/2610.10613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The AnyLog Edge Data Fabric](https://arxiv.org/abs/2607.28836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Capacity of Information-Theoretic Secure Aggregation in Federated Learning](https://arxiv.org/abs/2606.07277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

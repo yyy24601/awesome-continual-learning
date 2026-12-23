@@ -4,6 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transporting the Past: An Optimal Transport View of Backtracking Counterfactuals](https://arxiv.org/abs/2611.08682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transport Less, Solve Faster: Exploiting sparsity in algorithm design for Unbalanced Optimal Transport](https://arxiv.org/abs/2611.10268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transport Map Likelihood Metamodels for Bayesian Updating under Hybrid Uncertainty](https://arxiv.org/abs/2612.34856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tropical Cyclone Attributes in Sparse Autoencoder Features of an AI Weather Model](https://arxiv.org/abs/2610.28904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthy AI: Ensuring Reliability and Accountability from Models to Agents](https://arxiv.org/abs/2605.08964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Twisted Schrödinger Bridge Matching](https://arxiv.org/abs/2607.16987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-mode stability for multi-marginal optimal transport maps](https://arxiv.org/abs/2606.23037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Sample Homogeneity Test via Entropic Optimal Transport](https://arxiv.org/abs/2606.10767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Sample Inference for Gaussian-Smoothed Wasserstein Costs with Finite Moments](https://arxiv.org/abs/2605.09084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Sided Bounds for Entropic Optimal Transport via a Rate-Distortion Integral](https://doi.org/10.1109/isit62367.2026.11653611) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Two-species system with nonlocal interactions driven by Riesz potentials](https://arxiv.org/abs/2604.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Cross-Domain Cervical Abnormality Screening with Cytopathological Image Synthesis and Knowledge Distillation](https://arxiv.org/abs/2606.27678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Step Diffusion: Fast Sampling and Reliable Prediction for 3D Keller--Segel and KPP Equations in Fluid Flows](https://arxiv.org/abs/2601.20024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbalanced Optimal Transport and Density Control for Discrete-Time Linear Systems](https://arxiv.org/abs/2605.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbalanced Optimal Transport Dictionary Learning for Unsupervised Hyperspectral Image Clustering](https://arxiv.org/abs/2603.10132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbalanced Optimal Transport for Efficient Visual Document Retrieval](https://doi.org/10.1007/978-3-032-36987-1_27) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbalanced optimal transport for robust longitudinal lesion evolution with registration-aware and appearance-guided priors](https://doi.org/10.1109/isbi61048.2026.11516053) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unbalanced optimal transport via branching diffusion processes](https://arxiv.org/abs/2612.09735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbalanced W-Flow: Unbalanced Wasserstein Drifting under Finite-Batch Marginal Fluctuations](https://arxiv.org/abs/2610.18552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval](https://arxiv.org/abs/2612.08640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware open-set transfer diagnosis of rotating machinery via class-wise adaptive decision boundaries and enhanced target clustering](https://doi.org/10.1088/1361-6501/aec46b) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Uncertainty Quantification Methods for Optimal Excitation Design in Parameter Identification](https://doi.org/10.1016/j.conengprac.2026.107133) | 2026 | Control Engineering Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Uncovering the Spatiotemporal Structure of Neural Avalanches Through Optimal Transport and Dynamic Time Warping](https://doi.org/10.1007/s10548-026-01286-4) | 2026 | Brain Topography | — | — | Metadata verified | metadata_api |
+| [UnDA: Unpaired Domain Alignment for Cross-Modal Knowledge Transfer in Medical Imaging](https://arxiv.org/abs/2607.21546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Underdamped Stochastic Optimal Transport with Landauer boundary conditions: machine learning and analytical solution](https://arxiv.org/abs/2610.41599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Domain-Aware Distribution Alignment in Budgeted Entity Matching](https://arxiv.org/abs/2606.27342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Latent Flow Models for Tabular Data Synthesis: Targets, Paths, and Sampling](https://arxiv.org/abs/2606.20878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Simulated Annealing: from Weak Poincaré Inequalities to a Discrete Optimal Transport Framework](https://arxiv.org/abs/2605.05877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unfolding with a Wasserstein Loss](https://arxiv.org/abs/2603.20903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified CT and MRI Pancreas Segmentation for Label-Efficient Cross-Modality Subregion Transfer](https://arxiv.org/abs/2609.13043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified formulas for conditional quantities and transportation functionals](https://arxiv.org/abs/2606.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Lorden-type bounds for overshoot moments for standard exponential families: small drift and an exponential correction](https://arxiv.org/abs/2603.09504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Statistical Convergence of Empirical Sinkhorn Potentials with Exponential and Polynomial Dependence on the Regularization Parameter](https://arxiv.org/abs/2608.29152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +104,7 @@
 | [Wasserstein-2 gradient flows and the geometry of entropy production in classical and quantum stochastic thermodynamics](https://doi.org/10.1103/t5yf-qr2h) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging](https://arxiv.org/abs/2605.05161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Barycenter Convexity Detects Hilbertian Geometry](https://arxiv.org/abs/2606.28213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-Barycenter Parts for Robust Visual Retrieval](https://arxiv.org/abs/2612.37547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein-based identification of metastable states in time series data via change point detection and segment clustering](https://arxiv.org/abs/2603.01989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Distance in Cosmological Structure Formation: An Optimal Transport Perspective](https://doi.org/10.1103/3n9q-x4h2) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wasserstein Filtering: A Sample Selection Method for Robust Distribution Learning](https://arxiv.org/abs/2608.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +147,7 @@
 | [Which modelling choices shape your interpolation map? An Optimal Transport sensitivity analysis for groundwater sulfate concentration](https://arxiv.org/abs/2610.06101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation](https://arxiv.org/abs/2611.13135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions](https://arxiv.org/abs/2611.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Closing the Modality Gap Hurts Cross-Modal Retrieval](https://arxiv.org/abs/2612.33336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM](https://doi.org/10.3390/app162412599) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps](https://arxiv.org/abs/2609.27033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XPos3R: Cross-Modal Transformer for Intraoperative 2D/3D Registration](https://arxiv.org/abs/2609.10733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,37 +204,3 @@
 | [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Iterative Bregman Projections for Regularized Transportation Problems](https://arxiv.org/abs/1412.5154) | 2014 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AAAI 2018&#93; Label Distribution Learning by Optimal Transport&#91;&#91;pdf](https://dl.acm.org/doi/pdf/10.5555/3504035.3504587) | Unknown | Unknown | — | — | Candidate | — |
-| [AAAI 2020&#93; Sequence Generation with Optimal-Transport-Enhanced Reinforcement Learning&#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/6249) | Unknown | Unknown | — | — | Candidate | — |
-| [AAAI 2021&#93; Learning to Count via Unbalanced Optimal Transport &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/16332) | Unknown | Unknown | — | — | Candidate | — |
-| [AAAI 2023&#93; Prototypical Partial Optimal Transport for Universal Domain Adaptation &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/26287) | Unknown | Unknown | — | — | Candidate | — |
-| [AAAI 2024&#93; Unsupervised Cross-Domain Image Retrieval via Prototypical Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.18411) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ACL 2021 best&#93; Vocabulary learning via optimal transport for neural machine translation&#91;&#91;pdf](https://aclanthology.org/2021.acl-long.571.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ACL 2022&#93; Transferring Knowledge via Neighborhood-Aware Optimal Transport for Low-Resource Hate Speech Detection&#91;&#91;pdf](https://aclanthology.org/2022.aacl-main.35.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ACM MM 2022&#93; Weakly-Supervised Temporal Action Alignment Driven by Unbalanced Spectral Fused Gromov-Wasserstein Distance&#91;&#91;pdf](https://dl.acm.org/doi/abs/10.1145/3503161.3548067) | Unknown | Unknown | — | — | Candidate | — |
-| [ACM MM 2023&#93; DAOT: Domain-Agnostically Aligned Optimal Transport for Domain-Adaptive Crowd Counting &#91;&#91;pdf](https://arxiv.org/abs/2308.05311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AISTATS 2019&#93; Optimal transport for multi-source domain adaptation under target shift &#91;&#91;pdf](https://arxiv.org/abs/1803.04899) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2019&#93; Differentiable Deep Clustering with Cluster Size Constraints&#91;&#91;pdf](https://arxiv.org/abs/1910.09036) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2301&#93; Decentralized Entropic Optimal Transport for Privacy-preserving Distributed Distribution Comparison &#91;&#91;pdf](https://arxiv.org/abs/2301.12065) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2305&#93; Earth Movers in The Big Data Era: A Review of Optimal Transport in Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2305.05080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2306&#93; Recent Advances in Optimal Transport for Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2306.16156) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2310&#93; OTMatch: Improving Semi-Supervised Learning with Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2310.17455) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2402&#93; Align Your Intents: Offline Imitation Learning via Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.13037) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2404&#93; SP^2OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2404.03446) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CVPR 2019&#93; Learning with batch-wise optimal transport loss for 3d shape recognition&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Learning_With_Batch-Wise_Optimal_Transport_Loss_for_3D_Shape_Recognition_CVPR_2019_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [CVPR 2020&#93; Reliable weighted optimal transport for unsupervised domain adaptation &#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Xu_Reliable_Weighted_Optimal_Transport_for_Unsupervised_Domain_Adaptation_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [CVPR 2020&#93; Synchronizing Probability Measures on Rotations via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Birdal_Synchronizing_Probability_Measures_on_Rotations_via_Optimal_Transport_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [CVPR 2024&#93; Global and Local Prompts Cooperation via Optimal Transport for Federated Learning &#91;&#91;pdf](https://arxiv.org/abs/2403.00041) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ECCV 2018&#93; DeepJDOT: Deep Joint Distribution Optimal Transport for Unsupervised Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/1803.10081) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gabriel Peyré &amp; Marco Cuturi&#93; Computational Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/1803.00567) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICLR 2019&#93; Improving Sequence-to-Sequence Learning via Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=S1xtAjR5tX) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2020&#93; Self-labelling via simultaneous clustering and representation learning&#91;&#91;pdf](https://openreview.net/pdf?id=Hyx-jyBFPr) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2021&#93; Primal Wasserstein Imitation Learning&#91;&#91;pdf](https://openreview.net/pdf?id=TtYSU29zgR) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2022&#93; Cross-Domain Imitation Learning via Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=xP3cPq2hQC) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2022&#93; Generative Modeling with Optimal Transport Maps. &#91;&#91;Code](https://openreview.net/attachment?id=5JdLZg346Lw&name=supplementary_material) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2022&#93; Optimal Transport for Long-Tailed Recognition with Learnable Cost Matrix&#91;&#91;pdf](https://openreview.net/pdf?id=t98k9ePQQpn) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2023&#93; Computing all Optimal Partial Transports&#91;&#91;pdf](https://openreview.net/pdf?id=gwcQajoXNF) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2023&#93; Modeling Multimodal Aleatoric Uncertainty in Segmentation with Mixture of Stochastic Experts&#91;&#91;pdf](https://openreview.net/pdf?id=KE_wJD2RK4) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2023&#93; Optimal Transport for Offline Imitation Learning &#91;&#91;pdf](https://openreview.net/pdf?id=MhuFzFsrfvH) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2023 Spotlight&#93; PLOT: Prompt Learning with Optimal Transport for Vision-Language Models&#91;&#91;pdf](https://openreview.net/pdf?id=zqwryBoXYnh) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Analyzing and Improving OT-based Adversarial Networks&#91;&#91;pdf](https://openreview.net/pdf?id=jODehvtTDx) | Unknown | Unknown | — | — | Candidate | — |
-| [ICLR 2024&#93; Bridging Vision and Language Spaces with Assignment Prediction&#91;&#91;pdf](https://openreview.net/pdf?id=lK2V2E2MNv) | Unknown | Unknown | — | — | Candidate | — |

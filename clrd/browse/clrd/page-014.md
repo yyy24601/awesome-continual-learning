@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bidirectional Semantic Complementary Tool Retrieval for Remote Sensing Agents](https://doi.org/10.1109/jstars.2026.3742354) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BidirLM: From Text to Omnimodal Bidirectional Encoders by Adapting and Composing Causal LLMs](https://arxiv.org/abs/2604.02045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BID-LoRA: A Parameter-Efficient Framework for Continual Learning and Unlearning](https://arxiv.org/abs/2604.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bifurcation curve detection with deflation for multiparametric PDEs](https://arxiv.org/abs/2602.12940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bilinear Optimization Divergence: Diagnosing Factor-Constrained LoRA Continual Learning](https://arxiv.org/abs/2609.23594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Binding-Specific Relearning Savings for Test-Time Continual Learning](https://arxiv.org/abs/2610.22381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Biodiversity threat index: methodology and application for Emerald network sites under catastrophic flood conditions](https://doi.org/10.32347/2411-4049.2026.2.83-94) | 2026 | Environmental safety and natural resources | — | — | Metadata verified | metadata_api |
+| [Bioformer-RetroMAE: retrieval-oriented pretraining of a compact biomedical language model for literature search](https://arxiv.org/abs/2611.19862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Biological Continued Pretraining Reshapes the Capability Profile of a Foundation Model Without Catastrophic Forgetting](https://doi.org/10.64898/2026.07.06.736700) | 2026 | Unknown | — | — | Metadata verified | — |
+| [BioMamba: Domain-Adaptive Biomedical Language Models](https://doi.org/10.34133/hds.0454) | 2026 | Health Data Science | — | — | Metadata verified | metadata_api |
+| [BISECT: Bilevel Spectral Decomposition for Low-Rank Continual Learning](https://arxiv.org/abs/2611.03574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language](https://arxiv.org/abs/2608.03855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Black-Box Auditing of Epistemic Reliability in Multi-Agent Debate Distillation](https://arxiv.org/abs/2609.32361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Blockchain Meets Adaptive Honeypots: A Trust-Aware Approach to Next-Gen IoT Security](https://doi.org/10.1109/tnse.2025.3611954) | 2026 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | metadata_api |
+| [BluePixel: Toward Native 4K Agentic Image Editing](https://arxiv.org/abs/2610.19882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BOBA: Dynamic Bayesian Optimization through Bayesian Active Inference](https://arxiv.org/abs/2609.26021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Boundary-Free Continual Reinforcement Learning via Online Task-Shift Detection](https://openreview.net/forum?id=Sdd4jFgE63) | 2026 | Unknown | — | — | Metadata verified | — |
+| [BPG: Balancing Plasticity and Generalization for Domain Incremental Learning](https://arxiv.org/abs/2608.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BRAIN: Bayesian Reasoning via Active Inference for Agentic and Embodied Intelligence in Mobile Networks](https://arxiv.org/abs/2602.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BrainIAC: Interactive 3D Brain Lesion Segmentation across Heterogeneous MRI Modalities with Online Adaptation](https://arxiv.org/abs/2609.23026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Brain-Inspired Hierarchical Modularity for General Continual Learning](https://arxiv.org/abs/2609.25146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -56,6 +74,7 @@
 | [Catastrophic forgetting as a dynamical phenomenon: Understanding parameter evolution under sequential task exposure](https://doi.org/10.1177/1088467x261491030) | 2026 | Intelligent Data Analysis: An International Journal | — | — | Metadata verified | metadata_api |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation](https://openreview.net/forum?id=Cj3vmS61C6) | 2026 | CATS@ICML26 Poster | — | — | Metadata verified | curated_label |
 | [Catastrophic health expenditure for acute heart failure hospitalisation in sub-Saharan Africa](https://doi.org/10.1093/ejhf/xuag193.873) | 2026 | European Journal of Heart Failure | — | — | Metadata verified | metadata_api |
 | [Catastrophic health expenditures associated with single admission for paediatric surgery in a low-resource setting: a multicentre study](https://doi.org/10.1136/bmjgh-2025-022894) | 2026 | BMJ Global Health | — | — | Metadata verified | metadata_api |
 | [Catastrophic Learning: A New Attack Vector on Continual Learning Networks](https://arxiv.org/abs/2608.18976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -82,6 +101,7 @@
 | [CLARE: Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion](https://doi.org/10.1109/lra.2026.3693992) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class-aware Latent Attention Replay (CLAR): Class Incremental Hazard Diagnosis for Resilient AI in the Manufacturing Industrial Internet](https://arxiv.org/abs/2610.39323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-Incremental Motion Forecasting](https://arxiv.org/abs/2603.09420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Class semantics guided knowledge distillation for few-shot class incremental learning](https://openreview.net/forum?id=HjzkKjo5rp) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors](https://arxiv.org/abs/2611.40626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLeAN: Continual Learning Adaptive Normalization in Dynamic Environments](https://arxiv.org/abs/2603.17548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLEAN: Psychometrically Consistent Incremental Cognitive Diagnosis under Concept-Space Expansion via Architectural Isolation](https://arxiv.org/abs/2610.02278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -103,6 +123,7 @@
 | [CoEvolve: Counterfactual-Guided Co-Evolution of Memory and Collaboration in Multi-Agent Systems](https://arxiv.org/abs/2610.33539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cognitive Dark Matter: Measuring What AI Misses](https://arxiv.org/abs/2603.03414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cognitive Energy Management: Concept,Framework, and Demonstration in Smart Port Energy Systems](https://arxiv.org/abs/2608.24284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [COLA: Compressed Latent Adapter Memory for Lifelong Learning](https://openreview.net/forum?id=F5VItG5Tzj) | 2026 | CoLoRAI Poster | — | — | Metadata verified | curated_label |
 | [Collaborative Parameter Learning: Mitigating Forgetting via Parameter-Level Gradient Analysis](https://arxiv.org/abs/2601.21577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Collaborative Streaming Anomaly Detection with Interactive Explanations and Ensemble Consensus](https://arxiv.org/abs/2609.23883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoLLM: Continuous Adaptation for SLO-Aware LLM Serving on Shared GPU Clusters](https://arxiv.org/abs/2604.16400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -183,24 +204,3 @@
 | [Continual Quantum Architecture Search with Tensor-Train Encoding: Theory and Applications to Signal Processing](https://arxiv.org/abs/2601.06392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Reinforcement Learning Is an Integration Problem](https://arxiv.org/abs/2610.41809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?](https://arxiv.org/abs/2608.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time Adaptation in Computer Vision: Methods, Benchmarks, and Future Directions](https://arxiv.org/abs/2607.08164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time Adaptation via Entropy Sensitivity-Guidance in Strict Online Setting](https://arxiv.org/abs/2608.29920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time learning in Supply Chain](https://arxiv.org/abs/2611.37206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time Learning with Evolution Strategies](https://arxiv.org/abs/2610.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Uncertainty Learning for Robust Control of Nonlinear Systems with Multiple Heterogeneous Uncertainties](https://arxiv.org/abs/2602.17174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Video-MLLM Adaptation over Evolving Domains](https://doi.org/10.1145/3767308.3835385) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Vision-Language Learning for Remote Sensing: Benchmarking and Analysis](https://arxiv.org/abs/2604.00820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual Anomaly Detection on the Edge: Benchmark and Efficient Solutions](https://arxiv.org/abs/2604.06435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual Learning under Evolving Semantic Concept Shift](https://arxiv.org/abs/2608.23903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents](https://arxiv.org/abs/2609.13117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continued Pretraining for Low-Resource Swahili ASR: Achieving State-of-the-Art Performance with Minimal Labeled Data](https://arxiv.org/abs/2603.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continued Pretraining of FinBERT on Finnish Histopathological Reports: Train-Time Signals and Proxy Downstream Correlations](https://doi.org/10.3934/aci.2026014) | 2026 | Applied Computing and Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continuous Cognitive Coverage for Autonomous Robots via Event-Dependent Cognitive Treatment and Learning](https://arxiv.org/abs/2609.04770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Learning of Gravity Field Irregularities Around Small Bodies via Neural Hamiltonian ODEs](https://doi.org/10.5270/esa-gnc-icatt-2026-267) | 2026 | Papers of ESA GNC-ICATT | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continuous Online Fault Detection for Mobile Robots via Adaptive Edge Models](https://arxiv.org/abs/2609.29194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills](https://arxiv.org/abs/2610.01833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-Domain Virtual IHC Staining](https://arxiv.org/abs/2607.03851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Controllable Concept Bottleneck Models](https://arxiv.org/abs/2601.00451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

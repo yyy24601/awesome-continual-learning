@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using Vision Language Models to Detect Students&#x27; Academic Emotion through Facial Expressions](https://arxiv.org/abs/2506.10334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViBED-Net: Video Based Engagement Detection Network Using Face-Aware and Scene-Aware Spatiotemporal Cues](https://arxiv.org/abs/2510.18016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VisAug: Facilitating Speech-Rich Web Video Navigation and Engagement with Auto-Generated Visual Augmentations](https://doi.org/10.1145/3746027.3754584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViT$^3$: Unlocking Test-Time Training in Vision](https://arxiv.org/abs/2512.01643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViVa: Video-Trained Value Functions for Guiding Online RL from Diverse Data](https://arxiv.org/abs/2503.18210) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What do you say? A pilot study investigating student responses in Data Driven Classroom Interviews](https://arxiv.org/abs/2512.22747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Is Lagging Behind: Profiling Student Behaviors with Graph-Level Encoding in Curriculum-Based Online Learning Systems](https://arxiv.org/abs/2508.18925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole-body Motion Control of an Omnidirectional Wheel-Legged Mobile Manipulator via Contact-Aware Dynamic Optimization](https://arxiv.org/abs/2509.14010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [With a Little Help From My Friends: Exploiting Probability Distribution Advice in Algorithm Design](https://arxiv.org/abs/2505.04949) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Worst-case Error Bounds for Online Learning of Smooth Functions](https://arxiv.org/abs/2502.16388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [xDiff: Online Diffusion Model for Collaborative Inter-Cell Interference Management in 5G O-RAN](https://arxiv.org/abs/2508.15843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZeroGUI: Automating Online GUI Learning at Zero Human Cost](https://arxiv.org/abs/2505.23762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Shot Function Encoder-Based Differentiable Predictive Control](https://arxiv.org/abs/2511.05757) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zeroth-order Algorithms for Distributed Online Optimization against Byzantine Edge Attacks](https://arxiv.org/abs/2511.05104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [12 mJ per Class On-Device Online Few-Shot Class-Incremental Learning](https://doi.org/10.23919/date58400.2024.10546598) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [6D Movable Antenna Enhanced Wireless Network Via Discrete Position and Rotation Optimization](https://arxiv.org/abs/2403.17122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A comparison of RL-based and PID controllers for 6-DOF swimming robots: hybrid underwater object tracking](https://arxiv.org/abs/2401.16618) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ActDroid: An active learning framework for Android malware detection](https://doi.org/10.1016/j.cose.2025.104724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [IBCB: Efficient Inverse Batched Contextual Bandit for Behavioral Evolution History](https://arxiv.org/abs/2403.16075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imitation Learning-Based Online Time-Optimal Control with Multiple-Waypoint Constraints for Quadrotors](https://arxiv.org/abs/2402.11570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMOST: Incremental Memory Mechanism with Online Self-Supervision for Continual Traversability Learning](https://doi.org/10.13140/rg.2.2.33195.86560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impact-Aware Bimanual Catching of Large-Momentum Objects](https://arxiv.org/abs/2403.17249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Complexity for Smooth Nonconvex Optimization: A Two-Level Online Learning Approach with Quasi-Newton Methods](https://arxiv.org/abs/2412.02175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Initial Transients of Online Learning Echo State Network Control System with Feedback Adjustments](https://arxiv.org/abs/2409.08228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Segment Anything on the Fly: Auxiliary Online Learning and Adaptive Fusion for Medical Image Segmentation](https://arxiv.org/abs/2406.00956) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the Validity of Automatically Generated Feedback via Reinforcement Learning](https://doi.org/10.1007/978-3-031-64302-6_20) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentive-compatible Bandits: Importance Weighting No More](https://arxiv.org/abs/2405.06480) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Bayesian Learning for Fail-Operational Control in Autonomous Driving](https://arxiv.org/abs/2403.04143) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Online Learning of Randomized Neural Network with Forward Regularization](https://arxiv.org/abs/2412.13096) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Ingrained Remote Information in AC Power Flows Using Neuromorphic Modality Regime](https://arxiv.org/abs/2407.14883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inherently Interpretable and Uncertainty-Aware Models for Online Learning in Cyber-Security Problems](https://arxiv.org/abs/2411.09393) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Innovation in Education: Developing and Assessing Gamification in the University of the Philippines Open University Massive Open Online Courses](https://doi.org/10.5281/zenodo.13691445) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating behavior analysis with machine learning to predict online learning performance: A scientometric review and empirical study](https://arxiv.org/abs/2406.11847) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Cognitive AI with Generative Models for Enhanced Question Answering in Skill-based Learning](https://arxiv.org/abs/2407.19393) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Online Learning and Connectivity Maintenance for Communication-Aware Multi-Robot Coordination](https://arxiv.org/abs/2410.05798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Reinforcement Learning and Model Predictive Control with Applications to Microgrids](https://arxiv.org/abs/2409.11267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invisible Manipulation Deep Reinforcement Learning Enhanced Stealthy Attacks on Battery Energy Management Systems](https://arxiv.org/abs/2410.17402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

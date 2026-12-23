@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Personalized Federated Learning via Gaussian Generative Modeling](https://arxiv.org/abs/2603.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](https://arxiv.org/abs/2612.21787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous CRISPR screens](https://doi.org/10.64898/2026.12.09.772780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation](https://arxiv.org/abs/2603.21626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phantom of the Masquerade: Graph Neural Network-Based Detection of Masquerade Attacks in Controller Area Networks](https://arxiv.org/abs/2611.26094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [SCAF-Net: Symmetric Co-Attention Fusion Network with Temporal Alignment for Hybrid EEG-fNIRS Decoding](https://doi.org/10.3390/math14244690) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Robust and Global-Aware Representation Learning for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2611.32033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

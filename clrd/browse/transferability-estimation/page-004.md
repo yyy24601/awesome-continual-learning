@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporally constraining source imaging estimates in an underdetermined neural system with eigenmodes of cortical geometry](https://arxiv.org/abs/2609.00809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Alignment Floor: How Persona Customization Breaks Safety in Weakly-Aligned LLMs](https://arxiv.org/abs/2605.27382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Language of Elution: Autoregressive Prediction of the Next Feature in Untargeted LC-HRMS Lipidomics](https://arxiv.org/abs/2606.05225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The NCS-Model: A seismic foundation model trained on the Norwegian repository of public data](https://arxiv.org/abs/2603.23211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermal Topology Collapse: Universal Physical Patch Attacks on Infrared Vision Systems](https://arxiv.org/abs/2603.21876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The shape function of last passage percolation up to constants](https://arxiv.org/abs/2611.24319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Sound of Noise: Leveraging the Inductive Bias of Pre-trained Audio Transformers for Glitch Identification in LIGO](https://arxiv.org/abs/2601.20034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The supersymmetric Scarf I Hamiltonian with reflections and its discrete para-Bannai--Ito version](https://arxiv.org/abs/2609.30636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokenizer Fertility and Zero-Shot Performance of Foundation Models on Ukrainian Legal Text: A Comparative Study](https://arxiv.org/abs/2605.14890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Driven Transferability Estimation for 3D Medical Vision Foundation Models](https://arxiv.org/abs/2607.04199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Topology-Driven Transferability Estimation of Medical Foundation Models for Segmentation](https://doi.org/10.1007/978-3-032-38082-1_62) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Listening to Multi-talker Conversations: Modular and End-to-end Perspectives](https://arxiv.org/abs/2402.08932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning for accuracy in density functional approximations](https://doi.org/10.1002/jcc.27366) | 2024 | Journal of Computational Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Machine learning in wastewater treatment: insights from modelling a pilot denitrification reactor](https://arxiv.org/abs/2412.14030) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Translation Advancements of Low-Resource Indian Languages by Transfer Learning](https://doi.org/10.18653/v1/2024.wmt-1.69) | 2024 | Proceedings of the Ninth Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MAPL: Model Agnostic Peer-to-peer Learning](https://arxiv.org/abs/2403.19792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MatSAM: Efficient Extraction of Microstructures of Materials via Visual Large Model](https://arxiv.org/abs/2401.05638) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAX: Masked Autoencoder for X-ray Fluorescence in Geological Investigation](https://doi.org/10.1029/2025jh000754) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Reprogramming Outperforms Fine-tuning on Out-of-distribution Data in Text-Image Encoders](https://doi.org/10.1109/satml59370.2024.00034) | 2024 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MolMetaLM: a Physicochemical Knowledge-Guided Molecular Meta Language Model](https://arxiv.org/abs/2411.15500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoPE: Mixture of Prefix Experts for Zero-Shot Dialogue State Tracking](https://doi.org/10.63317/5a5virig9go3) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

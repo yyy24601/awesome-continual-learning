@@ -39,8 +39,9 @@
 | [AgentKGV: Agentic LLM-RAG Framework with Two-Stage Training for the Fact Verification of Knowledge Graphs](https://arxiv.org/abs/2607.09092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Foundation Model for Large-Scale MIMO Detection](https://arxiv.org/abs/2609.06361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Heterogeneous Mixture of Experts Framework for Interpretable Machine Learning](https://arxiv.org/abs/2608.24195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection](https://doi.org/10.64898/2026.12.16.26370613) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
+| [A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection](https://doi.org/10.64898/2026.12.16.26370613) | 2026 | medRxiv | — | — | Metadata verified | curated_label |
 | [AI Agent for Reverse-Engineering Legacy Finite-Difference Code and Translating to Devito](https://arxiv.org/abs/2601.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Assisted Adaptive Solver Selection for the One-Dimensional Viscous Burgers Equation (A Verification-Cost Case Study)](https://doi.org/10.5281/zenodo.25519246) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AirMoE: Realizing Over-the-Air Distributed Mixture-of-Experts Inference at the Wireless Edge](https://arxiv.org/abs/2608.22932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AirMoE: Statistic-Augmented Over-the-Air MoE for Collaborative Intelligence](https://arxiv.org/abs/2607.16562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIR-VLA+: Decoupling Movement and Manipulation via Cascaded Dual-Action Decoders with Asymmetric MoE for Aerial Robots](https://arxiv.org/abs/2606.12859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Breaking Routing And Inter-device Dependencies in Mixture-of-Experts](https://arxiv.org/abs/2611.32572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Central Bias: Spatially Partitioned Experts for Coordinate-Based Neuroevolution](https://arxiv.org/abs/2609.11518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Training Barrier of Billion-Parameter Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2604.15821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridge Damage Detection from Low-Light UAV Imagery via Degradation-Aware Mixture-of-Experts Enhancement](https://arxiv.org/abs/2608.23136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

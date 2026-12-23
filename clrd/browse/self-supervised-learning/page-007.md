@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Finetuning Strategies for Querying Sounds by Vocal Imitation](https://arxiv.org/abs/2608.19174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks](https://arxiv.org/abs/2608.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher Contrastive Learning to Mitigate Feature Suppression: A Case Study in Acute Promyelocytic Leukemia Diagnosis](https://arxiv.org/abs/2610.40162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLINT: Fast Lightweight Inference for Traversability](https://arxiv.org/abs/2609.26857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOWSTEP: A Framework for Learning to Predict GitHub Actions Workflow STEPs](https://arxiv.org/abs/2610.35650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,6 +115,7 @@
 | [HF-SID: High-Fidelity Semantic IDs for Generative Retrieval in Location-Based Services](https://arxiv.org/abs/2608.30479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HGV: compact whole-genome embeddings for bacterial reference screening across taxonomic holdouts](https://doi.org/10.3389/fmicb.2026.2042389) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
 | [Hidden in the Multiplicative Interaction: Uncovering Fragility in Multimodal Contrastive Learning](https://arxiv.org/abs/2604.05834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](https://arxiv.org/abs/2612.33656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multimodal Data](https://arxiv.org/abs/2604.05462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Molecular Representation Learning via Fragment-Based Self-Supervised Embedding Prediction](https://arxiv.org/abs/2602.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +183,7 @@
 | [Instance Segmentation and Fine-grained Classification for Urban Buildings with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning](https://arxiv.org/abs/2609.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstrAct: Towards Action-Centric Understanding in Instructional Videos](https://arxiv.org/abs/2604.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstructMixup: Instruction-Guided Salient Patch Editing for Robust Data Augmentation](https://arxiv.org/abs/2607.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In Sync, In Order: Synchronized Monotone Phases for Ordinal Contrastive Learning](https://arxiv.org/abs/2612.31693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating gene regulatory priors into Transformer attention with scTransformer for interpretable scRNA-seq analysis](https://arxiv.org/abs/2606.09558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent recommendation and personalized generation system for artworks integrating affective computing](https://doi.org/10.1007/s44163-026-02922-5) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Is Spectral Self-Supervised Learning a Minimax Optimal Method of Density Ratio Estimation?](https://arxiv.org/abs/2610.31603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ITGPT: Generative Pretraining on Irregular Timeseries](https://arxiv.org/abs/2605.16069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining](https://arxiv.org/abs/2603.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jailbreak Detection on Large Language Models via Contrastive Prototype Structures](https://arxiv.org/abs/2611.24936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JASPER: Joint Audio and Speech Pre-trained Encoder Representations](https://arxiv.org/abs/2609.27260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [jBOT: Semantic Jet Representation Clustering Emerges from Self-Distillation](https://doi.org/10.21468/scipostphys.21.3.053) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [JEPA-VLA: Video Predictive Embedding is Needed for VLA Models](https://arxiv.org/abs/2602.11832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

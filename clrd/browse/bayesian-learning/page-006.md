@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Symptom-Driven Personalized Proton Pump Inhibitors Therapy Using Bayesian Neural Networks and Model Predictive Control](https://arxiv.org/abs/2507.09685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Latent Variable Structural Causal Model for Causal Discovery under External Interferences](https://doi.org/10.1016/j.neucom.2025.130281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal speckle enables probabilistic weights for uncertainty-aware photonic AI](https://arxiv.org/abs/2512.02217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensor State Space-based Dynamic Multilayer Network Modeling](https://doi.org/10.1080/24725854.2026.2779196) | 2025 | IISE Transactions | — | — | Metadata verified | metadata_api |
+| [The day-ahead scenario generation method for new energy based on an improved conditional generative diffusion model](https://doi.org/10.13335/j.1000-3673.pst.2024.1399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Illusion of Fit: Spatially Resolved Assessment of Constitutive Model Validity in Elastography and Physics-Based Inverse Problems](https://arxiv.org/abs/2502.07415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The inference of Fokker-Planck equations via transport maps](https://arxiv.org/abs/2507.15091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Odyssey of the Fittest: Can Agents Survive and Still Be Good?](https://arxiv.org/abs/2502.05442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theory and computation for structured variational inference](https://arxiv.org/abs/2511.09897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Sensitivity of Variational Bayesian Neural Network Performance to Hyperparameters](https://arxiv.org/abs/2509.20574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional normalizing flow for statistical inverse problems of partial differential equations](https://arxiv.org/abs/2411.13277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Stochastic Gradient MCMC for Bayesian Neural Networks](https://arxiv.org/abs/2409.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Function-Space MCMC for Bayesian Wide Neural Networks](https://arxiv.org/abs/2408.14325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Modeling of Neural Dynamics via Latent Stochastic Differential Equations](https://arxiv.org/abs/2412.12112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Principal Component Regression via Variational Inference](https://arxiv.org/abs/2409.02327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global Test of Functional Effects in Mean Field Variational Bayesian Scalar-on-Function Regression](https://arxiv.org/abs/2406.08168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-adjusted underdamped Langevin dynamics for sampling](https://arxiv.org/abs/2410.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-based inference of abstract task representations for generalization in neural networks](https://arxiv.org/abs/2407.17356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

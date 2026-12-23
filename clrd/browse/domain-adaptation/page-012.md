@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging Synthetic Adult Datasets for Unsupervised Infant Pose Estimation](https://arxiv.org/abs/2504.05789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lexical Manifold Reconfiguration in Large Language Models: A Novel Architectural Approach for Contextual Modulation](https://arxiv.org/abs/2502.08818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LFreeDA: Label-Free Drift Adaptation for Windows Malware Detection](https://arxiv.org/abs/2511.14963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LG-NuSegHop: A Local-to-Global Self-Supervised Pipeline For Nuclei Instance Segmentation](https://arxiv.org/abs/2511.04892) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Domain Adaptation of a Large Language Model for Legal Assistance in the Indian Context](https://arxiv.org/abs/2505.22003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LINGUAL: Language-INtegrated GUidance in Active Learning for Medical Image Segmentation](https://arxiv.org/abs/2511.14028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linking heterogeneous microstructure informatics with expert characterization knowledge through customized and hybrid vision-language representations for industrial qualification](https://arxiv.org/abs/2508.20243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Literature Mining System for Nutraceutical Biosynthesis: From AI Framework to Biological Insight](https://arxiv.org/abs/2512.22225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Augmented Symptom Analysis for Cardiovascular Disease Risk Prediction: A Clinical NLP](https://arxiv.org/abs/2507.11052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Based Information Extraction to Support Scientific Literature Research and Publication Workflows](https://doi.org/10.1007/978-3-032-06136-2_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs-based Augmentation for Domain Adaptation in Long-tailed Food Datasets](https://arxiv.org/abs/2511.16037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Pixel-Contrast and Global Gaussian Multiprototype Bidirectional Alignment for Unsupervised Domain Adaptation of Semantic Segmentation in Remote Sensing Imagery](https://doi.org/10.1109/jstars.2025.3647100) | 2025 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Locating and Mitigating Gradient Conflicts in Point Cloud Domain Adaptation via Saliency Map Skewness](https://arxiv.org/abs/2504.15796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LogAction: Consistent Cross-system Anomaly Detection through Logs via Active Domain Adaptation](https://arxiv.org/abs/2510.03288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Logits Replay + MoClip: Stabilized, Low-Cost Post-Training with Minimal Forgetting](https://arxiv.org/abs/2510.09152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [RAG-BioQA: A Retrieval-Augmented Generation Framework for Long-Form Biomedical Question Answering](https://arxiv.org/abs/2510.01612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAG or Fine-tuning? A Comparative Study on LCMs-based Code Completion in Industry](https://arxiv.org/abs/2505.15179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAIR: Retrieval-Augmented Iterative Refinement for Chinese Spelling Correction](https://arxiv.org/abs/2504.18938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning](https://arxiv.org/abs/2501.12296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning-Enhanced Domain-Adaptive Pretraining of Multimodal Large Language Models for Short Video Content Governance](https://doi.org/10.18653/v1/2025.emnlp-industry.77) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning Language Models for Root Cause Analysis in 5G Wireless Networks](https://arxiv.org/abs/2507.21974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recent advancements in the tau reconstruction and identification techniques in CMS](https://arxiv.org/abs/2512.07387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recent Advances in Medical Imaging Segmentation: A Survey](https://arxiv.org/abs/2505.09274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reducing Domain Gap with Diffusion-Based Domain Adaptation for Cell Counting](https://arxiv.org/abs/2512.11763) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reflections from Research Roundtables at the Conference on Health, Inference, and Learning (CHIL) 2025](https://arxiv.org/abs/2510.15217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rein++: Efficient Generalization and Adaptation for Semantic Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforced Information Retrieval](https://arxiv.org/abs/2502.11562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning for Unsupervised Domain Adaptation in Spatio-Temporal Echocardiography Segmentation](https://arxiv.org/abs/2510.14244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RemInD: Remembering Anatomical Variations for Interpretable Domain Adaptive Medical Image Segmentation](https://arxiv.org/abs/2502.10887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Remining Hard Negatives for Generative Pseudo Labeled Domain Adaptation](https://arxiv.org/abs/2501.14434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

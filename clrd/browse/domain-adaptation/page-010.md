@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Pre-Training is (not) What You Need in Domain Adaption](https://arxiv.org/abs/2504.13603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrast-Invariant Self-supervised Segmentation for Quantitative Placental MRI](https://arxiv.org/abs/2505.24739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Robust Representations of Neutrino Data](https://doi.org/10.1103/physrevd.111.092011) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Contrastive Learning Using Graph Embeddings for Domain Adaptation of Language Models in the Process Industry](https://arxiv.org/abs/2510.04631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ControlNET: A Firewall for RAG-based LLM System](https://arxiv.org/abs/2504.09593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoPEFT: Fast Adaptation Framework for Multi-Agent Collaborative Perception with Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2502.10705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Copula Entropy: Theory and Applications](https://arxiv.org/abs/2512.18168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORE-ReID V2: Advancing the Domain Adaptation for Object Re-Identification with Optimized Training and Ensemble Fusion](https://doi.org/10.3390/aisens1010004) | 2025 | AI Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CorIL: Towards Enriching Indian Language to Indian Language Parallel Corpora and Machine Translation Systems](https://arxiv.org/abs/2509.19941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-STAR: Collaborative Curriculum Self-Training with Adaptive Regularization for Source-Free Video Domain Adaptation](https://arxiv.org/abs/2504.11669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Count2Density: Crowd Density Estimation without Location-level Annotations](https://arxiv.org/abs/2509.03170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CropCraft: Procedural Agricultural World Generation and Synthetic Data for Crop-Weed Semantic Segmentation](https://arxiv.org/abs/2511.02417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Attribute Alignment with CLIP: A Rehearsal-Free Approach for Class-Incremental Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.11264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Conditional Diffusion Models for Time Series Imputation](https://arxiv.org/abs/2506.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Data Selection and Augmentation for Automatic Compliance Detection](https://doi.org/10.1109/bigdata66926.2025.11401435) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -192,15 +204,3 @@
 | [Exploring Syn-to-Real Domain Adaptation for Military Target Detection](https://arxiv.org/abs/2512.23208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Capabilities of Large Language Model Encoders for Image-Text Retrieval in Chest X-rays](https://arxiv.org/abs/2509.15234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EyePCR: A Comprehensive Benchmark for Fine-Grained Perception, Knowledge Comprehension and Clinical Reasoning in Ophthalmic Surgery](https://arxiv.org/abs/2509.15596) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAA-CLIP: Federated Adversarial Adaptation of CLIP](https://doi.org/10.1109/jiot.2025.3545574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Face4FairShifts: A Large Image Benchmark for Fairness and Robust Learning across Visual Domains](https://arxiv.org/abs/2509.00658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factorized Disentangled Representation Learning for Interpretable Radio Frequency Fingerprint](https://arxiv.org/abs/2508.12660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FADE: Forecasting for Anomaly Detection on ECG](https://arxiv.org/abs/2502.07389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair Text Classification via Transferable Representations](https://arxiv.org/abs/2503.07691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fake News Classification in Urdu: A Domain Adaptation Approach for a Low-Resource Language](https://doi.org/10.1007/978-981-92-8128-2_42) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FakeZero: Real-Time, Privacy-Preserving Misinformation Detection for Facebook and X](https://doi.org/10.1109/trustcom66490.2025.00235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis](https://arxiv.org/abs/2511.08887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAST: Similarity-based Knowledge Transfer for Efficient Policy Learning](https://doi.org/10.1109/cog64752.2025.11114355) | 2025 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FEAT: A Multi-Agent Forensic AI System with Domain-Adapted Large Language Model for Automated Cause-of-Death Analysis](https://arxiv.org/abs/2508.07950) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Fusion and Knowledge-Distilled Multi-Modal Multi-Target Detection](https://arxiv.org/abs/2506.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature-Space Planes Searcher: A Universal Domain Adaptation Framework for Interpretability and Computational Efficiency](https://arxiv.org/abs/2508.18693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

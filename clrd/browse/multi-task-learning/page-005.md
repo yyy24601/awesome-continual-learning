@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contributions to Label-Efficient Learning in Computer Vision and Remote Sensing](https://arxiv.org/abs/2508.15973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling](https://arxiv.org/abs/2510.08878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controllable joint noise reduction and hearing loss compensation using a differentiable auditory model](https://doi.org/10.21437/clarity.2025-14) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable Neural Architectures for Multi-Task Control](https://arxiv.org/abs/2501.19059) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controlled Data Rebalancing in Multi-Task Learning for Real-World Image Super-Resolution](https://arxiv.org/abs/2506.05607) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Copula-enhanced Vision Transformer for high myopia diagnosis through OU UWF fundus images](https://arxiv.org/abs/2501.06540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [MassTool: A Multi-Task Search-Based Tool Retrieval Framework for Large Language Models](https://arxiv.org/abs/2507.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MATAI: A Generalist Machine Learning Framework for Property Prediction and Inverse Design of Advanced Alloys](https://arxiv.org/abs/2511.10108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MaZO: Masked Zeroth-Order Optimization for Multi-Task Fine-Tuning of Large Language Models](https://arxiv.org/abs/2502.11513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mean-Field Model for Two-Layer Neural Networks Trained with Consensus-Based Optimization](https://arxiv.org/abs/2511.21466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEDUSA: A Multimodal Deep Fusion Multi-Stage Training Framework for Speech Emotion Recognition in Naturalistic Conditions](https://arxiv.org/abs/2506.09556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

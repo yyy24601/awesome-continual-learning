@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](https://arxiv.org/abs/2611.36634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TensorLDM: A Component-Wise Latent Diffusion Model for Volumetric DTI Reconstruction from Sparse DWIs](https://arxiv.org/abs/2606.25545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TerraceMoE: A Cost Model for Hierarchical MoE All-to-All Communication](https://arxiv.org/abs/2608.27874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models](https://arxiv.org/abs/2604.17375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Should Optimizer State Live? Tiered State Allocation for Memory-Efficient Mixture-of-Experts Training](https://arxiv.org/abs/2607.19058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](https://arxiv.org/abs/2612.24012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Which way does Sgr A&#42; spin? A dynamical route through S301](https://arxiv.org/abs/2612.26763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

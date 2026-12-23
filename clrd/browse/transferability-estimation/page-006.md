@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Making CNNs Interpretable by Building Dynamic Sequential Decision Forests with Top-down Hierarchy Learning](https://arxiv.org/abs/2106.02824) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measurement of inclusive charged-current $ν_{\numu}$ scattering on hydrocarbon at {&lt;Enu&gt;} 6 GeV with low three-momentum transfer](https://doi.org/10.1103/physrevd.106.032001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Newer is not always better: Rethinking transferability metrics, their peculiarities, stability and performance](https://doi.org/10.1007/978-3-031-26387-3_42) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Photometric Data-driven Classification of Type Ia Supernovae in the Open Supernova Catalog](https://doi.org/10.1016/j.ascom.2021.100451) | 2021 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PhyAug: Physics-Directed Data Augmentation for Deep Sensing Model Transfer in Cyber-Physical Systems](https://doi.org/10.1145/3412382.3458255) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Practical Transferability Estimation for Image Classification Tasks](https://arxiv.org/abs/2106.10479) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Procedural Content Generation: Better Benchmarks for Transfer Reinforcement Learning](https://doi.org/10.1109/cog52621.2021.9619000) | 2021 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting McFadden&#x27;s correction factor for sampling of alternatives in multinomial logit and mixed multinomial logit models](https://arxiv.org/abs/2101.06211) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Tumor Segmentation through Layer Decomposition](https://arxiv.org/abs/2109.03230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://doi.org/10.24251/hicss.2021.851) | 2021 | Proceedings of the Annual Hawaii International Conference on System Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Similarity of Classification Tasks](https://arxiv.org/abs/2101.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

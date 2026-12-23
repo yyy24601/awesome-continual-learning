@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,6 +45,7 @@
 | [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures](https://arxiv.org/abs/2612.34421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-Trained Merging for Unified Multi-Objective Models](https://arxiv.org/abs/2610.01238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging as Probabilistic Inference in Fine-Tuning Parameter Space](https://arxiv.org/abs/2607.01689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [What does RL improve for Visual Reasoning? A Frankenstein-Style Analysis](https://arxiv.org/abs/2602.12395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets](https://arxiv.org/abs/2611.11177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does GEPA Merge Help? A Mechanism-Level Diagnostic](https://arxiv.org/abs/2610.34027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Do Task Vectors Interfere? Mapping the Validity Boundaries of Weight-Space Composition](https://arxiv.org/abs/2608.09490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis](https://arxiv.org/abs/2607.16062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging](https://arxiv.org/abs/2608.27518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy](https://arxiv.org/abs/2608.26655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

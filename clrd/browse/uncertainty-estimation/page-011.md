@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty-Aware Solar Flare Regression](https://arxiv.org/abs/2603.06712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware Spatial-Frequency Registration and Fusion for Infrared and Visible Images](https://arxiv.org/abs/2605.13049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Structure-Property Mapping of Spinodoid Metamaterials via Heteroscedastic Gaussian Process Regression](https://doi.org/10.1016/j.matdes.2026.116914) | 2026 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-aware student–teacher learning for cross-regional flood susceptibility mapping using multi-source geospatial data](https://doi.org/10.1117/12.3123649) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Uncertainty-Aware Transfer Learning for Cross-Building Energy Forecasting: Toward Robust and Scalable District-Level Energy Management](https://doi.org/10.1145/3765611.3815363) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Transformers: Conformal Prediction for Language Models](https://arxiv.org/abs/2604.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +55,7 @@
 | [Uncertainty Signals for Network Intent Translation: Risk Ranking and Ambiguity Localization](https://arxiv.org/abs/2609.04486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Weighted Experience Replay for Continual MIMO Channel Prediction](https://doi.org/10.1109/icc59461.2026.11587571) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UnGAP: Uncertainty-Guided Affine Prompting for Real-Time Crack Segmentation](https://arxiv.org/abs/2605.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNICORN: Uncertainty-Driven Tokenization and Discriminative Denoising for Robust Recognition from Noisy and Sparse Point Clouds](https://doi.org/10.3390/computers15120981) | 2026 | Computers | — | — | Metadata verified | metadata_api |
 | [Unified Approach for Weakly Supervised Multicalibration](https://arxiv.org/abs/2605.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Multimodal Uncertain Inference](https://arxiv.org/abs/2604.08701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

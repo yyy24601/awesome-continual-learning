@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Do Task Vectors Interfere? Mapping the Validity Boundaries of Weight-Space Composition](https://arxiv.org/abs/2608.09490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis](https://arxiv.org/abs/2607.16062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging](https://arxiv.org/abs/2608.27518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Privacy Hurts Mergeability: Geometry-Aware Model Merging under Differential Privacy](https://arxiv.org/abs/2608.26655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Prompts Interact: Assessing Prompt Arithmetic for Deconfounding under Distribution Shift](https://arxiv.org/abs/2605.03096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Safe Models Merge into Danger: Exploiting Latent Vulnerabilities in LLM Fusion](https://arxiv.org/abs/2604.00627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Skills Meet Safety: Benchmarking and Characterizing the Adaptive Jailbreak Robustness of Skill-Merged LLMs](https://arxiv.org/abs/2608.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [R$^2$M: Real-Aware Residual Model Merging for Robust and Generalizable Deepfake Detection](https://arxiv.org/abs/2509.24367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [RanDeS: Randomized Delta Superposition for Multi-Model Compression](https://arxiv.org/abs/2505.11204) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rare Word Recognition and Translation Without Fine-Tuning via Task Vector in Speech Models](https://arxiv.org/abs/2512.21894) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCP-Merging: Merging Long Chain-of-Thought Models with Domain-Specific Models by Considering Reasoning Capability as Prior](https://arxiv.org/abs/2508.03140) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning Vectors: Transferring Chain-of-Thought Capabilities via Task Arithmetic](https://arxiv.org/abs/2509.01363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RECALL: REpresentation-aligned Catastrophic-forgetting ALLeviation via Hierarchical Model Merging](https://arxiv.org/abs/2510.20479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recurrent Knowledge Identification and Fusion for Language Model Continual Learning](https://arxiv.org/abs/2502.17510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

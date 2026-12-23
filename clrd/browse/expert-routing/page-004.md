@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridge Damage Detection from Low-Light UAV Imagery via Degradation-Aware Mixture-of-Experts Enhancement](https://arxiv.org/abs/2608.23136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing](https://arxiv.org/abs/2603.15541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Multimodal Fusion and Expert Routing via Spectral Reliability Descriptors for Robust Object Detection](https://doi.org/10.1145/3767308.3835857) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Broadcast, Don&#x27;t Replicate: Eliminating Weight HBM in Datacenter LLM Serving](https://arxiv.org/abs/2611.17097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Distance-Dependent Angular Resolution for Equivariant Interatomic Potentials](https://arxiv.org/abs/2612.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [distinct-sums-certifier: a generic auditable finite verifier for Sidon-type extremal problems](https://doi.org/10.5281/zenodo.24889077) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Adaptive Estimation of Unknown Nonlinear Systems without Input Sharing](https://arxiv.org/abs/2607.16510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

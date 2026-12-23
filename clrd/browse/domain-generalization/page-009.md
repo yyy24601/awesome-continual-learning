@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MFFI: Multi-Dimensional Face Forgery Image Dataset for Real-World Scenarios](https://arxiv.org/abs/2509.05592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MGT-Prism: Enhancing Domain Generalization for Machine-Generated Text Detection via Spectral Alignment](https://arxiv.org/abs/2508.13768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mice to Machines: Neural Representations from Visual Cortex for Domain Generalization](https://arxiv.org/abs/2505.06886) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIDAS: Modeling Ground-Truth Distributions with Dark Knowledge for Domain Generalized Stereo Matching](https://arxiv.org/abs/2503.04376) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIDG: Mixture of Invariant Experts with knowledge injection for Domain Generalization in Multimodal Sentiment Analysis](https://arxiv.org/abs/2512.07430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating the Noise Shift for Denoising Generative Models via Noise Awareness Guidance](https://arxiv.org/abs/2510.12497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitosis detection in domain shift scenarios: a Mamba-based approach](https://arxiv.org/abs/2508.21033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Experts for Personalized and Semantic-Aware Next Location Prediction](https://arxiv.org/abs/2505.24597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Shape-Experts (MoSE): End-to-End Shape Dictionary Framework to Prompt SAM for Generalizable Medical Segmentation](https://arxiv.org/abs/2504.09601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MME-RAG: Multi-Manager-Expert Retrieval-Augmented Generation for Fine-Grained Entity Recognition in Task-Oriented Dialogues](https://arxiv.org/abs/2511.12213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMOC: Self-Supervised EEG Emotion Recognition Framework with Multi-Model Online Collaboration](https://arxiv.org/abs/2507.03977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mocap-2-to-3: Multi-view Lifting for Monocular Motion Recovery with 2D Pretraining](https://arxiv.org/abs/2503.03222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [SpatialThinker: Reinforcing Scene Graph-Grounded Spatial Reasoning via Dense Rewards](https://arxiv.org/abs/2511.07403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs](https://arxiv.org/abs/2505.18511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpectralX: Parameter-efficient Domain Generalization for Spectral Remote Sensing Foundation Models](https://doi.org/10.1016/j.isprsjprs.2026.06.008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Strategic resource allocation in memory encoding: An efficiency principle shaping language processing](https://arxiv.org/abs/2503.14728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Study Design and Demystification of Physics Informed Neural Networks for Power Flow Simulation](https://arxiv.org/abs/2509.19233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Style-Adaptive Detection Transformer for Single-Source Domain Generalized Object Detection](https://arxiv.org/abs/2504.20498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Style Content Decomposition-based Data Augmentation for Domain Generalizable Medical Image Segmentation](https://arxiv.org/abs/2502.20619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation](https://arxiv.org/abs/2508.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Suppressing Gradient Conflict for Generalizable Deepfake Detection](https://arxiv.org/abs/2507.21530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SurgBench: A Unified Large-Scale Benchmark for Surgical Video Analysis](https://arxiv.org/abs/2506.07603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture](https://arxiv.org/abs/2512.11350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges](https://arxiv.org/abs/2510.22964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

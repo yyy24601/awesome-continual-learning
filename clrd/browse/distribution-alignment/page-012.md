@@ -4,6 +4,40 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AAAI 2020&#93; Sequence Generation with Optimal-Transport-Enhanced Reinforcement Learning&#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/6249) | Unknown | Unknown | — | — | Candidate | — |
+| [AAAI 2021&#93; Learning to Count via Unbalanced Optimal Transport &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/16332) | Unknown | Unknown | — | — | Candidate | — |
+| [AAAI 2023&#93; Prototypical Partial Optimal Transport for Universal Domain Adaptation &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/26287) | Unknown | Unknown | — | — | Candidate | — |
+| [AAAI 2024&#93; Unsupervised Cross-Domain Image Retrieval via Prototypical Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.18411) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ACL 2021 best&#93; Vocabulary learning via optimal transport for neural machine translation&#91;&#91;pdf](https://aclanthology.org/2021.acl-long.571.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [ACL 2022&#93; Transferring Knowledge via Neighborhood-Aware Optimal Transport for Low-Resource Hate Speech Detection&#91;&#91;pdf](https://aclanthology.org/2022.aacl-main.35.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [ACM MM 2022&#93; Weakly-Supervised Temporal Action Alignment Driven by Unbalanced Spectral Fused Gromov-Wasserstein Distance&#91;&#91;pdf](https://dl.acm.org/doi/abs/10.1145/3503161.3548067) | Unknown | Unknown | — | — | Candidate | — |
+| [ACM MM 2023&#93; DAOT: Domain-Agnostically Aligned Optimal Transport for Domain-Adaptive Crowd Counting &#91;&#91;pdf](https://arxiv.org/abs/2308.05311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AISTATS 2019&#93; Optimal transport for multi-source domain adaptation under target shift &#91;&#91;pdf](https://arxiv.org/abs/1803.04899) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2019&#93; Differentiable Deep Clustering with Cluster Size Constraints&#91;&#91;pdf](https://arxiv.org/abs/1910.09036) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2301&#93; Decentralized Entropic Optimal Transport for Privacy-preserving Distributed Distribution Comparison &#91;&#91;pdf](https://arxiv.org/abs/2301.12065) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2305&#93; Earth Movers in The Big Data Era: A Review of Optimal Transport in Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2305.05080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2306&#93; Recent Advances in Optimal Transport for Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2306.16156) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2310&#93; OTMatch: Improving Semi-Supervised Learning with Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2310.17455) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2402&#93; Align Your Intents: Offline Imitation Learning via Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.13037) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2404&#93; SP^2OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2404.03446) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CVPR 2019&#93; Learning with batch-wise optimal transport loss for 3d shape recognition&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Learning_With_Batch-Wise_Optimal_Transport_Loss_for_3D_Shape_Recognition_CVPR_2019_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [CVPR 2020&#93; Reliable weighted optimal transport for unsupervised domain adaptation &#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Xu_Reliable_Weighted_Optimal_Transport_for_Unsupervised_Domain_Adaptation_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [CVPR 2020&#93; Synchronizing Probability Measures on Rotations via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Birdal_Synchronizing_Probability_Measures_on_Rotations_via_Optimal_Transport_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [CVPR 2024&#93; Global and Local Prompts Cooperation via Optimal Transport for Federated Learning &#91;&#91;pdf](https://arxiv.org/abs/2403.00041) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ECCV 2018&#93; DeepJDOT: Deep Joint Distribution Optimal Transport for Unsupervised Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/1803.10081) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gabriel Peyré &amp; Marco Cuturi&#93; Computational Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/1803.00567) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ICLR 2019&#93; Improving Sequence-to-Sequence Learning via Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=S1xtAjR5tX) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2020&#93; Self-labelling via simultaneous clustering and representation learning&#91;&#91;pdf](https://openreview.net/pdf?id=Hyx-jyBFPr) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2021&#93; Primal Wasserstein Imitation Learning&#91;&#91;pdf](https://openreview.net/pdf?id=TtYSU29zgR) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2022&#93; Cross-Domain Imitation Learning via Optimal Transport&#91;&#91;pdf](https://openreview.net/pdf?id=xP3cPq2hQC) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2022&#93; Generative Modeling with Optimal Transport Maps. &#91;&#91;Code](https://openreview.net/attachment?id=5JdLZg346Lw&name=supplementary_material) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2022&#93; Optimal Transport for Long-Tailed Recognition with Learnable Cost Matrix&#91;&#91;pdf](https://openreview.net/pdf?id=t98k9ePQQpn) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2023&#93; Computing all Optimal Partial Transports&#91;&#91;pdf](https://openreview.net/pdf?id=gwcQajoXNF) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2023&#93; Modeling Multimodal Aleatoric Uncertainty in Segmentation with Mixture of Stochastic Experts&#91;&#91;pdf](https://openreview.net/pdf?id=KE_wJD2RK4) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2023&#93; Optimal Transport for Offline Imitation Learning &#91;&#91;pdf](https://openreview.net/pdf?id=MhuFzFsrfvH) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2023 Spotlight&#93; PLOT: Prompt Learning with Optimal Transport for Vision-Language Models&#91;&#91;pdf](https://openreview.net/pdf?id=zqwryBoXYnh) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Analyzing and Improving OT-based Adversarial Networks&#91;&#91;pdf](https://openreview.net/pdf?id=jODehvtTDx) | Unknown | Unknown | — | — | Candidate | — |
+| [ICLR 2024&#93; Bridging Vision and Language Spaces with Assignment Prediction&#91;&#91;pdf](https://openreview.net/pdf?id=lK2V2E2MNv) | Unknown | Unknown | — | — | Candidate | — |
 | [ICLR 2024&#93; Energy-guided Entropic Neural Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2304.06094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ICLR 2024&#93; Federated Wasserstein Distance&#91;&#91;pdf](https://openreview.net/pdf?id=rsg1mvUahT) | Unknown | Unknown | — | — | Candidate | — |
 | [ICLR 2024&#93; Neural Optimal Transport with General Cost Functionals &#91;&#91;pdf](https://arxiv.org/abs/2205.15403) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

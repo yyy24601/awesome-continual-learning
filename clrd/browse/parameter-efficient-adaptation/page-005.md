@@ -47,6 +47,7 @@
 | [GTCRN-SS: Lightweight Causal Speech Separation with Residual Allocation and Reconstruction Refinement](https://arxiv.org/abs/2611.09358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GT-PCQA: Geometry-Texture Decoupled Point Cloud Quality Assessment with MLLM](https://doi.org/10.1109/icme66108.2026.11791955) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Guardrails in Logit Space: Safety Token Regularization for LLM Alignment](https://arxiv.org/abs/2604.17210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models](https://arxiv.org/abs/2612.36999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harm is not Universal: Community-Specific Toxicity Detection is Urgently Needed](https://arxiv.org/abs/2607.24898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HARP-LoRA: Hierarchy-Conditioned Rank Projection for Low-Rank Adaptation in Scientific Table Understanding](https://arxiv.org/abs/2610.34589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hate Speech Classification In Roman Urdu: A Comparative Study On Parameter Efficient Fine-Tuning And Prompt Engineering](https://arxiv.org/abs/2608.21408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,7 +91,7 @@
 | [HyperAlign: Hypernetwork for Efficient Test-Time Alignment of Diffusion Models](https://arxiv.org/abs/2601.15968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning](https://doi.org/10.1109/icme66108.2026.11791596) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperCT: Low-Rank Hypernet for Unified Chest CT Analysis](https://arxiv.org/abs/2604.03224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://arxiv.org/abs/2612.30038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://doi.org/10.3390/jimaging12120658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Identification of Bivariate Causal Directionality Based on Anticipated Asymmetric Geometries](https://arxiv.org/abs/2603.26024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Introspection From the Inside](https://arxiv.org/abs/2610.07186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ID-LoRA: Efficient Low-Rank Adaptation Inspired by Matrix Interpolative Decomposition](https://arxiv.org/abs/2602.20727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [LoCA: Forward-Only LLM Tuning after One-Shot Calibration with Local Credit Assignment](https://arxiv.org/abs/2608.03020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized LoRA-MoE: Mixture of Low-Rank Experts With Adaptive Routing](https://arxiv.org/abs/2607.05114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locally Deployable Small Language Models for Emergency Department Decision Support: A Systematic Benchmark of Fine-Tuning Strategies](https://arxiv.org/abs/2608.10273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

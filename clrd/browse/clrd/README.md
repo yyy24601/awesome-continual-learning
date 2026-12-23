@@ -2,7 +2,7 @@
 
 [All libraries](../README.md)
 
-Records: **9,258** · provisional rank matches: **2,358**
+Records: **9,286** · provisional rank matches: **2,368**
 
 Sorted by best available CCF/ICORE label, then year (descending). Rank transcriptions are provisional. Unknown formal venue is not evidence of non-publication. Metadata verification is not relevance or full-text verification.
 
@@ -52,4 +52,4 @@ Sorted by best available CCF/ICORE label, then year (descending). Rank transcrip
 - [8,601–8,800](./page-044.md)
 - [8,801–9,000](./page-045.md)
 - [9,001–9,200](./page-046.md)
-- [9,201–9,258](./page-047.md)
+- [9,201–9,286](./page-047.md)

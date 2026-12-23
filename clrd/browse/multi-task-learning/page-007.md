@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The ICME 2025 Audio Encoder Capability Challenge](https://arxiv.org/abs/2501.15302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermal Comfort in Sight: Thermal Affordance and its Visual Assessment for Sustainable Streetscape Design](https://doi.org/10.1016/j.buildenv.2025.112569) | 2025 | Building and Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Universal Weight Subspace Hypothesis](https://arxiv.org/abs/2512.05117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIGER: A Topology-Agnostic, Hierarchical Graph Network for Event Reconstruction](https://doi.org/10.1103/z57h-y3rx) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TokenVerse++: Towards Flexible Multitask Learning with Dynamic Task Activation](https://arxiv.org/abs/2508.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Robust EEG-based Intention Decoding during Misarticulated Speech in Dysarthria](https://arxiv.org/abs/2511.07895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Enhancing Event Causality Identification with Rationale and Structure-Aware Causal Question Answering](https://arxiv.org/abs/2403.11129) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Eye-Tracking Performance through Multi-Task Learning Transformer](https://doi.org/10.1007/978-3-031-61572-6_3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Fairness and Performance in Machine Learning Models: A Multi-Task Learning Approach with Monte-Carlo Dropout and Pareto Optimality](https://arxiv.org/abs/2404.08230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Function Name Prediction using Votes-Based Name Tokenization and Multi-Task Learning](https://doi.org/10.1145/3660782) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Modal Fusion by Alignment and Label Matching for Multimodal Emotion Recognition](https://arxiv.org/abs/2408.09438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Romanian Offensive Language Detection through Knowledge Distillation, Multi-Task Learning, and Data Augmentation](https://doi.org/10.1007/978-3-031-70239-6_22) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

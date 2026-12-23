@@ -146,6 +146,7 @@
 | [Canonical Correlation Neural Networks](https://arxiv.org/abs/2611.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASC: Causal Adversarial Subspace Clustering for Multivariate Spatiotemporal Data](https://arxiv.org/abs/2607.21088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries](https://arxiv.org/abs/2603.28258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CausalCache: Aligning Computation with Action in Diffusion Policies](https://arxiv.org/abs/2612.36088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25364436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25362207) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Causality $\neq$ Invariance: Function and Concept Vectors in LLMs](https://arxiv.org/abs/2602.22424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +180,7 @@
 | [Contrastive Proxy Forests: Completeness-Preserving Proxy Learning from Multimodal Records](https://arxiv.org/abs/2611.32708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Without Understanding: When Language Models Agree on Representations but Disagree on Reasoning](https://arxiv.org/abs/2605.23315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conv-guided Mamba vision transformer and SPP-DenseNet121 based robust multi-feature fusion and query expansion in content-based medical image retrieval](https://doi.org/10.1038/s41598-026-83259-y) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [CoopER: Cooperative Experts with Cross-View Consistency and Degradation-Aware Modulation for CT Restoration](https://doi.org/10.21203/rs.3.rs-12158196/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [CORE-STACK+: Meta-Learning for Deep Stacked Generalization](https://arxiv.org/abs/2609.26905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Corresponding Abelian Extensions of Integrally Equivalent Number Fields](https://doi.org/10.1016/j.jnt.2025.08.001) | 2026 | Journal of Number Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Covert Trait Propagation Is Representation Alignment: Mechanistic Evidence from Hidden-Channel Distillation](https://arxiv.org/abs/2607.04432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Dimensionality-Aware Anomaly Detection in Learned Representations of Self-Supervised Speech Models](https://arxiv.org/abs/2605.02715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders](https://arxiv.org/abs/2608.23809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisCo: World Models with Discrete Camera Motion Control](https://arxiv.org/abs/2606.07967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discretizing Group-Convolutional Neural Networks for 3D Geometry in Feature Space](https://arxiv.org/abs/2605.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminative Power of a Dual-Layer Network Measure for Fatty Liver: A Methodological Validation on a Public Tongue-Image Dataset](https://doi.org/10.5281/zenodo.25039357) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

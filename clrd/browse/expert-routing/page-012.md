@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Which way does Sgr A&#42; spin? A dynamical route through S301](https://arxiv.org/abs/2612.26763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Should Own the Expert Cache? Kernel-Managed Tiering for Trillion-Parameter MoE Inference](https://arxiv.org/abs/2608.12103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-E: A Scalable Wireless Foundation Model for End-to-End FDD Precoding in Communication Networks](https://arxiv.org/abs/2601.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](https://arxiv.org/abs/2604.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

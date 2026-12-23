@@ -32,6 +32,7 @@
 | [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Agentic AI for Remote Sensing: Technical Challenges and Research Directions](https://arxiv.org/abs/2604.24919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems](https://arxiv.org/abs/2601.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Geometric Theory of Class Subsetting in Neural Collapse with Applications to Machine Unlearning](https://arxiv.org/abs/2612.36393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Age Predictors Through the Lens of Generalization, Bias Mitigation, and Interpretability: Reflections on Causal Implications](https://arxiv.org/abs/2603.16377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning](https://arxiv.org/abs/2611.18097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGOP as Explanation: From Feature Learning to Per-Sample Attribution in Image Classifiers](https://arxiv.org/abs/2605.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [BiJEPA: Bi-directional Joint Embedding Predictive Architecture for Symmetric Representation Learning](https://arxiv.org/abs/2603.00049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Latent Protein Fitness Landscapes for Quantum Annealing Optimization](https://arxiv.org/abs/2603.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-inspired Color Constancy: From Gray Anchoring Theory to Gray Pixel Methods](https://arxiv.org/abs/2604.20243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biological Knowledge-Guided Foundation Models: Design and Applications in Human Disease Studies](https://scholar.smu.edu/hum_sci_statisticalscience_etds/59) | 2026 | SMU Scholar (Southern Methodist University) | — | — | Metadata verified | metadata_api |

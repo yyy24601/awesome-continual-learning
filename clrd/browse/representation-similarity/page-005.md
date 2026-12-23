@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoupled Functional Evaluation of Autonomous Driving Models via Feature Map Quality Scoring](https://arxiv.org/abs/2508.07552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning Architectures for Code-Modulated Visual Evoked Potentials Detection](https://arxiv.org/abs/2511.21940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable NMS via Sinkhorn Matching for End-to-End Fabric Defect Detection](https://arxiv.org/abs/2505.07040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dimensionality Reduction Techniques for Statistical Inference in Cosmology](https://doi.org/10.1103/physrevd.111.063523) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangling the Factors of Convergence between Brains and Computer Vision Models](https://arxiv.org/abs/2508.18226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Large Language Models know who did what to whom?](https://doi.org/10.1162/opmi.a.365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DSGC-Net: A Dual-Stream Graph Convolutional Network for Crowd Counting via Feature Correlation Mining](https://arxiv.org/abs/2509.02261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretability for Time Series Transformers using A Concept Bottleneck Framework](https://arxiv.org/abs/2410.06070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

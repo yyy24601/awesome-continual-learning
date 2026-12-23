@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OOD Detection for EEG-based Machine Learning in High-Risk Environments](https://arxiv.org/abs/2608.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson&#x27;s Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention](https://arxiv.org/abs/2612.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-vocabulary 3D object detection with promptable segmentation](https://arxiv.org/abs/2609.19358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis](https://doi.org/10.1145/3767308.3836169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operator learning for the 2D incompressible Navier-Stokes equations: a conformal prediction approach in the data-scarce regime](https://arxiv.org/abs/2606.08654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +129,7 @@
 | [ProbPlug: A Plugin Uncertainty Network for Reliable Confidence in LLM Binary Classification](https://arxiv.org/abs/2609.10122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProfileField — spatial profile simulation after a strong context model: covariance-faithful sampling and cross-fitted residual models for GEDI](https://doi.org/10.21203/rs.3.rs-11645636/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Profile Screening and Frequency-Secure Operating Limit Derivation for Data Center Microgrids](https://arxiv.org/abs/2611.23504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Project Caliper &amp; The Operative American Reality](https://doi.org/10.5281/zenodo.25470502) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Prompt PerturbAItions: Mechanisms of LLM Response Inconsistencies](https://arxiv.org/abs/2605.30913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagating the prior from far to near offset: A self-supervised diffusion framework for progressively recovering near-offsets of towed-streamer data](https://arxiv.org/abs/2602.01909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagation-Consistent Wireless Environment Digital Twin Construction Under Sparse Measurements](https://arxiv.org/abs/2605.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Reliability-Aware Hybrid-K Ensemble Selection for Cervical Cytology Classification: Integrating Discrimination, Calibration, and Selective Prediction](https://arxiv.org/abs/2609.09189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting](https://doi.org/10.1016/j.segan.2026.102641) | 2026 | Sustainable Energy, Grids and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliability-calibrated deep residual full-waveform inversion using geometry-invariant physics encoding: synthetic validation and zero-shot Marmousi-2 testing](https://arxiv.org/abs/2607.28535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Guaranteed, Iteration-Aware Provisioning of Uplink FEC Decoding Capacity in Open RAN: A Conformal Approach](https://doi.org/10.3390/electronics15245995) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Reliability of Deepfake Detection Under Unseen Conditions: A Review of Generalization, Robustness, Calibration, and Explainability](https://doi.org/10.5281/zenodo.24822809) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Reliability Scaling Laws for Quantized Large Language Models](https://arxiv.org/abs/2607.10855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

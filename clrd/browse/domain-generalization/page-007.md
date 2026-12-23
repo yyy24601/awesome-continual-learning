@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Do Deepfake Audio Detectors Hear? From Self-Supervised Models to Audio LLMs](https://arxiv.org/abs/2610.17617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance](https://arxiv.org/abs/2612.27768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Limits Recursive Reasoning Models: Optimization, Architecture and Test-Time Scaling](https://arxiv.org/abs/2609.39967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Limits Thermal Infrared Drone Detection? A Cross-Dataset Benchmark Analysis](https://arxiv.org/abs/2611.16724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work](https://arxiv.org/abs/2611.09730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When and Why LLM Causal Priors Help: Closed-Loop Prior Selection for Amortized Causal Inference](https://arxiv.org/abs/2609.06941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Answers Stray from Questions: Hallucination Detection via Question-Answer Orthogonal Decomposition](https://arxiv.org/abs/2605.14449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift](https://arxiv.org/abs/2602.14161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR](https://arxiv.org/abs/2611.41510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When does meta-learning help spoofing-aware speaker verification? A controlled study of domain-generalisation objectives on frozen embeddings](https://doi.org/10.5281/zenodo.24714954) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Domains Interact: Asymmetric and Order-Sensitive Cross-Domain Effects in Reinforcement Learning for Reasoning](https://arxiv.org/abs/2602.01365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Is Prosocial Behavior Intuitive? The Moderating Role of Empathic Perspective Taking](https://arxiv.org/abs/2611.10155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Dual-supervised Asymmetric Co-training for Semi-supervised Medical Domain Generalization](https://doi.org/10.1109/tmm.2025.3613080) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUPLE: An Intelligent Cross-Deployment Recognition Framework for Fiber-Optic Perimeter Security under Scarce Target Labels](https://arxiv.org/abs/2511.17902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic and Generalizable Process Reward Modeling](https://arxiv.org/abs/2507.17849) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Rank Adaptation for Vision-Language Models](https://arxiv.org/abs/2507.05668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Earth-Adapter: Bridge the Geospatial Domain Gaps with Mixture of Frequency Adaptation](https://arxiv.org/abs/2504.06220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EditGRPO: Reinforcement Learning with Post-Rollout Edits for Clinically Accurate Chest X-Ray Report Generation](https://arxiv.org/abs/2509.22812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEG-X: Toward Device-Agnostic and Noise-Robust Foundation Model for EEG](https://arxiv.org/abs/2511.08861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Inference-Free Retrieval for Learned Sparse Representations](https://doi.org/10.1145/3726302.3730185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Multi-Task Learning for Biomedical Named Entity Recognition](https://arxiv.org/abs/2507.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Domain Generalization in Wireless Networks with Scarce Multi-Modal Data](https://arxiv.org/abs/2510.04359) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Fine-Tuning of DINOv3 Pretrained on Natural Images for Atypical Mitotic Figure Classification](https://doi.org/10.1007/978-3-032-25180-0_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoCross: Benchmarking Multimodal Large Language Models for Cross-Domain Egocentric Video Question Answering](https://arxiv.org/abs/2508.10729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

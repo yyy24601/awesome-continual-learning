@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates](https://arxiv.org/abs/2611.03655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification](https://arxiv.org/abs/2608.13463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMA-Former: Multi-Window Mixture-of-Head Attention Transformer for Adaptive PNI Prediction in 3D MRI](https://doi.org/10.1109/isbi61048.2026.11515401) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Partial Gating Improves Language Modeling in MoE Transformers](https://arxiv.org/abs/2611.20663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction](https://arxiv.org/abs/2604.00074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-MoE Mamba: A Patch-Ordered Mixture-of-Experts State Space Architecture for Medical Image Segmentation](https://doi.org/10.1109/chase69719.2026.00046) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Path-Constrained Mixture-of-Experts](https://arxiv.org/abs/2603.18297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

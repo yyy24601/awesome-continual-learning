@@ -155,6 +155,7 @@
 | [Anticipating the Consequences of Curriculum Decisions with Large Language Models](https://arxiv.org/abs/2610.04604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Numerical Investigation of Extremum-Seeking-Based Command Generation for Adaptively Controlled Systems](https://arxiv.org/abs/2605.04419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An $Ω(T^{3/4})$ lower bound for projection-free online learning with linear minimization oracles](https://arxiv.org/abs/2610.37845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback](https://arxiv.org/abs/2612.32196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Polynomial-Time Best-of-Both-Worlds Algorithm for Matroid Semi-Bandit Problems](https://arxiv.org/abs/2611.30104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Power Electronic Converter Control Framework Based on Graph Neural Networks -- An Early Proof-of-Concept](https://arxiv.org/abs/2601.06686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models](https://arxiv.org/abs/2611.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Behavioral Intentions of UNISEL Students towards Using Gadgets for Digital Learning](https://doi.org/10.47772/ijriss.2026.1026edu0788) | 2026 | International Journal of Research and Innovation in Social Science | — | — | Metadata verified | metadata_api |
 | [Bet Imaginatively, not Historically in Independent-Data Sequential Testing](https://arxiv.org/abs/2611.15456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Access: Enhancing Disability Inclusion in Open, Distance and e-Learning in Kenyan Higher Education: Literature Review](https://doi.org/10.37284/eajes.9.4.6647) | 2026 | East African Journal of Education Studies | — | — | Metadata verified | metadata_api |
-| [Beyond Decision Boundaries: Relational Geometry Attacks on Contrastive Embedding Manifolds](https://arxiv.org/abs/2608.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

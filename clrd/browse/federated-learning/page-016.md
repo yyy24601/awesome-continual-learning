@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HuatuoGPT, towards Taming Language Model to Be a Doctor](https://arxiv.org/abs/2305.15075) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instruction Tuning with GPT-4](https://arxiv.org/abs/2304.03277) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAiW: A Chinese Legal Large Language Models Benchmark](https://arxiv.org/abs/2310.05620) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LawBench: Benchmarking Legal Knowledge of Large Language Models](https://arxiv.org/abs/2309.16289) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lawyer LLaMA Technical Report](https://arxiv.org/abs/2305.15062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding](https://arxiv.org/abs/2308.14508) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Parameter Federated Learning with Large Language Models](https://arxiv.org/abs/2307.13896) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Marathon: A Race Through the Realm of Long Context with Large Language Models](https://arxiv.org/abs/2312.09542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Massive Multitask Chinese Understanding](https://arxiv.org/abs/2304.12986) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedAlpaca -- An Open-Source Collection of Medical Conversational AI Models and Training Data](https://arxiv.org/abs/2304.08247) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Law, Many Languages: Benchmarking Multilingual Legal Reasoning for Judicial Support](https://arxiv.org/abs/2306.09237) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On p-divisibility of Fourier coefficients of Hermitian modular forms](https://arxiv.org/abs/2312.06318) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Vulnerability of Backdoor Defenses for Federated Learning](https://arxiv.org/abs/2301.08170) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [An Accurate, Scalable and Verifiable Protocol for Federated Differentially Private Averaging](https://arxiv.org/abs/2006.07218) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An Efficiency-boosting Client Selection Scheme for Federated Learning with Fairness Guarantee](https://doi.org/10.1109/tpds.2020.3040887) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Framework for Clustered Federated Learning](https://arxiv.org/abs/2006.04088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An On-Device Federated Learning Approach for Cooperative Model Update between Edge Devices](https://doi.org/10.1109/access.2021.3093382) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Anonymizing Data for Privacy-Preserving Federated Learning](https://arxiv.org/abs/2002.09096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An Overview of Federated Deep Learning Privacy Attacks and Defensive Strategies](https://arxiv.org/abs/2004.04676) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Primal-Dual SGD Algorithm for Distributed Nonconvex Optimization](https://arxiv.org/abs/2006.03474) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Principled Approach to Data Valuation for Federated Learning](https://arxiv.org/abs/2009.06192) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Review of Privacy-preserving Federated Learning for the Internet-of-Things](https://arxiv.org/abs/2004.11794) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing](https://arxiv.org/abs/2006.04593) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Secure Federated Learning Framework for 5G Networks](https://doi.org/10.1109/mwc.01.1900525) | 2020 | IEEE Wireless Communications | — | — | Metadata verified | metadata_api |
-| [ASFGNN: Automated Separated-Federated Graph Neural Network](https://arxiv.org/abs/2011.03248) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetrical Vertical Federated Learning](https://arxiv.org/abs/2004.07427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A VCG-based Fair Incentive Mechanism for Federated Learning](https://arxiv.org/abs/2008.06680) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

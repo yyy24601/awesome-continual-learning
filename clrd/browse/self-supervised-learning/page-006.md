@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models](https://arxiv.org/abs/2610.14497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DEFUSE: Generalizable Backdoor Defense for Self-Supervised Encoders with Generative Priors](https://doi.org/10.1145/3767308.3835471) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Degradation-Aligned Self-Supervised Learning for State of Health Estimation of Lithium-Ion Batteries under Label Sparsity](https://doi.org/10.1016/j.egyai.2026.100884) | 2026 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DELBERT-2: Pretrained Fingerprint Language Models for DEL Protein Binder Prediction](https://arxiv.org/abs/2611.00281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +23,7 @@
 | [Diagnosis-Conditioned Spatial Gating and Decoder-Level Supervised Contrastive Learning for Radiology Report Generation](https://arxiv.org/abs/2610.04159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DialogueSidon: Recovering Full-Duplex Dialogue Tracks from In-the-Wild Dialogue Audio](https://doi.org/10.18653/v1/2026.sigdial-1.1) | 2026 | Proceedings of the 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Did Junhan Sun Solve JEPA? The Bet on an AI That Learns from the World Rather Than from Language](https://doi.org/10.5281/zenodo.25394631) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [DiffCM: Scene- and Pilot-Adaptive Channel Mapping via Physics-Inspired Conditional Diffusion](https://arxiv.org/abs/2612.36336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffCold: A Diffusion-based Generative Model for Cold-Start Item Recommendation](https://arxiv.org/abs/2606.12245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difference in Task Performance on Sparse Speech Representations](https://arxiv.org/abs/2612.18817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Koopman Operator for Contrastive Learning on Dynamic Graphs](https://arxiv.org/abs/2610.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Findings of the Counter Turing Test: AI-Generated Image Detection](https://arxiv.org/abs/2605.20787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-grained Distributed Backdoor Attacks in Federated Learning](https://arxiv.org/abs/2609.07147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner](https://arxiv.org/abs/2602.04337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetuning Strategies for Querying Sounds by Vocal Imitation](https://arxiv.org/abs/2608.19174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks](https://arxiv.org/abs/2608.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

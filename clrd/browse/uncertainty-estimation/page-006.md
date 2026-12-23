@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Uncertainty Quantification on Pseudo Label Exchange](https://arxiv.org/abs/2611.33395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEU: Evidential Uncertainty-Driven Federated Fine-Tuning of Vision Foundation Models for Remote Sensing Image Segmentation](https://arxiv.org/abs/2603.07468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FERA: Uncertainty-Aware Federated Reasoning for Large Language Models](https://arxiv.org/abs/2605.10082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FERN: Fourier Evidential Regression Network for Robotic Information Gathering](https://arxiv.org/abs/2612.04879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Joint distribution of upstream runoff governs downstream river-discharge prediction uncertainty in distributed ML models](https://arxiv.org/abs/2607.03217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Flow Matching: Consistent Generative and Discriminative Inference from a Shared Flow](https://arxiv.org/abs/2607.23946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JUCAL: Jointly Calibrating Aleatoric and Epistemic Uncertainty in Classification Tasks](https://arxiv.org/abs/2602.20153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JudgeStealer: Extracting LLM Judging Capabilities across Evaluation Protocols](https://arxiv.org/abs/2608.26982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Judging with Personality and Confidence: A Study on Personality-Conditioned LLM Relevance Assessment](https://arxiv.org/abs/2601.01862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

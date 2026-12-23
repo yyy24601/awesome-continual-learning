@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Learning Transformers to Improve In-Context Generalization](https://arxiv.org/abs/2507.05019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaLint: Easy-to-Hard Generalization for Code Linting](https://arxiv.org/abs/2507.11687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaLLMix : An XAI Aided LLM-Meta-learning Based Approach for Hyper-parameters Optimization](https://arxiv.org/abs/2509.09387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-LoRA: Meta-Learning LoRA Components for Domain-Aware ID Personalization](https://arxiv.org/abs/2503.22352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaLoRA: Tensor-Enhanced Adaptive Low-Rank Fine-tuning](https://doi.org/10.1109/icde65448.2025.00376) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Pretraining for Zero-Shot Cross-Lingual Named Entity Recognition in Low-Resource Philippine Languages](https://arxiv.org/abs/2509.02160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Pruning via Graph Metanetworks : A Universal Meta Learning Framework for Network Pruning](https://arxiv.org/abs/2506.12041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaQAP - A Meta-Learning Approach for Quality-Aware Pretraining in Image Quality Assessment](https://arxiv.org/abs/2506.16601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaRank: Task-Aware Metric Selection for Model Transferability Estimation](https://arxiv.org/abs/2511.21007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-reinforcement learning with minimum attention](https://arxiv.org/abs/2505.16741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Sparsity: Learning Optimal Sparse Structures in Multi-task Networks through Meta-learning](https://arxiv.org/abs/2501.12115) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Statistical Learning: Supervised Learning of Statistical Estimators](https://arxiv.org/abs/2502.12088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSTH-Sleep: Towards Effective Few-Shot Sleep Stage Classification for Health Management with Spatial-Temporal Hypergraph Enhanced Meta-Learning](https://arxiv.org/abs/2505.17142) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-SurDiff: Classification Diffusion Model Optimized by Meta Learning is Reliable for Online Surgical Phase Recognition](https://arxiv.org/abs/2506.14181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding](https://arxiv.org/abs/2505.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World Models in Artificial Intelligence: Sensing, Learning, and Reasoning Like a Child](https://arxiv.org/abs/2503.15168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You can monitor your hydration level using your smartphone camera](https://doi.org/10.1109/tim.2025.3584508) | 2025 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://doi.org/10.1109/issre66568.2025.00018) | 2025 | IEEE 36th International Symposium on Software Reliability Engineering (ISSRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Zero-Shot Visual Deepfake Detection: Can AI Predict and Prevent Fake Content Before It&#x27;s Created?](https://doi.org/10.1561/2000000136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero to Autonomy in Real-Time: Online Adaptation of Dynamics in Unstructured Environments](https://arxiv.org/abs/2509.12516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A2C: A Modular Multi-stage Collaborative Decision Framework for Human-AI Teams](https://arxiv.org/abs/2401.14432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A causal learning approach to in-orbit inertial parameter estimation for multi-payload deployers](https://doi.org/10.52202/078368-0008) | 2024 | IAF Astrodynamics Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning](https://arxiv.org/abs/2402.03017) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comprehensive Survey of Convolutions in Deep Learning: Applications, Challenges, and Future Trends](https://doi.org/10.1109/access.2024.3376441) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Cost-Sensitive Meta-Learning Strategy for Fair Provider Exposure in Recommendation](https://arxiv.org/abs/2401.13566) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active learning for efficient annotation in precision agriculture: a use-case on crop-weed semantic segmentation](https://arxiv.org/abs/2404.02580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Mental Health Prediction Tasks for Cross-lingual Learning via Meta-Training and In-context Learning with Large Language Model](https://arxiv.org/abs/2404.09045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge Distillation for Multi-task Learning](https://arxiv.org/abs/2007.06889) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masking as an Efficient Alternative to Finetuning for Pretrained Language Models](https://arxiv.org/abs/2004.12406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring and Harnessing Transference in Multi-Task Learning](https://arxiv.org/abs/2010.15413) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multi-path Neural Networks for On-device Multi-domain Visual Classification](https://arxiv.org/abs/2010.04904) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Adversarial Attack](https://arxiv.org/abs/2011.09824) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for Dense Prediction Tasks: A Survey](https://doi.org/10.1109/tpami.2021.3054719) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

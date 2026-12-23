@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mean-Field Model for Two-Layer Neural Networks Trained with Consensus-Based Optimization](https://arxiv.org/abs/2511.21466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEDUSA: A Multimodal Deep Fusion Multi-Stage Training Framework for Speech Emotion Recognition in Naturalistic Conditions](https://arxiv.org/abs/2506.09556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEJO: MLLM-Engaged Surgical Triplet Recognition via Inter- and Intra-Task Joint Optimization](https://arxiv.org/abs/2509.12893) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEMBOT: Memory-Based Robot in Intermittent POMDP](https://arxiv.org/abs/2509.11225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mem-MLP: Real-Time 3D Human Motion Generation from Sparse Inputs](https://arxiv.org/abs/2511.16264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Tensorized Multi-Task Learning for Personalized Modeling of Heterogeneous Individuals with High-Dimensional Data](https://arxiv.org/abs/2508.15676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Docking Game: Loop Self-Play for Fast, Dynamic, and Accurate Prediction of Flexible Protein-Ligand Binding](https://arxiv.org/abs/2508.05006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The ICME 2025 Audio Encoder Capability Challenge](https://arxiv.org/abs/2501.15302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermal Comfort in Sight: Thermal Affordance and its Visual Assessment for Sustainable Streetscape Design](https://doi.org/10.1016/j.buildenv.2025.112569) | 2025 | Building and Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [The Universal Weight Subspace Hypothesis](https://arxiv.org/abs/2512.05117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

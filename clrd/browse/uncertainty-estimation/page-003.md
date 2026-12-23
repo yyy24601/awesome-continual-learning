@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases](https://arxiv.org/abs/2612.13116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Step Spatio-Temporal Framework for Turbine-Height Wind Estimation at Unmonitored Sites from Sparse Meteorological Data](https://arxiv.org/abs/2602.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audited Conformal Prediction for Classification under Unknown Distribution Shift](https://arxiv.org/abs/2606.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Code for ramp-time coverage of conformal wind power intervals and issue-time calibration](https://doi.org/10.5281/zenodo.25404592) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for &quot;Rapid deployment of rooftop photovoltaics and its thermal effects across Chinese cities&quot;](https://doi.org/10.5281/zenodo.25096120) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code, frozen protocol, and results for: Forecaster-dependent reliability of conformal prediction for zero-inflated HVAC thermal loads: the role of operating-state calibration under temporal distribution shifts](https://doi.org/10.5281/zenodo.25406761) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Code Is More Than Text: Uncertainty Estimation for Code Generation](https://arxiv.org/abs/2606.09577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

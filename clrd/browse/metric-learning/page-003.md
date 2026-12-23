@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MetricUNet: Synergistic Image- and Voxel-Level Learning for Precise CT Prostate Segmentation via Online Sampling](https://arxiv.org/abs/2005.07462) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitosis Detection Under Limited Annotation: A Joint Learning Approach](https://doi.org/10.1109/isbi45749.2020.9098431) | 2020 | IEEE 17th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLAS: Metric Learning on Attributed Sequences](https://doi.org/10.1109/bigdata50022.2020.9378490) | 2020 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Person Re-identification with Adversarial Triplet Embedding](https://arxiv.org/abs/2012.14057) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

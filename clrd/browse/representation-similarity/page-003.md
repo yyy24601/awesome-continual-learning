@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discretizing Group-Convolutional Neural Networks for 3D Geometry in Feature Space](https://arxiv.org/abs/2605.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminative Power of a Dual-Layer Network Measure for Fatty Liver: A Methodological Validation on a Public Tongue-Image Dataset](https://doi.org/10.5281/zenodo.25039357) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Diversity-Aware Client Selection for Communication-Efficient Federated Learning](https://arxiv.org/abs/2611.09278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DLS: Dual-Logic Graph Neural Networks with Chaos-Fuzzy Residuals for Robust Link Prediction](https://arxiv.org/abs/2611.22607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples](https://doi.org/10.1587/transinf.2026edp7008) | 2026 | IEICE Transactions on Information and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -95,6 +97,7 @@
 | [HeterSEED: Semantics-Structure Decoupling for Heterogeneous Graph Learning under Heterophily](https://arxiv.org/abs/2605.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Testing of a Hybrid Machine Learning-Physics Global Atmosphere Model](https://doi.org/10.1029/2025av002075) | 2026 | AGU Advances | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training](https://arxiv.org/abs/2606.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective](https://arxiv.org/abs/2612.37375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How does fine-tuning improve sensorimotor representations in large language models?](https://arxiv.org/abs/2603.03313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Fragile Are Training-Free AI-Generated Image Detectors? A Controlled Audit of Score Direction, Preprocessing, and Compression](https://arxiv.org/abs/2606.20488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Hard Does It Think? Analyzing Step-Aware Reasoning Energy in LLM Chain-of-Thought Trajectories](https://arxiv.org/abs/2607.28674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +182,7 @@
 | [Optimal Spectral Algorithms for Correlated Two-view Models in High Dimensions](https://arxiv.org/abs/2605.19364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing IoT Intrusion Detection with Tabular Foundation Models for Smart City Forensics](https://arxiv.org/abs/2604.11394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification](https://arxiv.org/abs/2606.19838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PALM: Physically-Anchored Latent-timescale Mamba for Stable Representations under Distribution Shift](https://arxiv.org/abs/2605.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of Multilingual Pretrained Speech Models Under Extreme Data Scarcity: A Systematic Scaling and Representation Stability Study](https://doi.org/10.3390/app162412211) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [PARASYMPATHETIC MODULATION AND SELF-REPORTED EXECUTIVE FUNCTION CHANGES FOLLOWING CENTERING PRAYER IN ADULTS WITH ADHD: A PRELIMINARY CASE STUDY REPORT](https://doi.org/10.30574/wjarr.2026.32.3.3065) | 2026 | World Journal of Advanced Research and Reviews | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Production of gravitational waves by inflationary transitions in aligned natural inflation](https://doi.org/10.1088/1475-7516/2026/03/025) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Profile Analysis of the Multiwavelength 2.1-year Oscillations of PG 1553+113](https://doi.org/10.33232/001c.171653) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks](https://doi.org/10.1109/smc63593.2026.11788727) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PromptShift-CRC: What Drift-Aware Weighting Adds to Online Conformal Risk Control for Foundation Models](https://arxiv.org/abs/2606.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provable Subspace Identification of Nonlinear Multi-view CCA](https://arxiv.org/abs/2602.23785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PSF-CGDN mitigates spatially variant blur in magnetic focusing pulse-dilation framing camera](https://doi.org/10.1063/5.0356066) | 2026 | Applied Physics Letters | — | — | Metadata verified | metadata_api |
-| [QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment](https://arxiv.org/abs/2612.34418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

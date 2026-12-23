@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Combined Hyperbolic and Euclidean Soft Triple Loss Beyond the Single Space Deep Metric Learning](https://arxiv.org/abs/2510.05643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparing Contrastive and Triplet Loss: Variance Analysis and Optimization Behavior](https://arxiv.org/abs/2510.02161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Deep Metric Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2509.12540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Framework for Adversarial Malware Generation and Detection](https://doi.org/10.12732/ijam.v38i12s.1586) | 2025 | International Journal of Apllied Mathematics | — | — | Metadata verified | metadata_api |
 | [DynaECG-Net: Dynamic Margin Metric Learning for Arrhythmia Classification using Single-Lead Electrocardiogram](https://doi.org/10.22489/cinc.2025.226) | 2025 | Computing in cardiology | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Knowledge Elicitation using Deep Metric Learning and Psychometric Testing](https://doi.org/10.1007/978-3-030-67661-2_10) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning and Exploiting Interclass Visual Correlations for Medical Image Classification](https://arxiv.org/abs/2007.06371) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metric Learning vs Classification for Disentangled Music Representation Learning](https://arxiv.org/abs/2008.03729) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetricUNet: Synergistic Image- and Voxel-Level Learning for Precise CT Prostate Segmentation via Online Sampling](https://arxiv.org/abs/2005.07462) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitosis Detection Under Limited Annotation: A Joint Learning Approach](https://doi.org/10.1109/isbi45749.2020.9098431) | 2020 | IEEE 17th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

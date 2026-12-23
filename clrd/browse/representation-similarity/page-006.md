@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretability for Time Series Transformers using A Concept Bottleneck Framework](https://arxiv.org/abs/2410.06070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating high redshift short GRBs: signatures of collapsars?](https://doi.org/10.25518/0037-9565.11833) | 2024 | Bulletin de la Société Royale des Sciences de Liège | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KenCoh: A Ranked-Based Canonical Coherence](https://arxiv.org/abs/2412.10521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

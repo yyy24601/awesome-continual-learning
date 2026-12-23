@@ -87,6 +87,7 @@
 | [Active Client Selection in Federated Trajectory Prediction with Uncertainty-Awareness and Heterogeneous Complexity](https://arxiv.org/abs/2609.29600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaBFL: Multi-Layer Defensive Adaptive Aggregation for Bzantine-Robust Federated Learning](https://arxiv.org/abs/2604.27434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaFedXplain: Adaptive Federated Learning with Explainable AI for Ransomware Detection](https://arxiv.org/abs/2610.25318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries](https://arxiv.org/abs/2612.34076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive and Proximal Federated Optimization for Transferable Network Intrusion Detection](https://arxiv.org/abs/2610.19808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Bayesian Partner Selection for Federated Clinical Centers](https://arxiv.org/abs/2609.16446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Client Clustering and Coordination for Federated Learning Workflow Management in Edge Networks](https://arxiv.org/abs/2609.33544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,6 +159,7 @@
 | [AlignFed: Alignment-Aware Asynchronous Federated Fine-Tuning for Large Language Models in Heterogeneous Edge Environments](https://arxiv.org/abs/2606.08197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Locally Penalized Cross-Estimate Federated Method with Guarantees for Constrained Personalized Learning](https://arxiv.org/abs/2603.19617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Methodology to Assess Power Modeling in Energy-Aware Federated Learning on Heterogeneous Mobile Devices](https://arxiv.org/abs/2605.27601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues](https://arxiv.org/abs/2612.34170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Momentum-Based Variance-Reduced Algorithm for Federated Multiobjective Optimization](https://arxiv.org/abs/2608.22945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Prototype-Guided Federated Knowledge Distillation Approach in AI-RAN Enabled Multi-Access Edge Computing System](https://arxiv.org/abs/2603.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Step Inertial ADMM Algorithm for Federated Learning](https://arxiv.org/abs/2610.24536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [ARTIFICIAL INTELLIGENCE IN MODERN PHARMACEUTICAL RESEARCH: EMERGING APPLICATIONS AND FUTURE PERSPECTIVES](https://doi.org/10.5281/zenodo.25276961) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence in oncologic imaging: barriers and solutions for clinical implementation across technical, clinical, and system levels](https://doi.org/10.1148/rycan.260336) | 2026 | Radiology: Imaging Cancer | — | — | Metadata verified | metadata_api |
 | [ASA: Adaptive Smart Agent Federated Learning via Device-Aware Clustering for Heterogeneous IoT](https://arxiv.org/abs/2602.14391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise](https://arxiv.org/abs/2611.40390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

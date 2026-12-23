@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [inLoRA-MINT: Internal Representations for Auditing Training Data in Domain-adapted LLMs](https://arxiv.org/abs/2610.18051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instance-Free Domain Adaptive Object Detection](https://arxiv.org/abs/2602.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InstructDiff: Domain-Adaptive Data Selection via Differential Entropy for Efficient LLM Fine-Tuning](https://arxiv.org/abs/2601.23006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instruction-Tuned LLMs for Parsing and Mining Unstructured Logs on Leadership HPC Systems](https://doi.org/10.23919/isc.2026.11520489) | 2026 | ISC High Performance  Research Paper Proceedings (41st International Conference) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrating Domain Adaptation and Retrieval-Augmented Generation for Saline-Alkali Land Reclamation Planning](https://arxiv.org/abs/2611.02883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Domain-Specialized Language Models with AI Measurement Tools for Deterministic Atomic-Resolution Experimentation](https://arxiv.org/abs/2602.20669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Domain‐Specialized Language Models With Artificial Intelligence Measurement Tools for Deterministic Control of Atomic‐Resolution Scanning Probe Microscopy](https://doi.org/10.1002/aisy.70684) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | metadata_api |
+| [Integrating knowledge graphs and multilingual scholarly corpora for domain-adaptive LLMs in SSH](https://doi.org/10.63317/39e8u4rbsy8g) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integration of local and global surrogates for failure probability estimation](https://arxiv.org/abs/2603.17211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integration of Retrieval-Augmented Generation for Knowledge Access in the ELBE Accelerator Control System](https://arxiv.org/abs/2609.27579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [International Multi-Centre Validation of Unsupervised Domain Adaptation for Precise Discrimination between Normal and Abnormal Retinal Development](https://arxiv.org/abs/2610.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpreting Domain Adaptation in Cross-Subject EEG Classification Using Explainable AI](https://doi.org/10.5281/zenodo.25021908) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -63,6 +72,7 @@
 | [Learning Label-Efficient Interpretable Medical Image Diagnosis via Semi-supervised Hypergraph Concept Bottleneck Model](https://arxiv.org/abs/2606.01698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Reliable Pseudo-Labels for Source-Free Remote Sensing Object Detection](https://doi.org/10.3390/rs18244253) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Learning the Pareto Frontier of Predictive Models under Distribution Shift](https://arxiv.org/abs/2608.00632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Select, Not Relearn: Hard-Routed Mixtures of Reasoning LoRAs](https://arxiv.org/abs/2606.31413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport](https://arxiv.org/abs/2611.40883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Left Ventricular Segmentation in Cine DENSE MRI Using Foundation Model–Guided Unsupervised Domain Adaptation](https://doi.org/10.1007/s10278-026-02629-0) | 2026 | Journal of Imaging Informatics in Medicine | — | — | Metadata verified | metadata_api |
@@ -110,6 +120,7 @@
 | [MechBench: A Domain-Specific LLM Benchmark for Parallel Mechanisms](https://arxiv.org/abs/2611.15342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedGPT-oss: Training a General-Purpose Vision-Language Model for Biomedicine](https://arxiv.org/abs/2603.00842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedTS-TTT: Test-Time Training for Medical Time Series Classification](https://arxiv.org/abs/2606.21329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents](https://arxiv.org/abs/2612.34311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MentalMARBERT: Domain-Adaptive Pre-training and Two-Stage Fine-Tuning for Arabic Mental Health Disorders Detection](https://arxiv.org/abs/2606.12649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learned Adaptive Optimization for Robust Human Mesh Recovery with Uncertainty-Aware Parameter Updates](https://arxiv.org/abs/2603.26447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learners for few-shot weakly-supervised optic disc and cup segmentation on fundus images](https://doi.org/10.1016/j.compbiomed.2025.111384) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -173,6 +184,7 @@
 | [Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification](https://arxiv.org/abs/2612.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel Methods for Catheter and Guidewire Segmentation in X-ray Fluoroscopy under a Federated Learning Setting](https://arxiv.org/abs/2609.06876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NuclearDiffusion: Text-to-Image Foundation Models for Learning Nuclear Energy Concepts](https://arxiv.org/abs/2608.04030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates](https://arxiv.org/abs/2612.35468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OEMA: Ontology-Enhanced Multi-Agent Collaboration Framework for Zero-Shot Clinical Named Entity Recognition](https://doi.org/10.1093/jamiaopen/ooag049) | 2026 | JAMIA Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OmniLiDAR: A Unified Diffusion Framework for Multi-Domain 3D LiDAR Generation](https://arxiv.org/abs/2605.13815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Size does not Fit All: Heterogeneous Latent Space Alignment for Unsupervised Domain Adaptation](https://arxiv.org/abs/2606.21415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Oral3R: Feed-Forward 3D Dental Surface Reconstruction From Five Intra-Oral Photos](https://arxiv.org/abs/2612.23706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrchMAS: Orchestrated Reasoning with Multi Collaborative Heterogeneous Scientific Expert Structured Agents](https://arxiv.org/abs/2603.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ORDER: A Fictitious-World Benchmark for Domain-Adaptive Embodied AI](https://arxiv.org/abs/2609.22285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ordering Matters: Rank-Aware Selective Fusion for Blended Emotion Recognition](https://doi.org/10.1109/fg67764.2026.11557044) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Order Matters: Improving Domain Adaptation by Reordering Data](https://arxiv.org/abs/2605.05084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orientation-Aware Unsupervised Domain Adaptation for Brain Tumor Classification Across Multi-Modal MRI](https://arxiv.org/abs/2605.03490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$\oslash$ Source Models Leak What They Shouldn&#x27;t $\nrightarrow$: Unlearning Zero-Shot Transfer in Domain Adaptation Through Adversarial Optimization](https://arxiv.org/abs/2604.08238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OSMDA: OpenStreetMap-based Domain Adaptation for Remote Sensing VLMs](https://arxiv.org/abs/2603.11804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTProf: estimating high-resolution profiles of optical turbulence ($C_n^2$) from reanalysis using deep learning](https://arxiv.org/abs/2604.09346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving](https://arxiv.org/abs/2604.19379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Domain Adaptation of Physics-Informed Self-Attention based GNNs for AC Power Flow Prediction](https://arxiv.org/abs/2602.18227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection](https://arxiv.org/abs/2612.14474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient Dual-encoder Architecture with Differentiable Choquet Integral Fusion for Underwater Acoustic Classification](https://arxiv.org/abs/2606.02341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Semantic Augmentation for Enhancing Open-Vocabulary Object Detection](https://arxiv.org/abs/2604.04444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

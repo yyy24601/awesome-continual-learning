@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer learning via interpolating structures](https://arxiv.org/abs/2603.22621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning with Conformalized Quantile Regression for Solar PV Forecasting Under Load-Shedding-Driven Data Scarcity](https://arxiv.org/abs/2609.26959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning with Heterogeneous Feature Spaces in Linear Regression](https://arxiv.org/abs/2609.08526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning with Network Embeddings under Structured Missingness](https://arxiv.org/abs/2602.19922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring Architecture as an Optimization Prior](https://arxiv.org/abs/2611.34816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring local rib responses to new component geometries in sheet forming with a graph-based Transformer](https://arxiv.org/abs/2611.10086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfert learning and adaptive LASSO quantile](https://arxiv.org/abs/2607.00847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer to Sky: Unveil Low-Altitude Route-Level Radio Maps via Ground Crowdsourced Data](https://doi.org/10.1109/icc59461.2026.11586907) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TransFIRA+: Transfer Learning for Biometric Recognizability Assessment](https://arxiv.org/abs/2611.23442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | European Journal of Radiology Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Brain2Model Transfer: Training sensory and decision models with human neural activity as a teacher](https://arxiv.org/abs/2506.20834) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Clusters: Uniformity-Optimization for Text-Based Sequential Recommendation](https://arxiv.org/abs/2502.13530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breast Lump Detection and Localization with a Tactile Glove Using Deep Learning](https://arxiv.org/abs/2502.15767) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Building Efficient Lightweight CNN Models](https://arxiv.org/abs/2501.15547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CACTUS: An Open Dataset and Framework for Automated Cardiac Assessment and Classification of Ultrasound Images Using Deep Transfer Learning](https://arxiv.org/abs/2503.05604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated and Robust Foundation Models for Vision-Language and Medical Image Tasks Under Distribution Shift](https://arxiv.org/abs/2507.09222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can one size fit all?: Measuring Failure in Multi-Document Summarization Domain Transfer](https://arxiv.org/abs/2503.15768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Inference based Transfer Learning with LLMs: An Efficient Framework for Industrial RUL Prediction](https://arxiv.org/abs/2503.17686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDC: Causal Domain Clustering for Multi-Domain Recommendation](https://arxiv.org/abs/2507.06877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cellular Network Design for UAV Corridors via Data-driven High-dimensional Bayesian Optimization](https://arxiv.org/abs/2504.05176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

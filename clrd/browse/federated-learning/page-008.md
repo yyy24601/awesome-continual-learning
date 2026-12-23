@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Federated Unlearning for Privacy Preservation](https://arxiv.org/abs/2605.02297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs](https://arxiv.org/abs/2605.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GreenFLag: A Green Agentic Approach for Energy-Efficient Federated Learning](https://doi.org/10.1109/wowmom69805.2026.00024) | 2026 | IEEE 27th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GuidaPA: Privacy-Preserving Chatbot for Public Administration via Federated Learning](https://doi.org/10.1109/flics70075.2026.11621908) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HADES: Privacy-Preserving Federated Learning via Selective Feature Encryption and Hybrid Model Fusion](https://arxiv.org/abs/2606.22928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Handling Covariate Mismatch in Collaborative Linear Prediction](https://arxiv.org/abs/2602.02083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HantaWatch: Federated Learning for Hantavirus Genomic Surveillance](https://arxiv.org/abs/2607.16234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Aware Federated Learning for Speech Emotion Recognition](https://doi.org/10.1109/siu71813.2026.11636365) | 2026 | 34th Signal Processing and Communications Applications Conference (SIU) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HARMONY: Bridging the Personalization-Generalization Gap by Mitigating Representation Skew in Heterogeneous Split Federated Learning](https://arxiv.org/abs/2605.07211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition](https://arxiv.org/abs/2611.12187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,6 +42,7 @@
 | [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HO-FL: Hybrid-Order Federated Learning for Heterogeneous Edge Devices](https://arxiv.org/abs/2609.39074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Holistic Evaluation Metrics: Use Case Sensitive Evaluation Metrics for Federated Learning](https://doi.org/10.26599/tst.2025.9010175) | 2026 | Tsinghua Science &amp; Technology | — | — | Metadata verified | metadata_api |
+| [How Cut Layers and Protocols Shape the Generalization of Split Learning](https://arxiv.org/abs/2612.36372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Edge of Stability Hinders SCAFFOLD in Federated Optimization](https://arxiv.org/abs/2608.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Regularization Survives Averaging? Update Masking in Federated Learning](https://doi.org/10.1109/cbdcom71890.2026.00026) | 2026 | IEEE Conference on Cloud and Big Data Computing (CBDCom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How Network Topology and Data Heterogeneity Shape Decentralized Learning: A Spectral Analysis](https://arxiv.org/abs/2611.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -69,6 +77,7 @@
 | [Integration of AI in Cybersecurity: Current Trends with a Focused Look at Intrusion Detection Applications](https://arxiv.org/abs/2605.17219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review](https://doi.org/10.3390/en19246154) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [Intelligent Horizons: AI and the Evolution of 6G Networks](https://doi.org/10.1201/9788743815662-1) | 2026 | River Publishers eBooks | — | — | Metadata verified | metadata_api |
+| [Interpretable Client Contribution Evaluation in Federated Learning via Partial Information Decomposition](https://arxiv.org/abs/2612.34685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
 | [IntraShuffler: A Privacy Preserving Framework for Heterogeneous DP Federated Learning](https://arxiv.org/abs/2606.02563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction to Federated Learning in Healthcare](https://doi.org/10.1201/9781003766612-1) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm](https://doi.org/10.1109/tcns.2026.3724306) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Electric Vehicle Energy Demand Forecasting and the Effect of Federated Learning](https://arxiv.org/abs/2602.20782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Private Pass Is Enough: code, client partitions and per-seed results](https://doi.org/10.5281/zenodo.25154282) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [One Round Is All You Need: Analytic Federated Learning for Task-Heterogeneous Multi-Label Medical Image Classification](https://doi.org/10.1109/ichi69079.2026.00250) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://doi.org/10.1109/ton.2026.3745736) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [One-Shot Federated Ridge Regression: Exact Recovery via Sufficient Statistic Aggregation](https://arxiv.org/abs/2601.08216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Model Splitting and Layer Migration for Split Federated Learning in Wireless Networks](https://arxiv.org/abs/2612.27874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads](https://arxiv.org/abs/2612.08436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-Orbit Space AI: Federated, Multi-Agent, and Collaborative Algorithms for Satellite Constellations](https://doi.org/10.3390/a19040318) | 2026 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On Privacy-Preserving Image Transmission in Low-Altitude Networks: A Swin Transformer-Based Framework with Federated Learning](https://doi.org/10.1016/j.cja.2026.104366) | 2026 | Chinese Journal of Aeronautics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On Resilient and Efficient Linear Secure Aggregation in Hierarchical Federated Learning](https://arxiv.org/abs/2601.12853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

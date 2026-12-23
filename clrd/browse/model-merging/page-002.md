@@ -113,8 +113,10 @@
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Model Merging Improve Aggregation in DiLoCo?](https://arxiv.org/abs/2607.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs](https://arxiv.org/abs/2609.27262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASS: Contribution-Aware Structured Sparsity for Model Merging](https://arxiv.org/abs/2609.34184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic](https://arxiv.org/abs/2605.18610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models](https://arxiv.org/abs/2612.34081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/abs/2611.33308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering](https://arxiv.org/abs/2610.09476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Spectral Regularization for Multi-Task Model Merging](https://arxiv.org/abs/2606.07289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,6 +195,7 @@
 | [How to train your model organism](https://arxiv.org/abs/2610.10203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/abs/2611.27377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperFix: Combinatorial Nonlinear Correction for Task Vector Merging](https://arxiv.org/abs/2608.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IF-Merge: Model Merging with Iterative Function-Space Feedback](https://arxiv.org/abs/2612.32898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/abs/2611.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging](https://doi.org/10.21203/rs.3.rs-11808478/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

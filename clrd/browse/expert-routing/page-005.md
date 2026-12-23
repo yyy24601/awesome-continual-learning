@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distributed Adaptive Estimation of Unknown Nonlinear Systems without Input Sharing](https://arxiv.org/abs/2607.16510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed MoE-based Uplink Detection for Cell-Free Communication Systems](https://doi.org/10.1109/icc59461.2026.11587094) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization](https://arxiv.org/abs/2612.01273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiT2MoE: Learnable Non-Exclusive MoEfication for Diffusion Transformers](https://arxiv.org/abs/2611.38039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [From LLM to Silicon: RL-Driven ASIC Architecture Exploration for On-Device AI Inference](https://arxiv.org/abs/2604.07526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Local Prediction Error to Final Outputs: A Theory of Expert Sharing in Multi-Step Reasoning](https://arxiv.org/abs/2611.17879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models](https://arxiv.org/abs/2606.10703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Scalars to Time Series: Rethinking Implicit Neural Representations for Time-Varying Volumetric Data](https://arxiv.org/abs/2607.20970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

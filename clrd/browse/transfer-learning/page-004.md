@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [COTTA: Context-Aware Transfer Adaptation for Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2604.00402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo](https://arxiv.org/abs/2611.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COVID-19 pandemic, imaging and artificial intelligence (AI) with transfer learning](https://doi.org/10.7546/sb.40.04.04.2026) | 2026 | Series on Biomechanics | — | — | Metadata verified | metadata_api |
 | [CRC-SAM: SAM-Based Multi-Modal Segmentation and Quantification of Colorectal Cancer in CT, Colonoscopy, and Histology Images](https://doi.org/10.1109/isbi61048.2026.11515679) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +84,7 @@
 | [Deep Reinforcement Learning for 6G AI-RAN: A Comprehensive Survey](https://arxiv.org/abs/2608.14877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Vision in Smart Manufacturing: MODERN Framework for Intelligent Quality Monitoring and Diagnosis](https://arxiv.org/abs/2608.13937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographic-Aware Transfer Learning for Sleep Stage Classification in Clinical Polysomnography](https://doi.org/10.1109/smc63593.2026.11789056) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Demystifying Cross-Domain Policy Adaptation with World Models](https://arxiv.org/abs/2612.31964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dental Panoramic Radiograph Analysis Using YOLO26 From Tooth Detection to Disease Diagnosis](https://arxiv.org/abs/2604.16231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Implementation of an IoT based Real-Time Criminal Recognition System using Transfer Learning Models](https://doi.org/10.2991/978-94-6239-907-5_31) | 2026 | Advances in Intelligent Systems Research | — | — | Metadata verified | metadata_api |
 | [Design and Optimization of Memristive Synapses for Scalable Neuromorphic Systems](https://doi.org/10.25781/kaust-13jw9) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
@@ -185,6 +189,7 @@
 | [Evolutionary Transfer Learning for Dragonchess](https://doi.org/10.5220/0014305100004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolving CNN Architectures: From Custom Designs to Deep Residual Models for Diverse Image Classification and Detection Tasks](https://arxiv.org/abs/2601.01099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation](https://arxiv.org/abs/2608.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EXIST: Explicit-Guided Spatiotemporal Supervision for EEG Emotion Recognition](https://arxiv.org/abs/2612.34412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Expectation Error Bounds for Transfer Learning in Linear Regression and Linear Neural Networks](https://arxiv.org/abs/2603.28739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability-Aware Evaluation of Transfer Learning Models for IoT DDoS Detection Under Resource Constraints](https://arxiv.org/abs/2602.22488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning](https://arxiv.org/abs/2611.24440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software](https://arxiv.org/abs/2602.04894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://doi.org/10.1016/j.commatsci.2026.114902) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Facial beauty prediction fusing transfer learning and broad learning system](https://doi.org/10.1007/s00500-022-07563-1%28012345678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness, Bias and Transferability in Agricultural Artificial Intelligence: A Systematic Review of Evidence, Data Gaps and Implications for Smallholder Farming](https://doi.org/10.59543/vnbd3n56) | 2026 | Knowledge and Decision Systems with Applications | — | — | Metadata verified | metadata_api |
-| [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [F-crest: feature centric chewing rate estimation via stable analytical representations and transfer learning](https://doi.org/10.1007/s11760-026-05971-6) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
-| [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control](https://arxiv.org/abs/2612.29006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

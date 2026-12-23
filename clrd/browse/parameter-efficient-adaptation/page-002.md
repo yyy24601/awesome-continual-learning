@@ -104,7 +104,7 @@
 | [Align Before Aggregation: Basis-Consistent Federated LoRA under Heterogeneous Ranks](https://arxiv.org/abs/2611.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need](https://arxiv.org/abs/2604.08749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States](https://arxiv.org/abs/2611.10123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Locally Deployed Multimodal Retrieval System for Scientific Literature with Source-Traceable Graphical Evidence](https://doi.org/10.21203/rs.3.rs-12003634/v1) | 2026 | Research Square | — | — | Metadata verified | curated_label |
+| [A Locally Deployed Multimodal Retrieval System for Scientific Literature with Source-Traceable Graphical Evidence](https://doi.org/10.21203/rs.3.rs-12003634/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [A local orchestration harness for molecular design with foundation models](https://arxiv.org/abs/2611.03676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALTO: Adaptive LoRA Tuning and Orchestration for Heterogeneous LoRA Training Workloads](https://arxiv.org/abs/2604.05426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Always Learning, Always Mixing: Efficient and Simple Data Mixing All the Time](https://arxiv.org/abs/2605.15220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

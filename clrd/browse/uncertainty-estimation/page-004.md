@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Code Is More Than Text: Uncertainty Estimation for Code Generation](https://arxiv.org/abs/2606.09577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code-MUE: Measuring Code LLMs&#x27; Uncertainty through Execution-based Semantic Interaction Graphs](https://doi.org/10.1145/3832276) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CoE: Collaborative Entropy for Uncertainty Quantification in Agentic Multi-LLM Systems](https://arxiv.org/abs/2603.28360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-GLANCE: Uncertainty-Aware Active Perception for Heterogeneous Robot Teaming](https://arxiv.org/abs/2606.09919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,6 +95,7 @@
 | [Conformal Prediction for Regression with Clipped Outcomes](https://arxiv.org/abs/2607.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Reliable Visual Place Recognition](https://arxiv.org/abs/2612.26890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains](https://arxiv.org/abs/2603.00924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study](https://doi.org/10.5281/zenodo.24715782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for uncertainties in the neutron star equation of state](https://doi.org/10.1103/15zm-3bll) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Prediction Intervals with Tail-Specific Guarantees](https://arxiv.org/abs/2606.18199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction of Complier Individual Treatment Effects with Survival Data](https://arxiv.org/abs/2612.25390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Deep Learning for Diabetic Retinopathy Detection: A Survey of Retinal Image Classification, Vessel Segmentation, and Adaptive Learning](https://doi.org/10.5281/zenodo.24998194) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Learning for Time Series in the Wild: A Survey and Outlook](https://doi.org/10.20944/preprints202612.1921.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [Deep Neural Learning Models for Automated Hate Speech and Cyberbullying Identification](https://doi.org/10.5281/zenodo.25382878) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Deep Reinforcement Learning Algorithms for Dynamic Pricing and Inventory Management based on Logit Demand Function](https://doi.org/10.21872/annual2026_16493) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
-| [Defect-Aware Physics-Informed Hybrid Quantum Machine Learning for Reliability-Constrained Lightweight Design of 6000-m-Class Composite Pressure Hulls](https://doi.org/10.17605/osf.io/7zku9) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |

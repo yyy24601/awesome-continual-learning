@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Strategic resource allocation in memory encoding: An efficiency principle shaping language processing](https://arxiv.org/abs/2503.14728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Study Design and Demystification of Physics Informed Neural Networks for Power Flow Simulation](https://arxiv.org/abs/2509.19233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Style-Adaptive Detection Transformer for Single-Source Domain Generalized Object Detection](https://arxiv.org/abs/2504.20498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Style Content Decomposition-based Data Augmentation for Domain Generalizable Medical Image Segmentation](https://arxiv.org/abs/2502.20619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation](https://arxiv.org/abs/2508.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Suppressing Gradient Conflict for Generalizable Deepfake Detection](https://arxiv.org/abs/2507.21530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurgBench: A Unified Large-Scale Benchmark for Surgical Video Analysis](https://arxiv.org/abs/2506.07603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture](https://arxiv.org/abs/2512.11350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges](https://arxiv.org/abs/2510.22964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey on Monocular Metric Depth Estimation](https://arxiv.org/abs/2501.11841) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SVC 2025: the First Multimodal Deception Detection Challenge](https://arxiv.org/abs/2508.04129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Swin Transformer for Robust CGI Images Detection: Intra- and Inter-Dataset Analysis across Multiple Color Spaces](https://arxiv.org/abs/2505.16253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

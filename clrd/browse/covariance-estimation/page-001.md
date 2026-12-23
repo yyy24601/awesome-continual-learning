@@ -66,6 +66,7 @@
 | [Adaptive Robust Confidence Sets in High Dimensions](https://arxiv.org/abs/2610.15723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios](https://arxiv.org/abs/2612.26447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advection-aligned block Vecchia inference for spatio-temporal Gaussian processes](https://arxiv.org/abs/2611.08938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Faster Algorithm and a Lower Bound for Computing Gram Matrices](https://arxiv.org/abs/2612.24224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Forecast Combination Framework for Hierarchical and Grouped Time Series Reconciliation](https://arxiv.org/abs/2608.13886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A guide to choosing data compression methods for cosmological inference](https://arxiv.org/abs/2609.04829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [agy-thought-drift: Tri-Modal Thought, Prompt and Task Drift Inspector for Google Antigravity](https://doi.org/10.5281/zenodo.25186344) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Functional linear regression from sparse to dense designs: a pooling-ridge method and minimax optimality](https://doi.org/10.1214/26-aos2666) | 2026 | The Annals of Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters](https://arxiv.org/abs/2612.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond](https://arxiv.org/abs/2611.24228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [gamME: Semiparametric Generalized Additive Models with Measurement Error](https://doi.org/10.32614/cran.package.gamme) | 2026 | Unknown | — | — | Metadata verified | — |

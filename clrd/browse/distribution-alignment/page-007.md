@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory](https://arxiv.org/abs/2605.17478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mapping quark-level kinematics to hadrons in a new hybrid model of semileptonic $B$ meson decays](https://doi.org/10.1007/jhep09(2026)137) | 2026 | Journal of High Energy Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Marrying Optimal Transport and ODEs for Unified Continuous-Time 4D Reconstruction and Tracking](https://arxiv.org/abs/2608.09613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Martingale and signed diffusive optimal transport: geodesics and gradient flows](https://arxiv.org/abs/2611.19210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MA-SBI: Misspecification-Aware Simulation-Based Inference via Side-Channel Guidance](https://arxiv.org/abs/2606.16923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MasFACT: Continual Multi-Agent Topology Learning via Geometry-Aware Posterior Transfer](https://arxiv.org/abs/2605.17361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mask-Morph Graph U-Net: A Generalisable Mesh-Based Surrogate for Crashworthiness Field Prediction under Large Geometric Variation](https://arxiv.org/abs/2605.15231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MASS: marginal-aligned selective supervision for multi-class bearing fault diagnosis under label noise](https://doi.org/10.1088/2631-8695/aec115) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
+| [Mass splitting in the time-discrete generalized Euler equations and non-Monge solutions in multi-marginal optimal transport](https://arxiv.org/abs/2601.02616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Master equations with an individual noise on finite state graphs](https://arxiv.org/abs/2605.06589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Match or Replay: Self Imitating Proximal Policy Optimization](https://arxiv.org/abs/2603.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematical Foundations of Statistical Distances and Divergences](https://arxiv.org/abs/2612.09398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematical modelling of a multicluster open system: transfer-operator recovery from aggregate data under a least-action prior](https://arxiv.org/abs/2609.29628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean Field Game Problem with Kantorovich Potential Coupling: An Attrition model](https://arxiv.org/abs/2611.01616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean-Field Oscillator Ising Machines: Gradient Flows and Classification of Limit Solutions](https://arxiv.org/abs/2608.16025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean-Field Path-Integral Diffusion: From Samples to Interacting Agents](https://doi.org/10.1038/s42005-026-02750-0) | 2026 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Measurable Universality and Selection in Optimal Transport](https://arxiv.org/abs/2611.37551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Optimal Transport in Transformer Depth](https://arxiv.org/abs/2609.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Spatial Clustering via Metropolis-Hastings Diffusion Distance](https://arxiv.org/abs/2607.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,6 +35,8 @@
 | [MIND: Monge Inception Distance for Generative Models Evaluation](https://arxiv.org/abs/2605.06797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Gaps: Multi-Robot Feedback-Driven Ergodic Coverage in Unknown Environments](https://arxiv.org/abs/2605.21719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Residual Gap: Probabilistic Downscaling under Real-World Bias](https://arxiv.org/abs/2606.30821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimax estimation in entropic optimal transport](https://arxiv.org/abs/2612.36049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimax Estimation of Velocity Fields from Snapshots and Trajectories](https://arxiv.org/abs/2612.36014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Optimal Estimation of Transport-Growth Pairs in Unbalanced Optimal Transport](https://arxiv.org/abs/2605.08705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits](https://arxiv.org/abs/2611.38654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Private Estimation of Smooth Optimal-Transport Maps](https://arxiv.org/abs/2606.04683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +54,8 @@
 | [Mitigating State Aliasing in Vision-Language-Action Models via Inverse Dynamics Learning](https://arxiv.org/abs/2605.29577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating variance shrinkage in multi-task galaxy property inference from imaging data via statistical manifold alignment](https://doi.org/10.1051/0004-6361/202662713) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MixSD: Mixed Contextual Self-Distillation for Knowledge Injection](https://arxiv.org/abs/2605.16865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MLJDA: A Multi-Level Joint Distribution Alignment Network for Fault Diagnosis of Agricultural Machinery Bearings Under Variable Working Conditions](https://doi.org/10.20944/preprints202612.2276.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning](https://arxiv.org/abs/2612.34218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGS: 10$\times$ Compressed 3DGS through Optimal Transport Aggregation based on Multi-view Ranking](https://arxiv.org/abs/2605.19304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobEvolve: An Agentic Self-Evolving Heuristic System for Interpretable Human Mobility Generation](https://arxiv.org/abs/2606.01640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents](https://arxiv.org/abs/2611.39870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +109,7 @@
 | [Neural Centroidal Voronoi Tessellations](https://arxiv.org/abs/2609.08497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Cluster First, Route Second: Capacitated Vehicle Routing via Differentiable Optimal Transport](https://arxiv.org/abs/2605.09301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Multiple Shooting for Lagrangian Optimal Transport under Nonlinear Control-Affine Dynamics](https://arxiv.org/abs/2612.33919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Optimal Transport in Hilbert Spaces](https://arxiv.org/abs/2602.14086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural solver for Wasserstein Geodesics and optimal transport dynamics](https://doi.org/10.1007/s10915-026-03359-9) | 2026 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Newton Method for Fixed-Support Doubly Entropic Wasserstein Barycenter](https://arxiv.org/abs/2607.29109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection](https://arxiv.org/abs/2602.00318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Transport-Guided Functional Flow Matching for Turbulent Field Generation in Hilbert Space](https://arxiv.org/abs/2604.05700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport Image Representation and Deep Covariance Alignment (CORAL) for Control Valve Stiction Detection](https://arxiv.org/abs/2607.22486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport in Economics](https://arxiv.org/abs/2609.06277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Meets Reinforcement Learning: A Survey](https://arxiv.org/abs/2610.01413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal transport meets speech: a tutorial review](https://arxiv.org/abs/2609.31787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Meets t-SNE: Integrated Visualization without Batch Effects in OT-tSNE](https://arxiv.org/abs/2611.32402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Metric Learning for Feature Alignment in Partially Supervised Segmentation](https://arxiv.org/abs/2609.19176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport of an Anisotropic Tracer in Dense Active Suspensions](https://arxiv.org/abs/2608.30377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal transport of image sources for interpolation of room impulse responses with moving sources](https://arxiv.org/abs/2609.17237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal transport of signed fractal measures with dimensional distortion: a variational characterization](https://arxiv.org/abs/2606.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal transport of signed measures: existence, uniqueness and fractal structure part I: the separated-support case research announcement, with a numerical validation report](https://arxiv.org/abs/2605.01523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport on Graphs and Stochastically Evolving Trees](https://arxiv.org/abs/2608.14839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport PAC-Bayes Bounds](https://arxiv.org/abs/2610.16560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Q-Learning for Flow Policy Steering and Acceleration](https://arxiv.org/abs/2607.06262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Rank Regression for Robust Multivariate-Response Regression](https://arxiv.org/abs/2611.26467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Reconstruction of Biased Tracers in Primordial Non-Gaussian Fields](https://doi.org/10.1103/kjhd-7h86) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Optimal transport regularized dynamic radio interferometric reconstruction](https://arxiv.org/abs/2608.27192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport Reweighting for Robust Learning under Spurious Correlations and Label Noise](https://arxiv.org/abs/2610.01028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen&#x27;s Counterexample](https://arxiv.org/abs/2612.29310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Optimal transport to non-convex polyhedral domains](https://arxiv.org/abs/2610.18756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OptIMerge: Optimization-Based Merging of Diffusion Models](https://arxiv.org/abs/2611.07543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Optimizing Cell-Based Negative Weight Mitigation with Optimal Transport](https://arxiv.org/abs/2609.30357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Oracle-Based Distributionally Robust Optimization under Optimal Transport Ambiguity Sets](https://arxiv.org/abs/2608.03075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

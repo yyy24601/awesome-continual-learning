@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evolutionary Algorithms Approach For Search Based On Semantic Document Similarity](https://doi.org/10.1145/3617733.3617753) | 2023 | Proceedings of the  11th International Conference on Computer and Communications Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring the Use of Contrastive Language-Image Pre-Training for Human Posture Classification: Insights from Yoga Pose Analysis](https://doi.org/10.3390/math12010076) | 2023 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unified Pretraining for Recommendation via Task Hypergraphs](https://arxiv.org/abs/2310.13286) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Transfer Learning Evaluation of Deep Neural Networks for Image Classification](https://doi.org/10.3390/make4010002) | 2022 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | metadata_api |
+| [Cross-Domain Graph Anomaly Detection via Anomaly-aware Contrastive Alignment](https://arxiv.org/abs/2212.01096) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finding Diverse and Predictable Subgraphs for Graph Domain Generalization](https://arxiv.org/abs/2206.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NodeTrans: A Graph Transfer Learning Approach for Traffic Prediction](https://arxiv.org/abs/2207.01301) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Domain Adaptation: A Generative View](https://arxiv.org/abs/2106.07482) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark](https://arxiv.org/abs/2108.10840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Prediction-Time Batch Normalization for Robustness under Covariate Shift](https://arxiv.org/abs/2006.10963) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

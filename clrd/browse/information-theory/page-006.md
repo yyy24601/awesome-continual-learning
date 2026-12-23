@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An inverse modeling method to estimate undertain spatial configurations from 2d information and time-based visual discriminations](https://doi.org/10.52842/conf.caadria.2023.1.261) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate information maximization for bandit games](https://arxiv.org/abs/2310.12563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Refining Underlying Information Framework for Monaural Speech Enhancement](https://arxiv.org/abs/2312.11201) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A robust estimator of mutual information for deep learning interpretability](https://doi.org/10.1088/2632-2153/acc444) | 2023 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [R2-Trans:Fine-Grained Visual Categorization with Redundancy Reduction](https://arxiv.org/abs/2204.10095) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Renyi Fair Information Bottleneck for Image Classification](https://arxiv.org/abs/2203.04950) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning in Deep RL via Discrete Information Bottleneck](https://arxiv.org/abs/2212.13835) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning with Information Theory for COVID-19 Detection](https://arxiv.org/abs/2207.01437) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

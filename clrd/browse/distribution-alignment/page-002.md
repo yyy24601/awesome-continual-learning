@@ -118,6 +118,7 @@
 | [A Discrete Radon Transform Based on the Area of Cube-Plane Intersection](https://arxiv.org/abs/2603.13503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Distributed Accelerated Preconditioned ADMM for Solving Quadratically Regularized Optimal Transport on Bipartite Graphs](https://arxiv.org/abs/2610.09512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Admissibility Alignment](https://arxiv.org/abs/2601.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning](https://doi.org/10.1145/3767308.3836104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdvDyn: An Emissivity-based Physical Adversarial Patch for Dynamic Infrared Attack](https://arxiv.org/abs/2610.22434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Attacks Against MLLMs via Progressive Resolution Processing and Adaptive Feature Alignment](https://arxiv.org/abs/2605.09902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +183,7 @@
 | [AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport](https://arxiv.org/abs/2612.18458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An econometrician&#x27;s guide to optimal transport](https://arxiv.org/abs/2604.04227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Entropy Flow on Weighted Graphs: Theory and Applications](https://arxiv.org/abs/2604.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Implementation of Linearized ADMM for the Dynamic Schrödinger Bridge Problem](https://arxiv.org/abs/2612.34017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Network Simplex Framework For Discrete Unbalanced Optimal Transport](https://arxiv.org/abs/2610.13847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural JKO Scheme for Hellinger-Kantorovich Gradient Flows via Monge-Growth Pairs](https://arxiv.org/abs/2610.07602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A new Geometric Setting for the Analysis of Partial Differential Equations](https://arxiv.org/abs/2608.18137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Approximation and computation of the geodesic Sinkhorn distance](https://arxiv.org/abs/2610.02007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Provably Convergent and Practical Algorithm for Gromov--Wasserstein Optimal Transport](https://arxiv.org/abs/2605.04175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Arbitrage-Free Multi-Maturity Risk-Neutral Marginals](https://arxiv.org/abs/2607.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Architettura Topologico-Categoriale per un Sistema Parallelo Universale di Centralizzazione del Sapere Planetario - Unificazione Epistemica tramite Ipergrafi, Complessi Simpliciali, Teoria delle Categorie Applicata, Teoria dei Fasci e Trasporto Ottimale](https://doi.org/10.5281/zenodo.25017784) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

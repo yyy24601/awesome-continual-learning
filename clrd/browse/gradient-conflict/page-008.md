@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ReaderLM-v2: Small Language Model for HTML to Markdown and JSON](https://arxiv.org/abs/2503.01151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Energy Management Strategies for Community Microgrids](https://arxiv.org/abs/2506.22931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing Physics-Informed Machine Learning for Traffic Flow Modeling: a Multi-Gradient Descent and Pareto Learning Approach](https://doi.org/10.1016/j.trc.2025.105344) | 2025 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reconstruction of cosmic-ray muon events with CUORE](https://arxiv.org/abs/2509.05528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regionalized Metric Framework: A Novel Approach for Evaluating Multimodal Multi-Objective Optimization Algorithms](https://arxiv.org/abs/2506.00468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning-Based Heterogeneous Multi-Task Optimization in Semantic Broadcast Communications](https://arxiv.org/abs/2504.19806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning Foundations for Deep Research Systems: A Survey](https://arxiv.org/abs/2509.06733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REMoH: A Reflective Evolution of Multi-objective Heuristics approach via Large Language Models](https://arxiv.org/abs/2506.07759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Core Loss of Direct-drive 75kW Tidal Current Generator Using Machine Learning and Multi-objective Optimization Algorithms](https://arxiv.org/abs/2505.15097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Machine Learning-Guided Design of Non-Reciprocal and Asymmetric Elastic Chiral Metamaterials](https://arxiv.org/abs/2404.13215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Maintaining Diversity Provably Helps in Evolutionary Multimodal Optimization](https://arxiv.org/abs/2406.02658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mathematical Opportunities in Digital Twins (MATH-DT)](https://arxiv.org/abs/2402.10326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoFormer: Multi-objective Antimicrobial Peptide Generation Based on Conditional Transformer Joint Multi-modal Fusion Descriptor](https://arxiv.org/abs/2406.02610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MORL-Prompt: An Empirical Analysis of Multi-Objective Reinforcement Learning for Discrete Prompt Optimization](https://doi.org/10.18653/v1/2024.findings-emnlp.577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MPCC++: Model Predictive Contouring Control for Time-Optimal Flight with Safety Constraints](https://doi.org/10.15607/rss.2024.xx.109) | 2024 | Robotics: Science and Systems XX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-grid reaction-diffusion master equation: applications to morphogen gradient modelling](https://arxiv.org/abs/2405.02117) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Aerial Collaborative Secure Communication Optimization via Generative Diffusion Model-enabled Deep Reinforcement Learning](https://arxiv.org/abs/2407.08914) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Feature Selection in Remote Health Monitoring Applications](https://arxiv.org/abs/2401.05538) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

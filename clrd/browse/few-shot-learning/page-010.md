@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence](https://arxiv.org/abs/2304.06798) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning](https://arxiv.org/abs/2304.06309) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy](https://arxiv.org/abs/2301.13082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

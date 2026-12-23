@@ -4,7 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-Driven Transfer Learning Framework for Process Optimization in USPL Surface Texturing](https://doi.org/10.20944/preprints202612.2182.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Simulation-Supervised Foundation Models for Retention Time Prediction in High-Performance Liquid Chromatography beyond Experimental Data Coverage](https://arxiv.org/abs/2609.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-to-real transfer learning for infrared spectroscopic chemical sensing and analysis from molecules to complex samples](https://arxiv.org/abs/2608.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems](https://arxiv.org/abs/2607.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | 2026 | Nature Medicine | — | — | Metadata verified | metadata_api |
+| [Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators](https://arxiv.org/abs/2612.25808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Situational Accent Anxiety and Affective Filter in L2 Pronunciation Feedback: Pedagogical Insights for Chinese Dialect-Speaking College Students](https://doi.org/10.54254/2753-7064/2026.ht39915) | 2026 | Communications in Humanities Research | — | — | Metadata verified | metadata_api |
+| [Skill Transfer and Training Implications Under Within-Event-Group Rule Divergence: A Conceptual Analysis of Rugby Union Players Transitioning to Flag Football](https://doi.org/10.54097/hhmqg465) | 2026 | Academic Journal of Education | — | — | Metadata verified | metadata_api |
 | [Skin Cancer Detection Using a MobileNetV2](https://doi.org/10.5281/zenodo.25132833) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://doi.org/10.18653/v1/2026.bionlp-1.57) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Smart AI Emergency Response System: Linking CNN-Based Accident Detection to Automated Ambulance Dispatch](https://doi.org/10.48175/ijarsct-41776) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Transfer learning RGB models to hyperspectral images with trainable tensor decompositions](https://arxiv.org/abs/2605.28331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Through Conditional Quantile Matching](https://arxiv.org/abs/2602.02358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning using 66 Diseases for Disease Forecasting Applications](https://arxiv.org/abs/2605.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning via interpolating structures](https://arxiv.org/abs/2603.22621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning with Conformalized Quantile Regression for Solar PV Forecasting Under Load-Shedding-Driven Data Scarcity](https://arxiv.org/abs/2609.26959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning with Heterogeneous Feature Spaces in Linear Regression](https://arxiv.org/abs/2609.08526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning with Network Embeddings under Structured Missingness](https://arxiv.org/abs/2602.19922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring Architecture as an Optimization Prior](https://arxiv.org/abs/2611.34816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring local rib responses to new component geometries in sheet forming with a graph-based Transformer](https://arxiv.org/abs/2611.10086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfert learning and adaptive LASSO quantile](https://arxiv.org/abs/2607.00847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer to Sky: Unveil Low-Altitude Route-Level Radio Maps via Ground Crowdsourced Data](https://doi.org/10.1109/icc59461.2026.11586907) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TransFIRA+: Transfer Learning for Biometric Recognizability Assessment](https://arxiv.org/abs/2611.23442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

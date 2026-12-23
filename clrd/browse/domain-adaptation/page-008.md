@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting](https://arxiv.org/abs/2612.27960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SPGen: Stochastic scanpath generation for paintings using unsupervised domain adaptation](https://arxiv.org/abs/2602.22049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPG: Sparse-Projected Guides with Sparse Autoencoders for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2604.02871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11789205) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Stabilizing In-Context Multi-Source Domain Adaptation for Biomedical Images Through Controls](https://doi.org/10.5281/zenodo.24710928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [STaG: Human-Annotation-Free Unsupervised Domain Adaptation for Text-Based Person Retrieval](https://arxiv.org/abs/2611.18172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification](https://arxiv.org/abs/2605.06736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Steering Diffusion Models via Class-Contrastive Influence for Few-Shot Medical Classification](https://arxiv.org/abs/2607.12464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models](https://arxiv.org/abs/2611.35179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STELLAR-E: a Synthetic, Tailored, End-to-end LLM Application Rigorous Evaluator](https://arxiv.org/abs/2604.24544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SteuerLLM: Local specialized large language model for German tax law analysis](https://doi.org/10.1038/s41598-026-58485-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [STINER: Automated Extraction of Strategic Cyber Threat Intelligence from X](https://arxiv.org/abs/2608.14418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stitching and dimensionality effects on large artificially generated volume datasets](https://arxiv.org/abs/2606.20095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StreamHear: Domain-Adapted Pseudo-Labeling for Semi-Supervised Streaming Speech Recognition](https://arxiv.org/abs/2608.13717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Dilemmas and Developmental Pathways of Legal Argument Mining in the Era of Artificial Intelligence](https://arxiv.org/abs/2605.02308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WildRelight: A Real-World Benchmark and Physics-Guided Adaptation for Single-Image Relighting](https://arxiv.org/abs/2605.11696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD SAM: A Simulated-and-Real Data Augmentation for Autonomous Driving Perception under Challenging Weather](https://doi.org/10.1109/iv66570.2026.11624027) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [WirelessAgent++: Automated Agentic Workflow Design and Benchmarking for Wireless Networks](https://arxiv.org/abs/2603.00501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [W-RAG: Source-Aware Retrieval for Enterprise Document Generation from Heterogeneous Knowledge Bases](https://arxiv.org/abs/2608.22081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XCT-SAM: Sequential Parameter-Efficient Domain Adaptation of SAM for Industrial XCT Defect Segmentation](https://arxiv.org/abs/2607.14287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation](https://arxiv.org/abs/2601.14477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XFeat Sparse for Geometric Ranking of Heterogeneous Images](https://doi.org/10.18372/1990-5548.90.21709) | 2026 | Electronics and Control Systems | — | — | Metadata verified | metadata_api |
-| [xianchaole/DECR: DECR v1.0](https://doi.org/10.5281/zenodo.25443945) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [XMDCA-TL: An Explainable Multi-Domain Channel Attention Transfer Learning Framework for Fault Diagnosis in Industrial Gas Turbines](https://arxiv.org/abs/2606.21991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XPASS-Vis: A Dataset for Cross-Domain Personalized Image Aesthetic Assessment](https://arxiv.org/abs/2606.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [X-Restormer++: 1st Place Solution for the UG2+ CVPR 2026 All-Weather Restoration Challenge](https://arxiv.org/abs/2605.13258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YOLOv14: Adaptive Real-Time Object Detection for Diverse Imaging Conditions](https://arxiv.org/abs/2608.04720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

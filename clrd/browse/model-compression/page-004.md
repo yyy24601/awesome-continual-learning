@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distilling Directional Verification](https://arxiv.org/abs/2610.00997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry](https://doi.org/10.1021/acs.jctc.6c01131) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Distilling Large-Scale Machine Learning Interatomic Potentials to Predict Long-Timescale Electrolyte Transport Properties](https://arxiv.org/abs/2610.39513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Latent Manifolds: Resolution Extrapolation by Variational Autoencoders](https://arxiv.org/abs/2603.14536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Lexical Product Associations into Deep Transformers: An Extreme Multi-Label Approach for Natural Language E-Commerce Search](https://arxiv.org/abs/2609.26921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Lightweight Domain Experts from Large ML Models by Identifying Relevant Subspaces](https://arxiv.org/abs/2601.05913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,7 +133,8 @@
 | [FairCompressAgent: An Agentic Framework for Fairness-Aware Model Compression for FPGA Deployment](https://arxiv.org/abs/2609.17786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair Image Classifiers Under Unknown Distribution Shifts](https://arxiv.org/abs/2612.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faithfulness Is Not Actionability: Extrinsic Validation of Circuit Selectors Under Structured Pruning](https://doi.org/10.83249/n7c3-ss16) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
-| [Faster, lighter, better: compressed earth observation foundation models](https://arxiv.org/abs/2612.28965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Accurate 2:4 Pruning with Per-Block Column Permutations](https://arxiv.org/abs/2612.33774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Faster, lighter, better: compressed earth observation foundation models](https://arxiv.org/abs/2612.28965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fast, faithful and photorealistic diffusion-based image super-resolution with enhanced Flow Map models](https://arxiv.org/abs/2601.16660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Tensorization of Neural Networks via Slice-wise Feature Distillation](https://arxiv.org/abs/2605.19842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Weight Attention for Continual Learning](https://arxiv.org/abs/2608.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [GOD: Enhancing Generalization via Deep Grafting for Sequential Recommendation](https://doi.org/10.1145/3799682.3841117) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GoiBERT: Compact Vietnamese Language Models via Two-Stage Knowledge Distillation](https://arxiv.org/abs/2610.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Golden Topological Optimizer (GTO): Neural Network Compression, Pruning, and Training Architecture Based on the Ontology of the Fold](https://doi.org/10.5281/zenodo.24328212) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [GPrune-LLM: Generalization-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2603.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRADUS: Three-Tier FFN Compression with Original-Dictionary Medium Neurons](https://doi.org/10.5281/zenodo.24640548) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [GRAFT: Growing Agglomerative Foundation Models via Continual Teacher Distillation](https://arxiv.org/abs/2610.02597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAIL: Post-hoc Compensation by Linear Reconstruction for Compressed Networks](https://arxiv.org/abs/2602.23795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Decision Boundaries: Relational Geometry Attacks on Contrastive Embedding Manifolds](https://arxiv.org/abs/2608.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Monotonicity: Stochastic Online Optimization under Semi-Bandit Feedback](https://arxiv.org/abs/2611.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors](https://arxiv.org/abs/2606.25527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Retrieval: Scaffolding Children&#x27;s Online Learning](https://arxiv.org/abs/2609.15568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +82,7 @@
 | [Decentralized Online Riemannian Optimization for Strongly Geodesically Convex Functions](https://arxiv.org/abs/2607.20316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Parameter-Free Online Learning with Compressed Gossip](https://arxiv.org/abs/2605.27831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision Support under Prediction-Induced Censoring](https://arxiv.org/abs/2602.18031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoherence Turns Logarithmic Regret into Square-Root Regret in Online Quantum Control](https://arxiv.org/abs/2612.36079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches](https://doi.org/10.1177/07356331261429619) | 2026 | Journal of Educational Computing Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep reinforcement learning-based energy management for grid-connected PV-battery electric vehicle systems considering battery degradation and dynamic electricity pricing](https://doi.org/10.1177/09544070261509812) | 2026 | Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |
 | [Defensive Boosting for Online Probabilistic Forecasting](https://arxiv.org/abs/2608.13554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +91,7 @@
 | [Designing Adaptive Affective Chatbots for Online Learning: Trade-offs Between User Control, Automation, and Transparency](https://arxiv.org/abs/2610.03803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing and Evaluating Instructor Training for an Online Machine Learning Course](https://doi.org/10.18260/1-2--58628) | 2026 | ASEE Annual Conference &amp; Exposition | — | — | Metadata verified | metadata_api |
 | [Designing Human-GenAI Interaction for cMOOC Discussion Facilitation: Effects of a Collaborative AI-in-the-Loop Workflow on Social and Cognitive Presence](https://arxiv.org/abs/2603.29285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing real-time Koopman-based predictive control from nonlinear distributed-parameter models: Application to ethanol steam reforming](https://arxiv.org/abs/2612.33745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determinants of learner intentions to adopt Metaverse platforms: An empirical assessment based on UTAUT-2](https://doi.org/10.1080/30680433.2026.2779103) | 2026 | Immersive Technologies | — | — | Metadata verified | metadata_api |
 | [Digital Competence and Online Learning Readiness among Generation Z Students in Ho Chi Minh City: Implications for Digital Education Transformation](https://doi.org/10.2991/978-94-6239-893-1_15) | 2026 | Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research | — | — | Metadata verified | metadata_api |
 | [DIGITAL EDUCATION: NEW SKILLS IN THE HIGHER EDUCATION SYSTEM IN THE 21ST CENTURY](https://doi.org/10.5281/zenodo.25412539) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -168,6 +171,7 @@
 | [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast Neural-Network Approximation of Active Target Search Under Uncertainty](https://arxiv.org/abs/2604.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastODT: A tree-based framework for efficient continual learning](https://arxiv.org/abs/2603.13276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Online Learning for Magnetic Control](https://arxiv.org/abs/2612.32465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Online Learning with Gaussian Prior-Driven Hierarchical Unimodal Thompson Sampling](https://arxiv.org/abs/2602.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast online polarization optimization for efficient OPA–LCoS beam steering](https://doi.org/10.1364/opticaopen.35214337.v1) | 2026 | Unknown | — | — | Conflict | — |
 | [Fast online polarization optimization for efficient OPA–LCoS beam steering](https://doi.org/10.1364/opticaopen.35214337) | 2026 | Unknown | — | — | Conflict | — |
@@ -195,12 +199,8 @@
 | [From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences](https://arxiv.org/abs/2609.20968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaugeQuant: Online Learning of Quantization-Optimal Bases from LLM Symmetries](https://arxiv.org/abs/2607.20757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian-Width Bounds for Offline-to-Online Linear Bandits](https://arxiv.org/abs/2610.12990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization](https://arxiv.org/abs/2612.36710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Pinsker Inequality for Bregman Divergences of Negative Tsallis Entropies](https://arxiv.org/abs/2602.05744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Prediction Set with Bandit Feedback](https://arxiv.org/abs/2611.20387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains](https://doi.org/10.21125/edulearn.2026.1177) | 2026 | EDULEARN Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative Engine Optimization (GEO) in online education: an 11.81-fold increase in brand mention rate in AI-generated answers — A case study of an educational organization in Russia, February–June 2026](https://doi.org/10.5281/zenodo.25477339) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://doi.org/10.1109/vtc2026-fall68024.2026.11758068) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GPU-Parallel Linearization Error Bounds for Real-Time Robust Optimal Control of Nonlinear and Neural Network Dynamics](https://arxiv.org/abs/2607.01203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-Only Online Convex Optimization with a Single Quadratic Leader](https://arxiv.org/abs/2610.00190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

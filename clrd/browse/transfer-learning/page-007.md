@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OV3D-Bench: A Diagnostic Benchmark for Open-Vocabulary Monocular 3D Detection](https://arxiv.org/abs/2608.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Overfitting by design: neural network density functionals for water](https://doi.org/10.1038/s41524-026-02224-5) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [owards Automated Identification of Libyan Desert Truffle Genera Using Convolutional Neural Networks and Transfer Learning](https://doi.org/10.5281/zenodo.25466994) | 2026 | Academy Journal for Basic and Applied Sciences | — | — | Metadata verified | metadata_api |
+| [Panda Diplomacy: Sensor-level Representation Learning across High-Energy and Nuclear Physics](https://arxiv.org/abs/2609.00611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Adaptation of Pretrained Language Models for Time-Series Forecasting](https://arxiv.org/abs/2609.15344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring](https://doi.org/10.1109/icme66108.2026.11791938) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Vocabulary Expansion via Cross-Lingual Embedding Alignment](https://arxiv.org/abs/2611.30123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto-Optimal Model Selection for Low-Cost, Single-Lead EMG Control in Embedded Systems](https://arxiv.org/abs/2601.06516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAT: A Personality-Driven Augmentation and Transfer Learning Framework for Depression Detection on Social Media](https://arxiv.org/abs/2610.15044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +26,7 @@
 | [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PHASE: Multi-Regime Modeling of Incompressible Magnetohydrodynamics](https://arxiv.org/abs/2609.37609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase-wise MLLM Tuning for Multi-framework WebUI Code Generation](https://arxiv.org/abs/2611.01692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-driven spectrum-wise parameter identification of PEMFC equivalent-circuit models from EIS](https://doi.org/10.1016/j.rineng.2026.114857) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Spatiotemporal Learning for Coastal Wave Peak Period Estimation from Video](https://arxiv.org/abs/2606.13302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-informed heterogeneous transfer learning for domain-adaptive Arctic ship fuel oil consumption prediction](https://doi.org/10.1016/j.oceaneng.2026.130258) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [Physics-Informed Kolmogorov-Arnold Networks for Grad-Shafranov Tokamak Equilibria](https://arxiv.org/abs/2609.23846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,6 +101,7 @@
 | [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Readable, at the boundary exchangeable, and choosing: short relations and a thin self in a 168-dimensional collision world](https://doi.org/10.5281/zenodo.25367974) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
 | [Real-Time Human Activity Recognition for Mobile Robots](https://doi.org/10.1007/978-3-032-32895-3_28) | 2026 | Springer eBooks | — | — | Metadata verified | metadata_api |
 | [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Silicon Language: A Robot-Native Knowledge Exchange Framework for Heterogeneous Robots](https://arxiv.org/abs/2610.07650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sim2Radar: Toward Bridging the Radar Sim-to-Real Gap with VLM-Guided Scene Reconstruction](https://arxiv.org/abs/2602.13314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulation-Driven Transfer Learning Framework for Process Optimization in USPL Surface Texturing](https://doi.org/10.20944/preprints202612.2182.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [Simulation-Supervised Foundation Models for Retention Time Prediction in High-Performance Liquid Chromatography beyond Experimental Data Coverage](https://arxiv.org/abs/2609.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulation-to-real transfer learning for infrared spectroscopic chemical sensing and analysis from molecules to complex samples](https://arxiv.org/abs/2608.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems](https://arxiv.org/abs/2607.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | 2026 | Nature Medicine | — | — | Metadata verified | metadata_api |
-| [Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators](https://arxiv.org/abs/2612.25808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

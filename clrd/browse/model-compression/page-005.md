@@ -4,8 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GPrune-LLM: Generalization-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2603.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRADUS: Three-Tier FFN Compression with Original-Dictionary Medium Neurons](https://doi.org/10.5281/zenodo.24640548) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [GRAFT: Growing Agglomerative Foundation Models via Continual Teacher Distillation](https://arxiv.org/abs/2610.02597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAIL: Post-hoc Compensation by Linear Reconstruction for Compressed Networks](https://arxiv.org/abs/2602.23795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gram alignment objectives for training-free pruning of vision transformers: a spectral family and an attribution study](https://doi.org/10.21203/rs.3.rs-10943930/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](https://arxiv.org/abs/2612.05204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning](https://arxiv.org/abs/2612.35751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Normalization: Fast Binarizing Dynamics for Differentiable MWIS](https://arxiv.org/abs/2605.05330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Greedy-Gnorm: A Gradient Matrix Norm-Based Alternative to Attention Entropy for Head Pruning](https://arxiv.org/abs/2602.04491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,6 +23,7 @@
 | [GSA-YOLO: A High-Efficiency Framework via Structured Sparsity and Adaptive Knowledge Distillation for Real-Time X-ray Security Inspection](https://arxiv.org/abs/2605.20669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs](https://arxiv.org/abs/2611.39487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUIDE-US: Grade-Informed Unpaired Distillation of Encoder Knowledge from Histopathology to Micro-UltraSound](https://doi.org/10.1007/s11548-026-03630-2) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems](https://arxiv.org/abs/2612.35715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HAMP-LIC: Hessian-Aware Mixed-Precision Post-Training Quantization for Learned Image Compression](https://arxiv.org/abs/2608.12239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Aware Design of a GNN-Based Hit Filtering Algorithm for the Belle II Level-1 Trigger](https://arxiv.org/abs/2602.17761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Aware Neural Feature Extraction for Resource-Constrained Devices](https://arxiv.org/abs/2605.04282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Lightweight RT-DETR enhanced with occlusion tolerance and network pruning for piglet multi-behavior detection under complex breeding scenarios](https://doi.org/10.1016/j.atech.2026.102831) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
 | [Lightweight SAR Ship Detection via Contrastive Distillation](https://doi.org/10.1145/3787109.3816389) | 2026 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Transformer Architectures for Edge Devices in Real-Time Applications](https://arxiv.org/abs/2601.03290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions](https://arxiv.org/abs/2609.05334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LILA: Data-Free Structured Pruning of LLMs via Latent Spectral Geometry](https://arxiv.org/abs/2609.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limite 1B - Violetto: Technical Report](https://arxiv.org/abs/2611.21646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear-Time Non-Local Codec Placement for Machine Learning Model Compression](https://arxiv.org/abs/2610.14703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LinguDistill: Recovering Linguistic Ability in Vision-Language Models via Selective Cross-Modal Distillation](https://arxiv.org/abs/2604.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiSC: Lesion-Size-Stratified Compression Analysis Shows Small Lesions Vanish While Dice Stays Flat in White Matter Hyperintensity Segmentation](https://arxiv.org/abs/2612.01194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

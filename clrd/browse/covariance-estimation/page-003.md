@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vyntri: Analytic Adaptation of Frozen Pretrained Vision Representations for CPU-Constrained Image Classification](https://doi.org/10.5281/zenodo.25446420) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Fast Iterative Robust Principal Component Analysis Method](https://arxiv.org/abs/2506.16013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of the Unscented Transform for Cooperative Localization with Ranging-Only Information](https://arxiv.org/abs/2504.07242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Autocovariance Least-Squares-Based Data-Driven Kalman Filter for Unknown Systems](https://arxiv.org/abs/2505.19077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Thermodynamic Framework for Third-Order Galaxy Correlation Functions: A Physically Motivated Closure and Observational Test](https://arxiv.org/abs/2506.23829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Data sparse multilevel covariance estimation in optimal complexity](https://arxiv.org/abs/2301.11992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Multi-Frame Filtering for Hearing Aids](https://arxiv.org/abs/2305.08225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deviation bounds for the norm of a random vector under exponential moment conditions with applications](https://arxiv.org/abs/2309.02302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Modeling of Sparse Longitudinal Data and Functional Snippets With Stochastic Differential Equations](https://arxiv.org/abs/2306.10221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effectiveness of Constant Stepsize in Markovian LSA and Statistical Inference](https://arxiv.org/abs/2312.10894) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient estimation of structural VARs with higher-order moments](https://arxiv.org/abs/2310.08173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electromagnetic Information Theory-Based Statistical Channel Model for Improved Channel Estimation](https://arxiv.org/abs/2310.12446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ellipsoid fitting up to constant via empirical covariance estimation](https://arxiv.org/abs/2307.10941) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Bayesian High-Dimensional Gaussian Graphical Model Estimation](https://arxiv.org/abs/2308.02713) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions](https://arxiv.org/abs/2301.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

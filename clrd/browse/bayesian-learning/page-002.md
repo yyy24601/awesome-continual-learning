@@ -27,6 +27,7 @@
 | [A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference](https://arxiv.org/abs/2611.30444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Inference as the Test-Time Scaling Law for Physical AI Agents](https://arxiv.org/abs/2606.22813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Inference for Physical AI Agents -- An Engineering Perspective](https://arxiv.org/abs/2603.20927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive deep credible sets](https://arxiv.org/abs/2612.34116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Exponential Integration for Stable Gaussian Mixture Black-Box Variational Inference](https://arxiv.org/abs/2601.14855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Functional Clustering with Structured Dependence via Variational Inference](https://arxiv.org/abs/2608.29619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,6 +60,7 @@
 | [An Analysis of Posterior Collapse, Parameterization and Initialization in Variational Deep Gaussian Processes](https://arxiv.org/abs/2606.25882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy- and Biomechanics-Informed Bayesian Graph Fusion for Trustworthy Multimodal Pelvic Fracture Detection and Localization](https://doi.org/10.21203/rs.3.rs-11126953/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Anchored Variational Inference for Personalized Sequential Latent-State Models](https://arxiv.org/abs/2604.23454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient One-Shot Federated Medical Imaging via Variational Inference Parametric Feature Transfer](https://arxiv.org/abs/2612.33179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A new wavelet-based variational family with copula dependence structures](https://arxiv.org/abs/2604.02116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Annealed Adaptive Rényi Divergence for High-dimensional Variational Inference](https://arxiv.org/abs/2612.19714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +197,10 @@
 | [Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows](https://arxiv.org/abs/2612.19854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flexible and Scalable Bayesian Modelling of Spatio-Temporal Hawkes Processes](https://arxiv.org/abs/2603.28556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Transformed Implicit Processes for Function-Space Variational Inference](https://arxiv.org/abs/2606.01954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks](https://arxiv.org/abs/2612.32597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
 | [From Frequentist to Bayesian Contextual Optimization](https://arxiv.org/abs/2609.27534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Covariance Smoothing of Bayesian Neural Networks for Online Adaptation](https://arxiv.org/abs/2609.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Self Diagnostics (FSD): Physics-Grounded Visual Biomarker Inference from Smartphone Video via Inverse Problems and Operator Learning](https://arxiv.org/abs/2606.19372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Bias and Tangent-Space Geometry in Variational Inference](https://arxiv.org/abs/2603.08925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional-prior-based approaches to Bayesian PDE-constrained inversion using physics-informed neural networks](https://doi.org/10.1016/j.cma.2026.119280) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors](https://arxiv.org/abs/2602.03119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Function-Space Empirical Bayes Regularisation with Student&#x27;s t Priors](https://arxiv.org/abs/2602.22015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

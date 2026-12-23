@@ -138,6 +138,7 @@
 | [A Particle-Swarm-Assisted Gradient Meta-Learning Algorithm for Joint Transmit Precoding and STAR-RIS Coefficient Optimization](https://arxiv.org/abs/2609.29150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics-Informed Meta-Learning Framework for the Continuous Solution of Parametric PDEs on Arbitrary Geometries](https://doi.org/10.1016/j.compstruc.2026.108102) | 2026 | Computers &amp;amp; Structures | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Physics-Informed Neural Network for Solving the Quasi-static Magnetohydrodynamic Equations](https://arxiv.org/abs/2604.20085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [APLICAÇÃO DE META-APRENDIZADO EM INTELIGÊNCIA ARTIFICIAL PARA A OTIMIZAÇÃO DO PROCESSO DE DESCOBERTA DE FÁRMACOS](https://doi.org/10.56083/rcv6n12-137) | 2026 | Revista Contemporânea | — | — | Metadata verified | metadata_api |
 | [Applications of Machine Learning in Polymer Materials: Property Prediction, Material Design, and Systematic Processes](https://doi.org/10.32604/cmc.2026.076492) | 2026 | Computers, Materials &amp;amp; Continua | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Approximate Solomonoff Induction: On the Robustness of Learned Universal Predictors](https://arxiv.org/abs/2610.29289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Adaptive Intelligence: The Missing Stage Between Narrow and General Intelligence](https://arxiv.org/abs/2605.16844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +150,7 @@
 | [A Server-Side LLM-Supervised Multi-Agent Framework for Personalized Federated Learning in Brain MRI Tumor Classification](https://doi.org/10.3390/technologies14120874) | 2026 | Technologies | — | — | Metadata verified | metadata_api |
 | [A short tour of operator learning theory: Convergence rates, statistical limits, and open questions](https://arxiv.org/abs/2603.00819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Boundary for Independence Learnability](https://arxiv.org/abs/2610.38999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset](https://arxiv.org/abs/2612.32665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A statistical physics framework for optimal learning](https://doi.org/10.1093/pnasnexus/pgag182) | 2026 | PNAS Nexus | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on AI for 6G: Challenges and Opportunities](https://doi.org/10.1109/ojcoms.2026.3677293) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -163,6 +165,7 @@
 | [Automated Privacy-Preserving Techniques via Meta-Learning](https://doi.org/10.1016/j.inffus.2025.103893) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic techniques for security bug report identification: A systematic mapping study](https://arxiv.org/abs/2611.18581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automating Meta-Learning by Learning to Map Task Distributions to Initial Weights](https://arxiv.org/abs/2612.09003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3](https://arxiv.org/abs/2612.33114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bayesian Experimental Design for Model Discrepancy Calibration: An Auto-Differentiable Ensemble Kalman Inversion Approach](https://doi.org/10.1016/j.jcp.2025.114469) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian meta-learning for modeling Alzheimer&#x27;s disease progression](https://arxiv.org/abs/2606.02228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Optimality of In-Context Learning with Selective State Spaces](https://arxiv.org/abs/2602.17744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Can AI Agents Learn Their Way to the Top? Evaluating Heuristic Learning in a Long-Running Game Agent Competition](https://arxiv.org/abs/2610.12341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can AI Make Money in Crypto? Measuring the Gap from Backtests to Real Markets](https://arxiv.org/abs/2609.34510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion](https://arxiv.org/abs/2612.29373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cascading Through the Hierarchy: Regularizer-Induced Feature Detection as Phase Transitions in Deep Linear Neural Networks](https://arxiv.org/abs/2608.06597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CatalogAgent: A Supervisor-mediated Self-Learning System Enabling Context Engineering for GenAI Models](https://arxiv.org/abs/2607.14396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Foundation Models with Continuous Treatments](https://arxiv.org/abs/2605.15133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

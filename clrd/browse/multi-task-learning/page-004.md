@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCOV-KWS: Multi-task Learning for Personalized Customizable Open Vocabulary Keyword Spotting](https://arxiv.org/abs/2603.18023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pedestrian attribute recognition in the era of multi-modal multi-task neural networks](https://doi.org/10.3389/frai.2026.2003903) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [PEML: Parameter-efficient Multi-Task Learning with Optimized Continuous Prompts](https://arxiv.org/abs/2605.14055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Task Dependency Graphs for Mitigating Signal Erosion in Multi-Task Recommendation](https://doi.org/10.1145/3799682.3839876) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phase–frequency consistency-regularized multi-task learning for BDS-3 satellite clock-bias prediction and PPP validation](https://doi.org/10.1186/s40623-026-02595-5) | 2026 | Earth Planets and Space | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Masked Multi-Task Network for Edge-Friendly Battery Health Diagnostics from Sto-chastically Fragmented Charging Profiles](https://arxiv.org/abs/2607.18330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Compressing Multi-Task Model for Autonomous Driving via Pruning and Knowledge Distillation](https://arxiv.org/abs/2511.05557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Front-door Adjustment for Heterogeneous Treatment Assignment Effect Estimation Under Non-adherence](https://arxiv.org/abs/2505.05677) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Multi-Task Learning with Solvent-Aware Augmentation for Drug Discovery](https://arxiv.org/abs/2508.01799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contributions to Label-Efficient Learning in Computer Vision and Remote Sensing](https://arxiv.org/abs/2508.15973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling](https://arxiv.org/abs/2510.08878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Controllable joint noise reduction and hearing loss compensation using a differentiable auditory model](https://doi.org/10.21437/clarity.2025-14) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

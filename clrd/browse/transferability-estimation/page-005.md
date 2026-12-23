@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Machine learning in wastewater treatment: insights from modelling a pilot denitrification reactor](https://arxiv.org/abs/2412.14030) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Translation Advancements of Low-Resource Indian Languages by Transfer Learning](https://doi.org/10.18653/v1/2024.wmt-1.69) | 2024 | Proceedings of the Ninth Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MAPL: Model Agnostic Peer-to-peer Learning](https://arxiv.org/abs/2403.19792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MatSAM: Efficient Extraction of Microstructures of Materials via Visual Large Model](https://arxiv.org/abs/2401.05638) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAX: Masked Autoencoder for X-ray Fluorescence in Geological Investigation](https://doi.org/10.1029/2025jh000754) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Reprogramming Outperforms Fine-tuning on Out-of-distribution Data in Text-Image Encoders](https://doi.org/10.1109/satml59370.2024.00034) | 2024 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MolMetaLM: a Physicochemical Knowledge-Guided Molecular Meta Language Model](https://arxiv.org/abs/2411.15500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoPE: Mixture of Prefix Experts for Zero-Shot Dialogue State Tracking](https://doi.org/10.63317/5a5virig9go3) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multisource Semisupervised Adversarial Domain Generalization Network for Cross-Scene Sea-Land Clutter Classification](https://arxiv.org/abs/2402.06315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Networkwide Traffic State Forecasting Using Exogenous Information: A Multi-Dimensional Graph Attention-Based Approach](https://doi.org/10.1177/03611981241247050) | 2024 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On $C^1$ regularity for degenerate elliptic equations in the plane](https://arxiv.org/abs/2407.00775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Learning Rich Nearest Neighbor Representations from Self-supervised Ensembles](https://arxiv.org/abs/2110.10293) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging The Topological Consistencies of Learning in Deep Neural Networks](https://arxiv.org/abs/2111.15651) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2110.08733) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making CNNs Interpretable by Building Dynamic Sequential Decision Forests with Top-down Hierarchy Learning](https://arxiv.org/abs/2106.02824) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measurement of inclusive charged-current $ν_{\numu}$ scattering on hydrocarbon at {&lt;Enu&gt;} 6 GeV with low three-momentum transfer](https://doi.org/10.1103/physrevd.106.032001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Newer is not always better: Rethinking transferability metrics, their peculiarities, stability and performance](https://doi.org/10.1007/978-3-031-26387-3_42) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Photometric Data-driven Classification of Type Ia Supernovae in the Open Supernova Catalog](https://doi.org/10.1016/j.ascom.2021.100451) | 2021 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PhyAug: Physics-Directed Data Augmentation for Deep Sensing Model Transfer in Cyber-Physical Systems](https://doi.org/10.1145/3412382.3458255) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical Transferability Estimation for Image Classification Tasks](https://arxiv.org/abs/2106.10479) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Procedural Content Generation: Better Benchmarks for Transfer Reinforcement Learning](https://doi.org/10.1109/cog52621.2021.9619000) | 2021 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Revisiting McFadden&#x27;s correction factor for sampling of alternatives in multinomial logit and mixed multinomial logit models](https://arxiv.org/abs/2101.06211) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

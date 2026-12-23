@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://arxiv.org/abs/2608.14394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is an Image Also Worth 16x16=256 Superpixels? A Framework for Attentional Image Classification](https://arxiv.org/abs/2605.27144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Meta-Path Attention an Explanation? Evidence of Alignment and Decoupling in Heterogeneous GNNs](https://arxiv.org/abs/2602.08500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification](https://arxiv.org/abs/2612.17627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IstGPT: LLM-based Anomaly Detection for Spatial-Temporal Graph in Industrial Systems](https://arxiv.org/abs/2606.01691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [It&#x27;s All Connected: Topology-Aware Structural Graph Encoding Improves Performance on Polymer Prediction](https://arxiv.org/abs/2605.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jigsaw Regularization in Whole-Slide Image Classification](https://arxiv.org/abs/2603.20386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Access Point Selection and Precoder Design under Statistical CSI](https://arxiv.org/abs/2608.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks](https://arxiv.org/abs/2612.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling](https://arxiv.org/abs/2611.22543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jointly Predicting Courses and Grades Using a Transformer-Based Model](https://doi.org/10.1007/s44217-026-02333-9) | 2026 | Discover Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [JointMatch: A Unified Heterogeneous Graph Neural Solver for Large-Scale Ride-Sharing Matching](https://arxiv.org/abs/2609.20200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN](https://arxiv.org/abs/2611.19178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Precision Neural Networks: Task-Aware Dependency and Predictive Learning](https://arxiv.org/abs/2610.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Semantic Coding and Routing for Multi-Hop Semantic Transmission in LEO Satellite Networks](https://arxiv.org/abs/2604.13361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Temporal-Structural Representation Learning for Distributed Fault Discrimination in Microservice Architectures](https://doi.org/10.1109/cisce69494.2026.11504875) | 2026 | IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kernel Alignment-based Multi-view Unsupervised Feature Selection with Sample-level Adaptive Graph Learning](https://arxiv.org/abs/2601.07288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,6 +68,7 @@
 | [Learning Global Camera Poses from Noisy View-Graphs for Structure from Motion](https://arxiv.org/abs/2609.09491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Graphs through Continuous Information Entropy Fields](https://arxiv.org/abs/2606.22895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Graph Topology with Functional Priors via Bilevel Optimization](https://doi.org/10.1109/tsp.2026.3727897) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Hamiltonian dynamics on graphs with unobserved nodes](https://arxiv.org/abs/2612.36737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning How Much to Think: Difficulty-Aware Dynamic MoEs for Graph Node Classification](https://arxiv.org/abs/2604.11473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Implicit Feasibility Constraints for Real-World Routing and Scheduling: Application to Log Transportation](https://arxiv.org/abs/2606.05353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Inter-Graph Interactions Between Heterogeneous Substructures of Chemical Systems](https://arxiv.org/abs/2610.27614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +97,7 @@
 | [Learning the Word Problem: Geodesic Lengths and Cryptographic Applications](https://arxiv.org/abs/2607.26241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Clear Peer-to-Peer Energy Markets](https://arxiv.org/abs/2611.21179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Cover Locally: Graph Neural Combinatorial Optimization under a Hard Information Horizon](https://arxiv.org/abs/2610.00422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale](https://arxiv.org/abs/2612.33585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Dial-a-Ride: A Deep Graph Reinforcement Learning Approach to the Electric Dial-a-Ride Problem](https://arxiv.org/abs/2601.22052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Explain Solutions of Optimal Control Problems](https://arxiv.org/abs/2610.08493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to find cosmic filaments with graph neural networks](https://arxiv.org/abs/2611.31494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -91,6 +108,7 @@
 | [Learning to Select Edges: Symmetric-to-Asymmetric Generalization for Efficient $k$-Opt Local Search](https://arxiv.org/abs/2612.19685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Trust the Crowd: A Multi-Model Consensus Reasoning Engine for Large Language Models](https://arxiv.org/abs/2601.07245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Unfold Fractional Programming for Multi-Cell MU-MIMO Beamforming with Graph Neural Networks](https://arxiv.org/abs/2601.07630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Warm-Start the Network Pricing Problem](https://arxiv.org/abs/2612.35705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning turbulent transport via Mori--Zwanzig graph neural networks](https://arxiv.org/abs/2606.14918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming](https://arxiv.org/abs/2612.13129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning with Covariance Matrices: Principal Component Analysis Meets Learning with Graphs](https://arxiv.org/abs/2609.10490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +128,7 @@
 | [Leveraging Trajectory Graphs for Pre-Execution Error Diagnosis in Agentic LLM Systems](https://arxiv.org/abs/2607.27443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LGASA: Semantic-GNN Adaptive Social Graph Anonymization for Multimodal Privacy-Preserving Data Publishing](https://doi.org/10.3390/informatics13120222) | 2026 | Informatics | — | — | Metadata verified | metadata_api |
 | [LGNNIC: Acceleration of Large-Scale GNN Training using SmartNICs](https://arxiv.org/abs/2608.07733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries](https://doi.org/10.1145/3862624.3874187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiftGCN: Efficient Energy-Preserving Graph Learning via Joukowski Spectral Lifting for Finite Element Stress Prediction](https://arxiv.org/abs/2609.14977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +204,3 @@
 | [Measuring Structure in Graph Benchmark Datasets Using Graph Invariants](https://arxiv.org/abs/2605.06462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring trainable degrees of freedom in materials graph neural networks: a random-subspace intrinsic dimension analysis](https://arxiv.org/abs/2609.36084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring What Matters: A Unified Evaluation Framework for GNN Explainability](https://arxiv.org/abs/2607.04600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanism-guided residual spatio-temporal graph learning for multi-step axlebox bearing temperature forecasting with vibration–thermal fusion and simulation-informed heat-source features](https://doi.org/10.1088/1361-6501/aecd07) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
-| [Mechanistic Interpretability Tool for AI Weather Models](https://arxiv.org/abs/2604.20467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEGA-CL: A Molecular Foundation Model for Generalizable ADMET Prediction through Graph External Attention and Contrastive Learning](https://arxiv.org/abs/2607.24314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MegaGraph: Towards Efficient Training of Large-Scale Graph Transformers with Automated Hybrid Parallelism](https://arxiv.org/abs/2609.34420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEIDNet: Multimodal generative AI framework for inverse materials design](https://doi.org/10.1038/s41524-026-02153-3) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mesh Graph Neural Network Framework for Accelerating Finite Element Simulation for Arbitrary Geometries](https://arxiv.org/abs/2606.08287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mesh-Native Tokenisation: Retrofitting Foundation Models to Unstructured Data](https://arxiv.org/abs/2610.12618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Message Passing Does More with Less for In-Context Learning on Graphs](https://arxiv.org/abs/2609.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Message-passing graph persistence](https://arxiv.org/abs/2611.06801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metalearning traffic assignment for network disruptions with graph convolutional neural networks](https://arxiv.org/abs/2603.06763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-LegNet: A Transferable and Interpretable Framework for Surface Adsorption Prediction via Self-Defined Adsorption-Environment Learning](https://arxiv.org/abs/2605.04102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metapath-Based Context Convolutions for Cross-Domain Graph Transfer Learning](https://doi.org/10.5281/zenodo.20520520) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [MetaSieve: Faster Relational Deep Learning through SQL-Based Metapath Selection](https://doi.org/10.14778/3860016.3860029) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Methodological Framework for the Comparative Evaluation of WEF Nexus Assessment Tools in Arid Regions: Public Tools versus Localized Composite Indices](https://doi.org/10.21203/rs.3.rs-11988761/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Metric-Aware PCA as a Linear Instance of Geometric Deep Learning](https://arxiv.org/abs/2605.27456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [mfarmani95/RiverGraphNet: RiverGraphNet_V1.0.0](https://doi.org/10.5281/zenodo.25254418) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis](https://arxiv.org/abs/2612.10283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MGDiff: Multi-Interest Sequence Recommendation with Masking GNN-Guided Diffusion](https://arxiv.org/abs/2609.01619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [mHC-GNN: Manifold-Constrained Hyper-Connections for Graph Neural Networks](https://arxiv.org/abs/2601.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

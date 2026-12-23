@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Hidden Power of Scaling Factor in LoRA Optimization](https://arxiv.org/abs/2606.12883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The nextAI Solution to the NeurIPS 2023 LLM Efficiency Challenge](https://arxiv.org/abs/2604.09034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theoretical Foundations of Communication-Efficient, Robust, and Practical Distributed and Federated Optimization](https://arxiv.org/abs/2608.06563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theory of Adaptation and Retention](https://arxiv.org/abs/2612.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Parts Are Greater Than the Sum: Automated Task Sequencing for Efficient Training of Multi-Policy LLMs](https://arxiv.org/abs/2607.29601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +112,7 @@
 | [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation](https://arxiv.org/abs/2609.32002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should Federated LoRA Share? FedSAIL via Input-aware Subspace Alignment](https://arxiv.org/abs/2609.32485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the Weights Say and What the Model Knows](https://arxiv.org/abs/2612.35664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models](https://arxiv.org/abs/2612.31557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What You Can&#x27;t See Is What You Learn: Slot-Selective Evidence Masking Favors Compositional Generalization in Shared-Genome Language-Model Societies](https://arxiv.org/abs/2608.20054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Side Adapter Network for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2302.12242) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [T2I-Adapter: Learning Adapters to Dig out More Controllable Ability for Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.08453) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible Adapter](https://arxiv.org/abs/2306.12642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Troika: Multi-Path Cross-Modal Traction for Compositional Zero-Shot Learning](https://arxiv.org/abs/2303.15230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling](https://arxiv.org/abs/2302.06605) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

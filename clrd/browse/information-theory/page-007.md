@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Learning with Information Theory for COVID-19 Detection](https://arxiv.org/abs/2207.01437) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generative Methods for Image Restoration in Physics-based Vision: A Theoretical Analysis from the Perspective of Information](https://arxiv.org/abs/2212.02198) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RevUp: Revise and Update Information Bottleneck for Event Representation](https://arxiv.org/abs/2205.12248) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Information Bottleneck for Task-Oriented Communication with Digital Modulation](https://arxiv.org/abs/2209.10382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

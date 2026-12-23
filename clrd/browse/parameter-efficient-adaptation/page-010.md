@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Troika: Multi-Path Cross-Modal Traction for Compositional Zero-Shot Learning](https://arxiv.org/abs/2303.15230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling](https://arxiv.org/abs/2302.06605) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Visual Prompt Multi-Modal Tracking](https://arxiv.org/abs/2303.10826) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [VL-PET: Vision-and-Language Parameter-Efficient Tuning via Granularity Control](https://arxiv.org/abs/2308.09804) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Zero-shot Generative Model Adaptation via Image-specific Prompt Learning](https://arxiv.org/abs/2304.03119) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

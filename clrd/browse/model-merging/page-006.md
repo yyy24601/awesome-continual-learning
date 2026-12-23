@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Model Merging via Adaptive Weight Disentanglement](https://arxiv.org/abs/2411.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-turn Response Selection with Commonsense-enhanced Language Models](https://arxiv.org/abs/2407.18479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NegMerge: Sign-Consensual Weight Merging for Machine Unlearning](https://arxiv.org/abs/2410.05583) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Non-Uniform Parameter-Wise Model Merging](https://arxiv.org/abs/2412.15467) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Train but Gain: Language Arithmetic for training-free Language Adapters enhancement](https://arxiv.org/abs/2404.15737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Merging Optimizers for Boosting Rewards and Mitigating Tax in Alignment](https://arxiv.org/abs/2405.17931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the effects of similarity metrics in decentralized deep learning under distributional shift](https://arxiv.org/abs/2409.10720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Generalization Analysis of Stochastic Weight Averaging with General Sampling](https://proceedings.mlr.press/v235/wang24bl.html) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Geometry of the Loss Landscape in Overparameterized Neural Networks: Symmetries and Invariances](https://proceedings.mlr.press/v139/simsek21a/simsek21a.pdf) | 2021 (hint) | Unknown | — | — | Candidate | — |
 | [G-Merging: Graph Models Merging for Parameter-Efficient Multi-Task Knowledge Consolidation](https://openreview.net/pdf?id=FoTtvLkkfU) | 2026 (hint) | Unknown | — | — | Candidate | — |
-| [Grow Up and Merge: Scaling Strategies for Efficient Language Adaptation](https://arxiv.org/abs/2512.10772) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [HAM: Hierarchical Adapter Merging for Scalable Continual Learning](https://arxiv.org/abs/2509.13211) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [How to Weight Multitask Finetuning? Fast Previews via Bayesian Model-Merging](https://arxiv.org/abs/2412.08147) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Interpolated Layer-Wise Merging for NeurIPS 2024 LLM Merging Competition](https://openreview.net/attachment?id=taHV1M0KlB&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |

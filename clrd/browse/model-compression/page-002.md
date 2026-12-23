@@ -86,6 +86,7 @@
 | [ActionNex: A Virtual Outage Manager for Cloud Computing](https://arxiv.org/abs/2604.03512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Activation Sensitivity as a Unifying Principle for Post-Training Quantization](https://arxiv.org/abs/2601.11663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaLoRA-QAT: Adaptive Low-Rank and Quantization-Aware Segmentation](https://doi.org/10.1109/isbi61048.2026.11515752) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Distillation via Online Drift Projection for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.33767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation](https://arxiv.org/abs/2608.15660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Model Compression (AMC): Saliency-Driven Resource Allocation for Ultra-Low-Power Transformer Inference](https://arxiv.org/abs/2607.10109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Structured Pruning of Convolutional Neural Networks for Time Series Classification](https://doi.org/10.5220/0014407800004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -102,6 +103,7 @@
 | [A future-guided knowledge distillation framework for online degradation prognostics of proton exchange membrane fuel cells](https://doi.org/10.1016/j.apenergy.2026.128423) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Agentic Cost-Aware Query Planning with Knowledge Distillation for Big Data Analytics](https://arxiv.org/abs/2605.17831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection](https://arxiv.org/abs/2602.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic Optimization for Hardware-Aware Large Language Model Compression](https://arxiv.org/abs/2612.36110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgenticPruner: MAC-Constrained Neural Network Compression via LLM-Driven Strategy Search](https://arxiv.org/abs/2601.12272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models](https://arxiv.org/abs/2610.33074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,7 +119,7 @@
 | [A Knowledge Distillation-Based Deep Learning Approach to Estimate Metasurface Responses](https://doi.org/10.1109/lmwt.2026.3698605) | 2026 | IEEE Microwave and Wireless Technology Letters | — | — | Metadata verified | metadata_api |
 | [Algorithmic Simplification of Neural Networks with Mosaic-of-Motifs](https://arxiv.org/abs/2602.14896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Hybrid Transformer-CRF Architecture for Multi-Type Bangla Medical Entity Recognition](https://arxiv.org/abs/2605.25463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A lightweight on-device fall detection framework for wearable microcontrollers via channel-gated negative knowledge distillation](https://doi.org/10.1007/s11517-026-03727-5) | 2026 | Medical &amp; Biological Engineering &amp; Computing | — | — | Metadata verified | metadata_api |
+| [A lightweight on-device fall detection framework for wearable microcontrollers via channel-gated negative knowledge distillation](https://doi.org/10.1007/s11517-026-03727-5) | 2026 | Medical &amp;amp; Biological Engineering &amp;amp; Computing | — | — | Metadata verified | metadata_api |
 | [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://doi.org/10.1021/acs.jcim.6c01103) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing](https://doi.org/10.1007/978-3-032-37870-5_30) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Aligning LLMs with Sparse Retrieval via Adaptive Sparse Supervision](https://arxiv.org/abs/2610.21877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +151,7 @@
 | [A Review of Quantization, Pruning and Knowledge Distillation for Resource-Constrained Edge AI](https://doi.org/10.5281/zenodo.25368303) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation](https://arxiv.org/abs/2606.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven HYCON-RelAQS framework for robust image object detection in complex scenes](https://doi.org/10.1007/s42452-026-09976-1) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial Structure Function Search: Preserving Artificial Functional Connectivity for Structured Pruning](https://arxiv.org/abs/2609.24401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtisanCAD: An Industrial-Level CAD Agent with Expert-Grounded Knowledge Distillation](https://arxiv.org/abs/2607.05750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Black-Box Knowledge Transfer across Distinct Feature Sets](https://arxiv.org/abs/2608.12403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Robustness for All-Weather Self-Supervised Depth Estimation in Autonomous Driving](https://arxiv.org/abs/2607.21526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bound to Disagree: Generalization Bounds via Certifiable Surrogates](https://arxiv.org/abs/2602.23128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BrainDistill: Implantable Motor Decoding with Task-Specific Knowledge Distillation](https://arxiv.org/abs/2601.17625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain Network Sparsification for Energy-Efficient Motor Learning: Insights From a Driving Simulator Study](https://doi.org/10.1109/access.2026.3683697) | 2026 | IEEE Access | — | — | Metadata verified | metadata_api |
-| [Breaking the Compression Barrier: Cross-Architecture Compression Boundary Learning via Reverse Regrowth](https://arxiv.org/abs/2608.16010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

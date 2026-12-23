@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gaussian Prepivoting for Finite Population Causal Inference](https://doi.org/10.1111/rssb.12439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Self-Concordant Analysis of Frank-Wolfe algorithms](https://arxiv.org/abs/2010.01009) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geodesically parameterized covariance estimation](https://arxiv.org/abs/2001.01805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Globally-centered autocovariances in MCMC](https://arxiv.org/abs/2009.01799) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSFM-$Σ$nn: Combining a Feedforward Motion Prediction Network and Covariance Prediction](https://arxiv.org/abs/2009.04299) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Limits for the Matrix Tensor Product](https://arxiv.org/abs/2005.11273) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning How to Trade-Off Safety with Agility Using Deep Covariance Estimation for Perception Driven UAV Motion Planning](https://arxiv.org/abs/2012.06410) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Malliavin-Mancino estimators implemented with non-uniform fast Fourier transforms](https://doi.org/10.1137/20m1325903) | 2020 | SIAM Journal on Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mean and Covariance Estimation for Functional Snippets](https://doi.org/10.1080/01621459.2020.1777138) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M-estimators of scatter with eigenvalue shrinkage](https://arxiv.org/abs/2002.04996) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

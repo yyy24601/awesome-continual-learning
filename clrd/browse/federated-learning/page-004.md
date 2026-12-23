@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise](https://arxiv.org/abs/2611.40390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Server-Side LLM-Supervised Multi-Agent Framework for Personalized Federated Learning in Brain MRI Tumor Classification](https://doi.org/10.3390/technologies14120874) | 2026 | Technologies | — | — | Metadata verified | metadata_api |
 | [AS-FedBridge: Pseudo-Spike Bridge Distillation for Heterogeneous ANN-SNN Federated Learning](https://arxiv.org/abs/2608.03324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simulated Federated Analysis of MS-Induced Brain Lesions](https://doi.org/10.1109/cbms69103.2026.00235) | 2026 | IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -11,6 +13,7 @@
 | [A solvable model for unsupervised federated learning](https://arxiv.org/abs/2606.13045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing the Impacts of Imperfect Datasets on Client Selections in Federated Learning](https://arxiv.org/abs/2608.02250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Stable Aggregation Method for Quantum Federated Learning](https://arxiv.org/abs/2609.00356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Stackelberg Incentive Mechanism for Sustaining Participation in Federated Learning Across Heterogeneous Edge Nodes in Smart Cities](https://arxiv.org/abs/2612.37269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Step Toward Federated Pretraining of Multimodal Large Language Models](https://arxiv.org/abs/2603.26786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Artificial Intelligence and Machine Learning Techniques for Continuous Authentication, Adaptive Trust Scoring and Anomaly Detection in Zero Trust Architecture](https://doi.org/10.21203/rs.3.rs-11620580/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [A Survey of Weight Space Learning: Understanding, Representation, and Generation](https://arxiv.org/abs/2603.10090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,6 +102,7 @@
 | [Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO](https://arxiv.org/abs/2608.14182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building Privacy-and-Security-Focused Federated Learning Infrastructure for Global Multi-Centre Healthcare Research](https://arxiv.org/abs/2603.10063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building safe, secure and trustworthy artificial intelligence for critical systems](https://doi.org/10.83008/c758-010542) | 2026 | Constellation (Université du Québec à Chicoutimi) | — | — | Metadata verified | metadata_api |
+| [BullsEye: Webcam Eye-Tracking in the Browser with a Hybrid Geometric-Neural Design](https://arxiv.org/abs/2612.35215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning](https://doi.org/10.1109/imns67862.2026.11655255) | 2026 | International Conference on Intelligent Multimedia, Networking, and Security (IMNS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Byzantine Machine Learning: MultiKrum and an optimal notion of robustness](https://arxiv.org/abs/2602.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Convergence Analysis of Two-Layer Neural Networks under Gaussian Input Masking](https://arxiv.org/abs/2602.17423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence-Latency-Aware Adaptive Modulation and Resource Allocation in RIS-Assisted Wireless Federated Learning](https://arxiv.org/abs/2607.19759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex and Non-convex Federated Learning with Stale Stochastic Gradients: Diminishing Step Size is All You Need](https://arxiv.org/abs/2603.02639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperate to Compete: Strategic Data Generation and Incentivization Framework for Coopetitive Cross-Silo Federated Learning](https://arxiv.org/abs/2604.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CooperLLM: Cloud-Edge-End Cooperative Federated Fine-tuning for LLMs via ZOO-based Gradient Correction](https://arxiv.org/abs/2601.12917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordination on a Budget: Federated Active Learning with Few Labels](https://arxiv.org/abs/2608.18634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cordial Learning: Distributed Training with Correlated Data](https://arxiv.org/abs/2610.03330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

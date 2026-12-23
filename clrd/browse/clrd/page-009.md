@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3751_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Podnet: Pooled outputs distillation for small-tasks incremental learning](https://arxiv.org/abs/2004.13513) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -175,7 +176,6 @@
 | [AndroidControl-CL / Android-CL Benchmark](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [&#96;BiC&#96;: Large Scale Incremental Learning. CVPR2019](https://arxiv.org/abs/1905.13260) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | Class-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Class Similarity Weighted Knowledge Distillation for Continual Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Cloud-Device Collaborative Adaptation to Continual Changing Environments in the Real-world | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | CoMFormer: Continual Learning in Semantic and Panoptic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism | Unknown | CVPR | A | A&#42; | Candidate | curated_label |

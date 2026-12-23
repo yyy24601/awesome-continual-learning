@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cooperate to Compete: Strategic Data Generation and Incentivization Framework for Coopetitive Cross-Silo Federated Learning](https://arxiv.org/abs/2604.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CooperLLM: Cloud-Edge-End Cooperative Federated Fine-tuning for LLMs via ZOO-based Gradient Correction](https://arxiv.org/abs/2601.12917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordination on a Budget: Federated Active Learning with Few Labels](https://arxiv.org/abs/2608.18634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cordial Learning: Distributed Training with Correlated Data](https://arxiv.org/abs/2610.03330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cortex-FL: Agent-Mediated Collaboration for Federated Learning](https://arxiv.org/abs/2611.17186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COSMOS: Model-Agnostic Personalized Federated Learning with Clustered Server Models and Pseudo-Label-Only Communication](https://arxiv.org/abs/2605.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Could Model Partitioning Make Federated Learning More Sustainable?](https://arxiv.org/abs/2608.14242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Exploring CKKS Parameter Trade-offs for Privacy-Preserving Personalized Federated Learning](https://arxiv.org/abs/2606.08521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring New Frontiers in Vertical Federated Learning: the Role of Saddle Point Reformulation](https://doi.org/10.1007/s10957-026-02961-z) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Topology Aware Decentralized Federated Learning with Selective Parameter Sharing for Crop Disease Classification](https://doi.org/10.1007/978-3-032-48955-5_37) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
-| [Extending FAIR Principles with Observability for Trustworthy Federated Learning](https://arxiv.org/abs/2610.29252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [F3DGS: Federated 3D Gaussian Splatting for Decentralized Multi-Agent World Modeling](https://arxiv.org/abs/2604.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FABA: a federated-learning-inspired bees algorithm for three-dimensional bin packing](https://doi.org/10.1080/23311916.2026.2771637) | 2026 | Cogent Engineering | — | — | Metadata verified | metadata_api |
-| [FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings](https://arxiv.org/abs/2605.08198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

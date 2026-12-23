@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MoFormer: Multi-objective Antimicrobial Peptide Generation Based on Conditional Transformer Joint Multi-modal Fusion Descriptor](https://arxiv.org/abs/2406.02610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MORL-Prompt: An Empirical Analysis of Multi-Objective Reinforcement Learning for Discrete Prompt Optimization](https://doi.org/10.18653/v1/2024.findings-emnlp.577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MPCC++: Model Predictive Contouring Control for Time-Optimal Flight with Safety Constraints](https://doi.org/10.15607/rss.2024.xx.109) | 2024 | Robotics: Science and Systems XX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-grid reaction-diffusion master equation: applications to morphogen gradient modelling](https://arxiv.org/abs/2405.02117) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Aerial Collaborative Secure Communication Optimization via Generative Diffusion Model-enabled Deep Reinforcement Learning](https://arxiv.org/abs/2407.08914) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Feature Selection in Remote Health Monitoring Applications](https://arxiv.org/abs/2401.05538) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Generative Design Framework and Realization for Quasi-serial Manipulator: Considering Kinematic and Dynamic Performance](https://arxiv.org/abs/2402.00032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Neural Architecture Search by Learning Search Space Partitions](https://arxiv.org/abs/2406.00291) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Offloading Optimization in MEC and Vehicular-Fog Systems: A Distributed-TD3 Approach](https://arxiv.org/abs/2404.12584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WirelessAgent++: Automated Agentic Workflow Design and Benchmarking for Wireless Networks](https://arxiv.org/abs/2603.00501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [W-RAG: Source-Aware Retrieval for Enterprise Document Generation from Heterogeneous Knowledge Bases](https://arxiv.org/abs/2608.22081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XCT-SAM: Sequential Parameter-Efficient Domain Adaptation of SAM for Industrial XCT Defect Segmentation](https://arxiv.org/abs/2607.14287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation](https://arxiv.org/abs/2601.14477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XFeat Sparse for Geometric Ranking of Heterogeneous Images](https://doi.org/10.18372/1990-5548.90.21709) | 2026 | Electronics and Control Systems | — | — | Metadata verified | metadata_api |
+| [xianchaole/DECR: DECR v1.0](https://doi.org/10.5281/zenodo.25443945) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [XMDCA-TL: An Explainable Multi-Domain Channel Attention Transfer Learning Framework for Fault Diagnosis in Industrial Gas Turbines](https://arxiv.org/abs/2606.21991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XPASS-Vis: A Dataset for Cross-Domain Personalized Image Aesthetic Assessment](https://arxiv.org/abs/2606.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [X-Restormer++: 1st Place Solution for the UG2+ CVPR 2026 All-Weather Restoration Challenge](https://arxiv.org/abs/2605.13258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YOLOv14: Adaptive Real-Time Object Detection for Diverse Imaging Conditions](https://arxiv.org/abs/2608.04720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation](https://arxiv.org/abs/2605.04992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero- and few-shot detection of medical waste items in X-ray images of sealed containers: A diagnostic evaluation of vision foundation models](https://doi.org/10.67014/jadeia.v1i1.0052) | 2026 | Journal of AI-Driven Engineering Innovation and Applications | — | — | Metadata verified | metadata_api |
 | [Zero-Shot and Supervised Bird Image Segmentation Using Foundation Models: A Dual-Pipeline Approach with Grounding DINO&#126;1.5, YOLOv11, and SAM&#126;2.1](https://doi.org/10.13140/rg.2.2.31779.11043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,7 +79,7 @@
 | [ALDI-ray: Adapting the ALDI Framework for Security X-ray Object Detection](https://arxiv.org/abs/2512.02696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Multi-Expert Generative Language Model System for Engineering Information and Knowledge Extraction](https://doi.org/10.1115/detc2025-169608) | 2025 | Volume 2B: 45th Computers and Information in Engineering Conference (CIE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Machine Learning Approach for Detection of Mental Health Conditions and Cyberbullying from Social Media](https://arxiv.org/abs/2511.20001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A multi-centre, multi-device benchmark dataset for landmark-based comprehensive fetal biometry](https://doi.org/10.1038/s41598-026-47854-3) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A multi-centre, multi-device benchmark dataset for landmark-based comprehensive fetal biometry](https://doi.org/10.1038/s41598-026-47854-3) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An Adaptive ML Framework for Power Converter Monitoring via Federated Transfer Learning](https://doi.org/10.1109/tpel.2025.3559132) | 2025 | IEEE Transactions on Power Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Age-Agnostic System for Robust Speaker Verification](https://arxiv.org/abs/2508.01637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of Domain Shift across ASR Architectures via TTS-Enabled Separation of Target Domain and Acoustic Conditions](https://arxiv.org/abs/2508.09868) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Constraints-of-Thought: A Framework for Constrained Reasoning in Language-Model-Guided Search](https://arxiv.org/abs/2510.08992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware Toxicity Detection in Multiplayer Games: Integrating Domain-Adaptive Pretraining and Match Metadata](https://arxiv.org/abs/2504.01534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Gradient Flow Modeling for Large Language Model Generalization in Multi-Scale Feature Spaces](https://arxiv.org/abs/2502.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Pre-Training is (not) What You Need in Domain Adaption](https://arxiv.org/abs/2504.13603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrast-Invariant Self-supervised Segmentation for Quantitative Placental MRI](https://arxiv.org/abs/2505.24739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Learning for Robust Representations of Neutrino Data](https://doi.org/10.1103/physrevd.111.092011) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Contrastive Learning Using Graph Embeddings for Domain Adaptation of Language Models in the Process Industry](https://arxiv.org/abs/2510.04631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ControlNET: A Firewall for RAG-based LLM System](https://arxiv.org/abs/2504.09593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoPEFT: Fast Adaptation Framework for Multi-Agent Collaborative Perception with Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2502.10705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Copula Entropy: Theory and Applications](https://arxiv.org/abs/2512.18168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORE-ReID V2: Advancing the Domain Adaptation for Object Re-Identification with Optimized Training and Ensemble Fusion](https://doi.org/10.3390/aisens1010004) | 2025 | AI Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CorIL: Towards Enriching Indian Language to Indian Language Parallel Corpora and Machine Translation Systems](https://arxiv.org/abs/2509.19941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-STAR: Collaborative Curriculum Self-Training with Adaptive Regularization for Source-Free Video Domain Adaptation](https://arxiv.org/abs/2504.11669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Count2Density: Crowd Density Estimation without Location-level Annotations](https://arxiv.org/abs/2509.03170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CropCraft: Procedural Agricultural World Generation and Synthetic Data for Crop-Weed Semantic Segmentation](https://arxiv.org/abs/2511.02417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

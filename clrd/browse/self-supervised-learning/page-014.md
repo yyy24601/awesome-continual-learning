@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Early Prediction of Self-Supervised Speech Model Performance](https://arxiv.org/abs/2501.05966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fingerprint Mosaicking Artifact Detection: A Self-Supervised Deep Learning Approach](https://arxiv.org/abs/2501.05034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Intelligent Design: A Self-driven Framework for Collocated Clothing Synthesis Leveraging Fashion Styles and Textures](https://doi.org/10.1109/icassp48485.2024.10446336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust and Realistic Human Pose Estimation via WiFi Signals](https://arxiv.org/abs/2501.09411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TrojanDec: Data-free Detection of Trojan Inputs in Self-supervised Learning](https://arxiv.org/abs/2501.04108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware Knowledge Tracing](https://arxiv.org/abs/2501.05415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified 3D MRI Representations via Sequence-Invariant Contrastive Learning](https://arxiv.org/abs/2501.12057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Foundation Models for Computed Tomography](https://arxiv.org/abs/2501.09001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VOILA: Complexity-Aware Universal Segmentation of CT images by Voxel Interacting with Language](https://arxiv.org/abs/2501.03482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Watch Video, Catch Keyword: Context-aware Keyword Attention for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2501.02504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [With Great Backbones Comes Great Adversarial Transferability](https://arxiv.org/abs/2501.12275) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XGeM: A Multi-Prompt Foundation Model for Multimodal Medical Data Generation](https://doi.org/10.1016/j.compmedimag.2026.102718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Analysis of Tokenization and Self-Supervised Learning in End-to-End Automatic Speech Recognition applied on French Language](https://doi.org/10.23919/eusipco63174.2024.10715397) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | metadata_api |
+| [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
+| [A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features](https://doi.org/10.1007/978-3-031-72089-5_3) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Demonstrating and Reducing Shortcuts in Vision-Language Representation Learning](https://arxiv.org/abs/2402.17510) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ID and Graph View Contrastive Learning with Multi-View Attention Fusion for Sequential Recommendation](https://doi.org/10.1109/bigdata62323.2024.10825602) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KDMCSE: Knowledge Distillation Multimodal Sentence Embeddings with Adaptive Angular margin Contrastive Learning](https://arxiv.org/abs/2403.17486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Grained Contrast for Data-Efficient Unsupervised Representation Learning](https://arxiv.org/abs/2407.02014) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Point Cloud Matters: Rethinking the Impact of Different Observation Spaces on Robot Learning](https://arxiv.org/abs/2402.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Securing Contrastive mmWave-based Human Activity Recognition against Adversarial Label Flipping](https://doi.org/10.1145/3643833.3656123) | 2024 | Proceedings of the 17th ACM Conference on Security and Privacy in Wireless and Mobile Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-supervised Learning for Human Activity Recognition Using 700,000 Person-days of Wearable Data](https://doi.org/10.1038/s41746-024-01062-3) | 2024 | npj Digital Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards evolution of Deep Neural Networks through contrastive Self-Supervised learning](https://arxiv.org/abs/2406.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Supervised Pose Estimation Approach for Construction Machines](https://doi.org/10.1007/978-3-031-47966-3_31) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Asymmetric Patch Sampling for Contrastive Learning](https://arxiv.org/abs/2306.02854) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,26 +204,3 @@
 | [Invariant Information Clustering for Unsupervised Image Classification and Segmentation](https://arxiv.org/abs/1807.06653) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Actionable Representations from Visual Observations](https://arxiv.org/abs/1808.00928) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning deep representations by mutual information estimation and maximization](https://arxiv.org/abs/1808.06670) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Image Representations by Completing Damaged Jigsaw Puzzles](https://arxiv.org/abs/1802.01880) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Long-Range Perception Using Self-Supervision from Short-Range Sensors and Odometry](https://arxiv.org/abs/1809.07207) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Synergies between Pushing and Grasping with Self-supervised Deep Reinforcement Learning](https://arxiv.org/abs/1803.09956) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Sense of Vision and Touch: Self-Supervised Learning of Multimodal Representations for Contact-Rich Tasks](https://arxiv.org/abs/1810.10191) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/abs/1807.03748) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning](https://arxiv.org/abs/1810.03043) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Feature Learning by Learning to Spot Artifacts](https://arxiv.org/abs/1806.05024) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Learning of Geometrically Stable Features Through Probabilistic Introspection](https://arxiv.org/abs/1804.01552) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Video Representation Learning with Space-Time Cubic Puzzles](https://arxiv.org/abs/1811.09795) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State Representation Learning for Control: An Overview](https://doi.org/10.1016/j.neunet.2018.07.006) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Feature Learning via Non-Parametric Instance-level Discrimination](https://arxiv.org/abs/1805.01978) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CASSL: Curriculum Accelerated Self-Supervised Learning](https://arxiv.org/abs/1708.01354) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Colorization as a Proxy Task for Visual Understanding](https://arxiv.org/abs/1703.04044) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combining Self-Supervised Learning and Imitation for Vision-Based Rope Manipulation](https://arxiv.org/abs/1703.02018) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Self-supervised Multi-task Feature Learning using Synthetic Imagery](https://arxiv.org/abs/1711.09082) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepPermNet: Visual Permutation Learning](https://arxiv.org/abs/1704.02729) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry-Aware Learning of Maps for Camera Localization](https://arxiv.org/abs/1712.03342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improvements to context based self-supervised learning](https://doi.org/10.1109/cvpr.2018.00973) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Fly by Crashing](https://arxiv.org/abs/1704.05588) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Look, Listen and Learn](https://arxiv.org/abs/1705.08168) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Machine Learning: A Survey and Taxonomy](https://arxiv.org/abs/1705.09406) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning by Learning to Count](https://arxiv.org/abs/1708.06734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

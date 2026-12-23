@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards robust prediction of material properties for nuclear reactor design under scarce data -- a study in creep rupture property](https://arxiv.org/abs/2405.17862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Universal Medical Image Registration via Sharpness-Aware Meta-Continual Learning](https://arxiv.org/abs/2406.17575) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformer-based Federated Learning for Multi-Label Remote Sensing Image Classification](https://doi.org/10.1109/igarss53475.2024.10641701) | 2024 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transformers for Supervised Online Continual Learning](https://arxiv.org/abs/2403.01554) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Twin Deformable Point Convolutions for Point Cloud Semantic Segmentation in Remote Sensing Scenes](https://arxiv.org/abs/2405.19735) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Learning of Hybrid Latent Dynamics: A Learn-to-Identify Framework](https://arxiv.org/abs/2403.08194) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using ChatGPT for Science Learning: A Study on Pre-service Teachers&#x27; Lesson Planning](https://doi.org/10.1109/tlt.2024.3401457) | 2024 | IEEE Transactions on Learning Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision-Based Hand Gesture Customization from a Single Demonstration](https://doi.org/10.1145/3654777.3676378) | 2024 | Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision Superalignment: Weak-to-Strong Generalization for Vision Foundation Models](https://arxiv.org/abs/2402.03749) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Window Stacking Meta-Models for Clinical EEG Classification](https://arxiv.org/abs/2401.10283) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XB-MAML: Learning Expandable Basis Parameters for Effective Meta-Learning with Wide Task Coverage](https://arxiv.org/abs/2403.06768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XCoOp: Explainable Prompt Learning for Computer-Aided Diagnosis via Concept-guided Context Optimization](https://arxiv.org/abs/2403.09410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot domain adaptation based on dual-level mix and contrast](https://doi.org/10.1109/cai59869.2024.00281) | 2024 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combining Forecasts using Meta-Learning: A Comparative Study for Complex Seasonality](https://doi.org/10.1109/dsaa60987.2023.10302585) | 2023 | IEEE 10th International Conference on Data Science and Advanced Analytics (DSAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

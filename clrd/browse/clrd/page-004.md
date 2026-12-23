@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ESSENTIAL: Episodic and Semantic Memory Integration for Video Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Lee_ESSENTIAL_Episodic_and_Semantic_Memory_Integration_for_Video_Class-Incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Evaluation of LLMs in Medical Text Summarization: The Role of Vocabulary Adaptation in High OOV Settings](https://doi.org/10.18653/v1/2025.findings-acl.1179) | 2025 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Exploiting Task Relationships in Continual Learning via Transferability-Aware Task Embeddings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f3e644506dad33613919fa85af6665d0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [External Knowledge Injection for CLIP-Based Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_External_Knowledge_Injection_for_CLIP-Based_Class-Incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Dual Domain Control via Active Learning for Remote Sensing Domain Incremental Object Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Dual-Space Semantic Synergy Distillation for Continual Learning of Unlabeled Streams](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1eaa5146756be028ad6fff1efcc8e6bd-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Dynamic Integration of Task-Specific Adapters for Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Li_Dynamic_Integration_of_Task-Specific_Adapters_for_Class_Incremental_Learning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Dynamic Siamese Expansion Framework for Improving Robustness in Online Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6749b4364bbdff0dedfab1b0f27a10c2-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

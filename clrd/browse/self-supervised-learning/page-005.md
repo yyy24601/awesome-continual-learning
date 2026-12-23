@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Catching the Imposter: Self-Supervised Learning of Physical Coherence with Cross-Entity Feature Permutations](https://arxiv.org/abs/2608.14372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models](https://arxiv.org/abs/2607.09185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally Disentangled Contrastive Learning for Multilingual Speaker Embeddings](https://arxiv.org/abs/2602.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal-prior-constrained deep learning for rapid-intensification warning of western North Pacific tropical cyclones](https://arxiv.org/abs/2610.40304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +173,7 @@
 | [Cross-subject Muscle Fatigue Detection via Adversarial and Supervised Contrastive Learning with Inception-Attention Network](https://doi.org/10.1109/icarm69740.2026.11774675) | 2026 | International Conference on Advanced Robotics and Mechatronics (ICARM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Temperature Defect Identification in Atomistic Simulations via Multi-Level Domain Alignment](https://arxiv.org/abs/2608.22074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Temporal Attention Fusion (CTAF) for Multimodal Physiological Signals in Self-Supervised Learning](https://arxiv.org/abs/2602.02784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering](https://arxiv.org/abs/2612.32852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping](https://arxiv.org/abs/2603.01576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSI-CLIP++: A Scalable Channel Foundation Model for Wireless Communication via CIR-CSI Consistency](https://arxiv.org/abs/2606.25714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSI-MAE: A Masked Autoencoder-based Channel Foundation Model](https://arxiv.org/abs/2601.03789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Deep learning-powered digital image forensics: techniques, challenges, and emerging trends](https://doi.org/10.1049/pbse031e_ch7) | 2026 | Unknown | — | — | Metadata verified | — |
 | [DeepWaveRL: Self-Supervised Full Waveform Inversion via Reinforcement Learning](https://arxiv.org/abs/2611.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deficit-Driven Stratified Acquisition for Building STRATA-S12: An Open SAR-Optical Corpus for Self-Supervised Learning](https://arxiv.org/abs/2610.17680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models](https://arxiv.org/abs/2610.14497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DEFUSE: Generalizable Backdoor Defense for Self-Supervised Encoders with Generative Priors](https://doi.org/10.1145/3767308.3835471) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

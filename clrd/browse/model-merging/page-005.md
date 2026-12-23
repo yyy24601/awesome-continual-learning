@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RCP-Merging: Merging Long Chain-of-Thought Models with Domain-Specific Models by Considering Reasoning Capability as Prior](https://arxiv.org/abs/2508.03140) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning Vectors: Transferring Chain-of-Thought Capabilities via Task Arithmetic](https://arxiv.org/abs/2509.01363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RECALL: REpresentation-aligned Catastrophic-forgetting ALLeviation via Hierarchical Model Merging](https://arxiv.org/abs/2510.20479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recurrent Knowledge Identification and Fusion for Language Model Continual Learning](https://arxiv.org/abs/2502.17510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [RegCL: Compact Continual SAM Adaptation for Visual Grounding in Multi-Sensorial Media](https://arxiv.org/abs/2507.12297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [RegMean++: Enhancing Effectiveness and Generalization of Regression Mean for Model Merging](https://arxiv.org/abs/2508.03121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforced Model Merging](https://arxiv.org/abs/2503.21272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Multi-concept Model Immunization through Differentiable Model Merging](https://arxiv.org/abs/2412.15320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-LoRA Composition for Image Generation](https://arxiv.org/abs/2402.16843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Stage Evolutionary Model Merging with Meta Data Driven Curriculum Learning for Sentiment-Specialized Large Language Modeling](https://doi.org/10.1109/dss64273.2024.00018) | 2024 | IEEE International Conference on Data Science and Systems (DSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Task Model Merging via Adaptive Weight Disentanglement](https://arxiv.org/abs/2411.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-turn Response Selection with Commonsense-enhanced Language Models](https://arxiv.org/abs/2407.18479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NegMerge: Sign-Consensual Weight Merging for Machine Unlearning](https://arxiv.org/abs/2410.05583) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Non-Uniform Parameter-Wise Model Merging](https://arxiv.org/abs/2412.15467) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

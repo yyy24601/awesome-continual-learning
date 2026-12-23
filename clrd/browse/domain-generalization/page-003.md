@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://doi.org/10.1038/s41598-026-77303-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymmetric Adaptation-based Real-time Fault Diagnosis Under Transitional Operating Conditions](https://doi.org/10.1109/icaisisas68969.2026.11567749) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymmetric Selective Refinement for Crop-Conditioned Domain-Generalized Weed Instance Segmentation](https://doi.org/10.3390/sym18122114) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
 | [A Systematic Benchmark of Intensity Normalisation Methods for 3D Knee MRI Segmentation and Cross-Domain Generalisability](https://arxiv.org/abs/2607.20028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +22,7 @@
 | [Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models](https://arxiv.org/abs/2606.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AVSRBench: A Multi-Condition AVSR Benchmark](https://arxiv.org/abs/2609.10366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3](https://arxiv.org/abs/2612.33114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Balancing Fidelity, Utility, and Privacy in Synthetic Cardiac MRI Generation: A Comparative Study](https://doi.org/10.1109/cbms69103.2026.00088) | 2026 | IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BamiBERT: A New BERT-based Language Model for Vietnamese](https://arxiv.org/abs/2607.02259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BanglaSentNet: An Explainable Hybrid Deep Learning Framework for Multi-Aspect Sentiment Analysis with Cross-Domain Transfer Learning](https://doi.org/10.1007/s42979-026-05053-x) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -63,7 +66,7 @@
 | [CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](https://arxiv.org/abs/2612.09833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATeye: Coupled Attribute-Topology Invariance Learning for Voucher Abuse Detection](https://doi.org/10.1145/3799682.3840105) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2612.30511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2612.30511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Causality as the Statistical Conscience of Artificial Intelligence: From Pearl&#x27;s Ladder to Trustworthy Machines](https://arxiv.org/abs/2605.24076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.23276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CellPath-Bench: A Multidimensional Benchmark for Whole-Slide Cellular Representations in Pathology Foundation Models](https://arxiv.org/abs/2608.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,8 +156,10 @@
 | [Discovering New Physical Laws from Two-Dimensional Dimensional Structures (III)](https://doi.org/10.5281/zenodo.25128332) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Annotation, Continuous Preference: Rethinking Supervision for Accurate and Generalizable Aesthetic Image Cropping](https://arxiv.org/abs/2610.00582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distributional Deep Learning for Super-Resolution of 4D Flow MRI under Domain Shift](https://arxiv.org/abs/2602.15167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements](https://arxiv.org/abs/2612.07891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages](https://arxiv.org/abs/2612.35812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DMTP: A Better First Token for Block Drafting via MTP](https://arxiv.org/abs/2611.37561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Docs2Synth: A Synthetic Data Trained Retriever Framework for Scanned Visually Rich Documents Understanding](https://arxiv.org/abs/2601.12260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs](https://arxiv.org/abs/2604.19765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?](https://arxiv.org/abs/2609.40341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoHand: Monocular 3D Hand Reconstruction from Egocentric Video](https://arxiv.org/abs/2610.30293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elmes&#42;: Automated Construction of Fine-Grained Evaluation Rubrics for Large Language Models in Long-Tail Educational Scenarios](https://arxiv.org/abs/2606.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emergent Ordinal Geometry in Transformers Trained on Local Comparisons](https://arxiv.org/abs/2606.01269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmoPhone: A Multi-Wave Dataset for In-the-Wild Mobile and Wearable Affect Sensing](https://arxiv.org/abs/2609.16581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmoWatch: Investigating the Impact of Sleep Physiology on In-the-Wild Affect Prediction](https://doi.org/10.1145/3857996) | 2026 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | — | — | Metadata verified | metadata_api |
-| [Enabling Structure-Only Initialization and Out-of-Distribution Generalization in GNN-based Molecular Dynamics Simulators](https://doi.org/10.1021/acs.jctc.6c01145) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

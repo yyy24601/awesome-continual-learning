@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Apple Fruit Disease Detection Using Vision Transformer](https://doi.org/10.5281/zenodo.25037900) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Application research of a three-layer deep learning model based on particle swarm optimization in bone x-ray fracture detection](https://doi.org/10.3389/fmed.2026.2031717) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Applied bifidelity material response model construction and uncertainty quantification with a sampling hypernetwork](https://arxiv.org/abs/2611.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Privacy-Aware Deep Learning Benchmark for Facial Emotion Recognition](https://arxiv.org/abs/2611.10097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +133,7 @@
 | [CangjieBench: Benchmarking LLMs on a Low-Resource General-Purpose Programming Language](https://arxiv.org/abs/2603.14501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Pretrained Time-Series Foundation Models Become Anomaly Detectors? A Systematic Review of Transfer Paradigms, Failure Modes, and Evaluation Practice](https://doi.org/10.17605/osf.io/mauvs) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Capacity and Redundancy Trade-offs in Multi-Task Learning](https://arxiv.org/abs/2607.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacity prediction of lithium-ion batteries based on mixed-kernel multi-domain transfer learning](https://doi.org/10.1088/1402-4896/aecfb7) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
 | [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -157,6 +159,7 @@
 | [Classification Under Local Differential Privacy with Model Reversal and Model Averaging](https://arxiv.org/abs/2602.05797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class-Preserving Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2612.23525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Clinical Natural Language Processing for Electronic Health Records in Mainland Scandinavian Languages: Systematic Review of Norwegian, Swedish, and Danish Studies](https://doi.org/10.2196/91880) | 2026 | Journal of Medical Internet Research | — | — | Metadata verified | metadata_api |
+| [Clonal lineage blind spots in bacterial genome dereplication: scope and limits of a deletion-profile concordance constraint](https://doi.org/10.1128/spectrum.03650-26) | 2026 | Microbiology Spectrum | — | — | Metadata verified | metadata_api |
 | [Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models](https://arxiv.org/abs/2605.07194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning](https://arxiv.org/abs/2606.17591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLRNet: Targetless Extrinsic Calibration for Camera, Lidar and 4D Radar Using Deep Learning](https://doi.org/10.1109/tiv.2026.3750779) | 2026 | IEEE Transactions on Intelligent Vehicles | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](https://arxiv.org/abs/2604.01761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](https://arxiv.org/abs/2612.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergent Discovery of Critical Phenomena Mathematics Across Disciplines](https://arxiv.org/abs/2601.22389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [COTTA: Context-Aware Transfer Adaptation for Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2604.00402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo](https://arxiv.org/abs/2611.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

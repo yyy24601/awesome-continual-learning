@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Function-Space MCMC for Bayesian Wide Neural Networks](https://arxiv.org/abs/2408.14325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Modeling of Neural Dynamics via Latent Stochastic Differential Equations](https://arxiv.org/abs/2412.12112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Principal Component Regression via Variational Inference](https://arxiv.org/abs/2409.02327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Global Test of Functional Effects in Mean Field Variational Bayesian Scalar-on-Function Regression](https://arxiv.org/abs/2406.08168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-adjusted underdamped Langevin dynamics for sampling](https://arxiv.org/abs/2410.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based inference of abstract task representations for generalization in neural networks](https://arxiv.org/abs/2407.17356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-free variational learning with conditional mixture networks](https://arxiv.org/abs/2408.16429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Representation Learning via Causal Diffusion for Out-of-Distribution Recommendation](https://arxiv.org/abs/2408.00490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Structure Learning with Interpretable Bayesian Neural Networks](https://arxiv.org/abs/2406.14786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

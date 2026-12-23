@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fairness, Bias and Transferability in Agricultural Artificial Intelligence: A Systematic Review of Evidence, Data Gaps and Implications for Smallholder Farming](https://doi.org/10.59543/vnbd3n56) | 2026 | Knowledge and Decision Systems with Applications | — | — | Metadata verified | metadata_api |
+| [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [F-crest: feature centric chewing rate estimation via stable analytical representations and transfer learning](https://doi.org/10.1007/s11760-026-05971-6) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
+| [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control](https://arxiv.org/abs/2612.29006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature extraction for plant growth estimation](https://doi.org/10.1007/978-3-032-11733-5_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEC-NET: Chest X-ray abnormality recognition using attention-guided feature extraction](https://doi.org/10.1371/journal.pone.0364211) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [FedAvgIm: Federated Learning for Multi-Site Impedance Identification of Inverter-Based Resources](https://doi.org/10.1109/tsg.2026.3717637) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -112,6 +117,7 @@
 | [How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer](https://arxiv.org/abs/2611.27142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Far Do Foundation Models Transfer to Infant Signals? A Cross-Dataset Transfer Audit with a Unified Need Ontology](https://arxiv.org/abs/2608.08989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How RL Reshapes LLM Reasoning: Transferability, Coverage, and Scaling Laws](https://arxiv.org/abs/2610.04158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to reach a Reliable Ethnicity and Gender Inference (REGI)?](https://arxiv.org/abs/2612.32401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Transformers Reject Wrong Answers: Rotational Dynamics of Factual Constraint Processing](https://arxiv.org/abs/2603.13259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model](https://doi.org/10.3389/fnhum.2026.1809976) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -124,7 +130,7 @@
 | [Hyperspherical Forward-Forward with Prototypical Representations](https://arxiv.org/abs/2605.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IAT: Instance-As-Token Compression for Historical User Sequence Modeling in Industrial Recommender Systems](https://arxiv.org/abs/2604.08933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://arxiv.org/abs/2612.30038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://doi.org/10.3390/jimaging12120658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](https://doi.org/10.1145/3799682.3839274) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information Retrieval](https://arxiv.org/abs/2607.26072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Klasifikasi Penyakit Daun Apel Menggunakan Convolutional Neural Network dengan Transfer Learning (MobileNetV2 dan ResNet50) pada Dataset PlantVillage](https://doi.org/10.24433/co.8212211.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Penyakit Daun Hortikultura Berbasis Transfer Learning MobileNetV2 dan Grad-CAM](https://doi.org/10.26760/mindjournal.v11i2.247-261) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Spesies Mangrove Berbasis Citra Menggunakan Convolutional Neural Network dengan Transfer Learning VGG16](https://doi.org/10.64109/8kpzk257) | 2026 | JERIN Jurnal Riset Elektro dan Informatika | — | — | Metadata verified | metadata_api |
-| [Klasifikasi Varietas Gabah Padi Menggunakan Arsitektur Mobilenetv3 Berbasis Deep Learning](https://doi.org/10.51211/y3yz4609) | 2026 | INFORMATICS FOR EDUCATORS AND PROFESSIONAL: Journal of Informatics | — | — | Metadata verified | metadata_api |
-| [kldu-ieee/Transfer_Learning_Review: Transfer Learning Review v1.0](https://doi.org/10.5281/zenodo.25079139) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Knee Osteoarthritis Severity Grading Using Optimized Deep Learning and LLM-Driven Intelligent AI on Computationally Limited Systems](https://doi.org/10.1109/iceci69159.2026.11519471) | 2026 | Second International Conference on Emerging Computational Intelligence (ICECI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [KNOU-Flood: Advancing global streamflow forecasting with lead-aware probabilistic machine learning](https://arxiv.org/abs/2610.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Transfer for Conditional Flow Matching: Frozen Estimation and Adaptation](https://arxiv.org/abs/2611.15150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Transfer Scaling Laws for 3D Medical Imaging](https://arxiv.org/abs/2605.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

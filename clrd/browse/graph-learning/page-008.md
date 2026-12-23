@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph neural networks at war: integrating cybersecurity and drone intelligence in the Israeli-Iranian conflict](https://doi.org/10.1007/s11416-026-00631-2) | 2026 | Journal of Computer Virology and Hacking Techniques | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph neural networks-based intelligent matching of labor education resources and course optimization in higher education institutions](https://doi.org/10.1007/s44163-026-02484-6) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides](https://arxiv.org/abs/2611.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Astrophysics and Cosmology](https://arxiv.org/abs/2610.27051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Community Detection in Graph Signal Analysis](https://arxiv.org/abs/2605.19733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph neural networks for exoplanet atmospheres](https://arxiv.org/abs/2609.17894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures](https://arxiv.org/abs/2612.22643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Graph Neural Networks for Fast Operator Selection in Adaptive VQE](https://arxiv.org/abs/2606.08794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Generalized Mundlak Estimator under Network Confounding](https://arxiv.org/abs/2605.29238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Influence Maximization in Social Networks: An Unsupervised Minimum Dominating Set Approach](https://arxiv.org/abs/2609.13836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Misinformation Detection: Performance-Efficiency Trade-offs](https://arxiv.org/abs/2604.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Predicting Solvability of Finite Groups](https://arxiv.org/abs/2606.07619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks for Resource Allocation in Integrated Sensing and Communication](https://arxiv.org/abs/2611.07277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for RFID-Based Spatial Geometry Inference in Spatial AI Systems](https://arxiv.org/abs/2607.10822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural networks for sampling-invariant embeddings of organized signal sets](https://arxiv.org/abs/2609.35934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for Scalable and Transferable Node Centrality Approximation](https://arxiv.org/abs/2607.09372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +193,7 @@
 | [Interface-Conditioned Message Passing for Polymer Property Prediction](https://arxiv.org/abs/2611.37252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Information-Decomposed Brain Graph Learning for fMRI-based Disease Diagnosis](https://arxiv.org/abs/2608.20380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding](https://arxiv.org/abs/2612.11624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures](https://arxiv.org/abs/2612.31555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Network-assisted Random Forest +](https://doi.org/10.1080/10618600.2026.2776102) | 2026 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Interpretable Network-assisted Random Forest+](https://doi.org/10.6084/m9.figshare.35280949) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Interpretable structural temperature scaling for calibrating graph neural networks and point-cloud segmentation](https://arxiv.org/abs/2611.00175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Investigating GNN Convergence on Large Randomly Generated Graphs with Realistic Node Feature Correlations](https://arxiv.org/abs/2602.16145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential](https://arxiv.org/abs/2607.21726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ion-Specific Anomalous Water Diffusion in Aqueous Electrolytes: A Machine-Learned Many-Body Force Field Study with MACE](https://doi.org/10.1063/5.0339141) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://arxiv.org/abs/2608.14394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is an Image Also Worth 16x16=256 Superpixels? A Framework for Attentional Image Classification](https://arxiv.org/abs/2605.27144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Meta-Path Attention an Explanation? Evidence of Alignment and Decoupling in Heterogeneous GNNs](https://arxiv.org/abs/2602.08500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification](https://arxiv.org/abs/2612.17627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IstGPT: LLM-based Anomaly Detection for Spatial-Temporal Graph in Industrial Systems](https://arxiv.org/abs/2606.01691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [It&#x27;s All Connected: Topology-Aware Structural Graph Encoding Improves Performance on Polymer Prediction](https://arxiv.org/abs/2605.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jigsaw Regularization in Whole-Slide Image Classification](https://arxiv.org/abs/2603.20386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Access Point Selection and Precoder Design under Statistical CSI](https://arxiv.org/abs/2608.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Antenna Selection and Digital Beamforming for Near-Field XL-MIMO: Visibility-Region-Guided Optimization and Graph Neural Networks](https://arxiv.org/abs/2612.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling](https://arxiv.org/abs/2611.22543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jointly Predicting Courses and Grades Using a Transformer-Based Model](https://doi.org/10.1007/s44217-026-02333-9) | 2026 | Discover Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [JointMatch: A Unified Heterogeneous Graph Neural Solver for Large-Scale Ride-Sharing Matching](https://arxiv.org/abs/2609.20200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN](https://arxiv.org/abs/2611.19178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Precision Neural Networks: Task-Aware Dependency and Predictive Learning](https://arxiv.org/abs/2610.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Learning Inspired Crossover Operator and Strategy Enhancements for Evolutionary Multitasking](https://arxiv.org/abs/2503.21347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://doi.org/10.1109/safeprocess67117.2025.11268179) | 2025 | CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes (SAFEPROCESS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Euclidean Alignment for Transfer Learning in EEG-Based Brain-Computer Interfaces](https://doi.org/10.1088/1741-2552/addd49) | 2025 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting Self-attention for Cross-domain Sequential Recommendation](https://arxiv.org/abs/2505.21811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures](https://arxiv.org/abs/2501.06740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiemannGFM: Learning a Graph Foundation Model from Riemannian Geometry](https://arxiv.org/abs/2502.03251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robot Policy Transfer with Online Demonstrations: An Active Reinforcement Learning Approach](https://arxiv.org/abs/2503.12993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Evolutionary Multi-Objective Network Architecture Search for Reinforcement Learning (EMNAS-RL)](https://arxiv.org/abs/2506.08533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Transfer Learning-Based Deep Residual Learning for Speech Recognition in Clean and Noisy Environments](https://doi.org/10.1109/ictis62692.2024.10894239) | 2024 | International Conference on Telecommunications and Intelligent Systems (ICTIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Self-Supervised Pose Estimation Approach for Construction Machines](https://doi.org/10.1007/978-3-031-47966-3_31) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Banana Ripeness Level Classification using a Simple CNN Model Trained with Real and Synthetic Datasets](https://doi.org/10.5220/0011654600003417) | 2023 | Proceedings of the 18th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evolutionary Algorithms Approach For Search Based On Semantic Document Similarity](https://doi.org/10.1145/3617733.3617753) | 2023 | Proceedings of the  11th International Conference on Computer and Communications Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring the Use of Contrastive Language-Image Pre-Training for Human Posture Classification: Insights from Yoga Pose Analysis](https://doi.org/10.3390/math12010076) | 2023 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unified Pretraining for Recommendation via Task Hypergraphs](https://arxiv.org/abs/2310.13286) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Transfer Learning Evaluation of Deep Neural Networks for Image Classification](https://doi.org/10.3390/make4010002) | 2022 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | metadata_api |
-| [Cross-Domain Graph Anomaly Detection via Anomaly-aware Contrastive Alignment](https://arxiv.org/abs/2212.01096) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finding Diverse and Predictable Subgraphs for Graph Domain Generalization](https://arxiv.org/abs/2206.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NodeTrans: A Graph Transfer Learning Approach for Traffic Prediction](https://arxiv.org/abs/2207.01301) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Domain Adaptation: A Generative View](https://arxiv.org/abs/2106.07482) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark](https://arxiv.org/abs/2108.10840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

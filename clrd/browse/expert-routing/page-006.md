@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Scalars to Time Series: Rethinking Implicit Neural Representations for Time-Varying Volumetric Data](https://arxiv.org/abs/2607.20970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Self-Supervised Speech Models to Mixture-of-Experts for Robust Anti-Spoofing](https://doi.org/10.21437/odyssey.2026-40) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Semantic to Token Communication: The Next Paradigm for Large-Model-Driven 6G Intelligent Connectivity](https://arxiv.org/abs/2609.10714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Static Firebase Based Site to Dynamic Next.js SSR Platform: Evolution of AureliaHealth](https://doi.org/10.5281/zenodo.25077121) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Kerncap: Automated Kernel Extraction and Isolation for AMD GPUs](https://arxiv.org/abs/2605.03208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KernelArc: A Multi-Agent Framework for GPU Kernel Optimization](https://arxiv.org/abs/2608.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [K-EXAONE 2.0 Technical Report](https://arxiv.org/abs/2608.04505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K-EXAONE Technical Report](https://arxiv.org/abs/2601.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

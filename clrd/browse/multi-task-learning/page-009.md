@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimizing Large Language Models with an Enhanced LoRA Fine-Tuning Algorithm for Efficiency and Robustness in NLP Tasks](https://arxiv.org/abs/2412.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Multi-Task Learning for Accurate Spacecraft Pose Estimation](https://doi.org/10.5281/zenodo.13885500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Multi-Task Learning for Enhanced Performance in Large Language Models](https://arxiv.org/abs/2412.06249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrchMoE: Efficient Multi-Adapter Learning with Task-Skill Synergy](https://arxiv.org/abs/2401.10559) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pairwise Ranking Loss for Multi-Task Learning in Recommender Systems](https://arxiv.org/abs/2406.02163) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Control Barrier Function for Inner Safe Set Maximization Under Input Constraints](https://arxiv.org/abs/2410.04260) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Automated Search for Resource-Efficient Branched Multi-Task Networks](https://arxiv.org/abs/2008.10292) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Continuous Pareto Exploration in Multi-Task Learning](https://arxiv.org/abs/2006.16434) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gradient surgery for multi-task learning](https://arxiv.org/abs/2001.06782) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Knowledge Distillation for Multi-task Learning](https://arxiv.org/abs/2007.06889) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masking as an Efficient Alternative to Finetuning for Pretrained Language Models](https://arxiv.org/abs/2004.12406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring and Harnessing Transference in Multi-Task Learning](https://arxiv.org/abs/2010.15413) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

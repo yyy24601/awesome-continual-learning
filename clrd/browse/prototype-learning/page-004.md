@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reliability-Driven Feature Correction for Hyperspectral and LiDAR Classification](https://arxiv.org/abs/2611.22508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliability-gated prototype adaptation for gas recognition under long-term sensor drift](https://doi.org/10.1117/12.3135863) | 2026 | International Conference on Automation and Intelligent Technology (ICAIT) | — | — | Metadata verified | metadata_api |
+| [Reliability-Role Collaborative Learning for Semi-Supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Medical Landmark Localization with Prototype Learning-based Progressive Offset Correction](https://arxiv.org/abs/2608.09182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking One-Shot Federated Graph Learning: Training-Free Statistical Estimation](https://arxiv.org/abs/2609.06154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity](https://arxiv.org/abs/2611.30151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robotic Strawberry Harvesting with Robust Vision and Deep Reinforcement Learning based Sim-to-Real Control](https://arxiv.org/abs/2605.23863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Activation Map Rectification for Weakly Supervised Volumetric Segmentation: Temporal Coherence as a Free Lunch](https://arxiv.org/abs/2607.19877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Prototypical Networks for Few-Shot Sensor Fault Diagnosis](https://arxiv.org/abs/2609.12287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [A method for quantifying the generalization capabilities of generative models for solving Ising models](https://doi.org/10.1088/2632-2153/ad3710) | 2024 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Enhanced Federated Prototype Learning Method under Domain Shift](https://arxiv.org/abs/2409.18578) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Explainable Proxy Model for Multiabel Audio Segmentation](https://arxiv.org/abs/2401.08268) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anomaly Detection Utilizing a Riemann Metric for Robust Myoelectric Pattern Recognition](https://arxiv.org/abs/2406.16927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A novel spatial-frequency domain network for zero-shot incremental learning](https://arxiv.org/abs/2402.07216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Augmenting Prototype Network with TransMix for Few-shot Hyperspectral Image Classification](https://arxiv.org/abs/2401.11724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Contrastive Loss for Self-Training](https://doi.org/10.1007/978-3-031-70371-3_1) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition](https://arxiv.org/abs/2412.02228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning](https://arxiv.org/abs/2405.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Known Clusters: Probe New Prototypes for Efficient Generalized Class Discovery](https://arxiv.org/abs/2404.08995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Known: Novel Class Discovery for Open-world Graph Learning](https://arxiv.org/abs/2403.19907) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

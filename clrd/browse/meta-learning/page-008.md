@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Spectral Backpropagation for Efficient Neural Network Training](https://arxiv.org/abs/2505.23369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DyRo-MCTS: A Robust Monte Carlo Tree Search Approach to Dynamic Job Shop Scheduling](https://arxiv.org/abs/2509.21902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Earthquake Damage Grades Prediction using An Ensemble Approach Integrating Advanced Machine and Deep Learning Models](https://arxiv.org/abs/2506.22129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of Structural Allocation of Geometric Task Diversity in Linear Meta-Learning Models](https://arxiv.org/abs/2509.18349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Scalable Self-Healing Databases Using Meta-Learning and Dependency-Driven Recovery](https://arxiv.org/abs/2507.13757) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Beamforming Optimization for STAR-RIS-Assisted Communications: A Gradient-Based Meta Learning Approach](https://arxiv.org/abs/2512.17928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Continual Adaptation of Pretrained Robotic Policy with Online Meta-Learned Adapters](https://arxiv.org/abs/2503.18684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Model Selection for Time Series Forecasting via LLMs](https://arxiv.org/abs/2504.02119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Visual Appearance Optimization by Learning from Prior Preferences](https://doi.org/10.1145/3746059.3747622) | 2025 | Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Elevating Intrusion Detection and Security Fortification in Intelligent Networks through Cutting-Edge Machine Learning Paradigms](https://doi.org/10.1038/s41598-025-23754-w) | 2025 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Embodied Intelligence: The Key to Unblocking Generalized Artificial Intelligence](https://arxiv.org/abs/2505.06897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Supervised Hierarchical Graph Clustering for Speaker Diarization](https://doi.org/10.1109/taslpro.2025.3525967) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [End-to-End Test-Time Training for Long Context](https://arxiv.org/abs/2512.23675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced geometry prediction in laser directed energy deposition using meta-learning](https://arxiv.org/abs/2512.22241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Meta-Learning the Optimal Mixture of Strategies for Online Portfolio Selection](https://arxiv.org/abs/2505.03659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning three-factor plasticity rules for structured credit assignment with sparse feedback](https://arxiv.org/abs/2512.09366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning to Explore via Memory Density Feedback](https://arxiv.org/abs/2503.02831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning Transformers to Improve In-Context Generalization](https://arxiv.org/abs/2507.05019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaLint: Easy-to-Hard Generalization for Code Linting](https://arxiv.org/abs/2507.11687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaLLMix : An XAI Aided LLM-Meta-learning Based Approach for Hyper-parameters Optimization](https://arxiv.org/abs/2509.09387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-LoRA: Meta-Learning LoRA Components for Domain-Aware ID Personalization](https://arxiv.org/abs/2503.22352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaLoRA: Tensor-Enhanced Adaptive Low-Rank Fine-tuning](https://doi.org/10.1109/icde65448.2025.00376) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-Pretraining for Zero-Shot Cross-Lingual Named Entity Recognition in Low-Resource Philippine Languages](https://arxiv.org/abs/2509.02160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta Pruning via Graph Metanetworks : A Universal Meta Learning Framework for Network Pruning](https://arxiv.org/abs/2506.12041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaQAP - A Meta-Learning Approach for Quality-Aware Pretraining in Image Quality Assessment](https://arxiv.org/abs/2506.16601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaRank: Task-Aware Metric Selection for Model Transferability Estimation](https://arxiv.org/abs/2511.21007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-reinforcement learning with minimum attention](https://arxiv.org/abs/2505.16741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Sparsity: Learning Optimal Sparse Structures in Multi-task Networks through Meta-learning](https://arxiv.org/abs/2501.12115) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Reinforcement Learning Algorithms for Dynamic Pricing and Inventory Management based on Logit Demand Function](https://doi.org/10.21872/annual2026_16493) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Defect-Aware Physics-Informed Hybrid Quantum Machine Learning for Reliability-Constrained Lightweight Design of 6000-m-Class Composite Pressure Hulls](https://doi.org/10.17605/osf.io/7zku9) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Degeneracy-Resilient Teach and Repeat for Geometrically Challenging Environments Using FMCW Lidar](https://arxiv.org/abs/2603.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demand-Conditioned Conformal Prediction for Multi-Horizon Household Electricity Load Forecasting](https://doi.org/10.5281/zenodo.25498249) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FcsIT: An Open-Source, Cross-Platform Tool for Correlation and Analysis of Fluorescence Correlation Spectroscopy Data](https://doi.org/10.1088/2050-6120/aecf03) | 2026 | Methods and Applications in Fluorescence | — | — | Metadata verified | metadata_api |
 | [Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift](https://arxiv.org/abs/2603.01040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Language Models Under Bandwidth Budgets: Distillation Rates and Conformal Coverage](https://arxiv.org/abs/2605.09986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Uncertainty Quantification on Pseudo Label Exchange](https://arxiv.org/abs/2611.33395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

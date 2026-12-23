@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions](https://arxiv.org/abs/2609.05334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LILA: Data-Free Structured Pruning of LLMs via Latent Spectral Geometry](https://arxiv.org/abs/2609.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limite 1B - Violetto: Technical Report](https://arxiv.org/abs/2611.21646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linear-Time Non-Local Codec Placement for Machine Learning Model Compression](https://arxiv.org/abs/2610.14703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LinguDistill: Recovering Linguistic Ability in Vision-Language Models via Selective Cross-Modal Distillation](https://arxiv.org/abs/2604.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiSC: Lesion-Size-Stratified Compression Analysis Shows Small Lesions Vanish While Dice Stays Flat in White Matter Hyperintensity Segmentation](https://arxiv.org/abs/2612.01194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lite Any Stereo V2: Faster and Stronger Efficient Zero-Shot Stereo Matching](https://arxiv.org/abs/2606.24457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiteInception: A Lightweight and Interpretable Deep Learning Framework for General Aviation Fault Diagnosis](https://arxiv.org/abs/2604.01725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiteKD-Net: Lightweight Knowledge-Distilled Network for Mobile Image Denoising](https://arxiv.org/abs/2608.05739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,6 +29,7 @@
 | [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers](https://arxiv.org/abs/2612.06316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoopFM: Learning frOm HistOrical RePresentations of Foundation Model for Recommendation](https://arxiv.org/abs/2605.29280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression](https://arxiv.org/abs/2612.32834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoPRo: Enhancing Low-Rank Quantization via Permuted Block-Wise Rotation](https://arxiv.org/abs/2601.19675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Bit Neural Network Compression and Inference Execution Framework (Technical Priority Specification v2.0)](https://doi.org/10.5281/zenodo.24787924) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -92,6 +99,7 @@
 | [MuDD: A Multimodal Deception Detection Dataset and GSR-Guided Progressive Distillation for Non-Contact Deception Detection](https://arxiv.org/abs/2603.26064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization](https://arxiv.org/abs/2604.03110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation](https://arxiv.org/abs/2612.37084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations](https://arxiv.org/abs/2611.38668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Knowledge Distillation for Gastric Adenocarcinoma Classification from Whole-Slide Images](https://arxiv.org/abs/2610.07913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Phase Transitions in Neural Networks Pruning](https://arxiv.org/abs/2602.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining](https://arxiv.org/abs/2602.06184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Photonic Quantum-Enhanced Knowledge Distillation](https://arxiv.org/abs/2603.14898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://doi.org/10.1002/jcis.70007) | 2026 | Journal of Computing and Information Science in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios](https://arxiv.org/abs/2604.05758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation](https://doi.org/10.1109/jsen.2026.3702561) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Platonic Projection Structures: Operator-Induced Observability in Representation Learning](https://doi.org/10.3390/e28070768) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting](https://arxiv.org/abs/2612.10824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Poisson Exchange Beyond Submodularity: Effective Approximation Algorithms for Offline and Online Subset Selection over Matroids](https://arxiv.org/abs/2609.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models](https://arxiv.org/abs/2602.06822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Position Matters: Feature Inversion Attacks in ViT Split Inference with Token Reduction and Shuffling](https://arxiv.org/abs/2609.01232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

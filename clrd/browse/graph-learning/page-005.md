@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Complete Suffix Prediction for Recommendation via Latent Retrieval over Process Graphs](https://arxiv.org/abs/2609.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complex-Valued GNNs for Distributed Basis-Invariant Control of Planar Systems](https://arxiv.org/abs/2604.02615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compositional Quantum Heuristics for Max-Clique Detection](https://doi.org/10.1088/2058-9565/aeaf7b) | 2026 | Quantum Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Computing the Metric Dimension of a Graph by Sparse ILP Formulation](https://arxiv.org/abs/2612.18294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Concept Graph Convolutions: Message Passing in the Concept Space](https://arxiv.org/abs/2604.20082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concomitant DAG Learning: On the Roles of Noise Adaptivity, Sparsity, and Non-negativity](https://arxiv.org/abs/2605.23537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concurrent Task Orchestration: Hierarchical Trusted Collaborator Group Formation for Constrained Resource Allocation](https://arxiv.org/abs/2610.33295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,6 +35,7 @@
 | [Control Foundation Models across Changing Block Diagrams: Generalizing Time-Series Prediction to Dynamic Graphs](https://arxiv.org/abs/2611.02900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable GNN Explanations via Multi-Metric Preference Selection](https://arxiv.org/abs/2609.32436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
+| [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Converse and Collision-Based Achievability for Node Localization with Hybrid Distance-Spectral Graph Positional Encodings](https://arxiv.org/abs/2608.30152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex--Concave Quadratic Spectral Filtering for Graph Neural Networks](https://arxiv.org/abs/2606.24956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coordinating from Memory: Graph-Structured Experience Reuse for Multi-Agent Adaptation in Dynamic Manufacturing](https://doi.org/10.1109/smc63593.2026.11788298) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -102,6 +107,7 @@
 | [Decoupled Prune-and-Reconstruct: Training on a Compact Core with Double-Layer Sparsification](https://arxiv.org/abs/2610.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Bundle Adjustment](https://arxiv.org/abs/2611.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph Coarsening: Learning to Contract Edges](https://arxiv.org/abs/2612.33658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Graph-Language Fusion for Structure-Aware Code Generation](https://doi.org/10.1145/3793655.3793724) | 2026 | Proceedings of the  IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep-Learning-Accelerated Dopant Selection for High-k HfO2 Dielectrics: A Disorder-Resolved Study of Y, Si and Al](https://arxiv.org/abs/2608.11725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepNC: A Fast GNN-based Pre-Verification Surrogate for TSN Configuration](https://arxiv.org/abs/2607.24398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,6 +158,7 @@
 | [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of Novel Small-Molecule Inhibitors Against Underexplored Targets in SARS-CoV-2 and Chikungunya Virus](https://doi.org/10.1021/acs.jmedchem.6c02960) | 2026 | Journal of Medicinal Chemistry | — | — | Metadata verified | metadata_api |
+| [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disentangled Dual-Branch Graph Learning for Conversational Emotion Recognition](https://arxiv.org/abs/2604.14204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Homophily and Rarity: Explaining Failure in Graph Neural Networks](https://arxiv.org/abs/2608.14823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,11 +190,13 @@
 | [Dual-Attention Heterogeneous GNN for Multi-robot Collaborative Area Search via Deep Reinforcement Learning](https://arxiv.org/abs/2601.03686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Enhancement Product Bundling: Bridging Interactive Graph and Large Language Model](https://doi.org/10.3390/electronics15122659) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Graph Multi-Agent Reinforcement Learning for Handover Optimization](https://arxiv.org/abs/2603.24634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Duality-Based Neural Warm Starts for TV-Minimization](https://arxiv.org/abs/2612.37449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Duality-Guided Graph Learning for Real-Time Joint Connectivity and Routing in LEO Mega-Constellations](https://arxiv.org/abs/2601.21921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Level Atomic and Coordination Geometry Learning for Crystal Property Prediction Using Graph Neural Networks](https://arxiv.org/abs/2607.24818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual tensor-guided consistent bipartite graph learning for incomplete multi-view clustering](https://doi.org/10.1016/j.asoc.2026.117111) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [DuConTE: Dual-Granularity Text Encoder with Topology-Constrained Attention for Text-attributed Graphs](https://arxiv.org/abs/2604.17411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs](https://arxiv.org/abs/2612.37080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Learning with Residual Stacked Gated Recurrent Unit for Remaining Useful Life Prediction of Rolling Bearings](https://doi.org/10.37965/jdmd.2026.1804) | 2026 | Journal of Dynamics Monitoring and Diagnostics | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Neural Network with Adaptive Features Selection for RGB-D Based Indoor Scene Recognition](https://arxiv.org/abs/2604.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph with Similarity-Aware Attention Graph Neural Network for Recommender Systems](https://arxiv.org/abs/2605.05238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Dynamic Link Prediction with Temporally Enhanced Signed Graph Neural Networks](https://arxiv.org/abs/2605.26290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Sheaf Diffusion Networks with Adaptive Local Structure for Heterogeneous Spatio-Temporal Graph Learning](https://arxiv.org/abs/2604.11275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Spatio-Temporal Graph Neural Network for Early Detection of Pornography Addiction in Adolescents Based on Electroencephalogram Signals](https://arxiv.org/abs/2603.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Spectral Filtering for Temporal Graph Learning: Learning Evolving Propagation Operators](https://arxiv.org/abs/2607.27891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DynaSTy: A Framework for SpatioTemporal Node Attribute Prediction in Dynamic Graphs](https://arxiv.org/abs/2601.05391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DynoSLAM: Dynamic SLAM with Generative Graph Neural Networks for Real-World Social Navigation](https://arxiv.org/abs/2605.02759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DySR-GNN: Dynamic Sensor-Relationship Graph Neural Network for Root Cause Analysis in Automotive HiL Multivariate Time Series](https://arxiv.org/abs/2611.16623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking](https://arxiv.org/abs/2612.06652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning](https://arxiv.org/abs/2612.03745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Detection of Malicious Activities in Blockchain Networks with Explainable Temporal Graph Learning: A Review and Research Roadmap](https://doi.org/10.5281/zenodo.25400485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Early-Exit Graph Neural Networks for Link Prediction](https://arxiv.org/abs/2606.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Rug Pull Detection on Solana](https://arxiv.org/abs/2611.13342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

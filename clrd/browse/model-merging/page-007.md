@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Grow Up and Merge: Scaling Strategies for Efficient Language Adaptation](https://arxiv.org/abs/2512.10772) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [HAM: Hierarchical Adapter Merging for Scalable Continual Learning](https://arxiv.org/abs/2509.13211) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [How to Weight Multitask Finetuning? Fast Previews via Bayesian Model-Merging](https://arxiv.org/abs/2412.08147) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Interpolated Layer-Wise Merging for NeurIPS 2024 LLM Merging Competition](https://openreview.net/attachment?id=taHV1M0KlB&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Jointly training large autoregressive multimodal models](https://openreview.net/pdf?id=5jcav5RcKw) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Knowledge fusion of large language models](https://openreview.net/pdf?id=jiDsk12qcz) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Layerwise linear mode connectivity](https://openreview.net/pdf?id=LfmZh91tDI) | 2024 (hint) | Unknown | — | — | Candidate | — |

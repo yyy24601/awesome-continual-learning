@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anomaly Detection Utilizing a Riemann Metric for Robust Myoelectric Pattern Recognition](https://arxiv.org/abs/2406.16927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A novel spatial-frequency domain network for zero-shot incremental learning](https://arxiv.org/abs/2402.07216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmenting Prototype Network with TransMix for Few-shot Hyperspectral Image Classification](https://arxiv.org/abs/2401.11724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Contrastive Loss for Self-Training](https://doi.org/10.1007/978-3-031-70371-3_1) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition](https://arxiv.org/abs/2412.02228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning](https://arxiv.org/abs/2405.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Known Clusters: Probe New Prototypes for Efficient Generalized Class Discovery](https://arxiv.org/abs/2404.08995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Known: Novel Class Discovery for Open-world Graph Learning](https://arxiv.org/abs/2403.19907) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration of CMB Telescopes with PROTOCALC](https://doi.org/10.1117/12.3015040) | 2024 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Few-shot Named Entity Recognition with Entity-level Prototypical Network Enhanced by Dispersedly Distributed Prototypes](https://arxiv.org/abs/2208.08023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Segmentation via Rich Prototype Generation and Recurrent Prediction Enhancement](https://arxiv.org/abs/2210.00765) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flame-state monitoring based on very low number of visible or infrared images via few-shot learning](https://arxiv.org/abs/2210.07845) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Sampling for Long-tailed Skin Lesion Classification](https://arxiv.org/abs/2204.03161) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://arxiv.org/abs/2203.04450) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-machine Interactive Tissue Prototype Learning for Label-efficient Histopathology Image Segmentation](https://arxiv.org/abs/2211.14491) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Pose Driven Object Effects Recommendation](https://arxiv.org/abs/2209.08353) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Influential Prototypical Networks for Few Shot Learning: A Dermatological Case Study](https://doi.org/10.1109/isbi52829.2022.9761403) | 2022 | IEEE 19th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Intermediate Entity-based Sparse Interpretable Representation Learning](https://arxiv.org/abs/2212.01641) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Concept-based Prototypical Networks for Few-Shot Learning](https://doi.org/10.1109/icip46576.2022.9897572) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Interpretable ML for Imbalanced Data](https://arxiv.org/abs/2212.07743) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

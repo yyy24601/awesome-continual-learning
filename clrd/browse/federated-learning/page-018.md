@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SECure: A Social and Environmental Certificate for AI Systems](https://arxiv.org/abs/2006.06217) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Secure Byzantine-Robust Machine Learning](https://arxiv.org/abs/2006.04747) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Secure Federated Learning in 5G Mobile Networks](https://arxiv.org/abs/2004.06700) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Semi-Federated Learning](https://arxiv.org/abs/2003.12795) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SplitFed: When Federated Learning Meets Split Learning](https://arxiv.org/abs/2004.12088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STL-SGD: Speeding Up Local SGD with Stagewise Communication Period](https://arxiv.org/abs/2006.06377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Client Selection for Federated Learning with Volatile Clients](https://arxiv.org/abs/2011.08756) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic-Sign SGD for Federated Learning with Theoretical Guarantees](https://doi.org/10.1109/tnnls.2023.3345367) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Stratified cross-validation for unbiased and privacy-preserving federated learning](https://doi.org/10.1093/jamia/ocaa096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey of Personalization Techniques for Federated Learning](https://arxiv.org/abs/2003.08673) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Tackling the Objective Inconsistency Problem in Heterogeneous Federated Optimization](https://arxiv.org/abs/2007.07481) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Ternary Compression for Communication-Efficient Federated Learning](https://doi.org/10.1109/tnnls.2020.3041185) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [The Future of Digital Health with Federated Learning](https://doi.org/10.1038/s41746-020-00323-1) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The OARF Benchmark Suite: Characterization and Implications for Federated Learning Systems](https://doi.org/10.1145/3510540) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Robust Federated Training via Collaborative Machine Teaching using Trusted Instances](https://arxiv.org/abs/1905.02941) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scalable and Differentially Private Distributed Aggregation in the Shuffled Model](https://arxiv.org/abs/1906.08320) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scheduling Policies for Federated Learning in Wireless Networks](https://arxiv.org/abs/1908.06287) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Secure and Efficient Federated Transfer Learning](https://arxiv.org/abs/1910.13271) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SecureBoost: A Lossless Federated Learning Framework](https://arxiv.org/abs/1901.08755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Secure Distributed On-Device Learning Networks With Byzantine Adversaries](https://arxiv.org/abs/1906.00887) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(&#42;) Secure Federated Submodel Learning](https://arxiv.org/abs/1911.02254) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SecureGBM: Secure Multi-Party Gradient Boosting](https://arxiv.org/abs/1911.11997) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised audio representation learning for mobile devices](https://arxiv.org/abs/1905.11796) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Channel-Based Federated Learning for Medical Data Privacy Preserving](https://arxiv.org/abs/1910.11160) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Substra: a framework for privacy-preserving, traceable and collaborative Machine Learning](https://arxiv.org/abs/1910.11567) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Non-IID Data Quagmire of Decentralized Machine Learning](https://arxiv.org/abs/1910.00189) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [The Tradeoff Between Privacy and Accuracy in Anomaly Detection Using Federated XGBoost](https://arxiv.org/abs/1907.07157) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tighter Theory for Local SGD on Identical and Heterogeneous Data](https://arxiv.org/abs/1909.04746) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

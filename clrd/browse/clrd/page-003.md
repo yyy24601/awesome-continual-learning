@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VERDICT: Verifiable Evolving Reasoning with Directive-Informed Collegial Teams for Legal Judgment Prediction](https://doi.org/10.18653/2026.findings-emnlp.277) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VFA: Empowering Multilingual MLLMs via Vision-Free Adaptation](https://doi.org/10.18653/v1/2026.acl-long.407) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c78b7a0016da6bf5be2a0691c17943ee-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Video-As-Prompt: Unified Semantic Control for Video Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba8d1b46292c5e82cbfb3b3dc3b968af-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ViSurf: Visual Supervised-and-Reinforcement Fine-Tuning for Large Vision-and-Language Models](https://proceedings.mlr.press/v306/liu26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -31,7 +33,6 @@
 | [BTSP-CAM: A Brain-Inspired Geometric Memory for Class-Incremental Learning](https://proceedings.mlr.press/v306/zhang26hk.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Calibrated Knowledge Aggregation in Bayesian Mixture-of-Experts for Continual VQA](https://proceedings.mlr.press/v306/mozaffari26a.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Capacity-Agnostic Parameter Isolation for Continual Graph Learning](https://proceedings.mlr.press/v306/xiao26j.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [CHEEM:Continual Learning by Reuse, New, Adapt and Skip A Hierarchical Exploration-Exploitation Approach](https://openaccess.thecvf.com//content/CVPR2026/papers/Savadikar_CHEEM_Continual_Learning_by_Reuse_New_Adapt_and_Skip_-_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Candidate | curated_label |
 | [CoMem: Compositional Concept-Graph Memory for Vision–Language Adaptation](https://arxiv.org/abs/2505.17670) | 2026 | ICLR | A | A&#42; | Conflict | curated_label |
 | [Context Distillation Retains Post-Training Capabilities in Continually Trained LMs](https://www.scholar-inbox.com/paper/Padmanabhan2026_Context_Distillation_Retains_Post) | 2026 | ICML | A | A&#42; | Candidate | curated_label |
 | [Continual Distillation of Teachers from Different Domains](https://openaccess.thecvf.com//content/CVPR2026/papers/Michel_Continual_Distillation_of_Teachers_from_Different_Domains_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Candidate | curated_label |
@@ -203,4 +204,3 @@
 | [Enhancing Federated Class-Incremental Learning via Spatial-Temporal Statistics Aggregation](https://arxiv.org/abs/2506.01327) | 2025 | WWW | — | A&#42; | Metadata verified | curated_label |
 | [Enhancing Multimodal Continual Instruction Tuning with BranchLoRA](https://arxiv.org/abs/2506.02041) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [ErrorEraser: Unlearning Data Bias for Improved Continual Learning](https://doi.org/10.1145/3711896.3736941) | 2025 | KDD | — | A&#42; | Metadata verified | metadata_api |
-| [ESSENTIAL: Episodic and Semantic Memory Integration for Video Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Lee_ESSENTIAL_Episodic_and_Semantic_Memory_Integration_for_Video_Class-Incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

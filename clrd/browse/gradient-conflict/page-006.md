@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning](https://arxiv.org/abs/2607.25593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents](https://arxiv.org/abs/2611.34154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Rewards Disagree: Reward Weighting for Token-Efficient Video Reasoning](https://arxiv.org/abs/2604.04415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When the implementation matters more than the algorithm: NSGA-II and other multi-objective optimizers in engineering design tools](https://arxiv.org/abs/2610.22397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which and When to Admit: Gradient Admission for Data-Centric Small Language Model Finetuning](https://arxiv.org/abs/2610.07553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training](https://arxiv.org/abs/2610.17285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Muon Outperforms Adam: A Curvature Perspective](https://arxiv.org/abs/2606.04662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management](https://arxiv.org/abs/2608.07529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [GeoPix: Multi-Modal Large Language Model for Pixel-level Image Understanding in Remote Sensing](https://arxiv.org/abs/2501.06828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Descent Method for Non-convex Multi-objective Optimization Problems](https://arxiv.org/abs/2507.22390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Governance-Aware Hybrid Fine-Tuning for Multilingual Large Language Models](https://doi.org/10.1109/bigdata66926.2025.11401808) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GPT-FT: An Efficient Automated Feature Transformation Using GPT for Sequence Reconstruction and Performance Enhancement](https://arxiv.org/abs/2508.20824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GPU-accelerated Multi-relational Parallel Graph Retrieval for Web-scale Recommendations](https://arxiv.org/abs/2502.11490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-Adaptive Policy Optimization: Towards Multi-Objective Alignment of Large Language Models](https://arxiv.org/abs/2507.01915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-Based Multi-Objective Deep Learning: Algorithms, Theories, Applications, and Beyond](https://arxiv.org/abs/2501.10945) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Similarity Surgery in Multi-Task Deep Learning](https://arxiv.org/abs/2506.06130) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Surgery for Safe LLM Fine-Tuning](https://arxiv.org/abs/2508.07172) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

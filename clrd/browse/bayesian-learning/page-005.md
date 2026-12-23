@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Downlink Channel Estimation for mmWave Systems with Impulsive Interference](https://arxiv.org/abs/2511.02291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge-Fog Computing-Enabled EEG Data Compression via Asymmetrical Variational Discrete Cosine Transform Network](https://arxiv.org/abs/2503.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient RF Passive Components Modeling with Bayesian Online Learning and Uncertainty Aware Sampling](https://arxiv.org/abs/2511.15125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Training of Neural SDEs Using Stochastic Optimal Control](https://doi.org/10.14428/esann/2025.es2025-182) | 2025 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Transformed Gaussian Process State-Space Models for Non-Stationary High-Dimensional Dynamical Systems](https://arxiv.org/abs/2503.18309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emulating compact binary population synthesis simulations with uncertainty quantification and model comparison using Bayesian normalizing flows](https://arxiv.org/abs/2506.05657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling low-power massive MIMO with ternary ADCs for AIoT sensing](https://doi.org/10.1145/3722220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Diagnostic in 3D COVID-19 Pneumonia CT-scans through Explainable Uncertainty Bayesian Quantification](https://arxiv.org/abs/2501.10770) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Uncertainty Estimation and Interpretability via Bayesian Non-negative Decision Layer](https://arxiv.org/abs/2505.22199) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enriched text-guided variational multimodal knowledge distillation network (VMD) for automated diagnosis of plaque vulnerability in 3D carotid artery MRI](https://arxiv.org/abs/2509.11924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Structured Kernel Regression VAE: A Computationally Efficient Surrogate for GP-VAEs in ICA](https://arxiv.org/abs/2508.09721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Student-t processes as infinite-width limits of posterior Bayesian neural networks](https://arxiv.org/abs/2502.04247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SVN-ICP: Uncertainty Estimation of ICP-based LiDAR Odometry using Stein Variational Newton](https://arxiv.org/abs/2509.08069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Symptom-Driven Personalized Proton Pump Inhibitors Therapy Using Bayesian Neural Networks and Model Predictive Control](https://arxiv.org/abs/2507.09685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Latent Variable Structural Causal Model for Causal Discovery under External Interferences](https://doi.org/10.1016/j.neucom.2025.130281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal speckle enables probabilistic weights for uncertainty-aware photonic AI](https://arxiv.org/abs/2512.02217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tensor State Space-based Dynamic Multilayer Network Modeling](https://doi.org/10.1080/24725854.2026.2779196) | 2025 | IISE Transactions | — | — | Metadata verified | metadata_api |
-| [The day-ahead scenario generation method for new energy based on an improved conditional generative diffusion model](https://doi.org/10.13335/j.1000-3673.pst.2024.1399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Illusion of Fit: Spatially Resolved Assessment of Constitutive Model Validity in Elastography and Physics-Based Inverse Problems](https://arxiv.org/abs/2502.07415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The inference of Fokker-Planck equations via transport maps](https://arxiv.org/abs/2507.15091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

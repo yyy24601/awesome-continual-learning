@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flexible Sampling for Long-tailed Skin Lesion Classification](https://arxiv.org/abs/2204.03161) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://arxiv.org/abs/2203.04450) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-machine Interactive Tissue Prototype Learning for Label-efficient Histopathology Image Segmentation](https://arxiv.org/abs/2211.14491) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human Pose Driven Object Effects Recommendation](https://arxiv.org/abs/2209.08353) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Influential Prototypical Networks for Few Shot Learning: A Dermatological Case Study](https://doi.org/10.1109/isbi52829.2022.9761403) | 2022 | IEEE 19th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Intermediate Entity-based Sparse Interpretable Representation Learning](https://arxiv.org/abs/2212.01641) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Concept-based Prototypical Networks for Few-Shot Learning](https://doi.org/10.1109/icip46576.2022.9897572) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Interpretable ML for Imbalanced Data](https://arxiv.org/abs/2212.07743) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IPNET:Influential Prototypical Networks for Few Shot Learning](https://arxiv.org/abs/2208.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation to Ensemble Global and Interpretable Prototype-Based Mammogram Classification Models](https://doi.org/10.1007/978-3-031-16437-8_2) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lagrangian Density Space-Time Deep Neural Network Topology](https://arxiv.org/abs/2207.12209) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

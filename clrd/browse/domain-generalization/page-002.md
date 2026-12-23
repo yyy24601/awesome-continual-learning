@@ -143,6 +143,7 @@
 | [Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules](https://arxiv.org/abs/2606.08802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Spectral-Koopman Dynamics Modeling for Temporal Domain Generalization](https://arxiv.org/abs/2610.02822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptSplat: Adapting Vision Foundation Models for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2605.10239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A dataset-centric survey of IoT intrusion detection datasets for benchmark realism label ambiguity and Cross-Domain generalization](https://doi.org/10.1007/s10791-026-10664-2) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [Addressing Cross-Stage Decoupling of Semantic and Collaborative Signals in Generative Recommendation](https://doi.org/10.1145/3773078.3831736) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Deep Surrogate Model for Robust and Generalizable Long-Term Blast Wave Prediction](https://arxiv.org/abs/2602.18168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A differential-geometry approach to black hole characterization of megamaser systems in static spherically symmetric spacetimes](https://doi.org/10.1088/1361-6382/ae86ac) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -180,6 +181,7 @@
 | [A New Dataset and Framework for Robust Road Surface Classification via Camera-IMU Fusion](https://arxiv.org/abs/2601.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An FPCA-enhanced Ensemble Learning Framework for Photometric Identification of Type Ia Supernovae](https://doi.org/10.3847/1538-4357/ae677b) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Anomaly-Aware Vision-Language Adapters for Zero-Shot Anomaly Detection](https://doi.org/10.1109/icip61757.2026.11629903) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Anticipating Domain Shifts via Geometry-Guided Functional Probing](https://arxiv.org/abs/2612.35338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Any2Poster: Any-Source Poster Generation Across Modalities and Domains](https://arxiv.org/abs/2606.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Resolution Any Geometry: From Multi-View To Multi-Patch](https://arxiv.org/abs/2603.03026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any to Full: Prompting Depth Anything for Depth Completion in One Stage](https://arxiv.org/abs/2603.05711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://doi.org/10.1038/s41598-026-77303-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

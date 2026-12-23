@@ -98,7 +98,8 @@
 | [IntHQ: Task-Interactive Hierarchical Query on Dual-Stream Representations for Generative Recommendation](https://arxiv.org/abs/2608.09634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intracranial Aneurysm Classification and Segmentation via Tri-Axial ROI and Multi-Task Learning](https://arxiv.org/abs/2606.26706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introducing Multi-Task Adaptations for Tabular Foundation Models to Predict HIV Resistance to Broadly Neutralizing Antibodies](https://doi.org/10.64898/2026.12.09.772267) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets](https://arxiv.org/abs/2612.16212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets](https://arxiv.org/abs/2612.16212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets](https://arxiv.org/abs/2612.16212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [ISAC-assisted predictive resource continuity in 6G vehicular networks via multi-task learning](https://doi.org/10.1016/j.vehcom.2026.101110) | 2026 | Vehicular Communications | — | — | Metadata verified | metadata_api |
 | [Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-\texorpdfstring{$δ$}{delta} Alignment](https://doi.org/10.1145/3770855.3817938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iSight: Towards expert-AI co-assessment for improved immunohistochemistry staining interpretation](https://arxiv.org/abs/2602.04063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,6 +145,7 @@
 | [MOON: Multi-Objective OrthoNormalized Updates for Multitask Learning](https://arxiv.org/abs/2608.11749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morphology-constrained and multi-task learning for data-efficient identification of oversized lumps in the crushing process](https://doi.org/10.1016/j.mineng.2026.111178) | 2026 | Minerals Engineering | — | — | Metadata verified | metadata_api |
 | [Motor compound fault diagnosis using an attention-based cross-talk architecture](https://arxiv.org/abs/2610.25893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSS-Trans-Net: Multitask semi-supervised learning with transformer-based network for breast cancer diagnosis in ultrasound scans](https://arxiv.org/abs/2612.33036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mtb-MTAP: A Multitask Learning Framework for Predicting Minimum Inhibitory Concentration and Target-Specific Activity of Compounds against Mycobacterium tuberculosis](https://doi.org/10.1021/acs.jcim.6c02906) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | metadata_api |
 | [MTLiquid: Enabling Efficient Multi-Task Learning using Liquid Neural Networks for Lightweight Healthcare Monitoring Systems](https://arxiv.org/abs/2609.33232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity](https://arxiv.org/abs/2611.30648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [PaGNet: A Panel-Aware GBDT--Neural Network for Multi-Target Corporate Tax Avoidance Proxy Forecasting](https://arxiv.org/abs/2609.20177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient Quantum Multi-task Learning](https://arxiv.org/abs/2604.13560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring](https://doi.org/10.1109/icme66108.2026.11791938) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PCOV-KWS: Multi-task Learning for Personalized Customizable Open Vocabulary Keyword Spotting](https://arxiv.org/abs/2603.18023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEML: Parameter-efficient Multi-Task Learning with Optimized Continuous Prompts](https://arxiv.org/abs/2605.14055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PromptShift-CRC: What Drift-Aware Weighting Adds to Online Conformal Risk Control for Foundation Models](https://arxiv.org/abs/2606.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Provable Subspace Identification of Nonlinear Multi-view CCA](https://arxiv.org/abs/2602.23785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PSF-CGDN mitigates spatially variant blur in magnetic focusing pulse-dilation framing camera](https://doi.org/10.1063/5.0356066) | 2026 | Applied Physics Letters | — | — | Metadata verified | metadata_api |
+| [QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment](https://arxiv.org/abs/2612.34418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality-Ensured In-Situ Process Monitoring with Deep Canonical Correlation Analysis](https://doi.org/10.1080/00401706.2026.2719486) | 2026 | Technometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum entanglement provides a competitive advantage in adversarial games](https://arxiv.org/abs/2603.10289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Parameterized Self-Attention Network for Image Classification](https://arxiv.org/abs/2605.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Correlation between X-ray and gamma data of Swift measurements](https://doi.org/10.14311/ap.2025.65.0092) | 2025 | Acta Polytechnica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Species Data Integration for Enhanced Layer Segmentation in Kidney Pathology](https://doi.org/10.1117/12.3047337) | 2025 | Medical Imaging : Digital and Computational Pathology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoupled Functional Evaluation of Autonomous Driving Models via Feature Map Quality Scoring](https://arxiv.org/abs/2508.07552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning Architectures for Code-Modulated Visual Evoked Potentials Detection](https://arxiv.org/abs/2511.21940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentiable NMS via Sinkhorn Matching for End-to-End Fabric Defect Detection](https://arxiv.org/abs/2505.07040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dimensionality Reduction Techniques for Statistical Inference in Cosmology](https://doi.org/10.1103/physrevd.111.063523) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

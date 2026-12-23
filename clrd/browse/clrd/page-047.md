@@ -4,9 +4,37 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Experience-driven formation of parts-based representations in a model of layered visual memory](https://doi.org/10.3389/neuro.10.015.2009) | 2009 | Frontiers in Computational Neuroscience | — | — | Metadata verified | metadata_api |
+| [On the Optimal Convergence Probability of Univariate Estimation of Distribution Algorithms](https://arxiv.org/abs/0901.0597) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Optimal multiple stopping time problem](https://arxiv.org/abs/0910.2788) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The Revolution in Astronomy Education: Data Science for the Masses](https://arxiv.org/abs/0909.3895) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Principles of Lifelong Learning for Predictive User Modeling](http://link.springer.com/10.1007/978-3-540-73078-1_7) | 2009 | User Modeling | — | — | Candidate | curated_label |
+| [How to grow a bubble: A model of myopic adapting agents](https://arxiv.org/abs/0806.2989) | 2008 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Adaptive Strategy for the Classification of G-Protein Coupled Receptors](https://arxiv.org/abs/0704.3453) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A simple spontaneously active Hebbian learning model: homeostasis of activity and connectivity, and consequences for learning and epileptogenesis](https://doi.org/10.1103/physreve.76.041909) | 2007 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Evolving Classifiers: Methods for Incremental Learning](https://arxiv.org/abs/0709.3965) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning to Bluff](https://arxiv.org/abs/0705.0693) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Line Condition Monitoring using Computational Intelligence](https://arxiv.org/abs/0705.2310) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalability and Optimisation of a Committee of Agents Using Genetic Algorithm](https://arxiv.org/abs/0705.1757) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Arbitrage in Fractal Modulated Markets When the Volatility is Stochastic](https://arxiv.org/abs/cs/0501054) | 2005 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Response Variability Increases Neural Network Robustness to Synaptic Noise](https://arxiv.org/abs/q-bio/0510036) | 2005 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bayesian Treatment of Incomplete Discrete Data applied to Mutual Information and Feature Selection](https://arxiv.org/abs/cs/0306126) | 2003 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [openDaVE - a data visualisation and transformation framework](https://arxiv.org/abs/cond-mat/0210429) | 2002 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robust Feature Selection by Mutual Information Distributions](https://arxiv.org/abs/cs/0206006) | 2002 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preventing Catastrophic Interference in  MultipleSequence Learning Using Coupled Reverberating Elman Networks](http://leadserv.u-bourgogne.fr/IMG/pdf/CogSci2002.Rsrn.pdf) | 2002 | Proceedings of the 24th Annual Conference of the Cognitive Science Society | — | — | Candidate | curated_label |
+| [The Organization of Behavior: A Neuropsychological Theory](https://www.amazon.com/Organization-Behavior-Neuropsychological-Theory/dp/0805843000) | 2002 | Lawrence Erlbaum | — | — | Candidate | curated_label |
+| [Storage Capacity of the Tilinglike Learning Algorithm](https://arxiv.org/abs/cond-mat/0008162) | 2000 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Negative Transfer Errors in Sequential Cognitive Skills: Strong-but-wrong Sequence Application.](http://doi.apa.org/getdoi.cfm?doi=10.1037/0278-7393.26.3.601) | 2000 | Journal of Experimental Psychology: Learning, Memory, and Cognition | — | — | Candidate | curated_label |
+| [Synaptic Plasticity: Taming the Beast](https://www.nature.com/articles/nn1100_1178) | 2000 | Nature Neuroscience | — | — | Candidate | curated_label |
+| [Catastrophic forgetting in connectionist networks](https://doi.org/10.1016/s1364-6613%2899%2901294-2) | 1999 | Trends in Cognitive Sciences | — | — | Metadata verified | metadata_api |
+| [Using Pseudo-Recurrent Connectionist Networks to Solve the Problem of Sequential Learning](http://leadserv.u-bourgogne.fr/IMG/pdf/psdnet1.pdf) | 1997 | Proceedings of the 19th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
+| [MBT: A Memory-Based Part of Speech Tagger-Generator](https://arxiv.org/abs/cmp-lg/9607012) | 1996 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Explanation-Based Neural Network Learning: A Lifelong Learning Approach](https://www.springer.com/gp/book/9780792397168) | 1996 | Springer | — | — | Candidate | curated_label |
+| [Continual Learning in Reinforcement Environments](https://www.cs.utexas.edu/) | 1994 | University of Texas | — | — | Candidate | curated_label |
+| [Catastrophic Forgetting in Neural Networks: The Role of Rehearsal Mechanisms](https://doi.org/10.1109/annes.1993.323080) | 1993 | Proceedings  The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems | — | — | Metadata verified | metadata_api |
 | [Using Semi-Distributed Representations to Overcome Catastrophic Forgetting in Connectionist Networks](https://www.aaai.org/Papers/Symposia/Spring/1993/SS-93-06/SS93-06-007.pdf) | 1991 | In Proceedings of the 13th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
 | [Connectionist Models of Recognition Memory: Constraints Imposed by Learning and Forgetting Functions](https://europepmc.org/article/MED/2186426) | 1990 | Unknown | — | — | Candidate | — |
-| [Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0079742108605368) | 1989 | Unknown | — | — | Candidate | — |
+| [Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem](https://doi.org/10.1016/s0079-7421%2808%2960536-8) | 1989 | Psychology of Learning and Motivation | — | — | Metadata verified | metadata_api |
 | [The ART of Adaptive Pattern Recognition by a Self-Organizing Neural Network](https://ieeexplore.ieee.org/document/33) | 1988 | Computer | — | — | Candidate | curated_label |
 | [How Does a Brain Build a Cognitive Code?](https://psycnet.apa.org/record/1980-06768-001) | 1980 | Psychological Review | — | — | Candidate | curated_label |
 | [&#91;&#42;&#42;ACL&#x27;25 Workshop&#42;&#42;&#93; Temporal information retrieval via time-specifier model merging](https://aclanthology.org/2025.knowllm-1.1) | Unknown | Unknown | — | — | Candidate | — |

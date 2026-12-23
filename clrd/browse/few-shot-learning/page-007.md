@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [O$^3$Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation](https://arxiv.org/abs/2509.06233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Object-Centric Cropping for Visual Few-Shot Classification](https://arxiv.org/abs/2508.00218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Chip Learning via Transformer In-Context Learning](https://doi.org/10.1109/aicas64808.2025.11173092) | 2025 | IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning](https://arxiv.org/abs/2501.16720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Comparative Analysis of Resource-Efficient CNN Architectures for Brain Tumor Classification](https://doi.org/10.1109/iccit64611.2024.11021970) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Composing Diffusion Policies for Few-shot Learning of Movement Trajectories](https://arxiv.org/abs/2410.17479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Compressing Lengthy Context With UltraGist](https://arxiv.org/abs/2405.16635) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consistency Based Weakly Self-Supervised Learning for Human Activity Recognition with Wearables](https://arxiv.org/abs/2408.07282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A General Upper Bound for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.01409) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Adversarial Perturbation Oriented Domain Adaptation Approach for Semantic Segmentation](https://arxiv.org/abs/1912.08954) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Novel Unsupervised Camera-aware Domain Adaptation Framework for Person Re-identification](https://arxiv.org/abs/1904.03425) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A review of domain adaptation without target labels](https://doi.org/10.1109/tpami.2019.2945942) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bayesian Uncertainty Matching for Unsupervised Domain Adaptation](https://arxiv.org/abs/1906.09693) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Neural Network Robustness to Common Corruptions and Perturbations](https://arxiv.org/abs/1903.12261) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Butterfly: One-step Approach towards Wildly Unsupervised Domain Adaptation](https://arxiv.org/abs/1905.07720) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CANU-ReID: A Conditional Adversarial Network for Unsupervised person Re-IDentification](https://arxiv.org/abs/1904.01308) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Can You Trust Your Model&#x27;s Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/abs/1906.02530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Class-Conditional Domain Adaptation on Semantic Segmentation](https://arxiv.org/abs/1911.11981) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class-imbalanced Domain Adaptation: An Empirical Odyssey](https://arxiv.org/abs/1910.10320) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastively Smoothed Class Alignment for Unsupervised Domain Adaptation](https://arxiv.org/abs/1909.05288) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Correlation-aware Adversarial Domain Adaptation and Generalization](https://arxiv.org/abs/1911.12983) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CUDA: Contradistinguisher for Unsupervised Domain Adaptation](https://doi.org/10.1109/icdm.2019.00012) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum based Dropout Discriminator for Domain Adaptation](https://arxiv.org/abs/1907.10628) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum Self-Paced Learning for Cross-Domain Object Detection](https://arxiv.org/abs/1911.06849) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,8 +204,3 @@
 | [Opposite Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Prior-based Domain Adaptive Object Detection for Adverse Weather Conditions](https://arxiv.org/abs/1912.00070) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Reducing Domain Gap via Style-Agnostic Networks](https://arxiv.org/abs/1910.11645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SAfE: Self-Attention Based Unsupervised Road Safety Classification in Hazardous Environments](https://arxiv.org/abs/2012.08939) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Transferable Representation Learning with Deep Adaptation Networks](https://ieeexplore.ieee.org/document/8454781) | Unknown | Unknown | — | — | Candidate | — |
-| [Unsupervised Video Domain Adaptation: A Disentanglement Perspective](https://arxiv.org/abs/2208.07365) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Visual Domain Adaptation by Consensus-based Transfer to Intermediate Domain](https://aaai.org/Papers/AAAI/2020GB/AAAI-ChoiJ.3612.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [What Can Be Transferred: Unsupervised Domain Adaptation for Endoscopic Lesions Segmentation](http://openaccess.thecvf.com/content_CVPR_2020/papers/Dong_What_Can_Be_Transferred_Unsupervised_Domain_Adaptation_for_Endoscopic_Lesions_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |

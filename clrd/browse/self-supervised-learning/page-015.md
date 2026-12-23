@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Image Representations by Completing Damaged Jigsaw Puzzles](https://arxiv.org/abs/1802.01880) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Long-Range Perception Using Self-Supervision from Short-Range Sensors and Odometry](https://arxiv.org/abs/1809.07207) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Synergies between Pushing and Grasping with Self-supervised Deep Reinforcement Learning](https://arxiv.org/abs/1803.09956) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Making Sense of Vision and Touch: Self-Supervised Learning of Multimodal Representations for Contact-Rich Tasks](https://arxiv.org/abs/1810.10191) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/abs/1807.03748) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning](https://arxiv.org/abs/1810.03043) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Feature Learning by Learning to Spot Artifacts](https://arxiv.org/abs/1806.05024) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Learning of Geometrically Stable Features Through Probabilistic Introspection](https://arxiv.org/abs/1804.01552) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Video Representation Learning with Space-Time Cubic Puzzles](https://arxiv.org/abs/1811.09795) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State Representation Learning for Control: An Overview](https://doi.org/10.1016/j.neunet.2018.07.006) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Feature Learning via Non-Parametric Instance-level Discrimination](https://arxiv.org/abs/1805.01978) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CASSL: Curriculum Accelerated Self-Supervised Learning](https://arxiv.org/abs/1708.01354) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Colorization as a Proxy Task for Visual Understanding](https://arxiv.org/abs/1703.04044) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining Self-Supervised Learning and Imitation for Vision-Based Rope Manipulation](https://arxiv.org/abs/1703.02018) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Self-supervised Multi-task Feature Learning using Synthetic Imagery](https://arxiv.org/abs/1711.09082) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepPermNet: Visual Permutation Learning](https://arxiv.org/abs/1704.02729) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-Aware Learning of Maps for Camera Localization](https://arxiv.org/abs/1712.03342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improvements to context based self-supervised learning](https://doi.org/10.1109/cvpr.2018.00973) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Fly by Crashing](https://arxiv.org/abs/1704.05588) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Look, Listen and Learn](https://arxiv.org/abs/1705.08168) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Machine Learning: A Survey and Taxonomy](https://arxiv.org/abs/1705.09406) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Learning by Learning to Count](https://arxiv.org/abs/1708.06734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Deep Reinforcement Learning with Generalized Computation Graphs for Robot Navigation](https://arxiv.org/abs/1709.10489) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised learning of visual features through embedding images into text topic spaces](https://arxiv.org/abs/1705.08631) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Visual Planning with Temporal Skip Connections](https://arxiv.org/abs/1710.05268) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -63,6 +63,7 @@
 | [CDC-OIL: Class-Domain Coupled Online Incremental Learning](https://openreview.net/forum?id=pVTpdiMBIp) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning](https://proceedings.mlr.press/v306/yan26y.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [CHEEM:Continual Learning by Reuse, New, Adapt and Skip A Hierarchical Exploration-Exploitation Approach](https://doi.org/10.1109/cvpr54509.2026.02339) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/528f0a943a54903939e77509f874d8e8-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Class-Domain Incremental Learning with Extensible Multi-Center Modeling](https://openreview.net/forum?id=L7nQuDA3fX) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [Class-incremental continual learning with many tasks](https://openreview.net/forum?id=wrtb2n0nQg) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls](https://proceedings.mlr.press/v306/jiang26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LANGUAGE-AWARE COMPLEMENTARY DECOMPOSITION FOR EXEMPLAR-FREE DOMAIN- INCREMENTAL LEARNING](https://openreview.net/forum?id=3rYEcqAt5c) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Large Language Models Explore by Latent Distilling](https://proceedings.mlr.press/v306/zeng26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Latent-LoRA: Compact Latent-Space Adapters with Gradient-Free Routing for Continual Learning](https://doi.org/10.18653/2026.findings-emnlp.1390) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |

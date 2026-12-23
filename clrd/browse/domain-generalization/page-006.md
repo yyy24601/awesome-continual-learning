@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RSI-Anything: Unlocking Recursive Self-Improvement with World Models](https://arxiv.org/abs/2610.13912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving](https://arxiv.org/abs/2611.14949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing](https://arxiv.org/abs/2607.01748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RT-SDGOD: Real-Time Single-Domain Generalized Object Detection](https://arxiv.org/abs/2606.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rural Readiness: Domain Generalization with Adversarially Chosen Domains](https://arxiv.org/abs/2610.40468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S2Aligner: Pair-Efficient and Transferable Pre-Training for Sparse Text-Attributed Graphs](https://arxiv.org/abs/2605.18579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S^2tory: Story Spine Distillation for Movie Script Summarization](https://arxiv.org/abs/2605.03244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S3-CoT: Self-Sampled Succinct Reasoning Enables Efficient Chain-of-Thought LLMs](https://arxiv.org/abs/2602.01982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM2Matting: Generalized Image and Video Matting](https://arxiv.org/abs/2606.27339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SARIF: Segment Anything for Robust Image Forensics](https://arxiv.org/abs/2606.21108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +80,7 @@
 | [Structure-agnostic Causal Representation Learning](https://arxiv.org/abs/2610.00968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure as Computation: Developmental Generation of Minimal Neural Circuits](https://arxiv.org/abs/2604.15143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stylizing ViT: Anatomy-Preserving Instance Style Transfer for Domain Generalization](https://doi.org/10.1109/isbi61048.2026.11515498) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Supplementary Material for &quot;Structured Symptom Knowledge as Semantic Anchors for Source-Only Domain Generalization in Plant Disease Recognition&quot;](https://doi.org/10.5281/zenodo.25533001) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge](https://arxiv.org/abs/2604.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Cardiac MRI Image Generation using Deep Generative Models](https://arxiv.org/abs/2603.24764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [WED-Net: A Weather-Effect Disentanglement Network with Causal Augmentation for Urban Flow Prediction](https://doi.org/10.1145/3774904.3793059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Are Adversaries Doing? Automating Tactics, Techniques, and Procedures Extraction: A Systematic Review](https://arxiv.org/abs/2604.02377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Claim Verification Datasets Actually Test? A Reasoning Trace Analysis](https://arxiv.org/abs/2604.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Do Deepfake Audio Detectors Hear? From Self-Supervised Models to Audio LLMs](https://arxiv.org/abs/2610.17617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance](https://arxiv.org/abs/2612.27768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [What Limits Recursive Reasoning Models: Optimization, Architecture and Test-Time Scaling](https://arxiv.org/abs/2609.39967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Limits Thermal Infrared Drone Detection? A Cross-Dataset Benchmark Analysis](https://arxiv.org/abs/2611.16724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work](https://arxiv.org/abs/2611.09730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When and Why LLM Causal Priors Help: Closed-Loop Prior Selection for Amortized Causal Inference](https://arxiv.org/abs/2609.06941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Answers Stray from Questions: Hallucination Detection via Question-Answer Orthogonal Decomposition](https://arxiv.org/abs/2605.14449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift](https://arxiv.org/abs/2602.14161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR](https://arxiv.org/abs/2611.41510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

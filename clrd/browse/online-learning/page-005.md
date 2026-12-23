@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Learning of Kalman Filtering: From Output to State Estimation](https://arxiv.org/abs/2603.27159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Online learning of quantum states under structure](https://arxiv.org/abs/2608.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Robust Legged Odometry with Minimal Exteroceptive Supervision](https://arxiv.org/abs/2606.21669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Scale Parameters in Score-Driven Filters](https://arxiv.org/abs/2608.09218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of smooth functions on $\mathbb{R}$](https://arxiv.org/abs/2604.03525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Strategic Defense against Ecological Adversaries under Partial Observability with Semi-Bandit Feedback](https://arxiv.org/abs/2603.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of subgrid-scale models for quasi-geostrophic turbulence in planetary interiors](https://doi.org/10.1103/lcd6-p52d) | 2026 | Physical Review Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning on Hidden-Convex Losses via Algorithmic Equivalence: Optimal Regret, Geometric Barrier, and Bandit Feedback](https://arxiv.org/abs/2605.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning Platform with Ranking System and AI Chatbot](https://periodical.uthm.edu.my/index.php/aitcs/article/view/20492) | 2026 | Applied Information Technology And Computer Science | — | — | Metadata verified | metadata_api |
@@ -22,6 +29,7 @@
 | [Online monotone density estimation and log-optimal calibration](https://arxiv.org/abs/2602.08927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Nonstochastic Prediction: Logarithmic Regret via Predictive Online Least Squares](https://arxiv.org/abs/2605.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization for Controlling HVAC Systems](https://arxiv.org/abs/2611.07777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints](https://arxiv.org/abs/2612.33280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Online Optimization of a Medium Voltage Dual Active Bridge](https://doi.org/10.5445/ir/1000200092) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
 | [Online Optimization of Difference-of-Convex Compositions with Smooth Mappings](https://arxiv.org/abs/2607.19553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online optimization of electric heating power for active thermal stress control in thick-walled pressure components](https://doi.org/10.1016/j.applthermaleng.2026.134390) | 2026 | Applied Thermal Engineering | — | — | Metadata verified | metadata_api |
@@ -53,6 +61,7 @@
 | [Operator Neural Jump ODEs: $L^2$-optimal prediction in function spaces](https://arxiv.org/abs/2607.23110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operator Splitting Methods with Online Scaling](https://arxiv.org/abs/2609.10732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Alternating Regret for Online Learning and Games](https://arxiv.org/abs/2608.24731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal and Dimension Free Regret For Multi-Index Bandits](https://arxiv.org/abs/2612.34438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Exploration of New Products under Assortment Decisions](https://arxiv.org/abs/2604.18800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Gap-Dependent Regret for Private Stochastic Decision-Theoretic Online Learning](https://arxiv.org/abs/2605.29148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Learning-Augmented Algorithm for Online Bidding](https://arxiv.org/abs/2605.07349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](https://arxiv.org/abs/2612.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning](https://arxiv.org/abs/2605.07977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Bandit Learning for $k$-of-$n$ Sequential Testing](https://arxiv.org/abs/2612.22510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sensor Drift Compensation via Olfactory system and Reservoir Computing](https://arxiv.org/abs/2608.24288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Probability Assignment against Smoothed Adversaries with Unknown Base Measure](https://arxiv.org/abs/2611.25514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEVI: Safe Evidential Real-World Reinforcement Learning](https://doi.org/10.1109/lra.2026.3746125) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sharp Minimax Regret for General Classes with Unbounded Weights](https://arxiv.org/abs/2612.12938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Root Anti-Concentration via Projective Incidence and Ordered Root Laws](https://arxiv.org/abs/2608.01670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shift from offline to online learning definitively reveals age-related changes in sequential learning.](https://doi.org/10.1037/xlm0001678) | 2026 | Journal of Experimental Psychology Learning Memory and Cognition | — | — | Metadata verified | metadata_api |
-| [Shifting Modalities, Evolving Relationships: A Qualitative Inquiry into Undergraduate ESL Learners’ Perceptions of Rapport in English Communication](https://doi.org/10.24093/awej/vol17no4.32) | 2026 | Arab World English Journal | — | — | Metadata verified | metadata_api |
-| [Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs](https://doi.org/10.1109/ets69887.2026.11592023) | 2026 | IEEE European Test Symposium (ETS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Short-Term Forecasting of Energy Production and Consumption Using Extreme Learning Machine: A Comprehensive MIMO based ELM Approach](https://doi.org/10.1016/j.apenergy.2026.127599) | 2026 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

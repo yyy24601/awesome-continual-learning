@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PID-Guided Partial Alignment for Multimodal Decentralized Federated Learning](https://arxiv.org/abs/2601.10012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Population-Based Multi-Objective Training of Discriminators for Semi-Supervised GANs](https://doi.org/10.1109/flics70075.2026.11621885) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -105,11 +109,13 @@
 | [Some properties of sets, functions, and multi-objective optimization problems using p-convexity](https://doi.org/10.1080/02331934.2026.2695730) | 2026 | Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source Code and Simulation Results for Noise-Exposure- and Energy-Aware Truck–Drone Delivery (NE-TMCD) Optimization](https://doi.org/10.17632/dp3zmkht7p) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Sparse Phase Ansatzes for Resource-Efficient Qudit State Preparation via the SNAP-Displacement Protocol](https://arxiv.org/abs/2603.12203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Context Sensitivity after RLVR in Small Vision-Language Models](https://arxiv.org/abs/2612.32788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpatialPC: Deep Computation with Sublinear Local Credit Propagation](https://arxiv.org/abs/2610.36139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Continual Federated Learning for Agentic Multi-UAV Edge Networks: Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2601.21861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Robustness of Temporal Logic Tasks using Multi-Objective Reasoning](https://arxiv.org/abs/2603.29868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Gradient Surgery for Domain-Generalizable Dataset Distillation](https://arxiv.org/abs/2605.18836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer](https://arxiv.org/abs/2611.14929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sphere-WM: Curved World Models with Riemannian Latent Planning and Zero-Gradient Surgery for Action-JEPAs](https://doi.org/10.5281/zenodo.25522652) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Split-parameter federated learning for threat detection across heterogeneous security infrastructures](https://doi.org/10.1007/s43926-026-00520-6) | 2026 | Discover Internet of Things | — | — | Metadata verified | metadata_api |
 | [SSP-Bench: A Hybrid Data Generation Framework for Safety, Security, and Privacy Evaluation](https://arxiv.org/abs/2609.25352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and Budget-Feasible Coalition Formation for Clustered Federated Learning: A Hedonic Potential-Game Approach](https://arxiv.org/abs/2607.26788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Watermark Basins: Black-Box Detection of Distilled LLMs](https://arxiv.org/abs/2610.37266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wear and sealing performance of novel PLUS seals: effect of surface grooving](https://doi.org/10.1108/ilt-03-2026-0132) | 2026 | Industrial Lubrication and Tribology | — | — | Metadata verified | metadata_api |
 | [When Data Imbalance Helps: Robust Generalization Through Shortcut Saturation](https://arxiv.org/abs/2607.10116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning](https://arxiv.org/abs/2607.25593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents](https://arxiv.org/abs/2611.34154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Rewards Disagree: Reward Weighting for Token-Efficient Video Reasoning](https://arxiv.org/abs/2604.04415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When the implementation matters more than the algorithm: NSGA-II and other multi-objective optimizers in engineering design tools](https://arxiv.org/abs/2610.22397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which and When to Admit: Gradient Admission for Data-Centric Small Language Model Finetuning](https://arxiv.org/abs/2610.07553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training](https://arxiv.org/abs/2610.17285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

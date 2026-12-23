@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning](https://arxiv.org/abs/2501.12296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning-Enhanced Domain-Adaptive Pretraining of Multimodal Large Language Models for Short Video Content Governance](https://doi.org/10.18653/v1/2025.emnlp-industry.77) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning Language Models for Root Cause Analysis in 5G Wireless Networks](https://arxiv.org/abs/2507.21974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent advancements in the tau reconstruction and identification techniques in CMS](https://arxiv.org/abs/2512.07387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in Medical Imaging Segmentation: A Survey](https://arxiv.org/abs/2505.09274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reducing Domain Gap with Diffusion-Based Domain Adaptation for Cell Counting](https://arxiv.org/abs/2512.11763) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reflections from Research Roundtables at the Conference on Health, Inference, and Learning (CHIL) 2025](https://arxiv.org/abs/2510.15217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rein++: Efficient Generalization and Adaptation for Semantic Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforced Information Retrieval](https://arxiv.org/abs/2502.11562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning for Unsupervised Domain Adaptation in Spatio-Temporal Echocardiography Segmentation](https://arxiv.org/abs/2510.14244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RemInD: Remembering Anatomical Variations for Interpretable Domain Adaptive Medical Image Segmentation](https://arxiv.org/abs/2502.10887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remining Hard Negatives for Generative Pseudo Labeled Domain Adaptation](https://arxiv.org/abs/2501.14434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replay to Remember: Retaining Domain Knowledge in Streaming Language Models](https://arxiv.org/abs/2504.17780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generalizable Infrared Small Target Detection: A Real-scene Benchmark and Cross-view Representation Learning](https://arxiv.org/abs/2504.16487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Graph Domain Adaptation: A Spectral Contrastive Perspective](https://doi.org/10.1007/978-3-032-06106-5_26) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Underwater Monocular Metric Depth Estimation: Real-World Benchmarks and Synthetic Fine-Tuning with Vision Foundation Models](https://arxiv.org/abs/2507.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook](https://arxiv.org/abs/2502.20067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2508.08660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified modality separation: A vision-language framework for unsupervised domain adaptation](https://arxiv.org/abs/2508.04987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Modeling Language Code Generation from Diagram Images Using Multimodal Large Language Models](https://doi.org/10.1016/j.mlwa.2025.100660) | 2025 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [UniTrans: A Unified Vertical Federated Knowledge Transfer Framework for Enhancing Cross-Hospital Collaboration](https://arxiv.org/abs/2501.11388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Domain Adaptation Benchmark for Time Series Data Representation](https://doi.org/10.23919/eusipco63237.2025.11226069) | 2025 | 33rd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unleashing the Potential of Large Language Models for Text-to-Image Generation through Autoregressive Representation Alignment](https://arxiv.org/abs/2503.07334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unleashing the Power of Intermediate Domains for Mixed Domain Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2505.24567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unpaired Image-to-Image Translation for Segmentation and Signal Unmixing](https://arxiv.org/abs/2505.20746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Class Generation to Expand Semantic Segmentation Datasets](https://arxiv.org/abs/2501.02264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised cross condition bearing fault diagnosis method based on dynamic joint distribution](https://doi.org/10.1088/2631-8695/ae2dc7) | 2025 | Engineering Research Express | — | — | Metadata verified | metadata_api |
-| [Unsupervised Cross-Domain 3D Human Pose Estimation via Pseudo-Label-Guided Global Transforms](https://doi.org/10.1109/tcsvt.2025.3610066) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Defect Detection for Surgical Instruments](https://arxiv.org/abs/2509.21561) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation for 3D LiDAR Semantic Segmentation Using Contrastive Learning and Multi-Model Pseudo Labeling](https://doi.org/10.24407/kxp:1928486487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

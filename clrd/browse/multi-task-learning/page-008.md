@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Function Name Prediction using Votes-Based Name Tokenization and Multi-Task Learning](https://doi.org/10.1145/3660782) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Modal Fusion by Alignment and Label Matching for Multimodal Emotion Recognition](https://arxiv.org/abs/2408.09438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Romanian Offensive Language Detection through Knowledge Distillation, Multi-Task Learning, and Data Augmentation](https://doi.org/10.1007/978-3-031-70239-6_22) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESALE: Enhancing Code-Summary Alignment Learning for Source Code Summarization](https://arxiv.org/abs/2407.01646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoSampling: A Granular Ball-based Evolutionary Hybrid Sampling with Knowledge Transfer for Imbalanced Learning](https://arxiv.org/abs/2412.10461) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EXCGEC: A Benchmark for Edit-Wise Explainable Chinese Grammatical Error Correction](https://arxiv.org/abs/2407.00924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Open-Set Video-based Facial Expression Recognition with Human Expression-sensitive Prompting](https://arxiv.org/abs/2404.17100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Federated Multitask Learning in Mobile Edge Networks: A Hybrid Client Selection and Model Aggregation Approach](https://arxiv.org/abs/2407.09219) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Dense Visual Predictions Through Multi-Task Coherence and Prioritization](https://arxiv.org/abs/2412.03179) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Large Language Models with an Enhanced LoRA Fine-Tuning Algorithm for Efficiency and Robustness in NLP Tasks](https://arxiv.org/abs/2412.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Multi-Task Learning for Accurate Spacecraft Pose Estimation](https://doi.org/10.5281/zenodo.13885500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Multi-Task Learning for Enhanced Performance in Large Language Models](https://arxiv.org/abs/2412.06249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

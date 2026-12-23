@@ -7,6 +7,7 @@
 | [Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning](https://doi.org/10.18653/v1/2026.findings-acl.1700) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Golden Goose: A Simple Trick to Synthesize Unlimited RLVR Tasks from Unverifiable Internet Text](https://proceedings.mlr.press/v306/lu26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Good SFT Optimizes for SFT, Better SFT Prepares for Reinforcement Learning](https://proceedings.mlr.press/v306/zhang26hd.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning](https://proceedings.mlr.press/v306/zhang26bc.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Gradient Regularization Mitigates Reward Hacking in Reinforcement Learning from Human Feedback and Verifiable Rewards](https://proceedings.mlr.press/v306/ackermann26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph-GRPO: Stabilizing Multi-Agent Topology Learning via Group Relative Policy Optimization](https://doi.org/10.18653/v1/2026.findings-acl.1010) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Reasoning Paradigm: Structured and Symbolic Reasoning with Topology-Aware Reinforcement Learning for Large Language Models](https://doi.org/10.18653/v1/2026.acl-long.1660) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Reinforcement-aware Knowledge Distillation for LLM Reasoning](https://proceedings.mlr.press/v306/zhang26bw.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reinforcement Learning for Active Perception in Autonomous Navigation](https://doi.org/10.1109/icra57385.2026.11696308) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement learning for path integrals in quantum statistical physics](https://doi.org/10.1145/3770855.3819014) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reinforcement Learning via Self-Distillation](https://proceedings.mlr.press/v306/hubotter26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

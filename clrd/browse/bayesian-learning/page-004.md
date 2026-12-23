@@ -4,11 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Structured Dimension-Matching Variational Transdimensional Inference](https://arxiv.org/abs/2608.05607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Nonparametric Variational Inference for Dependent Latent Modeling](https://arxiv.org/abs/2606.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured SIR: Efficient and Expressive Importance-Weighted Inference for High-Dimensional Image Registration](https://arxiv.org/abs/2603.17415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Study of Randomness in Quantum Random Number Generator using Bayesian Neural Networks](https://doi.org/10.1109/jqe.2026.3762078) | 2026 | IEEE Journal of Quantum Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Surprisal-Rényi Free Energy](https://arxiv.org/abs/2603.03405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SVI-DAG: A Structured Variational Inference Approach to Bayesian Causal Discovery](https://arxiv.org/abs/2608.04930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SVISS: Variational inference for two-mode switching diffusions with marginal-compatible generators](https://doi.org/10.5281/zenodo.25457387) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Symmetry Guarantees Statistic Recovery in Variational Inference](https://arxiv.org/abs/2604.18310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The balance between feature learning and collapse in dynamical systems-based generative models](https://arxiv.org/abs/2611.12156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bayesian Gaussian Process Latent Variable Model for Spatio-Temporal Stream Networks](https://arxiv.org/abs/2605.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry](https://arxiv.org/abs/2612.34472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -18,6 +24,7 @@
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Fluid Kernel Renormalization: Condensation of Hidden Units in Bayesian Neural Networks](https://arxiv.org/abs/2612.35680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ultra Low-Power, Lightweight, Probabilistic RSS-Based Path Reconstruction: A System for Landscape-Scale Bee Tracking](https://arxiv.org/abs/2608.27152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Diffusion Variational Inversion via Principled Posterior Matching](https://arxiv.org/abs/2605.25042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Distributed Image Semantic Communication via Nonlinear Transform Coding](https://arxiv.org/abs/2506.07391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Aware Probability Sampling for Hybrid Quantum Systems using Bayesian Optimization](https://arxiv.org/abs/2510.00145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doubly Adaptive Importance Sampling](https://doi.org/10.1080/10618600.2025.2530048) | 2025 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Downlink Channel Estimation for mmWave Systems with Impulsive Interference](https://arxiv.org/abs/2511.02291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge-Fog Computing-Enabled EEG Data Compression via Asymmetrical Variational Discrete Cosine Transform Network](https://arxiv.org/abs/2503.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient RF Passive Components Modeling with Bayesian Online Learning and Uncertainty Aware Sampling](https://arxiv.org/abs/2511.15125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Training of Neural SDEs Using Stochastic Optimal Control](https://doi.org/10.14428/esann/2025.es2025-182) | 2025 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Transformed Gaussian Process State-Space Models for Non-Stationary High-Dimensional Dynamical Systems](https://arxiv.org/abs/2503.18309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emulating compact binary population synthesis simulations with uncertainty quantification and model comparison using Bayesian normalizing flows](https://arxiv.org/abs/2506.05657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling low-power massive MIMO with ternary ADCs for AIoT sensing](https://doi.org/10.1145/3722220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

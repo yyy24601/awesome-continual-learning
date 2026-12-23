@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Modeling of Sparse Longitudinal Data and Functional Snippets With Stochastic Differential Equations](https://arxiv.org/abs/2306.10221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effectiveness of Constant Stepsize in Markovian LSA and Statistical Inference](https://arxiv.org/abs/2312.10894) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient estimation of structural VARs with higher-order moments](https://arxiv.org/abs/2310.08173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electromagnetic Information Theory-Based Statistical Channel Model for Improved Channel Estimation](https://arxiv.org/abs/2310.12446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ellipsoid fitting up to constant via empirical covariance estimation](https://arxiv.org/abs/2307.10941) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Bayesian High-Dimensional Gaussian Graphical Model Estimation](https://arxiv.org/abs/2308.02713) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions](https://arxiv.org/abs/2301.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Principal Component Analysis for Continuous non-Gaussian, Truncated, and Discrete Functional Data](https://arxiv.org/abs/2306.15084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Automatic Least Squares: Efficiency Gains from Misspecified Heteroscedasticity Models](https://arxiv.org/abs/2304.07331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-dimensional statistical inference for linkage disequilibrium score regression and its cross-ancestry extensions](https://arxiv.org/abs/2306.15779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Estimation of Shortest Path Covariance Matrices](https://arxiv.org/abs/2011.09986) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factor analysis in high dimensional biological data with dependent observations](https://arxiv.org/abs/2009.11134) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast covariance parameter estimation of spatial Gaussian process models using neural networks](https://arxiv.org/abs/2012.15339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Prepivoting for Finite Population Causal Inference](https://doi.org/10.1111/rssb.12439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Self-Concordant Analysis of Frank-Wolfe algorithms](https://arxiv.org/abs/2010.01009) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geodesically parameterized covariance estimation](https://arxiv.org/abs/2001.01805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Globally-centered autocovariances in MCMC](https://arxiv.org/abs/2009.01799) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HSFM-$Σ$nn: Combining a Feedforward Motion Prediction Network and Covariance Prediction](https://arxiv.org/abs/2009.04299) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Limits for the Matrix Tensor Product](https://arxiv.org/abs/2005.11273) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning How to Trade-Off Safety with Agility Using Deep Covariance Estimation for Perception Driven UAV Motion Planning](https://arxiv.org/abs/2012.06410) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

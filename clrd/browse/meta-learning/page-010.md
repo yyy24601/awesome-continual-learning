@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://doi.org/10.1109/issre66568.2025.00018) | 2025 | IEEE 36th International Symposium on Software Reliability Engineering (ISSRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Zero-Shot Visual Deepfake Detection: Can AI Predict and Prevent Fake Content Before It&#x27;s Created?](https://doi.org/10.1561/2000000136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero to Autonomy in Real-Time: Online Adaptation of Dynamics in Unstructured Environments](https://arxiv.org/abs/2509.12516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A2C: A Modular Multi-stage Collaborative Decision Framework for Human-AI Teams](https://arxiv.org/abs/2401.14432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A causal learning approach to in-orbit inertial parameter estimation for multi-payload deployers](https://doi.org/10.52202/078368-0008) | 2024 | IAF Astrodynamics Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning](https://arxiv.org/abs/2402.03017) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey of Convolutions in Deep Learning: Applications, Challenges, and Future Trends](https://doi.org/10.1109/access.2024.3376441) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Cost-Sensitive Meta-Learning Strategy for Fair Provider Exposure in Recommendation](https://arxiv.org/abs/2401.13566) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active learning for efficient annotation in precision agriculture: a use-case on crop-weed semantic segmentation](https://arxiv.org/abs/2404.02580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting Mental Health Prediction Tasks for Cross-lingual Learning via Meta-Training and In-context Learning with Large Language Model](https://arxiv.org/abs/2404.09045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Extrapolative Predictions of Material Properties through Learning to Learn](https://arxiv.org/abs/2404.08657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agnostic Sharpness-Aware Minimization](https://arxiv.org/abs/2406.07107) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Randomized Nonlinear Dictionary Learning Method using Random Vector Functional Link](https://arxiv.org/abs/2402.03833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Towards Graph Contrastive Learning: A Survey and Beyond](https://arxiv.org/abs/2405.11868) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust and Interpretable EMG-based Hand Gesture Recognition using Deep Metric Meta Learning](https://arxiv.org/abs/2404.15360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Physical-world Backdoor Attacks on Lane Detection](https://doi.org/10.1145/3664647.3680766) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards robust prediction of material properties for nuclear reactor design under scarce data -- a study in creep rupture property](https://arxiv.org/abs/2405.17862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Universal Medical Image Registration via Sharpness-Aware Meta-Continual Learning](https://arxiv.org/abs/2406.17575) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformer-based Federated Learning for Multi-Label Remote Sensing Image Classification](https://doi.org/10.1109/igarss53475.2024.10641701) | 2024 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transformers for Supervised Online Continual Learning](https://arxiv.org/abs/2403.01554) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Twin Deformable Point Convolutions for Point Cloud Semantic Segmentation in Remote Sensing Scenes](https://arxiv.org/abs/2405.19735) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Learning of Hybrid Latent Dynamics: A Learn-to-Identify Framework](https://arxiv.org/abs/2403.08194) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using ChatGPT for Science Learning: A Study on Pre-service Teachers&#x27; Lesson Planning](https://doi.org/10.1109/tlt.2024.3401457) | 2024 | IEEE Transactions on Learning Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Vision-Based Hand Gesture Customization from a Single Demonstration](https://doi.org/10.1145/3654777.3676378) | 2024 | Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Vision Superalignment: Weak-to-Strong Generalization for Vision Foundation Models](https://arxiv.org/abs/2402.03749) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Window Stacking Meta-Models for Clinical EEG Classification](https://arxiv.org/abs/2401.10283) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XB-MAML: Learning Expandable Basis Parameters for Effective Meta-Learning with Wide Task Coverage](https://arxiv.org/abs/2403.06768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -82,6 +82,7 @@
 | [AgentTether: Graph-Guided Diagnosis and Runtime Intervention for Reliable LLM Agent Operation](https://arxiv.org/abs/2607.06273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Heterogeneous Temporal Memory Governance Framework for Long-Term LLM Persona Consistency](https://arxiv.org/abs/2605.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Cellular Sheaves with Classifier Attention for Interpretable Weakly-Supervised Pathology Localization](https://arxiv.org/abs/2606.00092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction](https://arxiv.org/abs/2612.32446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amazon and Congo basin BII maps and supporting data (2001-2020)](https://doi.org/10.6084/m9.figshare.35271157) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [A mesoscale damage model for void nucleation and growth in shock loaded microstructure informed by computer vision](https://arxiv.org/abs/2611.19159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modelling and Evaluation Framework for EuroCrops-Driven Sentinel-2 Crop Segmentation](https://arxiv.org/abs/2606.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,6 +127,7 @@
 | [Bug or Noise? Automated Attribution of Quantum Program Failures on Real Hardware](https://arxiv.org/abs/2602.21253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building heterogeneous multistep workflows in automated microscopy: reward design and knowledge transfer for autonomous structure property discovery](https://arxiv.org/abs/2611.11609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAFE-AQI: Coverage-Aware Day-Ahead AQI Forecasting with Early Warning and Conformal Uncertainty in Bangladesh](https://arxiv.org/abs/2611.23815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?](https://arxiv.org/abs/2612.34518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAx-based agricultural machinery design in China and Uzbekistan: a comparative review](https://doi.org/10.35938/ay-2026-4-00015) | 2026 | Agroengineering Solutions | — | — | Metadata verified | metadata_api |
 | [CellPlex: Benchmarking Single-Cell Spatial Proteomics Prediction from H&amp;E](https://arxiv.org/abs/2611.02506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Filtered Reasoning Score: Evaluating Reasoning Quality on a Model&#x27;s Most-Confident Traces](https://arxiv.org/abs/2604.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting](https://arxiv.org/abs/2611.14117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching with Missing Data](https://arxiv.org/abs/2607.28698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Force convergence in Monte Carlo Lyman-alpha radiative transfer](https://arxiv.org/abs/2607.08726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Formalizing Forgetting: Theory of Forgetting for Online Continual Learning](https://arxiv.org/abs/2610.14787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

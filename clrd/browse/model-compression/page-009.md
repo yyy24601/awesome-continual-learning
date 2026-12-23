@@ -4,11 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Actually Makes Correlation-Based SSL Distillation Noise-Robust? A Mechanistic Correction](https://arxiv.org/abs/2610.02823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation](https://arxiv.org/abs/2612.35162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Do Students Learn? A Feature-Level Analysis of Dark Knowledge](https://arxiv.org/abs/2606.03052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Makes High-Magnification Knowledge Transferable? A Study of Cross-Resolution Distillation in Whole-Slide Imaging](https://arxiv.org/abs/2609.36407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Makes Low-Bit Quantization-Aware Training Work for Reasoning LLMs? A Systematic Study](https://arxiv.org/abs/2601.14888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Matters For Safety Alignment?](https://arxiv.org/abs/2601.03868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Survives Distillation? A Mechanistic Interpretability Study of GPT-2 and DistilGPT-2](https://arxiv.org/abs/2610.37157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the Abstention Option Measures: Refusal Loss, Sampling Churn, and Option Capture in Distilled Small Language Models](https://arxiv.org/abs/2607.28639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Bigger Becomes Brittle: Why Compression Hurts More as Language Models Scale](https://arxiv.org/abs/2611.07891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models](https://arxiv.org/abs/2610.23469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Generative Models Act as Simulators](https://arxiv.org/abs/2610.12847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Less Data Favors Smaller Teachers: Rethinking Teacher Capacity and Data Selection for Knowledge Distillation](https://arxiv.org/abs/2609.34489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Pruning Meets Interpretability: Preserving Sparse Autoencoder Robustness in LLMs](https://arxiv.org/abs/2608.25941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Smaller Wins: Dual-Stage Distillation and Pareto-Guided Compression of Liquid Neural Networks for Edge Battery Prognostics](https://arxiv.org/abs/2601.06227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Token Compression Breaks: Structural Pruning vs. Token Reduction for Robust ViT Segmentation under High Compression](https://arxiv.org/abs/2607.02237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Do Legal Factors Live in LLMs?](https://arxiv.org/abs/2610.28799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Where to spend scene tokens in 3D large multimodal models](https://arxiv.org/abs/2612.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule](https://arxiv.org/abs/2612.33771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WIDE: Boosting Adaptive LLM Inference via Token-level Dynamic Width Pruning](https://arxiv.org/abs/2607.28418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width Expansion as a Method for Class Incremental Learning](https://arxiv.org/abs/2609.37702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wireless Physical-Layer Foundation Models: Architectures, Learning Paradigms, Applications, and Deployment](https://arxiv.org/abs/2608.20486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GPT-FT: An Efficient Automated Feature Transformation Using GPT for Sequence Reconstruction and Performance Enhancement](https://arxiv.org/abs/2508.20824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPU-accelerated Multi-relational Parallel Graph Retrieval for Web-scale Recommendations](https://arxiv.org/abs/2502.11490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Adaptive Policy Optimization: Towards Multi-Objective Alignment of Large Language Models](https://arxiv.org/abs/2507.01915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Based Multi-Objective Deep Learning: Algorithms, Theories, Applications, and Beyond](https://arxiv.org/abs/2501.10945) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient Similarity Surgery in Multi-Task Deep Learning](https://arxiv.org/abs/2506.06130) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient Surgery for Safe LLM Fine-Tuning](https://arxiv.org/abs/2508.07172) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Learning of Spectro-Topographical EEG Representations with Gradient Alignment for Brain-Computer Interfaces](https://arxiv.org/abs/2512.07820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Coloring for Multi-Task Learning](https://arxiv.org/abs/2509.16959) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRASP: Guided Residual Adapters with Sample-wise Partitioning](https://arxiv.org/abs/2512.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Radar Code Design for the Joint Optimization of Detection Performance and Measurement Accuracy in Track Maintenance](https://doi.org/10.1109/tsp.2025.3587522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFP: Identifying LLM Lineages via Rare-Region Fingerprints](https://arxiv.org/abs/2505.12682) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReACT-Drug: Reaction-Template Guided Reinforcement Learning for de novo Drug Design](https://arxiv.org/abs/2512.20958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReaderLM-v2: Small Language Model for HTML to Markdown and JSON](https://arxiv.org/abs/2503.01151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Energy Management Strategies for Community Microgrids](https://arxiv.org/abs/2506.22931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing Physics-Informed Machine Learning for Traffic Flow Modeling: a Multi-Gradient Descent and Pareto Learning Approach](https://doi.org/10.1016/j.trc.2025.105344) | 2025 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reconstruction of cosmic-ray muon events with CUORE](https://arxiv.org/abs/2509.05528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regionalized Metric Framework: A Novel Approach for Evaluating Multimodal Multi-Objective Optimization Algorithms](https://arxiv.org/abs/2506.00468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning-Based Heterogeneous Multi-Task Optimization in Semantic Broadcast Communications](https://arxiv.org/abs/2504.19806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
