@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attribution and Uncertainty Behavior of Learned Residual Gyro Correction for Gyro-Stellar Estimation](https://arxiv.org/abs/2607.24608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases](https://arxiv.org/abs/2612.13116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Step Spatio-Temporal Framework for Turbine-Height Wind Estimation at Unmonitored Sites from Sparse Meteorological Data](https://arxiv.org/abs/2602.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audited Conformal Prediction for Classification under Unknown Distribution Shift](https://arxiv.org/abs/2606.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,6 +125,7 @@
 | [Calibrated Adaptation: Bayesian Stiefel Manifold Priors for Reliable Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Alzheimer&#x27;s Conversion Risk in Mild Cognitive Impairment: Persistent Homology of Clinical Trajectories with Conformal Guarantees](https://arxiv.org/abs/2607.17442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Bounds for Virtual Population Predictions in Model-Informed Drug Development](https://arxiv.org/abs/2612.27632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification](https://arxiv.org/abs/2612.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Confidence Expression for Radiology Report Generation](https://arxiv.org/abs/2603.29492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Conformal Prediction Intervals for Microphysical Process Rates](https://doi.org/10.1017/eds.2026.10051) | 2026 | Environmental Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Calibrated, Cost-Aware Triage of Android Malware Network Traffic on Unseen Applications](https://doi.org/10.3390/fi18120698) | 2026 | Future Internet | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Code for: From classification to evidence: calibrated likelihood ratios for sex estimation from intraoral occlusal photographs combining deep learning and arch landmarks](https://doi.org/10.5281/zenodo.25391738) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for &quot;Pharmacokinetic-informed neural networks for predicting subsequent vancomycin concentrations in patients with sepsis&quot;](https://doi.org/10.5281/zenodo.25247234) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for ramp-time coverage of conformal wind power intervals and issue-time calibration](https://doi.org/10.5281/zenodo.25404592) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Code for &quot;Rapid deployment of rooftop photovoltaics and its thermal effects across Chinese cities&quot;](https://doi.org/10.5281/zenodo.25096120) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Code, frozen protocol, and results for: Forecaster-dependent reliability of conformal prediction for zero-inflated HVAC thermal loads: the role of operating-state calibration under temporal distribution shifts](https://doi.org/10.5281/zenodo.25406761) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging Generic Foundation Models for Multimodal Surgical Data Analysis](https://arxiv.org/abs/2509.06831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging LLMs for Mental Health: Detection and Recommendations from Social Discussions](https://arxiv.org/abs/2503.01442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Segment Anything Model for Source-Free Domain Adaptation via Dual Feature Guided Auto-Prompting](https://arxiv.org/abs/2505.08527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Synthetic Adult Datasets for Unsupervised Infant Pose Estimation](https://arxiv.org/abs/2504.05789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lexical Manifold Reconfiguration in Large Language Models: A Novel Architectural Approach for Contextual Modulation](https://arxiv.org/abs/2502.08818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LFreeDA: Label-Free Drift Adaptation for Windows Malware Detection](https://arxiv.org/abs/2511.14963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Quantifying Data Similarity Using Cross Learning](https://arxiv.org/abs/2510.10866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantization-based Bounds on the Wasserstein Metric](https://arxiv.org/abs/2506.00976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFT -- A Domain Adaptation Framework for RGB &amp; LiDAR Semantic Segmentation](https://arxiv.org/abs/2505.04529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAG-BioQA: A Retrieval-Augmented Generation Framework for Long-Form Biomedical Question Answering](https://arxiv.org/abs/2510.01612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAG or Fine-tuning? A Comparative Study on LCMs-based Code Completion in Industry](https://arxiv.org/abs/2505.15179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAIR: Retrieval-Augmented Iterative Refinement for Chinese Spelling Correction](https://arxiv.org/abs/2504.18938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

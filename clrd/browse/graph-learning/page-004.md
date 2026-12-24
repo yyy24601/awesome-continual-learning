@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction](https://doi.org/10.1021/acs.jcim.6c03221) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Topological Characterization of Graph Neural Networks via Stochastic Block Model Embeddings on the n-Sphere](https://arxiv.org/abs/2606.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attack by Unlearning: Unlearning-Induced Adversarial Attacks on Graph Neural Networks](https://arxiv.org/abs/2603.18570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Comparative Evaluation of Modern Deep Learning Methodologies for Portfolio Optimization](https://arxiv.org/abs/2604.24486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMPASS: Collaborative Molecular Property Prediction via Adaptive Small-Large Model Synergy](https://arxiv.org/abs/2608.30674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complementary Supervised and Self-Supervised Representations for Out-of-Distribution Graph Learning](https://arxiv.org/abs/2610.07628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples](https://arxiv.org/abs/2612.11247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models](https://arxiv.org/abs/2612.22626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts](https://arxiv.org/abs/2612.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robust Out-of-Distribution Stochastic Optimization](https://arxiv.org/abs/2604.20147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models](https://arxiv.org/abs/2608.05903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSI-Anything: Unlocking Recursive Self-Improvement with World Models](https://arxiv.org/abs/2610.13912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving](https://arxiv.org/abs/2611.14949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Wave2Body: Rethinking mmWave Human Pose Estimation as Radar-to-Body Token Translation](https://arxiv.org/abs/2607.18875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveRNet: Wavelet-Guided Frequency Learning for Multi-Source Domain-Generalized Retinal Vessel Segmentation](https://arxiv.org/abs/2601.05942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Concept Learning for Object-centric Visual Reasoning](https://arxiv.org/abs/2605.08201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weakly-supervised Kidney Tumor Classification from CT Scans with Multi-Instance Learning and Anatomical Filtering](https://arxiv.org/abs/2609.07178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation](https://arxiv.org/abs/2607.06118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WED-Net: A Weather-Effect Disentanglement Network with Causal Augmentation for Urban Flow Prediction](https://doi.org/10.1145/3774904.3793059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Are Adversaries Doing? Automating Tactics, Techniques, and Procedures Extraction: A Systematic Review](https://arxiv.org/abs/2604.02377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Do Claim Verification Datasets Actually Test? A Reasoning Trace Analysis](https://arxiv.org/abs/2604.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -180,6 +180,7 @@
 | [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DermaFlux: Synthetic Skin Lesion Generation with Rectified Flows for Enhanced Image Classification](https://arxiv.org/abs/2603.16392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing and Deploying an Automated Fine-Tuning-as-a-Service Platform for Domain-Specific LLM Creation](https://doi.org/10.13052/jmm1550-4646.22612) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
+| [Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models](https://arxiv.org/abs/2612.39738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting CSAM Text-to-Image LoRAs From Weights](https://arxiv.org/abs/2607.25750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures](https://arxiv.org/abs/2611.16803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection of Illicit Content on Online Marketplaces using Large Language Models](https://doi.org/10.1109/icnlp69856.2026.11527538) | 2026 | 8th International Conference on Natural Language Processing (ICNLP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Distributional Energy-Based Models for Uncertainty-Aware Structured LLM Reasoning](https://arxiv.org/abs/2605.18871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dive Into the Implicit Biases of Low-rank Vision-language Alignment](https://arxiv.org/abs/2607.08194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIY Customized Speech Recognition for a Person with Speech Disabilities](https://arxiv.org/abs/2611.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DocTalk: Enhancing Medical Knowledge Retrieval via Fine-tuned Large Language Models with Chain-of-Thought Reasoning for Robust Clinical Decision Support](https://arxiv.org/abs/2610.34871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

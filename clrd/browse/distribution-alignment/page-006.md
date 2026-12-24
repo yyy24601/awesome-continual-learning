@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GLF-Q: Global-Local Feature-based Quantization for Vision Transformers](https://arxiv.org/abs/2609.34564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Global Convergence of Wasserstein Policy Gradient for Entropy-Regularized Reinforcement Learning](https://arxiv.org/abs/2605.26078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Globally Solving Unbalanced Optimal Transport and Density Control for Gaussian Distributions](https://arxiv.org/abs/2605.04246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Multi-Maturity SPX-VIX Calibration Beyond Markovian Stitching](https://arxiv.org/abs/2609.04087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global regularity and sparsity for regularised optimal transport](https://arxiv.org/abs/2610.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global regularity in optimal transportation under the A3w condition](https://arxiv.org/abs/2611.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Lymphocyte Mimicry Correction via Region-Level Tissue Reasoning and Unbalanced Optimal Transport](https://arxiv.org/abs/2608.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M2StyleGS: Multi-Modality 3D Style Transfer with Gaussian Splatting](https://arxiv.org/abs/2604.03773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning for iron provenance: a geochemical and spatial approach applied to the eastern French Pyrenees](https://doi.org/10.21203/rs.3.rs-11962020/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [MAGIC: Marginal-Guided Compression with Optimal Transport for Efficient Visual Document Retrieval](https://arxiv.org/abs/2609.21018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaDSF: Multi-Scale SSM with Dilated Feature Fusion for Sonar Small Target Detection](https://arxiv.org/abs/2605.24928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaLoc: Lightweight Indoor Localization Using Cross-Modal Knowledge Distillation](https://doi.org/10.1109/mdm71479.2026.00030) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

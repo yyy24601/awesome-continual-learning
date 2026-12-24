@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Stability: Attention-to-MLP Interaction in Infinite-Depth Transformers](https://arxiv.org/abs/2612.26055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Task-Driven Features for Object Detection](https://doi.org/10.1109/igarss60577.2026.11730157) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Text Prompts: Precise Concept Erasure through Text-Image Collaboration](https://arxiv.org/abs/2604.15829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Simplex: Balanced Prototype Geometry for Scorer-Agnostic Open-Set Recognition](https://arxiv.org/abs/2606.01883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Vintage Rotation: Bias-Free Sparse Representation Learning with Oracle Inference](https://doi.org/10.1093/jrsssb/qkag133) | 2026 | Journal of the Royal Statistical Society Series B: Statistical Methodology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond ViT Tokens: Masked-Diffusion Pretrained Convolutional Pathology Foundation Model for Cell-Level Dense Prediction](https://arxiv.org/abs/2605.08276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiJEPA: Bi-directional Joint Embedding Predictive Architecture for Symmetric Representation Learning](https://arxiv.org/abs/2603.00049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Binary Latent Protein Fitness Landscapes for Quantum Annealing Optimization](https://arxiv.org/abs/2603.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bio-inspired Color Constancy: From Gray Anchoring Theory to Gray Pixel Methods](https://arxiv.org/abs/2604.20243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biological Knowledge-Guided Foundation Models: Design and Applications in Human Disease Studies](https://scholar.smu.edu/hum_sci_statisticalscience_etds/59) | 2026 | SMU Scholar (Southern Methodist University) | — | — | Metadata verified | metadata_api |
 | [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiScale-GTR: Fragment-Aware Graph Transformers for Multi-Scale Molecular Representation Learning](https://arxiv.org/abs/2604.06336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,6 +38,7 @@
 | [BrepGaussian: CAD reconstruction from Multi-View Images with Gaussian Splatting](https://arxiv.org/abs/2602.21105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation](https://arxiv.org/abs/2602.19863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models](https://arxiv.org/abs/2612.35823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Feature Engineering and Feature Learning in Modern Computer Vision](https://doi.org/10.4018/979-8-3373-3882-8.ch003) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Bridging the Gap Between Natural Language and Market Dynamics via High-Dimensional Representation Learning](https://arxiv.org/abs/2605.30652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://doi.org/10.3389/fmed.2026.1837781) | 2026 | Frontiers in Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -149,6 +159,7 @@
 | [Context Patch Fusion With Class Token Enhancement for Weakly Supervised Semantic Segmentation](https://doi.org/10.32604/cmes.2025.074467) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contextual stochastic optimization using learned feature representations](https://arxiv.org/abs/2611.36592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations](https://doi.org/10.1145/3774904.3792545) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Learning via Activation Modulation](https://arxiv.org/abs/2612.30544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Limits of Coupled Flows in Representation Learning](https://arxiv.org/abs/2604.16801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +193,7 @@
 | [Coverage-aware Semantic Representation Learning for Underrepresented Visual Concepts](https://arxiv.org/abs/2602.16917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG](https://arxiv.org/abs/2602.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREDIT: Compositional Reliability Learning for Noisy Composed Image Retrieval](https://arxiv.org/abs/2611.32310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Critical Period Order Shapes Representational Learning in Connected Sensory Pathways](https://arxiv.org/abs/2612.36985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data](https://arxiv.org/abs/2611.14124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attention Fusion of Semantic and Texture Features for Fine-Grained Mineral Recognition](https://doi.org/10.3390/electronics15245798) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
@@ -192,15 +204,3 @@
 | [Cross-Lingual Sentiment Misalignment: Auditing Multilingual Language Models for Inversion Risk, Dialectal Representation, and Affective Stability](https://arxiv.org/abs/2602.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Lingual Transfer and Parameter-Efficient Adaptation in the Turkic Language Family: A Theoretical Framework for Low-Resource Language Models](https://arxiv.org/abs/2604.06202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Visuo-Tactile Representation Learning with Action Chunking Transformers for Contact-Rich Manipulation](https://arxiv.org/abs/2602.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark](https://arxiv.org/abs/2603.00543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Scale Pretraining: Enhancing Self-Supervised Learning for Low-Resolution Satellite Imagery for Semantic Segmentation](https://doi.org/10.1109/igarss60577.2026.11730989) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Sectional Asset Retrieval via Future-Aligned Soft Contrastive Learning](https://arxiv.org/abs/2602.10711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-View Attention Fusion Net: A Prior-Guided Dual-View Representation Learning for Cardiac Output Estimation from Short-Term PPG Signals](https://arxiv.org/abs/2605.19666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision](https://arxiv.org/abs/2605.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CstNet++: Analytic Surface Constraint Learning for Parametric Point Clouds](https://doi.org/10.21203/rs.3.rs-11958520/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration](https://arxiv.org/abs/2603.20741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CT-VDETR: Semi-supervised 3D Trauma Detection in Computed Tomography (CT) scans using Dense Vertex Relative Position Encoding](https://arxiv.org/abs/2603.12514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CUPID: Reconstructing UV Texture Maps for Interpretable Person-of-Interest Deepfake Detection](https://arxiv.org/abs/2606.20302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Aware PCA with Geodesic Tangent Space Aggregation for Semi-Supervised Learning](https://arxiv.org/abs/2604.18816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D2LDM: A Dual-Stage Latent Diffusion Framework for Transferable Demand Forecasting](https://doi.org/10.21872/annual2026_17064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |

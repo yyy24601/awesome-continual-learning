@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Provably Convergent and Practical Algorithm for Gromov--Wasserstein Optimal Transport](https://arxiv.org/abs/2605.04175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Arbitrage-Free Multi-Maturity Risk-Neutral Marginals](https://arxiv.org/abs/2607.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architettura Topologico-Categoriale per un Sistema Parallelo Universale di Centralizzazione del Sapere Planetario - Unificazione Epistemica tramite Ipergrafi, Complessi Simpliciali, Teoria delle Categorie Applicata, Teoria dei Fasci e Trasporto Ottimale](https://doi.org/10.5281/zenodo.25017784) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport](https://arxiv.org/abs/2602.07235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport](https://arxiv.org/abs/2609.34899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation](https://arxiv.org/abs/2612.02653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compact Self-Supervised Thermal–LiDAR Depth Completion with Pseudo-Depth Supervision: From Global Alignment to Evidence-Guided Local Distribution Alignment](https://doi.org/10.3390/electronics15235684) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Competitive Many-to-One Matching: Sorting vs. Equality](https://arxiv.org/abs/2605.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

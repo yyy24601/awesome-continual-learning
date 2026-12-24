@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model](https://arxiv.org/abs/2609.39794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [inLoRA-MINT: Internal Representations for Auditing Training Data in Domain-adapted LLMs](https://arxiv.org/abs/2610.18051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Free Domain Adaptive Object Detection](https://arxiv.org/abs/2602.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstructDiff: Domain-Adaptive Data Selection via Differential Entropy for Efficient LLM Fine-Tuning](https://arxiv.org/abs/2601.23006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,6 +149,7 @@
 | [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MUDA-PAAL: Multi-Source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning](https://arxiv.org/abs/2612.39119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Opto-ViT-v2: Noise-Resilient On-Chip Fine-Tuning for Photonic Near-Sensor Vision Transformer Accelerators](https://arxiv.org/abs/2607.19421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Oral3R: Feed-Forward 3D Dental Surface Reconstruction From Five Intra-Oral Photos](https://arxiv.org/abs/2612.23706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrchMAS: Orchestrated Reasoning with Multi Collaborative Heterogeneous Scientific Expert Structured Agents](https://arxiv.org/abs/2603.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORDER: A Fictitious-World Benchmark for Domain-Adaptive Embodied AI](https://arxiv.org/abs/2609.22285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

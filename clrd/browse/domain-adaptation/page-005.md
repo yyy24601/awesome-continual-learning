@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Adapted Fine-Tuning of ECG Foundation Models for Multi-Label Structural Heart Disease Screening](https://arxiv.org/abs/2604.23385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adapted Large Language Models for Additive Manufacturing](https://arxiv.org/abs/2603.22017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adapted Latent Diffusion Models for CT-to-PET Image Translation](https://arxiv.org/abs/2610.35132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adapted Molecular Language Models for Efficient Search of Make-on-Demand Libraries](https://arxiv.org/abs/2608.17567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [InfantFace: Detecting infant faces in neonatal clinical environments](https://arxiv.org/abs/2606.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Toxicity Mitigation in Protein Language Models](https://arxiv.org/abs/2603.04045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inject, Align, Recover: Staged Post-Training for Retrieval-Free Document Knowledge Internalization](https://arxiv.org/abs/2608.20281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model](https://arxiv.org/abs/2609.39794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

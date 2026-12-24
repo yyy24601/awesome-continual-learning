@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OrchMAS: Orchestrated Reasoning with Multi Collaborative Heterogeneous Scientific Expert Structured Agents](https://arxiv.org/abs/2603.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORDER: A Fictitious-World Benchmark for Domain-Adaptive Embodied AI](https://arxiv.org/abs/2609.22285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ordering Matters: Rank-Aware Selective Fusion for Blended Emotion Recognition](https://doi.org/10.1109/fg67764.2026.11557044) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Order Matters: Improving Domain Adaptation by Reordering Data](https://arxiv.org/abs/2605.05084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orientation-Aware Unsupervised Domain Adaptation for Brain Tumor Classification Across Multi-Modal MRI](https://arxiv.org/abs/2605.03490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,6 +194,7 @@
 | [SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali](https://doi.org/10.63317/4tbdbjqmtfj6) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Skeleton-Guided Geometry-Aware Auto-Labeling for Robotic Grasping: From 4-DoF Learning to 6-DoF Execution](https://doi.org/10.1177/02783649261477772) | 2026 | The International Journal of Robotics Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SKG-VLA: Scene Knowledge Graph Priors for Structured Scene Semantics and Multimodal Reasoning for Decision Making](https://doi.org/10.1145/3805622.3810830) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small Wins Big: Comparing Large Language Models and Domain Fine-Tuned Models for Sarcasm Detection in Code-Mixed Hinglish Text](https://arxiv.org/abs/2602.21933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smartphone-Based Detection of Abnormal Lung Sounds Using Domain-Adaptive Deep Learning](https://doi.org/10.1109/jbhi.2026.3718492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SNR-Adaptive Unified Diffusion for Multi-Task Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11789197) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Source-Free Domain Adaptation by Optimizing Batch-Wise Cosine Similarity](https://doi.org/10.5281/zenodo.17767092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation](https://arxiv.org/abs/2601.08375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Source-Free Domain Adaptation for Multi-Label Image Classification: A Framework, Baselines, and Benchmark](https://arxiv.org/abs/2611.21107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPACE: Semantic Projection and Alignment of CLIP Embeddings for Domain Adaptation](https://doi.org/10.1109/icip61757.2026.11630383) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SpeakPay: Domain-Adaptive LoRA Fine-Tuning of Whisper for Low-Resource Nepali Financial Speech Recognition](https://arxiv.org/abs/2609.01737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning](https://arxiv.org/abs/2608.26550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

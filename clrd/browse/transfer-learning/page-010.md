@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bio-inspired fine-tuning for selective transfer learning in image classification](https://doi.org/10.1109/access.2025.3587524) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Block Toeplitz Sparse Precision Matrix Estimation for Large-Scale Interval-Valued Time Series Forecasting](https://arxiv.org/abs/2504.03322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | European Journal of Radiology Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Brain2Model Transfer: Training sensory and decision models with human neural activity as a teacher](https://arxiv.org/abs/2506.20834) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking the Clusters: Uniformity-Optimization for Text-Based Sequential Recommendation](https://arxiv.org/abs/2502.13530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breast Lump Detection and Localization with a Tactile Glove Using Deep Learning](https://arxiv.org/abs/2502.15767) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Building Efficient Lightweight CNN Models](https://arxiv.org/abs/2501.15547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Hierarchical Deep Feature Fusion and Ensemble Learning for Enhanced Brain Tumor MRI Classification](https://arxiv.org/abs/2506.12363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical quantum embedding by machine learning for large molecular assemblies](https://doi.org/10.1021/acs.jctc.5c00389) | 2025 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HieraRS: A Hierarchical Segmentation Paradigm for Remote Sensing Enabling Multi-Granularity Interpretation and Cross-Domain Transfer](https://arxiv.org/abs/2507.08741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Resource Translation:Turning Abundance into Accessibility](https://arxiv.org/abs/2504.05914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Histogram-based Parameter-efficient Tuning for Passive and Active Sonar Classification](https://arxiv.org/abs/2504.15214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems](https://doi.org/10.3233/faia251031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

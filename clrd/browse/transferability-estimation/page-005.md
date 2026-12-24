@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Machine learning for accuracy in density functional approximations](https://doi.org/10.1002/jcc.27366) | 2024 | Journal of Computational Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine learning in wastewater treatment: insights from modelling a pilot denitrification reactor](https://arxiv.org/abs/2412.14030) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Translation Advancements of Low-Resource Indian Languages by Transfer Learning](https://doi.org/10.18653/v1/2024.wmt-1.69) | 2024 | Proceedings of the Ninth Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MAPL: Model Agnostic Peer-to-peer Learning](https://arxiv.org/abs/2403.19792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Learning Invariant Representations across Domains and Tasks](https://arxiv.org/abs/2103.05114) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Rich Nearest Neighbor Representations from Self-supervised Ensembles](https://arxiv.org/abs/2110.10293) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging The Topological Consistencies of Learning in Deep Neural Networks](https://arxiv.org/abs/2111.15651) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2110.08733) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

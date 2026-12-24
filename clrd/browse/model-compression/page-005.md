@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Golden Topological Optimizer (GTO): Neural Network Compression, Pruning, and Training Architecture Based on the Ontology of the Fold](https://doi.org/10.5281/zenodo.24328212) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GPrune-LLM: Generalization-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2603.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRADUS: Three-Tier FFN Compression with Original-Dictionary Medium Neurons](https://doi.org/10.5281/zenodo.24640548) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GRAFT: Growing Agglomerative Foundation Models via Continual Teacher Distillation](https://arxiv.org/abs/2610.02597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment](https://arxiv.org/abs/2607.26238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight RT-DETR enhanced with occlusion tolerance and network pruning for piglet multi-behavior detection under complex breeding scenarios](https://doi.org/10.1016/j.atech.2026.102831) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
 | [Lightweight SAR Ship Detection via Contrastive Distillation](https://doi.org/10.1145/3787109.3816389) | 2026 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Lightweight Transformer Architectures for Edge Devices in Real-Time Applications](https://arxiv.org/abs/2601.03290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

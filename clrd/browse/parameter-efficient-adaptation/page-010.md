@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Probabilistic Prompt Learning for Dense Prediction](https://arxiv.org/abs/2304.00779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PVP: Pre-trained Visual Parameter-Efficient Tuning](https://arxiv.org/abs/2304.13639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [RCA: Region Conditioned Adaptation for Visual Abductive Reasoning](https://arxiv.org/abs/2303.10428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Rethinking Efficient Tuning Methods from a Unified Perspective](https://arxiv.org/abs/2303.00690) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Revisit Parameter-Efficient Transfer Learning: A Two-Stage Paradigm](https://arxiv.org/abs/2303.07910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Side Adapter Network for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2302.12242) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [T2I-Adapter: Learning Adapters to Dig out More Controllable Ability for Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.08453) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible Adapter](https://arxiv.org/abs/2306.12642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Troika: Multi-Path Cross-Modal Traction for Compositional Zero-Shot Learning](https://arxiv.org/abs/2303.15230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling](https://arxiv.org/abs/2302.06605) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

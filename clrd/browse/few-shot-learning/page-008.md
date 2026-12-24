@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compressing Lengthy Context With UltraGist](https://arxiv.org/abs/2405.16635) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistency Based Weakly Self-Supervised Learning for Human Activity Recognition with Wearables](https://arxiv.org/abs/2408.07282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods](https://arxiv.org/abs/2410.17222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Npix2Cpix: A GAN-Based Image-to-Image Translation Network With Retrieval- Classification Integration for Watermark Retrieval From Historical Document Images](https://doi.org/10.1109/access.2024.3424662) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Object Detection using Oriented Window Learning Vi-sion Transformer: Roadway Assets Recognition](https://arxiv.org/abs/2406.10712) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Collaborative Data Distillation](https://arxiv.org/abs/2408.02266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-shot Learning for MIPs with SOS1 Constraints](https://doi.org/10.1007/s43069-024-00336-6) | 2024 | Operations Research Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

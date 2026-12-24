@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradient Inversion through Linear and Affine Subspace Constraints](https://arxiv.org/abs/2611.13976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Federated Unlearning for Privacy Preservation](https://arxiv.org/abs/2605.02297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs](https://arxiv.org/abs/2605.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GreenFLag: A Green Agentic Approach for Energy-Efficient Federated Learning](https://doi.org/10.1109/wowmom69805.2026.00024) | 2026 | IEEE 27th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization](https://arxiv.org/abs/2605.20276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniMed-FL: A Robust Multimodal Federated Learning Framework for Clinical Diagnosis](https://arxiv.org/abs/2609.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Communication-Efficient Training of Ensembles in Federated Learning](https://arxiv.org/abs/2612.20578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm](https://doi.org/10.1109/tcns.2026.3724306) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On Electric Vehicle Energy Demand Forecasting and the Effect of Federated Learning](https://arxiv.org/abs/2602.20782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Private Pass Is Enough: code, client partitions and per-seed results](https://doi.org/10.5281/zenodo.25154282) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

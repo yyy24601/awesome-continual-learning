@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Predictive Self-Supervised Learning Provably Identifies Stochastic Signals under Nuisance](https://arxiv.org/abs/2609.37789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prefer-DAS: Learning from Local Preferences and Sparse Prompts for Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2602.19423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preliminary Exploration of Large Models Based on Self-Supervised Learning for Health Monitoring of Power Electronic Converters](https://arxiv.org/abs/2610.18138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretext Matters: An Empirical Study of SSL Methods in Medical Imaging](https://arxiv.org/abs/2603.22649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks](https://arxiv.org/abs/2612.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretraining for Sample-Efficient Neural Interfaces](https://arxiv.org/abs/2609.13507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretraining Objective Matters in Extreme Low-Data FGVC: A Backbone-Controlled Study](https://arxiv.org/abs/2605.15599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-training, Reasoning, Benchmarking: X-ray Report Generation on CheXpert Plus Dataset](https://arxiv.org/abs/2610.08813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pretraining Strategies and Scaling for ECG Foundation Models: A Systematic Study](https://arxiv.org/abs/2605.12241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preventing Latent Rehearsal Decay in Online Continual SSL with SOLAR](https://arxiv.org/abs/2604.10586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +109,7 @@
 | [Representation-Regularized Convolutional Audio Transformer for Audio Understanding](https://arxiv.org/abs/2601.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reproducible macroscopic dynamics in a closed-loop human-AI learning system](https://arxiv.org/abs/2608.30946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Repurposing and Evaluating the (In)Feasibility of Dataset Poisoning enabled Watermarking for Contrastive Learning](https://arxiv.org/abs/2605.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation](https://arxiv.org/abs/2612.38242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Restoring without Forgetting: Filter-Level Continual Image Restoration via Parameter-Space Integrated Gradients](https://arxiv.org/abs/2609.38591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Asymmetry in Self-Supervised 3D Geometry Learning](https://arxiv.org/abs/2610.42092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Backdoor Adversarial Unlearning through the Lens of Catastrophic Forgetting in Continual Learning](https://doi.org/10.1145/3830454.3832691) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://arxiv.org/abs/2611.41910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification](https://arxiv.org/abs/2612.12803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-learned representation-guided latent diffusion model for breast cancer classification in deep ultraviolet whole surface images](https://doi.org/10.1109/isbi61048.2026.11516002) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Self-Supervised and Self-Explainable Pretraining for Watermark-Aware Medical Image Analysis](https://doi.org/10.25258/ijddt.16.83s.50) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
-| [Self-Supervised Bio-Inspired Robotic Trajectory Planning with Obstacle Avoidance](https://arxiv.org/abs/2607.20743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Combinatorial Optimization with Constraints via Frank-Wolfe](https://arxiv.org/abs/2609.25728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Contrastive Learning for Cardiac MR Sequence Classification](https://arxiv.org/abs/2605.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Dataset Distillation via Mutual Information Maximization](https://arxiv.org/abs/2611.31225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised deep learning methods for medical image analysis](https://arxiv.org/abs/2612.20710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Self-Supervised Diffusion Models for Handwritten Signature Verification via Ruin Reconstruction](https://arxiv.org/abs/2611.07810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

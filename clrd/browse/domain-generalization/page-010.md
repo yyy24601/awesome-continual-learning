@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparse-View 3D Reconstruction: Recent Advances and Open Challenges](https://arxiv.org/abs/2507.16406) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Reasoners for Continuous Variables in Any Domain](https://arxiv.org/abs/2507.10768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpatialThinker: Reinforcing Scene Graph-Grounded Spatial Reasoning via Dense Rewards](https://arxiv.org/abs/2511.07403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs](https://arxiv.org/abs/2505.18511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpectralX: Parameter-efficient Domain Generalization for Spectral Remote Sensing Foundation Models](https://doi.org/10.1016/j.isprsjprs.2026.06.008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Strategic resource allocation in memory encoding: An efficiency principle shaping language processing](https://arxiv.org/abs/2503.14728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Study Design and Demystification of Physics Informed Neural Networks for Power Flow Simulation](https://arxiv.org/abs/2509.19233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Style-Adaptive Detection Transformer for Single-Source Domain Generalized Object Detection](https://arxiv.org/abs/2504.20498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

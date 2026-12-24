@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cardiac Output Prediction from Echocardiograms: Self-Supervised Learning with Limited Data](https://doi.org/10.1109/isbi61048.2026.11515456) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion](https://arxiv.org/abs/2612.29373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation](https://arxiv.org/abs/2611.34961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing](https://arxiv.org/abs/2611.03744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cascading Circle Loss: Order-Preserving Contrastive Learning for Graded Legal Retrieval](https://arxiv.org/abs/2611.10765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catching the Imposter: Self-Supervised Learning of Physical Coherence with Cross-Entity Feature Permutations](https://arxiv.org/abs/2608.14372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models](https://arxiv.org/abs/2607.09185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally Disentangled Contrastive Learning for Multilingual Speaker Embeddings](https://arxiv.org/abs/2602.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +119,7 @@
 | [Contrastive learning in tunable dynamical systems](https://arxiv.org/abs/2603.26969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive learning of extragalactic stellar streams. Sculpting a latent space of representations with DES DR2 photometry](https://arxiv.org/abs/2601.23013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning under Noisy Temporal Self-Supervision for Colonoscopy Videos](https://arxiv.org/abs/2605.12320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning via Geometric Variational Analysis of Score Landscapes](https://arxiv.org/abs/2612.39334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning with Variational Regularization for Multi-Session EEG-to-Speech Decoding](https://arxiv.org/abs/2608.16360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Linearized Laplace: Loss Geometry, Valid Repairs, and Reliable Cores](https://arxiv.org/abs/2610.14875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Mixed Prompt Learning for Incomplete Multimodal Sentiment Analysis with Unseen Modality Combination](https://arxiv.org/abs/2608.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deepfake Synthesis vs. Detection: An Uneven Contest](https://arxiv.org/abs/2602.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepInv: A Novel Self-supervised Learning Approach for Fast and Accurate Diffusion Inversion](https://arxiv.org/abs/2601.01487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning Based Behavioral Drift Modeling for Continuous Biometric Authentication](https://arxiv.org/abs/2610.40398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep learning framework for leaf disease detection in precision agriculture utilizing self supervised deep learning approach](https://doi.org/10.3389/fpls.2026.1974829) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
-| [Deep learning-powered digital image forensics: techniques, challenges, and emerging trends](https://doi.org/10.1049/pbse031e_ch7) | 2026 | Unknown | — | — | Metadata verified | — |
-| [DeepWaveRL: Self-Supervised Full Waveform Inversion via Reinforcement Learning](https://arxiv.org/abs/2611.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deficit-Driven Stratified Acquisition for Building STRATA-S12: An Open SAR-Optical Corpus for Self-Supervised Learning](https://arxiv.org/abs/2610.17680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

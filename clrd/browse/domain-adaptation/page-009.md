@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WildRelight: A Real-World Benchmark and Physics-Guided Adaptation for Single-Image Relighting](https://arxiv.org/abs/2605.11696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WILD SAM: A Simulated-and-Real Data Augmentation for Autonomous Driving Perception under Challenging Weather](https://doi.org/10.1109/iv66570.2026.11624027) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WirelessAgent++: Automated Agentic Workflow Design and Benchmarking for Wireless Networks](https://arxiv.org/abs/2603.00501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [W-RAG: Source-Aware Retrieval for Enterprise Document Generation from Heterogeneous Knowledge Bases](https://arxiv.org/abs/2608.22081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning](https://arxiv.org/abs/2610.16478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Compositionality in Time Series: A Proof of Concept using Symbolic Dynamics and Compositional Data Augmentation](https://arxiv.org/abs/2508.20656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comprehensive Analysis of Transparency and Accessibility of ChatGPT, DeepSeek, And other SoTA Large Language Models](https://arxiv.org/abs/2502.18505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Data Synthesis Augmentation](https://arxiv.org/abs/2504.07426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraints-of-Thought: A Framework for Constrained Reasoning in Language-Model-Guided Search](https://arxiv.org/abs/2510.08992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware Toxicity Detection in Multiplayer Games: Integrating Domain-Adaptive Pretraining and Match Metadata](https://arxiv.org/abs/2504.01534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextual Gradient Flow Modeling for Large Language Model Generalization in Multi-Scale Feature Spaces](https://arxiv.org/abs/2502.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

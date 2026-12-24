@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Framework for Evaluating Gradient Leakage Attacks in Federated Learning](https://arxiv.org/abs/2004.10397) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Accuracy-Lossless Perturbation Method for Defending Privacy Attacks in Federated Learning](https://arxiv.org/abs/2002.09843) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Accurate, Scalable and Verifiable Protocol for Federated Differentially Private Averaging](https://arxiv.org/abs/2006.07218) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Efficiency-boosting Client Selection Scheme for Federated Learning with Fairness Guarantee](https://doi.org/10.1109/tpds.2020.3040887) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Framework for Clustered Federated Learning](https://arxiv.org/abs/2006.04088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An On-Device Federated Learning Approach for Cooperative Model Update between Edge Devices](https://doi.org/10.1109/access.2021.3093382) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Anonymizing Data for Privacy-Preserving Federated Learning](https://arxiv.org/abs/2002.09096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An Overview of Federated Deep Learning Privacy Attacks and Defensive Strategies](https://arxiv.org/abs/2004.04676) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -199,8 +204,3 @@
 | [Robust Federated Learning: The Case of Affine Distribution Shifts](https://arxiv.org/abs/2006.08907) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Robust Federated Recommendation System](https://arxiv.org/abs/2006.08259) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness analytics to data heterogeneity in edge computing](https://arxiv.org/abs/2002.05038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Robustness and Personalization in Federated Learning: A Unified Approach via Regularization](https://arxiv.org/abs/2009.06303) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RPN: A Residual Pooling Network for Efficient Federated Learning](https://arxiv.org/abs/2001.08600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Salvaging Federated Learning by Local Adaptation](https://arxiv.org/abs/2002.04758) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scheduling for Cellular Federated Edge Learning with Importance and Channel Awareness](https://arxiv.org/abs/2004.00490) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scheduling Policy and Power Allocation for Federated Learning in NOMA Based MEC](https://arxiv.org/abs/2006.13044) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

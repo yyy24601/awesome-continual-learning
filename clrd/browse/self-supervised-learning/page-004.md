@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AlphaFree: Recommendation Free from Users, IDs, and GNNs](https://doi.org/10.1145/3774904.3792355) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AlphaRAD: Grounded Zero-Shot Classification in Chest Radiology via $α$-Corrected Binary Cross Entropy and Factorized Latent Supervision](https://arxiv.org/abs/2609.01757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine Learning Framework for Turbofan Health Estimation via Inverse Problem Formulation](https://arxiv.org/abs/2604.08460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AmbientFM: A Foundation Model for Ambient Sensing](https://arxiv.org/abs/2602.11200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A method to automatically discover symbolic local learning rules](https://arxiv.org/abs/2611.12248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,6 +14,7 @@
 | [A multimodal vision foundation model for generalizable knee pathology](https://arxiv.org/abs/2601.18250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multiscale Network with Supervised Contrastive Learning for Real-Time Facial Emotion Recognition](https://arxiv.org/abs/2606.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://arxiv.org/abs/2611.37018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists](https://doi.org/10.1109/tcad.2026.3765885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An AI-assisted conditioning and geological interpretation workflow for usage in implicit geological modeling](https://arxiv.org/abs/2610.09871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnalogRetriever: Learning Cross-Modal Representations for Analog Circuit Retrieval](https://arxiv.org/abs/2604.23195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analysis of Self-supervised Pre-training with Dependent Samples](https://arxiv.org/abs/2609.05031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -30,7 +33,7 @@
 | [A noise-resilient self-supervised SNMF framework with graph boosting for robust graph clustering](https://doi.org/10.1038/s41598-026-83601-4) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Anomalous Sound Detection Meets Noise-Aware Self-Supervised Learning](https://arxiv.org/abs/2608.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly Network Exploration: Self-Supervised Graph Anomaly Detection via Variational Learning](https://doi.org/10.5772/acrt.20250294) | 2026 | AI Computer Science and Robotics Technology | — | — | Metadata verified | metadata_api |
-| [A novel FFT and stacked co-attention mechanism to enhance the semantics of sentence representations](https://doi.org/10.1080/0952813x.2026.2772898) | 2026 | Journal of Experimental &amp; Theoretical Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [A novel FFT and stacked co-attention mechanism to enhance the semantics of sentence representations](https://doi.org/10.1080/0952813x.2026.2772898) | 2026 | Journal of Experimental &amp;amp; Theoretical Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [A Novel Graph Fraud Detector via Grouped Attribute Completion and Confidence-Aware Contrastive Learning](https://doi.org/10.1109/smc63593.2026.11788971) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An overview of 3D Vision-Language Models](https://doi.org/10.1109/sibgrapi72550.2026.11799186) | 2026 | 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AntEmbed: Dual-Mode Multimodal Embedding Model for Efficient and Fine-Grained Retrieval](https://arxiv.org/abs/2611.16405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,7 +44,7 @@
 | [Aortic Valve Disease Screening from PPG via Physiology-Guided Self-Supervised Learning](https://arxiv.org/abs/2602.04266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applicability and Generalization of Audio Fingerprinting Methods to Speech](https://doi.org/10.1007/978-3-032-37870-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applying JEPA-Style Predictive Learning to JA4-Derived Network Fingerprints](https://arxiv.org/abs/2607.08465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A protocol-aware evaluation of Arabic speech emotion recognition on BAVED](https://doi.org/10.1371/journal.pone.0349786) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
+| [A protocol-aware evaluation of Arabic speech emotion recognition on BAVED](https://doi.org/10.1371/journal.pone.0349786) | 2026 | PLOS One | — | — | Metadata verified | metadata_api |
 | [A Random Matrix Theory of Masked Self-Supervised Regression](https://arxiv.org/abs/2601.23208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARC-CT: Anatomy-Routed Contrastive Vision-Language Learning for 3D Chest CT](https://arxiv.org/abs/2608.28455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness](https://doi.org/10.5281/zenodo.21922075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,6 +145,7 @@
 | [Beyond Homoscedasticity: Decoupled Uncertainty Optimization for Deep Imbalanced Regression](https://doi.org/10.1145/3767308.3835898) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Information Redundancy: Expanding Cross-Modal Knowledge Representation for Power Load Time Series Forecasting](https://arxiv.org/abs/2605.08668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Isolated Clients: Integrating Graph-Based Embeddings into Event Sequence Models](https://arxiv.org/abs/2604.09085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Local Positives: LLM-Verified Diverse Positive Mining for Generalized Category Discovery](https://arxiv.org/abs/2612.38681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Modeling Order: Dual-Path Spatiotemporal Representation Learning for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2610.35540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Objective Expressivity: Geometry Preservation in Multimodal Contrastive Learning](https://arxiv.org/abs/2607.17673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Patient Invariance: Learning Cardiac Dynamics via Action-Conditioned JEPAs](https://arxiv.org/abs/2604.22618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +153,7 @@
 | [Beyond Success and Failure: Length-Aware Contrastive Learning for GUI Agents](https://arxiv.org/abs/2608.21830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Textual Similarity: Assessing Corporate Innovation through LLM-Driven Patent Novelty Evaluation](https://doi.org/10.54097/sjd2r714) | 2026 | Highlights in Business Economics and Management | — | — | Metadata verified | metadata_api |
 | [Beyond the Academic Monoculture: A Unified Framework and Industrial Perspective for Attributed Graph Clustering](https://arxiv.org/abs/2603.20829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Handshake: Unsupervised C2 Detection in TLS 1.3](https://arxiv.org/abs/2612.39344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Topical Similarity: Contrastive Evidence Retrieval with Interpretable Attention Alignment in RAG](https://arxiv.org/abs/2606.01482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Waveform Robustness: Robust Feature-Vocoder Adversarial Attacks on Automatic Speech Recognition](https://arxiv.org/abs/2606.05678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias Mitigation in Face Recognition via Demographic-based Supervised Contrastive Learning](https://arxiv.org/abs/2608.12971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [CAPMAS: Capability-Based Delegation of Privileges in Multi-Agent Systems](https://arxiv.org/abs/2609.06500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capturing Cardiac Cyclicity through Phase-Equivariant Self-Supervised Learning](https://arxiv.org/abs/2608.21147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CarbonCLIP: Enhance Carbon Prediction from Satellite Imagery via Integrated Street-View Semantics and Temporal Context Training](https://doi.org/10.1109/jstars.2026.3710502) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cardiac Output Prediction from Echocardiograms: Self-Supervised Learning with Limited Data](https://doi.org/10.1109/isbi61048.2026.11515456) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion](https://arxiv.org/abs/2612.29373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation](https://arxiv.org/abs/2611.34961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing](https://arxiv.org/abs/2611.03744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cascading Circle Loss: Order-Preserving Contrastive Learning for Graded Legal Retrieval](https://arxiv.org/abs/2611.10765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

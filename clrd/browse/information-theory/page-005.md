@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatial Information Bottleneck for Interpretable Visual Recognition](https://arxiv.org/abs/2511.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Vocos: An Energy-Efficient Neural Vocoder](https://arxiv.org/abs/2509.13049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and Convexified Information Bottleneck Optimization via Symbolic Continuation and Entropy-Regularized Trajectories](https://arxiv.org/abs/2505.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject Disentanglement Neural Network for Speech Envelope Reconstruction from EEG](https://arxiv.org/abs/2501.08693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Your decision path does matter in pre-training industrial recommenders with multi-source behaviors](https://arxiv.org/abs/2405.17132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$α$-TCVAE: On the relationship between Disentanglement and Diversity](https://arxiv.org/abs/2411.00588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Achievable and Analytic Solution to Information Bottleneck for Gaussian Mixtures](https://arxiv.org/abs/2302.03549) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information Bottleneck Characterization of the Understanding-Workload Tradeoff](https://arxiv.org/abs/2310.07802) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

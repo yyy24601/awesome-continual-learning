@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerating SO(2)-Equivariant Materials Models through Low-Precision Emulation](https://arxiv.org/abs/2610.35164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acceleration of an algebraic multigrid pressure solver using graph neural networks](https://arxiv.org/abs/2606.19251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate and Auditable ECG Classification via Visibility Graph Neural Networks](https://arxiv.org/abs/2610.41795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Thermophysical Properties of Water using Machine-Learned Potentials](https://doi.org/10.1063/5.0325444) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -139,7 +140,7 @@
 | [A Perspective on Open Challenges in Deformable Object Manipulation](https://arxiv.org/abs/2602.22998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A phenotype-driven and evidence-governed framework for knowledge graph enrichment and hypotheses discovery in population data](https://arxiv.org/abs/2604.16982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics-Conditioned Neural Operator for Generalization of Atrioventricular Valve Mechanics across Pressure and Tissue Properties](https://arxiv.org/abs/2609.23826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A physics-informed graph learning surrogate for 3D structural field prediction and differentiable design optimization](https://doi.org/10.1007/s00366-026-02459-2) | 2026 | Engineering With Computers | — | — | Metadata verified | metadata_api |
+| [A physics-informed graph learning surrogate for 3D structural field prediction and differentiable design optimization](https://doi.org/10.1007/s00366-026-02459-2) | 2026 | Engineering with Computers | — | — | Metadata verified | metadata_api |
 | [A Physics-Inspired Classical Digital Twin of Cortical Dynamics: A Band-Stratified Metriplectic Port-Hamiltonian Neural Network Learned from Brain-Computer-Interface EEG](https://arxiv.org/abs/2607.10439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Polynomial Architecture-Attribution Co-Design Framework for Exact Aumann-Shapley Attribution in GNNs](https://arxiv.org/abs/2607.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Power Electronic Converter Control Framework Based on Graph Neural Networks -- An Early Proof-of-Concept](https://arxiv.org/abs/2601.06686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,7 +149,6 @@
 | [Approximating SPR Distance Between Phylogenetic Trees with Graph Neural Networks](https://arxiv.org/abs/2607.18311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices](https://arxiv.org/abs/2610.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence](https://arxiv.org/abs/2611.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A prior knowledge-guided dynamic spatiotemporal graph learning framework for remaining useful life prediction](https://doi.org/10.1016/j.ress.2026.114094) | 2026 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
 | [APT-DeepGuard: Detecting Advanced Persistent Threats via Interaction-Aware Provenance Graph Learning](https://doi.org/10.20295/2413-2527-2026-448-34-49) | 2026 | Intellectual Technologies on Transport | — | — | Metadata verified | metadata_api |
 | [APT-MCL: An Adaptive APT Detection System Based on Multi-View Collaborative Provenance Graph Learning](https://arxiv.org/abs/2601.08328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +177,7 @@
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASEHybrid: When Geometry Matters Beyond Homophily in Graph Neural Networks](https://arxiv.org/abs/2601.18912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Separation Principle for Adversarial Attacks and Defense of Graph Neural Networks](https://arxiv.org/abs/2610.38127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics](https://arxiv.org/abs/2612.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?](https://arxiv.org/abs/2611.26847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aspect-Aware MOOC Recommendation in a Heterogeneous Network](https://arxiv.org/abs/2602.05297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A spectral temporal graph neural network-based framework for daily soybean futures price forecasting](https://doi.org/10.1007/s44257-026-00105-1) | 2026 | Discover Analytics | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks](https://doi.org/10.1145/3806645.3807597) | 2026 | Proceedings of the 35th International Symposium on High-Performance Parallel and Distributed Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AtlasULP: Domain-aware Universal Link Prediction via Relation Atlas](https://arxiv.org/abs/2611.07347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction](https://doi.org/10.1021/acs.jcim.6c03221) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

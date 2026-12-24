@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [URMF: Uncertainty-aware Robust Multimodal Fusion for Multimodal Sarcasm Detection](https://arxiv.org/abs/2604.06728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable Input Masked Autoencoders for Wrist-Worn Accelerometry](https://arxiv.org/abs/2610.17383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Garrote for Sparse Inverse Problems](https://doi.org/10.1016/j.jocs.2026.102980) | 2026 | Journal of Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning](https://arxiv.org/abs/2511.08003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiDGen: Structure-informed Diffusion for Generative modeling of Ligands for Proteins](https://arxiv.org/abs/2511.09529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SNN-Driven Multimodal Human Action Recognition via Sparse Spatial-Temporal Data Fusion](https://arxiv.org/abs/2502.13385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Information Bottleneck for Interpretable Visual Recognition](https://arxiv.org/abs/2511.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

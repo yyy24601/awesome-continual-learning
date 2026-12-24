@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Sheaf Diffusion Networks with Adaptive Local Structure for Heterogeneous Spatio-Temporal Graph Learning](https://arxiv.org/abs/2604.11275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Spatio-Temporal Graph Neural Network for Early Detection of Pornography Addiction in Adolescents Based on Electroencephalogram Signals](https://arxiv.org/abs/2603.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Spectral Filtering for Temporal Graph Learning: Learning Evolving Propagation Operators](https://arxiv.org/abs/2607.27891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaSTy: A Framework for SpatioTemporal Node Attribute Prediction in Dynamic Graphs](https://arxiv.org/abs/2601.05391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynoSLAM: Dynamic SLAM with Generative Graph Neural Networks for Real-World Social Navigation](https://arxiv.org/abs/2605.02759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Beats to Breaches:How Offensive AI Infers Sensitive User Information from Playlists](https://doi.org/10.1109/eurosp68448.2026.00043) | 2026 | IEEE 11th European Symposium on Security and Privacy (EuroS&amp;amp;P) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Complex Histories to Simple Predictors: Predictive Dimension in Dynamic Graph Learning](https://arxiv.org/abs/2610.28090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Detection to Mechanism: Cross-Attention Graph Neural Networks Enable Drug-Drug Interaction Type Prediction An Ablation Study with Acetylsalicylic Acid Validation](https://arxiv.org/abs/2605.27861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Ecological Connectivity to Outbreak Risk: A Heterogeneous Graph Network for Epidemiological Reasoning under Sparse Spatiotemporal Data](https://arxiv.org/abs/2601.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning](https://arxiv.org/abs/2609.02984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

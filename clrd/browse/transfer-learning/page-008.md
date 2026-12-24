@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Signera: An AI-Based Bidirectional Communication and Learning Platform for Deaf and Hard-Of-Hearing Students](https://doi.org/10.5281/zenodo.25083560) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Silicon Language: A Robot-Native Knowledge Exchange Framework for Heterogeneous Robots](https://arxiv.org/abs/2610.07650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sim2Radar: Toward Bridging the Radar Sim-to-Real Gap with VLM-Guided Scene Reconstruction](https://arxiv.org/abs/2602.13314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulation-Driven Transfer Learning Framework for Process Optimization in USPL Surface Texturing](https://doi.org/10.20944/preprints202612.2182.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Transfer Learning of Keystroke Dynamics for Cross-Device User Authentication](https://arxiv.org/abs/2608.16334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Linear Regression with Multiple Pretrained Models: Benefiting from More Pretrained Models via Overparameterization Debiasing](https://arxiv.org/abs/2602.16531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning of Multiobjective Indirect Low-Thrust Trajectories Using Diffusion Models and Markov Chain Monte Carlo](https://doi.org/10.1007/s40295-026-00630-x) | 2026 | The Journal of the Astronautical Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning RGB models to hyperspectral images with trainable tensor decompositions](https://arxiv.org/abs/2605.28331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Through Conditional Quantile Matching](https://arxiv.org/abs/2602.02358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning using 66 Diseases for Disease Forecasting Applications](https://arxiv.org/abs/2605.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

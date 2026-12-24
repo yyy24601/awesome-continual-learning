@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking the Representational Continuity: Towards Unsupervised Continual Learning](https://openreview.net/pdf?id=9Hrka5PA7LW) | 2022 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Retrospective adversarial replay for continual learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b6ffbbacbe2e56f2ec9a0da907382b4a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| S-prompts learning with pre-trained transformers: An occamâ€™s razor for domain incremental learning | 2022 | NeurIPS | A | A&#42; | Candidate | curated_label |
+| [Training language models to follow instructions with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Uncertainty-guided semi-supervised few-shot class-incremental learning with knowledge distillation | 2022 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [VariGrow: Variational Architecture Growing for Task-Agnostic Continual Learning based on Bayesian Novelty](https://proceedings.mlr.press/v162/ardywibowo22a.html) | 2022 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Achieving Forgetting Prevention and Knowledge Transfer in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/bcd0049c35799cdf57d06eaf2eb3cff6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Continual Learning Framework for Uncertainty-Aware Interactive Image Segmentation](https://doi.org/10.1609/aaai.v35i7.16752) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [AdapterFusion: Non-Destructive Task Composition for Transfer Learning](https://doi.org/10.18653/v1/2021.eacl-main.39) | 2021 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Aggregation Networks for Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Liu_Adaptive_Aggregation_Networks_for_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Addressing Catastrophic Forgetting in Few-Shot Problems](https://proceedings.mlr.press/v139/yap21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -196,11 +204,3 @@
 | [Memory-efficient incremental learning through feature adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2614_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Meta-consolidation for continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a5585a4d4b12277fee5cad0880611bc6-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Meta-Learning through Hebbian Plasticity in Random Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ee23e7ad9b473ad072d57aaa9b2a5222-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Mnemonics training: Multi-class incremental learning without forgetting](https://doi.org/10.1109/cvpr42600.2020.01226) | 2020 | CVPR | A | A&#42; | Metadata verified | metadata_api |
-| [Modeling the Background for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2002.00718) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Mutual exclusivity as a challenge for deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a378383b89e6719e15cd1aa45478627c-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Neural Topic Modeling with Continual Lifelong Learning](https://proceedings.mlr.press/v119/gupta20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online Continual Learning under Extreme Memory Constraints](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6425_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online learned continual compression with adaptive quantization modules](https://proceedings.mlr.press/v119/caccia20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Optimal Continual Learning has Perfect Memory and is NP-HARD](https://proceedings.mlr.press/v119/knoblauch20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Overcoming catastrophic forgetting by neuron-level plasticity control](https://arxiv.org/abs/1907.13322) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |

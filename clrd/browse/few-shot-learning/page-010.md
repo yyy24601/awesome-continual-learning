@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://doi.org/10.1109/msr59073.2023.00033) | 2023 | IEEE/ACM 20th International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence](https://arxiv.org/abs/2304.06798) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning](https://arxiv.org/abs/2304.06309) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy](https://arxiv.org/abs/2301.13082) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

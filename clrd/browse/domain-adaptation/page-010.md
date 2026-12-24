@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Constraints-of-Thought: A Framework for Constrained Reasoning in Language-Model-Guided Search](https://arxiv.org/abs/2510.08992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Aware Toxicity Detection in Multiplayer Games: Integrating Domain-Adaptive Pretraining and Match Metadata](https://arxiv.org/abs/2504.01534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Gradient Flow Modeling for Large Language Model Generalization in Multi-Scale Feature Spaces](https://arxiv.org/abs/2502.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Pre-Training is (not) What You Need in Domain Adaption](https://arxiv.org/abs/2504.13603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrast-Invariant Self-supervised Segmentation for Quantitative Placental MRI](https://arxiv.org/abs/2505.24739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning for Robust Representations of Neutrino Data](https://doi.org/10.1103/physrevd.111.092011) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Explore-Execute Chain: Towards an Efficient Structured Reasoning Paradigm](https://arxiv.org/abs/2509.23946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing](https://arxiv.org/abs/2509.12040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Large Language Models for Financial Applications: Techniques, Performance, and Challenges with FinMA](https://arxiv.org/abs/2510.05151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Syn-to-Real Domain Adaptation for Military Target Detection](https://arxiv.org/abs/2512.23208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Capabilities of Large Language Model Encoders for Image-Text Retrieval in Chest X-rays](https://arxiv.org/abs/2509.15234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EyePCR: A Comprehensive Benchmark for Fine-Grained Perception, Knowledge Comprehension and Clinical Reasoning in Ophthalmic Surgery](https://arxiv.org/abs/2509.15596) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

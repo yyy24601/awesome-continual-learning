@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Three scenarios for continual learning](https://arxiv.org/abs/1904.07734) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Toward an AI Physicist for Unsupervised Learning](https://arxiv.org/abs/1810.10525) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Toward Continual Learning for Conversational Agents](https://arxiv.org/abs/1712.09943) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Towards Continual Learning in Medical Imaging](https://arxiv.org/abs/1811.02496) | 2018 | NeurIPS Workshop | — | — | Metadata verified | curated_label |
+| [Training and Inference with Integers in Deep Neural Networks](https://arxiv.org/abs/1802.04680) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transfer Incremental Learning using Data Augmentation](https://arxiv.org/abs/1810.02020) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transfer Learning from LDA to BiLSTM-CNN for Offensive Language Detection in Twitter](https://arxiv.org/abs/1811.02906) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transferring Deep Reinforcement Learning with Adversarial Objective and Augmentation](https://arxiv.org/abs/1809.00770) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Tree-CNN: A Hierarchical Deep Convolutional Neural Network for Incremental Learning](https://arxiv.org/abs/1802.05800) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unicorn: Continual Learning with a Universal, Off-policy Agent](https://arxiv.org/abs/1802.08294) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Cross-dataset Person Re-identification by Transfer Learning of Spatial-Temporal Patterns](https://arxiv.org/abs/1803.07293) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [User equilibrium with a policy-based link transmission model for stochastic time-dependent traffic networks](https://arxiv.org/abs/1811.02474) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Video Object Segmentation using Teacher-Student Adaptation in a Human Robot Interaction (HRI) Setting](https://arxiv.org/abs/1810.07733) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Viscovery: Trend Tracking in Opinion Forums based on Dynamic Topic Models](https://arxiv.org/abs/1805.00457) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Will it Blend? Composing Value Functions in Reinforcement Learning](https://arxiv.org/abs/1807.04439) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Machine Learning, Second Edition](https://www.cs.uic.edu/) | 2018 | Synthesis Lectures on Artificial Intelligence and Machine Learning | — | — | Candidate | curated_label |
+| [New Metrics and Experimental Paradigms for Continual Learning](https://ieeexplore.ieee.org/document/8575441) | 2018 | CVPR Workshop | — | — | Candidate | curated_label |
+| [Overcoming catastrophic forgetting through weight consolidation and long-term memory](https://arxiv.org/abs/1805.07441) | 2018 | Laurent Itti. arXiv | — | — | Conflict | curated_label |
+| [Progress &amp; Compress A scalable continual learning approach](https://arxiv.org/abs/1606.04671) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Subset Replay based Continual Learning for Scalable Improvement of Autonomous Systems](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Brahma_Subset_Replay_Based_CVPR_2018_paper.pdf) | 2018 | Unknown | — | — | Candidate | — |
+| [A First Empirical Study of Emphatic Temporal Difference Learning](https://arxiv.org/abs/1705.04185) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analyzing Knowledge Transfer in Deep Q-Networks for Autonomously Handling Multiple Intersections](https://arxiv.org/abs/1705.01197) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Strategy for an Uncompromising Incremental Learner](https://arxiv.org/abs/1705.00744) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Avoiding Catastrophic Forgetting](https://doi.org/10.1016/j.tics.2017.04.001) | 2017 | Trends in Cognitive Sciences | — | — | Metadata verified | metadata_api |
 | [Benchmark Environments for Multitask Learning in Continuous Domains](https://arxiv.org/abs/1708.04352) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Block Neural Network Avoids Catastrophic Forgetting When Learning Multiple Task](https://arxiv.org/abs/1711.10204) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -39,7 +62,7 @@
 | [Multi-Agent Distributed Lifelong Learning for Collective Knowledge Acquisition](https://arxiv.org/abs/1709.05412) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-sensor authentication to improve smartphone security](https://arxiv.org/abs/1703.03378) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neural and Synaptic Array Transceiver: A Brain-Inspired Computing Framework for Embedded Learning](https://arxiv.org/abs/1709.10205) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On Quadratic Penalties in Elastic Weight Consolidation](https://arxiv.org/abs/1712.03847) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On Quadratic Penalties in Elastic Weight Consolidation](https://doi.org/10.1073/pnas.1717042115) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Overcoming catastrophic forgetting in neural networks](https://doi.org/10.1073/pnas.1611835114) | 2017 | Proceedings of the National Academy of Sciences | — | — | Conflict | metadata_api |
 | [Overcoming Catastrophic Interference by Conceptors](https://arxiv.org/abs/1707.04853) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -98,11 +121,11 @@
 | [Less-forgetting learning in deep neural networks](https://arxiv.org/abs/1607.00122) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Morphological Inflection Generation with Hard Monotonic Attention](https://arxiv.org/abs/1611.01487) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-task and Lifelong Learning of Kernels](https://arxiv.org/abs/1602.06531) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Observation of Collective Coulomb Blockade in a Gate-controlled Linear Quantum-dot Array](https://arxiv.org/abs/1603.04625) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Observation of Collective Coulomb Blockade in a Gate-controlled Linear Quantum-dot Array](https://doi.org/10.1103/physrevb.95.155445) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Online Dual Coordinate Ascent Learning](https://arxiv.org/abs/1602.07630) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Open World Recognition](https://arxiv.org/abs/1604.02275) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the Influence of Momentum Acceleration on Online Learning](https://arxiv.org/abs/1603.04136) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On the large time behaviour of the solution of an SDE driven by a Poisson Point Process](https://arxiv.org/abs/1602.01325) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On the large time behaviour of the solution of an SDE driven by a Poisson Point Process](https://doi.org/10.1017/apr.2017.4) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Recursion-Free Online Multiple Incremental/Decremental Analysis Based on Ridge Support Vector Learning](https://arxiv.org/abs/1608.00619) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regret Bounds for Lifelong Learning](https://arxiv.org/abs/1610.08628) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Research on Information Security Enhancement Approaches and the Applications on HCI Systems](https://arxiv.org/abs/1602.00804) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -181,26 +204,3 @@
 | [The Stability-Plasticity Dilemma: Investigating the Continuum from Catastrophic Forgetting to Age-Limited Learning Effects](http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=3732997%7B%5C&%7Dtool=pmcentrez%7B%5C&%7Drendertype=abstract) | 2013 | Frontiers in Psychology | — | — | Candidate | curated_label |
 | [Chi-square Tests Driven Method for Learning the Structure of Factored MDPs](https://arxiv.org/abs/1206.6842) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://doi.org/10.1109/tsp.2012.2198470) | 2012 | IEEE Transactions on Signal Processing | — | — | Metadata verified | metadata_api |
-| [Genealogies of rapidly adapting populations](https://doi.org/10.1073/pnas.1213113110) | 2012 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
-| [General Extinction Results for Stochastic Partial Differential Equations and Applications](https://doi.org/10.1112/jlms/jds066) | 2012 | Journal of the London Mathematical Society | — | — | Metadata verified | metadata_api |
-| [IDS: An Incremental Learning Algorithm for Finite Automata](https://arxiv.org/abs/1206.2691) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Learning of 3D-DCT Compact Representations for Robust Visual Tracking](https://arxiv.org/abs/1207.3389) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning, Social Intelligence and the Turing Test - why an &quot;out-of-the-box&quot; Turing Machine will not pass the Turing Test](https://doi.org/10.1007/978-3-642-30870-3_18) | 2012 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Markov Determinantal Point Processes](https://arxiv.org/abs/1210.4850) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RIO: Minimizing User Interaction in Ontology Debugging](https://arxiv.org/abs/1209.3734) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Unsupervised adaptation of brain machine interface decoders](https://arxiv.org/abs/1206.3666) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Mitigation of Catastrophic Interference in Neural Networks Using a Fixed Expansion Layer](http://ieeexplore.ieee.org/document/6292123/) | 2012 | IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Candidate | curated_label |
-| [Synaptic Consolidation: An Approach to Long-Term Learning](http://link.springer.com/10.1007/s11571-011-9177-6) | 2012 | Cognitive Neurodynamics | — | — | Candidate | curated_label |
-| [A Computational Framework for Nonlinear Dimensionality Reduction of Large Data Sets: The Exploratory Inspection Machine (XIM)](https://arxiv.org/abs/1106.2156) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Effective Mechanism for Social Recommendation of News](https://doi.org/10.1016/j.physa.2011.02.005) | 2011 | Physica A: Statistical Mechanics and its Applications | — | — | Metadata verified | metadata_api |
-| [Incremental Learning with Accuracy Prediction of Social and Individual Properties from Mobile-Phone Data](https://arxiv.org/abs/1111.4645) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multidimensional Social Network in the Social Recommender System](https://doi.org/10.1109/tsmca.2011.2132707) | 2011 | IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans | — | — | Metadata verified | metadata_api |
-| [Online Sum-Radii Clustering](https://arxiv.org/abs/1109.5325) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Teraflop-scale Incremental Machine Learning](https://arxiv.org/abs/1103.1003) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | The Annals of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A GMM-Based Robust Incremental Adaptation with a Forgetting Factor for Speaker Verification](https://doi.org/10.1007/978-3-642-14932-0_24) | 2010 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Intrinsic dimension estimation of data by principal component analysis](https://arxiv.org/abs/1002.2050) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LiquidXML: Adaptive XML Content Redistribution](https://arxiv.org/abs/1008.0557) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Learning with Binary Neurons](https://arxiv.org/abs/0904.4587) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

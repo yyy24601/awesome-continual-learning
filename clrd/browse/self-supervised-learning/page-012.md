@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Test-time Adaptation of Pelvic Bone Segmentation Models via Dynamic Reliability-Guided](https://arxiv.org/abs/2608.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEX-MEX: Similarity-Guided Temporal Contrastive Learning for Time Series](https://arxiv.org/abs/2610.19557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Text-Prompted CLAP: Learning Text-Conditioned Audio Representations via Contrastive Learning](https://arxiv.org/abs/2607.25085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TextSLIP: Text Self-Supervised CLIP for Medical Report Generation](https://arxiv.org/abs/2607.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Texture-Aware Self-Supervised Vision Transformer for Surface Roughness Classification of Hastelloy C-276 Machined Under Sustainable C/L Conditions](https://doi.org/10.3390/jmmp10120572) | 2026 | Journal of Manufacturing and Materials Processing | — | — | Metadata verified | metadata_api |
+| [TFEC: Multivariate Time-Series Clustering via Temporal-Frequency Enhanced Contrastive Learning](https://arxiv.org/abs/2601.07550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TG-CLEA: A Triplet Graph Attention Network with Contrastive Learning for Next Basket Recommendation](https://arxiv.org/abs/2612.08772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Application of RGB and Point Cloud Fusion Technology in Autonomous Driving: A Review of Frontier Research Trends](https://doi.org/10.70267/ic-ccet.2026.25.176184) | 2026 | Exploring Science Academic Conference Series | — | — | Metadata verified | metadata_api |
 | [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning](https://doi.org/10.1007/978-3-032-18474-0_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [What Remains and What Is Missing? Learning Point Cloud Semantic Representations for Partial Observations](https://arxiv.org/abs/2611.37348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should I Cite? A RAG Benchmark for Academic Citation Prediction](https://doi.org/10.1145/3774904.3792075) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](https://doi.org/10.1109/icaicta72237.2026.11811729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Data Mixing Superscale?](https://arxiv.org/abs/2612.21025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Self-Supervised Learning Transfer to Time-Series Tasks?](https://arxiv.org/abs/2605.19462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Self-Supervised Pretraining Help Tabular Models? A Study of Label Scarcity and Missing Data](https://arxiv.org/abs/2608.24381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Do Self-Supervised Representations Help Speech Restoration?](https://arxiv.org/abs/2610.30869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Features Become Instances: Inverted Contrastive Learning for Unsupervised Feature Selection](https://arxiv.org/abs/2609.00782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Hard Negatives Hurt: Bridging the Generative-Discriminative Gap in Hard Negative Synthesis for Retrieval](https://doi.org/10.1145/3770855.3818118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Modalities Fail to Tango: Conformal Backdoor Detection in Multimodal Contrastive Learning](https://arxiv.org/abs/2608.04052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Normality Shifts: Risk-Aware Test-Time Adaptation for Unsupervised Tabular Anomaly Detection](https://arxiv.org/abs/2605.10242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

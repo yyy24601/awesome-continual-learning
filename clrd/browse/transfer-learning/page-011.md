@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [High-Resource Translation:Turning Abundance into Accessibility](https://arxiv.org/abs/2504.05914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Histogram-based Parameter-efficient Tuning for Passive and Active Sonar Classification](https://arxiv.org/abs/2504.15214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems](https://doi.org/10.3233/faia251031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Fall Detection using Transfer Learning-based 3D CNN](https://doi.org/10.1007/978-3-031-81935-3_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Genome Book: Words, Sentences and Paragraphs](https://arxiv.org/abs/2501.16982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Humble your Overconfident Networks: Unlearning Overfitting via Sequential Monte Carlo Tempered Deep Ensembles](https://arxiv.org/abs/2505.11671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Quantum parallel information exchange (QPIE) hybrid network with transfer learning](https://arxiv.org/abs/2504.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadSAM: Segmenting 3D radiological images with a 2D promptable model](https://arxiv.org/abs/2504.20837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank-based transfer learning for high-dimensional survival data with application to sepsis data](https://arxiv.org/abs/2504.11270) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapid Automated Mapping of Clouds on Titan With Instance Segmentation](https://doi.org/10.1029/2024jh000366) | 2025 | Journal of Geophysical Research: Machine Learning and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Rapid morphology characterization of two-dimensional TMDs and lateral heterostructures based on deep learning](https://arxiv.org/abs/2503.00470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Realized Volatility Forecasting for New Issues and Spin-Offs using Multi-Source Transfer Learning](https://arxiv.org/abs/2503.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

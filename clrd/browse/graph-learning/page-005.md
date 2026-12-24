@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples](https://arxiv.org/abs/2612.11247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complete Suffix Prediction for Recommendation via Latent Retrieval over Process Graphs](https://arxiv.org/abs/2609.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complex-Valued GNNs for Distributed Basis-Invariant Control of Planar Systems](https://arxiv.org/abs/2604.02615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Quantum Heuristics for Max-Clique Detection](https://doi.org/10.1088/2058-9565/aeaf7b) | 2026 | Quantum Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -61,6 +62,7 @@
 | [Cross-Modality Learning on Heavily Noisy Attributed Graphs](https://arxiv.org/abs/2611.38713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Representation Knowledge Transfer for Improved Sequential Recommendations](https://arxiv.org/abs/2602.23471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations](https://arxiv.org/abs/2612.38551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-System Neural Precoder: Exploiting Structural Consistency for Fast Adaptation](https://arxiv.org/abs/2607.23738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing](https://arxiv.org/abs/2610.16449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crystal Fractional Graph Neural Network for Energy Prediction of High-Entropy Alloys](https://arxiv.org/abs/2605.08103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Dynamic Graph with Similarity-Aware Attention Graph Neural Network for Recommender Systems](https://arxiv.org/abs/2605.05238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph World Modelling: Learning Future Dynamics from Temporal Context](https://arxiv.org/abs/2610.19364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Link Prediction with Temporally Enhanced Signed Graph Neural Networks](https://arxiv.org/abs/2605.26290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Sheaf Diffusion Networks with Adaptive Local Structure for Heterogeneous Spatio-Temporal Graph Learning](https://arxiv.org/abs/2604.11275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Spatio-Temporal Graph Neural Network for Early Detection of Pornography Addiction in Adolescents Based on Electroencephalogram Signals](https://arxiv.org/abs/2603.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

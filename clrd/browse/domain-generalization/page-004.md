@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EgoHand: Monocular 3D Hand Reconstruction from Egocentric Video](https://arxiv.org/abs/2610.30293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elmes&#42;: Automated Construction of Fine-Grained Evaluation Rubrics for Large Language Models in Long-Tail Educational Scenarios](https://arxiv.org/abs/2606.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Ordinal Geometry in Transformers Trained on Local Comparisons](https://arxiv.org/abs/2606.01269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmoPhone: A Multi-Wave Dataset for In-the-Wild Mobile and Wearable Affect Sensing](https://arxiv.org/abs/2609.16581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmoWatch: Investigating the Impact of Sleep Physiology on In-the-Wild Affect Prediction](https://doi.org/10.1145/3857996) | 2026 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Log anomaly detection via Meta Learning and Prototypical Networks for Cross domain generalization](https://arxiv.org/abs/2601.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model](https://arxiv.org/abs/2612.37338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long-Horizon Manipulation via Trace-Conditioned VLA Planning](https://arxiv.org/abs/2604.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LookAnything: A Foundation Model for Holistic Gaze Following](https://arxiv.org/abs/2611.32351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Look at What Matters: Learning Lesion Prototypes from Severity Labels for Domain-Generalized Diabetic Retinopathy Grading](https://arxiv.org/abs/2611.33671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

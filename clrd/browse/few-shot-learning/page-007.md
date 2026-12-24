@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [No time to train! Training-Free Reference-Based Instance Segmentation](https://arxiv.org/abs/2507.02798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [O$^3$Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation](https://arxiv.org/abs/2509.06233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-Centric Cropping for Visual Few-Shot Classification](https://arxiv.org/abs/2508.00218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention](https://arxiv.org/abs/2505.17911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Analysis of Resource-Efficient CNN Architectures for Brain Tumor Classification](https://doi.org/10.1109/iccit64611.2024.11021970) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Composing Diffusion Policies for Few-shot Learning of Movement Trajectories](https://arxiv.org/abs/2410.17479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

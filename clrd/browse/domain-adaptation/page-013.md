@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RAG-BioQA: A Retrieval-Augmented Generation Framework for Long-Form Biomedical Question Answering](https://arxiv.org/abs/2510.01612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAG or Fine-tuning? A Comparative Study on LCMs-based Code Completion in Industry](https://arxiv.org/abs/2505.15179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAIR: Retrieval-Augmented Iterative Refinement for Chinese Spelling Correction](https://arxiv.org/abs/2504.18938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning](https://arxiv.org/abs/2501.12296) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Enhanced Domain-Adaptive Pretraining of Multimodal Large Language Models for Short Video Content Governance](https://doi.org/10.18653/v1/2025.emnlp-industry.77) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning Language Models for Root Cause Analysis in 5G Wireless Networks](https://arxiv.org/abs/2507.21974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Uncertainty-guided alignment for unsupervised domain adaptation in regression](https://doi.org/10.1016/j.ress.2025.112143) | 2025 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Guided Selective Adaptation Enables Cross-Platform Predictive Fluorescence Microscopy](https://arxiv.org/abs/2511.12006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling](https://arxiv.org/abs/2506.07453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Underwater Monocular Metric Depth Estimation: Real-World Benchmarks and Synthetic Fine-Tuning with Vision Foundation Models](https://arxiv.org/abs/2507.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook](https://arxiv.org/abs/2502.20067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2508.08660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

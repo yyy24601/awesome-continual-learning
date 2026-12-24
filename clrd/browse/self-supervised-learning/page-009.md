@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MoCo-AIS: A Contrastive Learning Framework for Similarity Computation of Vessel Trajectories](https://arxiv.org/abs/2606.17978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modality-Aware Contrastive and Uncertainty-Regularized Emotion Recognition](https://arxiv.org/abs/2605.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modality Gap-Driven Subspace Alignment Training Paradigm For Multimodal Large Language Models](https://arxiv.org/abs/2602.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration](https://arxiv.org/abs/2612.30009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-agnostic Knowledge Augmented Machine Learning for Weakly Annotated Bioimaging Data](https://arxiv.org/abs/2610.13637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling Multi-band Active Galactic Nuclei Lightcurves Using a Self-supervised Attentive Neural Process Network](https://arxiv.org/abs/2610.24195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modelling daily activity patterns from mobile phone location data via deep representation learning](https://arxiv.org/abs/2609.22121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification](https://arxiv.org/abs/2605.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models](https://arxiv.org/abs/2609.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [PPG-LM: A Photoplethysmography-Language Model with Multi-Level Clinical Alignment](https://arxiv.org/abs/2609.33516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Cognitive Tasks from Single-Channel EEG through Task-Semantic Alignment](https://arxiv.org/abs/2610.15104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prediction-Layer Branch Calibration for Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.37100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predictive Self-Supervised Learning Provably Identifies Stochastic Signals under Nuisance](https://arxiv.org/abs/2609.37789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prefer-DAS: Learning from Local Preferences and Sparse Prompts for Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2602.19423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preliminary Exploration of Large Models Based on Self-Supervised Learning for Health Monitoring of Power Electronic Converters](https://arxiv.org/abs/2610.18138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretext Matters: An Empirical Study of SSL Methods in Medical Imaging](https://arxiv.org/abs/2603.22649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks](https://arxiv.org/abs/2612.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretraining for Sample-Efficient Neural Interfaces](https://arxiv.org/abs/2609.13507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretraining Objective Matters in Extreme Low-Data FGVC: A Backbone-Controlled Study](https://arxiv.org/abs/2605.15599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Functional Evaluation of Autonomous Driving Models via Feature Map Quality Scoring](https://arxiv.org/abs/2508.07552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Architectures for Code-Modulated Visual Evoked Potentials Detection](https://arxiv.org/abs/2511.21940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable NMS via Sinkhorn Matching for End-to-End Fabric Defect Detection](https://arxiv.org/abs/2505.07040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Functional Generalized Canonical Correlation Analysis for studying multiple longitudinal variables](https://doi.org/10.1093/biomtc/ujae113) | 2024 | Biometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

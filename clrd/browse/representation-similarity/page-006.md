@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

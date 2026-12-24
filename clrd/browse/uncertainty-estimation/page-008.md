@@ -4,6 +4,25 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OLU-DRNet: Source Code for Ordinal Learning and Uncertainty-Guided CNN-Transformer with Attention-Pooled Retinal Tokens for Diabetic Retinopathy Severity Grading](https://doi.org/10.5281/zenodo.25076768) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [On a Probability Inequality for Order Statistics with Applications to Bootstrap, Conformal Prediction, and more](https://arxiv.org/abs/2604.15229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One CT Unified Model Training Framework to Rule All Scanning Protocols](https://doi.org/10.1145/3767308.3835190) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [One Probability, Two Roles: The Separation of Coherence and Frequency in Adaptive Regimes](https://arxiv.org/abs/2609.04115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Transit Is All You Need: Detecting Exoplanets Through Learned Stellar Behaviour with EXOVEIL](https://arxiv.org/abs/2606.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction Beyond Feedback](https://arxiv.org/abs/2608.07139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction: Enforcing monotonicity via Online Optimization](https://arxiv.org/abs/2605.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction for Non-Exchangeable Panel Data](https://arxiv.org/abs/2605.17705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction Methods for Sequential Loss Minimization](https://arxiv.org/abs/2611.38217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction with Corrupted Feedback](https://arxiv.org/abs/2605.20515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization](https://arxiv.org/abs/2612.35662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Generalised Predictive Coding](https://arxiv.org/abs/2605.02675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://doi.org/10.1103/4ywh-g2cq) | 2026 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Online Reasoning Calibration: Test-Time Training Enables Generalizable Conformal LLM Reasoning](https://arxiv.org/abs/2604.01170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach](https://arxiv.org/abs/2602.10018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Optimal Data Splitting for Split Conformal Prediction](https://arxiv.org/abs/2606.31600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Burden of Achieving Fairness in Conformal Prediction](https://arxiv.org/abs/2605.14260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models](https://arxiv.org/abs/2607.04332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD Detection for EEG-based Machine Learning in High-Risk Environments](https://arxiv.org/abs/2608.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson&#x27;s Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention](https://arxiv.org/abs/2612.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-vocabulary 3D object detection with promptable segmentation](https://arxiv.org/abs/2609.19358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +204,3 @@
 | [ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models](https://arxiv.org/abs/2608.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent advances in statistical methodology applied to the Hjort liver index time series (1859-2012) and associated influential factors](https://arxiv.org/abs/2605.14000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing and forecasting disease trajectories of patients with Alzheimer&#x27;s disease using routine data in resource-constrained settings](https://arxiv.org/abs/2606.07798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks](https://arxiv.org/abs/2606.18386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network](https://arxiv.org/abs/2611.30661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstruction of cosmic-ray direction and energy in radio arrays using deep ensemble graph neural networks](https://arxiv.org/abs/2602.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recycled carbon fibre composite tensile and flexural strength dataset for machine learning and cross-laboratory benchmarking](https://doi.org/10.5281/zenodo.25460192) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ReDAct: Uncertainty-Aware Deferral for LLM Agents](https://arxiv.org/abs/2604.07036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReDiff: Reliability-Guided Diffusion for Trustworthy Ultra-Low-Field to High-Field MRI Synthesis](https://arxiv.org/abs/2603.11325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization](https://arxiv.org/abs/2612.30058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reflective-Verification Use of Generative AI and Independent Performance After Accounting Learning: A Three-Arm Randomized Experiment](https://doi.org/10.6084/m9.figshare.35320918) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
-| [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regional Response Estimation and Joint Predictive Uncertainty in Synthetic Cerebral Perfusion Maps: A Controlled Denominator and Distribution-Shift Audit](https://doi.org/10.21203/rs.3.rs-12113527/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Reinforcement Learning over Predictive Distributions for LLM Regression](https://arxiv.org/abs/2605.20740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy](https://arxiv.org/abs/2606.21179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate](https://arxiv.org/abs/2611.35497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Aware ETF Tail-Risk Monitoring](https://doi.org/10.1109/smc63593.2026.11789313) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reliability-Aware Hybrid-K Ensemble Selection for Cervical Cytology Classification: Integrating Discrimination, Calibration, and Selective Prediction](https://arxiv.org/abs/2609.09189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting](https://doi.org/10.1016/j.segan.2026.102641) | 2026 | Sustainable Energy, Grids and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reliability-calibrated deep residual full-waveform inversion using geometry-invariant physics encoding: synthetic validation and zero-shot Marmousi-2 testing](https://arxiv.org/abs/2607.28535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

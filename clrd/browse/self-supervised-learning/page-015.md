@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VL-BERT: Pre-training of Generic Visual-Linguistic Representations](https://arxiv.org/abs/1908.08530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [vq-wav2vec: Self-Supervised Learning of Discrete Speech Representations](https://arxiv.org/abs/1910.05453) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Multimodal Clustering for Unsupervised Audiovisual Learning](https://arxiv.org/abs/1807.03094) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grasp2Vec: Learning Object Representations from Self-Supervised Grasping](https://arxiv.org/abs/1811.06964) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariant Information Clustering for Unsupervised Image Classification and Segmentation](https://arxiv.org/abs/1807.06653) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Actionable Representations from Visual Observations](https://arxiv.org/abs/1808.00928) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning deep representations by mutual information estimation and maximization](https://arxiv.org/abs/1808.06670) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Image Representations by Completing Damaged Jigsaw Puzzles](https://arxiv.org/abs/1802.01880) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Long-Range Perception Using Self-Supervision from Short-Range Sensors and Odometry](https://arxiv.org/abs/1809.07207) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Synergies between Pushing and Grasping with Self-supervised Deep Reinforcement Learning](https://arxiv.org/abs/1803.09956) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

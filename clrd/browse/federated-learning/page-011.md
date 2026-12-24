@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Taming the Instability: A Robust Second-Order Optimizer for Federated Learning over Non-IID Data](https://arxiv.org/abs/2603.28316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity](https://arxiv.org/abs/2612.07996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)](https://arxiv.org/abs/2603.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Targeted Label-Flipping and Oversampling Attacks on Federated Conditional GANs](https://arxiv.org/abs/2608.09314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TASER: Task-Aware Spectral Energy Refine for Backdoor Suppression in UAV Swarms Decentralized Federated Learning](https://arxiv.org/abs/2603.10075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task2vec Readiness: Diagnostics for Federated Learning from Pre-Training Embeddings](https://doi.org/10.5753/eniac.2026.31005) | 2026 | Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-Centric Personalized Federated Fine-Tuning of Language Models](https://arxiv.org/abs/2604.00050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://doi.org/10.1109/miot.2026.3707892) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [A Novel Algorithm for Personalized Federated Learning: Knowledge Distillation with Weighted Combination Loss](https://doi.org/10.3390/a18050274) | 2025 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Pearson Correlation-Based Merging Algorithm for Robust Distributed Machine Learning with Heterogeneous Data](https://arxiv.org/abs/2501.11112) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Overview on the Landscape of Self-Adaptive Cloud Design and Operation Patterns: Goals, Strategies, Tooling, Evaluation, and Dataset Perspectives](https://doi.org/10.3390/fi17100434) | 2025 | Future Internet | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Anti-adversarial Learning: Desensitizing Prompts for Large Language Models](https://arxiv.org/abs/2505.01273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A performance analysis of VM-based Trusted Execution Environments for Confidential Federated Learning](https://doi.org/10.1109/pdp66500.2025.00035) | 2025 | 33rd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing (PDP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Post-Processing-Based Fair Federated Learning Framework](https://arxiv.org/abs/2501.15318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Privacy-Preserving Domain Adversarial Federated learning for multi-site brain functional connectivity analysis](https://arxiv.org/abs/2502.01885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Randomized Zeroth-Order Hierarchical Framework for Heterogeneous Federated Learning](https://doi.org/10.1109/cdc57313.2025.11312168) | 2025 | IEEE 64th Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

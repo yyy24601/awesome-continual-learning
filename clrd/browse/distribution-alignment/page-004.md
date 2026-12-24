@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compact Self-Supervised Thermal–LiDAR Depth Completion with Pseudo-Depth Supervision: From Global Alignment to Evidence-Guided Local Distribution Alignment](https://doi.org/10.3390/electronics15235684) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Competitive Many-to-One Matching: Sorting vs. Equality](https://arxiv.org/abs/2605.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complex Schrödinger Bridges](https://arxiv.org/abs/2611.17746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composable Parametric Demographic Injection for Values Survey Simulation](https://arxiv.org/abs/2610.23867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational and Statistical Guarantees of the c-Rectified flow](https://arxiv.org/abs/2608.02487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Efficient Imputation for Patch-based Missing Single-cell Data via Cluster-regularized Optimal Transport](https://doi.org/10.1145/3807503.3819480) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Refusal Ablation in LLM through Optimal Transport](https://arxiv.org/abs/2603.04355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eliminating Propagation Delay: Attention-Based Spatial-Temporal Fusion Graph Convolution Network for Traffic Flow Prediction](https://arxiv.org/abs/2607.24885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embedding large subsets of Wasserstein spaces into Banach spaces](https://arxiv.org/abs/2610.12029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embodied Intelligence for Spectrum Map Construction in Low-Altitude Wireless Networks](https://arxiv.org/abs/2611.32799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

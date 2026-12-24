@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimizing Dense Visual Predictions Through Multi-Task Coherence and Prioritization](https://arxiv.org/abs/2412.03179) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Large Language Models with an Enhanced LoRA Fine-Tuning Algorithm for Efficiency and Robustness in NLP Tasks](https://arxiv.org/abs/2412.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Multi-Task Learning for Accurate Spacecraft Pose Estimation](https://doi.org/10.5281/zenodo.13885500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Multi-Task Learning for Enhanced Performance in Large Language Models](https://arxiv.org/abs/2412.06249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [A Universal Representation Transformer Layer for Few-Shot Image Classification](https://arxiv.org/abs/2006.11702) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Search for Resource-Efficient Branched Multi-Task Networks](https://arxiv.org/abs/2008.10292) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Continuous Pareto Exploration in Multi-Task Learning](https://arxiv.org/abs/2006.16434) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gradient surgery for multi-task learning](https://arxiv.org/abs/2001.06782) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

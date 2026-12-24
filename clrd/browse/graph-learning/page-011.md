@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Operational Runtime Behavior Mining for Open-Source Supply Chain Security](https://arxiv.org/abs/2601.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection](https://arxiv.org/abs/2602.00318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimising Geometric Deep Learning for Varied Reconstruction Tasks in High Granularity Calorimeters](https://arxiv.org/abs/2610.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization Algorithms for Joint OFDM Waveform Design and RIS Configuration in 6G Networks: From Convex Relaxation to Foundation Models](https://arxiv.org/abs/2606.31334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization and Deep Learning based Resource Allocation for UAV-Aided Wireless Communication with Rotatable Antenna Array](https://arxiv.org/abs/2607.08420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization-Free Graph Embedding via Distributional Kernel for Community Detection](https://arxiv.org/abs/2602.13634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization of CF-mMIMO Systems for the Coexistence between eMBB+ and mMTC+: From Analytical to GNN-Aided Designs](https://arxiv.org/abs/2605.27930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Expected Random-Walk Escape via Link Insertions](https://doi.org/10.1145/3862868.3871297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [RAwR: Role-Aware Rewiring via Approximate Equitable Partition](https://arxiv.org/abs/2605.09457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RBF-GNN: Rational Basis Functions for Pseudo-Coordinate based Graph Convolutions](https://arxiv.org/abs/2609.37015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reachability and Cutting Planes for Exact Graph Learning](https://arxiv.org/abs/2612.01523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features](https://doi.org/10.1007/978-3-032-32357-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reachability is not enough: Diagnosing long-range behavior in GNNs](https://arxiv.org/abs/2609.33674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-time graph neural networks on FPGAs for the Belle II electromagnetic calorimeter](https://doi.org/10.1088/1748-0221/21/06/p06039) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Real-Time Stream Compaction for Sparse Machine Learning on FPGAs](https://arxiv.org/abs/2602.23281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REAP: Learning General Rearrangement Heuristics from Motion-Planner Feedback](https://arxiv.org/abs/2610.23973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Resource-Efficient Multimodal Literature Triage and Chart Analysis Using Quantized Vision-Language Models on Consumer CPUs](https://doi.org/10.5281/zenodo.25294736) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Response-Aware Risk-Constrained Control Barrier Function With Application to Vehicles](https://arxiv.org/abs/2603.24598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReTailor: A Residual Feature Tailoring Framework for Real-Time Cross-Sensor Pansharpening Adaptation](https://arxiv.org/abs/2611.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RetailSMV: Exocentric vs. Egocentric Adaptation of Foundation Video World Models in Retail](https://arxiv.org/abs/2607.00310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Adapter Placement: A Dominant Adaptation Module Perspective](https://arxiv.org/abs/2605.06183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Factor Sharing in Federated LoRA: A Rank-Aware Adaptive Approach](https://arxiv.org/abs/2608.09742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports](https://arxiv.org/abs/2611.26833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking LoRA for Data Heterogeneous Federated Learning: Subspace and State Alignment](https://arxiv.org/abs/2602.01746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,6 +19,7 @@
 | [Retrieval-Augmented Vision Foundation Models for Robust Leukemia Cell Classification across Multiple Microscopy Datasets](https://doi.org/10.1117/12.3112843) | 2026 | Applications of Machine Learning | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reversible Foundations: Training a 120B Sparse MoE through State-Preserving Scaling](https://arxiv.org/abs/2606.07404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Structure and Optimization for a Class of Low-Parametric Orthogonal Matrices](https://arxiv.org/abs/2609.27982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Right Paper, Wrong Answer: Evidence Use and Computational Intelligence in Scientific Question Answering](https://arxiv.org/abs/2612.38531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM](https://arxiv.org/abs/2609.17435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoboFL: Federated Expert Assembly for World Action Models](https://arxiv.org/abs/2609.34968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Bengali Speech Recognition by Utilizing Linguistic Knowledge from Whisper and Large Language Models](https://doi.org/10.20944/preprints202612.0608.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -147,6 +153,7 @@
 | [Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters](https://arxiv.org/abs/2611.09634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ST-LoRA: Single Trajectory LoRA Ensemble for Uncertainty Aware Agricultural Segmentation](https://arxiv.org/abs/2608.01530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Projections and Rank-Aware Learning Rates for Federated LoRA](https://arxiv.org/abs/2611.13331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STODA: Structured Tiling via Orthogonal Design Adapters](https://arxiv.org/abs/2612.37934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stokes-Informed Diffusion for Robust Linear Polarization Estimation](https://arxiv.org/abs/2607.21239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Storage Is Not Strategy: State-Conditioned Support Control for LLM Unlearning](https://arxiv.org/abs/2609.37858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Strategic Over-Parameterization for Generalizable Low-Rank Adaptation](https://arxiv.org/abs/2605.16470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TerraMARS: A Domain-Adapted Small-Language-Model Pipeline for Mars Terraforming Literature](https://arxiv.org/abs/2606.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Compositional Generalization in Diffusion Models via Concept Discovery](https://arxiv.org/abs/2605.07078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-Conditioned Low-Rank Adaptation of Time-Series Foundation Models for Multimodal Forecasting](https://arxiv.org/abs/2611.34206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$\text{PKS}^4$:Parallel Kinematic Selective State Space Scanners for Efficient Video Understanding](https://arxiv.org/abs/2604.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Texture-Shape Bias Balancing for Robust Synthetic-to-Real Semantic Segmentation in Automotive NIR Imagery](https://doi.org/10.1007/978-3-032-37685-5_6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Behavioral Rate of Fine-Tuning: Compression as a Measure of Useful Information](https://arxiv.org/abs/2611.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Blessing of Dimensionality: How Near-Orthogonality in High-Dimensional Spaces Explains Temporal Portability](https://arxiv.org/abs/2607.20301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Critical Role of Model Selection in Causal Inference: A Comparative Analysis of Classification Models within the InferBERT Framework for Pharmacovigilance](https://arxiv.org/abs/2606.17113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning](https://arxiv.org/abs/2606.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

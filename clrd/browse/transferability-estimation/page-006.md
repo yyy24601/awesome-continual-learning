@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2110.08733) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making CNNs Interpretable by Building Dynamic Sequential Decision Forests with Top-down Hierarchy Learning](https://arxiv.org/abs/2106.02824) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measurement of inclusive charged-current $ν_{\numu}$ scattering on hydrocarbon at {&lt;Enu&gt;} 6 GeV with low three-momentum transfer](https://doi.org/10.1103/physrevd.106.032001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newer is not always better: Rethinking transferability metrics, their peculiarities, stability and performance](https://doi.org/10.1007/978-3-031-26387-3_42) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

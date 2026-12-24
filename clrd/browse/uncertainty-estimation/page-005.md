@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoding the Micromagnetic Hamiltonian from Magnetic Fingerprints](https://arxiv.org/abs/2607.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Evidential Regression for Sparse Forest Height Estimation from Multimodal Satellite Imagery](https://arxiv.org/abs/2608.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning and Conformal Prediction for Uncertainty-Aware Solar Irradiance Forecasting in Rural Microgrids in Limpopo Province](https://arxiv.org/abs/2612.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Based Metamodeling of Nonlinear Stochastic Dynamic Systems under Parametric and Predictive Uncertainty](https://doi.org/10.1016/j.engstruct.2026.123540) | 2026 | Engineering Structures | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Learning-based Single-Shot Composite Fringe Projection Profilometry with Pixel-Wise Uncertainty Quantification](https://arxiv.org/abs/2601.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Enabled Dissolved Oxygen Sensing in Biofouling Environments for Ocean Monitoring](https://arxiv.org/abs/2604.24236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning for Diabetic Retinopathy Detection: A Survey of Retinal Image Classification, Vessel Segmentation, and Adaptive Learning](https://doi.org/10.5281/zenodo.24998194) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Deep Learning for Time Series in the Wild: A Survey and Outlook](https://doi.org/10.20944/preprints202612.1921.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Deep Neural Learning Models for Automated Hate Speech and Cyberbullying Identification](https://doi.org/10.5281/zenodo.25382878) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning Algorithms for Dynamic Pricing and Inventory Management based on Logit Demand Function](https://doi.org/10.21872/annual2026_16493) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Defect-Aware Physics-Informed Hybrid Quantum Machine Learning for Reliability-Constrained Lightweight Design of 6000-m-Class Composite Pressure Hulls](https://doi.org/10.17605/osf.io/7zku9) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Degeneracy-Resilient Teach and Repeat for Geometrically Challenging Environments Using FMCW Lidar](https://arxiv.org/abs/2603.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +177,7 @@
 | [EviNAM: Intelligibility and Uncertainty via Evidential Neural Additive Models](https://arxiv.org/abs/2601.08556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviRCOD: Evidence-Guided Probabilistic Decoding for Referring Camouflaged Object Detection](https://doi.org/10.1109/icme66108.2026.11790405) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection](https://arxiv.org/abs/2612.33025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Bayesian layers via characteristic functions](https://arxiv.org/abs/2611.26426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Bayesian Tracking of Dynamic Network Topologies](https://arxiv.org/abs/2609.11263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact grid-free confidence-region computation from dependent p-value functions under arbitrary dependence](https://doi.org/10.1080/00949655.2026.2723318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [FACE-net: Factual Calibration and Emotion Augmentation for Retrieval-enhanced Emotional Video Captioning](https://arxiv.org/abs/2603.17455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Failure-Time Delayed-Feedback Adaptive Conformal Inference Across Model Families on C-MAPSS Remaining Useful Life Shifts](https://doi.org/10.5281/zenodo.25288894) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fairness under uncertainty in sequential decisions](https://doi.org/10.1145/3805689.3812272) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering](https://arxiv.org/abs/2601.00269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAKE NEWS DETECTION USING ARTIFICIAL INTELLIGENCE](https://doi.org/10.5281/zenodo.24917348) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [FanCyqlone: A Parallelized Solver for Multi-Horizon Optimal Control](https://arxiv.org/abs/2611.17221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FARRMAC: Fast Approximate Runtime Robustness Metric with Adversarial Calibration](https://arxiv.org/abs/2612.14699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](https://arxiv.org/abs/2612.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FastSpecFit: Spectrophotometric Modeling of 38 Million Extragalactic Targets from the Dark Energy Spectroscopic Instrument Second Data Release](https://arxiv.org/abs/2611.22914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fault detection in solar thermal systems using probabilistic reconstructions](https://doi.org/10.1016/j.solener.2026.115474) | 2026 | Solar Energy | — | — | Metadata verified | metadata_api |
-| [FcsIT: An Open-Source, Cross-Platform Tool for Correlation and Analysis of Fluorescence Correlation Spectroscopy Data](https://doi.org/10.1088/2050-6120/aecf03) | 2026 | Methods and Applications in Fluorescence | — | — | Metadata verified | metadata_api |
-| [Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift](https://arxiv.org/abs/2603.01040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Language Models Under Bandwidth Budgets: Distillation Rates and Conformal Coverage](https://arxiv.org/abs/2605.09986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

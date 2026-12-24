@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedCAPrivacy: Privacy-Preserving Heterogeneous Federated Learning with Anonymous Adaptive Clustering](https://arxiv.org/abs/2503.23292) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCCA: Client-Centric Adaptation against Data Heterogeneity in Federated Learning on IoT Devices](https://doi.org/10.1109/aiot66900.2025.00077) | 2025 | IEEE Annual Congress on Artificial Intelligence of Things (AIoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedCCL: Federated Clustered Continual Learning Framework for Privacy-focused Energy Forecasting](https://doi.org/10.1109/icfec65699.2025.00012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCDC: A Collaborative Framework for Data Consumers in Federated Learning Market](https://arxiv.org/abs/2502.19109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedConv: A Learning-on-Model Paradigm for Heterogeneous Federated Clients](https://arxiv.org/abs/2502.20639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDA-TSformer: Federated Domain Adaptation with Vision TimeSformer for Left Ventricle Segmentation on Gated Myocardial Perfusion SPECT Image](https://arxiv.org/abs/2502.16709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDiverse: Tackling Data Heterogeneity in Federated Learning with Diversity-Driven Client Selection](https://arxiv.org/abs/2504.11216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDuA: Doubly Adaptive Federated Learning](https://arxiv.org/abs/2505.11126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Integrating Identity-Based Identification against Adaptive Adversaries in Federated Learning](https://doi.org/10.1109/access.2025.3609448) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Integrating Personalized Federated Learning with Control Systems for Enhanced Performance](https://arxiv.org/abs/2501.15728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Attacks and Defense Methods in Federated Learning-enabled Energy-Efficient Wireless Networks](https://arxiv.org/abs/2504.18519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invariant Federated Learning for Edge Intelligence: Mitigating Heterogeneity and Asynchrony via Exit Strategy and Invariant Penalty](https://arxiv.org/abs/2503.06158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Graph Estimation and Signal Restoration for Robust Federated Learning](https://arxiv.org/abs/2505.11648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KeTS: Kernel-based Trust Segmentation against Model Poisoning Attacks](https://arxiv.org/abs/2501.06729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Krum Federated Chain (KFC): Using blockchain to defend against adversarial attacks in Federated Learning](https://arxiv.org/abs/2502.06917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models (LLMs) and Generative AI in Cybersecurity and Privacy: A Survey of Dual-Use Risks, AI-Generated Malware, Explainability, and Defensive Strategies](https://doi.org/10.1109/svcc65277.2025.11133642) | 2025 | Silicon Valley Cybersecurity Conference (SVCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

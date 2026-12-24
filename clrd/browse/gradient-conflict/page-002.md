@@ -25,6 +25,7 @@
 | [Accelerating the Development of PLGA In Situ Forming Depots Through AI-Driven Multi-Objective Optimization](https://arxiv.org/abs/2610.08368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CFD-Machine Learning Framework for Cavitation Risk Prediction and Multi-Objective Optimization of Spillways with Bottom Outlets](https://doi.org/10.1088/2515-7620/aece5e) | 2026 | Environmental Research Communications | — | — | Metadata verified | metadata_api |
 | [A Chromatographic Process Design and Optimization Platform Powered by Large Language Models: A Case Application on Extract of Ginkgo Biloba Leaf](https://arxiv.org/abs/2601.03702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A common quality theory for approximations of the nondominated set in multi-objective optimization](https://arxiv.org/abs/2612.38840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comprehensive Framework for Long-Term Resiliency Investment Planning under Extreme Weather Uncertainty for Electric Utilities](https://arxiv.org/abs/2604.02504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A connectedness result for convex polynomial multi-objective optimization without boundedness](https://arxiv.org/abs/2610.01029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Coordinated Day-Ahead and Intra-Day Volt/Var Control Method for Distribution Networks Considering Voltage Distribution Uniformity](https://doi.org/10.1088/2631-8695/aecfe0) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Curvature-Equilibrated Policy Optimization for Deep Reinforcement Learning](https://arxiv.org/abs/2611.31680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CV-QAOA: Efficient Low-Depth Quantum Optimization of Continuous Variables](https://arxiv.org/abs/2610.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining](https://arxiv.org/abs/2611.32294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Data and Code for: Robust Inverse Identification of Manning Roughness](https://doi.org/10.17632/rd5bprwysk) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |

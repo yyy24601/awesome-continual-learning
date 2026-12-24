@@ -90,10 +90,12 @@
 | [FedRings: A Scalable and Topology-Aware Federated Learning Framework for LEO Satellite Constellations](https://arxiv.org/abs/2608.03436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation](https://arxiv.org/abs/2604.10678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedRSPO+: A Heterogeneity-aware Algorithm for Decision-focused Federated Learning](https://arxiv.org/abs/2610.09091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks](https://arxiv.org/abs/2612.38512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSAP: Federated Learning with Structured Adaptive Partitioning for Multi-Domain Heterogeneous Edge Devices](https://arxiv.org/abs/2610.01638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSceneX: Time-to-Target Orchestration for Same-Scene Multimodal Federated Edge Learning](https://arxiv.org/abs/2608.07730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSharp: Byzantine Robust Decentralized Federated Learning Under Noisy Channel](https://arxiv.org/abs/2611.05546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning](https://arxiv.org/abs/2612.37848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSIR: Spectral Client Identification and Relabeling for Federated Learning with Noisy Labels](https://arxiv.org/abs/2604.20825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSLIM: Privacy-Preserving Federated MDL-Based Descriptive Pattern Mining Across Data Silos](https://arxiv.org/abs/2607.23236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSLoP: Memory-Efficient Federated Learning with Low-Rank Gradient Projection](https://arxiv.org/abs/2604.24012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,6 +185,7 @@
 | [Future Mining: Learning for Safety and Security](https://doi.org/10.1109/comsnets67989.2026.11418131) | 2026 | 18th International Conference on COMmunication Systems and NETworks (COMSNETS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Future‐Proofing HR Cybersecurity](https://doi.org/10.1002/9781394449422.ch10) | 2026 | Wiley eBooks | — | — | Metadata verified | metadata_api |
 | [FWeb3: A Practical Incentive-Aware Federated Learning Framework](https://arxiv.org/abs/2603.00666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks](https://arxiv.org/abs/2612.38202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAPSL: A Gradient-Aligned Parallel Split Learning over Data-Heterogeneous Edge Computing Systems](https://arxiv.org/abs/2603.18540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GCA: Global Centroid Alignment in Federated Learning](https://arxiv.org/abs/2608.22593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative AI and Federated Learning for Intrusion Detection Systems: A Survey](https://arxiv.org/abs/2607.01305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [GQ-FSL: Green Quantized Federated Split Learning Framework for Wireless Edge Networks](https://arxiv.org/abs/2607.29659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-based personalized federated learning for privacy-preserving face authentication](https://doi.org/10.18488/76.v14i1.5413) | 2026 | Review of Computer Engineering Research | — | — | Metadata verified | metadata_api |
 | [Gradient Compression May Hurt Generalization: A Remedy by Synthetic Data Guided Sharpness Aware Minimization](https://arxiv.org/abs/2602.11584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Inversion through Linear and Affine Subspace Constraints](https://arxiv.org/abs/2611.13976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -111,6 +111,7 @@
 | [Bus-Conditioned Zero-Shot Trajectory Generation via Task Arithmetic](https://arxiv.org/abs/2602.13071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging](https://arxiv.org/abs/2612.38977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Model Merging Improve Aggregation in DiLoCo?](https://arxiv.org/abs/2607.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs](https://arxiv.org/abs/2609.27262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,6 +147,7 @@
 | [Data-Free Layer-Adaptive Merging via Fisher Information for Long-to-Short Reasoning LLMs](https://arxiv.org/abs/2603.21705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DC-Merge: Improving Model Merging with Directional Consistency](https://arxiv.org/abs/2603.06242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DenseTRF: Texture-Aware Unsupervised Representation Adaptation for Surgical Scene Dense Prediction](https://arxiv.org/abs/2605.11265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diet Your LLM: Dimension-wise Global Pruning of LLMs via Merging Task-specific Importance Score](https://arxiv.org/abs/2603.23985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Model Merging](https://arxiv.org/abs/2604.20985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation](https://arxiv.org/abs/2603.20470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/abs/2611.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging](https://doi.org/10.21203/rs.3.rs-11808478/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

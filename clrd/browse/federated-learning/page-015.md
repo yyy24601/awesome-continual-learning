@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SVAFD: A Secure and Verifiable Co-Aggregation Protocol for Federated Distillation](https://arxiv.org/abs/2505.13319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S-VOTE: Similarity-based Voting for Client Selection in Decentralized Federated Learning](https://arxiv.org/abs/2501.19279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Switch-Based Multi-Part Neural Network](https://arxiv.org/abs/2504.18241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sybil-based Virtual Data Poisoning Attacks in Federated Learning](https://arxiv.org/abs/2505.09983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synergizing AI and Digital Twins for Next-Generation Network Optimization, Forecasting, and Security](https://arxiv.org/abs/2503.06302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synesthesia of Machines (SoM)-Aided FDD Precoding with Sensing Heterogeneity: A Vertical Federated Learning Approach](https://arxiv.org/abs/2501.10941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach](https://arxiv.org/abs/2502.01145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACO: Tackling Over-correction in Federated Learning with Tailored Adaptive Correction](https://arxiv.org/abs/2504.17528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [FederatedScope-LLM: A Comprehensive Package for Fine-tuning Large Language Models in Federated Learning](https://arxiv.org/abs/2309.00363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSplitX: Federated Split Learning for Computationally-Constrained Heterogeneous Clients](https://arxiv.org/abs/2310.14579) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FiNER-ORD: Financial Named Entity Recognition Open Research Dataset](https://arxiv.org/abs/2302.11157) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets](https://arxiv.org/abs/2310.04793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinRED: A Dataset for Relation Extraction in Financial Domain](https://arxiv.org/abs/2306.03736) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From frequency-dependent models to frequency-independent enriched continua for mechanical metamaterials](https://arxiv.org/abs/2309.09219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection](https://arxiv.org/abs/2301.07597) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Huatuo-26M, a Large-scale Chinese Medical QA Dataset](https://arxiv.org/abs/2305.01526) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

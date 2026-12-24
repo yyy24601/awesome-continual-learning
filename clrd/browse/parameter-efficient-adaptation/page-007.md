@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Open-Set Purity Estimation for Sustainable Recycling: Risk-Controlled Acceptance in Recyclable-Waste Streams](https://doi.org/10.3390/su182412696) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
+| [OpenSOC-AI: Democratizing Security Operations with Parameter Efficient LLM Log Analysis](https://arxiv.org/abs/2604.26217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenVeil: detect, verify and mosaic people in video datasets before release, with an interactive human review tool](https://arxiv.org/abs/2611.39092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space](https://arxiv.org/abs/2611.28489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenWatch: A Multimodal Benchmark for Hand Gesture Recognition on Smartwatches](https://arxiv.org/abs/2605.04791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Slice-Adaptive Tuning of Hybrid Slice Sampling](https://arxiv.org/abs/2609.08172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization Strategies for Large Language Models in Solving Mathematical Problem](https://doi.org/10.54254/2755-2721/2027.40145) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
@@ -149,6 +153,7 @@
 | [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge](https://arxiv.org/abs/2603.29535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantized Low-Rank Adaptation Fine-Tuning and Post-Training Quantization of a Small Language Model as a Socratic Intelligent Tutor for Indonesian-Language Mathematics](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/6646) | 2026 | Jurnal Teknik Informatika (Jutif) | — | — | Metadata verified | metadata_api |
+| [Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits](https://doi.org/10.1145/3862322.3877509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Inspired Fine-Tuning for Few-Shot AIGC Detection via Phase-Structured Reparameterization](https://arxiv.org/abs/2603.02281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-inspired orthogonal adapters for certifiably robust medical image classification](https://arxiv.org/abs/2611.18775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits](https://arxiv.org/abs/2612.10917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Representation Finetuning for Continual Learning](https://arxiv.org/abs/2603.11201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RepSAM: Bridging Foundation Models to Robotic Vision via Representation-Guided Adaptation](https://arxiv.org/abs/2605.25495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resource-Efficient Multimodal Literature Triage and Chart Analysis Using Quantized Vision-Language Models on Consumer CPUs](https://doi.org/10.5281/zenodo.25294736) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Response-Aware Risk-Constrained Control Barrier Function With Application to Vehicles](https://arxiv.org/abs/2603.24598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReTailor: A Residual Feature Tailoring Framework for Real-Time Cross-Sensor Pansharpening Adaptation](https://arxiv.org/abs/2611.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RetailSMV: Exocentric vs. Egocentric Adaptation of Foundation Video World Models in Retail](https://arxiv.org/abs/2607.00310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Adapter Placement: A Dominant Adaptation Module Perspective](https://arxiv.org/abs/2605.06183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

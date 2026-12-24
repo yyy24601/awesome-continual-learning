@@ -105,6 +105,7 @@
 | [Color Pass-Through via Camera-Display Coupling](https://arxiv.org/abs/2607.12746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communicative Efficiency of Single vs. Multi-Axis Robot Neck Motion](https://arxiv.org/abs/2607.07390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compact Robot Policies Need Fine-Grained Visual Representations](https://arxiv.org/abs/2610.08183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](https://arxiv.org/abs/2612.39699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing Latent Concept Formation in State Space Models and Transformers via Sparse Autoencoders](https://arxiv.org/abs/2609.24440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Entropy Trade-offs in Deep Neural Network Representations](https://doi.org/10.5281/zenodo.22698615) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA](https://arxiv.org/abs/2612.26729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Information bottleneck for learning the phase space of dynamics from high-dimensional observations](https://arxiv.org/abs/2604.24662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://arxiv.org/abs/2609.37220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Learning for Faithful Time Series Forecasting Explanations](https://arxiv.org/abs/2607.28124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Bottleneck Meets Quantization: Finite Rate Analysis and Optimal Designs](https://arxiv.org/abs/2606.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

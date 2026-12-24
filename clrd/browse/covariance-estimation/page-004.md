@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data sparse multilevel covariance estimation in optimal complexity](https://arxiv.org/abs/2301.11992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Multi-Frame Filtering for Hearing Aids](https://arxiv.org/abs/2305.08225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deviation bounds for the norm of a random vector under exponential moment conditions with applications](https://arxiv.org/abs/2309.02302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Modeling of Sparse Longitudinal Data and Functional Snippets With Stochastic Differential Equations](https://arxiv.org/abs/2306.10221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effectiveness of Constant Stepsize in Markovian LSA and Statistical Inference](https://arxiv.org/abs/2312.10894) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient estimation of structural VARs with higher-order moments](https://arxiv.org/abs/2310.08173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Dual-Polarized FDD Massive MIMO: A Comprehensive Framework](https://arxiv.org/abs/2008.11182) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble sampler for infinite-dimensional inverse problems](https://doi.org/10.1007/s11222-021-10004-y) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation of Large Financial Covariances: A Cross-Validation Approach](https://arxiv.org/abs/2012.05757) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimation of Shortest Path Covariance Matrices](https://arxiv.org/abs/2011.09986) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factor analysis in high dimensional biological data with dependent observations](https://arxiv.org/abs/2009.11134) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast covariance parameter estimation of spatial Gaussian process models using neural networks](https://arxiv.org/abs/2012.15339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

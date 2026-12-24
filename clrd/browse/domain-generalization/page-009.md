@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MedXAI: A Retrieval-Augmented and Self-Verifying Framework for Knowledge-Guided Medical Image Analysis](https://arxiv.org/abs/2512.10098) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning for Cross-Task Generalization in Protein Mutation Property Prediction](https://arxiv.org/abs/2510.20943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaTPT: Meta Test-time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2512.12268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaVLA: Unified Meta Co-training For Efficient Embodied Adaption](https://arxiv.org/abs/2510.05580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metis-SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start](https://arxiv.org/abs/2510.25801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFFI: Multi-Dimensional Face Forgery Image Dataset for Real-World Scenarios](https://arxiv.org/abs/2509.05592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGT-Prism: Enhancing Domain Generalization for Machine-Generated Text Detection via Spectral Alignment](https://arxiv.org/abs/2508.13768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mice to Machines: Neural Representations from Visual Cortex for Domain Generalization](https://arxiv.org/abs/2505.06886) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Solutions for Mitotic Figure Detection and Atypical Classification in MIDOG 2025](https://arxiv.org/abs/2509.02597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPARE: Single-Pass Annotation with Reference-Guided Evaluation for Automatic Process Supervision and Reward Modelling](https://arxiv.org/abs/2506.15498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPAR: Scalable LLM-based PDDL Domain Generation for Aerial Robotics](https://arxiv.org/abs/2509.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse-View 3D Reconstruction: Recent Advances and Open Challenges](https://arxiv.org/abs/2507.16406) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Reasoners for Continuous Variables in Any Domain](https://arxiv.org/abs/2507.10768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpatialThinker: Reinforcing Scene Graph-Grounded Spatial Reasoning via Dense Rewards](https://arxiv.org/abs/2511.07403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs](https://arxiv.org/abs/2505.18511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpectralX: Parameter-efficient Domain Generalization for Spectral Remote Sensing Foundation Models](https://doi.org/10.1016/j.isprsjprs.2026.06.008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

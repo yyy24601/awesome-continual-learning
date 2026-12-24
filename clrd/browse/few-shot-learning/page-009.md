@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-shot Learning for MIPs with SOS1 Constraints](https://doi.org/10.1007/s43069-024-00336-6) | 2024 | Operations Research Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning Meets Depth Diffusion in Multi-Object Videos](https://arxiv.org/abs/2408.16704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization](https://arxiv.org/abs/2405.18751) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the low-shot transferability of &#91;V&#93;-Mamba](https://arxiv.org/abs/2403.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Meta-World Conditional Neural Processes](https://arxiv.org/abs/2302.10320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?](https://arxiv.org/abs/2304.10224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Attention Memory](https://arxiv.org/abs/2302.09422) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://doi.org/10.1109/msr59073.2023.00033) | 2023 | IEEE/ACM 20th International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

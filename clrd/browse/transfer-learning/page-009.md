@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning RGB models to hyperspectral images with trainable tensor decompositions](https://arxiv.org/abs/2605.28331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Through Conditional Quantile Matching](https://arxiv.org/abs/2602.02358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning using 66 Diseases for Disease Forecasting Applications](https://arxiv.org/abs/2605.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning via interpolating structures](https://arxiv.org/abs/2603.22621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning with Conformalized Quantile Regression for Solar PV Forecasting Under Load-Shedding-Driven Data Scarcity](https://arxiv.org/abs/2609.26959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning with Heterogeneous Feature Spaces in Linear Regression](https://arxiv.org/abs/2609.08526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,6 +162,7 @@
 | [An Optimization Framework for Differentially Private Sparse Fine-Tuning](https://arxiv.org/abs/2503.12822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Channel Boosted Residual CNN-Transformer with Regional-Boundary Learning for Breast Cancer Detection](https://arxiv.org/abs/2503.15008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A novel Facial Recognition technique with Focusing on Masked Faces](https://doi.org/10.1016/j.asej.2025.103350) | 2025 | Ain Shams Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A novel six-dimensional micro-vibration measurement platform calibrated by transfer learning DNN](https://doi.org/10.1016/j.measurement.2025.117206) | 2025 | Measurement | — | — | Metadata verified | metadata_api |
 | [A novel Trunk Branch-net PINN for flow and heat transfer prediction in porous medium](https://doi.org/10.1016/j.jcp.2025.114385) | 2025 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AnyBody: A Benchmark Suite for Cross-Embodiment Manipulation](https://arxiv.org/abs/2505.14986) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Phylogenetic Approach to Genomic Language Modeling](https://arxiv.org/abs/2503.03773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Beyond English: Evaluating Automated Measurement of Moral Foundations in Non-English Discourse with a Chinese Case Study](https://doi.org/10.1609/icwsm.v20i1.42650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Glucose-Only Assessment: Advancing Nocturnal Hypoglycemia Prediction in Children with Type 1 Diabetes](https://arxiv.org/abs/2504.09299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Vanilla Fine-Tuning: Leveraging Multistage, Multilingual, and Domain-Specific Methods for Low-Resource Machine Translation](https://arxiv.org/abs/2503.22582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bio-inspired fine-tuning for selective transfer learning in image classification](https://doi.org/10.1109/access.2025.3587524) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Block Toeplitz Sparse Precision Matrix Estimation for Large-Scale Interval-Valued Time Series Forecasting](https://arxiv.org/abs/2504.03322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | European Journal of Radiology Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Brain2Model Transfer: Training sensory and decision models with human neural activity as a teacher](https://arxiv.org/abs/2506.20834) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking the Clusters: Uniformity-Optimization for Text-Based Sequential Recommendation](https://arxiv.org/abs/2502.13530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

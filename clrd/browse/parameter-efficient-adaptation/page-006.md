@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LoCA: Forward-Only LLM Tuning after One-Shot Calibration with Local Credit Assignment](https://arxiv.org/abs/2608.03020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Localized LoRA-MoE: Mixture of Low-Rank Experts With Adaptive Routing](https://arxiv.org/abs/2607.05114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Locally Deployable Small Language Models for Emergency Department Decision Support: A Systematic Benchmark of Fine-Tuning Strategies](https://arxiv.org/abs/2608.10273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locating and Repairing Domain Shift in VLM Trajectory Planning](https://arxiv.org/abs/2611.10720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning](https://arxiv.org/abs/2612.14931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,6 +195,7 @@
 | [One Adapter, Every Resolution: GSD-Conditioned Hierarchical Low-Rank Adaptation for Remote Sensing VLMs](https://arxiv.org/abs/2605.07562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-for-All: A Lightweight Stabilized and Parameter-Efficient Pre-trained LLM for Time Series Forecasting](https://arxiv.org/abs/2603.29756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Image Is Enough: Self-Generated Supervision for Personalizing Human Video Diffusion at Test Time](https://arxiv.org/abs/2611.02964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Image, Parallel Decisions: Structured Querying for Zero-Shot Multi-Label Recognition](https://arxiv.org/abs/2612.38425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Model, Many Skills: Parameter-Efficient Fine-Tuning for Multitask Code Analysis](https://arxiv.org/abs/2603.09978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Prompt, Many Sounds: Modeling Listener Variability in LLM-Based Equalization](https://doi.org/10.1109/jstsp.2026.3710145) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Growth and Form, and Function: Reusable Regulatory Handles Control Phenotypic Variation](https://arxiv.org/abs/2609.29755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation](https://arxiv.org/abs/2607.10172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Scaling of PEFT: Towards Million Personal Models of Trillion Parameters](https://arxiv.org/abs/2606.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-Set Purity Estimation for Sustainable Recycling: Risk-Controlled Acceptance in Recyclable-Waste Streams](https://doi.org/10.3390/su182412696) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
-| [OpenSOC-AI: Democratizing Security Operations with Parameter Efficient LLM Log Analysis](https://arxiv.org/abs/2604.26217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenVeil: detect, verify and mosaic people in video datasets before release, with an interactive human review tool](https://arxiv.org/abs/2611.39092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space](https://arxiv.org/abs/2611.28489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

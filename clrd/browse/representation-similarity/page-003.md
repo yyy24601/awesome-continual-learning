@@ -24,6 +24,7 @@
 | [Dynamical Correlation of the Post-quench Non-thermal Equilibrium State](https://arxiv.org/abs/2601.06987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeMask-DG&#42;: Learning Domain-Invariant Graph Structures via Adversarial Edge Masking](https://arxiv.org/abs/2602.05571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Does Not Mean Useful: Conditional Functional Substitutability for Redundancy and Scaling in Transformers](https://arxiv.org/abs/2609.39259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of EEG preprocessing methods on modified diffusion entropy analysis and complexity synchronization](https://arxiv.org/abs/2612.39562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Canonical Correlation Analysis with Sparsity](https://doi.org/10.1214/26-ejs2571) | 2026 | Electronic Journal of Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Temporal Modeling for Mobile Sleep Staging via Lightweight Random Attention](https://arxiv.org/abs/2606.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electoral Intelligence: A Neural Zero-Inflated Negative Binomial Model for Forecasting Swedish Municipal Elections](https://arxiv.org/abs/2611.08501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Pretrained Event Classification Model for High Energy Physics Analysis](https://doi.org/10.1088/1748-0221/21/08/p08006) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Production of gravitational waves by inflationary transitions in aligned natural inflation](https://doi.org/10.1088/1475-7516/2026/03/025) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Profile Analysis of the Multiwavelength 2.1-year Oscillations of PG 1553+113](https://doi.org/10.33232/001c.171653) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks](https://doi.org/10.1109/smc63593.2026.11788727) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

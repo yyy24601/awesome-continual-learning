@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Facial beauty prediction fusing transfer learning and broad learning system](https://doi.org/10.1007/s00500-022-07563-1%28012345678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness, Bias and Transferability in Agricultural Artificial Intelligence: A Systematic Review of Evidence, Data Gaps and Implications for Smallholder Farming](https://doi.org/10.59543/vnbd3n56) | 2026 | Knowledge and Decision Systems with Applications | — | — | Metadata verified | metadata_api |
 | [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F-crest: feature centric chewing rate estimation via stable analytical representations and transfer learning](https://doi.org/10.1007/s11760-026-05971-6) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Klasifikasi Penyakit Daun Anggur Dengan Transfer Learning: Studi Komperatif MobileNetV2, ResNet50, EfficientNetB0](https://doi.org/10.26760/mindjournal.v11i2.173-187) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Penyakit Daun Apel Menggunakan Convolutional Neural Network dengan Transfer Learning (MobileNetV2 dan ResNet50) pada Dataset PlantVillage](https://doi.org/10.24433/co.8212211.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Penyakit Daun Hortikultura Berbasis Transfer Learning MobileNetV2 dan Grad-CAM](https://doi.org/10.26760/mindjournal.v11i2.247-261) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
-| [Klasifikasi Spesies Mangrove Berbasis Citra Menggunakan Convolutional Neural Network dengan Transfer Learning VGG16](https://doi.org/10.64109/8kpzk257) | 2026 | JERIN Jurnal Riset Elektro dan Informatika | — | — | Metadata verified | metadata_api |

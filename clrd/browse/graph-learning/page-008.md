@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph neural networks and the energetic cavity method for combinatorial optimization](https://arxiv.org/abs/2609.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks Applications Across Domains: All Insights You Need](https://arxiv.org/abs/2606.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks are Heuristics](https://arxiv.org/abs/2601.13465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural networks at war: integrating cybersecurity and drone intelligence in the Israeli-Iranian conflict](https://doi.org/10.1007/s11416-026-00631-2) | 2026 | Journal of Computer Virology and Hacking Techniques | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph neural networks-based intelligent matching of labor education resources and course optimization in higher education institutions](https://doi.org/10.1007/s44163-026-02484-6) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides](https://arxiv.org/abs/2611.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Interpreting Manifolds and Graph Neural Embeddings from Internet of Things Traffic Flows](https://arxiv.org/abs/2602.05817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interturn Short-Circuit Fault Diagnosis of a BLDC Hub Motor via Graph Neural Networks With Multiscale Feature Distillation](https://doi.org/10.1109/tec.2026.3698150) | 2026 | IEEE Transactions on Energy Conversion | — | — | Metadata verified | metadata_api |
 | [Inverse Cross-spectral Neural Networks for Multivariate Time Series](https://arxiv.org/abs/2610.06630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating GNN Convergence on Large Randomly Generated Graphs with Realistic Node Feature Correlations](https://arxiv.org/abs/2602.16145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ionic Diffusion Properties of Rare-Earth High-Entropy Oxides from a Machine-Learned Interatomic Potential](https://arxiv.org/abs/2607.21726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ion-Specific Anomalous Water Diffusion in Aqueous Electrolytes: A Machine-Learned Many-Body Force Field Study with MACE](https://doi.org/10.1063/5.0339141) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers](https://arxiv.org/abs/2612.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Domain Adaptation Always Helpful? A Frozen-Backbone Study of Cross-Domain Sentiment Transfer](https://arxiv.org/abs/2607.05937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Isotropy-Optimized Contrastive Learning for Semantic Course Recommendation](https://arxiv.org/abs/2601.11427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Semantics Enough for Speech Mean Opinion Score Prediction?](https://arxiv.org/abs/2609.03283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Spectral Self-Supervised Learning a Minimax Optimal Method of Density Ratio Estimation?](https://arxiv.org/abs/2610.31603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ITGPT: Generative Pretraining on Irregular Timeseries](https://arxiv.org/abs/2605.16069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining](https://arxiv.org/abs/2603.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jailbreak Detection on Large Language Models via Contrastive Prototype Structures](https://arxiv.org/abs/2611.24936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JASPER: Joint Audio and Speech Pre-trained Encoder Representations](https://arxiv.org/abs/2609.27260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [MMEarth-Bench: Global Model Adaptation via Multimodal Test-Time Training](https://doi.org/10.1007/978-3-032-37252-9_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMIntentFlow: An Intent-Driven Real-Time Multimodal Search System with Image-Text Queries at Xiaohongshu](https://arxiv.org/abs/2611.20448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoBind: Motion Binding for Fine-Grained IMU-Video Pose Alignment](https://arxiv.org/abs/2602.19004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoCo-AIS: A Contrastive Learning Framework for Similarity Computation of Vessel Trajectories](https://arxiv.org/abs/2606.17978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modality-Aware Contrastive and Uncertainty-Regularized Emotion Recognition](https://arxiv.org/abs/2605.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modality Gap-Driven Subspace Alignment Training Paradigm For Multimodal Large Language Models](https://arxiv.org/abs/2602.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration](https://arxiv.org/abs/2612.30009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-agnostic Knowledge Augmented Machine Learning for Weakly Annotated Bioimaging Data](https://arxiv.org/abs/2610.13637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling Multi-band Active Galactic Nuclei Lightcurves Using a Self-supervised Attentive Neural Process Network](https://arxiv.org/abs/2610.24195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modelling daily activity patterns from mobile phone location data via deep representation learning](https://arxiv.org/abs/2609.22121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

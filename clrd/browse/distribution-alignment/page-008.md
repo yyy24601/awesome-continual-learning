@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection](https://arxiv.org/abs/2602.00318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal-Transport-Guided Functional Flow Matching for Turbulent Field Generation in Hilbert Space](https://arxiv.org/abs/2604.05700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport Image Representation and Deep Covariance Alignment (CORAL) for Control Valve Stiction Detection](https://arxiv.org/abs/2607.22486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport in Economics](https://arxiv.org/abs/2609.06277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport Meets Reinforcement Learning: A Survey](https://arxiv.org/abs/2610.01413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal transport meets speech: a tutorial review](https://arxiv.org/abs/2609.31787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2604.07298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Regularity of Solutions to Beckmann&#x27;s Parametric Optimal Transport](https://arxiv.org/abs/2603.19755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularity of the positional penalization function in inter-sign optimal transport on real measures](https://arxiv.org/abs/2606.19621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularized Brascamp-Lieb inequalities via Optimal Transport and Study of Equality Cases](https://arxiv.org/abs/2603.21267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularized Coupling Maps on Matrix Polytopes: From Assignment to Graph Matching and Optimal Transport](https://arxiv.org/abs/2608.29299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

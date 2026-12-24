@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Semi-Supervised Learning with Prototypical Networks](https://arxiv.org/abs/2205.13921) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-shot bioacoustic event detection at the DCASE 2022 challenge](https://arxiv.org/abs/2207.07911) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-shot image segmentation for cross-institution male pelvic organs using registration-assisted prototypical learning](https://doi.org/10.1109/isbi52829.2022.9761453) | 2022 | IEEE 19th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-shot learning for medical text: A systematic review](https://arxiv.org/abs/2204.14081) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-shot Named Entity Recognition with Entity-level Prototypical Network Enhanced by Dispersedly Distributed Prototypes](https://arxiv.org/abs/2208.08023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Segmentation via Rich Prototype Generation and Recurrent Prediction Enhancement](https://arxiv.org/abs/2210.00765) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flame-state monitoring based on very low number of visible or infrared images via few-shot learning](https://arxiv.org/abs/2210.07845) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible Sampling for Long-tailed Skin Lesion Classification](https://arxiv.org/abs/2204.03161) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://arxiv.org/abs/2203.04450) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-machine Interactive Tissue Prototype Learning for Label-efficient Histopathology Image Segmentation](https://arxiv.org/abs/2211.14491) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

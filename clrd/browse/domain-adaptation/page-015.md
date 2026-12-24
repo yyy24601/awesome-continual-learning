@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Invariant Feature Learning with Accuracy Constraint for Domain Generalization](https://arxiv.org/abs/1904.12543) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Learning and Self-Teaching Techniques for Domain Adaptation in Semantic Segmentation](https://arxiv.org/abs/1909.00781) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalization Error Bound for Multi-class Domain Generalization](https://arxiv.org/abs/1905.10392) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Upper Bound for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.01409) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adversarial Perturbation Oriented Domain Adaptation Approach for Semantic Segmentation](https://arxiv.org/abs/1912.08954) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Unsupervised Camera-aware Domain Adaptation Framework for Person Re-identification](https://arxiv.org/abs/1904.03425) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Image and Vision Computing 2020](https://arxiv.org/abs/2008.01882) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Kurcuma: a kitchen utensil recognition collection for unsupervised domain adaptation](https://link.springer.com/article/10.1007/s10044-023-01147-x) | Unknown | Unknown | — | — | Candidate | — |
 | [MiCo: Mixup Co-Training for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Opposite Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Prior-based Domain Adaptive Object Detection for Adverse Weather Conditions](https://arxiv.org/abs/1912.00070) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Reducing Domain Gap via Style-Agnostic Networks](https://arxiv.org/abs/1910.11645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

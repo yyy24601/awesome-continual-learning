@@ -110,6 +110,7 @@
 | [Continual Distillation of Teachers from Different Domains](https://arxiv.org/abs/2605.04059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation](https://arxiv.org/abs/2608.00894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Domain Generalization for Cross-Instrument Molecular Identification in Mass Spectrometry](https://arxiv.org/abs/2602.00547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation](https://arxiv.org/abs/2612.39196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CorteXforge: Scenario-Based RF Dataset Generation on Real Testbeds](https://arxiv.org/abs/2610.26999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions](https://arxiv.org/abs/2602.20232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,6 +151,7 @@
 | [Description-Guided CLIP Adaptation with Local Evidence Calibration for Few-Shot Plant Disease Recognition](https://arxiv.org/abs/2611.16373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development and Validation of a Faculty Artificial Intelligence Literacy and Competency (FALCON-AI) Scale for Higher Education](https://arxiv.org/abs/2603.20220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexWorldModel: Causal Latent World Modeling towards Automated Learning of Embodied Tasks](https://arxiv.org/abs/2604.16484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning](https://arxiv.org/abs/2612.38838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Models for Image Inpainting: Method System, Key Challenges and Future Directions](https://doi.org/10.54254/2755-2721/2027.melb40385) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish](https://arxiv.org/abs/2602.04492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data](https://arxiv.org/abs/2608.02580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ego4OOD: Rethinking Egocentric Video Domain Generalization via Covariate Shift Scoring](https://arxiv.org/abs/2601.17056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?](https://arxiv.org/abs/2609.40341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoHand: Monocular 3D Hand Reconstruction from Egocentric Video](https://arxiv.org/abs/2610.30293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elmes&#42;: Automated Construction of Fine-Grained Evaluation Rubrics for Large Language Models in Long-Tail Educational Scenarios](https://arxiv.org/abs/2606.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

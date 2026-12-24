@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data and Code for: Robust Inverse Identification of Manning Roughness](https://doi.org/10.17632/rd5bprwysk) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Data and models for &quot;Analytical Modeling and Multi-Objective Optimization of the Circumferential Seal for a Subsea Umbilical Repair Connector Based on the Mooney-Rivlin Model&quot;](https://doi.org/10.5281/zenodo.25109266) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Decision Support for Modern Industrial Systems](https://hdl.handle.net/11572/511967) | 2026 | Institutional Research Information System (Università degli Studi di Trento) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Design Optimization of Streaming-Potential-Mediated Electrokinetic Transport of Viscoelastic Fluids in Microchannels](https://arxiv.org/abs/2608.29939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,6 +177,7 @@
 | [Hierarchical Wireless Foundation Model for Multi-Task Optimization](https://arxiv.org/abs/2607.16877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Frequency Pricing at Scale for E-Commerce](https://arxiv.org/abs/2606.13741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiMARS: Hybrid multi-objective algorithms for recommender systems](https://arxiv.org/abs/2604.07572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid multi-objective optimization of low-thrust interplanetary trajectories via Sims-Flanagan transcription and an evolutionary algorithm](https://arxiv.org/abs/2612.37861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting](https://arxiv.org/abs/2610.28807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Surrogate-Based Multi-Objective Optimization of Graded BCC Lattices](https://arxiv.org/abs/2602.17561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hydrodynamic performance evaluation and optimization of counter-current downer reactor technology](https://doi.org/10.25781/kaust-bamwy) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Interference-Aware Cross-Application Placement: A Multi-Objective Optimization Approach for Microservice Clusters](https://doi.org/10.1109/icsa66085.2026.00035) | 2026 | IEEE 23rd International Conference on Software Architecture (ICSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intern-S2-Preview: Scientific Agentic Foundation Model](https://arxiv.org/abs/2608.13505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
-| [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

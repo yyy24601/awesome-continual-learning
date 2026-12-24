@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradient Estimation for Federated Learning over Massive MIMO Communication Systems](https://arxiv.org/abs/2003.08059) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gradient Sparification for Asynchronous Distributed Training. 2019-10-24](https://arxiv.org/abs/1910.10929) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gradient Statistics Aware Power Control for Over-the-Air Federated Learning. 2020-05-04](https://arxiv.org/abs/2003.02089) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [GRAFFL: Gradient-free Federated Learning of a Bayesian Generative Model](https://arxiv.org/abs/1910.08489) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators. 2020-06-15](https://arxiv.org/abs/2006.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Heterogeneity-Aware Federated Learning](https://arxiv.org/abs/2006.06983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [How To Backdoor Federated Learning. 2018-07-02. AISTATS 2020](https://arxiv.org/abs/1807.00459) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Hyper-Sphere Quantization: Communication-Efficient SGD for Federated Learning. 2019-11-12](https://arxiv.org/abs/1911.04655) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum Computing for Large-scale Network Optimization: Opportunities and Challenges](https://arxiv.org/abs/2509.07773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Radar Code Design for the Joint Optimization of Detection Performance and Measurement Accuracy in Track Maintenance](https://doi.org/10.1109/tsp.2025.3587522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAFP: Identifying LLM Lineages via Rare-Region Fingerprints](https://arxiv.org/abs/2505.12682) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReACT-Drug: Reaction-Template Guided Reinforcement Learning for de novo Drug Design](https://arxiv.org/abs/2512.20958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReaderLM-v2: Small Language Model for HTML to Markdown and JSON](https://arxiv.org/abs/2503.01151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Energy Management Strategies for Community Microgrids](https://arxiv.org/abs/2506.22931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing Physics-Informed Machine Learning for Traffic Flow Modeling: a Multi-Gradient Descent and Pareto Learning Approach](https://doi.org/10.1016/j.trc.2025.105344) | 2025 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Integrating Statistical Significance and Discriminative Power in Pattern Discovery](https://arxiv.org/abs/2401.12000) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [It’s Morphing Time: Unleashing the Potential of Multiple LLMs via Multi-objective Optimization](https://arxiv.org/abs/2407.00487) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jacobian Descent for Multi-Objective Optimization](https://arxiv.org/abs/2406.16232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Large Language Model-Aided Evolutionary Search for Constrained Multiobjective Optimization](https://arxiv.org/abs/2405.05767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning-Guided Design of Non-Reciprocal and Asymmetric Elastic Chiral Metamaterials](https://arxiv.org/abs/2404.13215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Maintaining Diversity Provably Helps in Evolutionary Multimodal Optimization](https://arxiv.org/abs/2406.02658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mathematical Opportunities in Digital Twins (MATH-DT)](https://arxiv.org/abs/2402.10326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

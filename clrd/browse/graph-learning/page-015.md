@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Deep Learning Cosmic Ray Energy Reconstruction Pipeline for the GRAPES-3 Experiment](https://doi.org/10.22323/1.501.0383) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Role of Generative Artificial Intelligence in Testing and Automation of Open RAN Systems: GNG-OTA Framework](https://doi.org/10.1109/coins65080.2025.11125761) | 2025 | IEEE International Conference on Omni-layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TMR-GGNN: Credit Card Fraud Detection based on Time-Aware Multi-Relational Guided Graph Neural Network](https://doi.org/10.1109/ssitcon66133.2025.11342193) | 2025 | 2nd International Conference on Software, Systems and Information Technology (SSITCON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Traffic-Aware Optimal Taxi Placement Using Graph Neural Network-Based Reinforcement Learning](https://doi.org/10.1109/ants66931.2025.11429901) | 2025 | IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Graph Neural Network Approach for Solving the Ranked Assignment Problem in Multi-Object Tracking](https://doi.org/10.1109/iv55156.2024.10588674) | 2024 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphPI: Efficient Protein Inference with Graph Neural Networks](https://doi.org/10.1021/acs.jproteome.3c00845) | 2024 | Journal of Proteome Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Robust Spatial Filtering with Graph Convolutional Neural Networks](https://doi.org/10.1109/jstsp.2017.2726981) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Situation Recognition with Graph Neural Networks](https://arxiv.org/abs/1708.04320) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting](https://doi.org/10.24963/ijcai.2018/505) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric deep learning: going beyond Euclidean data](https://doi.org/10.1109/msp.2017.2693418) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric deep learning on graphs and manifolds using mixture model CNNs](https://arxiv.org/abs/1611.08402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAM: Graph-based Attention Model for Healthcare Representation Learning](https://arxiv.org/abs/1611.07012) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Molecular Graph Convolutions: Moving Beyond Fingerprints](https://doi.org/10.1007/s10822-016-9938-8) | 2016 | Journal of Computer-Aided Molecular Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation](https://arxiv.org/abs/1612.00593) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

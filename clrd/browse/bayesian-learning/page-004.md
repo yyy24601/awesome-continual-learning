@@ -109,7 +109,7 @@
 | [Amortized In-Context Bayesian Posterior Estimation](https://arxiv.org/abs/2502.06601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog Bayesian neural networks are insensitive to the shape of the weight distribution](https://arxiv.org/abs/2501.05564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Stochastic Approximation Method for Gradient-based Simulated Parameter Estimation](https://doi.org/10.1109/wsc68292.2025.11338895) | 2025 | Winter Simulation Conference (WSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A physics-embedded Bayesian neural network for predicting the energy dependence of fission product yields with fine structures](https://doi.org/10.1103/w3y1-6xw1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A physics-embedded Bayesian neural network for predicting the energy dependence of fission product yields with fine structures](https://doi.org/10.1103/w3y1-6xw1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Physics-Informed Variational Inference Framework for Identifying Attributions of Extreme Stress Events in Low-Grain Polycrystals](https://arxiv.org/abs/2510.23437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application of deep learning: A study of dark energy models in cosmology](https://doi.org/10.65525/jasr.v1i2.15) | 2025 | Journal of Advanced Science and Research | — | — | Metadata verified | metadata_api |
 | [Approximate Message Passing for Bayesian Neural Networks](https://arxiv.org/abs/2501.15573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

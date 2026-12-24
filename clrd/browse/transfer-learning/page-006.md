@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Klasifikasi Spesies Mangrove Berbasis Citra Menggunakan Convolutional Neural Network dengan Transfer Learning VGG16](https://doi.org/10.64109/8kpzk257) | 2026 | JERIN Jurnal Riset Elektro dan Informatika | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Varietas Gabah Padi Menggunakan Arsitektur Mobilenetv3 Berbasis Deep Learning](https://doi.org/10.51211/y3yz4609) | 2026 | INFORMATICS FOR EDUCATORS AND PROFESSIONAL: Journal of Informatics | — | — | Metadata verified | metadata_api |
 | [kldu-ieee/Transfer_Learning_Review: Transfer Learning Review v1.0](https://doi.org/10.5281/zenodo.25079139) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Knee Osteoarthritis Severity Grading Using Optimized Deep Learning and LLM-Driven Intelligent AI on Computationally Limited Systems](https://doi.org/10.1109/iceci69159.2026.11519471) | 2026 | Second International Conference on Emerging Computational Intelligence (ICECI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -189,6 +190,7 @@
 | [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Transmission of Image Quality Cues in Vision Encoders](https://arxiv.org/abs/2612.39597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](https://arxiv.org/abs/2612.10226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenSim Inverse Dynamics and In-Vivo Xsens Motion Capture Datasets for Back-Exoskeleton Surrogate Modeling (Stoop and Morphed Squat Lifting)](https://doi.org/10.5281/zenodo.25071210) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Open-source, no-code AI for triage of paranasal sinus CT: external validation for worklist prioritization](https://doi.org/10.1186/s43055-026-01924-8) | 2026 | The Egyptian Journal of Radiology and Nuclear Medicine | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Optimizing Spectral Prediction in MXene-Based Metasurfaces Through Multi-Channel Spectral Refinement and Savitzky-Golay Smoothing](https://arxiv.org/abs/2602.08406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ordered-to-disordered transfer learning with graph neural networks for formation-energy and HOMO-LUMO gap prediction in high-entropy perovskite oxides](https://arxiv.org/abs/2607.29510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Object Detection in Street Scenes via Synthetic Outlier Exposure and Transfer Learning](https://arxiv.org/abs/2603.16122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

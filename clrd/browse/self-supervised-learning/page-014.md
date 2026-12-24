@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Subject Representation Learning from EEG using Graph Convolutional Variational Autoencoders](https://arxiv.org/abs/2501.16626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Systematic Literature Review of Machine Learning Models and Applications for Text Recognition](https://doi.org/10.1109/access.2025.3618109) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TACLR: A Scalable and Efficient Retrieval-based Method for Industrial Product Attribute Value Identification](https://arxiv.org/abs/2501.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TACTIC: Task-Agnostic Contrastive pre-Training for Inter-Agent Communication](https://arxiv.org/abs/2501.02174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TCMM: Token Constraint and Multi-Scale Memory Bank of Contrastive Learning for Unsupervised Person Re-identification](https://arxiv.org/abs/2501.09044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\texttt{InfoHier}$: Hierarchical Information Extraction via Encoding and Embedding](https://arxiv.org/abs/2501.08717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TMR-GGNN: Credit Card Fraud Detection based on Time-Aware Multi-Relational Guided Graph Neural Network](https://doi.org/10.1109/ssitcon66133.2025.11342193) | 2025 | 2nd International Conference on Software, Systems and Information Technology (SSITCON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards a Generalizable Speech Marker for Parkinson&#x27;s Disease Diagnosis](https://arxiv.org/abs/2501.03581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Automated Self-Supervised Learning for Truly Unsupervised Graph Anomaly Detection](https://arxiv.org/abs/2501.14694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Early Prediction of Self-Supervised Speech Model Performance](https://arxiv.org/abs/2501.05966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Fingerprint Mosaicking Artifact Detection: A Self-Supervised Deep Learning Approach](https://arxiv.org/abs/2501.05034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Intelligent Design: A Self-driven Framework for Collocated Clothing Synthesis Leveraging Fashion Styles and Textures](https://doi.org/10.1109/icassp48485.2024.10446336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Unsupervised Pre-Training of Image Features on Non-Curated Data](https://arxiv.org/abs/1905.01278) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Scene Adaptation with Memory Regularization in vivo](https://doi.org/10.24963/ijcai.2020/150) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VL-BERT: Pre-training of Generic Visual-Linguistic Representations](https://arxiv.org/abs/1908.08530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [vq-wav2vec: Self-Supervised Learning of Discrete Speech Representations](https://arxiv.org/abs/1910.05453) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Multimodal Clustering for Unsupervised Audiovisual Learning](https://arxiv.org/abs/1807.03094) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grasp2Vec: Learning Object Representations from Self-Supervised Grasping](https://arxiv.org/abs/1811.06964) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invariant Information Clustering for Unsupervised Image Classification and Segmentation](https://arxiv.org/abs/1807.06653) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Actionable Representations from Visual Observations](https://arxiv.org/abs/1808.00928) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning deep representations by mutual information estimation and maximization](https://arxiv.org/abs/1808.06670) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

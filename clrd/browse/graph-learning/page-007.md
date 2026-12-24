@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Ecological Connectivity to Outbreak Risk: A Heterogeneous Graph Network for Epidemiological Reasoning under Sparse Spatiotemporal Data](https://arxiv.org/abs/2601.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning](https://arxiv.org/abs/2609.02984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Finite Cayley Graphs to Growth of Infinite Groups](https://arxiv.org/abs/2607.02102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](https://arxiv.org/abs/2612.18459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Heuristics to Transformers: A Comprehensive Survey of Type Inference from Stripped Binaries](https://doi.org/10.1145/3803633.3803665) | 2026 | Proceedings of the  6th International Conference on Computer Network Security and Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -31,7 +33,8 @@
 | [GADPN: Graph Adaptive Denoising and Perturbation Networks via Singular Value Decomposition](https://arxiv.org/abs/2601.08230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAE: Graph-Augmented Evolution for Scientific Discovery via Reinforcement Optimization](https://arxiv.org/abs/2607.10127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaLoRA: Parameter-Efficient Graph-Aware LLMs for Node Classification](https://arxiv.org/abs/2603.10298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gated Graph Neural Networks for Learning Hidden Independent Cascade Dynamics](https://arxiv.org/abs/2610.04033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gate the Filter, Not the Message: Node-Channel Mixtures for Pre-Propagation GNNs](https://arxiv.org/abs/2606.01660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GATNextHop: A GAT for Shortest Path Routing with Cross-Topology Generalization](https://arxiv.org/abs/2608.23917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Graph neural network prediction of temperature-dependent hydrogen diffusion and thermal conductivity tensors of tungsten containing helium bubbles and grain boundaries](https://arxiv.org/abs/2608.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Network Predictions of Carbon 1s Binding Energies with Near-Experimental Accuracy](https://doi.org/10.1021/acs.jpca.6c05205) | 2026 | The Journal of Physical Chemistry A | — | — | Metadata verified | metadata_api |
 | [Graph Neural Network Reveals the Cortical Morphology of Local Brain Aging in Normal Cognition and Alzheimer&#x27;s Disease](https://doi.org/10.1007/s12021-026-09808-y) | 2026 | Neuroinformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Graph neural networks and the energetic cavity method for combinatorial optimization](https://arxiv.org/abs/2609.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks Applications Across Domains: All Insights You Need](https://arxiv.org/abs/2606.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks are Heuristics](https://arxiv.org/abs/2601.13465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

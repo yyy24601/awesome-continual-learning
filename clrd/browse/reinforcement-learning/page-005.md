@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning](https://arxiv.org/abs/2611.38931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.01750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEGPO: Adaptive Entropy-Guided Policy Optimization for Diffusion Models](https://arxiv.org/abs/2602.06825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +132,6 @@
 | [A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families](https://arxiv.org/abs/2611.39775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reference Architecture of Reinforcement Learning Frameworks](https://doi.org/10.1109/icsa66085.2026.00016) | 2026 | IEEE 23rd International Conference on Software Architecture (ICSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Reinforcement Learning Approach to Space-Filling Input Design for Nonlinear System Identification](https://arxiv.org/abs/2611.18229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A reinforcement learning-based agent for ship hull generative design](https://doi.org/10.1016/j.oceaneng.2026.130214) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [A Reinforcement Learning-Based Model for Mapping and Goal-Directed Navigation Using Multiscale Place Fields](https://arxiv.org/abs/2601.03520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reinforcement Learning-based Transmission Expansion Framework Considering Strategic Bidding in Electricity Markets](https://doi.org/10.1109/pesgm58988.2026.11693158) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Reinforcement Learning Based Universal Sequence Design for Polar Codes](https://arxiv.org/abs/2601.20118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

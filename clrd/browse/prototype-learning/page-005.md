@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdaFPP: Adapt-Focused Bi-Propagating Prototype Learning for Panoramic Activity Recognition](https://doi.org/10.1145/3664647.3680755) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Learning via a Negative Selection Strategy for Few-Shot Bioacoustic Event Detection](https://doi.org/10.1109/icme57554.2024.10687668) | 2024 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advancing Interpretability in Text Classification through Prototype Learning](https://arxiv.org/abs/2410.17546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Augmentation Training Makes Action Recognition Models More Robust to Realistic Video Distribution Shifts](https://doi.org/10.1007/978-981-97-8702-9_13) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A method for quantifying the generalization capabilities of generative models for solving Ising models](https://doi.org/10.1088/2632-2153/ad3710) | 2024 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An Enhanced Federated Prototype Learning Method under Domain Shift](https://arxiv.org/abs/2409.18578) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Explainable Proxy Model for Multiabel Audio Segmentation](https://arxiv.org/abs/2401.08268) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly Detection Utilizing a Riemann Metric for Robust Myoelectric Pattern Recognition](https://arxiv.org/abs/2406.16927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A novel spatial-frequency domain network for zero-shot incremental learning](https://arxiv.org/abs/2402.07216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmenting Prototype Network with TransMix for Few-shot Hyperspectral Image Classification](https://arxiv.org/abs/2401.11724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Evolving Domain Generalization](https://arxiv.org/abs/2206.00047) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exemplar-free Online Continual Learning](https://doi.org/10.1109/icip46576.2022.9897554) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FairCLIP: Social Bias Elimination based on Attribute Prototype Learning and Representation Neutralization](https://arxiv.org/abs/2210.14562) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Semi-Supervised Learning with Prototypical Networks](https://arxiv.org/abs/2205.13921) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot bioacoustic event detection at the DCASE 2022 challenge](https://arxiv.org/abs/2207.07911) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot image segmentation for cross-institution male pelvic organs using registration-assisted prototypical learning](https://doi.org/10.1109/isbi52829.2022.9761453) | 2022 | IEEE 19th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-shot learning for medical text: A systematic review](https://arxiv.org/abs/2204.14081) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot Named Entity Recognition with Entity-level Prototypical Network Enhanced by Dispersedly Distributed Prototypes](https://arxiv.org/abs/2208.08023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Segmentation via Rich Prototype Generation and Recurrent Prediction Enhancement](https://arxiv.org/abs/2210.00765) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flame-state monitoring based on very low number of visible or infrared images via few-shot learning](https://arxiv.org/abs/2210.07845) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

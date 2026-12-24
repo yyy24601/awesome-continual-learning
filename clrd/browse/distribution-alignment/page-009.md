@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regularity of the positional penalization function in inter-sign optimal transport on real measures](https://arxiv.org/abs/2606.19621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regularized Brascamp-Lieb inequalities via Optimal Transport and Study of Equality Cases](https://arxiv.org/abs/2603.21267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regularized Coupling Maps on Matrix Polytopes: From Assignment to Graph Matching and Optimal Transport](https://arxiv.org/abs/2608.29299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement learning for inverse silhouette design and rapid laser cutting of compact parallelogram quad kirigami prototypes](https://doi.org/10.1016/j.matdes.2026.116545) | 2026 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning Towards Broadly and Persistently Beneficial Models](https://arxiv.org/abs/2606.24014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Sparsity and uniform regularity for regularised optimal transport](https://arxiv.org/abs/2601.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity Hurts: Simple Linear Adapter Can Boost Generalized Category Discovery](https://arxiv.org/abs/2605.08183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatially Stratified Distillation for Heterogeneous Radar Place Recognition](https://arxiv.org/abs/2606.18687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Orthogonal Refinement for Robust RGB-Event Visual Object Tracking](https://doi.org/10.1109/icaisisas68969.2026.11567748) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spatiotemporal Feature Alignment and Weighted Fusion in Collaborative Perception Enabled by Network Synchronization and Age of Information](https://doi.org/10.1109/tccn.2026.3717909) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPDAlign: Interpretable Riemannian Alignment for EEG Forward Modeling Shifts](https://arxiv.org/abs/2610.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

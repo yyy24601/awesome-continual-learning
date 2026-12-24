@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Photonic Quantum-Enhanced Knowledge Distillation](https://arxiv.org/abs/2603.14898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://doi.org/10.1002/jcis.70007) | 2026 | Journal of Computing and Information Science in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios](https://arxiv.org/abs/2604.05758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation](https://doi.org/10.1109/jsen.2026.3702561) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Soil Moisture Estimation in Precision Agriculture: A Knowledge Distillation Approach](https://arxiv.org/abs/2610.40432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sometin Beta Pass Notin: Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation](https://arxiv.org/abs/2605.17710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPA-Q: Structure-Preserving Adaptive Post-Training Quantization for Monocular Depth Estimation](https://arxiv.org/abs/2611.04491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

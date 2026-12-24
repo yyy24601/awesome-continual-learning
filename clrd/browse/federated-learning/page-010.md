@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rancangan Konseptual ZTA-Aware Explainable Federated Learning untuk Deteksi Fraud Keuangan: Evaluasi Komponen dan Sensitivitas pada Benchmark Sintetis Cross-Silo](https://doi.org/10.70428/vnbqky74) | 2026 | Journal of Informatics and Electronics Engineering | — | — | Metadata verified | metadata_api |
+| [Rashomon Sets and Model Multiplicity in Federated Learning](https://doi.org/10.1145/3805689.3812290) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rateless Coding for Efficient Model Broadcast in Federated Learning](https://arxiv.org/abs/2611.15499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-World Applications of Federated Learning in Healthcare](https://doi.org/10.1201/9781003766612-10) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Receiver-Domain Behavioral Probing for Backdoor-Resilient Federated GPS Spoofing Detection in UAV Networks](https://arxiv.org/abs/2610.10360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent Advances in CNN-Based Brain Tumor Classification Using MRI](https://doi.org/10.54254/2755-2721/2026.40144) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
@@ -63,6 +66,7 @@
 | [Robust Federated Learning for Malicious Clients using Loss Trend Deviation Detection](https://arxiv.org/abs/2601.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Federated Learning Under Real-World Client Churn](https://arxiv.org/abs/2607.06979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Federated Learning via Byzantine Filtering over Encrypted Updates](https://arxiv.org/abs/2602.05410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Newton Methods via Convex Hull Search](https://arxiv.org/abs/2612.38183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust personalized federated learning under non-IID data for industrial IoT intrusion detection](https://doi.org/10.1016/j.cam.2026.118397) | 2026 | Journal of Computational and Applied Mathematics | — | — | Metadata verified | metadata_api |
 | [Robust Prediction of Thermal Runaway Energy Yield in Li-Ion Cells Under Noisy Measurements: From Hybrid Centralized to Dynamic Federated Learning Models](https://doi.org/10.1016/j.egyai.2026.100981) | 2026 | Energy and AI | — | — | Metadata verified | metadata_api |
 | [Robust Processing and Learning: Principles, Methods, and Wireless Applications](https://arxiv.org/abs/2602.09848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +139,7 @@
 | [Similarity Weighted Aggregation with Global Differential Privacy for Federated Brain Lesion Segmentation](https://arxiv.org/abs/2608.00872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smarter Risk for Smarter Grids: Calibrating Federated Energy Forecasts with Domain-Aware Uncertainty Quantification](https://doi.org/10.21872/annual2026_16776) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Smart Split-Federated Learning over Noisy Channels for Embryo Image Segmentation](https://arxiv.org/abs/2601.18948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning](https://arxiv.org/abs/2612.38117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Social bot detection in the age of ChatGPT: Challenges and opportunities](https://doi.org/10.5210/fm.v28i6.13185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SoK: A Systematic Bidirectional Literature Review of AI &amp; DLT Convergence](https://arxiv.org/abs/2605.10515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SoK: Challenges in Tabular Membership Inference Attacks](https://arxiv.org/abs/2601.15874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [TallyTrain: Communication-Efficient Federated Distillation](https://arxiv.org/abs/2607.00173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data](https://arxiv.org/abs/2602.19271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming the Instability: A Robust Second-Order Optimizer for Federated Learning over Non-IID Data](https://arxiv.org/abs/2603.28316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity](https://arxiv.org/abs/2612.07996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)](https://arxiv.org/abs/2603.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Targeted Label-Flipping and Oversampling Attacks on Federated Conditional GANs](https://arxiv.org/abs/2608.09314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TASER: Task-Aware Spectral Energy Refine for Backdoor Suppression in UAV Swarms Decentralized Federated Learning](https://arxiv.org/abs/2603.10075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

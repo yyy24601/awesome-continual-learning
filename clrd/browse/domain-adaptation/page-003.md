@@ -45,6 +45,7 @@
 | [Adaptation-efficient modulation-format recognition in THz-band fiber-wireless integrated systems via microwave-to-THz cross-band transfer learning](https://doi.org/10.1364/oe.614483) | 2026 | Optics Express | — | — | Metadata verified | metadata_api |
 | [Adapter Merging Reactivates Latent Reasoning Traces: A Mechanism Analysis](https://arxiv.org/abs/2601.18350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adapting Natural Language Processing Models Across Jurisdictions: A pilot Study in Canadian Cancer Registries](https://arxiv.org/abs/2601.00787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting Pretrained ASR Models for Brain-to-Text Decoding](https://arxiv.org/abs/2612.37829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive-CaRe: Adaptive Causal Regularization for Robust Outcome Prediction](https://arxiv.org/abs/2602.06611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive few-shot learning for robust part quality classification in two-photon lithography](https://arxiv.org/abs/2601.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Building and Evaluating a Synthetic Bengali Speech Resource for Telecom Customer Care](https://arxiv.org/abs/2608.20346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADonatello: Towards Real-World Multi-Part 3D CAD Reconstruction](https://arxiv.org/abs/2610.33575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Decision Models for Autonomous Penetration-Testing Harnesses: JEV and Laya as System One Decision Layers for LLM-Driven Pentest Agents](https://arxiv.org/abs/2609.28940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration-Preserving Source-Free Detector Adaptation for Detection and Tracking in Low-SNR Video](https://arxiv.org/abs/2612.31701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

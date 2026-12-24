@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transport based embeddings with topological guarantees](https://arxiv.org/abs/2608.23762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transport, Entropy, and the Cost of Dependence: Maximum Conditional Entropy under Transport Constraints](https://arxiv.org/abs/2611.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transporting Randomized Trial Effects to Real-World Populations via Riesz-Calibrated Optimal Transport](https://arxiv.org/abs/2608.23453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transporting the Past: An Optimal Transport View of Backtracking Counterfactuals](https://arxiv.org/abs/2611.08682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transport Less, Solve Faster: Exploiting sparsity in algorithm design for Unbalanced Optimal Transport](https://arxiv.org/abs/2611.10268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transport Map Likelihood Metamodels for Bayesian Updating under Hybrid Uncertainty](https://arxiv.org/abs/2612.34856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Scaling Algorithms for Unbalanced Transport Problems](https://arxiv.org/abs/1607.05816) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Iterative Bregman Projections for Regularized Transportation Problems](https://arxiv.org/abs/1412.5154) | 2014 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AAAI 2018&#93; Label Distribution Learning by Optimal Transport&#91;&#91;pdf](https://dl.acm.org/doi/pdf/10.5555/3504035.3504587) | Unknown | Unknown | — | — | Candidate | — |

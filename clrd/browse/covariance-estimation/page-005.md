@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Estimation of Shortest Path Covariance Matrices](https://arxiv.org/abs/2011.09986) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Factor analysis in high dimensional biological data with dependent observations](https://arxiv.org/abs/2009.11134) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast covariance parameter estimation of spatial Gaussian process models using neural networks](https://arxiv.org/abs/2012.15339) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Prepivoting for Finite Population Causal Inference](https://doi.org/10.1111/rssb.12439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Self-Concordant Analysis of Frank-Wolfe algorithms](https://arxiv.org/abs/2010.01009) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geodesically parameterized covariance estimation](https://arxiv.org/abs/2001.01805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

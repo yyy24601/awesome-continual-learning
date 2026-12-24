@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering](https://arxiv.org/abs/2601.00269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAKE NEWS DETECTION USING ARTIFICIAL INTELLIGENCE](https://doi.org/10.5281/zenodo.24917348) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [FanCyqlone: A Parallelized Solver for Multi-Horizon Optimal Control](https://arxiv.org/abs/2611.17221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FARRMAC: Fast Approximate Runtime Robustness Metric with Adversarial Calibration](https://arxiv.org/abs/2612.14699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](https://arxiv.org/abs/2612.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FastSpecFit: Spectrophotometric Modeling of 38 Million Extragalactic Targets from the Dark Energy Spectroscopic Instrument Second Data Release](https://arxiv.org/abs/2611.22914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fault detection in solar thermal systems using probabilistic reconstructions](https://doi.org/10.1016/j.solener.2026.115474) | 2026 | Solar Energy | — | — | Metadata verified | metadata_api |
+| [FcsIT: An Open-Source, Cross-Platform Tool for Correlation and Analysis of Fluorescence Correlation Spectroscopy Data](https://doi.org/10.1088/2050-6120/aecf03) | 2026 | Methods and Applications in Fluorescence | — | — | Metadata verified | metadata_api |
+| [Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift](https://arxiv.org/abs/2603.01040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Language Models Under Bandwidth Budgets: Distillation Rates and Conformal Coverage](https://arxiv.org/abs/2605.09986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Uncertainty Quantification on Pseudo Label Exchange](https://arxiv.org/abs/2611.33395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEU: Evidential Uncertainty-Driven Federated Fine-Tuning of Vision Foundation Models for Remote Sensing Image Segmentation](https://arxiv.org/abs/2603.07468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +197,10 @@
 | [Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review](https://doi.org/10.3390/met16121348) | 2026 | Metals | — | — | Metadata verified | metadata_api |
 | [Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change](https://doi.org/10.1109/lcsys.2026.3704414) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation](https://arxiv.org/abs/2606.02486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Function Approximation with Gaussian Processes in Value-Based Model-Free Reinforcement Learning](https://arxiv.org/abs/2612.33438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Meta-Learning for Multi-Objective Chemical Search](https://arxiv.org/abs/2606.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Orthogonal Latent Diffusion with Scale-Selective Uncertainty for Medical Image Super-Resolution](https://arxiv.org/abs/2611.32135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introspective Uncertainty Estimation for LLM-Based Code Generation](https://arxiv.org/abs/2609.13975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection](https://arxiv.org/abs/2612.01506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invascal: Inverse-Vacuity Self-Calibration for Uncertainty-Aware LiDAR Range-View Semantic Segmentation](https://arxiv.org/abs/2606.00069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Calibration Challenges in Probabilistic Electricity Price Forecasting](https://doi.org/10.1145/3765611.3815392) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IRIS: A Real-World Benchmark for Inverse Recovery and Identification of Physical Dynamic Systems from Monocular Video](https://doi.org/10.1007/978-3-032-37324-3_20) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IRSDE-Despeckle: A Physics-Grounded Diffusion Model for Generalizable Ultrasound Despeckling](https://arxiv.org/abs/2602.22717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is BatchEnsemble a Single Model? On Calibration and Diversity of Efficient Ensembles](https://arxiv.org/abs/2601.16936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is It Worth Collecting Additional Covariates?](https://arxiv.org/abs/2611.24031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Isotonic Conformal Inference](https://arxiv.org/abs/2607.16675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JANUS: Structured Bidirectional Generation for Guaranteed Constraints and Analytical Uncertainty](https://arxiv.org/abs/2603.03748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding](https://arxiv.org/abs/2611.29609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Age-of-Latent and Resource Minimization for Wireless Multi-Camera Perception With Temporal Window Selection](https://arxiv.org/abs/2608.09411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint distribution of upstream runoff governs downstream river-discharge prediction uncertainty in distributed ML models](https://arxiv.org/abs/2607.03217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Flow Matching: Consistent Generative and Discriminative Inference from a Shared Flow](https://arxiv.org/abs/2607.23946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JUCAL: Jointly Calibrating Aleatoric and Epistemic Uncertainty in Classification Tasks](https://arxiv.org/abs/2602.20153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Iterative Bregman Projections for Regularized Transportation Problems](https://arxiv.org/abs/1412.5154) | 2014 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AAAI 2018&#93; Label Distribution Learning by Optimal Transport&#91;&#91;pdf](https://dl.acm.org/doi/pdf/10.5555/3504035.3504587) | Unknown | Unknown | — | — | Candidate | — |
 | [AAAI 2020&#93; Sequence Generation with Optimal-Transport-Enhanced Reinforcement Learning&#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/6249) | Unknown | Unknown | — | — | Candidate | — |
 | [AAAI 2021&#93; Learning to Count via Unbalanced Optimal Transport &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/16332) | Unknown | Unknown | — | — | Candidate | — |
 | [AAAI 2023&#93; Prototypical Partial Optimal Transport for Universal Domain Adaptation &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/26287) | Unknown | Unknown | — | — | Candidate | — |

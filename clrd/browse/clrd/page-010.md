@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
+| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Label-Efficient Online Continual Object Detection in Streaming Video | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
@@ -81,6 +86,7 @@
 | [Mitigating Catastrophic Forgetting with Adaptive Transformer Block Expansion in Federated Fine-Tuning](https://doi.org/10.1109/tmc.2026.3682753) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
 | [Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives](https://doi.org/10.1109/tpami.2026.3761391) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Nonprofiled Incremental Learning-Based Side-Channel Attack on Lattice-Based KEMs: The Case Study of Kyber](https://doi.org/10.1109/tcad.2025.3610581) | 2026 | IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems | A | — | Metadata verified | metadata_api |
+| [Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking](https://doi.org/10.1007/s11263-026-03115-4) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Restoring Without Forgetting: Continual Learning Across Image Degradations](https://doi.org/10.5244/c.40.261) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Scaling few-shot spoken word classification with generative meta-continual learning](https://doi.org/10.21437/interspeech.2026-408) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -175,6 +181,7 @@
 | [Class-incremental continual learning into the extended derverse](https://doi.org/10.1109/tpami.2022.3206549) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
 | [CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-503) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Complementary Calibration: Boosting General Continual Learning with Collaborative Distillation and Self-Supervision](https://doi.org/10.1109/tip.2022.3230457) | 2023 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
+| [CoReS: Compatible Representations via Stationarity](https://doi.org/10.1109/tpami.2023.3259542) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
 | [DeCoR: Defy Knowledge Forgetting by Predicting Earlier Audio Codes](https://doi.org/10.21437/interspeech.2023-2297) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement](https://doi.org/10.21437/interspeech.2023-613) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Few-Shot Class-incremental Audio Classification Using Adaptively-refined Prototypes](https://doi.org/10.21437/interspeech.2023-1380) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -193,14 +200,7 @@
 | [Uncertainty-aware contrastive distillation for incremental semantic segmentation](https://doi.org/10.1109/tpami.2022.3163806) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Behavior Self-Organization Supports Task Inference for Continual Robot Learning](https://arxiv.org/abs/2309.16245) | 2023 | IROS | C | A | Conflict | curated_label |
 | [Continual Policy Distillation of RL-based Controllers for Soft Robotic In-Hand Manipulation](https://arxiv.org/abs/2309.07898) | 2023 | IROS | C | A | Conflict | curated_label |
-| [CoRaL: Continual Representation Learning for Overcoming Catastrophic Forgetting](https://dl.acm.org/doi/abs/10.5555/3545946.3598866) | 2023 | AAMAS | B | A | Candidate | curated_label |
-| [CoReS: Compatible Representations via Stationarity](https://ieeexplore.ieee.org/abstract/document/10077426) | 2023 | TPAMI | A | — | Candidate | curated_label |
 | [Generative Replay Inspired by Hippocampal Memory Indexing for Continual Language Learning](https://aclanthology.org/2023.eacl-main.65/) | 2023 | EACL | — | A | Candidate | curated_label |
 | [Adaptive Progressive Continual Learning](https://doi.org/10.1109/tpami.2021.3095064) | 2022 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Adversarial and Sequential Training for Cross-lingual Prosody Transfer TTS](https://doi.org/10.21437/interspeech.2022-865) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [CIRCLE: Continual Repair across Programming Languages](https://arxiv.org/abs/2205.10956) | 2022 | ISSTA | A | A | Metadata verified | curated_label |
-| [Class-incremental learning survey and performance evaluation on image classification](https://arxiv.org/abs/2010.15277) | 2022 | TPAMI | A | — | Conflict | curated_label |
-| [Communication-efficient federated continual learning for distributed learning system with Non-IID data](https://doi.org/10.1007/s11432-020-3419-4) | 2022 | Science China Information Sciences | A | — | Metadata verified | metadata_api |
-| [Continual Attentive Fusion for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2202.00432) | 2022 | TMM | A | — | Metadata verified | curated_label |
-| [Continual Referring Expression Comprehension via Dual Modular Memorization](https://doi.org/10.1109/tip.2022.3212317) | 2022 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
-| [CrowdOS: A Ubiquitous Operating System for Crowdsourcing and Mobile Crowd Sensing](https://doi.org/10.1109/tmc.2020.3015750) | 2022 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |

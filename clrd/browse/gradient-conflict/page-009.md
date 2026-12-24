@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Large Language Model-Aided Evolutionary Search for Constrained Multiobjective Optimization](https://arxiv.org/abs/2405.05767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning-Guided Design of Non-Reciprocal and Asymmetric Elastic Chiral Metamaterials](https://arxiv.org/abs/2404.13215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Maintaining Diversity Provably Helps in Evolutionary Multimodal Optimization](https://arxiv.org/abs/2406.02658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematical Opportunities in Digital Twins (MATH-DT)](https://arxiv.org/abs/2402.10326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoFormer: Multi-objective Antimicrobial Peptide Generation Based on Conditional Transformer Joint Multi-modal Fusion Descriptor](https://arxiv.org/abs/2406.02610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MORL-Prompt: An Empirical Analysis of Multi-Objective Reinforcement Learning for Discrete Prompt Optimization](https://doi.org/10.18653/v1/2024.findings-emnlp.577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCC++: Model Predictive Contouring Control for Time-Optimal Flight with Safety Constraints](https://doi.org/10.15607/rss.2024.xx.109) | 2024 | Robotics: Science and Systems XX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

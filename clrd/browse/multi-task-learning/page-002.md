@@ -133,6 +133,7 @@
 | [An Analysis of Multi-Task Architectures for the Hierarchic Multi-Label Problem of Vehicle Model and Make Classification](https://arxiv.org/abs/2603.01746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AN INTELLIGENT DEEP LEARNING FRAMEWORK FOR OBJECT DETECTION AND ATTRIBUTE RECOGNITION WITH STREAMLIT](https://ijerst.org/index.php/ijerst/article/view/5053) | 2026 | International Journal of Engineering Research and Science &amp; Technology | — | — | Metadata verified | metadata_api |
 | [A non-smooth regularization framework for learning over multitask graphs](https://doi.org/10.1109/tsp.2026.3758427) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A per-objective adaptive sampling algorithm for finite-sum multiobjective optimization](https://arxiv.org/abs/2612.38561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APEX: Large-scale Multi-task Aesthetic-Informed Popularity Prediction for AI-Generated Music](https://arxiv.org/abs/2605.03395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application‐Oriented Discovery of Prussian Blue Analogue Catalysts for Urea Electrolysis via Multi‐Task Learning and Pareto Screening](https://doi.org/10.1002/anie.1619045) | 2026 | Angewandte Chemie International Edition | — | — | Conflict | metadata_api |
 | [Application‐Oriented Discovery of Prussian Blue Analogue Catalysts for Urea Electrolysis via Multi‐Task Learning and Pareto Screening](https://doi.org/10.1002/ange.1619045) | 2026 | Angewandte Chemie | — | — | Conflict | metadata_api |
@@ -203,4 +204,3 @@
 | [DEE-LJP: Document-level Event Extraction for Complex Legal Judgment Prediction](https://doi.org/10.24846/v35i4y202601) | 2026 | Studies in Informatics and Control | — | — | Metadata verified | metadata_api |
 | [Deep Learning-Based Active Trim Panels for Enhanced Aircraft Interior Noise Control](https://arxiv.org/abs/2608.02421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepMTL2R: A Library for Deep Multi-task Learning to Rank](https://arxiv.org/abs/2602.14519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Multitask Learning for Mixed-Type Outcomes with Shared Sparsity](https://arxiv.org/abs/2607.00995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

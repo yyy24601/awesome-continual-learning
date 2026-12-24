@@ -56,6 +56,7 @@
 | [When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting](https://arxiv.org/abs/2611.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Structure Matter in Continual Learning? Dimensionality Controls When Modularity Shapes Representational Geometry](https://arxiv.org/abs/2604.27656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Should Deployed BCI Decoders Adapt? A Resource-Priced Ladder for Frozen EEG Trunks](https://arxiv.org/abs/2611.25315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Should Gene Semantics Correct Graph-Based Perturbation Predictions?](https://arxiv.org/abs/2612.38866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Tabular Foundation Models Transfer Across Modalities: A Systematic Evaluation Across 95 Datasets, 7 Modalities, and Two Regimes](https://arxiv.org/abs/2606.02106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Victorian Becomes a Prompt: Literary Periodization as a Generative Constraint in 100 AI-Generated Novels](https://arxiv.org/abs/2609.08689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Cross-Skeleton Retargeting Is Non-Identifiable: Structural Limits of Generative Motion Models](https://arxiv.org/abs/2609.37297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Jailbreaking Attack against Multimodal Large Language Model](https://arxiv.org/abs/2402.02309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Listening to Multi-talker Conversations: Modular and End-to-end Perspectives](https://arxiv.org/abs/2402.08932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine learning for accuracy in density functional approximations](https://doi.org/10.1002/jcc.27366) | 2024 | Journal of Computational Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

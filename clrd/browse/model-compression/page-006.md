@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight Transformer Architectures for Edge Devices in Real-Time Applications](https://arxiv.org/abs/2601.03290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions](https://arxiv.org/abs/2609.05334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LILA: Data-Free Structured Pruning of LLMs via Latent Spectral Geometry](https://arxiv.org/abs/2609.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limite 1B - Violetto: Technical Report](https://arxiv.org/abs/2611.21646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [PGUDA: Pressure-Guided Unsupervised Domain Adaptation with Cross-Modal Knowledge Distillation for sEMG-Based Gesture Recognition](https://arxiv.org/abs/2606.31349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase Transitions in Neural Networks Pruning](https://arxiv.org/abs/2602.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining](https://arxiv.org/abs/2602.06184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Photonic Quantum-Enhanced Knowledge Distillation](https://arxiv.org/abs/2603.14898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

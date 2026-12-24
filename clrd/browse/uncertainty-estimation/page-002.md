@@ -92,6 +92,7 @@
 | [AGE-Net: Spectral--Spatial Fusion and Anatomical Graph Reasoning with Evidential Ordinal Regression for Knee Osteoarthritis Grading](https://arxiv.org/abs/2601.17336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy Framework with a Reliability, Safety and Cost Simulation](https://doi.org/10.21203/rs.3.rs-12126050/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Agentic multi-fidelity learning of quasiparticle and excitonic properties](https://arxiv.org/abs/2606.07836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aggregation of Statistical Evidence under Exchangeability](https://arxiv.org/abs/2607.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aging gracefully? Reliability profiling and temporal forensics of frozen and adapted text classifiers](https://doi.org/10.1016/j.array.2026.101561) | 2026 | Array | — | — | Metadata verified | metadata_api |
 | [A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty](https://doi.org/10.1109/sscet69323.2026.11735531) | 2026 | Southeast Symposium on Contemporary Engineering Topics (SSCET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Trustworthy Watermarking Framework for LLM-Generated Food Safety Content](https://doi.org/10.1109/icme66108.2026.11790657) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Attention-Discounted Adaptive Sampler for Masked Diffusion Language Models](https://arxiv.org/abs/2606.10829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attractor-Keyed Memory](https://arxiv.org/abs/2603.17049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attribution and Uncertainty Behavior of Learned Residual Gyro Correction for Gyro-Stellar Estimation](https://arxiv.org/abs/2607.24608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

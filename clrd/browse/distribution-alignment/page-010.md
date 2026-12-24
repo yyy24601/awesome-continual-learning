@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatial Orthogonal Refinement for Robust RGB-Event Visual Object Tracking](https://doi.org/10.1109/icaisisas68969.2026.11567748) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Spatiotemporal Feature Alignment and Weighted Fusion in Collaborative Perception Enabled by Network Synchronization and Age of Information](https://doi.org/10.1109/tccn.2026.3717909) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SPDAlign: Interpretable Riemannian Alignment for EEG Forward Modeling Shifts](https://arxiv.org/abs/2610.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speciation in score-based diffusion as a partition problem](https://arxiv.org/abs/2611.39479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Identifiability and Arithmetic Rigidity under Optimal Transport](https://doi.org/10.5281/zenodo.25180849) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Spectral Obstructions to Contracting Transport Maps on Curved Spaces](https://arxiv.org/abs/2605.24705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Transductive Generalization for GNNs via Optimal Transport](https://arxiv.org/abs/2603.09257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transition-Aware best-of-N sampling for Longitudinal Chest X-ray Reports](https://arxiv.org/abs/2606.28393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transitions in optimal matchings with concave costs on the line](https://arxiv.org/abs/2611.37875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transport based embeddings with topological guarantees](https://arxiv.org/abs/2608.23762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transport, Entropy, and the Cost of Dependence: Maximum Conditional Entropy under Transport Constraints](https://arxiv.org/abs/2611.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transporting Randomized Trial Effects to Real-World Populations via Riesz-Calibrated Optimal Transport](https://arxiv.org/abs/2608.23453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

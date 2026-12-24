@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Validation of harmonic-space likelihood methods for LiteBIRD B-mode polarisation analysis](https://arxiv.org/abs/2610.18036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile](https://doi.org/10.1186/s12889-026-29442-2) | 2026 | BMC Public Health | — | — | Metadata verified | metadata_api |
+| [Vine Copula VAR:From Recursive Margins to Joint Forecast Inference](https://arxiv.org/abs/2610.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vyntri: Analytic Adaptation of Frozen Pretrained Vision Representations for CPU-Constrained Image Classification](https://doi.org/10.5281/zenodo.25446420) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Covariance Operator Estimation: Sparsity, Lengthscale, and Ensemble Kalman Filters](https://arxiv.org/abs/2310.16933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAC: Detector-Agnostic Spatial Covariances for Deep Local Features](https://arxiv.org/abs/2305.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Estimation, Tracking, and System Identification of Deterministic and Stochastic Optical Spot Dynamics](https://doi.org/10.1364/oe.486642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data sparse multilevel covariance estimation in optimal complexity](https://arxiv.org/abs/2301.11992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Multi-Frame Filtering for Hearing Aids](https://arxiv.org/abs/2305.08225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deviation bounds for the norm of a random vector under exponential moment conditions with applications](https://arxiv.org/abs/2309.02302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Multi-Task Learning with Solvent-Aware Augmentation for Drug Discovery](https://arxiv.org/abs/2508.01799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contributions to Label-Efficient Learning in Computer Vision and Remote Sensing](https://arxiv.org/abs/2508.15973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling](https://arxiv.org/abs/2510.08878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable joint noise reduction and hearing loss compensation using a differentiable auditory model](https://doi.org/10.21437/clarity.2025-14) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MARRO: Multi-headed Attention for Rhetorical Role Labeling in Legal Documents](https://arxiv.org/abs/2503.10659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MassTool: A Multi-Task Search-Based Tool Retrieval Framework for Large Language Models](https://arxiv.org/abs/2507.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MATAI: A Generalist Machine Learning Framework for Property Prediction and Inverse Design of Advanced Alloys](https://arxiv.org/abs/2511.10108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MaZO: Masked Zeroth-Order Optimization for Multi-Task Fine-Tuning of Large Language Models](https://arxiv.org/abs/2502.11513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Underwater Monocular Metric Depth Estimation: Real-World Benchmarks and Synthetic Fine-Tuning with Vision Foundation Models](https://arxiv.org/abs/2507.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook](https://arxiv.org/abs/2502.20067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2508.08660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified modality separation: A vision-language framework for unsupervised domain adaptation](https://arxiv.org/abs/2508.04987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Modeling Language Code Generation from Diagram Images Using Multimodal Large Language Models](https://doi.org/10.1016/j.mlwa.2025.100660) | 2025 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniTrans: A Unified Vertical Federated Knowledge Transfer Framework for Enhancing Cross-Hospital Collaboration](https://arxiv.org/abs/2501.11388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Adversarial Domain Adaptation Being Aware of Class Relationships](https://arxiv.org/abs/1905.11931) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adversarial Domain Adaptation for Stance Detection](https://arxiv.org/abs/1902.02401) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Domain Adaptation with Domain Mixup](https://arxiv.org/abs/1912.01805) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Invariant Feature Learning with Accuracy Constraint for Domain Generalization](https://arxiv.org/abs/1904.12543) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Learning and Self-Teaching Techniques for Domain Adaptation in Semantic Segmentation](https://arxiv.org/abs/1909.00781) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalization Error Bound for Multi-class Domain Generalization](https://arxiv.org/abs/1905.10392) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

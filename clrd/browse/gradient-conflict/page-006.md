@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [V-Zero: Gating On-Policy Distillation with Contrastive Visual Evidence for Fine-Grained Visual Reasoning](https://arxiv.org/abs/2606.25319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Watermark Basins: Black-Box Detection of Distilled LLMs](https://arxiv.org/abs/2610.37266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wear and sealing performance of novel PLUS seals: effect of surface grooving](https://doi.org/10.1108/ilt-03-2026-0132) | 2026 | Industrial Lubrication and Tribology | — | — | Metadata verified | metadata_api |
+| [When Data Imbalance Helps: Robust Generalization Through Shortcut Saturation](https://arxiv.org/abs/2607.10116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning](https://arxiv.org/abs/2607.25593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents](https://arxiv.org/abs/2611.34154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Rewards Disagree: Reward Weighting for Token-Efficient Video Reasoning](https://arxiv.org/abs/2604.04415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations](https://arxiv.org/abs/2505.19888) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generator Sets for the Minkowski Sum Problem -- Theory and Insights](https://arxiv.org/abs/2501.18420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genetic AI: Evolutionary Games for ab initio dynamic Multi-Objective Optimization](https://arxiv.org/abs/2501.19113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Optimization of Patterned Conductive Polymer Composite-based Strain Sensors Toward Enhanced Sensing Performance](https://arxiv.org/abs/2503.05603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoPix: Multi-Modal Large Language Model for Pixel-level Image Understanding in Remote Sensing](https://arxiv.org/abs/2501.06828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global Descent Method for Non-convex Multi-objective Optimization Problems](https://arxiv.org/abs/2507.22390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Governance-Aware Hybrid Fine-Tuning for Multilingual Large Language Models](https://doi.org/10.1109/bigdata66926.2025.11401808) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

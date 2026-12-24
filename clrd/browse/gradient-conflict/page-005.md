@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions](https://arxiv.org/abs/2611.21933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Infused Neural MPC of a DC-DC Boost Converter with Adaptive Transient Recovery and Enhanced Dynamic Stability](https://doi.org/10.1109/idcd69431.2026.11519470) | 2026 | IEEE International Conference on Intelligent Design and Control of Automation and Drive Systems (IDCD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PID-Guided Partial Alignment for Multimodal Decentralized Federated Learning](https://arxiv.org/abs/2601.10012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +49,7 @@
 | [Real-Time Pareto Strategy Synthesis for Single-Pursuer Multi-Evader Target Guarding Under Asymmetric Information](https://arxiv.org/abs/2612.05312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent research and development status of machine learning for laser cladding: A review](https://doi.org/10.60893/figshare.lia.c.8870368) | 2026 | AIP Publishing | — | — | Metadata verified | metadata_api |
 | [RECOB: Reliable Benchmarking of Experimental Optimization in Chemistry and Materials Science](https://arxiv.org/abs/2609.20891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency](https://arxiv.org/abs/2612.38769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning-Guided NSGA-II Enhanced with Gray Relational Coefficient for Multi-Objective Optimization: Application to NASDAQ Portfolio Optimization](https://doi.org/10.3390/math14020296) | 2026 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement learning to design near-perfect acoustic absorbers](https://arxiv.org/abs/2611.15422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,6 +93,7 @@
 | [SegMate: Asymmetric Attention-Based Lightweight Architecture for Efficient Multi-Organ Segmentation](https://arxiv.org/abs/2602.23903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEISMO-FUSION: A Data-Integrated, Risk-Targeted Framework for Seismic Analysis and Design of Reinforced Concrete Buildings with Construction-Quality Uncertainty, Surrogate-Assisted Multi-Objective Optimization and Digital-Twin Monitoring](https://doi.org/10.13140/rg.2.2.16247.25766) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Selective Knowledge Control for Continual Learning of GUI Agents over Application Streams](https://arxiv.org/abs/2609.06530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Geometry: GT-Free and Plug-and-Play Test-Time Adaptation for Geometrically Consistent 3D Vision Foundation Models](https://arxiv.org/abs/2608.10708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-OPD: On-Policy Distillation for Flow Matching Models without Teacher](https://arxiv.org/abs/2608.26872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised feature representation learning for optical inspection images of power equipment](https://doi.org/10.1117/12.3138014) | 2026 | International Conference on Graph Neural Networks, Photonic Sensing, and Intelligence (GNNPS ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Visual Para-Thinker++: A Single-Policy Multi-Agent Framework for Visual Reasoning](https://arxiv.org/abs/2606.09290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence](https://arxiv.org/abs/2607.14510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon](https://arxiv.org/abs/2612.03959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [V-Zero: Gating On-Policy Distillation with Contrastive Visual Evidence for Fine-Grained Visual Reasoning](https://arxiv.org/abs/2606.25319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Watermark Basins: Black-Box Detection of Distilled LLMs](https://arxiv.org/abs/2610.37266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wear and sealing performance of novel PLUS seals: effect of surface grooving](https://doi.org/10.1108/ilt-03-2026-0132) | 2026 | Industrial Lubrication and Tribology | — | — | Metadata verified | metadata_api |
-| [When Data Imbalance Helps: Robust Generalization Through Shortcut Saturation](https://arxiv.org/abs/2607.10116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
