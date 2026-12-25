@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs](https://arxiv.org/abs/2612.40315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GOD: Enhancing Generalization via Deep Grafting for Sequential Recommendation](https://doi.org/10.1145/3799682.3841117) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GoiBERT: Compact Vietnamese Language Models via Two-Stage Knowledge Distillation](https://arxiv.org/abs/2610.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Golden Topological Optimizer (GTO): Neural Network Compression, Pruning, and Training Architecture Based on the Ontology of the Fold](https://doi.org/10.5281/zenodo.24328212) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GPrune-LLM: Generalization-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2603.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRADUS: Three-Tier FFN Compression with Original-Dictionary Medium Neurons](https://doi.org/10.5281/zenodo.24640548) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [LightSEAD: Lightweight SE(3)-Aware Keypoint Detector through Selective Knowledge Distillation](https://arxiv.org/abs/2611.23661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight 3D Object Detection via Mamba-Based Knowledge Distillation](https://doi.org/10.1109/lra.2026.3719203) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Deep Learning Methods for Industrial Product Surface Defect Detection](https://doi.org/10.9734/jerr/2026/v28i122080) | 2026 | Journal of Engineering Research and Reports | — | — | Metadata verified | metadata_api |
-| [Lightweight Federated Learning Model Using Grouping Techniques](https://doi.org/10.59992/ijci.2026.v5n12p5) | 2026 | International Journal of Computers and Informatics | — | — | Metadata verified | metadata_api |
-| [Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment](https://arxiv.org/abs/2607.26238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight RT-DETR enhanced with occlusion tolerance and network pruning for piglet multi-behavior detection under complex breeding scenarios](https://doi.org/10.1016/j.atech.2026.102831) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
-| [Lightweight SAR Ship Detection via Contrastive Distillation](https://doi.org/10.1145/3787109.3816389) | 2026 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

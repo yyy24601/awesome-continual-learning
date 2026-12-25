@@ -4,13 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Domain Adaptation Being Aware of Class Relationships](https://arxiv.org/abs/1905.11931) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adversarial Domain Adaptation for Stance Detection](https://arxiv.org/abs/1902.02401) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Domain Adaptation with Domain Mixup](https://arxiv.org/abs/1912.01805) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Invariant Feature Learning with Accuracy Constraint for Domain Generalization](https://arxiv.org/abs/1904.12543) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Learning and Self-Teaching Techniques for Domain Adaptation in Semantic Segmentation](https://arxiv.org/abs/1909.00781) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalization Error Bound for Multi-class Domain Generalization](https://arxiv.org/abs/1905.10392) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Upper Bound for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.01409) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adversarial Perturbation Oriented Domain Adaptation Approach for Semantic Segmentation](https://arxiv.org/abs/1912.08954) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Unsupervised Camera-aware Domain Adaptation Framework for Person Re-identification](https://arxiv.org/abs/1904.03425) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A review of domain adaptation without target labels](https://doi.org/10.1109/tpami.2019.2945942) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Bayesian Uncertainty Matching for Unsupervised Domain Adaptation](https://arxiv.org/abs/1906.09693) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Neural Network Robustness to Common Corruptions and Perturbations](https://arxiv.org/abs/1903.12261) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Butterfly: One-step Approach towards Wildly Unsupervised Domain Adaptation](https://arxiv.org/abs/1905.07720) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -202,5 +204,3 @@
 | [IEEE Access 2023](https://ieeexplore.ieee.org/document/10128983) | Unknown | Unknown | — | — | Candidate | — |
 | [IEEE TMI 2020](https://ieeexplore.ieee.org/document/9139471) | Unknown | Unknown | — | — | Candidate | — |
 | [Image and Vision Computing 2020](https://arxiv.org/abs/2008.01882) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Kurcuma: a kitchen utensil recognition collection for unsupervised domain adaptation](https://link.springer.com/article/10.1007/s10044-023-01147-x) | Unknown | Unknown | — | — | Candidate | — |
-| [MiCo: Mixup Co-Training for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

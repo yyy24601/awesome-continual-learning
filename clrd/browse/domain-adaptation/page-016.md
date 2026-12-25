@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Kurcuma: a kitchen utensil recognition collection for unsupervised domain adaptation](https://link.springer.com/article/10.1007/s10044-023-01147-x) | Unknown | Unknown | — | — | Candidate | — |
+| [MiCo: Mixup Co-Training for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Opposite Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Prior-based Domain Adaptive Object Detection for Adverse Weather Conditions](https://arxiv.org/abs/1912.00070) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Reducing Domain Gap via Style-Agnostic Networks](https://arxiv.org/abs/1910.11645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

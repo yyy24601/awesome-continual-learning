@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Your decision path does matter in pre-training industrial recommenders with multi-source behaviors](https://arxiv.org/abs/2405.17132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$α$-TCVAE: On the relationship between Disentanglement and Diversity](https://arxiv.org/abs/2411.00588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Achievable and Analytic Solution to Information Bottleneck for Gaussian Mixtures](https://arxiv.org/abs/2302.03549) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck Characterization of the Understanding-Workload Tradeoff](https://arxiv.org/abs/2310.07802) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An inverse modeling method to estimate undertain spatial configurations from 2d information and time-based visual discriminations](https://doi.org/10.52842/conf.caadria.2023.1.261) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximate information maximization for bandit games](https://arxiv.org/abs/2310.12563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Principled Paraphrase Generation with Parallel Corpora](https://arxiv.org/abs/2205.12213) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pruning Adversarially Robust Neural Networks without Adversarial Examples](https://arxiv.org/abs/2210.04311) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Energetic and Entropic Pathways in Molecular Systems](https://arxiv.org/abs/2203.07560) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qubit seriation: Improving data-model alignment using spectral ordering](https://arxiv.org/abs/2211.15978) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R2-Trans:Fine-Grained Visual Categorization with Redundancy Reduction](https://arxiv.org/abs/2204.10095) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Renyi Fair Information Bottleneck for Image Classification](https://arxiv.org/abs/2203.04950) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

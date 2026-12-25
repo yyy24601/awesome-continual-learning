@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Extending the Horizon of Early Diagnosis: Lung Cancer Prediction with Vision Transformers](https://arxiv.org/abs/2608.21571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software](https://arxiv.org/abs/2602.04894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://doi.org/10.1016/j.commatsci.2026.114902) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Facial beauty prediction fusing transfer learning and broad learning system](https://doi.org/10.1007/s00500-022-07563-1%28012345678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness, Bias and Transferability in Agricultural Artificial Intelligence: A Systematic Review of Evidence, Data Gaps and Implications for Smallholder Farming](https://doi.org/10.59543/vnbd3n56) | 2026 | Knowledge and Decision Systems with Applications | — | — | Metadata verified | metadata_api |
 | [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Klasifikasi Citra Sampah Menggunakan Convolutional Neural Network dengan Arsitektur MobileNetV2](https://doi.org/10.58602/jaiti.v4i4.455) | 2026 | Journal of Artificial Intelligence and Technology Information (JAITI) | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Kekeruhan Air Berbasis Citra Menggunakan EfficientNet-Lite0 pada Raspberry Pi 4 untuk Pemantauan Real-Time Instalasi Pengolahan Air Minum](https://doi.org/10.58602/jaiti.v4i4.452) | 2026 | Journal of Artificial Intelligence and Technology Information (JAITI) | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Lima Jenis Bunga Menggunakan MobileNetV2: Evaluasi S1–S4 dan Inferensi Model S3](https://doi.org/10.24433/co.7496681.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
-| [Klasifikasi Penyakit Daun Anggur Dengan Transfer Learning: Studi Komperatif MobileNetV2, ResNet50, EfficientNetB0](https://doi.org/10.26760/mindjournal.v11i2.173-187) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
-| [Klasifikasi Penyakit Daun Apel Menggunakan Convolutional Neural Network dengan Transfer Learning (MobileNetV2 dan ResNet50) pada Dataset PlantVillage](https://doi.org/10.24433/co.8212211.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
-| [Klasifikasi Penyakit Daun Hortikultura Berbasis Transfer Learning MobileNetV2 dan Grad-CAM](https://doi.org/10.26760/mindjournal.v11i2.247-261) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |

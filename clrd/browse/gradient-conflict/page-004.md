@@ -73,6 +73,7 @@
 | [MODULE: A Mutual-Promoting Deep Unfolding Framework Towards Degradation-Robust Multi-modal Image Fusion](https://arxiv.org/abs/2611.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-ELA: Rigorously Expanding Exploratory Landscape Features for Automated Algorithm Selection in Continuous Multi-Objective Optimisation](https://arxiv.org/abs/2602.00098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOELIGA: a multi-objective evolutionary approach for feature selection with local improvement](https://arxiv.org/abs/2603.20934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOLECULE TO MEDICINE: AN EXPLAINABLE AI-CHEMISTRY STRATEGY FOR INTELLIGENT DRUG DELIVERY AND FORMULATION OPTIMIZATION](https://doi.org/10.25258/ijddt.16.83s.68) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [MolRGen: A Training and Evaluation Setting for De Novo Molecular Generation with Reasonning Models](https://arxiv.org/abs/2603.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Constrained Adaptive Flow Matching for Climate Downscaling](https://arxiv.org/abs/2604.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-driven spectrum-wise parameter identification of PEMFC equivalent-circuit models from EIS](https://doi.org/10.1016/j.rineng.2026.114857) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
-| [Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced $γ&#x27;$ solvus temperature](https://arxiv.org/abs/2609.27405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

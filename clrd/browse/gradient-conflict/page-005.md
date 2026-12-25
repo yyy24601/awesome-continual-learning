@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced $γ&#x27;$ solvus temperature](https://arxiv.org/abs/2609.27405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions](https://arxiv.org/abs/2611.21933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Infused Neural MPC of a DC-DC Boost Converter with Adaptive Transient Recovery and Enhanced Dynamic Stability](https://doi.org/10.1109/idcd69431.2026.11519470) | 2026 | IEEE International Conference on Intelligent Design and Control of Automation and Drive Systems (IDCD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -197,10 +198,9 @@
 | [Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models](https://arxiv.org/abs/2603.10445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unmasking On-Policy Distillation: Where It Helps, Where It Hurts, and Why](https://arxiv.org/abs/2605.10889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update of PHYSBO: Improving Usability and Portability of Bayesian Optimization for Physics and Materials Research](https://doi.org/10.1016/j.cpc.2026.110368) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](https://arxiv.org/abs/2612.41260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Utilizing intermediate states in quantum annealing for multi-objective optimization](https://doi.org/10.7566/jpsj.95.053001) | 2026 | Journal of the Physical Society of Japan | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Valorization of shield waste slurry in a low-carbon two-component grouting composite: Multi-objective optimization, hydration mechanisms, and techno-environmental assessment](https://doi.org/10.1016/j.psep.2026.110057) | 2026 | Process Safety and Environmental Protection | — | — | Metadata verified | metadata_api |
 | [Variable Search Stepsize for Randomized Local Search in Multi-Objective Combinatorial Optimization](https://arxiv.org/abs/2602.05675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verifiable, Privacy-Preserving and Collaborative Multi-Objective Optimization with NSGA-II on Blockchain](https://arxiv.org/abs/2611.11567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Para-Thinker++: A Single-Policy Multi-Agent Framework for Visual Reasoning](https://arxiv.org/abs/2606.09290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence](https://arxiv.org/abs/2607.14510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon](https://arxiv.org/abs/2612.03959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

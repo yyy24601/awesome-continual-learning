@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLM-Based Schema-Aware Split Learning for Privacy-Preserving Mental Distress Prediction Across Heterogeneous Surveys](https://arxiv.org/abs/2609.15871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts](https://arxiv.org/abs/2611.30667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM is Not All You Need: A Systematic Evaluation of ML vs. Foundation Models for text and image based Medical Classification](https://doi.org/10.1109/aaiml67890.2026.11498078) | 2026 | International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoCA: Forward-Only LLM Tuning after One-Shot Calibration with Local Credit Assignment](https://arxiv.org/abs/2608.03020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized LoRA-MoE: Mixture of Low-Rank Experts With Adaptive Routing](https://arxiv.org/abs/2607.05114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locally Deployable Small Language Models for Emergency Department Decision Support: A Systematic Benchmark of Fine-Tuning Strategies](https://arxiv.org/abs/2608.10273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [On Growth and Form, and Function: Reusable Regulatory Handles Control Phenotypic Variation](https://arxiv.org/abs/2609.29755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Construction and Implications of Low-Loss Valleys in LoRA-based Bayesian Inference](https://arxiv.org/abs/2605.29580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Convergence of Stochastic Low-Rank Adaptation](https://arxiv.org/abs/2607.21975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation](https://arxiv.org/abs/2607.10172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Scaling of PEFT: Towards Million Personal Models of Trillion Parameters](https://arxiv.org/abs/2606.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

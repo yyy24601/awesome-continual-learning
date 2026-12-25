@@ -70,6 +70,7 @@
 | [Uncertainty Quantification in CNN Through the Bootstrap of Convex Neural Networks](https://doi.org/10.1609/aaai.v35i13.17434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification in neural network-based glucose prediction for diabetes](https://arxiv.org/abs/2603.04955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification in PINNs for Turbulent Flows: Bayesian Inference and Repulsive Ensembles](https://arxiv.org/abs/2604.17156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models](https://arxiv.org/abs/2612.12373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification of Spline Predictors on Compact Riemannian Manifolds](https://arxiv.org/abs/2603.24259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification via conformal prediction in data assimilation](https://arxiv.org/abs/2606.27001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification via Invariant-Measure Conformal Prediction](https://arxiv.org/abs/2606.31607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ICLR&#x27;20&#93; PITFALLS OF IN-DOMAIN UNCERTAINTY ESTIMATION AND ENSEMBLING IN DEEP LEARNING &#91;link](https://openreview.net/pdf?id=BJxI5gHKDr) | Unknown | Unknown | — | — | Candidate | — |
 | [ICML&#x27;16&#93; Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning &#91;link](https://arxiv.org/abs/1506.02142) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ICML&#x27;19&#93; Uncertainty Estimation Using a Single Deep Deterministic Neural Network &#91;link](https://arxiv.org/abs/2003.02037) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [NIPS&#x27;17&#93; Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles &#91;link](https://arxiv.org/abs/1612.01474) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional normalizing flow for statistical inverse problems of partial differential equations](https://arxiv.org/abs/2411.13277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Stochastic Gradient MCMC for Bayesian Neural Networks](https://arxiv.org/abs/2409.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Function-Space MCMC for Bayesian Wide Neural Networks](https://arxiv.org/abs/2408.14325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Modeling of Neural Dynamics via Latent Stochastic Differential Equations](https://arxiv.org/abs/2412.12112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Principal Component Regression via Variational Inference](https://arxiv.org/abs/2409.02327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

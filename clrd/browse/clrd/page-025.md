@@ -4,6 +4,41 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learning for Generative AI: From LLMs to MLLMs and Beyond](https://arxiv.org/abs/2506.13045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Image Captioning through Improved Image-Text Alignment](https://arxiv.org/abs/2510.06009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Multiple Modalities](https://arxiv.org/abs/2503.08064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual learning for rotating machinery fault diagnosis with cross-domain environmental and operational variations](https://arxiv.org/abs/2504.10151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Singing Voice Separation with Human in the Loop Adaptation](https://arxiv.org/abs/2512.02432) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation](https://doi.org/10.1109/lra.2025.3619687) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Learning for VLMs: A Survey and Taxonomy Beyond Forgetting](https://arxiv.org/abs/2508.04227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Wireless Channel Prediction](https://arxiv.org/abs/2506.22471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning in Vision-Language Models via Aligned Model Merging](https://arxiv.org/abs/2506.03189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning, Not Training: Online Adaptation For Agents](https://arxiv.org/abs/2511.01093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning of Domain Knowledge from Human Feedback in Text-to-SQL](https://arxiv.org/abs/2511.10674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning of Multiple Cognitive Functions with Brain-inspired Temporal Development Mechanism](https://arxiv.org/abs/2504.05621) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning on CLIP via Incremental Prompt Tuning with Intrinsic Textual Anchors](https://arxiv.org/abs/2505.20680) | 2025 | TMLR | — | — | Metadata verified | curated_label |
+| [Continual Learning Should Move Beyond Incremental Classification](https://arxiv.org/abs/2502.11927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning Strategies for 3D Engineering Regression Problems: A Benchmarking Study](https://arxiv.org/abs/2504.12503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning through Human-Robot Interaction: Human Perceptions of a Continual Learning Robot in Repeated Interactions](https://doi.org/10.1007/s12369-025-01214-9) | 2025 | International Journal of Social Robotics | — | — | Metadata verified | metadata_api |
+| [Continual Learning to Generalize Forwarding Strategies for Diverse Mobile Wireless Networks](https://arxiv.org/abs/2509.23913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual learning via probabilistic exchangeable sequence modelling](https://arxiv.org/abs/2503.20725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning with Columnar Spiking Neural Networks](https://arxiv.org/abs/2506.17169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning With Quasi-Newton Methods](https://doi.org/10.1109/access.2025.3551146) | 2025 | IEEE Access | — | — | Metadata verified | metadata_api |
+| [Continual Learning with Query-Only Attention](https://arxiv.org/abs/2510.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning with Support Boundary Experience Blending](https://arxiv.org/abs/2507.23534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continually Adding New Languages to Multilingual Language Models](https://arxiv.org/abs/2509.11414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continually Evolving Skill Knowledge in Vision Language Action Model](https://arxiv.org/abs/2511.18085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual-MEGA: A Large-scale Benchmark for Generalizable Continual Anomaly Detection](https://arxiv.org/abs/2506.00956) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Multiple Instance Learning for Hematologic Disease Diagnosis](https://arxiv.org/abs/2508.04368) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Neural Topic Model](https://arxiv.org/abs/2508.15612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Pre-training of MoEs: How robust is your router?](https://arxiv.org/abs/2503.05029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [⭐ Continual Quantization-Aware Pre-Training: When to transition from 16-bit to 1.58-bit pre-training for BitNet language models?](https://arxiv.org/abs/2502.11895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Recommender Systems](https://arxiv.org/abs/2507.03861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2507.09177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Continual Reinforcement Learning for Cyber-Physical Systems: Lessons Learned and Open Challenges](https://arxiv.org/abs/2511.15652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Reinforcement Learning for Digital Twin Synchronization Optimization](https://arxiv.org/abs/2501.08045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Reinforcement Learning for HVAC Systems Control: Integrating Hypernetworks and Transfer Learning](https://arxiv.org/abs/2503.19212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Reinforcement Learning via Autoencoder-Driven Task and New Environment Recognition](https://arxiv.org/abs/2505.09003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Retinal Vision-Language Pre-training upon Incremental Imaging Modalities](https://arxiv.org/abs/2506.19320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Speech Learning with Fused Speech Features](https://arxiv.org/abs/2506.01496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -169,38 +204,3 @@
 | [Empirical Evidences for the Effects of Feature Diversity in Open Set Recognition and Continual Learning](https://arxiv.org/abs/2508.13005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Empowering Large Language Model for Sequential Recommendation via Multimodal Embeddings and Semantic IDs](https://arxiv.org/abs/2509.02017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enabling Green Wireless Communications with Neuromorphic Continual Learning](https://arxiv.org/abs/2502.17168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enabling Robust In-Context Memory and Rapid Task Adaptation in Transformers with Hebbian and Gradient-Based Plasticity](https://arxiv.org/abs/2510.21908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance](https://arxiv.org/abs/2507.17131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EndoCIL: A Class-Incremental Learning Framework for Endoscopic Image Classification](https://arxiv.org/abs/2510.17200) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [End-to-End Test-Time Training for Long Context](https://arxiv.org/abs/2512.23675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Energy-Based Transfer for Reinforcement Learning](https://arxiv.org/abs/2506.16590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Human-Robot Collaboration through Existing Guidelines: A Case Study Approach](https://arxiv.org/abs/2503.16436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing knowledge retention for continual learning with domain-specific adapters and features gating](https://arxiv.org/abs/2504.08613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Memory Recall in LLMs with Gauss-Tin: A Hybrid Instructional and Gaussian Replay Approach](https://arxiv.org/abs/2508.09510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Neural Adaptive Wireless Video Streaming via Lower-Layer Information Exposure and Online Tuning](https://arxiv.org/abs/2501.01044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Pre-Trained Model-Based Class-Incremental Learning through Neural Collapse](https://arxiv.org/abs/2504.18437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing QoS in Edge Computing through Federated Layering Techniques: A Pathway to Resilient AI Lifelong Learning Systems](https://arxiv.org/abs/2507.20444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Reasoning to Adapt Large Language Models for Domain-Specific Applications](https://arxiv.org/abs/2502.04384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Reasoning with Collaboration and Memory](https://arxiv.org/abs/2503.05944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Rumor Detection Methods with Propagation Structure Infused Language Model](https://arxiv.org/abs/2508.07209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Software Development with Context-Aware Conversational Agents: A User Study on Developer Interactions with Chatbots](https://arxiv.org/abs/2505.08648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Software Vulnerability Detection Through Adaptive Test Input Generation Using Genetic Algorithm](https://arxiv.org/abs/2508.05923) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing the Cross-Size Generalization for Solving Vehicle Routing Problems via Continual Learning](https://arxiv.org/abs/2510.10262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ergodic Risk Measures: Towards a Risk-Aware Foundation for Continual Reinforcement Learning](https://arxiv.org/abs/2510.02945) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Escaping Stability-Plasticity Dilemma in Online Continual Learning for Motion Forecasting via Synergetic Memory Rehearsal](https://arxiv.org/abs/2508.19571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Evaluating Temporal Plasticity in Foundation Time Series Models for Incremental Fine-tuning](https://arxiv.org/abs/2504.14677) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance](https://arxiv.org/abs/2509.26082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models](https://arxiv.org/abs/2512.14666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EvolvingAgent: Curriculum Self-evolving Agent with Continual World Model for Long-Horizon Tasks](https://arxiv.org/abs/2502.05907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Evolving, Not Training: Zero-Shot Reasoning Segmentation via Evolutionary Prompting](https://arxiv.org/abs/2512.24702) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EvoMail: Self-Evolving Cognitive Agents for Adaptive Spam and Phishing Email Defense](https://arxiv.org/abs/2509.21129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EWC-Guided Diffusion Replay for Exemplar-Free Continual Learning in Medical Imaging](https://arxiv.org/abs/2509.23906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EWGN: Elastic Weight Generation and Context Switching in Deep Learning](https://arxiv.org/abs/2506.02065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ExARNN: An Environment-Driven Adaptive RNN for Learning Non-Stationary Power Dynamics](https://arxiv.org/abs/2505.17488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exemplar-Free Continual Learning for State Space Models](https://arxiv.org/abs/2505.18604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning](https://arxiv.org/abs/2511.09871) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EXPEREPAIR: Dual-Memory Enhanced LLM-based Repository-Level Program Repair](https://arxiv.org/abs/2506.10484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Experience Replay Addresses Loss of Plasticity in Continual Learning](https://arxiv.org/abs/2503.20018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Explainability and Continual Learning meet Federated Learning at the Network Edge](https://arxiv.org/abs/2504.08536) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Explaining Robustness to Catastrophic Forgetting Through Incremental Concept Formation](https://arxiv.org/abs/2510.23756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exploitation Over Exploration: Unmasking the Bias in Linear Bandit Recommender Offline Evaluation](https://doi.org/10.1145/3705328.3748166) | 2025 | Proceedings of the Nineteenth ACM Conference on Recommender Systems | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Correlation between X-ray and gamma data of Swift measurements](https://doi.org/10.14311/ap.2025.65.0092) | 2025 | Acta Polytechnica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Species Data Integration for Enhanced Layer Segmentation in Kidney Pathology](https://doi.org/10.1117/12.3047337) | 2025 | Medical Imaging : Digital and Computational Pathology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Functional Evaluation of Autonomous Driving Models via Feature Map Quality Scoring](https://arxiv.org/abs/2508.07552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Architectures for Code-Modulated Visual Evoked Potentials Detection](https://arxiv.org/abs/2511.21940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FiLo: Zero-Shot Anomaly Detection by Fine-Grained Description and High-Quality Localization](https://doi.org/10.1145/3664647.3680685) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fine-Tuning Text-To-Image Diffusion Models for Class-Wise Spurious Feature Generation](https://doi.org/10.1109/icip51287.2024.10647627) | 2024 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Functional Generalized Canonical Correlation Analysis for studying multiple longitudinal variables](https://doi.org/10.1093/biomtc/ujae113) | 2024 | Biometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

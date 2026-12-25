@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Klasifikasi Penyakit Daun Anggur Dengan Transfer Learning: Studi Komperatif MobileNetV2, ResNet50, EfficientNetB0](https://doi.org/10.26760/mindjournal.v11i2.173-187) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
+| [Klasifikasi Penyakit Daun Apel Menggunakan Convolutional Neural Network dengan Transfer Learning (MobileNetV2 dan ResNet50) pada Dataset PlantVillage](https://doi.org/10.24433/co.8212211.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
+| [Klasifikasi Penyakit Daun Hortikultura Berbasis Transfer Learning MobileNetV2 dan Grad-CAM](https://doi.org/10.26760/mindjournal.v11i2.247-261) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Spesies Mangrove Berbasis Citra Menggunakan Convolutional Neural Network dengan Transfer Learning VGG16](https://doi.org/10.64109/8kpzk257) | 2026 | JERIN Jurnal Riset Elektro dan Informatika | — | — | Metadata verified | metadata_api |
 | [Klasifikasi Varietas Gabah Padi Menggunakan Arsitektur Mobilenetv3 Berbasis Deep Learning](https://doi.org/10.51211/y3yz4609) | 2026 | INFORMATICS FOR EDUCATORS AND PROFESSIONAL: Journal of Informatics | — | — | Metadata verified | metadata_api |
 | [kldu-ieee/Transfer_Learning_Review: Transfer Learning Review v1.0](https://doi.org/10.5281/zenodo.25079139) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Optimal transport meets speech: a tutorial review](https://arxiv.org/abs/2609.31787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Car Damage Detection Using CNN and Object Detection Model](https://doi.org/10.1109/iccike58312.2023.10131804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Coverage and Difficulty in Reinforcement Learning for Quiz Composition](https://arxiv.org/abs/2603.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Spectral Prediction in MXene-Based Metasurfaces Through Multi-Channel Spectral Refinement and Savitzky-Golay Smoothing](https://arxiv.org/abs/2602.08406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ordered-to-disordered transfer learning with graph neural networks for formation-energy and HOMO-LUMO gap prediction in high-entropy perovskite oxides](https://arxiv.org/abs/2607.29510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

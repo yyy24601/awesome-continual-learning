@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Decision Horizons for Survival-Based Constrained Reinforcement Learning](https://arxiv.org/abs/2602.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](https://arxiv.org/abs/2611.20460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models](https://arxiv.org/abs/2602.05897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STO-RL: Offline RL under Sparse Rewards via LLM-Guided Subgoal Temporal Order](https://arxiv.org/abs/2601.08107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TSR: Trajectory-Search Rollouts for Multi-Turn RL of LLM Agents](https://arxiv.org/abs/2602.11767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TSSR: Two-Stage Swap-Reward-Driven Reinforcement Learning for Character-Level SMILES Generation](https://arxiv.org/abs/2601.04521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [T$^\star$: Progressive Block Scaling for Masked Diffusion Language Models Through Trajectory Aware Reinforcement Learning](https://arxiv.org/abs/2601.11214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Turning Multi-Agent Communication into Token-Level Credit with On Policy Self Distillation](https://arxiv.org/abs/2611.16206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advantage-based Temporal Attack in Reinforcement Learning](https://arxiv.org/abs/2602.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning](https://arxiv.org/abs/2611.38931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.01750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,7 +170,6 @@
 | [ASTERISM: Do Multimodal LLMs Actually Look at All the Images?](https://arxiv.org/abs/2611.32316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRA: Automated Synthesis of agentic Trajectories and Reinforcement Arenas](https://arxiv.org/abs/2601.21558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AstRL: Analog and Mixed-Signal Circuit Synthesis with Deep Reinforcement Learning](https://arxiv.org/abs/2602.12402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A structured reinforcement learning approach for dynamic surplus-deficit matching problem](https://doi.org/10.1016/j.tre.2026.105456) | 2026 | Transportation Research Part E: Logistics and Transportation Review | — | — | Metadata verified | metadata_api |
 | [A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents](https://arxiv.org/abs/2611.39550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents](https://arxiv.org/abs/2601.12538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](https://arxiv.org/abs/2602.06052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

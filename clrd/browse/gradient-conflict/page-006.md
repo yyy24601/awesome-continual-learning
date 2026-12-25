@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence](https://arxiv.org/abs/2607.14510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon](https://arxiv.org/abs/2612.03959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [V-Zero: Gating On-Policy Distillation with Contrastive Visual Evidence for Fine-Grained Visual Reasoning](https://arxiv.org/abs/2606.25319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watermark Basins: Black-Box Detection of Distilled LLMs](https://arxiv.org/abs/2610.37266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wear and sealing performance of novel PLUS seals: effect of surface grooving](https://doi.org/10.1108/ilt-03-2026-0132) | 2026 | Industrial Lubrication and Tribology | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [From Supervision to Exploration: What Does Protein Language Model Learn During Reinforcement Learning?](https://arxiv.org/abs/2510.01571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaussianPSL: Soft partitioning for complex PSL problem](https://arxiv.org/abs/2509.17889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations](https://arxiv.org/abs/2505.19888) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generator Sets for the Minkowski Sum Problem -- Theory and Insights](https://arxiv.org/abs/2501.18420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Genetic AI: Evolutionary Games for ab initio dynamic Multi-Objective Optimization](https://arxiv.org/abs/2501.19113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

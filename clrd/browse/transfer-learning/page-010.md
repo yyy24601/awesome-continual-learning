@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking Large Language Models for Polymer Property Predictions](https://doi.org/10.1002/marc.202500388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BeST -- A Novel Source Selection Metric for Transfer Learning](https://arxiv.org/abs/2501.10933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond English: Evaluating Automated Measurement of Moral Foundations in Non-English Discourse with a Chinese Case Study](https://doi.org/10.1609/icwsm.v20i1.42650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Glucose-Only Assessment: Advancing Nocturnal Hypoglycemia Prediction in Children with Type 1 Diabetes](https://arxiv.org/abs/2504.09299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Vanilla Fine-Tuning: Leveraging Multistage, Multilingual, and Domain-Specific Methods for Low-Resource Machine Translation](https://arxiv.org/abs/2503.22582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-inspired fine-tuning for selective transfer learning in image classification](https://doi.org/10.1109/access.2025.3587524) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Block Toeplitz Sparse Precision Matrix Estimation for Large-Scale Interval-Valued Time Series Forecasting](https://arxiv.org/abs/2504.03322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Grokking Explained: A Statistical Phenomenon](https://arxiv.org/abs/2502.01774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group then Scale: Dynamic Mixture-of-Experts Multilingual Language Model](https://arxiv.org/abs/2506.12388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUST: Quantifying Free-Form Geometric Uncertainty of Metamaterials Using Small Data](https://arxiv.org/abs/2506.12051) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HGNet: High-Order Spatial Awareness Hypergraph and Multi-Scale Context Attention Network for Colorectal Polyp Detection](https://arxiv.org/abs/2507.04880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hi-End-MAE: Hierarchical encoder-driven masked autoencoders are stronger vision learners for medical image segmentation](https://arxiv.org/abs/2502.08347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Deep Feature Fusion and Ensemble Learning for Enhanced Brain Tumor MRI Classification](https://arxiv.org/abs/2506.12363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical quantum embedding by machine learning for large molecular assemblies](https://doi.org/10.1021/acs.jctc.5c00389) | 2025 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HieraRS: A Hierarchical Segmentation Paradigm for Remote Sensing Enabling Multi-Granularity Interpretation and Cross-Domain Transfer](https://arxiv.org/abs/2507.08741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

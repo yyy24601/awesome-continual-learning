@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning Meets Embedded Correlated Wavefunction Theory for Chemically Accurate Molecular Simulations: Application to Calcium Carbonate Ion-Pairing](https://doi.org/10.1021/acs.jctc.6c00403) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transfer Learning of Keystroke Dynamics for Cross-Device User Authentication](https://arxiv.org/abs/2608.16334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of Linear Regression with Multiple Pretrained Models: Benefiting from More Pretrained Models via Overparameterization Debiasing](https://arxiv.org/abs/2602.16531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of Multiobjective Indirect Low-Thrust Trajectories Using Diffusion Models and Markov Chain Monte Carlo](https://doi.org/10.1007/s40295-026-00630-x) | 2026 | The Journal of the Astronautical Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning of superhard to flexible wide band gap inorganic materials](https://arxiv.org/abs/2612.07979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning RGB models to hyperspectral images with trainable tensor decompositions](https://arxiv.org/abs/2605.28331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2507.07769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking histopathology foundation models in a multi-center dataset for skin cancer subtyping](https://doi.org/10.1007/978-3-031-98688-8_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Image Embeddings for E-Commerce: Evaluating Off-the Shelf Foundation Models, Fine-Tuning Strategies and Practical Trade-offs](https://arxiv.org/abs/2504.07567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Large Language Models for Polymer Property Predictions](https://doi.org/10.1002/marc.202500388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BeST -- A Novel Source Selection Metric for Transfer Learning](https://arxiv.org/abs/2501.10933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond English: Evaluating Automated Measurement of Moral Foundations in Non-English Discourse with a Chinese Case Study](https://doi.org/10.1609/icwsm.v20i1.42650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Glucose-Only Assessment: Advancing Nocturnal Hypoglycemia Prediction in Children with Type 1 Diabetes](https://arxiv.org/abs/2504.09299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Vanilla Fine-Tuning: Leveraging Multistage, Multilingual, and Domain-Specific Methods for Low-Resource Machine Translation](https://arxiv.org/abs/2503.22582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -77,6 +77,7 @@
 | [Gradient-Based Latent Decomposition Reveals Mechanisms of Feature Degradation in Weakly Supervised Mammography](https://arxiv.org/abs/2607.24835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAML: Graph-Grounded Reasoning and Multi-Task Learning for LLM-Based Software Vulnerability Detection](https://arxiv.org/abs/2610.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural network for multitask prediction of rheological and microstructural behavior in suspensions](https://arxiv.org/abs/2602.07296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grid Optimization Foundational Models with Multi-Task Pre-Training](https://arxiv.org/abs/2612.39979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grounding LTL Tasks in Sub-Symbolic RL Environments for Zero-Shot Generalization](https://arxiv.org/abs/2602.09761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment](https://arxiv.org/abs/2612.19173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Heterogeneous Mixture-of-Experts for Energy-Efficient Multimodal ISAC in Highly Mobile Networks](https://arxiv.org/abs/2604.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Overcoming the prediction limitation of small datasets of mRNA lipid nanoparticles: Leveraging the power of language models and multi-task learning](https://doi.org/10.1016/j.apsb.2025.10.044) | 2026 | Acta Pharmaceutica Sinica B | — | — | Metadata verified | metadata_api |
 | [PACT: Preserving Anchored Cores in Task-vectors for Model Merging](https://arxiv.org/abs/2606.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaGNet: A Panel-Aware GBDT--Neural Network for Multi-Target Corporate Tax Avoidance Proxy Forecasting](https://arxiv.org/abs/2609.20177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient Quantum Multi-task Learning](https://arxiv.org/abs/2604.13560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,9 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Can Video Diffusion Models Predict Past Frames? Bidirectional Cycle Consistency for Reversible Interpolation](https://arxiv.org/abs/2604.01700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can We Trust LLM Detectors?](https://arxiv.org/abs/2601.15301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPMAS: Capability-Based Delegation of Privileges in Multi-Agent Systems](https://arxiv.org/abs/2609.06500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capturing Cardiac Cyclicity through Phase-Equivariant Self-Supervised Learning](https://arxiv.org/abs/2608.21147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CarbonCLIP: Enhance Carbon Prediction from Satellite Imagery via Integrated Street-View Semantics and Temporal Context Training](https://doi.org/10.1109/jstars.2026.3710502) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cardiac Output Prediction from Echocardiograms: Self-Supervised Learning with Limited Data](https://doi.org/10.1109/isbi61048.2026.11515456) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion](https://arxiv.org/abs/2612.29373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation](https://arxiv.org/abs/2611.34961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CardioPEGM: Motion-Aware Masked Pretraining and Phase-Event Gated Memory for Echocardiographic Video Segmentation VIDEO SEGMENTATION](https://arxiv.org/abs/2612.40909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing](https://arxiv.org/abs/2611.03744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cascading Circle Loss: Order-Preserving Contrastive Learning for Graded Legal Retrieval](https://arxiv.org/abs/2611.10765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catching the Imposter: Self-Supervised Learning of Physical Coherence with Cross-Entity Feature Permutations](https://arxiv.org/abs/2608.14372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DaX: Learning General Pathology Representations Across Scales](https://arxiv.org/abs/2606.06983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders](https://arxiv.org/abs/2612.03913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning](https://arxiv.org/abs/2611.04010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting](https://arxiv.org/abs/2612.25262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake Synthesis vs. Detection: An Uneven Contest](https://arxiv.org/abs/2602.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Priori Uncertainty Quantification of Reacting Turbulence Closure Models using Bayesian Neural Networks](https://doi.org/10.1016/j.engappai.2024.109821) | 2025 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
 | [Efficient Training of Probabilistic Neural Networks for Survival Analysis](https://doi.org/10.1109/jbhi.2024.3417369) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Infinitely deep Bayesian neural network with signature transform](https://doi.org/10.1016/j.neucom.2025.132563) | 2025 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Knowledge-infused probabilistic modelling for decision support in metal additive manufacturing](https://doi.org/10.1016/j.knosys.2025.115212) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
@@ -60,7 +61,7 @@
 | [An Analysis of Posterior Collapse, Parameterization and Initialization in Variational Deep Gaussian Processes](https://arxiv.org/abs/2606.25882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy- and Biomechanics-Informed Bayesian Graph Fusion for Trustworthy Multimodal Pelvic Fracture Detection and Localization](https://doi.org/10.21203/rs.3.rs-11126953/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Anchored Variational Inference for Personalized Sequential Latent-State Models](https://arxiv.org/abs/2604.23454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Efficient One-Shot Federated Medical Imaging via Variational Inference Parametric Feature Transfer](https://arxiv.org/abs/2612.33179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient One-Shot Federated Medical Imaging via Variational Inference Parametric Feature Transfer](https://arxiv.org/abs/2612.33179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A new wavelet-based variational family with copula dependence structures](https://arxiv.org/abs/2604.02116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Annealed Adaptive Rényi Divergence for High-dimensional Variational Inference](https://arxiv.org/abs/2612.19714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -137,9 +138,11 @@
 | [Contact-Implicit Stein Projected ADMM for Discovery of Diverse Contact-Rich Manipulation Strategies](https://arxiv.org/abs/2609.28299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Variate Design for Score-Function Gradient Estimators in Importance-Weighted Variational Inference](https://arxiv.org/abs/2602.01412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence of projected stochastic natural gradient variational inference for various step size and sample or batch size schedules](https://arxiv.org/abs/2604.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Corrigendum to “Fast and accurate variational inference for models with many latent variables” &#91;Journal of Econometrics,Volume 230, Issue 2, 339-362&#93;](https://doi.org/10.1016/j.jeconom.2026.106371) | 2026 | Journal of Econometrics | — | — | Metadata verified | metadata_api |
 | [Data-driven stochastic reduced-order modeling of parametrized dynamical systems](https://arxiv.org/abs/2601.10690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-efficient surrogate modeling of spectral functions using Gaussian processes: An application to the $t$-$t&#x27;$-$t&#x27;&#x27;$-$J$ model](https://doi.org/10.1103/k8zg-h6mp) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models](https://doi.org/10.5281/zenodo.25154976) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Decomposition of predictive uncertainty in a Bayesian convolutional network for out-of-distribution detection](https://doi.org/10.17586/2226-1494-2026-26-6-1207-1215) | 2026 | Scientific and technical journal of information technologies, mechanics and optics | — | — | Metadata verified | metadata_api |
 | [Deep and Probabilistic Models for Gene Regulatory Network Inference](https://arxiv.org/abs/2607.16053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Bayesian Filtering for Nonlinear Structural System Identification: A Tutorial on Structural and Physical Inductive Biases](https://arxiv.org/abs/2610.36633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning for Clinical Diagnostics](https://doi.org/10.1201/9781003657682-5) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
 | [From Frequentist to Bayesian Contextual Optimization](https://arxiv.org/abs/2609.27534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full-Covariance Smoothing of Bayesian Neural Networks for Online Adaptation](https://arxiv.org/abs/2609.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full-Self Diagnostics (FSD): Physics-Grounded Visual Biomarker Inference from Smartphone Video via Inverse Problems and Operator Learning](https://arxiv.org/abs/2606.19372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional Bias and Tangent-Space Geometry in Variational Inference](https://arxiv.org/abs/2603.08925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

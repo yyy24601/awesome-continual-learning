@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convergent Discovery of Critical Phenomena Mathematics Across Disciplines](https://arxiv.org/abs/2601.22389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [COTTA: Context-Aware Transfer Adaptation for Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2604.00402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo](https://arxiv.org/abs/2611.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +48,7 @@
 | [Curvature-driven shifts of the Potts transition on spherical Fibonacci graphs: a graph-convolutional transfer-learning study](https://doi.org/10.1088/1674-1056/ae6637) | 2026 | Chinese Physics B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CycleGAN-Driven Transfer Learning for Electronics Response Emulation in High-Purity Germanium Detectors](https://doi.org/10.1088/2632-2153/ae3052) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CytoBERT: A Foundation Model for Cytometry Data](https://arxiv.org/abs/2608.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces](https://arxiv.org/abs/2612.41086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAPointRWKV: Domain Adaptive Vision RWKV for Point Cloud Completion](https://doi.org/10.1145/3767308.3834902) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DART: Distillation-Aware Reparameterization for Training-Free LoRA Reuse in Few-Step Video Diffusion Models](https://arxiv.org/abs/2609.20051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,6 +92,7 @@
 | [Design and Optimization of Memristive Synapses for Scalable Neuromorphic Systems](https://doi.org/10.25781/kaust-13jw9) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
 | [Design and prediction of plasmonic metasurface sensor based on a perfect absorber using deep neural networks](https://doi.org/10.1038/s41598-026-83062-9) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Designing Adaptive Digital Nudging Systems with LLM-Driven Reasoning](https://arxiv.org/abs/2604.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Alzheimer&#x27;s Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting](https://arxiv.org/abs/2612.40611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting the Machine: A Comprehensive Benchmark of AI-Generated Text Detectors Across Architectures, Domains, and Adversarial Conditions](https://arxiv.org/abs/2603.17522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection and Classification of (Pre)Cancerous Cells in Pap Smears: An Ensemble Strategy for the RIVA Cervical Cytology Challenge](https://arxiv.org/abs/2603.23742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Developing a Strong Pre-Trained Base Model for Plant Leaf Disease Classification](https://doi.org/10.23173/jnu.000000076557.24010.0012721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Exploring Bad Minima in Transfer Learning](https://arxiv.org/abs/2610.41807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Learning Models for Topological Relationship Recognition from Image Data](https://arxiv.org/abs/2609.36172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the flavor structure of leptons via diffusion models](https://doi.org/10.1103/rtnd-vwt9) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Extending the Horizon of Early Diagnosis: Lung Cancer Prediction with Vision Transformers](https://arxiv.org/abs/2608.21571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software](https://arxiv.org/abs/2602.04894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://doi.org/10.1016/j.commatsci.2026.114902) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

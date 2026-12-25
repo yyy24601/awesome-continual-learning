@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distributional Energy-Based Models for Uncertainty-Aware Structured LLM Reasoning](https://arxiv.org/abs/2605.18871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dive Into the Implicit Biases of Low-rank Vision-language Alignment](https://arxiv.org/abs/2607.08194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIY Customized Speech Recognition for a Person with Speech Disabilities](https://arxiv.org/abs/2611.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DocTalk: Enhancing Medical Knowledge Retrieval via Fine-tuned Large Language Models with Chain-of-Thought Reasoning for Robust Clinical Decision Support](https://arxiv.org/abs/2610.34871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference](https://arxiv.org/abs/2611.30825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM?](https://arxiv.org/abs/2612.37928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Mmultilingual Models Using Parameter-Efficient Training](https://arxiv.org/abs/2612.10975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](https://arxiv.org/abs/2612.10975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [From Reactive to Map-Based AI: Tuned Local LLMs for Semantic Zone Inference in Object-Goal Navigation](https://doi.org/10.5220/0015327400004979) | 2026 | Proceedings of the 23rd International Conference on Informatics in Control, Automation and Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training](https://arxiv.org/abs/2609.31450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Sparse AFM Observations to Probabilistic Macroscale Mechanics: A Generative-Physics Framework for Plant Cell Walls](https://arxiv.org/abs/2610.06436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Specialist to Generalist: Unlocking SAM&#x27;s Learning Potential on Unlabeled Medical Images](https://doi.org/10.1109/isbi61048.2026.11515917) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

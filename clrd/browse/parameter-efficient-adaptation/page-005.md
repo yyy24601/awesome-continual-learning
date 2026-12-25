@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training](https://arxiv.org/abs/2609.31450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Sparse AFM Observations to Probabilistic Macroscale Mechanics: A Generative-Physics Framework for Plant Cell Walls](https://arxiv.org/abs/2610.06436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Specialist to Generalist: Unlocking SAM&#x27;s Learning Potential on Unlabeled Medical Images](https://doi.org/10.1109/isbi61048.2026.11515917) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Tokens to Files: Multi-Granularity Detection and Localization of AI-Involved Code](https://arxiv.org/abs/2610.27863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From What Is Used to What Is Missing: Rethinking Dynamic Rank in LoRA](https://arxiv.org/abs/2611.07349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frozen Task Modules as Router Views for Rehearsal-Free Class-Incremental Learning](https://arxiv.org/abs/2612.05306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [LLM attribution analysis across different fine-tuning strategies and model scales for automated code compliance](https://arxiv.org/abs/2604.15589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Based Assistant for Dog Care Guidance](https://arxiv.org/abs/2611.29286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Based FORM Code Generation with Verification-Driven Fine-Tuning](https://arxiv.org/abs/2609.23367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Based Schema-Aware Split Learning for Privacy-Preserving Mental Distress Prediction Across Heterogeneous Surveys](https://arxiv.org/abs/2609.15871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts](https://arxiv.org/abs/2611.30667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM is Not All You Need: A Systematic Evaluation of ML vs. Foundation Models for text and image based Medical Classification](https://doi.org/10.1109/aaiml67890.2026.11498078) | 2026 | International Conference on Advances in Artificial Intelligence and Machine Learning (AAIML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

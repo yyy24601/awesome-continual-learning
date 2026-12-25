@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Dialogue Learning](https://arxiv.org/abs/1907.00448) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning for Contextualized Extractive Summarization](https://arxiv.org/abs/1906.04466) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning of 3D Human Pose using Multi-view Geometry](https://arxiv.org/abs/1903.02330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning of Pretext-Invariant Representations](https://arxiv.org/abs/1912.01991) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/abs/1904.03597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/1902.06162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Training for End-to-End Speech Recognition](https://doi.org/10.1109/icassp40776.2020.9054295) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Missing Ingredient in Zero-Shot Neural Machine Translation](https://arxiv.org/abs/1903.07091) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unsupervised Speech Recognition and Synthesis with Quantized Speech Representation Learning](https://arxiv.org/abs/1910.12729) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Contrastive Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/1908.05832) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the Limitations of Variational Mutual Information Estimators](https://arxiv.org/abs/1910.06222) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unpaired Image Captioning via Scene Graph Alignments](https://arxiv.org/abs/1903.10658) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Embedding Learning via Invariant and Spreading Instance Feature](https://arxiv.org/abs/1904.03436) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Learning of Landmarks by Descriptor Vector Exchange](https://arxiv.org/abs/1908.06427) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Pre-Training of Image Features on Non-Curated Data](https://arxiv.org/abs/1905.01278) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Scene Adaptation with Memory Regularization in vivo](https://doi.org/10.24963/ijcai.2020/150) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VL-BERT: Pre-training of Generic Visual-Linguistic Representations](https://arxiv.org/abs/1908.08530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vq-wav2vec: Self-Supervised Learning of Discrete Speech Representations](https://arxiv.org/abs/1910.05453) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explore-Execute Chain: Towards an Efficient Structured Reasoning Paradigm](https://arxiv.org/abs/2509.23946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing](https://arxiv.org/abs/2509.12040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Large Language Models for Financial Applications: Techniques, Performance, and Challenges with FinMA](https://arxiv.org/abs/2510.05151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Syn-to-Real Domain Adaptation for Military Target Detection](https://arxiv.org/abs/2512.23208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Capabilities of Large Language Model Encoders for Image-Text Retrieval in Chest X-rays](https://arxiv.org/abs/2509.15234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EyePCR: A Comprehensive Benchmark for Fine-Grained Perception, Knowledge Comprehension and Clinical Reasoning in Ophthalmic Surgery](https://arxiv.org/abs/2509.15596) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Less Data, More Security: Advancing Cybersecurity LLMs Specialization via Resource-Efficient Domain-Adaptive Continuous Pre-training with Minimal Tokens](https://arxiv.org/abs/2507.02964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Less is more: Not all samples are effective for evaluation](https://arxiv.org/abs/2601.03272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Synthetic Data Shine: Domain Reassembly and Soft-Fusion for Single Domain Generalization](https://arxiv.org/abs/2503.13617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging 2D Masked Reconstruction for Domain Adaptation of 3D Pose Estimation](https://arxiv.org/abs/2501.08408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Confident Image Regions for Source-Free Domain-Adaptive Object Detection](https://arxiv.org/abs/2501.10081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Domain Knowledge at Inference Time for LLM Translation: Retrieval versus Generation](https://arxiv.org/abs/2503.05010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

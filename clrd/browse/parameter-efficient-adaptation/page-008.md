@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Finetuning for Continual Learning](https://arxiv.org/abs/2603.11201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RepSAM: Bridging Foundation Models to Robotic Vision via Representation-Guided Adaptation](https://arxiv.org/abs/2605.25495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource-Efficient Multimodal Literature Triage and Chart Analysis Using Quantized Vision-Language Models on Consumer CPUs](https://doi.org/10.5281/zenodo.25294736) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Response-Aware Risk-Constrained Control Barrier Function With Application to Vehicles](https://arxiv.org/abs/2603.24598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReTailor: A Residual Feature Tailoring Framework for Real-Time Cross-Sensor Pansharpening Adaptation](https://arxiv.org/abs/2611.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [TelecomGPT-R1: A Unified Open-Source Reasoner for the Telecom Stack](https://doi.org/10.1109/iswcs69382.2026.11713740) | 2026 | 20th International Symposium on Wireless Communication Systems (ISWCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TemporalDoRA: Temporal PEFT for Robust Surgical Video Question Answering](https://arxiv.org/abs/2603.09696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Evidence-Parameter Co-Alignment for LLM Reasoning over Temporal Knowledge Graphs](https://arxiv.org/abs/2610.28176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TerraMARS: A Domain-Adapted Small-Language-Model Pipeline for Mars Terraforming Literature](https://arxiv.org/abs/2606.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Compositional Generalization in Diffusion Models via Concept Discovery](https://arxiv.org/abs/2605.07078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

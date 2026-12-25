@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Quadrupedal Locomotion for a Heavy Hydraulic Robot Using an Actuator Model](https://doi.org/10.1109/lra.2025.3623024) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mobile Edge Deployment and Resource Management for Maritime Wireless Networks](https://doi.org/10.1109/tvt.2024.3521393) | 2025 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent Reinforcement Learning for Dynamic Pricing: Balancing Profitability,Stability and Fairness](https://doi.org/10.21275/sr25927034247) | 2025 | International Journal of Science and Research (IJSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Multi-Debris Mission Planning in LEO: A Deep Reinforcement Learning Approach with Co-Elliptic Transfers and Refueling](https://doi.org/10.1016/j.ifacol.2026.01.052) | 2025 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta Policy Switching for Secure UAV Deconfliction in Adversarial Airspace](https://doi.org/10.1016/j.ins.2026.124096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mistake-bounded online learning with operation caps](https://arxiv.org/abs/2509.03892) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-free Online Learning for the Kalman Filter: Forgetting Factor and Logarithmic Regret](https://arxiv.org/abs/2505.08982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling Behavior Change for Multi-model At-Risk Students Early Prediction (extended version)](https://arxiv.org/abs/2503.05734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling of AUV Dynamics with Limited Resources: Efficient Online Learning Using Uncertainty](https://arxiv.org/abs/2504.04583) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Predictive and Reinforcement Learning Methods for Active Flow Control of an Airfoil with Dual-point Excitation of Plasma Actuators](https://doi.org/10.1108/hff-02-2025-0118) | 2025 | International Journal of Numerical Methods for Heat &amp;amp; Fluid Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model Predictive Control with Reference Learning for Soft Robotic Intracranial Pressure Waveform Modulation](https://arxiv.org/abs/2509.13109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Reference Adaptive Control with Time-Varying State and Input Constraints](https://arxiv.org/abs/2508.21586) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [TutorUp: What If Your Students Were Simulated? Training Tutors to Address Engagement Challenges in Online Learning](https://arxiv.org/abs/2502.16178) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-Timescale Dynamic Service Deployment and Task Scheduling with Spatiotemporal Collaboration in Mobile Edge Networks](https://arxiv.org/abs/2508.16293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-aware Knowledge Tracing](https://arxiv.org/abs/2501.05415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Guided Online Ensemble for Non-stationary Data Streams in Fusion Science](https://arxiv.org/abs/2511.02092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlearning for Federated Online Learning to Rank: A Reproducibility Study](https://arxiv.org/abs/2505.12791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unleashing Automated Congestion Control Customization in the Wild](https://arxiv.org/abs/2505.12492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised local learning based on voltage-dependent synaptic plasticity for resistive and ferroelectric synapses](https://arxiv.org/abs/2510.25787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Online Detection of Pipe Blockages and Leakages in Water Distribution Networks](https://arxiv.org/abs/2508.16336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

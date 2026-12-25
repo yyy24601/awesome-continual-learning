@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-concept Model Immunization through Differentiable Model Merging](https://arxiv.org/abs/2412.15320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-LoRA Composition for Image Generation](https://arxiv.org/abs/2402.16843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Stage Evolutionary Model Merging with Meta Data Driven Curriculum Learning for Sentiment-Specialized Large Language Modeling](https://doi.org/10.1109/dss64273.2024.00018) | 2024 | IEEE International Conference on Data Science and Systems (DSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Model Merging via Adaptive Weight Disentanglement](https://arxiv.org/abs/2411.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Forgetting before Learning: Utilizing Parametric Arithmetic for Knowledge Updating in Large Language Model](https://arxiv.org/abs/2311.08011) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FREE-Merging: Fourier Transform for Model Merging with Lightweight Experts](https://arxiv.org/abs/2411.16815) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FusionBench: A Comprehensive Benchmark of Deep Model Fusion](https://arxiv.org/abs/2406.03280) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Generalization Analysis of Stochastic Weight Averaging with General Sampling](https://proceedings.mlr.press/v235/wang24bl.html) | 2024 (hint) | Unknown | — | — | Candidate | — |

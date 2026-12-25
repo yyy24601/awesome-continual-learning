@@ -9,6 +9,7 @@
 | [AIGP: An LLM-Based Framework for Long-Term Value Alignment in E-Commerce Pricing](https://doi.org/10.1145/3770855.3818316) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation](https://doi.org/10.18653/2026.findings-emnlp.902) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Replicability Study of XTR](https://doi.org/10.1145/3805713.3820423) | 2026 | SIGIR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey on Knowledge Distillation of Vision-Language Models](https://doi.org/10.18653/2026.findings-emnlp.180) | 2026 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Attribution-Guided and Coverage-Maximized Pruning for Structural MoE Compression](https://proceedings.mlr.press/v306/ding26q.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions](https://proceedings.mlr.press/v306/wang26gj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients](https://doi.org/10.18653/2026.findings-emnlp.1082) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Distillation-based Layer Dropping (DLD): Effective End-to-end Framework for Dynamic Speech Networks](https://doi.org/10.1109/icassp55912.2026.11462850) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilling Time Series Foundation Models for Efficient Forecasting](https://doi.org/10.1109/icassp55912.2026.11460474) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Space Knowledge Distillation with Key-Query Matching for Large Language Models with Vocabulary Mismatch](https://doi.org/10.1109/icassp55912.2026.11464298) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dual-Stream MLP is All You Need for CTR Prediction](https://doi.org/10.1145/3819238) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

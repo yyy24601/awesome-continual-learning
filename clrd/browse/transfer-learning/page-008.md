@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling](https://arxiv.org/abs/2612.29763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ShriNep@EEUCA 2026: RAKSHAK - Multi-Task DeBERTa with Rationale Distillation and Jigsaw-Augmented Training for Toxic Intent Classification](https://arxiv.org/abs/2607.20450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SiGMa-Net II: Distinguishing Binary Black Holes from Glitches](https://arxiv.org/abs/2601.17882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal from Space: Detecting Schools and Towers to Bridge the Digital Divide](https://arxiv.org/abs/2607.02724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Signera: An AI-Based Bidirectional Communication and Learning Platform for Deaf and Hard-Of-Hearing Students](https://doi.org/10.5281/zenodo.25083560) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -165,6 +169,7 @@
 | [Transfer learning-based method for automated ewaste recycling in smart cities](https://doi.org/10.4108/eai.16-4-2021.169337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning-Enabled Distortion Compensation for Amplitude-Phase-Time Block Modulation-Based Nonlinear Single-Carrier Wireless Communications](https://arxiv.org/abs/2608.08554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning enables efficient prediction of oxygen uptake and carbon dioxide production across distinct conditions](https://doi.org/10.21203/rs.3.rs-12013737/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Transfer-learning-enhanced denoising for open-field interference suppression with Rydberg sensors](https://arxiv.org/abs/2612.40336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for an Endangered Slavic Variety: Dependency Parsing in Pomak Across Contact-Shaped Dialects](https://doi.org/10.63317/2mrmccuuhkgf) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning for Avian Bioacoustics under Sparse Positive Labels](https://doi.org/10.1109/mlsp68619.2026.11772618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning for causal forest](https://arxiv.org/abs/2606.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Transfer Learning in Biomedical NLP: An Evaluation of BERT and ELMo](https://doi.org/10.5281/zenodo.25158322) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Transfer Learning in Clinical NLP: Past, Present, and Future in the LLM Era](https://doi.org/10.21203/rs.3.rs-12081294/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Transfer Learning in High-Dimensional Clustering: Minimax Thresholds and Applications in Single-Cell Data](https://arxiv.org/abs/2607.25031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Meets Embedded Correlated Wavefunction Theory for Chemically Accurate Molecular Simulations: Application to Calcium Carbonate Ion-Pairing](https://doi.org/10.1021/acs.jctc.6c00403) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Transfer Learning of Keystroke Dynamics for Cross-Device User Authentication](https://arxiv.org/abs/2608.16334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of Linear Regression with Multiple Pretrained Models: Benefiting from More Pretrained Models via Overparameterization Debiasing](https://arxiv.org/abs/2602.16531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of Multiobjective Indirect Low-Thrust Trajectories Using Diffusion Models and Markov Chain Monte Carlo](https://doi.org/10.1007/s40295-026-00630-x) | 2026 | The Journal of the Astronautical Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

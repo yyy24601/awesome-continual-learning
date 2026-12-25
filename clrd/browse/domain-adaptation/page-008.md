@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Source-Free Domain Adaptation by Optimizing Batch-Wise Cosine Similarity](https://doi.org/10.5281/zenodo.17767092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation](https://arxiv.org/abs/2601.08375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Source-Free Domain Adaptation for Multi-Label Image Classification: A Framework, Baselines, and Benchmark](https://arxiv.org/abs/2611.21107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPACE: Semantic Projection and Alignment of CLIP Embeddings for Domain Adaptation](https://doi.org/10.1109/icip61757.2026.11630383) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SpeakPay: Domain-Adaptive LoRA Fine-Tuning of Whisper for Low-Resource Nepali Financial Speech Recognition](https://arxiv.org/abs/2609.01737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning](https://arxiv.org/abs/2608.26550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [When to Adapt: Multi-Signal Domain Shift Detection for Efficient Training-Free Adaptation in Open-Vocabulary Segmentation](https://arxiv.org/abs/2609.37602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Decompose: Expert Composition and Structured Prediction for Electrodiagnostic Interpretation](https://arxiv.org/abs/2611.39223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Whisper-AuT: Domain-Adapted Audio Encoder for Efficient Audio-LLM Training](https://arxiv.org/abs/2604.10438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WhiteCon: Semi-Supervised Domain Adaptation Regression Through Whitening Transform and Dual Consistency](https://doi.org/10.1007/978-3-032-31583-0_4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Judges the Judge? Evaluating LLM-as-a-Judge for French Medical open-ended QA](https://arxiv.org/abs/2603.04033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Static Probes Fail: Context Determines Deception Feature Composition](https://arxiv.org/abs/2610.27577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

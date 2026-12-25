@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LANGUAGE-AWARE COMPLEMENTARY DECOMPOSITION FOR EXEMPLAR-FREE DOMAIN- INCREMENTAL LEARNING](https://openreview.net/forum?id=3rYEcqAt5c) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Large Language Models Explore by Latent Distilling](https://proceedings.mlr.press/v306/zeng26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Latent-LoRA: Compact Latent-Space Adapters with Gradient-Free Routing for Continual Learning](https://doi.org/10.18653/2026.findings-emnlp.1390) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentMem: Customizing Latent Memory for Multi-Agent Systems](https://doi.org/10.18653/2026.emnlp-main.457) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LCA: Local Classifier Alignment for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cf427ba6643464db0feae58734adb00c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -44,6 +46,7 @@
 | [MePo: Meta Post-Refinement for Rehearsal-Free General Continual Learning](https://proceedings.mlr.press/v306/sun26au.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Merge before Forget: A Single LoRA Continual Learning via Continual Merging](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0dedca10992d34035c9a9776254cfa8c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MergeTune: Continued Fine-Tuning of Vision-Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4267d84ca2f6fbb4aa5172b76b433aca-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [MetaGDPO: Alleviating Catastrophic Forgetting with Metacognitive Knowledge through Group Direct Preference Optimization](https://doi.org/10.1609/aaai.v40i41.40777) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Midtraining Bridges Pretraining and Posttraining Distributions](https://proceedings.mlr.press/v306/liu26cz.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIND: From Passive Mimicry to Active Reasoning through Capability-Aware Multi-Perspective CoT Distillation](https://doi.org/10.18653/v1/2026.acl-long.2020) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Catastrophic Forgetting in Robotic Waste Sorting: A Continual Learning Framework with Dynamic Experience Replay](https://doi.org/10.1609/aaaiss.v9i1.42908) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
@@ -66,6 +69,7 @@
 | [NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents](https://openreview.net/forum?id=0KyH3bbBjN) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [Neuro-evolutionary Continual Reinforcement Learning](https://proceedings.mlr.press/v306/li26gb.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models](https://doi.org/10.18653/2026.findings-emnlp.1562) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [New Metrics for Disambiguating Feature Overlap and Catastrophic Forgetting in Incremental Learning Contexts (Student Abstract)](https://doi.org/10.1609/aaai.v40i48.42255) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d0da30e312b75a3fffd9e9191f8bc1b0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OCLPlace: Online Continual Learning on LiDAR Streams for Place Recognition](https://openreview.net/forum?id=ZZVshqRwBe) | 2026 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models](https://arxiv.org/abs/2605.14938) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
@@ -78,6 +82,7 @@
 | [On the Theory of Continual Learning with Gradient Descent for Neural Networks](https://proceedings.mlr.press/v306/taheri26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On Token’s Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models](https://arxiv.org/abs/2603.27481) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [OpenSeal: Good, Fast, and Cheap Construction of an Open-Source Southeast Asian LLM via Parallel Data](https://doi.org/10.18653/2026.findings-emnlp.2205) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting during Parameter-Efficient Fine-Tuning](https://doi.org/10.1609/aaai.v40i40.40703) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Optimal Splitting of Language Models from Mixtures to Specialized Domains](https://proceedings.mlr.press/v306/seto26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OptProver: Bridging Olympiad and Optimization through Continual Training in Formal Theorem Proving](https://proceedings.mlr.press/v306/li26ek.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Orthogonal Model Merging](https://proceedings.mlr.press/v306/yang26bm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -91,6 +96,7 @@
 | [Parameterized Prompt for Incremental Object Detection](https://arxiv.org/abs/2510.27316) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Parameter-Masked Decoupled Optimization for Cross-Domain Class-Incremental Learning](https://proceedings.mlr.press/v306/gu26n.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PASs-MoE: Mitigating Misaligned Co-drift among Router and Experts via Pathway Activation Subspaces for Continual Learning](https://doi.org/10.18653/v1/2026.acl-long.1474) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data](https://doi.org/10.18653/2026.emnlp-main.1149) | 2026 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [PEFT-Arena: Understanding Parameter-Efficient Finetuning from a Stability-Plasticity Perspective](https://doi.org/10.18653/2026.findings-emnlp.1930) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials](https://proceedings.mlr.press/v306/koker26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PLATE: Plasticity-Tunable Efficient Adapters for Geometry-Aware Continual Learning](https://proceedings.mlr.press/v306/cosentino26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -140,12 +146,10 @@
 | [Sculpting Subspaces: Constrained Full Fine-Tuning in LLMs for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/22620cccae29bbb3f18d226ea0320ff5-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent](https://proceedings.mlr.press/v306/tang26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SE-GA: Memory-Augmented Self-Evolution for GUI Agents](https://proceedings.mlr.press/v306/jin26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Self-Distillation Enables Continual Learning](https://proceedings.mlr.press/v306/shenfeld26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records](https://doi.org/10.18653/2026.findings-emnlp.994) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sentinel-VLA: A Metacognitive VLA Model with Active Status Monitoring for Dynamic Reasoning and Error Recovery](https://proceedings.mlr.press/v306/li26fm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Server-Proximal Aggregation for Federated Domain-Incremental Learning under Partial Participation: Task-Uniform Convergence and Backward Transfer](https://proceedings.mlr.press/v306/xu26af.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Shapley Neuron Values for Continual Learning: Which Neurons Matter Most?](https://proceedings.mlr.press/v306/vahedifar26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Sharpness-Aware Pretraining Mitigates Catastrophic Forgetting](https://proceedings.mlr.press/v306/watts26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SIRF: A Spec-Internalized Risk Foundation Model for Industrial Content Risk Control](https://doi.org/10.18653/2026.emnlp-industry.197) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Skill Neologisms: Towards Skill-based Continual Learning](https://proceedings.mlr.press/v306/berthon26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Small yet Assistive: Spatially-Aware Post-Training for Low Vision](https://doi.org/10.18653/2026.emnlp-main.2273) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers](https://doi.org/10.18653/2026.findings-emnlp.217) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Two Checkpoints Are Enough: Data-Free Post-Hoc Repair of Catastrophic Forgetting](https://openreview.net/forum?id=hIjDO9q4uH) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Understanding Data Temporality Impact on Large Language Models Pre-training](https://proceedings.mlr.press/v306/fabre26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Understanding Generalization and Forgetting in In-Context Continual Learning](https://proceedings.mlr.press/v306/li26ag.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Unifying Detection and Adaptation in Task-Free Continual Learning](https://doi.org/10.18653/2026.findings-emnlp.721) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Production of gravitational waves by inflationary transitions in aligned natural inflation](https://doi.org/10.1088/1475-7516/2026/03/025) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Profile Analysis of the Multiwavelength 2.1-year Oscillations of PG 1553+113](https://doi.org/10.33232/001c.171653) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks](https://doi.org/10.1109/smc63593.2026.11788727) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PromptShift-CRC: What Drift-Aware Weighting Adds to Online Conformal Risk Control for Foundation Models](https://arxiv.org/abs/2606.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provable Subspace Identification of Nonlinear Multi-view CCA](https://arxiv.org/abs/2602.23785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Conformal Prediction for Uncertainty Estimation in Drug-Target Interaction Prediction](https://arxiv.org/abs/2505.18890) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained or Unconstrained? Neural-Network-Based Equation Discovery from Data](https://doi.org/10.1016/j.cma.2024.117684) | 2025 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Copper Damascene Process-Based High-Performance Thin Film Lithium Tantalate Modulators](https://arxiv.org/abs/2505.04755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correlation between X-ray and gamma data of Swift measurements](https://doi.org/10.14311/ap.2025.65.0092) | 2025 | Acta Polytechnica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Species Data Integration for Enhanced Layer Segmentation in Kidney Pathology](https://doi.org/10.1117/12.3047337) | 2025 | Medical Imaging : Digital and Computational Pathology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

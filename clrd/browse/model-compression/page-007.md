@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Perturbing Inputs Improves Pretraining Distillation](https://arxiv.org/abs/2611.11598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PG-SELD: Physics-Guided Sound Event Localization and Detection](https://arxiv.org/abs/2609.39216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PGUDA: Pressure-Guided Unsupervised Domain Adaptation with Cross-Modal Knowledge Distillation for sEMG-Based Gesture Recognition](https://arxiv.org/abs/2606.31349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase Transitions in Neural Networks Pruning](https://arxiv.org/abs/2602.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining](https://arxiv.org/abs/2602.06184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Photonic Quantum-Enhanced Knowledge Distillation](https://arxiv.org/abs/2603.14898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://doi.org/10.1002/jcis.70007) | 2026 | Journal of Computing and Information Science in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios](https://arxiv.org/abs/2604.05758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Mean Expected Calibration Error (SMECE): A Calibration Metric for Probabilistic Labels](https://arxiv.org/abs/2603.14092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Quantization: Model Compression Via Weight Coupling](https://arxiv.org/abs/2601.21219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Temporal Alignment Distillation for Camera-to-mmWave Radar Human Activity Recognition](https://arxiv.org/abs/2610.36637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Software-Hardware Co-optimization for Modular E2E AV Paradigm: A Unified Framework of Optimization Approaches, Simulation Environment and Evaluation Metrics](https://arxiv.org/abs/2601.07393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soil Moisture Estimation in Precision Agriculture: A Knowledge Distillation Approach](https://arxiv.org/abs/2610.40432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sometin Beta Pass Notin: Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation](https://arxiv.org/abs/2605.17710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

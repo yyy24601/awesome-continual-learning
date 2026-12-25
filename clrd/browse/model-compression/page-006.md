@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight Federated Learning Model Using Grouping Techniques](https://doi.org/10.59992/ijci.2026.v5n12p5) | 2026 | International Journal of Computers and Informatics | — | — | Metadata verified | metadata_api |
+| [Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment](https://arxiv.org/abs/2607.26238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight RT-DETR enhanced with occlusion tolerance and network pruning for piglet multi-behavior detection under complex breeding scenarios](https://doi.org/10.1016/j.atech.2026.102831) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
+| [Lightweight SAR Ship Detection via Contrastive Distillation](https://doi.org/10.1145/3787109.3816389) | 2026 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Transformer Architectures for Edge Devices in Real-Time Applications](https://arxiv.org/abs/2601.03290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions](https://arxiv.org/abs/2609.05334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LILA: Data-Free Structured Pruning of LLMs via Latent Spectral Geometry](https://arxiv.org/abs/2609.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,6 +182,7 @@
 | [Optimization with Region-Reduced ReLU Neural Networks](https://arxiv.org/abs/2609.31380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Federated Knowledge Distillation with Distributed Neural Architecture Search](https://arxiv.org/abs/2605.21322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Teacher-Student Partitioning for Scalable Knowledge Distillation on HPC Systems](https://arxiv.org/abs/2606.27797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute](https://arxiv.org/abs/2609.36374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Federated Distillation with Domain-Aware Proxy](https://arxiv.org/abs/2608.08525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OVD: On-policy Verbal Distillation](https://arxiv.org/abs/2601.21968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images](https://doi.org/10.3390/biomedinformatics6060131) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
 | [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perturbing Inputs Improves Pretraining Distillation](https://arxiv.org/abs/2611.11598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PG-SELD: Physics-Guided Sound Event Localization and Detection](https://arxiv.org/abs/2609.39216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PGUDA: Pressure-Guided Unsupervised Domain Adaptation with Cross-Modal Knowledge Distillation for sEMG-Based Gesture Recognition](https://arxiv.org/abs/2606.31349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phase Transitions in Neural Networks Pruning](https://arxiv.org/abs/2602.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining](https://arxiv.org/abs/2602.06184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

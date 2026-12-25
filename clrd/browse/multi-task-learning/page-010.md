@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Continuous Pareto Exploration in Multi-Task Learning](https://arxiv.org/abs/2006.16434) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gradient surgery for multi-task learning](https://arxiv.org/abs/2001.06782) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Knowledge Distillation for Multi-task Learning](https://arxiv.org/abs/2007.06889) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masking as an Efficient Alternative to Finetuning for Pretrained Language Models](https://arxiv.org/abs/2004.12406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

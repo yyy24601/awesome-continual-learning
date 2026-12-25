@@ -8,7 +8,8 @@
 | [Latent-Space Contrastive Reinforcement Learning for Stable and Efficient LLM Reasoning](https://arxiv.org/abs/2601.17275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Space Perturbations Improve Visual Generalization in Reinforcement Learning](https://arxiv.org/abs/2611.40903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Space Reinforcement Learning for Multi-Robot Exploration](https://arxiv.org/abs/2601.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe](https://arxiv.org/abs/2611.32884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe](https://arxiv.org/abs/2611.32884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Lazy Agents Answer Too Early: Reinforcement Learning with Verifiable Beliefs Teaches Them to Gather Evidence First](https://arxiv.org/abs/2611.32884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LBM: Hierarchical Large Auto-Bidding Model via Reasoning and Acting](https://doi.org/10.1145/3774904.3792202) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leader-worker execution inconsistency in industrial robot scheduling: a threshold-based modelling approach](https://doi.org/10.1080/00207543.2026.2772902) | 2026 | International Journal of Production Research | — | — | Metadata verified | metadata_api |
 | [LEAPS: An LLM-Empowered Adaptive Plugin in Taobao AI Search](https://doi.org/10.1145/3799682.3840100) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [MePoly: Max Entropy Polynomial Policy Optimization](https://arxiv.org/abs/2602.17832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MeshMimic: Geometry-Aware Humanoid Motion Learning through 3D Scene Reconstruction](https://arxiv.org/abs/2602.15733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation](https://arxiv.org/abs/2603.00526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MESSI: Multi-Expert Soccer Skill Integration for Physics-Based Character Control](https://arxiv.org/abs/2611.33011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

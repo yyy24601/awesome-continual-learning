@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion-Augmented Markov Decision Processes for Maximum Entropy Reinforcement Learning](https://arxiv.org/abs/2512.02019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion models for inverse problems](https://arxiv.org/abs/2508.01975) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Image Semantic Communication via Nonlinear Transform Coding](https://arxiv.org/abs/2506.07391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Aware Probability Sampling for Hybrid Quantum Systems using Bayesian Optimization](https://arxiv.org/abs/2510.00145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Doubly Adaptive Importance Sampling](https://doi.org/10.1080/10618600.2025.2530048) | 2025 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Downlink Channel Estimation for mmWave Systems with Impulsive Interference](https://arxiv.org/abs/2511.02291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Fog Computing-Enabled EEG Data Compression via Asymmetrical Variational Discrete Cosine Transform Network](https://arxiv.org/abs/2503.09961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient RF Passive Components Modeling with Bayesian Online Learning and Uncertainty Aware Sampling](https://arxiv.org/abs/2511.15125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Stick-Breaking Mixture Normalizing Flows with Component-Wise Tail Adaptation for Variational Inference](https://arxiv.org/abs/2510.07965) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic gradient descent based variational inference for infinite-dimensional inverse problems](https://doi.org/10.1007/s42967-026-00574-x) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Siamese MAE Pretraining for Longitudinal Medical Images](https://doi.org/10.1109/tmi.2026.3745973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Variational Inference with Tuneable Stochastic Annealing](https://arxiv.org/abs/2504.03902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Weight Sharing for Bayesian Neural Networks](https://arxiv.org/abs/2505.17856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Kernel Regression VAE: A Computationally Efficient Surrogate for GP-VAEs in ICA](https://arxiv.org/abs/2508.09721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Student-t processes as infinite-width limits of posterior Bayesian neural networks](https://arxiv.org/abs/2502.04247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SVN-ICP: Uncertainty Estimation of ICP-based LiDAR Odometry using Stein Variational Newton](https://arxiv.org/abs/2509.08069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

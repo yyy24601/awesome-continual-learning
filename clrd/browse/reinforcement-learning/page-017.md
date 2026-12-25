@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Turning Multi-Agent Communication into Token-Level Credit with On Policy Self Distillation](https://arxiv.org/abs/2611.16206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinRL: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation](https://doi.org/10.1145/3767308.3835436) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Two-Bridge: Exclusive Objectives and Extended Horizon StarCraft II Benchmark](https://arxiv.org/abs/2603.06608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-Layer Reinforcement Learning-Assisted Joint Beamforming and Trajectory Optimization for Multi-UAV Downlink Communications](https://arxiv.org/abs/2601.12659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Diverse Skill Discovery for Quadruped Robots via Unsupervised Learning](https://doi.org/10.1109/aihcir67580.2025.11405350) | 2025 | 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph-Enhanced Deep Reinforcement Learning for Multi-Objective Unrelated Parallel Machine Scheduling](https://doi.org/10.1109/wsc68292.2025.11338986) | 2025 | Winter Simulation Conference (WSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Inference Towards ICD Coding](https://doi.org/10.1109/aiac68175.2025.11332401) | 2025 | 3rd International Conference on Artificial Intelligence and Automation Control (AIAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Quadrupedal Locomotion for a Heavy Hydraulic Robot Using an Actuator Model](https://doi.org/10.1109/lra.2025.3623024) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

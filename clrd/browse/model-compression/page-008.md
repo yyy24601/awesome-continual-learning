@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Soft Temporal Alignment Distillation for Camera-to-mmWave Radar Human Activity Recognition](https://arxiv.org/abs/2610.36637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Software-Hardware Co-optimization for Modular E2E AV Paradigm: A Unified Framework of Optimization Approaches, Simulation Environment and Evaluation Metrics](https://arxiv.org/abs/2601.07393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soil Moisture Estimation in Precision Agriculture: A Knowledge Distillation Approach](https://arxiv.org/abs/2610.40432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sometin Beta Pass Notin: Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation](https://arxiv.org/abs/2605.17710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPA-Q: Structure-Preserving Adaptive Post-Training Quantization for Monocular Depth Estimation](https://arxiv.org/abs/2611.04491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPARK: Spatial Policy-driven Adaptive Reinforcement learning for Knowledge distillation](https://arxiv.org/abs/2606.15243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference](https://arxiv.org/abs/2610.12327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,6 +152,7 @@
 | [Transferring Visual Explanations: How Cross-Architecture Knowledge Distillation Affects Model Interpretability](https://doi.org/10.70251/hyjr2348.46188200) | 2026 | American Journal of Student Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking](https://arxiv.org/abs/2607.11933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriSP: Tri-Signal Structured Pruning for Large Language Models](https://arxiv.org/abs/2607.22587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TropiX: Benchmarking Cross-Scale Knowledge Distillation for Tropical Tree Species Classification](https://arxiv.org/abs/2612.40073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust Region On-Policy Distillation](https://arxiv.org/abs/2606.01249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](https://arxiv.org/abs/2612.33368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRUST-Stereo: Teacher-Assisted Robust Uncertainty-Guided Search and Transfer for Fast Stereo Matching](https://arxiv.org/abs/2611.05689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Volume LXV — Chip-65 C99 Ternary ML Engine (BitNet b1.58 + 2:4 Pruning + F_4409 Seal) &amp; Digital Solver 60D: Predictive Digital Meteorology](https://doi.org/10.5281/zenodo.25082382) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [VSC-DETR-SP: a lightweight deep learning framework for real-time alfalfa seed pods at different maturity stages](https://doi.org/10.1016/j.atech.2026.102771) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
 | [VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation](https://arxiv.org/abs/2603.20731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WASD: Wasserstein-based Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2610.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weak-to-Strong Knowledge Distillation Accelerates Visual Learning](https://arxiv.org/abs/2604.15451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WeatherSeg: Weather-Robust Image Segmentation using Teacher-Student Dual Learning and Classifier-Updating Attention](https://arxiv.org/abs/2604.22824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WeightBench: Evaluating Language Models as Weight-Space Programmers](https://arxiv.org/abs/2611.18553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weighted Knowledge Distillation for Semi-Supervised Segmentation of Maxillary Sinus in Panoramic X-ray Images](https://doi.org/10.1038/s41598-026-57717-6) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

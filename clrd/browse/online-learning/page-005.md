@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Learning of a Spectral Eddy Viscosity Closure for Large Eddy Simulation Using Ensemble Kalman Inversion](https://arxiv.org/abs/2610.12170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Correspondences between Images](https://doi.org/10.1109/tpami.2012.65) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows](https://arxiv.org/abs/2612.22759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving](https://arxiv.org/abs/2612.11451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation](https://arxiv.org/abs/2610.41892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Kalman Filtering: From Output to State Estimation](https://arxiv.org/abs/2603.27159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online learning of quantum states under structure](https://arxiv.org/abs/2608.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Scenario-based assessment of thermal performance, battery degradation, and total cost of ownership for EV battery thermal management in tropical logistics operations](https://doi.org/10.1007/s42452-026-10051-y) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [SCoCaT: Success Conditioned Constrained Reinforcement Learning for Spacecraft Docking](https://arxiv.org/abs/2609.06061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCROOGE: A Physics-Aware Framework for Efficient Orchestration of RIS-Assisted Networks](https://arxiv.org/abs/2603.29453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selectivity Estimation for Linear Queries via Online Learning](https://arxiv.org/abs/2607.02895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Adaptive Learning and Model Predictive Control for Tracking Unknown Dynamics with No Regret](https://arxiv.org/abs/2607.26370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](https://arxiv.org/abs/2612.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning](https://arxiv.org/abs/2605.07977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Bandit Learning for $k$-of-$n$ Sequential Testing](https://arxiv.org/abs/2612.22510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

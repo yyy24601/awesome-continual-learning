@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aligning LLMs with Sparse Retrieval via Adaptive Sparse Supervision](https://arxiv.org/abs/2610.21877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment](https://arxiv.org/abs/2612.03213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlignUS: MRI-Guided Ultrasound Representation Learning for ALS Classification from Tongue Images](https://arxiv.org/abs/2609.15285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://doi.org/10.1109/tmm.2026.3751969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlphaFree: Recommendation Free from Users, IDs, and GNNs](https://doi.org/10.1145/3774904.3792355) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlphaRAD: Grounded Zero-Shot Classification in Chest Radiology via $α$-Corrected Binary Cross Entropy and Factorized Latent Supervision](https://arxiv.org/abs/2609.01757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine Learning Framework for Turbofan Health Estimation via Inverse Problem Formulation](https://arxiv.org/abs/2604.08460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,6 +60,7 @@
 | [A Robust, Explainable, and Efficient Deep Metric for Speech and General Audio Quality](https://arxiv.org/abs/2610.35810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations](https://doi.org/10.1007/978-3-032-37324-3_15) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence and Skills: Evidence from Contrastive Learning in Online Job Vacancies](https://arxiv.org/abs/2601.03558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial Intelligence for Enhancing Echocardiography in Valvular Heart Disease: A Systematic Review](https://doi.org/10.3390/diagnostics0004728658) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
 | [A Scale-adaptive Vision Model Links C. elegans Neuronal Morphology to Behavior for Neurotoxicity Assessment](https://arxiv.org/abs/2607.23183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Supervised Framework for Automated Mouse Brain Extraction in Data-Constrained MRI Studies](https://doi.org/10.1109/icis70006.2026.11811673) | 2026 | IEEE/ACIS 27th International Conference on Computer and Information Science (ICIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A self-supervised learning approach to deep filter banks for texture recognition](https://arxiv.org/abs/2605.27843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,7 +68,7 @@
 | [A Self-Supervised Learning Framework for Video Encoding Complexity Clustering](https://arxiv.org/abs/2606.29166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection](https://arxiv.org/abs/2603.25159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement](https://arxiv.org/abs/2603.06167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A semi-supervised spatio-temporal collaborative evaluation method for health management of complex systems](https://doi.org/10.1117/12.3139615) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
+| [A semi-supervised spatio-temporal collaborative evaluation method for health management of complex systems](https://doi.org/10.1117/12.3139615) | 2026 | International Conference on Electronics, Electrical, and Information Engineering (ICEEIE ) | — | — | Metadata verified | metadata_api |
 | [Asleep at the Wheel: JEPA&#x27;s Limitations in Evaluating Novel Driving Data](https://arxiv.org/abs/2608.01336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AspectCLIP: Optimizing CLIP Representation Space via Aspect-Guided Consistency Regularization](https://arxiv.org/abs/2607.13805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Can Frontier LLMs Match Natively Multimodal Embeddings? A Comparison on Hard-Negative Text-to-Image Retrieval](https://arxiv.org/abs/2608.11343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?](https://arxiv.org/abs/2604.18134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Motion-Language Models Ground Structure? STRIDE for Evaluating the Evaluators](https://arxiv.org/abs/2609.32462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Video Diffusion Models Predict Past Frames? Bidirectional Cycle Consistency for Reversible Interpolation](https://arxiv.org/abs/2604.01700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Trust LLM Detectors?](https://arxiv.org/abs/2601.15301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAPMAS: Capability-Based Delegation of Privileges in Multi-Agent Systems](https://arxiv.org/abs/2609.06500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Capturing Cardiac Cyclicity through Phase-Equivariant Self-Supervised Learning](https://arxiv.org/abs/2608.21147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CarbonCLIP: Enhance Carbon Prediction from Satellite Imagery via Integrated Street-View Semantics and Temporal Context Training](https://doi.org/10.1109/jstars.2026.3710502) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

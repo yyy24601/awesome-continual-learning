@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Safe Heterogeneous Multi-Agent RL with Communication Regularization for Coordinated Target Acquisition](https://arxiv.org/abs/2601.08327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Langevin Soft Actor Critic](https://arxiv.org/abs/2602.00587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safely Mitigating Grid Imbalance: A Hybrid Distributional Wide-Margin Recourse Approach](https://arxiv.org/abs/2611.22220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Multi-Agent Deep Reinforcement Learning for Privacy-Aware Edge-Device Collaborative DNN Inference](https://doi.org/10.1109/tvt.2026.3670497) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Stepwise Intrinsic Rewards for Reasoning in Large Language Models](https://arxiv.org/abs/2602.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning](https://arxiv.org/abs/2603.00296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Actor-Critic: Mitigating Overestimation via Temporal Aleatoric Uncertainty](https://arxiv.org/abs/2601.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Decision Horizons for Survival-Based Constrained Reinforcement Learning](https://arxiv.org/abs/2602.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

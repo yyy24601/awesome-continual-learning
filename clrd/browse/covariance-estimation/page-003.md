@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay](https://arxiv.org/abs/2608.27662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of harmonic-space likelihood methods for LiteBIRD B-mode polarisation analysis](https://arxiv.org/abs/2610.18036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile](https://doi.org/10.1186/s12889-026-29442-2) | 2026 | BMC Public Health | — | — | Metadata verified | metadata_api |
 | [Vine Copula VAR:From Recursive Margins to Joint Forecast Inference](https://arxiv.org/abs/2610.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +12,7 @@
 | [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast Iterative Robust Principal Component Analysis Method](https://arxiv.org/abs/2506.16013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence](https://arxiv.org/abs/2305.12981) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance estimation using h-statistics in Monte Carlo and multilevel Monte Carlo methods](https://arxiv.org/abs/2311.01336) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Operator Estimation: Sparsity, Lengthscale, and Ensemble Kalman Filters](https://arxiv.org/abs/2310.16933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAC: Detector-Agnostic Spatial Covariances for Deep Local Features](https://arxiv.org/abs/2305.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven Estimation, Tracking, and System Identification of Deterministic and Stochastic Optical Spot Dynamics](https://doi.org/10.1364/oe.486642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

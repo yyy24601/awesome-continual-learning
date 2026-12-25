@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mitigating Bias in Automated Essay Scoring for ESL Learners via Contrastive Learning](https://arxiv.org/abs/2601.16724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Positional Leakage in 3D Masked Autoencoders for Robust Representation Learning](https://arxiv.org/abs/2606.31570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MixFake: Benchmarking and Enhancing Audio Deepfake Detection in Diverse Real-world Mixed Audio](https://doi.org/10.1109/icme66108.2026.11791914) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Enhanced-View Experts for Multi-Query Vehicle ReID and A Large-Scale Benchmark](https://arxiv.org/abs/2607.08085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MJEPA: A Simple and Scalable Joint-Embedding Predictive Architecture for Audio-Visual Learning](https://arxiv.org/abs/2606.25225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-JEPA: Predictive Self-Supervised Learning for Molecular Graphs with Scaffold-Shift Evaluation on Tox21](https://doi.org/10.1021/acs.jcim.6c00828) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ML-ECS: Heterogeneity-Aware Collaborative Multimodal Learning for Edge-Cloud Synergies](https://arxiv.org/abs/2602.14107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMAP: Multimodal Missing-Aware Pretraining for Longitudinal Alzheimer&#x27;s Prediction](https://arxiv.org/abs/2609.26617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMATR-X: High-Resolution Optical-SAR Joint Pretraining via Conditioned Alignment and Degraded-Target Prediction](https://arxiv.org/abs/2604.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMEarth-Bench: Global Model Adaptation via Multimodal Test-Time Training](https://doi.org/10.1007/978-3-032-37252-9_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMIntentFlow: An Intent-Driven Real-Time Multimodal Search System with Image-Text Queries at Xiaohongshu](https://arxiv.org/abs/2611.20448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoBind: Motion Binding for Fine-Grained IMU-Video Pose Alignment](https://arxiv.org/abs/2602.19004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoCo-AIS: A Contrastive Learning Framework for Similarity Computation of Vessel Trajectories](https://arxiv.org/abs/2606.17978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modality-Aware Contrastive and Uncertainty-Regularized Emotion Recognition](https://arxiv.org/abs/2605.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modality Gap-Driven Subspace Alignment Training Paradigm For Multimodal Large Language Models](https://arxiv.org/abs/2602.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [PixelSmile: Toward Fine-Grained Facial Expression Editing](https://arxiv.org/abs/2603.25728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pixel-Wise Multimodal Contrastive Learning for Remote Sensing Images](https://arxiv.org/abs/2601.04127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Platonic Graph Alignment with Joint-Embedding Predictive Architectures for Cold-Start Inductive Link Prediction](https://doi.org/10.5281/zenodo.25229678) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale](https://arxiv.org/abs/2612.30777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PointCSP: Cross-Sample Semantic Propagation and Stability Preservation in Self-Supervised Point Cloud Learning](https://arxiv.org/abs/2605.01759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting](https://arxiv.org/abs/2605.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](https://arxiv.org/abs/2608.16407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polyglot: Multilingual Style Preserving Speech-Driven Facial Animation](https://doi.org/10.1109/fg67764.2026.11557042) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Polyp Matching Using Deep Learning](https://arxiv.org/abs/2611.04624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Post-Operative Glioma Segmentation via Loss Stabilization, Normalization and Subspace Attention](https://arxiv.org/abs/2607.22749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PPG-LM: A Photoplethysmography-Language Model with Multi-Level Clinical Alignment](https://arxiv.org/abs/2609.33516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Cognitive Tasks from Single-Channel EEG through Task-Semantic Alignment](https://arxiv.org/abs/2610.15104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prediction-Layer Branch Calibration for Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.37100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

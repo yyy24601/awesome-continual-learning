@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatially Stratified Distillation for Heterogeneous Radar Place Recognition](https://arxiv.org/abs/2606.18687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Orthogonal Refinement for Robust RGB-Event Visual Object Tracking](https://doi.org/10.1109/icaisisas68969.2026.11567748) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatiotemporal Feature Alignment and Weighted Fusion in Collaborative Perception Enabled by Network Synchronization and Age of Information](https://doi.org/10.1109/tccn.2026.3717909) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SPDAlign: Interpretable Riemannian Alignment for EEG Forward Modeling Shifts](https://arxiv.org/abs/2610.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,10 +115,11 @@
 | [The Advective Fisher-Rao Geometry of Deterministic Measure Transport](https://arxiv.org/abs/2608.12111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Back-in-time Void Finder: dynamical identification of cosmic voids through optimal transport reconstruction](https://doi.org/10.1051/0004-6361/202659626) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The BAR-SOT Method: Long-term Average Cost Control as Stochastic Optimal Self-Transport](https://arxiv.org/abs/2609.17966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry](https://arxiv.org/abs/2612.34472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry](https://arxiv.org/abs/2612.34472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Circumbinary Disk of HD 34700A: I. CO gas kinematics indicate spirals, infall, and vortex motions](https://doi.org/10.1051/0004-6361/202556643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Circumplex Degeneracy Behind the Rare-Class Limit in Affect Recognition](https://arxiv.org/abs/2606.15763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Confidence Manifold: Geometric Structure of Correctness Representations in Language Models](https://arxiv.org/abs/2602.08159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Coupled Bochner Method in Optimal Transport](https://arxiv.org/abs/2611.40681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Coupling Within: Flow Matching via Distilled Normalizing Flows](https://arxiv.org/abs/2603.09014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The dark fate of ultra-faint dwarfs: Gravothermal collapse in action](https://doi.org/10.1051/0004-6361/202659748) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Detector Teaches Itself: Lightweight Self-Supervised Adaptation for Open-Vocabulary Object Detection](https://arxiv.org/abs/2605.03642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Trajectory Inference of Human Aging from Cross-Sectional DNA Methylation Data](https://arxiv.org/abs/2607.06583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Prediction Method for person under WSN with Hierarchical Envelope Adversarial Domain Adaptation](https://arxiv.org/abs/2610.21132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transductive Generalization for GNNs via Optimal Transport](https://arxiv.org/abs/2603.09257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transition-Aware best-of-N sampling for Longitudinal Chest X-ray Reports](https://arxiv.org/abs/2606.28393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transitions in optimal matchings with concave costs on the line](https://arxiv.org/abs/2611.37875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

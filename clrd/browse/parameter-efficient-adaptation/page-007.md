@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation](https://arxiv.org/abs/2607.10172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Scaling of PEFT: Towards Million Personal Models of Trillion Parameters](https://arxiv.org/abs/2606.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Purity Estimation for Sustainable Recycling: Risk-Controlled Acceptance in Recyclable-Waste Streams](https://doi.org/10.3390/su182412696) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
 | [OpenSOC-AI: Democratizing Security Operations with Parameter Efficient LLM Log Analysis](https://arxiv.org/abs/2604.26217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenVeil: detect, verify and mosaic people in video datasets before release, with an interactive human review tool](https://arxiv.org/abs/2611.39092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ReMix: Reinforcement routing for mixtures of LoRAs in LLM finetuning](https://arxiv.org/abs/2603.10160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Report of the 8th LSVOS Challenge: Mobile Unified Multimodal Understanding](https://arxiv.org/abs/2611.16925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation-Aligned Distillation Enables Compact Networks to Match Pathology Foundation Models in Tissue Segmentation](https://arxiv.org/abs/2609.03947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Finetuning for Continual Learning](https://arxiv.org/abs/2603.11201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RepSAM: Bridging Foundation Models to Robotic Vision via Representation-Guided Adaptation](https://arxiv.org/abs/2605.25495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

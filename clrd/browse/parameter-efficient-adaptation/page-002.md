@@ -50,6 +50,7 @@
 | [A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing](https://arxiv.org/abs/2607.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Advice from Reviews via Mixture of LoRA Experts: A Two-LLM Pipeline for Issue Extraction and Business Recommendations](https://arxiv.org/abs/2601.12338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Hallucination Detection: Translating Latent Uncertainty into Agentic Critique](https://arxiv.org/abs/2608.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptable multimodal Key Information Extraction from Screenshots: Combining Vision and Language Information](https://arxiv.org/abs/2611.37351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptAD: Foundation Model Adaptation with Missing Modality Robustness for Alzheimer&#x27;s Disease Staging Across the Disease Continuum](https://arxiv.org/abs/2611.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptation Circuits for Compute-Efficient Fine-Tuning](https://arxiv.org/abs/2608.08336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +135,7 @@
 | [Approximate Muon with low-rank adapters](https://arxiv.org/abs/2608.14492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting](https://arxiv.org/abs/2611.03339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCA: Adapter-Residual Credit Assignment When Token Signals Degenerate](https://arxiv.org/abs/2606.00257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Parameter-Efficient Fine-tuning Methods Really Different?](https://arxiv.org/abs/2610.09122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Vision Foundation Models Foundational for Electron Microscopy Image Segmentation?](https://arxiv.org/abs/2602.08505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Riemannian Geometry for Low-rank Adaptation](https://arxiv.org/abs/2610.08049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Beyond Fine-Tuning: Evaluating Prompt Engineering and Prompt Tuning for Roman Urdu Hate Speech Detection](https://arxiv.org/abs/2611.04342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Generative Decoding: Discriminative Hidden-State Readout from a Native Omni-Modal LLM for Multimodal Sentiment Analysis](https://arxiv.org/abs/2606.05713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Inference-Only Deployment: Comparing Weight-Based Consolidation Against Cascading Compaction](https://arxiv.org/abs/2605.24657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond LoRA: Is Sparsity-Induced Adaptation Better?](https://arxiv.org/abs/2606.13767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation](https://arxiv.org/abs/2605.07111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

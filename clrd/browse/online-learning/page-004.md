@@ -27,6 +27,7 @@
 | [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://doi.org/10.1364/eceoc.2026.we2_c5) | 2026 | European Conference on Optical Communications (ECOC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Feedback-Guided Optimal Learning for Wireless Interactive Panoramic Scene Delivery](https://arxiv.org/abs/2602.07273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Linear Bandits with Biased Offline Data](https://arxiv.org/abs/2612.40103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid NEMO-FABM-ERSEM machine-learning reproducibility workflows](https://doi.org/10.5281/zenodo.23083707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Implementation, Acceptability, and Learner Experience of an Interactive Online Skills Learning Module in Nursing Education: Mixed Methods Exploratory Study](https://doi.org/10.2196/105030) | 2026 | JMIR Medical Education | — | — | Metadata verified | metadata_api |
 | [Implicit Midpoint Gradient Descent: Fast and Learning rate free convergence for Zero-Sum Games](https://arxiv.org/abs/2607.09950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,6 +105,7 @@
 | [Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback](https://arxiv.org/abs/2602.02369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-as-RNN: A Recurrent Language Model for Memory Updates and Sequence Prediction](https://arxiv.org/abs/2601.13352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection](https://doi.org/10.1109/ojcoms.2026.3752636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Based Intelligent Notification Composition: From Static Personalization to Context-Aware Persuasive Messaging](https://arxiv.org/abs/2605.16264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized Hebbian Learning Stability of Large-Scale On-line Active Learning Systems](https://arxiv.org/abs/2612.05101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Sources Do Not Characterize Attractors of No-Regret Learning](https://doi.org/10.5281/zenodo.25144764) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -120,6 +122,7 @@
 | [MATO: Multi-objective Personalized Alignment with Test-time Optimization for Large Language Models](https://arxiv.org/abs/2605.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Matrix Online Learning at the Empirical Rademacher Rate](https://doi.org/10.5281/zenodo.25130932) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Maximizing LLM Utility While Managing LLM Fallibility](https://arxiv.org/abs/2611.17020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference](https://arxiv.org/abs/2612.39913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean-based algorithms: A lower bound and regret](https://arxiv.org/abs/2606.04931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration](https://arxiv.org/abs/2610.24461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Medium-Term Planning of Mining Complexes with Explicit Shovel Tracking and Processing Plant Uncertainty](https://doi.org/10.3390/min16080840) | 2026 | Minerals | — | — | Metadata verified | metadata_api |
@@ -182,6 +185,8 @@
 | [Online Continual AI-Generated Image Detection via Residual Expert Adaptation](https://arxiv.org/abs/2612.23897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Control via Counterfactual Tracking](https://arxiv.org/abs/2607.13029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Demand Strip Packing: Absolute and Asymptotic Guarantees](https://doi.org/10.4230/lipics.esa.2026.54) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Distributed Optimization With Limited Communication Data Rate, Part II: Zeroth-Order Optimization and Dynamic Probabilistic Quantization](https://arxiv.org/abs/2612.40260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Distributed Optimization With Limited Communication Data Rate, Part I: Two-Parameter Asymptotic Zero-Error Encoding and Decoding](https://arxiv.org/abs/2612.40233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Distributional Prediction via Latent Cluster Geometry Under Drift and Corruption](https://arxiv.org/abs/2606.18778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Experiential Learning for Language Models](https://arxiv.org/abs/2603.16856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Geometric Optimization via Projection, Hierarchical Discretization, and Convex Relaxation](https://arxiv.org/abs/2611.39216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Online Learning in MDPs with Partially Adversarial Transitions and Losses](https://arxiv.org/abs/2602.09474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning in Stackelberg Security Games with Time-Varying Attack Intensities](https://arxiv.org/abs/2608.01703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning: Lecture Slides on Online Gradient Descent, Regret and Bandit Feedback](https://doi.org/10.5281/zenodo.25178649) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Online Learning of a Spectral Eddy Viscosity Closure for Large Eddy Simulation Using Ensemble Kalman Inversion](https://arxiv.org/abs/2610.12170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Correspondences between Images](https://doi.org/10.1109/tpami.2012.65) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows](https://arxiv.org/abs/2612.22759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving](https://arxiv.org/abs/2612.11451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation](https://arxiv.org/abs/2610.41892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Opto-ViT-v2: Noise-Resilient On-Chip Fine-Tuning for Photonic Near-Sensor Vision Transformer Accelerators](https://arxiv.org/abs/2607.19421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oral3R: Feed-Forward 3D Dental Surface Reconstruction From Five Intra-Oral Photos](https://arxiv.org/abs/2612.23706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrchMAS: Orchestrated Reasoning with Multi Collaborative Heterogeneous Scientific Expert Structured Agents](https://arxiv.org/abs/2603.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ORDER: A Fictitious-World Benchmark for Domain-Adaptive Embodied AI](https://arxiv.org/abs/2609.22285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ordering Matters: Rank-Aware Selective Fusion for Blended Emotion Recognition](https://doi.org/10.1109/fg67764.2026.11557044) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SolarGPT-QA: A Domain-Adaptive Large Language Model for Educational Question Answering in Space Weather and Heliophysics](https://arxiv.org/abs/2601.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding](https://arxiv.org/abs/2612.04991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Source-Free Domain Adaptation by Optimizing Batch-Wise Cosine Similarity](https://doi.org/10.5281/zenodo.17767092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation](https://arxiv.org/abs/2601.08375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Source-Free Domain Adaptation for Multi-Label Image Classification: A Framework, Baselines, and Benchmark](https://arxiv.org/abs/2611.21107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

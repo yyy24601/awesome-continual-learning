@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What does RL improve for Visual Reasoning? A Frankenstein-Style Analysis](https://arxiv.org/abs/2602.12395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets](https://arxiv.org/abs/2611.11177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does GEPA Merge Help? A Mechanism-Level Diagnostic](https://arxiv.org/abs/2610.34027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Do Task Vectors Interfere? Mapping the Validity Boundaries of Weight-Space Composition](https://arxiv.org/abs/2608.09490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [PSO-Merging: Merging Models Based on Particle Swarm Optimization](https://arxiv.org/abs/2508.19839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Sparse Expert Merging and Bit-packed inference](https://arxiv.org/abs/2511.04805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models](https://arxiv.org/abs/2506.05176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R$^2$M: Real-Aware Residual Model Merging for Robust and Generalizable Deepfake Detection](https://arxiv.org/abs/2509.24367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

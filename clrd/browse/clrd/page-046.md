@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Re-evaluating Continual Learning Scenarios: A Categorization and Case for Strong Baselines](https://arxiv.org/abs/1810.12488) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Reinforcement Evolutionary Learning Method for self-learning](https://arxiv.org/abs/1810.03198) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Revisiting Distillation and Incremental Classifier Learning](https://arxiv.org/abs/1807.02802) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RF Source Seeking using Frequency Measurements](https://arxiv.org/abs/1803.02494) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Riemannian Walk for Incremental Learning: Understanding Forgetting and Intransigence](https://doi.org/10.1007/978-3-030-01252-6_33) | 2018 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Robust Tracking via Weighted Online Extreme Learning Machine](https://arxiv.org/abs/1807.10211) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SAFE: Spectral Evolution Analysis Feature Extraction for Non-Stationary Time Series Prediction](https://arxiv.org/abs/1803.01364) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sample Reuse via Importance Sampling in Information Geometric Optimization](https://arxiv.org/abs/1805.12388) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalable Deep Learning Logo Detection](https://arxiv.org/abs/1803.11417) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Self-Net: Lifelong Learning via Continual Self-Modeling](https://arxiv.org/abs/1805.10354) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Self-Organizing Maps for Storage and Transfer of Knowledge in Reinforcement Learning](https://arxiv.org/abs/1811.08318) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Self-Supervised GAN to Counter Forgetting](https://arxiv.org/abs/1810.11598) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SeNA-CNN: Overcoming Catastrophic Forgetting in Convolutional Neural Networks by Selective Network Augmentation](https://arxiv.org/abs/1802.08250) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Solutions to problems with deep learning](https://arxiv.org/abs/1801.05457) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sparse distributed representation, hierarchy, critical periods, metaplasticity: the keys to lifelong fixed-time learning and best-match retrieval](https://arxiv.org/abs/1806.04704) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [StackNet: Stacking Parameters for Continual learning](https://arxiv.org/abs/1809.02441) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Stepwise Acquisition of Dialogue Act Through Human-Robot Interaction](https://arxiv.org/abs/1810.09949) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SupportNet: solving catastrophic forgetting in class incremental learning with support data](https://arxiv.org/abs/1806.02942) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Synaptic Plasticity Dynamics for Deep Continuous Local Learning (DECOLLE)](https://arxiv.org/abs/1811.10766) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Task Agnostic Continual Learning Using Online Variational Bayes](https://arxiv.org/abs/1803.10123) | 2018 | NeurIPS Workshop | — | — | Metadata verified | curated_label |
+| [Task Runtime Prediction in Scientific Workflows Using an Online Incremental Learning Approach](https://arxiv.org/abs/1810.04329) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The Barbados 2018 List of Open Issues in Continual Learning](https://arxiv.org/abs/1811.07004) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The mobile information and educational environment of higher educational institution](https://arxiv.org/abs/1807.10656) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Three scenarios for continual learning](https://arxiv.org/abs/1904.07734) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Toward an AI Physicist for Unsupervised Learning](https://arxiv.org/abs/1810.10525) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Toward Continual Learning for Conversational Agents](https://arxiv.org/abs/1712.09943) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -67,7 +90,6 @@
 | [Overcoming Catastrophic Interference by Conceptors](https://arxiv.org/abs/1707.04853) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Performance Limits of Stochastic Sub-Gradient Learning, Part II: Multi-Agent Case](https://arxiv.org/abs/1704.06025) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Power Plant Performance Modeling with Concept Drift](https://arxiv.org/abs/1710.07314) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pseudorehearsal in actor-critic agents](https://arxiv.org/abs/1704.04912) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pseudorehearsal in actor-critic agents with neural network function approximation](https://arxiv.org/abs/1712.07686) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pseudorehearsal in value function approximation](https://arxiv.org/abs/1703.07075) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -182,25 +204,3 @@
 | [ICE: Enabling Non-Experts to Build Models Interactively for Large-Scale Lopsided Problems](https://arxiv.org/abs/1409.4814) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Event Definitions with Inductive Logic Programming](https://arxiv.org/abs/1402.5988) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to see like children: proof of concept](https://arxiv.org/abs/1408.2478) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Online and Stochastic Gradient Methods for Non-decomposable Loss Functions](https://arxiv.org/abs/1410.6776) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Representation as a Service](https://arxiv.org/abs/1404.4108) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Feature Selection by Mutual Information Distributions](https://arxiv.org/abs/1408.1487) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Understanding Repository Growth at the University of North Texas: A Case Study](https://arxiv.org/abs/1407.0547) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [&quot;Your click decides your fate&quot;: Leveraging clickstream patterns from MOOC videos to infer students&#x27; information processing &amp; attrition behavior](https://arxiv.org/abs/1407.7143) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Learning: Engineering Super Features With Feature Algebras](https://arxiv.org/abs/1312.5398) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distributed Policy Evaluation Under Multiple Behavior Strategies](https://arxiv.org/abs/1312.7606) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Evolution of the user&#x27;s content: An Overview of the state of the art](https://arxiv.org/abs/1305.1787) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exponentially Fast Parameter Estimation in Networks Using Distributed Dual Averaging](https://arxiv.org/abs/1309.2350) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Induction, of and by Probability](https://arxiv.org/abs/1304.3433) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Online Regret Bounds for Undiscounted Continuous Reinforcement Learning](https://arxiv.org/abs/1302.2550) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RIO: Minimizing User Interaction in Debugging of Knowledge Bases](https://arxiv.org/abs/1302.2465) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sequential Transfer in Multi-armed Bandit with Finite Set of Models](https://arxiv.org/abs/1307.6887) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Social Recommendations within the Multimedia Sharing Systems](https://arxiv.org/abs/1303.0284) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Technical report- Evaluation methodology in the REVIT project](https://arxiv.org/abs/1304.6694) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Theory Refinement on Bayesian Networks](https://arxiv.org/abs/1303.5709) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards a Taxonomy of Performance Evaluation of Commercial Cloud Services](https://arxiv.org/abs/1302.1957) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Unsupervised Learning of Invariant Representations in Hierarchical Architectures](https://arxiv.org/abs/1311.4158) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Update Rules for Parameter Estimation in Bayesian Networks](https://arxiv.org/abs/1302.1519) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Stability-Plasticity Dilemma: Investigating the Continuum from Catastrophic Forgetting to Age-Limited Learning Effects](http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=3732997%7B%5C&%7Dtool=pmcentrez%7B%5C&%7Drendertype=abstract) | 2013 | Frontiers in Psychology | — | — | Candidate | curated_label |
-| [Chi-square Tests Driven Method for Learning the Structure of Factored MDPs](https://arxiv.org/abs/1206.6842) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://doi.org/10.1109/tsp.2012.2198470) | 2012 | IEEE Transactions on Signal Processing | — | — | Metadata verified | metadata_api |

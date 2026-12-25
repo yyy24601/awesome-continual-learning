@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty-guided alignment for unsupervised domain adaptation in regression](https://doi.org/10.1016/j.ress.2025.112143) | 2025 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
+| [Uncertainty-Guided Selective Adaptation Enables Cross-Platform Predictive Fluorescence Microscopy](https://arxiv.org/abs/2511.12006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling](https://arxiv.org/abs/2506.07453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Underwater Monocular Metric Depth Estimation: Real-World Benchmarks and Synthetic Fine-Tuning with Vision Foundation Models](https://arxiv.org/abs/2507.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook](https://arxiv.org/abs/2502.20067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2508.08660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Active Adversarial Domain Adaptation](https://arxiv.org/abs/1904.07848) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adversarial Adaptation of Scene Graph Models for Understanding Civic Issues](https://arxiv.org/abs/1901.10124) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Cross-Domain Action Recognition with Co-Attention](https://arxiv.org/abs/1912.10405) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Domain Adaptation Being Aware of Class Relationships](https://arxiv.org/abs/1905.11931) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adversarial Domain Adaptation for Stance Detection](https://arxiv.org/abs/1902.02401) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Domain Adaptation with Domain Mixup](https://arxiv.org/abs/1912.01805) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

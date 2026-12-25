@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging 2D Masked Reconstruction for Domain Adaptation of 3D Pose Estimation](https://arxiv.org/abs/2501.08408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Confident Image Regions for Source-Free Domain-Adaptive Object Detection](https://arxiv.org/abs/2501.10081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Domain Knowledge at Inference Time for LLM Translation: Retrieval versus Generation](https://arxiv.org/abs/2503.05010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Generic Foundation Models for Multimodal Surgical Data Analysis](https://arxiv.org/abs/2509.06831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging LLMs for Mental Health: Detection and Recommendations from Social Discussions](https://arxiv.org/abs/2503.01442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Segment Anything Model for Source-Free Domain Adaptation via Dual Feature Guided Auto-Prompting](https://arxiv.org/abs/2505.08527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [QCBench: Evaluating Large Language Models on Domain-Specific Quantitative Chemistry](https://doi.org/10.1021/acs.jcim.5c02033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QGen Studio: An Adaptive Question-Answer Generation, Training and Evaluation Platform](https://doi.org/10.1609/aaai.v39i28.35362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QualitEye: Public and Privacy-preserving Gaze Data Quality Verification](https://arxiv.org/abs/2506.05908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Data Similarity Using Cross Learning](https://arxiv.org/abs/2510.10866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantization-based Bounds on the Wasserstein Metric](https://arxiv.org/abs/2506.00976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAFT -- A Domain Adaptation Framework for RGB &amp; LiDAR Semantic Segmentation](https://arxiv.org/abs/2505.04529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

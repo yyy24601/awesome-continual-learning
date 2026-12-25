@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Scaling Algorithms for Unbalanced Transport Problems](https://arxiv.org/abs/1607.05816) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Iterative Bregman Projections for Regularized Transportation Problems](https://arxiv.org/abs/1412.5154) | 2014 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AAAI 2018&#93; Label Distribution Learning by Optimal Transport&#91;&#91;pdf](https://dl.acm.org/doi/pdf/10.5555/3504035.3504587) | Unknown | Unknown | — | — | Candidate | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A physics-informed inverse modeling framework for Moose-Wolf dynamics from limited and noisy data in Isle Royale National Park](https://arxiv.org/abs/2609.20793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Apple Fruit Disease Detection Using Vision Transformer](https://doi.org/10.5281/zenodo.25037900) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Application research of a three-layer deep learning model based on particle swarm optimization in bone x-ray fracture detection](https://doi.org/10.3389/fmed.2026.2031717) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Applied bifidelity material response model construction and uncertainty quantification with a sampling hypernetwork](https://arxiv.org/abs/2611.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,7 +39,6 @@
 | [A Topological Characterization of Graph Neural Networks via Stochastic Block Model Embeddings on the n-Sphere](https://arxiv.org/abs/2606.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Learned Temporal Prior for Transmission Reconstruction and Decision-Relevant Uncertainty in Real Outbreak Labels](https://arxiv.org/abs/2606.30842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transfer Learning Approach to Unveil the Role of Windows Common Configuration Enumerations in IEC 62443 Compliance](https://doi.org/10.1145/3786160.3788465) | 2026 | Proceedings of the  ACM/IEEE 7th International Workshop on Engineering and Cybersecurity of Critical Systems | — | — | Metadata verified | metadata_api |
-| [A transfer learning-based Temporal Physics-Informed Neural Network for ablation problems of thermal protection structures with varying angles of attack and heat fluxes](https://doi.org/10.1016/j.icheatmasstransfer.2026.113399) | 2026 | International Communications in Heat and Mass Transfer | — | — | Metadata verified | metadata_api |
 | [A Transfer Learning-Driven U-Net Framework for Cardiac Structure Segmentation](https://doi.org/10.1007/978-3-032-48949-4_29) | 2026 | Communications in Computer and Information Science | — | — | Metadata verified | metadata_api |
 | [A transfer-learning-enhanced POD-FNN surrogate for rapid signal prediction and inverse fitting in thermoreflectance with patterned transducers](https://arxiv.org/abs/2604.21220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration](https://arxiv.org/abs/2612.14327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,6 +93,7 @@
 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation](https://arxiv.org/abs/2603.22985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models](https://arxiv.org/abs/2612.40557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Prediction Accuracy: Transfer Learning and Surrogate Modelling for Data-Efficient and Reliable Manufacturing and Materials Processing](https://doi.org/10.56578/jii050101) | 2026 | Journal of Industrial Intelligence | — | — | Metadata verified | metadata_api |
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Contrastive Mask Fidelity: Reference-Free Auditing of Ground-Truth Masks in Remote Sensing Semantic Segmentation](https://arxiv.org/abs/2608.09101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](https://arxiv.org/abs/2604.01761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](https://arxiv.org/abs/2612.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convergent Discovery of Critical Phenomena Mathematics Across Disciplines](https://arxiv.org/abs/2601.22389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

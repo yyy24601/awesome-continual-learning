@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Selectivity Estimation for Linear Queries via Online Learning](https://arxiv.org/abs/2607.02895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Adaptive Learning and Model Predictive Control for Tracking Unknown Dynamics with No Regret](https://arxiv.org/abs/2607.26370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](https://arxiv.org/abs/2612.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning](https://arxiv.org/abs/2605.07977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Bandit Learning for $k$-of-$n$ Sequential Testing](https://arxiv.org/abs/2612.22510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensor Drift Compensation via Olfactory system and Reservoir Computing](https://arxiv.org/abs/2608.24288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Probability Assignment against Smoothed Adversaries with Unknown Base Measure](https://arxiv.org/abs/2611.25514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEVI: Safe Evidential Real-World Reinforcement Learning](https://doi.org/10.1109/lra.2026.3746125) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Authors Should Label Their Own Documents](https://arxiv.org/abs/2512.12976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Grading of Students&#x27; Handwritten Graphs: A Comparison of Meta-Learning and Vision-Large Language Models](https://arxiv.org/abs/2507.03056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Knowledge Component Generation for Interpretable Knowledge Tracing in Coding Problems](https://arxiv.org/abs/2502.18632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic Assessment of Students&#x27; Classroom Engagement with Bias Mitigated Multi-task Model](https://arxiv.org/abs/2510.22057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Variational-Calculus Approach to Online Algorithm Design and Analysis](https://arxiv.org/abs/2503.14820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A view on learning robust goal-conditioned value functions: Interplay between RL and MPC](https://doi.org/10.1016/j.arcontrol.2025.101027) | 2025 | Annual Reviews in Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Awesome-OL: An Extensible Toolkit for Online Learning](https://arxiv.org/abs/2507.20144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing optimism and pessimism in offline-to-online learning](https://arxiv.org/abs/2502.08259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

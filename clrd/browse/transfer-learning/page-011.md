@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HGNet: High-Order Spatial Awareness Hypergraph and Multi-Scale Context Attention Network for Colorectal Polyp Detection](https://arxiv.org/abs/2507.04880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hi-End-MAE: Hierarchical encoder-driven masked autoencoders are stronger vision learners for medical image segmentation](https://arxiv.org/abs/2502.08347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Deep Feature Fusion and Ensemble Learning for Enhanced Brain Tumor MRI Classification](https://arxiv.org/abs/2506.12363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical quantum embedding by machine learning for large molecular assemblies](https://doi.org/10.1021/acs.jctc.5c00389) | 2025 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HieraRS: A Hierarchical Segmentation Paradigm for Remote Sensing Enabling Multi-Granularity Interpretation and Cross-Domain Transfer](https://arxiv.org/abs/2507.08741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Resource Translation:Turning Abundance into Accessibility](https://arxiv.org/abs/2504.05914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Histogram-based Parameter-efficient Tuning for Passive and Active Sonar Classification](https://arxiv.org/abs/2504.15214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems](https://doi.org/10.3233/faia251031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Pushing the Accuracy Limit of Foundation Neural Network Models with Quantum Monte Carlo Forces and Path Integrals](https://arxiv.org/abs/2504.07948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Q-Adapt: Adapting LMM for Visual Quality Assessment with Progressive Instruction Tuning](https://arxiv.org/abs/2504.01655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality Assessment of Noisy and Enhanced Speech with Limited Data: UWB-NTIS System for VoiceMOS 2024](https://doi.org/10.1109/icassp55912.2026.11463227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Computing Supported Adversarial Attack-Resilient Autonomous Vehicle Perception Module for Traffic Sign Classification](https://arxiv.org/abs/2504.12644) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Neural Networks: A Comparative Analysis and Noise Robustness Evaluation](https://arxiv.org/abs/2501.14412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum parallel information exchange (QPIE) hybrid network with transfer learning](https://arxiv.org/abs/2504.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RadSAM: Segmenting 3D radiological images with a 2D promptable model](https://arxiv.org/abs/2504.20837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rank-based transfer learning for high-dimensional survival data with application to sepsis data](https://arxiv.org/abs/2504.11270) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

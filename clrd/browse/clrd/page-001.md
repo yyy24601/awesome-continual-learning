@@ -60,6 +60,7 @@
 | [Bring Your Dreams to Life: Continual Text-to-Video Customization](https://arxiv.org/abs/2512.05802) | 2026 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [CALIBURN: Self-Calibrated LLM Unlearning Alignment](https://doi.org/10.18653/2026.emnlp-main.782) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Can Muon Fine-tune Adam-Pretrained Models?](https://proceedings.mlr.press/v306/qu26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Catastrophic Forgetting in Kolmogorov-Arnold Networks](https://doi.org/10.1609/aaai.v40i30.39697) | 2026 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [CDC-OIL: Class-Domain Coupled Online Incremental Learning](https://openreview.net/forum?id=pVTpdiMBIp) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning](https://proceedings.mlr.press/v306/yan26y.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
@@ -79,6 +80,7 @@
 | [CoMove: Evolving Supervision for Class-Incremental Learning](https://openreview.net/forum?id=zvSiBWIqUG) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Condition Matters in Full-head 3D GANs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/511d7c4e61878cf08ece6351ea3c529e-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Consistency-Driven Calibration and Matching for Few-Shot Class Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/030bfd0d78556d4cf3301cb61866600b-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Distillation of Teachers from Different Domains](https://doi.org/10.1109/cvpr54509.2026.01011) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Continual Fine-Tuning of Large Language Models via Program Memory](https://doi.org/10.18653/2026.findings-emnlp.1048) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continual Graph Multi-Agent Reinforcement Learning](https://openreview.net/forum?id=6KPJh3fbYl) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual GUI Agents](https://proceedings.mlr.press/v306/liu26bs.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Knowledge Fusion of Large Language Models Via Modular SkillPacks](https://proceedings.iclr.cc/paper_files/paper/2026/hash/32ebb6b560ee58abbdae834e5f37cb5d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation](https://doi.org/10.18653/v1/2026.acl-long.550) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls](https://proceedings.mlr.press/v306/jiang26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [LANGUAGE-AWARE COMPLEMENTARY DECOMPOSITION FOR EXEMPLAR-FREE DOMAIN- INCREMENTAL LEARNING](https://openreview.net/forum?id=3rYEcqAt5c) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Large Language Models Explore by Latent Distilling](https://proceedings.mlr.press/v306/zeng26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,28 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online and Stochastic Gradient Methods for Non-decomposable Loss Functions](https://arxiv.org/abs/1410.6776) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Representation as a Service](https://arxiv.org/abs/1404.4108) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robust Feature Selection by Mutual Information Distributions](https://arxiv.org/abs/1408.1487) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Understanding Repository Growth at the University of North Texas: A Case Study](https://arxiv.org/abs/1407.0547) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [&quot;Your click decides your fate&quot;: Leveraging clickstream patterns from MOOC videos to infer students&#x27; information processing &amp; attrition behavior](https://arxiv.org/abs/1407.7143) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continuous Learning: Engineering Super Features With Feature Algebras](https://arxiv.org/abs/1312.5398) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Distributed Policy Evaluation Under Multiple Behavior Strategies](https://arxiv.org/abs/1312.7606) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evolution of the user&#x27;s content: An Overview of the state of the art](https://arxiv.org/abs/1305.1787) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exponentially Fast Parameter Estimation in Networks Using Distributed Dual Averaging](https://arxiv.org/abs/1309.2350) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Induction, of and by Probability](https://arxiv.org/abs/1304.3433) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Online Regret Bounds for Undiscounted Continuous Reinforcement Learning](https://arxiv.org/abs/1302.2550) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RIO: Minimizing User Interaction in Debugging of Knowledge Bases](https://arxiv.org/abs/1302.2465) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sequential Transfer in Multi-armed Bandit with Finite Set of Models](https://arxiv.org/abs/1307.6887) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Social Recommendations within the Multimedia Sharing Systems](https://arxiv.org/abs/1303.0284) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Technical report- Evaluation methodology in the REVIT project](https://arxiv.org/abs/1304.6694) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Theory Refinement on Bayesian Networks](https://arxiv.org/abs/1303.5709) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Towards a Taxonomy of Performance Evaluation of Commercial Cloud Services](https://arxiv.org/abs/1302.1957) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Learning of Invariant Representations in Hierarchical Architectures](https://arxiv.org/abs/1311.4158) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Update Rules for Parameter Estimation in Bayesian Networks](https://arxiv.org/abs/1302.1519) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The Stability-Plasticity Dilemma: Investigating the Continuum from Catastrophic Forgetting to Age-Limited Learning Effects](http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=3732997%7B%5C&%7Dtool=pmcentrez%7B%5C&%7Drendertype=abstract) | 2013 | Frontiers in Psychology | — | — | Candidate | curated_label |
+| [Chi-square Tests Driven Method for Learning the Structure of Factored MDPs](https://arxiv.org/abs/1206.6842) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://doi.org/10.1109/tsp.2012.2198470) | 2012 | IEEE Transactions on Signal Processing | — | — | Metadata verified | metadata_api |
 | [Genealogies of rapidly adapting populations](https://doi.org/10.1073/pnas.1213113110) | 2012 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [General Extinction Results for Stochastic Partial Differential Equations and Applications](https://doi.org/10.1112/jlms/jds066) | 2012 | Journal of the London Mathematical Society | — | — | Metadata verified | metadata_api |
 | [IDS: An Incremental Learning Algorithm for Finite Automata](https://arxiv.org/abs/1206.2691) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -56,7 +78,7 @@
 | [Continual Learning in Reinforcement Environments](https://www.cs.utexas.edu/) | 1994 | University of Texas | — | — | Candidate | curated_label |
 | [Catastrophic Forgetting in Neural Networks: The Role of Rehearsal Mechanisms](https://doi.org/10.1109/annes.1993.323080) | 1993 | Proceedings  The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems | — | — | Metadata verified | metadata_api |
 | [Using Semi-Distributed Representations to Overcome Catastrophic Forgetting in Connectionist Networks](https://www.aaai.org/Papers/Symposia/Spring/1993/SS-93-06/SS93-06-007.pdf) | 1991 | In Proceedings of the 13th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
-| [Connectionist Models of Recognition Memory: Constraints Imposed by Learning and Forgetting Functions](https://europepmc.org/article/MED/2186426) | 1990 | Unknown | — | — | Candidate | — |
+| [Connectionist Models of Recognition Memory: Constraints Imposed by Learning and Forgetting Functions](https://doi.org/10.1037/0033-295x.97.2.285) | 1990 | Psychological Review | — | — | Metadata verified | metadata_api |
 | [Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem](https://doi.org/10.1016/s0079-7421%2808%2960536-8) | 1989 | Psychology of Learning and Motivation | — | — | Metadata verified | metadata_api |
 | [The ART of Adaptive Pattern Recognition by a Self-Organizing Neural Network](https://ieeexplore.ieee.org/document/33) | 1988 | Computer | — | — | Candidate | curated_label |
 | [How Does a Brain Build a Cognitive Code?](https://psycnet.apa.org/record/1980-06768-001) | 1980 | Psychological Review | — | — | Candidate | curated_label |

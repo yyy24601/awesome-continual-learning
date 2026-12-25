@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Stream MLP is All You Need for CTR Prediction](https://doi.org/10.1145/3819238) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EdgeSpot: Efficient and High-Performance Few-Shot Model for Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11460983) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Remote Sensing Instance Segmentation with Linear-Time State Space Distilled Visual Foundation Models](https://doi.org/10.1109/tgrs.2026.3696104) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -155,7 +156,7 @@
 | [Artificial intelligence-driven HYCON-RelAQS framework for robust image object detection in complex scenes](https://doi.org/10.1007/s42452-026-09976-1) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial Structure Function Search: Preserving Artificial Functional Connectivity for Structured Pruning](https://arxiv.org/abs/2609.24401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtisanCAD: An Industrial-Level CAD Agent with Expert-Grounded Knowledge Distillation](https://arxiv.org/abs/2607.05750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A semi-supervised spatio-temporal collaborative evaluation method for health management of complex systems](https://doi.org/10.1117/12.3139615) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
+| [A semi-supervised spatio-temporal collaborative evaluation method for health management of complex systems](https://doi.org/10.1117/12.3139615) | 2026 | International Conference on Electronics, Electrical, and Information Engineering (ICEEIE ) | — | — | Metadata verified | metadata_api |
 | [A Shared Valence Axis Across Modern LLMs and Human EEG: The Saturation Regularity](https://arxiv.org/abs/2606.00129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asking Back: Interaction-Layer Antidistillation Watermarks](https://arxiv.org/abs/2605.16462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [BiSCo-LLM: Lookup-Free Binary Spherical Coding for Extreme Low-Bit Large Language Model Compression](https://arxiv.org/abs/2607.08643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Black-Box Knowledge Transfer across Distinct Feature Sets](https://arxiv.org/abs/2608.12403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Robustness for All-Weather Self-Supervised Depth Estimation in Autonomous Driving](https://arxiv.org/abs/2607.21526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bound to Disagree: Generalization Bounds via Certifiable Surrogates](https://arxiv.org/abs/2602.23128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -155,6 +155,7 @@
 | [Emergent Generalization by Representation Learning in Artificial Neural Networks](https://arxiv.org/abs/2607.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Sparsity in Frozen Random CNN Feature Extractors for Deep Reinforcement Learning](https://arxiv.org/abs/2607.26059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMPURPLE: A Free Lunch for Diffusion Distillation based on the Information Bottleneck](https://arxiv.org/abs/2607.04276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating active feature acquisition in longitudinal health data: adaptivity, temporal scope and information gain](https://doi.org/10.21203/rs.3.rs-11996346/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Eve Infini-XOR U-Sensing: A Novel Mathematical Principle of Higher-Order Information Detection, Exponential Sensor-Alphabet Separation, and Discontinuous Optimal-Encoding Transitions](https://doi.org/10.5281/zenodo.24800360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies](https://arxiv.org/abs/2606.20092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence-Grounded Mapping of Multimodal Human Sensing Psychological Transdiagnostic Dimensions](https://arxiv.org/abs/2608.24903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control](https://arxiv.org/abs/2612.08855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information bottleneck for learning the phase space of dynamics from high-dimensional observations](https://arxiv.org/abs/2604.24662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://arxiv.org/abs/2609.37220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Bottleneck Learning for Faithful Time Series Forecasting Explanations](https://arxiv.org/abs/2607.28124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

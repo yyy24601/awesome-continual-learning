@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond LoRA: Is Sparsity-Induced Adaptation Better?](https://arxiv.org/abs/2606.13767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation](https://arxiv.org/abs/2605.07111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Low-Rank Parameterization: Narrowing the Gap Between LoRA and Full Fine-Tuning via Gradient Decomposition](https://arxiv.org/abs/2609.37027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Optimal Scaling: Adaptive High-dimensional Sub-Cauchy Sampling via Geometry Matching](https://arxiv.org/abs/2612.18524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Perplexity: A Lightweight Benchmark for Knowledge Retention in Supervised Fine-Tuning](https://arxiv.org/abs/2601.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +169,7 @@
 | [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [&quot;Dear LLaVA, Please Drive&quot;: A Depth-Aware Vision-Language Agent for Closed-Loop Robotic Control](https://arxiv.org/abs/2609.22925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debiasing LLMs by Fine-tuning](https://arxiv.org/abs/2604.02921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning](https://arxiv.org/abs/2612.40394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models](https://arxiv.org/abs/2606.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeCoFlow: Structural Decomposition of Normalizing Flows for Continual Anomaly Detection](https://doi.org/10.1007/978-3-032-37092-1_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation](https://doi.org/10.1109/icws72778.2026.00118) | 2026 | IEEE International Conference on Web Services (ICWS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA](https://arxiv.org/abs/2604.02490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Safe LLM Systems via Soft Prompts for On Device Settings](https://arxiv.org/abs/2606.09388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distinguishing Initial-Condition and Model Error Using Machine-Learning Weather Models](https://arxiv.org/abs/2611.05592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Energy-Based Models for Uncertainty-Aware Structured LLM Reasoning](https://arxiv.org/abs/2605.18871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dive Into the Implicit Biases of Low-rank Vision-language Alignment](https://arxiv.org/abs/2607.08194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIY Customized Speech Recognition for a Person with Speech Disabilities](https://arxiv.org/abs/2611.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

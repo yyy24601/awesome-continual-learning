@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Offsite-Tuning: Transfer Learning without Full Model](https://arxiv.org/abs/2302.04870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-efficient Tuning of Large-scale Multimodal Foundation Model](https://arxiv.org/abs/2305.08381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Patch-Prompt Aligned Bayesian Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2303.09100) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Probabilistic Prompt Learning for Dense Prediction](https://arxiv.org/abs/2304.00779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [PVP: Pre-trained Visual Parameter-Efficient Tuning](https://arxiv.org/abs/2304.13639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [RCA: Region Conditioned Adaptation for Visual Abductive Reasoning](https://arxiv.org/abs/2303.10428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

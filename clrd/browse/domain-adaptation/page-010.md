@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compositionality in Time Series: A Proof of Concept using Symbolic Dynamics and Compositional Data Augmentation](https://arxiv.org/abs/2508.20656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comprehensive Analysis of Transparency and Accessibility of ChatGPT, DeepSeek, And other SoTA Large Language Models](https://arxiv.org/abs/2502.18505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Data Synthesis Augmentation](https://arxiv.org/abs/2504.07426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraints-of-Thought: A Framework for Constrained Reasoning in Language-Model-Guided Search](https://arxiv.org/abs/2510.08992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware Toxicity Detection in Multiplayer Games: Integrating Domain-Adaptive Pretraining and Match Metadata](https://arxiv.org/abs/2504.01534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Gradient Flow Modeling for Large Language Model Generalization in Multi-Scale Feature Spaces](https://arxiv.org/abs/2502.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Examining and Adapting Time for Multilingual Classification via Mixture of Temporal Experts](https://arxiv.org/abs/2502.08825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Multilingual Sentiment Analysis for Sinhala, English and Code-Mixed Banking Reviews](https://doi.org/10.1109/icac69156.2025.11361448) | 2025 | 7th International Conference on Advancements in Computing (ICAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining Time Series Classifiers with PHAR: Rule Extraction and Fusion from Post-hoc Attributions](https://arxiv.org/abs/2508.01687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explore-Execute Chain: Towards an Efficient Structured Reasoning Paradigm](https://arxiv.org/abs/2509.23946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing](https://arxiv.org/abs/2509.12040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Large Language Models for Financial Applications: Techniques, Performance, and Challenges with FinMA](https://arxiv.org/abs/2510.05151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

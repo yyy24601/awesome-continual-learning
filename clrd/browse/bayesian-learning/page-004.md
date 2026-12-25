@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Gradient Variational Inference of Unmodeled Dynamics in State-Space With Applications](https://doi.org/10.1109/tie.2026.3692854) | 2026 | IEEE Transactions on Industrial Electronics | — | — | Metadata verified | metadata_api |
+| [Stochastic Spiking Neuron Based SNN Can be Inherently Bayesian](https://arxiv.org/abs/2602.07037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic variational inference for electrical resistivity tomography and time-domain induced polarization with adjoint-state gradients](https://doi.org/10.1088/1361-6420/aecd19) | 2026 | Inverse Problems | — | — | Metadata verified | metadata_api |
+| [Stochastic Variational Inference for Vine Copula Distributional Regression](https://arxiv.org/abs/2609.37996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Coupling for Flow Matching](https://arxiv.org/abs/2605.07676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Dimension-Matching Variational Transdimensional Inference](https://arxiv.org/abs/2608.05607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Nonparametric Variational Inference for Dependent Latent Modeling](https://arxiv.org/abs/2606.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured SIR: Efficient and Expressive Importance-Weighted Inference for High-Dimensional Image Registration](https://arxiv.org/abs/2603.17415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +19,7 @@
 | [Symmetry Guarantees Statistic Recovery in Variational Inference](https://arxiv.org/abs/2604.18310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The balance between feature learning and collapse in dynamical systems-based generative models](https://arxiv.org/abs/2611.12156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bayesian Gaussian Process Latent Variable Model for Spatio-Temporal Stream Networks](https://arxiv.org/abs/2605.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry](https://arxiv.org/abs/2612.34472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry](https://arxiv.org/abs/2612.34472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Designing an Optimal Sensor Network via Minimizing Information Loss](https://arxiv.org/abs/2512.05940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable neural network representation of multi-well, locally-convex potentials](https://arxiv.org/abs/2506.17242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiated Thyroid Cancer Recurrence Classification Using Machine Learning Models and Bayesian Neural Networks with Varying Priors: A SHAP-Based Interpretation of the Best Performing Model](https://arxiv.org/abs/2507.18987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion-Augmented Markov Decision Processes for Maximum Entropy Reinforcement Learning](https://arxiv.org/abs/2512.02019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion models for inverse problems](https://arxiv.org/abs/2508.01975) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Image Semantic Communication via Nonlinear Transform Coding](https://arxiv.org/abs/2506.07391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Aware Probability Sampling for Hybrid Quantum Systems using Bayesian Optimization](https://arxiv.org/abs/2510.00145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Doubly Adaptive Importance Sampling](https://doi.org/10.1080/10618600.2025.2530048) | 2025 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

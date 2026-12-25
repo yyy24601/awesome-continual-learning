@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regularity of Solutions to Beckmann&#x27;s Parametric Optimal Transport](https://arxiv.org/abs/2603.19755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularity of the positional penalization function in inter-sign optimal transport on real measures](https://arxiv.org/abs/2606.19621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Brascamp-Lieb inequalities via Optimal Transport and Study of Equality Cases](https://arxiv.org/abs/2603.21267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Coupling Maps on Matrix Polytopes: From Assignment to Graph Matching and Optimal Transport](https://arxiv.org/abs/2608.29299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Sparse optimal control in the Wasserstein space](https://arxiv.org/abs/2603.00373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity and uniform regularity for regularised optimal transport](https://arxiv.org/abs/2601.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity Hurts: Simple Linear Adapter Can Boost Generalized Category Discovery](https://arxiv.org/abs/2605.08183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatially Stratified Distillation for Heterogeneous Radar Place Recognition](https://arxiv.org/abs/2606.18687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty Guided Online Ensemble for Non-stationary Data Streams in Fusion Science](https://arxiv.org/abs/2511.02092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlearning for Federated Online Learning to Rank: A Reproducibility Study](https://arxiv.org/abs/2505.12791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing Automated Congestion Control Customization in the Wild](https://arxiv.org/abs/2505.12492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised local learning based on voltage-dependent synaptic plasticity for resistive and ferroelectric synapses](https://arxiv.org/abs/2510.25787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Online Detection of Pipe Blockages and Leakages in Water Distribution Networks](https://arxiv.org/abs/2508.16336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Vision Language Models to Detect Students&#x27; Academic Emotion through Facial Expressions](https://arxiv.org/abs/2506.10334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViBED-Net: Video Based Engagement Detection Network Using Face-Aware and Scene-Aware Spatiotemporal Cues](https://arxiv.org/abs/2510.18016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VisAug: Facilitating Speech-Rich Web Video Navigation and Engagement with Auto-Generated Visual Augmentations](https://doi.org/10.1145/3746027.3754584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Hercules: Heterogeneous Requirements Congestion Control Protocol](https://arxiv.org/abs/2403.00590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Upper Confidence Bounds for Constrained Online Learning](https://arxiv.org/abs/2410.17216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Resolution Image Synthesis via Next-Token Prediction](https://arxiv.org/abs/2411.14808) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Forget Clients in Federated Online Learning to Rank?](https://arxiv.org/abs/2401.13410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Exoskeleton Interaction Portrait](https://arxiv.org/abs/2403.06851) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IBCB: Efficient Inverse Batched Contextual Bandit for Behavioral Evolution History](https://arxiv.org/abs/2403.16075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imitation Learning-Based Online Time-Optimal Control with Multiple-Waypoint Constraints for Quadrotors](https://arxiv.org/abs/2402.11570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMOST: Incremental Memory Mechanism with Online Self-Supervision for Continual Traversability Learning](https://doi.org/10.13140/rg.2.2.33195.86560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -85,6 +85,7 @@
 | [NOTO2024: Research code for predictability and identifiability of postseismic deformation after the 2024 Noto Peninsula earthquake](https://doi.org/10.5281/zenodo.25285244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [On covariation estimation for multivariate continuous Itô semimartingales with noise in non-synchronous observation schemes](https://doi.org/10.1016/j.jmva.2013.05.002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Dominant Eigenvectors of Toeplitz Covariance Matrices](https://arxiv.org/abs/2612.41330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Eigenvector Statistics of Large-Dimensional Sample Covariance Matrices with Applications](https://arxiv.org/abs/2610.12928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Sided Product-Scale Upper Bounds for Nested Complex Wishart Extremes](https://arxiv.org/abs/2608.15137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Augmented Plug-in Inference for Multi-group Fair Prediction](https://arxiv.org/abs/2610.29099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Understanding and Mitigating Dataset Corruption in LLM Steering](https://arxiv.org/abs/2603.03206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Portfolio Shrinkage](https://doi.org/10.1093/rfs/hhag084) | 2026 | Review of Financial Studies | — | — | Metadata verified | metadata_api |
-| [Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay](https://arxiv.org/abs/2608.27662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

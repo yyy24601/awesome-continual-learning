@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WhiteCon: Semi-Supervised Domain Adaptation Regression Through Whitening Transform and Dual Consistency](https://doi.org/10.1007/978-3-032-31583-0_4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Judges the Judge? Evaluating LLM-as-a-Judge for French Medical open-ended QA](https://arxiv.org/abs/2603.04033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Static Probes Fail: Context Determines Deception Feature Composition](https://arxiv.org/abs/2610.27577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WildRelight: A Real-World Benchmark and Physics-Guided Adaptation for Single-Image Relighting](https://arxiv.org/abs/2605.11696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD SAM: A Simulated-and-Real Data Augmentation for Autonomous Driving Perception under Challenging Weather](https://doi.org/10.1109/iv66570.2026.11624027) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Collaborative Learning with Multiple Foundation Models for Source-Free Domain Adaptation](https://arxiv.org/abs/2511.19147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Perception Datasets for Autonomous Driving: A Review](https://arxiv.org/abs/2504.12696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complementary Human-AI Clinical Reasoning in Ophthalmology](https://arxiv.org/abs/2510.22414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositionality in Time Series: A Proof of Concept using Symbolic Dynamics and Compositional Data Augmentation](https://arxiv.org/abs/2508.20656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comprehensive Analysis of Transparency and Accessibility of ChatGPT, DeepSeek, And other SoTA Large Language Models](https://arxiv.org/abs/2502.18505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Data Synthesis Augmentation](https://arxiv.org/abs/2504.07426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

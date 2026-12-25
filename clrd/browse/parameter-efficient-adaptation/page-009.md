@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TerraMARS: A Domain-Adapted Small-Language-Model Pipeline for Mars Terraforming Literature](https://arxiv.org/abs/2606.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Compositional Generalization in Diffusion Models via Concept Discovery](https://arxiv.org/abs/2605.07078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Conditioned Low-Rank Adaptation of Time-Series Foundation Models for Multimodal Forecasting](https://arxiv.org/abs/2611.34206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\text{PKS}^4$:Parallel Kinematic Selective State Space Scanners for Efficient Video Understanding](https://arxiv.org/abs/2604.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Texture-Shape Bias Balancing for Robust Synthetic-to-Real Semantic Segmentation in Automotive NIR Imagery](https://doi.org/10.1007/978-3-032-37685-5_6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Multi-modal Prompting for Low-Shot Temporal Action Localization](https://arxiv.org/abs/2303.11732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multimodal Prompting with Missing Modalities for Visual Recognition](https://arxiv.org/abs/2303.03369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [MV-Adapter: Multimodal Video Transfer Learning for Video Text Retrieval](https://arxiv.org/abs/2301.07868) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Offsite-Tuning: Transfer Learning without Full Model](https://arxiv.org/abs/2302.04870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Parameter-efficient Tuning of Large-scale Multimodal Foundation Model](https://arxiv.org/abs/2305.08381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Patch-Prompt Aligned Bayesian Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2303.09100) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generator Sets for the Minkowski Sum Problem -- Theory and Insights](https://arxiv.org/abs/2501.18420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Genetic AI: Evolutionary Games for ab initio dynamic Multi-Objective Optimization](https://arxiv.org/abs/2501.19113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Optimization of Patterned Conductive Polymer Composite-based Strain Sensors Toward Enhanced Sensing Performance](https://arxiv.org/abs/2503.05603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoPix: Multi-Modal Large Language Model for Pixel-level Image Understanding in Remote Sensing](https://arxiv.org/abs/2501.06828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Descent Method for Non-convex Multi-objective Optimization Problems](https://arxiv.org/abs/2507.22390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Proto-Former: Unified Facial Landmark Detection by Prototype Transformer](https://arxiv.org/abs/2510.15338) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proven Approximation Guarantees in Multi-Objective Optimization: SPEA2 Beats NSGA-II](https://arxiv.org/abs/2505.01323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSMOA: Policy Support Multi-Objective Optimization Algorithm for Decentralized Data Replication](https://doi.org/10.1109/icc52391.2025.11160807) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Quantization Meets OOD: Generalizable Quantization-aware Training from a Flatness Perspective](https://doi.org/10.1145/3746027.3755856) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Quantum Approximate Multi-Objective Optimization](https://doi.org/10.1038/s43588-025-00873-y) | 2025 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

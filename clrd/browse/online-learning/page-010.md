@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How to Forget Clients in Federated Online Learning to Rank?](https://arxiv.org/abs/2401.13410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-Exoskeleton Interaction Portrait](https://arxiv.org/abs/2403.06851) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IBCB: Efficient Inverse Batched Contextual Bandit for Behavioral Evolution History](https://arxiv.org/abs/2403.16075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Imitation Learning-Based Online Time-Optimal Control with Multiple-Waypoint Constraints for Quadrotors](https://arxiv.org/abs/2402.11570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IMOST: Incremental Memory Mechanism with Online Self-Supervision for Continual Traversability Learning](https://doi.org/10.13140/rg.2.2.33195.86560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact-Aware Bimanual Catching of Large-Momentum Objects](https://arxiv.org/abs/2403.17249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Complexity for Smooth Nonconvex Optimization: A Two-Level Online Learning Approach with Quasi-Newton Methods](https://arxiv.org/abs/2412.02175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Initial Transients of Online Learning Echo State Network Control System with Feedback Adjustments](https://arxiv.org/abs/2409.08228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Robust Model Predictive Control for Constrained Uncertain Systems Based on Concentric Container and Varying Tube](https://arxiv.org/abs/2412.02985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RPS: A Generic Reservoir Patterns Sampler](https://arxiv.org/abs/2411.00074) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S4TP: Social-Suitable and Safety-Sensitive Trajectory Planning for Autonomous Vehicles](https://doi.org/10.1109/tiv.2023.3338483) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Bayesian Optimization for the Control of High-Dimensional Embodied Systems](https://arxiv.org/abs/2412.20350) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Critical Control with Offline-Online Neural Network Inference](https://arxiv.org/abs/2408.00918) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Critical Formation Control of Non-Holonomic Multi-Robot Systems in Communication-Limited Environments](https://arxiv.org/abs/2406.13707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety Filter for Robust Disturbance Rejection via Online Optimization](https://arxiv.org/abs/2411.09582) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SANDWICH: Towards an Offline, Differentiable, Fully-Trainable Wireless Neural Ray-Tracing Surrogate](https://arxiv.org/abs/2411.08767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

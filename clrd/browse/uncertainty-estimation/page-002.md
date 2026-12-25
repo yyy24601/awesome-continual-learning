@@ -188,7 +188,7 @@
 | [ARTIFICIAL INTELLIGENCE IN MODERN PHARMACEUTICAL RESEARCH: EMERGING APPLICATIONS AND FUTURE PERSPECTIVES](https://doi.org/10.5281/zenodo.25276961) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A scalable Bayesian framework for modern sea-level inference](https://arxiv.org/abs/2608.22336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Score Filter Enhanced Data Assimilation Framework for Data-Driven Dynamical Systems](https://doi.org/10.1002/num.70138) | 2026 | Numerical Methods for Partial Differential Equations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A shared deep-learning representation towards a general-purpose hydrologic model](https://doi.org/10.22541/essoar.15014143/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
+| [A shared deep-learning representation towards a general-purpose hydrologic model](https://doi.org/10.22541/essoar.15014143/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | curated_label |
 | [Ask, Solve, Generate: Self-Evolving Unified Multimodal Understanding and Generation via Self-Consistency Rewards](https://arxiv.org/abs/2606.27376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](https://arxiv.org/abs/2612.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Reliability of Symbol Detection in Concept Bottleneck Models](https://arxiv.org/abs/2606.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

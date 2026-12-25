@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Simple and Scalable Nearest Neighbor Machine Translation](https://arxiv.org/abs/2302.12188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stateful Defenses for Machine Learning Models Are Not Yet Secure Against Black-box Attacks](https://doi.org/10.1145/3576915.3623116) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Online Instrumental Variable Regression: Regrets for Endogeneity and Bandit Feedback](https://arxiv.org/abs/2302.09357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Submodular Maximization via Polynomial Estimators](https://arxiv.org/abs/2303.09960) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Streaming Algorithms for Learning with Experts: Deterministic Versus Robust](https://arxiv.org/abs/2303.01709) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Online Pause and Resume Problem: Optimal Algorithms and An Application to Carbon-Aware Load Shifting](https://doi.org/10.1145/3626776) | 2023 | Proceedings of the ACM on Measurement and Analysis of Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Sample Complexity of Approximate Rejection Sampling with Applications to Smoothed Online Learning](https://arxiv.org/abs/2302.04658) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIFeD: a Tiny Integer-based Federated learning algorithm with Direct feedback alignment](https://doi.org/10.1145/3639856.3639867) | 2023 | Proceedings of the Third International Conference on AI-ML Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

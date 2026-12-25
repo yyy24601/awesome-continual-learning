@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Retrievals Can Be Detrimental: Unveiling the Backdoor Vulnerability of Retrieval-Augmented Diffusion Models](https://arxiv.org/abs/2501.13340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revolutionizing Encrypted Traffic Classification with MH-Net: A Multi-View Heterogeneous Graph Model](https://arxiv.org/abs/2501.03279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Single Object Tracking in LiDAR Point Clouds under Adverse Weather Conditions](https://arxiv.org/abs/2501.07133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCFCRC: Simultaneously Counteract Feature Camouflage and Relation Camouflage for Fraud Detection](https://arxiv.org/abs/2501.12430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Score Combining for Contrastive OOD Detection](https://arxiv.org/abs/2501.12204) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seeing the Whole in the Parts in Self-Supervised Representation Learning](https://arxiv.org/abs/2501.02860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Benchmark Lottery on ImageNet: Do Marginal Improvements Translate to Improvements on Similar Datasets?](https://doi.org/10.1109/ijcnn60899.2024.10650017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Frameworks for Speaker Verification via Bootstrapped Positive Sampling](https://doi.org/10.1109/taslpro.2025.3587462) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-supervised Graph Transformer with Contrastive Learning for Brain Connectivity Analysis towards Improving Autism Detection](https://arxiv.org/abs/2501.16346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning for Detecting AI-Generated Faces as Anomalies](https://arxiv.org/abs/2501.02207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning Using Nonlinear Dependence](https://doi.org/10.1109/access.2025.3628158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SELMA3D challenge: Self-supervised learning for 3D light-sheet microscopy image segmentation](https://arxiv.org/abs/2501.03880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHYI: Action Support for Contrastive Learning in High-Fidelity Text-to-Image Generation](https://arxiv.org/abs/2501.09055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S-KEY: Self-supervised Learning of Major and Minor Keys from Audio](https://doi.org/10.1109/icassp49660.2025.10890222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soft Knowledge Distillation with Multi-Dimensional Cross-Net Attention for Image Restoration Models Compression](https://arxiv.org/abs/2501.09321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Solving the long-tailed distribution problem by exploiting the synergies and balance of different techniques](https://arxiv.org/abs/2501.13756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSC-UNet: UNet with Self-Supervised Contrastive Learning for Phonocardiography Noise Reduction](https://doi.org/10.1109/healthcom60686.2025.11343609) | 2025 | IEEE International Conference on E-health Networking, Application &amp;amp;amp; Services (Healthcom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Strategic Base Representation Learning via Feature Augmentations for Few-Shot Class Incremental Learning](https://arxiv.org/abs/2501.09361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject Representation Learning from EEG using Graph Convolutional Variational Autoencoders](https://arxiv.org/abs/2501.16626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic Literature Review of Machine Learning Models and Applications for Text Recognition](https://doi.org/10.1109/access.2025.3618109) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TACLR: A Scalable and Efficient Retrieval-based Method for Industrial Product Attribute Value Identification](https://arxiv.org/abs/2501.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Self-labelling via simultaneous clustering and representation learning](https://arxiv.org/abs/1911.05371) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SelFlow: Self-Supervised Learning of Optical Flow](https://arxiv.org/abs/1904.09117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Audio-Visual Co-Segmentation](https://arxiv.org/abs/1904.09013) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Dialogue Learning](https://arxiv.org/abs/1907.00448) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning for Contextualized Extractive Summarization](https://arxiv.org/abs/1906.04466) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning of 3D Human Pose using Multi-view Geometry](https://arxiv.org/abs/1903.02330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning of Pretext-Invariant Representations](https://arxiv.org/abs/1912.01991) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/abs/1904.03597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/1902.06162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Training for End-to-End Speech Recognition](https://doi.org/10.1109/icassp40776.2020.9054295) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Missing Ingredient in Zero-Shot Neural Machine Translation](https://arxiv.org/abs/1903.07091) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Unsupervised Speech Recognition and Synthesis with Quantized Speech Representation Learning](https://arxiv.org/abs/1910.12729) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferable Contrastive Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/1908.05832) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding the Limitations of Variational Mutual Information Estimators](https://arxiv.org/abs/1910.06222) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unpaired Image Captioning via Scene Graph Alignments](https://arxiv.org/abs/1903.10658) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Embedding Learning via Invariant and Spreading Instance Feature](https://arxiv.org/abs/1904.03436) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Learning of Landmarks by Descriptor Vector Exchange](https://arxiv.org/abs/1908.06427) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Pre-Training of Image Features on Non-Curated Data](https://arxiv.org/abs/1905.01278) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Scene Adaptation with Memory Regularization in vivo](https://doi.org/10.24963/ijcai.2020/150) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

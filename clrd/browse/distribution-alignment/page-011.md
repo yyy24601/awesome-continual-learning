@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transition-Aware best-of-N sampling for Longitudinal Chest X-ray Reports](https://arxiv.org/abs/2606.28393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transitions in optimal matchings with concave costs on the line](https://arxiv.org/abs/2611.37875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transport based embeddings with topological guarantees](https://arxiv.org/abs/2608.23762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transport, Entropy, and the Cost of Dependence: Maximum Conditional Entropy under Transport Constraints](https://arxiv.org/abs/2611.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transporting Randomized Trial Effects to Real-World Populations via Riesz-Calibrated Optimal Transport](https://arxiv.org/abs/2608.23453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Joint distribution optimal transportation for domain adaptation](https://arxiv.org/abs/1705.08848) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Scaling Algorithms for Unbalanced Transport Problems](https://arxiv.org/abs/1607.05816) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

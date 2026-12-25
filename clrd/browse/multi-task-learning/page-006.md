@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MATAI: A Generalist Machine Learning Framework for Property Prediction and Inverse Design of Advanced Alloys](https://arxiv.org/abs/2511.10108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MaZO: Masked Zeroth-Order Optimization for Multi-Task Fine-Tuning of Large Language Models](https://arxiv.org/abs/2502.11513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean-Field Model for Two-Layer Neural Networks Trained with Consensus-Based Optimization](https://arxiv.org/abs/2511.21466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation](https://doi.org/10.1109/acsac67867.2025.00097) | 2025 | IEEE Annual Computer Security Applications Conference (ACSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Temporal-Spatial Attention Network (TSAN) for DoS Attack Detection in Network Traffic](https://arxiv.org/abs/2503.16047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensorized Multi-Task Learning for Personalized Modeling of Heterogeneous Individuals with High-Dimensional Data](https://arxiv.org/abs/2508.15676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

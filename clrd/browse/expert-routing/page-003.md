@@ -82,7 +82,7 @@
 | [An Emerging Retail Portfolio Management Application: Personalized, Tax-Aware Reinforcement Learning with Natural Language Goals](https://arxiv.org/abs/2608.05255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization](https://arxiv.org/abs/2612.19705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Empirical Study of Multi-Agent Collaboration for Automated Research](https://arxiv.org/abs/2603.29632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making](https://doi.org/10.64898/2026.12.14.773937) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | curated_label |
+| [A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making](https://doi.org/10.64898/2026.12.14.773937) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [An exact generalized Riemann problem solver of arbitrary order for strictly hyperbolic systems](https://arxiv.org/abs/2612.21518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Explainable LLM Agent Layer for Open-World Anomaly Detection in Oil Wells](https://arxiv.org/abs/2608.04041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Exploratory Ablation of a Small MLA--SSM Hybrid Language Model](https://arxiv.org/abs/2609.29618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning](https://arxiv.org/abs/2511.08003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SiDGen: Structure-informed Diffusion for Generative modeling of Ligands for Proteins](https://arxiv.org/abs/2511.09529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SNN-Driven Multimodal Human Action Recognition via Sparse Spatial-Temporal Data Fusion](https://arxiv.org/abs/2502.13385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Information Bottleneck for Interpretable Visual Recognition](https://arxiv.org/abs/2511.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Vocos: An Energy-Efficient Neural Vocoder](https://arxiv.org/abs/2509.13049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and Convexified Information Bottleneck Optimization via Symbolic Continuation and Entropy-Regularized Trajectories](https://arxiv.org/abs/2505.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [VTrans: Accelerating Transformer Compression with Variational Information Bottleneck based Pruning](https://arxiv.org/abs/2406.05276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Bayesian Shape Modeling from Unsegmented Medical Images](https://arxiv.org/abs/2405.09697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which bits went where? Past and future transfer entropy decomposition with the information bottleneck](https://arxiv.org/abs/2411.04992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Your decision path does matter in pre-training industrial recommenders with multi-source behaviors](https://arxiv.org/abs/2405.17132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$α$-TCVAE: On the relationship between Disentanglement and Diversity](https://arxiv.org/abs/2411.00588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Achievable and Analytic Solution to Information Bottleneck for Gaussian Mixtures](https://arxiv.org/abs/2302.03549) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unifying Latent Collapse Metrics: What They Measure and What They Miss](https://arxiv.org/abs/2605.15965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Latent Personalization in LLMs](https://arxiv.org/abs/2609.33182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [URMF: Uncertainty-aware Robust Multimodal Fusion for Multimodal Sarcasm Detection](https://arxiv.org/abs/2604.06728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable Input Masked Autoencoders for Wrist-Worn Accelerometry](https://arxiv.org/abs/2610.17383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Semantic Feature Division Multiple Access for Digital Semantic Broadcast Channels](https://doi.org/10.1109/jiot.2025.3538764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separable Computation of Information Measures](https://arxiv.org/abs/2501.15301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared Spatial Memory Through Predictive Coding](https://arxiv.org/abs/2511.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning](https://arxiv.org/abs/2511.08003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SiDGen: Structure-informed Diffusion for Generative modeling of Ligands for Proteins](https://arxiv.org/abs/2511.09529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SNN-Driven Multimodal Human Action Recognition via Sparse Spatial-Temporal Data Fusion](https://arxiv.org/abs/2502.13385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Variational Inference with Tuneable Stochastic Annealing](https://arxiv.org/abs/2504.03902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Weight Sharing for Bayesian Neural Networks](https://arxiv.org/abs/2505.17856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Kernel Regression VAE: A Computationally Efficient Surrogate for GP-VAEs in ICA](https://arxiv.org/abs/2508.09721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Student-t processes as infinite-width limits of posterior Bayesian neural networks](https://arxiv.org/abs/2502.04247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SVN-ICP: Uncertainty Estimation of ICP-based LiDAR Odometry using Stein Variational Newton](https://arxiv.org/abs/2509.08069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symptom-Driven Personalized Proton Pump Inhibitors Therapy Using Bayesian Neural Networks and Model Predictive Control](https://arxiv.org/abs/2507.09685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Latent Variable Structural Causal Model for Causal Discovery under External Interferences](https://doi.org/10.1016/j.neucom.2025.130281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal speckle enables probabilistic weights for uncertainty-aware photonic AI](https://arxiv.org/abs/2512.02217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional normalizing flow for statistical inverse problems of partial differential equations](https://arxiv.org/abs/2411.13277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional Stochastic Gradient MCMC for Bayesian Neural Networks](https://arxiv.org/abs/2409.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

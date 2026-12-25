@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Eye-Tracking Performance through Multi-Task Learning Transformer](https://doi.org/10.1007/978-3-031-61572-6_3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Fairness and Performance in Machine Learning Models: A Multi-Task Learning Approach with Monte-Carlo Dropout and Pareto Optimality](https://arxiv.org/abs/2404.08230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Function Name Prediction using Votes-Based Name Tokenization and Multi-Task Learning](https://doi.org/10.1145/3660782) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Modal Fusion by Alignment and Label Matching for Multimodal Emotion Recognition](https://arxiv.org/abs/2408.09438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Online Parallel Multi-Task Relationship Learning via Alternating Direction Method of Multipliers](https://arxiv.org/abs/2411.06135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open Knowledge Base Canonicalization with Multi-task Learning](https://arxiv.org/abs/2403.14733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Video-based Facial Expression Recognition with Human Expression-sensitive Prompting](https://arxiv.org/abs/2404.17100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Federated Multitask Learning in Mobile Edge Networks: A Hybrid Client Selection and Model Aggregation Approach](https://arxiv.org/abs/2407.09219) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

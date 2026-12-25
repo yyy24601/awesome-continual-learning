@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Qubit seriation: Improving data-model alignment using spectral ordering](https://arxiv.org/abs/2211.15978) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R2-Trans:Fine-Grained Visual Categorization with Redundancy Reduction](https://arxiv.org/abs/2204.10095) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Renyi Fair Information Bottleneck for Image Classification](https://arxiv.org/abs/2203.04950) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning in Deep RL via Discrete Information Bottleneck](https://arxiv.org/abs/2212.13835) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning with Information Theory for COVID-19 Detection](https://arxiv.org/abs/2207.01437) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generative Methods for Image Restoration in Physics-based Vision: A Theoretical Analysis from the Perspective of Information](https://arxiv.org/abs/2212.02198) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

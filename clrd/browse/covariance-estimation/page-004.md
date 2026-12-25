@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DAC: Detector-Agnostic Spatial Covariances for Deep Local Features](https://arxiv.org/abs/2305.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-driven Estimation, Tracking, and System Identification of Deterministic and Stochastic Optical Spot Dynamics](https://doi.org/10.1364/oe.486642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data sparse multilevel covariance estimation in optimal complexity](https://arxiv.org/abs/2301.11992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Multi-Frame Filtering for Hearing Aids](https://arxiv.org/abs/2305.08225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deviation bounds for the norm of a random vector under exponential moment conditions with applications](https://arxiv.org/abs/2309.02302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,7 +60,7 @@
 | [What is the super-sample covariance? A fresh perspective for second-order shear statistics](https://doi.org/10.1051/0004-6361/202346225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic Gaussianization through Sketching: Converting Data into Sub-gaussian Random Designs](https://arxiv.org/abs/2206.10291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A roadmap to cosmological parameter analysis with third-order shear statistics II: Analytic covariance estimate](https://doi.org/10.1051/0004-6361/202245652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A roadmap to cosmological parameter analysis with third-order shear statistics II: Analytic covariance estimate](https://doi.org/10.1051/0004-6361/202245652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Stochastic Covariance Shrinkage Approach to Particle Rejuvenation in the Ensemble Transform Particle Filter](https://doi.org/10.5194/npg-29-241-2022) | 2022 | Nonlinear Processes in Geophysics | — | — | Metadata verified | metadata_api |
 | [Bandits Corrupted by Nature: Lower Bounds on Regret and Robust Optimistic Algorithm](https://arxiv.org/abs/2203.03186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Control Variates for optimal covariance estimation with pairs of simulations and surrogates](https://doi.org/10.1093/mnras/stac1837) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Distributed Noise Covariance Matrices Estimation in Sensor Networks](https://arxiv.org/abs/2003.14022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does jackknife scale really matter for accurate large-scale structure covariances?](https://doi.org/10.1093/mnras/stab1720) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Polarized FDD Massive MIMO: A Comprehensive Framework](https://arxiv.org/abs/2008.11182) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble sampler for infinite-dimensional inverse problems](https://doi.org/10.1007/s11222-021-10004-y) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimation of Large Financial Covariances: A Cross-Validation Approach](https://arxiv.org/abs/2012.05757) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

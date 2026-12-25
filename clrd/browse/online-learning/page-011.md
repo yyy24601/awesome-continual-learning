@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Safe Bayesian Optimization for the Control of High-Dimensional Embodied Systems](https://arxiv.org/abs/2412.20350) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety-Critical Control with Offline-Online Neural Network Inference](https://arxiv.org/abs/2408.00918) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety-Critical Formation Control of Non-Holonomic Multi-Robot Systems in Communication-Limited Environments](https://arxiv.org/abs/2406.13707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety Filter for Robust Disturbance Rejection via Online Optimization](https://arxiv.org/abs/2411.09582) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SANDWICH: Towards an Offline, Differentiable, Fully-Trainable Wireless Neural Ray-Tracing Surrogate](https://arxiv.org/abs/2411.08767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Directed Learning of Convex Labelings on Graphs](https://arxiv.org/abs/2409.01428) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SELFI: Autonomous Self-Improvement with Reinforcement Learning for Social Navigation](https://arxiv.org/abs/2403.00991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selling Joint Ads: A Regret Minimization Perspective](https://doi.org/10.1145/3670865.3673520) | 2024 | Proceedings of the 25th ACM Conference on Economics and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Robustified Learning for Online Optimization with Memory Costs](https://arxiv.org/abs/2305.00677) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable inference in functional linear regression with streaming data](https://arxiv.org/abs/2302.02457) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scheduling Multi-Server Jobs with Sublinear Regrets via Online Learning](https://arxiv.org/abs/2305.06572) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple and Scalable Nearest Neighbor Machine Translation](https://arxiv.org/abs/2302.12188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stateful Defenses for Machine Learning Models Are Not Yet Secure Against Black-box Attacks](https://doi.org/10.1145/3576915.3623116) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Online Instrumental Variable Regression: Regrets for Endogeneity and Bandit Feedback](https://arxiv.org/abs/2302.09357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Submodular Maximization via Polynomial Estimators](https://arxiv.org/abs/2303.09960) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streaming Algorithms for Learning with Experts: Deterministic Versus Robust](https://arxiv.org/abs/2303.01709) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
