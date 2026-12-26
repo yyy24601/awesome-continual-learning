@@ -1,0 +1,8 @@
+{
+  "requested": "2026-12-14",
+  "campaign": "24h-publication-recovery",
+  "segments": 5,
+  "batches_per_segment": 6,
+  "minutes_per_batch": 48,
+  "purpose": "Continue formal publication recovery for all three libraries, prioritize fresh titles, preserve checkpoints and provider cooldowns"
+}

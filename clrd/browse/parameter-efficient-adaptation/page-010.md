@@ -1,0 +1,166 @@
+# Parameter Efficient Adaptation — page 10
+
+[Topic index](README.md) · [All libraries](../README.md)
+
+| Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
+|---|---:|---|---|---|---|---|
+| [Introducing Routing Functions to Vision-Language Parameter-Efficient Fine-Tuning with Low-Rank Bottlenecks](https://arxiv.org/abs/2403.09377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Closer Look at Parameter-Efficient Tuning in Diffusion Models](https://arxiv.org/abs/2303.18181) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AIM: Adapting Image Models for Efficient Video Action Recognition](https://arxiv.org/abs/2302.03024) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Approximated Prompt Tuning for Vision-Language Pre-trained Models](https://arxiv.org/abs/2306.15706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AutoPEFT: Automatic Configuration Search for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2301.12132) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond Sole Strength: Customized Ensembles for Generalized Vision-Language Models](https://arxiv.org/abs/2311.17091) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CLIP goes 3D: Leveraging Prompt Tuning for Language Grounded 3D Recognition](https://arxiv.org/abs/2303.11313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Contrastive Alignment of Vision to Language Through Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2303.11866) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Convolutional Visual Prompt for Robust Visual Perception](https://arxiv.org/abs/2303.00198) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Diversity-Aware Meta Visual Prompting](https://arxiv.org/abs/2303.08138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DTL: Disentangled Transfer Learning for Visual Recognition](https://arxiv.org/abs/2312.07856) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dual-path Adaptation from Image to Video Transformers](https://arxiv.org/abs/2303.09857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [From Visual Prompt Learning to Zero-Shot Transfer: Mapping Is All You Need](https://arxiv.org/abs/2303.05266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Instance-aware Dynamic Prompt Tuning for Pre-trained Point Cloud Models](https://arxiv.org/abs/2304.07221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [$k$NN-Adapter: Efficient Domain Adaptation for Black-Box Language Models](https://arxiv.org/abs/2302.10879) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LION: Implicit Vision Prompt Tuning](https://arxiv.org/abs/2303.09992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention](https://arxiv.org/abs/2303.16199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MixPHM: Redundancy-Aware Parameter-Efficient Tuning for Low-Resource Visual Question Answering](https://arxiv.org/abs/2303.01239) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-modal Prompting for Low-Shot Temporal Action Localization](https://arxiv.org/abs/2303.11732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multimodal Prompting with Missing Modalities for Visual Recognition](https://arxiv.org/abs/2303.03369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MV-Adapter: Multimodal Video Transfer Learning for Video Text Retrieval](https://arxiv.org/abs/2301.07868) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Offsite-Tuning: Transfer Learning without Full Model](https://arxiv.org/abs/2302.04870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-efficient Tuning of Large-scale Multimodal Foundation Model](https://arxiv.org/abs/2305.08381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Patch-Prompt Aligned Bayesian Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2303.09100) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Probabilistic Prompt Learning for Dense Prediction](https://arxiv.org/abs/2304.00779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PVP: Pre-trained Visual Parameter-Efficient Tuning](https://arxiv.org/abs/2304.13639) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [RCA: Region Conditioned Adaptation for Visual Abductive Reasoning](https://arxiv.org/abs/2303.10428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Rethinking Efficient Tuning Methods from a Unified Perspective](https://arxiv.org/abs/2303.00690) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Revisit Parameter-Efficient Transfer Learning: A Two-Stage Paradigm](https://arxiv.org/abs/2303.07910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Side Adapter Network for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2302.12242) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [T2I-Adapter: Learning Adapters to Dig out More Controllable Ability for Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.08453) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible Adapter](https://arxiv.org/abs/2306.12642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards Efficient Visual Adaption via Structural Re-parameterization](https://arxiv.org/abs/2302.08106) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Troika: Multi-Path Cross-Modal Traction for Compositional Zero-Shot Learning](https://arxiv.org/abs/2303.15230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [UniAdapter: Unified Parameter-Efficient Transfer Learning for Cross-modal Modeling](https://arxiv.org/abs/2302.06605) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Visual Prompt Multi-Modal Tracking](https://arxiv.org/abs/2303.10826) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VL-PET: Vision-and-Language Parameter-Efficient Tuning via Granularity Control](https://arxiv.org/abs/2308.09804) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zero-shot Generative Model Adaptation via Image-specific Prompt Learning](https://arxiv.org/abs/2304.03119) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AdaptFormer: Adapting Vision Transformers for Scalable Visual Recognition](https://arxiv.org/abs/2205.13535) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Conditional Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2203.05557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets](https://arxiv.org/abs/2208.07463) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Convolutional Bypasses Are Better Vision Transformer Adapters](https://arxiv.org/abs/2207.07039) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CPL: Counterfactual Prompt Learning for Vision and Language Models](https://arxiv.org/abs/2210.10362) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cross-Modal Adapter for Vision-Language Retrieval](https://doi.org/10.1016/j.patcog.2024.111144) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Domain Adaptation via Prompt Learning](https://arxiv.org/abs/2202.06687) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dual Modality Prompt Tuning for Vision-Language Pre-Trained Model](https://doi.org/10.1109/tmm.2023.3291588) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Effective Adaptation in Multi-Task Co-Training for Unified Autonomous Driving](https://arxiv.org/abs/2209.08953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Exploring Visual Prompts for Adapting Large-Scale Models](https://arxiv.org/abs/2203.17274) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FacT: Factor-Tuning for Lightweight Adaptation on Vision Transformer](https://arxiv.org/abs/2212.03145) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LASP: Text-to-Text Optimization for Language-Aware Soft Prompting of Vision &amp; Language Models](https://arxiv.org/abs/2210.01115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2206.06522) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MaPLe: Multi-modal Prompt Learning](https://arxiv.org/abs/2210.03117) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Neural Prompt Search](https://arxiv.org/abs/2206.04673) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [P2P: Tuning Pre-trained Image Models for Point Cloud Analysis with Point-to-Pixel Prompting](https://arxiv.org/abs/2208.02812) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-efficient Model Adaptation for Vision Transformers](https://arxiv.org/abs/2203.16329) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [PLOT: Prompt Learning with Optimal Transport for Vision-Language Models](https://arxiv.org/abs/2210.01253) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Polyhistor: Parameter-Efficient Multi-Task Adaptation for Dense Vision Tasks](https://arxiv.org/abs/2210.03265) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Prompt Tuning with Soft Context Sharing for Vision-Language Models](https://doi.org/10.1016/j.neucom.2024.128290) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Pro-tuning: Unified Prompt Tuning for Vision Tasks](https://arxiv.org/abs/2207.14381) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Scaling &amp; Shifting Your Features: A New Baseline for Efficient Model Tuning](https://arxiv.org/abs/2210.08823) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SparseAdapter: An Easy Approach for Improving the Parameter-Efficiency of Adapters](https://arxiv.org/abs/2210.04284) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ST-Adapter: Parameter-Efficient Image-to-Video Transfer Learning](https://arxiv.org/abs/2206.13559) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SVL-Adapter: Self-Supervised Adapter for Vision-Language Pretrained Models](https://arxiv.org/abs/2210.03794) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Texts as Images in Prompt Tuning for Multi-Label Image Recognition](https://arxiv.org/abs/2211.12739) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Understanding and Improving Visual Prompting: A Label-Mapping Perspective](https://arxiv.org/abs/2211.11635) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unified Vision and Language Prompt Learning](https://arxiv.org/abs/2210.07225) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unleashing the Power of Visual Prompting At the Pixel Level](https://arxiv.org/abs/2212.10556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Vision Transformers are Parameter-Efficient Audio-Visual Learners](https://arxiv.org/abs/2212.07983) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Visual Prompt Tuning](https://arxiv.org/abs/2203.12119) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Visual Query Tuning: Towards Effective Usage of Intermediate Representations for Parameter and Memory Efficient Transfer Learning](https://arxiv.org/abs/2212.03220) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VoP: Text-Video Co-operative Prompt Tuning for Cross-Modal Retrieval](https://arxiv.org/abs/2211.12764) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models](https://arxiv.org/abs/2206.08155) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learning to Prompt for Vision-Language Models](https://doi.org/10.1007/s11263-022-01653-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompting Visual-Language Models for Efficient Video Understanding](https://arxiv.org/abs/2112.04478) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [VL-Adapter: Parameter-Efficient Transfer Learning for Vision-and-Language Tasks](https://arxiv.org/abs/2112.06825) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adrian Bulat, Georgios Tzimiropoulos](https://arxiv.org/abs/2210.01115) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Antoine Yang, Antoine Miech, Josef Sivic, Ivan Laptev, Cordelia Schmid](https://arxiv.org/abs/2206.08155) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Aochuan Chen, Yuguang Yao, Pin-Yu Chen, Yihua Zhang, Sijia Liu](https://arxiv.org/abs/2211.11635) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Binjie Zhang, Yixiao Ge, Xuyuan Xu, Ying Shan, Mike Zheng Shou](https://arxiv.org/abs/2306.12642) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bowen Zhang, Xiaojie Jin, Weibo Gong, Kai Xu, Zhao Zhang, Peng Wang, Xiaohui Shen, Jiashi Feng](https://arxiv.org/abs/2301.07868) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chendong Xiang, Fan Bao, Chongxuan Li, Hang Su, Jun Zhu](https://arxiv.org/abs/2303.18181) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cheng-Hao Tu, Zheda Mai, Wei-Lun Chao](https://arxiv.org/abs/2212.03220) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chen Ju, Tengda Han, Kunhao Zheng, Ya Zhang, Weidi Xie](https://arxiv.org/abs/2112.04478) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chen Ju, Zeqian Li, Peisen Zhao, Ya Zhang, Xiaopeng Zhang, Qi Tian, Yanfeng Wang, Weidi Xie](https://arxiv.org/abs/2303.11732) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chong Mou, Xintao Wang, Liangbin Xie, Jian Zhang, Zhongang Qi, Ying Shan, Xiaohu Qie](https://arxiv.org/abs/2302.08453) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Chunjiang Ge, Rui Huang, Mixue Xie, Zihang Lai, Shiji Song, Shuang Li, Gao Huang](https://arxiv.org/abs/2202.06687) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Deepti Hegde, Jeya Maria Jose Valanarasu, Vishal M. Patel](https://arxiv.org/abs/2303.11313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dongze Lian, Daquan Zhou, Jiashi Feng, Xinchao Wang](https://arxiv.org/abs/2210.08823) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gen Luo, Minglang Huang, Yiyi Zhou, Xiaoshuai Sun, Guannan Jiang, Zhiyu Wang, Rongrong Ji](https://arxiv.org/abs/2302.08106) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Guangxuan Xiao, Ji Lin, Song Han](https://arxiv.org/abs/2302.04870) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Guangyi Chen, Weiran Yao, Xiangchen Song, Xinyue Li, Yongming Rao, Kun Zhang](https://arxiv.org/abs/2210.01253) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haixin Wang, Jianlong Chang, Xiao Luo, Jinan Sun, Zhouchen Lin, Qi Tian](https://arxiv.org/abs/2303.09992) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haixin Wang, Xinlong Yang, Jianlong Chang, Dian Jin, Jinan Sun, Shikun Zhang, Xiao Luo, Qi Tian](https://arxiv.org/abs/2305.08381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Han Zhou, Xingchen Wan, Ivan Vulić, Anna Korhonen](https://arxiv.org/abs/2301.12132) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hao Chen, Ran Tao, Han Zhang, Yidong Wang, Wei Ye, Jindong Wang, Guosheng Hu, Marios Savvides](https://arxiv.org/abs/2208.07463) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haojun Jiang, Jianke Zhang, Rui Huang, Chunjiang Ge, Zanlin Ni, Jiwen Lu, Jie Zhou, Shiji Song, Gao Huang](https://arxiv.org/abs/2211.09623) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Haoqing Wang, Shibo Jie, Zhi-Hong Deng](https://nips.cc/media/neurips-2023/Slides/70162.pdf) | Unknown | Unknown | — | — | Candidate | — |
+| [Haoyu Lu, Mingyu Ding, Yuqi Huo, Guoxing Yang, Zhiwu Lu, Masayoshi Tomizuka, Wei Zhan](https://arxiv.org/abs/2302.06605) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hao Zhang, Basura Fernando](https://arxiv.org/abs/2303.10428) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hengyuan Zhao, Hao Luo, Yuyang Zhao, Pichao Wang, Fan Wang, Mike Zheng Shou](https://arxiv.org/abs/2303.07910) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hengyuan Zhao, Pichao WANG, Yuyang Zhao, Fan Wang, Mike Zheng Shou](https://openreview.net/forum?id=TTMyoOdB9hZ) | Unknown | Unknown | — | — | Candidate | — |
+| [Hyeongjun Kwon, Taeyong Song, Somi Jeong, Jin Kim, Jinhyun Jang, Kwanghoon Sohn](https://arxiv.org/abs/2304.00779) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Hyojin Bahng, Ali Jahanian, Swami Sankaranarayanan, Phillip Isola](https://arxiv.org/abs/2203.17274) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jiawen Zhu, Simiao Lai, Xin Chen, Dong Wang, Huchuan Lu](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jiayi Guo, Chaofei Wang, You Wu, Eric Zhang, Kai Wang, Xingqian Xu, Shiji Song, Humphrey Shi, Gao Huang](https://arxiv.org/abs/2304.03119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jingjing Jiang, Nanning Zheng](https://arxiv.org/abs/2303.01239) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Jungin Park, Jiyoung Lee, Kwanghoon Sohn](https://arxiv.org/abs/2303.09857) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junting Pan, Ziyi Lin, Xiatian Zhu, Jing Shao, Hongsheng Li](https://arxiv.org/abs/2206.13559) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junxian He, Chunting Zhou, Xuezhe Ma, Taylor Berg-Kirkpatrick, Graham Neubig](https://arxiv.org/abs/2110.04366) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Junyang Wu, Xianhang Li, Chen Wei, Huiyu Wang, Alan Yuille, Yuyin Zhou, Cihang Xie](https://arxiv.org/abs/2212.10556) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2109.01134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kaiyang Zhou, Jingkang Yang, Chen Change Loy, Ziwei Liu](https://arxiv.org/abs/2203.05557) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Kun Ding, Ying Wang, Pengzhang Liu, Qiang Yu, Haojian Zhang, Shiming Xiang, Chunhong Pan](https://arxiv.org/abs/2208.13474) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Mengde Xu, Zheng Zhang, Fangyun Wei, Han Hu, Xiang Bai](https://arxiv.org/abs/2302.12242) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, Ser-Nam Lim](https://arxiv.org/abs/2203.12119) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Minghao Fu, Ke Zhu, Jianxin Wu](https://arxiv.org/abs/2312.07856) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, Fahad Shahbaz Khan](https://arxiv.org/abs/2210.03117) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Omiros Pantazis, Gabriel Brostow, Kate Jones, Oisin Mac Aodha](https://arxiv.org/abs/2210.03794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Qidong Huang, Xiaoyi Dong, Dongdong Chen, Weiming Zhang, Feifei Wang, Gang Hua, Nenghai Yu](https://arxiv.org/abs/2303.08138) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Qiong Wu, Shubin Huang, Yiyi Zhou, Pingyang Dai, Annan Shu, Guannan Jiang, Rongrong Ji](https://arxiv.org/abs/2306.15706) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Renrui Zhang, Jiaming Han, Aojun Zhou, Xiangfei Hu, Shilin Yan, Pan Lu, Hongsheng Li, Peng Gao, Yu Qiao](https://arxiv.org/abs/2303.16199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2207.07039) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2212.03145) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xiangpeng Yang, Linchao Zhu, Xiaohan Wang, Yi Yang](https://arxiv.org/abs/2401.10588) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xing Nie, Bolin Ni, Jianlong Chang, Gaomeng Meng, Chunlei Huo, Zhaoxiang Zhang, Shiming Xiang, Qi Tian, Chunhong Pan](https://arxiv.org/abs/2207.14381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xinyang Liu, Dongsheng Wang, Miaoge Li, Zhibin Duan, Yishi Xu, Bo Chen, Mingyuan Zhou](https://arxiv.org/abs/2303.09100) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xin Zhou , Dingkang Liang , Wei Xu, Xingkui Zhu ,Yihan Xu, Zhikang Zou, Xiang Bai](https://arxiv.org/abs/2403.01439) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xiwen Liang, Yangxin Wu, Jianhua Han, Hang Xu, Chunjing Xu, Xiaodan Liang](https://arxiv.org/abs/2209.08953) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xuehai He, Chunyuan Li, Pengchuan Zhang, Jianwei Yang, Xin Eric Wang](https://arxiv.org/abs/2203.16329) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Xuehai He, Diji Yang, Weixi Feng, Tsu-Jui Fu, Arjun Akula, Varun Jampani, Pradyumna Narayana, Sugato Basu, William Yang Wang, Xin Eric Wang](https://arxiv.org/abs/2210.10362) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yan-Bo Lin, Yi-Lin Sung, Jie Lei, Mohit Bansal, Gedas Bertasius](https://arxiv.org/abs/2212.07983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yangsibo Huang, Daogao Liu, Zexuan Zhong, Weijia Shi, Yin Tat Lee](https://arxiv.org/abs/2302.10879) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yaohua Zha, Jinpeng Wang, Tao Dai, Bin Chen, Zhi Wang, Shu-Tao Xia](https://arxiv.org/abs/2304.07221) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yen-Cheng Liu, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira](https://arxiv.org/abs/2210.03265) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2112.06825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2206.06522) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yi-Lun Lee, Yi-Hsuan Tsai, Wei-Chen Chiu, Chen-Yu Lee](https://arxiv.org/abs/2303.03369) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yinghui Xing, Qirui Wu, De Cheng, Shizhou Zhang, Guoqiang Liang, Yanning Zhang](https://arxiv.org/abs/2208.08340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yuanhan Zhang, Kaiyang Zhou, Ziwei Liu](https://arxiv.org/abs/2206.04673) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yuhang Zang, Wei Li, Kaiyang Zhou, Chen Huang, Chen Change Loy](https://arxiv.org/abs/2210.07225) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Yuhan Zhu, Guozhen Zhang, Chen Xu, Haocheng Shen, Xiaoxin Chen, Gangshan Wu, Limin Wang](https://link.springer.com/article/10.1007/s11263-026-03019-3) | Unknown | Unknown | — | — | Candidate | — |
+| [Yun-Yun Tsai, Chengzhi Mao, Yow-Kuan Lin, Junfeng Yang](https://arxiv.org/abs/2303.00198) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zaid Khan, Yun Fu](https://arxiv.org/abs/2303.11866) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zeyinzi Jiang, Chaojie Mao, Ziyuan Huang, Yiliang Lv, Deli Zhao, Jingren Zhou](https://arxiv.org/abs/2303.00690) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zhao Song, Ke Yang, Naiyang Guan, Junjie Zhu, Peng Qiao, Qingyong Hu](https://arxiv.org/abs/2304.13639) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zhihe Lu, Jiawang Bai, Xin Li, Zeyu Xiao, Xinchao Wang](https://arxiv.org/abs/2311.17091) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Ziqing Yang, Zeyang Sha, Michael Backes, Yang Zhang](https://arxiv.org/abs/2303.05266) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zixian Guo, Bowen Dong, Zhilong Ji, Jinfeng Bai, Yiwen Guo, Wangmeng Zuo](https://arxiv.org/abs/2211.12739) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Ziyi Wang, Xumin Yu, Yongming Rao, Jie Zhou, Jiwen Lu](https://arxiv.org/abs/2208.02812) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Zi-Yuan Hu, Yanyang Li, Michael R. Lyu, Liwei Wang](https://arxiv.org/abs/2308.09804) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

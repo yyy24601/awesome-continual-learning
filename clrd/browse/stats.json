@@ -1,0 +1,191 @@
+{
+  "clrd": {
+    "records": 9351,
+    "ranked": 2408,
+    "official_publication_matches": 1596,
+    "unknown_year": 119,
+    "formal_venue_unconfirmed": 6000
+  },
+  "multi-task-learning": {
+    "records": 1955,
+    "ranked": 297,
+    "official_publication_matches": 382,
+    "unknown_year": 81,
+    "formal_venue_unconfirmed": 1466
+  },
+  "few-shot-learning": {
+    "records": 1894,
+    "ranked": 538,
+    "official_publication_matches": 836,
+    "unknown_year": 22,
+    "formal_venue_unconfirmed": 995
+  },
+  "transfer-learning": {
+    "records": 2546,
+    "ranked": 287,
+    "official_publication_matches": 543,
+    "unknown_year": 22,
+    "formal_venue_unconfirmed": 1691
+  },
+  "meta-learning": {
+    "records": 2066,
+    "ranked": 480,
+    "official_publication_matches": 774,
+    "unknown_year": 8,
+    "formal_venue_unconfirmed": 1215
+  },
+  "domain-adaptation": {
+    "records": 3031,
+    "ranked": 416,
+    "official_publication_matches": 583,
+    "unknown_year": 84,
+    "formal_venue_unconfirmed": 2239
+  },
+  "federated-learning": {
+    "records": 3939,
+    "ranked": 473,
+    "official_publication_matches": 761,
+    "unknown_year": 196,
+    "formal_venue_unconfirmed": 2849
+  },
+  "online-learning": {
+    "records": 2283,
+    "ranked": 282,
+    "official_publication_matches": 402,
+    "unknown_year": 12,
+    "formal_venue_unconfirmed": 1703
+  },
+  "self-supervised-learning": {
+    "records": 2896,
+    "ranked": 535,
+    "official_publication_matches": 720,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 2007
+  },
+  "reinforcement-learning": {
+    "records": 3492,
+    "ranked": 713,
+    "official_publication_matches": 964,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 2105
+  },
+  "graph-learning": {
+    "records": 3052,
+    "ranked": 374,
+    "official_publication_matches": 678,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 2134
+  },
+  "transferability-estimation": {
+    "records": 1073,
+    "ranked": 257,
+    "official_publication_matches": 374,
+    "unknown_year": 19,
+    "formal_venue_unconfirmed": 646
+  },
+  "parameter-efficient-adaptation": {
+    "records": 1960,
+    "ranked": 231,
+    "official_publication_matches": 330,
+    "unknown_year": 86,
+    "formal_venue_unconfirmed": 1495
+  },
+  "metric-learning": {
+    "records": 465,
+    "ranked": 157,
+    "official_publication_matches": 204,
+    "unknown_year": 36,
+    "formal_venue_unconfirmed": 219
+  },
+  "prototype-learning": {
+    "records": 1105,
+    "ranked": 371,
+    "official_publication_matches": 473,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 578
+  },
+  "expert-routing": {
+    "records": 2359,
+    "ranked": 365,
+    "official_publication_matches": 457,
+    "unknown_year": 16,
+    "formal_venue_unconfirmed": 1644
+  },
+  "model-compression": {
+    "records": 1721,
+    "ranked": 258,
+    "official_publication_matches": 369,
+    "unknown_year": 8,
+    "formal_venue_unconfirmed": 1217
+  },
+  "uncertainty-estimation": {
+    "records": 2269,
+    "ranked": 208,
+    "official_publication_matches": 403,
+    "unknown_year": 11,
+    "formal_venue_unconfirmed": 1556
+  },
+  "representation-similarity": {
+    "records": 1175,
+    "ranked": 269,
+    "official_publication_matches": 428,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 663
+  },
+  "gradient-conflict": {
+    "records": 1700,
+    "ranked": 213,
+    "official_publication_matches": 347,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 1169
+  },
+  "distribution-alignment": {
+    "records": 2277,
+    "ranked": 275,
+    "official_publication_matches": 318,
+    "unknown_year": 114,
+    "formal_venue_unconfirmed": 1753
+  },
+  "covariance-estimation": {
+    "records": 844,
+    "ranked": 50,
+    "official_publication_matches": 85,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 681
+  },
+  "model-merging": {
+    "records": 1294,
+    "ranked": 257,
+    "official_publication_matches": 268,
+    "unknown_year": 152,
+    "formal_venue_unconfirmed": 992
+  },
+  "bayesian-learning": {
+    "records": 1399,
+    "ranked": 207,
+    "official_publication_matches": 295,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 1032
+  },
+  "information-theory": {
+    "records": 1343,
+    "ranked": 249,
+    "official_publication_matches": 298,
+    "unknown_year": 1,
+    "formal_venue_unconfirmed": 974
+  },
+  "representation-learning": {
+    "records": 2360,
+    "ranked": 369,
+    "official_publication_matches": 518,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 1576
+  },
+  "domain-generalization": {
+    "records": 1958,
+    "ranked": 322,
+    "official_publication_matches": 397,
+    "unknown_year": 0,
+    "formal_venue_unconfirmed": 1442
+  }
+}

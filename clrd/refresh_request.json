@@ -1,0 +1,5 @@
+{
+  "requested": "2026-12-13",
+  "purpose": "First V3 exact-ID and DOI/title audit, bounded CPU workflow; keep unresolved records",
+  "version": "3.0"
+}

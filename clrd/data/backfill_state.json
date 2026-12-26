@@ -1,0 +1,124 @@
+{
+  "attempts": {
+    "annual-2026": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-12-13",
+      "last_attempt_utc": "2026-12-13T19:17:33.416575+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "dblp,semantic",
+      "start": "2026-01-01"
+    },
+    "monthly-2026-02": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-02-28",
+      "last_attempt_utc": "2026-12-26T11:11:18.223598+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-02-01"
+    },
+    "monthly-2026-03": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-03-31",
+      "last_attempt_utc": "2026-12-25T11:42:42.495889+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-03-01"
+    },
+    "monthly-2026-04": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-04-30",
+      "last_attempt_utc": "2026-12-24T11:48:11.569997+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-04-01"
+    },
+    "monthly-2026-05": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-05-31",
+      "last_attempt_utc": "2026-12-23T11:43:48.151945+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-05-01"
+    },
+    "monthly-2026-06": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-06-30",
+      "last_attempt_utc": "2026-12-22T11:53:25.444913+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-06-01"
+    },
+    "monthly-2026-07": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-07-31",
+      "last_attempt_utc": "2026-12-20T10:17:02.713402+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-07-01"
+    },
+    "monthly-2026-08": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-08-31",
+      "last_attempt_utc": "2026-12-19T10:12:19.160986+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-08-01"
+    },
+    "monthly-2026-09": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-09-30",
+      "last_attempt_utc": "2026-12-18T10:41:47.202881+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-09-01"
+    },
+    "monthly-2026-10": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-10-31",
+      "last_attempt_utc": "2026-12-17T11:08:05.438831+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-10-01"
+    },
+    "monthly-2026-11": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-11-30",
+      "last_attempt_utc": "2026-12-16T15:31:40.117705+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-11-01"
+    },
+    "monthly-2026-12": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-12-16",
+      "last_attempt_utc": "2026-12-16T00:36:08.601834+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2026-12-01"
+    }
+  }
+}
