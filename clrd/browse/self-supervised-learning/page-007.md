@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast Neural Combinatorial Optimization via Parallel Oracles](https://arxiv.org/abs/2611.35767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Rates for Semi-Supervised Learning via Data-Augmentation Graph Regularization](https://arxiv.org/abs/2607.07513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FATE: Frame-Level Audio-Visual Temporal Embedding](https://arxiv.org/abs/2608.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fault-data-free cross-condition fault diagnosis of train bearings via physics-mechanism guided diffusion generation and physics-aware self-supervised encoding](https://doi.org/10.1088/1361-6501/aece2a) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [FeaTok: Feature-Loss Tokenization for Image Generation](https://arxiv.org/abs/2610.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-level Site Leakage Reduction for Cross-Hospital Chest X-ray Transfer via Self-Supervised Learning](https://arxiv.org/abs/2604.00263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Lottery? A Bifurcation Theory of Concept Emergence](https://arxiv.org/abs/2605.24057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.21668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -14,7 +19,7 @@
 | [FetSelect: Task-Specific Architectures and Self-Supervised Learning for Automated Fetal Ultrasound Frame Selection](https://arxiv.org/abs/2606.22487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot learning for security bug report identification](https://arxiv.org/abs/2601.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation](https://doi.org/10.1109/jstars.2026.3732597) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Sign Language Recognition via Dynamic Text and Sequential Label Pairing](https://arxiv.org/abs/2612.38530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Sign Language Recognition via Dynamic Text and Sequential Label Pairing](https://arxiv.org/abs/2612.38530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FFR: Forward-Forward Learning for Regression](https://arxiv.org/abs/2606.03927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FIDA: Feature Instability-Driven Attack on Self-Supervised Facial Representation](https://arxiv.org/abs/2608.26861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Findings of the Counter Turing Test: AI-Generated Image Detection](https://arxiv.org/abs/2605.20787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,6 +126,7 @@
 | [HARMONY: Bridging the Personalization-Generalization Gap by Mitigating Representation Skew in Heterogeneous Split Federated Learning](https://arxiv.org/abs/2605.07211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harmony in Diversity: Multi-domain Contrastive Policy Optimization for Large Reasoning Models](https://arxiv.org/abs/2605.25443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HASSL: Hierarchy-Aware Self-Supervised Learning Framework for Single Cell Microscopy](https://arxiv.org/abs/2607.04353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Haworthia OMICS: Phenotypic Encoding, Morphological Comparison, and Open-Set Identification for Haworthia](https://doi.org/10.5281/zenodo.25571723) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [HBA-Net: Frequent-Pattern Weighted Hypergraph with Bidirectional Attention for Set-to-Set Recommendation](https://doi.org/10.3390/sym18122081) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
 | [HCL-FF: Hierarchical and Contrastive Learning for Forward-Forward Algorithm](https://arxiv.org/abs/2605.24797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HCOE: Hyperbolic Clinical Ontology Embeddings from Biomedical Language Models](https://arxiv.org/abs/2609.30763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Input-Aware Dynamic Backdoor Attack Against Quantum Neural Networks](https://arxiv.org/abs/2607.11843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance Discrimination for Link Prediction](https://arxiv.org/abs/2605.20257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance Segmentation and Fine-grained Classification for Urban Buildings with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning](https://arxiv.org/abs/2609.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstrAct: Towards Action-Centric Understanding in Instructional Videos](https://arxiv.org/abs/2604.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstructMixup: Instruction-Guided Salient Patch Editing for Robust Data Augmentation](https://arxiv.org/abs/2607.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In Sync, In Order: Synchronized Monotone Phases for Ordinal Contrastive Learning](https://arxiv.org/abs/2612.31693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating gene regulatory priors into Transformer attention with scTransformer for interpretable scRNA-seq analysis](https://arxiv.org/abs/2606.09558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent recommendation and personalized generation system for artworks integrating affective computing](https://doi.org/10.1007/s44163-026-02922-5) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |

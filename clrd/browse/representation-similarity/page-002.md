@@ -83,6 +83,7 @@
 | [Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models](https://arxiv.org/abs/2612.01154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Transferability as a Layerwise Representation Probe in Robust Deep Neural Networks](https://arxiv.org/abs/2612.15845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A guide to choosing data compression methods for cosmological inference](https://arxiv.org/abs/2609.04829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid AAOA–BCR Algorithm for Multilevel Thresholding of Brain MR Images](https://doi.org/10.29109/gujsc.2066367) | 2026 | Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji | — | — | Metadata verified | metadata_api |
 | [A Hybrid POD-Autoencoder Framework for Reduced Order Modeling of Turbulent Flow via Strategic Field Decomposition](https://arxiv.org/abs/2609.06992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions](https://arxiv.org/abs/2610.41951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alignment under Hard Negative Re-Pairing: Cross-Modal Similarity, Scale and Retrieval](https://arxiv.org/abs/2611.28336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -146,7 +147,7 @@
 | [Canonical Correlation Neural Networks](https://arxiv.org/abs/2611.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASC: Causal Adversarial Subspace Clustering for Multivariate Spatiotemporal Data](https://arxiv.org/abs/2607.21088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries](https://arxiv.org/abs/2603.28258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CausalCache: Aligning Computation with Action in Diffusion Policies](https://arxiv.org/abs/2612.36088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CausalCache: Aligning Computation with Action in Diffusion Policies](https://arxiv.org/abs/2612.36088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25364436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Causal Interventions and Behavior in LifeLM, a 99.6 Million Parameter Language Model](https://doi.org/10.5281/zenodo.25362207) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Causality $\neq$ Invariance: Function and Concept Vectors in LLMs](https://arxiv.org/abs/2602.22424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,6 +193,7 @@
 | [Cross-modal Steering Vectors Exist Across Both Image and Text Generation](https://arxiv.org/abs/2610.36269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-View Yaw Estimation in Location Uncertainty with Line-Aligning Yaw Scoring](https://arxiv.org/abs/2606.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation](https://arxiv.org/abs/2612.11489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Data‐Driven Synthesis of Magnetic Resonance Spectroscopy Data Using a Variational Autoencoder](https://doi.org/10.1002/mrm.70717) | 2026 | Magnetic Resonance in Medicine | — | — | Metadata verified | metadata_api |
 | [DEEP LEARNING – BASED SPEAKER VERIFICATION FOR KAZAKH SPEECH USING MFCC AND X-VECTOR EMBEDDINGS](https://doi.org/10.32014/2026.2518-1726.497) | 2026 | NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN | — | — | Metadata verified | metadata_api |
 | [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Spectral Learning of Embedded Latent Transfer Operators for Stochastic Dynamical Systems](https://arxiv.org/abs/2606.14079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Digital Skin, Digital Bias: Uncovering Tone-Based Biases in LLMs and Emoji Embeddings](https://doi.org/10.1145/3774904.3792508) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dilepton emission assists the search for the QCD critical point](https://doi.org/10.1103/nmsb-hw7w) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dimensionality-Aware Anomaly Detection in Learned Representations of Self-Supervised Speech Models](https://arxiv.org/abs/2605.02715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders](https://arxiv.org/abs/2608.23809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisCo: World Models with Discrete Camera Motion Control](https://arxiv.org/abs/2606.07967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

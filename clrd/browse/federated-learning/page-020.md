@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Eavesdrop the Composition Proportion of Training Labels in Federated Learning. 2019-10-14](https://arxiv.org/abs/1910.06044) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Efficient Privacy Preserving Edge Computing Framework for Image Classification. 2020-05-10](https://arxiv.org/abs/2005.04563) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ELFISH: Resource-Aware Federated Learning on Heterogeneous Edge Devices](https://arxiv.org/abs/1912.01684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Enhancing Privacy via Hierarchical Federated Learning. 2020-04-23](https://arxiv.org/abs/2004.11361) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Enhancing the Privacy of Federated Learning with Sketching. 2019-11-05](https://arxiv.org/abs/1911.01812) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Ensemble Distillation for Robust Model Fusion in Federated Learning. 2020](https://arxiv.org/abs/2006.07242) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Evaluating the Communication Efficiency in Federated Learning Algorithm. 2020-04-06](https://arxiv.org/abs/2004.02738) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Exploiting Defenses against GAN-Based Feature Inference Attacks in Federated Learning. 2020-04-27](https://arxiv.org/abs/2004.12571) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Exploiting Unintended Feature Leakage in Collaborative Learning. S&amp;P 2019. 2018-05-10](https://arxiv.org/abs/1805.04049) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Exploring Private Federated Learning with Laplacian Smoothing. 2020-05-01](https://arxiv.org/abs/2005.00218) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

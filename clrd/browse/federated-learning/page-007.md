@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation](https://arxiv.org/abs/2612.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Local Structural Intelligence Framework for Secure Collaborative Health Monitoring of Distributed Marine Infrastructure Systems](https://doi.org/10.36956/sms.v8i4.106257) | 2026 | Sustainable Marine Structures | — | — | Metadata verified | metadata_api |
+| [Federated LoRA Adaptation of BiomedCLIP Across Four International Chest X-Ray Cohorts](https://arxiv.org/abs/2609.02101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated LoRA Fine-Tuning for LLMs via Collaborative Alignment](https://arxiv.org/abs/2605.21217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Machine Learning for Privacy-Preserving Cloud Analytics: A Comparative Analysis of Distributed Learning Frameworks](https://doi.org/10.70382/hujsdr.v14i9.022) | 2026 | Journal of Scientific Development Research | — | — | Metadata verified | metadata_api |
 | [Federated Measurement of Demographic Disparities from Quantile Sketches](https://arxiv.org/abs/2602.18870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,6 +67,7 @@
 | [FedIncome: Federated Learning for Income Estimation in Digital Lending Under Data Sovereignty Constraints](https://arxiv.org/abs/2609.27654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning](https://arxiv.org/abs/2612.10914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedJigsaw: Multi-Agent Collaborative Model Reassembly for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2608.01861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedKD Audio Deepfake Detection](https://doi.org/10.5281/zenodo.25635731) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FedKDX: Federated Learning with Negative Knowledge Distillation for Enhanced Healthcare AI Systems](https://arxiv.org/abs/2601.04587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedKPer: Tackling Generalization and Personalization in Medical Federated Learning via Knowledge Personalization](https://doi.org/10.1109/icip61757.2026.11630303) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedKRSO: Communication and Memory Efficient Federated Fine-Tuning of Large Language Models](https://doi.org/10.1109/infocom59046.2026.11571261) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -97,6 +101,7 @@
 | [FedPLT: Scalable, Resource-Efficient, and Heterogeneity-Aware Federated Learning via Partial Layer Training](https://arxiv.org/abs/2605.02337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPrism: Adaptive Personalized Federated Learning under Non-IID Data](https://arxiv.org/abs/2603.08252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedProIn: Mitigating Client Drift for Learnable Prototypes in Federated Medical Imaging](https://arxiv.org/abs/2607.04158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedProx-DITTO: A Comparative Study of ResNet18 and ResNet50 in Centralized and Federated Learning Under Non-IID Data](https://doi.org/10.17798/bitlisfen.1939373) | 2026 | Bitlis Eren Üniversitesi Fen Bilimleri Dergisi | — | — | Metadata verified | metadata_api |
 | [FedProx—enhanced federated aggregation using lightweight deep learning in neonatal bilirubin classification](https://doi.org/10.1038/s41598-026-84185-9) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [FedPS: Federated Preprocessing for structured data via aggregated Statistics](https://arxiv.org/abs/2602.10870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedQCal: Quadratic Programming with Dual-Space Calibration for One-Shot Federated Learning](https://arxiv.org/abs/2611.27170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](https://arxiv.org/abs/2610.26953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From mentoring to co-creation: research visions for trustworthy data \&amp;amp; AI pipelines from the ADBIS 2025 doctoral consortium school](https://arxiv.org/abs/2612.24091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Metamaterials to Intelligent Wireless Environments: A 25-Year Review of IRS/RIS Evolution, Intelligence, and Deployment Readiness](https://doi.org/10.3390/electronics0004733785) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [From Patterns to Policy: A Scoping Review Based on Bibliometric Analysis (ScoRBA) of Intelligent and Secure Smart Hospital Ecosystems](https://arxiv.org/abs/2603.30004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems](https://doi.org/10.38124/ijisrt/26may1651) | 2026 | International Journal of Innovative Science and Research Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://doi.org/10.1145/3767308.3835464) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

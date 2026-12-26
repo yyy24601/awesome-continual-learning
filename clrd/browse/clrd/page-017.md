@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models](https://arxiv.org/abs/2608.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Acting to Learning: Experience Selection toward Continually Learning Agents](https://arxiv.org/abs/2611.27159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From a Prompt to Repertoires: Evolving Functional REpertoires Enable LLM Continual Learning](https://arxiv.org/abs/2610.11373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From catastrophic health expenditures to the cost of unmet needs: New metrics for pharmaceutical access in vulnerable populations](https://doi.org/10.1007/s10198-026-02001-7) | 2026 | The European Journal of Health Economics | — | — | Metadata verified | metadata_api |
+| [From Class-Centric to Joint Class-Property Modeling in CLIP-Based Continual Learning](https://arxiv.org/abs/2611.36047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Cumulative Constraints to Adaptive Runtime Safety Control for Nonstationary Reinforcement Learning](https://arxiv.org/abs/2605.18841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement](https://arxiv.org/abs/2610.14625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Generalization to Adaptation: Rolling-Origin Subject-Specific Continual Learning for EEG Foundation Models](https://arxiv.org/abs/2612.12572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Gradients to Riccati Geometry: Kalman World Models for Single-Pass Learning](https://arxiv.org/abs/2603.13423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Isolation to Integration: Building an Adaptive Expert Forest for Pre-Trained Model-based Class-Incremental Learning](https://arxiv.org/abs/2602.20911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Joint Risk to Decision Invariance: Decision-Preserving Regularization for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2611.20619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Learning to Control: Data-Driven Multi-Agent Reinforcement Learning for Multivariable Control in a Microalgae Bioprocess](https://arxiv.org/abs/2609.09313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs](https://arxiv.org/abs/2612.21572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning](https://arxiv.org/abs/2604.13460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Intrinsic-Noise Consolidation: A Doob-Barrier-Conditioned Diffusion Turns Analog Device Noise into a Continual-Learning Resource](https://arxiv.org/abs/2607.06924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Intrinsic preservation of plasticity in continual quantum learning](https://doi.org/10.1103/ry52-85ll) | 2026 | PRX Quantum | — | — | Metadata verified | metadata_api |
 | [Intrinsic Vicarious Conditioning for Deep Reinforcement Learning](https://arxiv.org/abs/2605.12224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Introducing ReTiNA-Cinema: Real-Time Neuro-Augmented Cinema via Generative AI](https://arxiv.org/abs/2611.26469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [In Two Minds about Lifelong Learning: Exploring Hemispheric Redundancy and Specialisation in Neural Models](https://arxiv.org/abs/2608.19514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Invariant Pretraining for Robust Code Representations](https://arxiv.org/abs/2608.15412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Investigating catastrophic forgetting in sound event classification](https://arxiv.org/abs/2609.11447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [iSDFT: Information-Proximal Self-Distillation for Continual Learning in LLMs](https://arxiv.org/abs/2609.24646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Jais 3: Introducing Arabic-centric Agentic AI](https://arxiv.org/abs/2611.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [James Hutton and the origin of salt rocks: implications for the catastrophic v. uniformitarian controversy in the Messinian salinity crisis debate](https://doi.org/10.1144/gslspecpub2025-125) | 2026 | Geological Society, London, Special Publications | — | — | Metadata verified | metadata_api |
-| [Jev-DLC: Decision-Level Continual Learning from Typed Feedback](https://arxiv.org/abs/2610.31521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

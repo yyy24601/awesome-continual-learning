@@ -4,6 +4,25 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models](https://arxiv.org/abs/2608.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency Routing and Identity Conditioning for Thermal-to-Visible Face Translation](https://arxiv.org/abs/2610.17859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency Switching Mechanism for Parameter-E!cient Multi-Task Learning](https://arxiv.org/abs/2603.21111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and $π_{0.5}$ Scale on a Low-Cost Arm](https://arxiv.org/abs/2610.37170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Bilinear to Linear: Differentially Private Federated LoRA via Low-Dimensional Parameterization](https://arxiv.org/abs/2609.26091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Brute Force to Semantic Insight: Performance-Guided Data Transformation Design with LLMs](https://arxiv.org/abs/2601.03808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Classification to Generation: Vision-Language Models for Roman Imperial Coin Description](https://arxiv.org/abs/2611.14821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Documents to Reasoning: A Validated Synthetic Data Pipeline and Semantic-Aware Fine-Tuning for Financial Numerical Reasoning](https://arxiv.org/abs/2608.27919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Experts to Sub-experts: Fine-grained Parameter-Efficient Fine-Tuning for MoE LLMs](https://arxiv.org/abs/2609.25655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Generalization to Adaptation: Rolling-Origin Subject-Specific Continual Learning for EEG Foundation Models](https://arxiv.org/abs/2612.12572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Granular Revision Operations to Meaningful Revision Units: Evaluating LLMs for Revision Boundary Detection](https://arxiv.org/abs/2609.33720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From LoRA to Language: Recovering Skill Documents from Adapters](https://arxiv.org/abs/2611.09454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Manuals to Maintenance: Fine-Tuning MedGemma for Multi-Modal Imaging System Support in Low-Resource Settings](https://arxiv.org/abs/2608.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From One-Shot Generation to Incremental Music Composition: Adapting a General-Purpose Instruction LLM for Persistent Symbolic Editing](https://arxiv.org/abs/2609.34994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Prompting to Adaptation: Resource-Aware HTR with MLLMs](https://doi.org/10.63744/ulhp5xm8pta2) | 2026 | Unknown | — | — | Metadata verified | — |
+| [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Mmultilingual Models Using Parameter-Efficient Training](https://arxiv.org/abs/2612.10975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](https://arxiv.org/abs/2612.10975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [From Reactive to Map-Based AI: Tuned Local LLMs for Semantic Zone Inference in Object-Goal Navigation](https://doi.org/10.5220/0015327400004979) | 2026 | Proceedings of the 23rd International Conference on Informatics in Control, Automation and Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training](https://arxiv.org/abs/2609.31450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sparse AFM Observations to Probabilistic Macroscale Mechanics: A Generative-Physics Framework for Plant Cell Walls](https://arxiv.org/abs/2610.06436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Specialist to Generalist: Unlocking SAM&#x27;s Learning Potential on Unlabeled Medical Images](https://doi.org/10.1109/isbi61048.2026.11515917) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -118,6 +137,7 @@
 | [INSEP: Refusal-Direction Inseparability as a Defense Against Abliteration](https://arxiv.org/abs/2611.28314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instant Weight-Space Consolidation for Long-Term Memory in LLMs](https://arxiv.org/abs/2611.20759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instruction Finetuning DeepSeek-R1-8B Model Using LoRA and NEFTune](https://arxiv.org/abs/2606.10392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Repository Mining with Privacy-Aware Machine Unlearning Models](https://doi.org/10.2991/978-94-6239-907-5_29) | 2026 | Advances in Intelligent Systems Research | — | — | Metadata verified | metadata_api |
 | [Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning](https://arxiv.org/abs/2605.17774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable sparse fine-tuning with TopKLoRA enables faithful circuit discovery](https://arxiv.org/abs/2610.32866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intervene or Trust CLIP? Competence-Gated Adaptation for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2611.28104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,25 +202,5 @@
 | [Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs](https://arxiv.org/abs/2602.03493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lee-Program:基于 53 类模型与十个专项模型的音乐源分离研究](https://doi.org/10.5281/zenodo.25293429) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://doi.org/10.1145/3767308.3835877) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning](https://arxiv.org/abs/2612.39602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning](https://arxiv.org/abs/2612.39602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Let Triggers Control: Frequency-Aware Dropout for Effective Token Control](https://arxiv.org/abs/2603.27199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Generative AI for Enhancing Domain-Driven Software Design](https://doi.org/10.60643/urai.v2024p41) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Image Editing Foundation Models for Data-Efficient CT Metal Artifact Reduction](https://arxiv.org/abs/2604.05934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging LLMs for Multi-File DSL Code Generation: An Industrial Case Study](https://arxiv.org/abs/2604.24678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Representation Learning](https://arxiv.org/abs/2604.10780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LIELLA: Private Edge Adaptation with Photonic Weight Streams](https://arxiv.org/abs/2611.29343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifelong Learning in Vision-Language Models: Enhanced EWC with Cross-Modal Knowledge Retention](https://arxiv.org/abs/2605.12789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Adaptation of EEG Foundation Models for Stroke Motor Imagery Decoding: Domain Shift and Subject-Level Robustness](https://arxiv.org/abs/2609.00282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding](https://arxiv.org/abs/2609.02187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Multimodal LLM-Enabled Cost-Effective Defect Grading of Power Transmission Equipment](https://arxiv.org/abs/2605.28822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR](https://arxiv.org/abs/2612.10578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LILAC: Layer-Wise Independent LoRAs and Cascaded Conditioning for Multi-Concept Customization of Diffusion Models](https://arxiv.org/abs/2607.04801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limits of n-gram Style Control for LLMs via Logit-Space Injection](https://arxiv.org/abs/2601.16224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiMoDE: Rethinking Lifelong Robot Manipulation from a Mixture-of-Dynamic-Experts Perspective](https://doi.org/10.1109/lra.2026.3733537) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LIRA: A More Interpretable Dynamic Loss-Informed Rank Allocation for Low-Rank Adaptation](https://arxiv.org/abs/2611.04239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiT: Towards Efficient Training for Continual Learning Intelligence](https://arxiv.org/abs/2611.41224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM2R: From Large Language Models to 3D Reassemblers](https://arxiv.org/abs/2610.18604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM4RTL: Tool-Assisted LLM for RTL Generation](https://arxiv.org/abs/2606.15500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM attribution analysis across different fine-tuning strategies and model scales for automated code compliance](https://arxiv.org/abs/2604.15589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Based Assistant for Dog Care Guidance](https://arxiv.org/abs/2611.29286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Based FORM Code Generation with Verification-Driven Fine-Tuning](https://arxiv.org/abs/2609.23367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

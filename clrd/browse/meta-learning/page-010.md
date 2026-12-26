@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations](https://arxiv.org/abs/2511.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TradingGroup: A Multi-Agent Trading System with Self-Reflection and Data-Synthesis](https://arxiv.org/abs/2508.17565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://doi.org/10.69997/sct.185977) | 2025 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UMC: Unified Resilient Controller for Legged Robots with Joint Malfunctions](https://arxiv.org/abs/2502.03035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertain Multi-Objective Recommendation via Orthogonal Meta-Learning Enhanced Bayesian Optimization](https://arxiv.org/abs/2502.13180) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Multimodal Fusion for Oral Lesion Classification](https://arxiv.org/abs/2511.12268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs](https://doi.org/10.1145/3696410.3714818) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Multi-Attention Meta Transformer for Rotating Machinery Fault Diagnosis](https://arxiv.org/abs/2509.09251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling Malware Patterns: A Self-analysis Perspective](https://arxiv.org/abs/2501.06071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VaxPulse: Active Global Vaccine Infodemic Risk Assessment](https://arxiv.org/abs/2507.04222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Model Selection using Feature Importance Clusters in Fairness-Performance Similarity Optimized Space](https://arxiv.org/abs/2510.22209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Do Temporal Graph Learning Models Learn?](https://arxiv.org/abs/2510.09416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding](https://arxiv.org/abs/2505.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World Models in Artificial Intelligence: Sensing, Learning, and Reasoning Like a Child](https://arxiv.org/abs/2503.15168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You can monitor your hydration level using your smartphone camera](https://doi.org/10.1109/tim.2025.3584508) | 2025 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://doi.org/10.1109/issre66568.2025.00018) | 2025 | IEEE 36th International Symposium on Software Reliability Engineering (ISSRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Visual Deepfake Detection: Can AI Predict and Prevent Fake Content Before It&#x27;s Created?](https://doi.org/10.1561/2000000136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero to Autonomy in Real-Time: Online Adaptation of Dynamics in Unstructured Environments](https://arxiv.org/abs/2509.12516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Sequential Recommendation on Temporal Proximities with Contrastive Learning and Self-Attention](https://arxiv.org/abs/2402.09784) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Neuromorphic Memristor closely Emulates Multiple Synaptic Mechanisms for Energy Efficient Neural Networks](https://doi.org/10.1038/s41467-024-51093-3) | 2024 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SketchAnimator: Animate Sketch via Motion Customization of Text-to-Video Diffusion Models](https://doi.org/10.1109/vcip63160.2024.10849934) | 2024 | IEEE International Conference on Visual Communications and Image Processing (VCIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Solving the Clustering Reasoning Problems by Modeling a Deep-Learning-Based Probabilistic Model](https://arxiv.org/abs/2403.03173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SOPHON: Non-Fine-Tunable Learning to Restrain Task Transferability For Pre-trained Models](https://doi.org/10.1109/sp54263.2024.00234) | 2024 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Squeezing Lemons with Hammers: An Evaluation of AutoML and Tabular Deep Learning for Data-Scarce Classification Applications](https://arxiv.org/abs/2405.07662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stackelberg Meta-Learning Based Shared Control for Assistive Driving](https://arxiv.org/abs/2403.10736) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stacking for Probabilistic Short-term Load Forecasting](https://arxiv.org/abs/2406.10718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Approximation with Delayed Updates: Finite-Time Rates under Markovian Sampling](https://arxiv.org/abs/2402.11800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Knowledge-Driven Meta-Learning for Task Offloading in Vehicular Networks with Integrated Communications, Sensing and Computing](https://doi.org/10.1016/j.jiixd.2024.02.005) | 2024 | Journal of Information and Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sup3r: A Semi-Supervised Algorithm for increasing Sparsity, Stability, and Separability in Hierarchy Of Time-Surfaces architectures](https://arxiv.org/abs/2404.12402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survival modeling using deep learning, machine learning and statistical methods: A comparative analysis for predicting mortality after hospital admission](https://arxiv.org/abs/2403.06999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [System-Aware Neural ODE Processes for Few-Shot Bayesian Optimization](https://arxiv.org/abs/2406.02352) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Talking to Machines: do you read me?](https://arxiv.org/abs/2407.02354) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Cross-Attention for Dynamic Embedding and Tokenization of Multimodal Electronic Health Records](https://arxiv.org/abs/2403.04012) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://doi.org/10.14778/3665844.3665863) | 2024 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [The Interplay of Learning, Analytics, and Artificial Intelligence in Education: A Vision for Hybrid Intelligence](https://doi.org/10.1111/bjet.13514) | 2024 | British Journal of Educational Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Bayesian Data Selection](https://arxiv.org/abs/2406.12560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Graph Contrastive Learning: A Survey and Beyond](https://arxiv.org/abs/2405.11868) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust and Interpretable EMG-based Hand Gesture Recognition using Deep Metric Meta Learning](https://arxiv.org/abs/2404.15360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust Physical-world Backdoor Attacks on Lane Detection](https://doi.org/10.1145/3664647.3680766) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

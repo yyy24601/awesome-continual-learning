@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://doi.org/10.1016/j.eswa.2026.132421) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation](https://doi.org/10.1007/s11042-026-21994-0) | 2026 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -29,6 +30,7 @@
 | [3D Cell Morphology--Clinical Text Contrastive Learning with Voxel Swin Transformer and Finding Encoder Domain-Adaptation](https://arxiv.org/abs/2611.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Shape Recovery of Human-Made Space Objects from Light Curves with Image Denoisers as Priors](https://arxiv.org/abs/2611.33520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [4DMulti: automated multicomponent identification at complex material interfaces](https://arxiv.org/abs/2609.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [54 DiffuSAM: diffusion-based prompt-free SAM2 for few-shot and source-free medical image segmentation](https://doi.org/10.1136/bmjdh-2026-aimed.54) | 2026 | 54 DiffuSAM: diffusion-based prompt-free SAM2 for few-shot and source-free medical image segmentation | — | — | Metadata verified | metadata_api |
 | [A${}^2$BM: Alignment-Aware Bridge Matching for Image-to-Image Translation](https://arxiv.org/abs/2607.16294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation](https://arxiv.org/abs/2611.40119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated Algorithm for Sparse Regularized Partial Optimal Transport](https://arxiv.org/abs/2609.40075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,6 +109,7 @@
 | [An Expectation-Maximization Algorithm for Domain Adaptation in Gaussian Causal Models](https://arxiv.org/abs/2601.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Exploration-Analysis-Disambiguation Reasoning Framework for Word Sense Disambiguation with Low-Parameter LLMs](https://doi.org/10.63317/3oun2fvikwt5) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ANN-Driven Electro-Thermal Degradation Prediction of Electric Vehicle Lithium-Ion Battery Packs Under High C-Rate Fast Charging](https://doi.org/10.3390/batteries12120551) | 2026 | Batteries | — | — | Metadata verified | metadata_api |
+| [Annual County-Level Irrigation Water Use Estimates for the Conterminous United States (2001–2013) and GMM–QDANN Model Code](https://doi.org/10.57760/sciencedb.01g8o) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [Annular liquid jets: exact constraint absorption and finite-time loss of global admissibility](https://doi.org/10.1063/5.0355839) | 2026 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Underexplored Frontier: Large Language Models for Rare Disease Patient Education and Communication -- A scoping review](https://doi.org/10.1109/ichi69079.2026.00254) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Unsupervised Tensor-Based Domain Alignment](https://arxiv.org/abs/2601.18564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,6 +187,7 @@
 | [Beyond Static Tools: Test-Time Tool Evolution for Scientific Reasoning](https://arxiv.org/abs/2601.07641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Templates: Revisiting Zero-Shot Remote Sensing through Meta-Prompting](https://arxiv.org/abs/2606.20702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Text: LLM-Based Dimensional Emotion Evaluation in Multimodal Dialogue](https://arxiv.org/abs/2609.39072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the training data: domain adaptation and generalization in autonomous driving](https://doi.org/10.3217/9ap2b-53w77) | 2026 | TUGraz OPEN Library (Graz University of Technology) | — | — | Metadata verified | metadata_api |
 | [Beyond Wasserstein Proximity: Finding Better Transfer Sources](https://arxiv.org/abs/2610.35314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIFROST: Bridging Invariant Feature Representation for Observation-space Sim2Real Transfer](https://arxiv.org/abs/2607.01410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +200,7 @@
 | [Brain-Token Learning: Microstate-Based Tokenization and Multi-Scale Interaction for Long-Horizon EEG Sequence Modeling](https://arxiv.org/abs/2609.24324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brexit Means Brexit: Selection Bias, Echo Chambers, and Entrenched Opinion on Reddit](https://arxiv.org/abs/2603.07509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Leaf and Canopy Spectra for Mangrove Health Assessment Through Physics-Guided Unsupervised Domain Adaptation](https://doi.org/10.5281/zenodo.23755869) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging the Applicator Gap with Data-Doping:Dual-Domain Learning for Precise Bladder Segmentation in CT-Guided Brachytherapy](https://arxiv.org/abs/2601.20302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Domain Divide: Supervised vs. Zero-Shot Clinical Section Segmentation from MIMIC-III to Obstetrics](https://doi.org/10.63317/4ktoypuohtci) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the Generalization Gap in Adverse Weather Segmentation: A Training Recipe Perspective](https://arxiv.org/abs/2605.27962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Knowledge-Action Gap by Evaluating LLMs in Dynamic Dental Clinical Scenarios](https://arxiv.org/abs/2601.12974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Reality Gap in Digital Twins with Context-Aware, Physics-Guided Deep Learning](https://doi.org/10.1061/jccee5.cpeng-7024) | 2026 | Journal of Computing in Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building and Evaluating a Synthetic Bengali Speech Resource for Telecom Customer Care](https://arxiv.org/abs/2608.20346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADonatello: Towards Real-World Multi-Part 3D CAD Reconstruction](https://arxiv.org/abs/2610.33575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

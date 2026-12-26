@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UrbanMoE: A Sparse Multi-Modal Mixture-of-Experts Framework for Multi-Task Urban Region Profiling](https://doi.org/10.1145/3774904.3792701) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.20910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion](https://arxiv.org/abs/2611.27063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads](https://arxiv.org/abs/2611.25905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation-weighted radial expert fusion for structured completion of moving-charge blast peak-overpressure fields](https://doi.org/10.1016/j.rineng.2026.114804) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
+| [Value-and-Structure Alignment for Routing-Consistent Quantization of Mixture-of-Experts Models](https://arxiv.org/abs/2606.05688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Proximal Policy Optimization](https://arxiv.org/abs/2606.08032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Varying-coefficient mixture of experts model for dynamic heterogeneous populations: application to mouse cortical development](https://arxiv.org/abs/2601.01699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals](https://arxiv.org/abs/2605.18837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VECTOR-Drive: Tightly Coupled Vision-Language and Trajectory Expert Routing for End-to-End Autonomous Driving](https://arxiv.org/abs/2605.08830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VersaVogue: Visual Expert Orchestration and Preference Alignment for Unified Fashion Synthesis](https://doi.org/10.1145/3767308.3835149) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VersorC MoE: Modular Local and Distributed Mixture-of-Experts Inference Engine](https://doi.org/10.5281/zenodo.25263133) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [VESPO: Variational Sequence-Level Soft Policy Optimization for Stable Off-Policy LLM Training](https://arxiv.org/abs/2602.10693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -37,6 +47,7 @@
 | [What can artificial intelligence learn from biological nervous systems to achieve greater efficiency, adaptability and robustness?](https://doi.org/10.3389/frai.2026.1964185) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [What Compact MoE Models Reveal About Coding Harnesses](https://arxiv.org/abs/2611.38385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What MoE Routing Controls: Causal Interventions on Expert Trajectories](https://arxiv.org/abs/2611.22120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the Agent Does, What the Agent Says: Compute Cost as a Third Trace - A Falsifiable Protocol for Detecting Undisclosed Actions by AI Agents](https://doi.org/10.5281/zenodo.25569034) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [What to Measure When Allocating Precision in MoE Models](https://arxiv.org/abs/2612.20436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What to Protect When You Quantize a Mixture of Experts: Pricing the Router-Preservation Instinct Across Nine MoE Families](https://arxiv.org/abs/2612.13752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility](https://arxiv.org/abs/2607.09503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

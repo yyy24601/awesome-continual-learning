@@ -67,6 +67,7 @@
 | [TorchMorph: CUDA-accelerated Morphological Transforms](https://doi.org/10.1016/j.patrec.2026.11.008) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ARTEMIS: Adaptive Representations for Treatment Effect estimation using Mutual Information in Siamese networks](https://doi.org/10.1016/j.knosys.2026.117549) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [A Segmentation-Guided Feature Alignment and Fusion Network for Glioma IDH Genotyping](https://doi.org/10.1109/jbhi.2026.3691144) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
 | [Bidirectional Adaptive Transformers for Multimodal Anomaly Detection](https://doi.org/10.1016/j.eswa.2026.132129) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -144,7 +145,7 @@
 | [Algorithmic Optimal Transport for Time Series and Dynamical Systems: Sharp Interaction Thresholds, Predictive Kernels, and Sampling Limits](https://doi.org/10.3390/e28121358) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
 | [A lightweight lychee detection network for orchard harvesting robots via ODConv and spatial feature restoration](https://doi.org/10.1038/s41598-026-84713-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Align3D-AD: Cross-Modal Feature Alignment and Dual-Prompt Learning for Zero-shot 3D Anomaly Detection](https://arxiv.org/abs/2605.05850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Aligning Human Sense: Calibrated Distributional Reward Learning for Video Generation](https://arxiv.org/abs/2608.21425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning One-Step Generative Models with Reward-Weighted Transport Distillation](https://arxiv.org/abs/2609.30840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Sentence Embeddings to Human Concepts via Sparse Autoencoders](https://arxiv.org/abs/2607.00023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation](https://arxiv.org/abs/2610.42031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Phase-Space Inclusive Figure of Merit Based in Optimal Transport for Validating Monte Carlo Reweightings](https://arxiv.org/abs/2609.30418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximating Measures on Function Spaces: Transport and Truncation](https://arxiv.org/abs/2609.17802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approximation and computation of the geodesic Sinkhorn distance](https://arxiv.org/abs/2610.02007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

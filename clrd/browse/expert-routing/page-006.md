@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fool&#x27;s Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models](https://arxiv.org/abs/2608.17202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](https://arxiv.org/abs/2612.28978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation](https://arxiv.org/abs/2603.15169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecasting the Emergence and Evolution of Crash Hotspots: A Unified Deep Learning Framework for Proactive Traffic Safety](https://arxiv.org/abs/2607.24168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FourierMoE: Fourier Mixture-of-Experts Adaptation of Large Language Models](https://arxiv.org/abs/2604.01762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Four Years of Large Language Models: From ChatGPT to the Riemann Hypothesis — Architectures, Capabilities, and Societal Impact, 2022–2026](https://doi.org/10.5281/zenodo.24726868) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FPED: A Functional-Network Prior-Guided Mixture-of-Experts Framework for Interpretable Brain Decoding](https://arxiv.org/abs/2605.19279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +118,7 @@
 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEBATRON: A Hebrew-Specialized Open-Weight Mixture-of-Experts Language Model](https://arxiv.org/abs/2605.11255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates](https://arxiv.org/abs/2612.16354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Helix-MoE: Efficient Distributed MoE Serving via Expert Pool and Adaptive Load Balancing](https://doi.org/10.21203/rs.3.rs-11926708/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Hellinger Multimodal Variational Autoencoders](https://arxiv.org/abs/2601.06572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [&quot;Hello, I&#x27;m Delivering. Let Me Pass By&quot;: Navigating Public Pathways with Walk-along with Robots in Crowded City Streets](https://doi.org/10.5555/3721488.3721526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HELLoRA: Hot Experts Layer-Level Low-Rank Adaptation for Mixture-of-Experts Models](https://arxiv.org/abs/2605.18795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +173,7 @@
 | [Identification of piecewise affine systems via deep mixture of experts](https://doi.org/10.1016/j.apm.2026.117082) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | metadata_api |
 | [Identity-Preserving Text-to-Video Generation via Agentic Enhancement and Semantic Repair](https://doi.org/10.1145/3767308.3837688) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [iLENS: Interpretable LLM-Guided Mixture-of-Experts for Neuroimaging Survival Analysis](https://arxiv.org/abs/2607.08778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](https://arxiv.org/abs/2612.30364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](https://arxiv.org/abs/2612.30364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Image classification via a quantum-inspired strategy involving a mixture of experts](https://arxiv.org/abs/2607.07754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMA-MoE: An Interpretable Modality-Aware Mixture-of-Experts Framework for Characterizing the Neurobiological Signatures of Binge Eating Disorder](https://arxiv.org/abs/2604.17028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMEX-FND: A Traceable Interaction-Aware Mixture-of-Experts Framework for Multimodal Fake News Detection](https://arxiv.org/abs/2609.29610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,7 +194,7 @@
 | [InfiniteDance: Scalable 3D Dance Generation Towards in-the-wild Generalization](https://arxiv.org/abs/2603.13375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoPsych-MoE: An Information-Theoretic Case-Based Reasoning Mixture-of-Experts Framework for Mental Health Detection](https://aisel.aisnet.org/icis2026/social/social/3) | 2026 | AIS Electronic Library (AISeL) | — | — | Metadata verified | metadata_api |
-| [Information-Condensed EEG Representations for Open-World Auditory Attention Decoding](https://arxiv.org/abs/2612.36856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Condensed EEG Representations for Open-World Auditory Attention Decoding](https://arxiv.org/abs/2612.36856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [$\infty$-MoE: Generalizing Mixture of Experts to Infinite Experts](https://arxiv.org/abs/2601.17680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Place Tokenizer Expansion for Pre-trained LLMs](https://arxiv.org/abs/2607.15232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Insect-inspired Distributed Reinforcement Learning for Active Flow Control](https://arxiv.org/abs/2611.40075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +202,5 @@
 | [Integrating images and genomics for multi-modal cancer survival analysis via mixture of experts](https://doi.org/10.1016/j.inffus.2025.103521) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [INTELLECT-4: Technical Report](https://arxiv.org/abs/2612.35428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Water Quality Assessment for Drinking and Irrigation Using Explainable Mixture of Experts](https://doi.org/10.21203/rs.3.rs-10035392/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Intent‐Aware Local Citation Recommendation: Modeling Citation Intent via Disentanglement and Routing in Global Heterogeneous Graphs](https://doi.org/10.1002/pra2.70052) | 2026 | Proceedings of the Association for Information Science and Technology | — | — | Metadata verified | metadata_api |
 | [Interactive Evidence Resolution for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.09731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Interconnecting Regional QKD Networks: Hybrid Key Delivery Across Quantum Domains](https://doi.org/10.1109/tqe.2026.3728800) | 2026 | IEEE Transactions on Quantum Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Interpretability Is Not Just a Tax: Sparsity and Diversity Yield Legible and Composable Reward Experts for Personalization](https://arxiv.org/abs/2606.04284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction](https://arxiv.org/abs/2612.06379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable and sensor-position-informed flow monitoring in supersonic inlets via wavelet-enhanced mixture of experts](https://doi.org/10.1016/j.flowmeasinst.2026.103494) | 2026 | Flow Measurement and Instrumentation | — | — | Metadata verified | metadata_api |
-| [Intrinsic Selection and Particle Resampling for Inference-Time Scaling Beyond Domain Verifiability](https://arxiv.org/abs/2606.08850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iPay: Integrated Payment Action Recognition via Multimodal Networks and Adaptive Spatial Prior Learning](https://arxiv.org/abs/2605.10732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

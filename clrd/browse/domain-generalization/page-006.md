@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking the Role of LLMs in Time Series Forecasting](https://arxiv.org/abs/2602.14744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Time Series Domain Generalization via Structure-Stratified Calibration](https://arxiv.org/abs/2603.02756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)](https://arxiv.org/abs/2611.31921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Retrieval-Based Cross-Domain Generalization in Optical Networks via Global Features](https://doi.org/10.1109/icton71309.2026.11705298) | 2026 | 26th International Conference on Transparent Optical Networks (ICTON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback](https://arxiv.org/abs/2603.08561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Integration of Image and Metadata for DICOM Series Classification: Cross-Attention and Dictionary Learning](https://arxiv.org/abs/2602.23833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting LLM Adaptation for 3D CT Report Generation: A Study of Scaling and Diagnostic Priors](https://arxiv.org/abs/2606.17213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning](https://arxiv.org/abs/2612.17732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception](https://arxiv.org/abs/2612.38470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust Domain Generalization under Divergent Marginal and Conditional Distributions](https://arxiv.org/abs/2602.02015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models](https://arxiv.org/abs/2612.22626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts](https://arxiv.org/abs/2612.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -186,21 +197,10 @@
 | [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Bounds for Out-of-Distribution Unitary Learning](https://arxiv.org/abs/2610.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation Design Determines Measured Performance: Out-of-Distribution Generalization and the Limits of Clinical Translation in hERG Cardiotoxicity Prediction for Veterinary Drugs](https://doi.org/10.5626/jok.2026.53.12.1529) | 2026 | Journal of KIISE | — | — | Metadata verified | metadata_api |
 | [Value-order Decomposition for Generalist Anomaly Detection](https://arxiv.org/abs/2606.14475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VersusQ: Pairwise Margin Reasoning for Generalizable Video Quality Assessment](https://arxiv.org/abs/2605.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VesselSim: learning 3D blood vessel segmentation without expert annotations](https://arxiv.org/abs/2605.26277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VFM$^{4}$SDG: Unveiling the Power of VFMs for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2604.21502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](https://arxiv.org/abs/2606.16140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video World Models Need Predictable Latents](https://arxiv.org/abs/2610.34663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViewDreamer: A Robot World Model beyond Fixed Camera Setups](https://arxiv.org/abs/2611.26981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI](https://doi.org/10.34133/icomputing.1851) | 2026 | Intelligent Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Vision-only motion forecasting for unstructured indian traffic using class-wise ensemble LSTM and explainable AI](https://doi.org/10.1016/j.trip.2026.102425) | 2026 | Transportation Research Interdisciplinary Perspectives | — | — | Metadata verified | metadata_api |
-| [VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation](https://arxiv.org/abs/2608.25872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [V-JEPA Policy: Building Effective World-Action Models on Predictive Visual Latents](https://arxiv.org/abs/2609.37250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation](https://arxiv.org/abs/2612.21345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [VMSpec: A Decompiler-based Approach against Virtual Machine Obfuscation](https://arxiv.org/abs/2610.29566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VSRo-200: A Romanian Visual Speech Recognition Dataset for Studying Supervision and Multimodal Robustness](https://arxiv.org/abs/2607.08112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Watching Movies Like a Human: Egocentric Emotion Understanding for Embodied Companions](https://arxiv.org/abs/2604.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wave2Body: Rethinking mmWave Human Pose Estimation as Radar-to-Body Token Translation](https://arxiv.org/abs/2607.18875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WaveRNet: Wavelet-Guided Frequency Learning for Multi-Source Domain-Generalized Retinal Vessel Segmentation](https://arxiv.org/abs/2601.05942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weakly Supervised Concept Learning for Object-centric Visual Reasoning](https://arxiv.org/abs/2605.08201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

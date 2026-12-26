@@ -36,7 +36,7 @@
 | [Impact of Gaia-Sausage-Enceladus merger revealed by a single cosmic clock: thick-to-thin disc transition, gas disc shrinking and bar formation](https://arxiv.org/abs/2610.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Variational Rejection Sampling](https://arxiv.org/abs/2606.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Analysis of Stein Variational Gradient Descent](https://arxiv.org/abs/2612.41400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Analysis of Stein Variational Gradient Descent](https://arxiv.org/abs/2612.41400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Indirect Variational Inference: Applications to Earnings Dynamics](https://arxiv.org/abs/2607.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,6 +87,7 @@
 | [Modular Bayesian Foundation Models: Bayesian time series encoders for OOD detection, routing and forecasting](https://arxiv.org/abs/2610.39043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monotonic Gaussian Process Driven Risk-Aware Optimization for Data Planning](https://doi.org/10.21872/annual2026_16760) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Morphology‐Controlled Physical Stochasticity in SiO x Nanorod Memristors for Uncertainty‐Aware Bayesian Neural Networks](https://doi.org/10.1002/sstr.70668) | 2026 | Small Structures | — | — | Metadata verified | metadata_api |
 | [Morpho-VITS: Variational Inference with Morphological Modeling for End-to-End Speech Synthesis of a Tonal Bantu Language](https://arxiv.org/abs/2609.24310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPL-HMC: A Tunable Parameterized Leapfrog Framework for Robust Hamiltonian Monte Carlo](https://arxiv.org/abs/2602.14061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multifidelity variational inference for derivative-free PDE-constrained inverse problems](https://arxiv.org/abs/2610.37359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem](https://arxiv.org/abs/2611.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stein Variational Uncertainty-Adaptive Model Predictive Control](https://arxiv.org/abs/2604.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepwise Variational Inference with Vine Copulas](https://arxiv.org/abs/2603.22959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Deep Learning: A Probabilistic Framework for Modeling Uncertainty in Structured Temporal Data](https://arxiv.org/abs/2601.05227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

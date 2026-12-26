@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach](https://arxiv.org/abs/2608.18017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAST-CKT: Chaos-Aware Spatio-Temporal and Cross-City Knowledge Transfer for Traffic Flow Prediction](https://arxiv.org/abs/2602.05133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2026 | AgriEngineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CBR-to-SQL: Rethinking Retrieval-based Text-to-SQL using Case-based Reasoning in the Healthcare Domain](https://arxiv.org/abs/2603.05569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,6 +161,7 @@
 | [LLMs as annotators of credibility assessment in Danish asylum decisions: evaluating classification performance and errors beyond aggregated metrics](https://arxiv.org/abs/2605.13412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local-Global Prompt Learning via Sparse Optimal Transport](https://arxiv.org/abs/2603.08347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LUMIR: an LLM-Driven Unified Agent Framework for Multi-task Infrared Spectroscopy Reasoning](https://doi.org/10.1016/j.aca.2025.344857) | 2026 | Analytica Chimica Acta | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Luévara III - The Geometry of Hidden Pairings: A Unified Mathematical Framework for Universal Data Representation, Selective Machine Learning, Sharp Operator Error Bounds, and Diophantine Scaling Laws in Mathematical Physics](https://doi.org/10.5281/zenodo.25609004) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [M2WLLM: Multi-Modal Multi-Task Ultra-Short-term Wind Power Prediction Algorithm Based on Large Language Model](https://doi.org/10.1016/j.inffus.2025.103541) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning to Foundation Models: Artificial Intelligence for Nanophotonic Modeling and Scientific Discovery](https://arxiv.org/abs/2608.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAML-KT: Addressing Cold Start Problem in Knowledge Tracing for New Students via Few-Shot Model-Agnostic Meta Learning](https://arxiv.org/abs/2603.00137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointRFT: Explicit Reinforcement Fine-tuning for Point Cloud Few-shot Learning](https://doi.org/10.1109/icme66108.2026.11790900) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Practical Insights into Semi-Supervised Object Detection Approaches](https://arxiv.org/abs/2601.13380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting how model propensities generalize out of distribution](https://arxiv.org/abs/2610.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Intermittent Job Failure Categories for Diagnosis Using Few-Shot Fine-Tuned Language Models](https://doi.org/10.1145/3803437.3805224) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

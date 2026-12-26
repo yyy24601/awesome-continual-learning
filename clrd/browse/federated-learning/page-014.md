@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fluid Antenna Enabled Over-the-Air Federated Learning: Joint Optimization of Positioning, Beamforming, and User Selection](https://arxiv.org/abs/2503.00011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FNBench: Benchmarking Robust Federated Learning against Noisy Labels](https://arxiv.org/abs/2505.06684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forgetting Any Data at Any Time: A Theoretically Certified Unlearning Framework for Vertical Federated Learning](https://arxiv.org/abs/2502.17081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRAIN to Train: A Fast-and-Reliable Solution for Decentralized Federated Learning](https://arxiv.org/abs/2505.04223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Centralized to Decentralized Federated Learning: Theoretical Insights, Privacy Preservation, and Robustness Challenges](https://arxiv.org/abs/2503.07505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Local Patterns to Global Understanding: Cross-Stock Trend Integration for Enhanced Predictive Modeling](https://arxiv.org/abs/2505.16573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Models to Network Topologies: A Topology Inference Attack in Decentralized Federated Learning](https://arxiv.org/abs/2501.03119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSSUAVL: A Discriminative Framework using Vision Models for Federated Self-Supervised Audio and Image Understanding](https://arxiv.org/abs/2504.09516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FTA-FTL: A Fine-Tuned Aggregation Federated Transfer Learning Scheme for Lithology Microscopic Image Classification](https://arxiv.org/abs/2501.03349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fundamental Limits of Hierarchical Secure Aggregation with Cyclic User Association](https://arxiv.org/abs/2503.04564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [RIFLES: Resource-effIcient Federated LEarning via Scheduling](https://arxiv.org/abs/2505.13169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiM: Record, Improve and Maintain Physical Well-being using Federated Learning](https://arxiv.org/abs/2505.06384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoadFed: A Multimodal Federated Learning System for Improving Road Safety](https://arxiv.org/abs/2502.09978) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Learning in Unreliable Wireless Networks: A Client Selection Approach](https://arxiv.org/abs/2502.17260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Learning on Edge Devices with Domain Heterogeneity](https://arxiv.org/abs/2505.10128) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Learning with Confidence-Weighted Filtering and GAN-Based Completion under Noisy and Incomplete Data](https://arxiv.org/abs/2505.09733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Learning with Global Sensitivity Estimation for Financial Risk Management](https://arxiv.org/abs/2502.17694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Personalised Mean Estimation for the Gaussian Mixture Model](https://arxiv.org/abs/2504.19955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Knowledge Distillation in Federated Learning: Counteracting Backdoor Attacks](https://arxiv.org/abs/2502.00587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Over-the-Air Computation with Type-Based Multiple Access](https://arxiv.org/abs/2502.19014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

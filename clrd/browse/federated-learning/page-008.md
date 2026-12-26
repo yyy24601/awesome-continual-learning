@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Patterns to Policy: A Scoping Review Based on Bibliometric Analysis (ScoRBA) of Intelligent and Secure Smart Hospital Ecosystems](https://arxiv.org/abs/2603.30004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems](https://doi.org/10.38124/ijisrt/26may1651) | 2026 | International Journal of Innovative Science and Research Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://doi.org/10.1145/3767308.3835464) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fundamental Limits of Information-Theoretic Secure Aggregation with User Dropouts in Federated Learning](https://arxiv.org/abs/2610.25743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusedSpaceFed: Enhanced Federated Learning Through Dual-Space Data Fusion](https://arxiv.org/abs/2612.10635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FUSE: Fairness-aware Update Screening against Byzantine Exploitation in $q$-Fair Federated Learning](https://arxiv.org/abs/2610.20264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Modeling Quantum Federated Autoencoder for Anomaly Detection in IoT Networks](https://doi.org/10.1109/icoin68469.2026.11480492) | 2026 | 40th International Conference on Information Networking (ICOIN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Poisoning Against Federated Model Adaptation with Chain of Bit-Flips](https://arxiv.org/abs/2606.09548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modulated learning for private and distributed regression with just a single sample per client device](https://arxiv.org/abs/2605.07233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Enhanced Federated Learning for Spatiotemporal Prediction](https://arxiv.org/abs/2606.10499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mohawk Nexus: A Claim-Bounded Open-Source Stack for Verifiable Federated Learning and Distributed Inference](https://doi.org/10.5281/zenodo.25542279) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Monotonicity Under Federated Aggregation: Measuring, Enforcing and Auditing Domain Constraints](https://arxiv.org/abs/2611.41279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

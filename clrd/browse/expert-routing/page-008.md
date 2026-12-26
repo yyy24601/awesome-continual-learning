@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixture-of-Expert Blocks Contain Strong Hallucination Detection Signals](https://arxiv.org/abs/2608.17687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture of experts architectures for machine learning interatomic potentials](https://doi.org/10.1038/s44387-026-00144-9) | 2026 | npj Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Experts Architecture with Dynamic Routing and Load Balancing for Scalable Multi-Task Deep Learning Across Heterogeneous Vision and Language Tasks](https://doi.org/10.47392/irjaeh.2026.0799) | 2026 | International Research Journal on Advanced Engineering Hub (IRJAEH) | — | — | Metadata verified | metadata_api |
+| [Mixture-of-Experts as Soft Clustering: A Dual Jacobian-PCA Spectral Geometry Perspective](https://arxiv.org/abs/2601.11616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Experts-based Entropy Model for Learned Image Compression](https://doi.org/10.1109/icip61757.2026.11629927) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Experts-Based Semantic Communication for Secure Artificial Intelligence of Things](https://doi.org/10.1109/tvt.2025.3599157) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | metadata_api |
 | [Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device](https://arxiv.org/abs/2607.06084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Experts Diffusion Models for Adaptive Massive MIMO Channel Estimation via Variational Bayesian Inference](https://doi.org/10.1109/jstsp.2026.3749773) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixture of Experts-Enabled Parallel Scheduling and Processing for Vehicular Generative AI Services](https://doi.org/10.1109/tccn.2025.3571753) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | metadata_api |
@@ -114,6 +120,7 @@
 | [Move on Muon : A Hamiltonian probability gradient flow perspective of Muon optimizer](https://arxiv.org/abs/2605.23871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving the Safety Barrier: Dynamic Routing Adaptive Alignment Against White-Box Attacks](https://arxiv.org/abs/2608.02674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MP-MoE: Matrix Profile-Guided Mixture of Experts for Precipitation Forecasting](https://doi.org/10.1109/icce70609.2026.11658398) | 2026 | Eleventh International Conference on Communications and Electronics (ICCE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MS-DTFEDNet: A multi-source dynamic time-frequency expert disentanglement network for cross-speed motor bearing fault diagnosis](https://doi.org/10.1177/16878132261510005) | 2026 | Advances in Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [MS-MambaNet: A Multi-Scale State Space Network for Few-Shot Hyperspectral Image Classification](https://doi.org/10.3390/rs18244336) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
 | [M\textsuperscript{4}Fuse: Lightweight State-Space MoE with a Cross-Scale Gating Bridge for Brain Tumor Segmentation](https://arxiv.org/abs/2605.02444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-MAD: Multi-Task Learners are Effective Medical Anomaly Detectors](https://arxiv.org/abs/2605.05891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [On Bayesian Softmax-Gated Mixture-of-Experts Models](https://arxiv.org/abs/2604.20551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.23865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Bit of Superposition: What Quiet MLP Neurons Carry, and Why Models Need It](https://doi.org/10.5281/zenodo.25156394) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [One Flipped Bit in a Satellite Mixture-of-Experts Accelerator: INT4 Weights Tolerate It, bf16 Exponents Do Not](https://doi.org/10.5281/zenodo.25420881) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon](https://arxiv.org/abs/2611.29092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection](https://arxiv.org/abs/2612.07101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One Query, Many Scales: Sparse Mixture-of-Experts for Efficient Hierarchical Cross-View Geo-Localization](https://arxiv.org/abs/2608.01060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink](https://arxiv.org/abs/2611.13188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneVoice: One Model, Triple Scenarios-Towards Unified Zero-shot Voice Conversion](https://arxiv.org/abs/2601.18094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](https://arxiv.org/abs/2608.30320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

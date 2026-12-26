@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MemSFT: Mitigating Alignment Tax with an External Parametric Memory](https://arxiv.org/abs/2607.25614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MEOW: Medical Open-World Interactive Segmentation](https://arxiv.org/abs/2611.13935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MePo++: Unifying Representation Refinement and Reconciliation for General Continual Learning](https://arxiv.org/abs/2609.05075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Merge-Based Vocabulary Extension Stalls at the Pre-Tokenizer: An English-Preserving Repair for Nepali, Tested in Continued Pretraining](https://arxiv.org/abs/2610.33016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Meta-Amortized Cognitive Modeling](https://arxiv.org/abs/2611.31914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction](https://arxiv.org/abs/2608.06253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Metacognitive Unison Self-Evolution](https://arxiv.org/abs/2611.38731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis](https://arxiv.org/abs/2603.23580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Metaplasticity as adaptive gradient preconditioning for incremental learning](https://arxiv.org/abs/2608.14634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes](https://doi.org/10.1007/978-3-032-37429-5_17) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [MI$^2$DAS: A Multi-Layer Intrusion Detection Framework with Incremental Learning for Securing Industrial IoT Networks](https://doi.org/10.5220/0014650100004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Microfitting: Continual Learning via Cached Test-Time Training](https://arxiv.org/abs/2611.20258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MicroQonv: Reshaping Convolution Tensors for Efficient Microscaling in Training and Inference](https://arxiv.org/abs/2609.28358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MIITA: Memory-Induced Inference-Time Adaptation for Continual Learning with Small Language Models](https://arxiv.org/abs/2607.22556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -18,6 +30,7 @@
 | [Mitigating catastrophic forgetting in autonomous driving via an optimized incremental learning framework](https://doi.org/10.1007/s11334-026-00634-8) | 2026 | Innovations in Systems and Software Engineering | — | — | Metadata verified | metadata_api |
 | [Mitigating Catastrophic Forgetting in Continual RL via Certified Alignment](https://openreview.net/forum?id=jGUgIcMjj6) | 2026 | CATS@ICML26 Poster | — | — | Metadata verified | curated_label |
 | [Mitigating Catastrophic Forgetting in Federated Class-Incremental Learning via Sensitivity-Aware Parameter Partitioning](https://doi.org/10.1145/3767308.3835563) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
+| [Mitigating Catastrophic Forgetting in Fine-Tuned Large Language Models: An Experimental Study of LoRA and O-LoRA](https://doi.org/10.70088/aa3p5364) | 2026 | Artificial Intelligence and Digital Technology | — | — | Metadata verified | metadata_api |
 | [Mitigating Catastrophic Forgetting in Incremental Learning Using Hybrid Approach: Interleaving Memory Replay and Parameter Regularization for Sequential Text Classification](https://doi.org/10.3390/electronics15184143) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Mitigating catastrophic forgetting in sequential one‑shot federated object detection via positive unlabelling](https://doi.org/10.1117/12.3116466) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | metadata_api |
 | [Mitigating Catastrophic Forgetting in Task-Free Federated Continual Forecasting via Two-Tier Replay under Concept Drift](https://arxiv.org/abs/2611.01098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -49,6 +62,7 @@
 | [MT-CC: Multi-Group Temperature Scaling for Asymmetric Calibration Behavior in Class-Incremental Learning](https://arxiv.org/abs/2610.25689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data](https://arxiv.org/abs/2612.21660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Generator Continual Learning for Robust Delay Prediction in 6G](https://doi.org/10.1109/tmlcn.2026.3663092) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | metadata_api |
+| [Multi-Label Cardinality-Incremental Learning](https://openreview.net/forum?id=tYGvJhE7Lf) | 2026 | 29th Computer Vision Winter Workshop | — | — | Metadata verified | curated_label |
 | [Multimodal Continual Instruction Tuning with Dynamic Gradient Guidance](https://arxiv.org/abs/2511.15164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Flow: Unified Flow Modeling of Language and Vision in Embedding Spaces](https://arxiv.org/abs/2609.40362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multimodal Fusion for Domain-Incremental Continual Learning in 3D Medical Imaging](https://openreview.net/forum?id=xeA25gEbO5) | 2026 | CLiMeM | — | — | Metadata verified | curated_label |
@@ -122,6 +136,7 @@
 | [One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?](https://arxiv.org/abs/2611.36251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music](https://arxiv.org/abs/2612.16518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://doi.org/10.1109/ton.2026.3745736) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [One size does not fit all: income-sensitive thresholds for catastrophic health expenditure](https://doi.org/10.1093/heapol/czag013) | 2026 | Health Policy and Planning | — | — | Metadata verified | metadata_api |
 | [One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning](https://arxiv.org/abs/2610.03952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Temperature Is Not Enough: Task-Dependent Miscalibration In Replay-Based Class-Incremental Learning](https://openreview.net/forum?id=QzIiPvoUz3) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Online Continual Learning for Anomaly Detection in IoT under Data Distribution Shifts](https://arxiv.org/abs/2603.07507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -189,18 +204,3 @@
 | [Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design](https://arxiv.org/abs/2611.17859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Performance-based Adaptation Termination for Preventing Parameter Drift in Adaptive Vibration Suppression](https://arxiv.org/abs/2608.02570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Permanent and Transient Representations for Continual Reinforcement Learning](https://arxiv.org/abs/2611.07327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Persistent Identity in AI Agents: A Multi-Anchor Architecture for Resilient Memory and Continuity](https://arxiv.org/abs/2604.09588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Personalized Affective Perception via Continual Learning in Human-Agent Negotiation](https://arxiv.org/abs/2611.14247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Perturbed Brownian motion reflected at a time-dependent boundary](https://arxiv.org/abs/2609.20491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PetroVR Fire: a virtual reality training system for catastrophic petrochemical firefighting with enhanced collision detection](https://doi.org/10.1117/12.3096036) | 2026 | Seventeenth International Conference on Graphics and Image Processing (ICGIP ) | — | — | Metadata verified | metadata_api |
-| [Phoenix-VL 1.5 Medium Technical Report](https://arxiv.org/abs/2605.10391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Physical AI: A Survey of Models, Learning, Systems, and Open Challenges](https://arxiv.org/abs/2610.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Physics-Informed Self-Supervised Learning for Joint Wire Calibration and Interaction Position Reconstruction in Multi-Wire Parallel Plate Avalanche Counters](https://arxiv.org/abs/2609.28604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PIcsC: Partitioning-Induced Covariate Shift Correction](https://arxiv.org/abs/2607.25441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PILOT: A Data-Free Continual Learning Approach for Real-Time Semantic Segmentation via Boundary Guidance](https://arxiv.org/abs/2605.27128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Pincer: Resource Authorization for Agents using a Digital Twin](https://arxiv.org/abs/2610.02569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PI-TTA: Physics-Informed Source-Free Test-Time Adaptation for Robust Human Activity Recognition on Mobile Devices](https://arxiv.org/abs/2604.25435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Plasticity of Growing and Elastic Neural Networks in Online Continual Learning](https://arxiv.org/abs/2608.01475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PMF-CL: Pareto-Minimal-Forgetting Continual Learner for Conflicting Tasks](https://arxiv.org/abs/2605.19145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PoCoFL: A Framework for POlicy-COmpliant Federated Learning](https://arxiv.org/abs/2610.03650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [POINTS-GUI-G: GUI-Grounding Journey](https://arxiv.org/abs/2602.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

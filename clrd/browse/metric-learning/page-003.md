@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning and Exploiting Interclass Visual Correlations for Medical Image Classification](https://arxiv.org/abs/2007.06371) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metric Learning vs Classification for Disentangled Music Representation Learning](https://arxiv.org/abs/2008.03729) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetricUNet: Synergistic Image- and Voxel-Level Learning for Precise CT Prostate Segmentation via Online Sampling](https://arxiv.org/abs/2005.07462) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitosis Detection Under Limited Annotation: A Joint Learning Approach](https://doi.org/10.1109/isbi45749.2020.9098431) | 2020 | IEEE 17th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLAS: Metric Learning on Attributed Sequences](https://doi.org/10.1109/bigdata50022.2020.9378490) | 2020 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

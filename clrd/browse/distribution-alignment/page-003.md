@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Approximation and computation of the geodesic Sinkhorn distance](https://arxiv.org/abs/2610.02007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Provably Convergent and Practical Algorithm for Gromov--Wasserstein Optimal Transport](https://arxiv.org/abs/2605.04175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Arbitrage-Free Multi-Maturity Risk-Neutral Marginals](https://arxiv.org/abs/2607.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,7 +145,7 @@
 | [Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting](https://arxiv.org/abs/2606.26754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPA-Net: Class-Conditional Adversarial Alignment with Meta Regularization for Unsupervised Bearing Fault Diagnosis Under Variable Operating Conditions](https://doi.org/10.3390/s26247878) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [CAP-IQA: Context-Aware Prompt-Guided CT Image Quality Assessment](https://arxiv.org/abs/2601.01613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAPT: Cross-modal Anchored Prompt Tuning for Universal Cross-Domain Retrieval](https://arxiv.org/abs/2612.36840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPT: Cross-modal Anchored Prompt Tuning for Universal Cross-Domain Retrieval](https://arxiv.org/abs/2612.36840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CARDEA: Auditable Reasoning Grounded in Spatial Evidence for End-to-End Coronary Angiography Interpretation](https://arxiv.org/abs/2609.06931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion](https://arxiv.org/abs/2602.19140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Carnot mechanics for optimal transport with the sub-Riemannian distance](https://doi.org/10.5281/zenodo.25212116) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -183,6 +184,7 @@
 | [Clause-Factored Bilateral State Grounding and Scoped Passivity for Counterfactual Open-World Deductive Reasoning](https://arxiv.org/abs/2609.37351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CleanRM: Reward Modeling from Noisy Feedback with a Few Clean Feedback for RLHF](https://arxiv.org/abs/2610.21138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEAR: Color-Texture Latent Alignment for Single Image Reflection Removal](https://arxiv.org/abs/2611.05969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLFA-Net: Cross-level feature alignment network for pavement crack segmentation](https://doi.org/10.1016/j.dibe.2026.101158) | 2026 | Developments in the Built Environment | — | — | Metadata verified | metadata_api |
 | [ClinicalAligner26AM: A Cross-Lingual Aligner for Dataset Translation; Evidences from the MultiClinCorpus Shared Task](https://arxiv.org/abs/2606.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation](https://arxiv.org/abs/2602.20409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CloneOT: predicting clone-specific perturbation responses with lineage-supervised neural inverse optimal transport](https://arxiv.org/abs/2610.16093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Coherent Control in Phase Space: Steering Dynamics with Protocols Designed via Optimal Transport](https://arxiv.org/abs/2612.04004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Planning for UAV-UGV Teams under Operational Constraints via Masked Error-bounded Neuro-Symbolic Diffusion](https://arxiv.org/abs/2610.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport](https://arxiv.org/abs/2609.34899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation](https://arxiv.org/abs/2612.02653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/abs/2611.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging](https://doi.org/10.21203/rs.3.rs-11808478/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,7 +49,7 @@
 | [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures](https://arxiv.org/abs/2612.34421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures](https://arxiv.org/abs/2612.34421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mixture-Trained Merging for Unified Multi-Objective Models](https://arxiv.org/abs/2610.01238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging as Probabilistic Inference in Fine-Tuning Parameter Space](https://arxiv.org/abs/2607.01689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,7 +158,7 @@
 | [Task Singular Vectors go Functional: Model Merging in the Data Metric](https://arxiv.org/abs/2611.35082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THaLLE-ThaiLLM: Domain-Specialized Small LLMs for Finance and Thai -- Technical Report](https://arxiv.org/abs/2601.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Appeal and Reality of Recycling LoRAs with Adaptive Merging](https://arxiv.org/abs/2602.12323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization](https://arxiv.org/abs/2612.40275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization](https://arxiv.org/abs/2612.40275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Marauder’s Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling](https://arxiv.org/abs/2611.33353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Mean is the Mirage: Entropy-Adaptive Model Merging under Heterogeneous Domain Shifts in Medical Imaging](https://arxiv.org/abs/2602.21372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Missing Coefficients: Bayesian Pairwise Merging for Model Personalization](https://arxiv.org/abs/2609.39055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [WARP: Weight-Space Analysis for Recovering Training Data Portfolios](https://arxiv.org/abs/2607.01686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Weight Patching: Toward Source-Level Mechanistic Localization in LLMs](https://arxiv.org/abs/2604.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Can Low Resource Languages Learn From Each Other?](https://arxiv.org/abs/2608.27753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

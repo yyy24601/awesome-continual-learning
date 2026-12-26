@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Differentiated Thyroid Cancer Recurrence Classification Using Machine Learning Models and Bayesian Neural Networks with Varying Priors: A SHAP-Based Interpretation of the Best Performing Model](https://arxiv.org/abs/2507.18987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Augmented Markov Decision Processes for Maximum Entropy Reinforcement Learning](https://arxiv.org/abs/2512.02019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion models for inverse problems](https://arxiv.org/abs/2508.01975) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Image Semantic Communication via Nonlinear Transform Coding](https://arxiv.org/abs/2506.07391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Statistical mechanics of extensive-width Bayesian neural networks near interpolation](https://doi.org/10.1103/56sb-pdh6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Stick-Breaking Mixture Normalizing Flows with Component-Wise Tail Adaptation for Variational Inference](https://arxiv.org/abs/2510.07965) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic gradient descent based variational inference for infinite-dimensional inverse problems](https://doi.org/10.1007/s42967-026-00574-x) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Siamese MAE Pretraining for Longitudinal Medical Images](https://doi.org/10.1109/tmi.2026.3745973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

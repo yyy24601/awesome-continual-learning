@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Federated Learning Across Heterogeneous Cellular Networks](https://arxiv.org/abs/1909.02362) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High Dimensional Restrictive Federated Model Selection with multi-objective Bayesian Optimization over shifted distributions](https://arxiv.org/abs/1902.08999) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Dimensional Stochastic Gradient Quantization for Communication-Efficient Edge Learning](https://doi.org/10.1109/tsp.2020.2983166) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HybridAlpha: An Efficient Approach for Privacy-Preserving Federated Learning](https://doi.org/10.1145/3338501.3357371) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyper-Sphere Quantization: Communication-Efficient SGD for Federated Learning](https://arxiv.org/abs/1911.04655) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Improving Federated Learning Personalization via Model Agnostic Meta Learning](https://arxiv.org/abs/1909.12488) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incentive Design for Efficient Federated Learning in Mobile Networks: A Contract Theory Approach](https://arxiv.org/abs/1905.07479) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Edge AI: Intelligentizing Mobile Edge Computing, Caching and Communication by Federated Learning](https://doi.org/10.1109/mnet.2019.1800286) | 2019 | IEEE Network | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Perspective of Federated Learning](https://arxiv.org/abs/1911.07652) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpret Federated Learning with Shapley Values](https://arxiv.org/abs/1905.04519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -197,10 +204,3 @@
 | [(&#42;) Distributed Differentially Private Averaging with Improved Utility and Robustness to Malicious Parties. 2020-06-12](https://arxiv.org/abs/2006.07218) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Distributed Dual Coordinate Ascent in General Tree Networks and Its Application in Federated Learning](https://arxiv.org/abs/1703.04785) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Dynamic Sampling and Selective Masking for Communication-Efficient Federated Learning. 2020-05-21](https://arxiv.org/abs/2003.09603) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Eavesdrop the Composition Proportion of Training Labels in Federated Learning. 2019-10-14](https://arxiv.org/abs/1910.06044) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Efficient Privacy Preserving Edge Computing Framework for Image Classification. 2020-05-10](https://arxiv.org/abs/2005.04563) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ELFISH: Resource-Aware Federated Learning on Heterogeneous Edge Devices](https://arxiv.org/abs/1912.01684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Enhancing Privacy via Hierarchical Federated Learning. 2020-04-23](https://arxiv.org/abs/2004.11361) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Enhancing the Privacy of Federated Learning with Sketching. 2019-11-05](https://arxiv.org/abs/1911.01812) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Ensemble Distillation for Robust Model Fusion in Federated Learning. 2020](https://arxiv.org/abs/2006.07242) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Evaluating the Communication Efficiency in Federated Learning Algorithm. 2020-04-06](https://arxiv.org/abs/2004.02738) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

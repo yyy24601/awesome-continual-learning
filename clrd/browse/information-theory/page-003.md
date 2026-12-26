@@ -4,10 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information bottleneck for learning the phase space of dynamics from high-dimensional observations](https://arxiv.org/abs/2604.24662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://arxiv.org/abs/2609.37220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Learning for Faithful Time Series Forecasting Explanations](https://arxiv.org/abs/2607.28124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Meets Quantization: Finite Rate Analysis and Optimal Designs](https://arxiv.org/abs/2606.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck under Perfect Privacy](https://arxiv.org/abs/2608.11003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Filtering via Variational Regularization for Robot Manipulation](https://arxiv.org/abs/2601.21926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Rates Across Species and Engineered Systems](https://doi.org/10.5281/zenodo.25613803) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Information-Theoretic Decoupled Prompt Tuning for Continual Learning](https://arxiv.org/abs/2609.26257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Grid Topology Reconstruction using Low-Precision Smart Meter Data](https://doi.org/10.1038/s41598-026-54490-4) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Spectroscopy: Universal Sparsity of Extinction Manifold and Optimal Sensing across Scattering Regimes](https://arxiv.org/abs/2603.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +65,7 @@
 | [Mutual information and task-relevant latent dimensionality](https://arxiv.org/abs/2602.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Information Constrained Chernoff Bottleneck](https://arxiv.org/abs/2609.37994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Information Estimation via Triangular Transport Maps: Finite Sample Guarantees and Sample Allocation](https://arxiv.org/abs/2611.00471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction](https://arxiv.org/abs/2612.40511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction](https://arxiv.org/abs/2612.40511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neural Visual Decoding via Cognitive guided Adaptive Blurring and Information Constrained Alignment](https://arxiv.org/abs/2605.16418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NMINE: Normalized Mutual Information Neural Estimation](https://arxiv.org/abs/2607.27710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space](https://arxiv.org/abs/2603.09945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,9 +138,11 @@
 | [Scalable partial information decomposition for symptom networks via supervised embeddings](https://arxiv.org/abs/2609.13203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCAN: Visual Explanations with Self-Confidence and Analysis Networks](https://doi.org/10.1109/tai.2026.3665492) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Selective Attention-Based Network for Robust Infrared Small Target Detection](https://arxiv.org/abs/2605.00886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Semantic Anchor-Guided Cross-Sample Attention and Propagation Perturbation Stability Learning for Multimodal Rumor Detection](https://doi.org/10.3390/app0004740685) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Semantic Belief-State World Model for 3D Human Motion Prediction](https://arxiv.org/abs/2601.03517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensoformer: Robust Sim-to-Real Inference on Variable-Geometry Sensor Sets via Physics-Structured Randomization](https://arxiv.org/abs/2601.06320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seq 665_ Yuki-Onna Protocol: Inverse Problem Analysis of Physical Phase Space and Information-Theoretic Redefinition in Cancer of Unknown Primary (CUP)](https://doi.org/10.5281/zenodo.25587170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SGWIB:Sliced Gromov-Wasserstein Information Bottleneck for Video Highlight Detection](https://arxiv.org/abs/2609.13966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared views or separate realities? A mixed-methods dyadic analysis of gender norms, spousal discordance, and reproductive autonomy in rural Niger](https://doi.org/10.64898/2026.12.07.26369828) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Towards interpretable machine learning models for the physical layer of 6G](http://urn.fi/URN:ISBN:978-952-61-6231-7) | 2026 | UEF eRepo (University of Eastern Finland) | — | — | Metadata verified | metadata_api |
 | [Towards Pretraining Text Encoders for TabPFN](https://arxiv.org/abs/2606.04876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing the Arrow of Time: Diagnosing Temporal Information Flow in Video-LLMs](https://arxiv.org/abs/2605.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation](https://arxiv.org/abs/2609.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training deep physical neural networks with local physical information bottleneck](https://arxiv.org/abs/2602.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Deep Physics-Informed Kolmogorov-Arnold Networks](https://doi.org/10.1016/j.cma.2026.118761) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Translation from the Information Bottleneck Perspective: an Efficiency Analysis of Spatial Prepositions in Bitexts](https://doi.org/10.63317/35xqh9dxbax3) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [UG-UMRE: Uncertainty-Guided Modality Augmentation and Distributional Calibration for Unified Multimodal Relation Extraction](https://doi.org/10.1145/3767308.3835772) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

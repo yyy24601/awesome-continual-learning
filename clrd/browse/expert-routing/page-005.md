@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation](https://arxiv.org/abs/2612.33359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Director: Accelerating Distributed MoE Serving via Online Proactive Expert Placement](https://doi.org/10.1109/infocom59046.2026.11571522) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Disaggregated LLM Inference in Space: A Communication Feasibility Study](https://arxiv.org/abs/2611.20893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisagMoE: Computation-Communication overlapped MoE Training via Disaggregated AF-Pipe Parallelism](https://arxiv.org/abs/2605.11005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions](https://arxiv.org/abs/2612.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Discrete Diffusion Language Models for Interactive Radiology Report Drafting](https://arxiv.org/abs/2607.01436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Co-Occurring Retinal Pathologies with Saliency-Guided Sparse Expert Routing](https://arxiv.org/abs/2608.09752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Folding Tensor and Sequence Parallelism for Memory-Efficient Transformer Training &amp; Inference](https://arxiv.org/abs/2604.26294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis](https://arxiv.org/abs/2612.15949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FoMoE: Breaking the Full-Replica Barrier with a Federation of MoEs](https://arxiv.org/abs/2606.19025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fool&#x27;s Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models](https://arxiv.org/abs/2608.17202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](https://arxiv.org/abs/2612.28978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation](https://arxiv.org/abs/2603.15169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecasting the Emergence and Evolution of Crash Hotspots: A Unified Deep Learning Framework for Proactive Traffic Safety](https://arxiv.org/abs/2607.24168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

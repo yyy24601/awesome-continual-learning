@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EdgeFLow: Serverless Federated Learning via Sequential Model Migration in Edge Networks](https://doi.org/10.1109/globecom59602.2025.11432357) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Client Selection in Federated Learning](https://arxiv.org/abs/2502.00036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Data Valuation Approximation in Federated Learning: A Sampling-based Approach](https://arxiv.org/abs/2504.16668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Deployment of Large Language Models on Resource-constrained Devices](https://arxiv.org/abs/2501.02438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Federated Learning Tiny Language Models for Mobile Network Feature Prediction](https://arxiv.org/abs/2504.01947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Full-Stack Private Federated Deep Learning with Post-Quantum Security](https://arxiv.org/abs/2505.05751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Privacy-Preserving Cross-Silo Federated Learning with Multi-Key Homomorphic Encryption](https://arxiv.org/abs/2505.14797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Split Federated Learning for Large Language Models over Communication Networks](https://arxiv.org/abs/2504.14667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Transmission of Radiomaps via Physics-Enhanced Semantic Communications](https://doi.org/10.1109/icc52391.2025.11161139) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [FLSSM: A Federated Learning Storage Security Model with Homomorphic Encryption](https://doi.org/10.1016/j.aei.2025.104118) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLStore: Efficient Federated Learning Storage for non-training workloads](https://arxiv.org/abs/2503.00323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLTG: Byzantine-Robust Federated Learning via Angle-Based Defense and Non-IID-Aware Weighting](https://arxiv.org/abs/2505.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluid Antenna Enabled Over-the-Air Federated Learning: Joint Optimization of Positioning, Beamforming, and User Selection](https://arxiv.org/abs/2503.00011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FNBench: Benchmarking Robust Federated Learning against Noisy Labels](https://arxiv.org/abs/2505.06684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forgetting Any Data at Any Time: A Theoretically Certified Unlearning Framework for Vertical Federated Learning](https://arxiv.org/abs/2502.17081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRAIN to Train: A Fast-and-Reliable Solution for Decentralized Federated Learning](https://arxiv.org/abs/2505.04223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Centralized to Decentralized Federated Learning: Theoretical Insights, Privacy Preservation, and Robustness Challenges](https://arxiv.org/abs/2503.07505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Local Patterns to Global Understanding: Cross-Stock Trend Integration for Enhanced Predictive Modeling](https://arxiv.org/abs/2505.16573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Models to Network Topologies: A Topology Inference Attack in Decentralized Federated Learning](https://arxiv.org/abs/2501.03119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

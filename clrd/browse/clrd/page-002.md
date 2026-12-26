@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls](https://proceedings.mlr.press/v306/jiang26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LANGUAGE-AWARE COMPLEMENTARY DECOMPOSITION FOR EXEMPLAR-FREE DOMAIN- INCREMENTAL LEARNING](https://openreview.net/forum?id=3rYEcqAt5c) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Large Language Models Explore by Latent Distilling](https://proceedings.mlr.press/v306/zeng26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Latent-LoRA: Compact Latent-Space Adapters with Gradient-Free Routing for Continual Learning](https://doi.org/10.18653/2026.findings-emnlp.1390) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning](https://proceedings.mlr.press/v306/tiwari26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers](https://doi.org/10.18653/2026.findings-emnlp.217) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Two Checkpoints Are Enough: Data-Free Post-Hoc Repair of Catastrophic Forgetting](https://openreview.net/forum?id=hIjDO9q4uH) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

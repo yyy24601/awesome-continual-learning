@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prototype Learning with Concept Bottleneck Models for Interpretable Insurance Fraud Detection](https://doi.org/10.21203/rs.3.rs-11618494/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Purification and Regulation: Comorbidity-Aware Multi-Label Few-Shot Learning for Medical Image Classification](https://arxiv.org/abs/2609.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Incremental Learning with Mixed State Prototypes](https://arxiv.org/abs/2608.10464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation](https://arxiv.org/abs/2610.06932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RECAP: Local Hebbian Prototype Learning as a Self-Organizing Readout for Reservoir Dynamics](https://arxiv.org/abs/2603.06639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses](https://arxiv.org/abs/2603.24692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +65,7 @@
 | [Unified Unsupervised and Sparsely-Supervised 3D Object Detection by Semantic Pseudo-Labeling and Prototype Learning](https://arxiv.org/abs/2602.21484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniVAD: A Unified Framework for Detecting Unseen Anomalies with Visual Test-Time Prompts](https://arxiv.org/abs/2612.18327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection](https://arxiv.org/abs/2608.04935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2602.05271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2602.05271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Local Plasticity in a Multi-Frequency VisNet Hierarchy](https://arxiv.org/abs/2604.09734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using predefined vector systems to speed up neural network multimillion class classification](https://arxiv.org/abs/2604.00779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [What You See is (Usually) What You Get: Multimodal Prototype Networks that Abstain from Expensive Modalities](https://arxiv.org/abs/2511.19752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YouTube-Occ: Learning Indoor 3D Semantic Occupancy Prediction from YouTube Videos](https://arxiv.org/abs/2506.18266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Segmentation through Prototype-Guidance for Multi-Label Plant Species Identification](https://arxiv.org/abs/2512.19957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [12 mJ per Class On-Device Online Few-Shot Class-Incremental Learning](https://doi.org/10.23919/date58400.2024.10546598) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Coding-Theoretic Analysis of Hyperspherical Prototypical Learning Geometry](https://arxiv.org/abs/2407.07664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Cross-Lingual Meta-Learning Method Based on Domain Adaptation for Speech Emotion Recognition](https://arxiv.org/abs/2410.04633) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation](https://arxiv.org/abs/2612.02653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compact Self-Supervised Thermal–LiDAR Depth Completion with Pseudo-Depth Supervision: From Global Alignment to Evidence-Guided Local Distribution Alignment](https://doi.org/10.3390/electronics15235684) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Comparative Evaluation of Machine Learning and Uncertainty-Aware Deep Learning Methods for Classification of Folk Costumes](https://doi.org/10.21203/rs.3.rs-11873091/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Competitive Many-to-One Matching: Sorting vs. Equality](https://arxiv.org/abs/2605.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complex Schrödinger Bridges](https://arxiv.org/abs/2611.17746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composable Parametric Demographic Injection for Values Survey Simulation](https://arxiv.org/abs/2610.23867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +185,7 @@
 | [Dual-Scale Anatomical Feature Alignment Network for Detecting Early-Stage Brainstem Abnormalities in MRI Scans](https://doi.org/10.65470/technexa.2026.030) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-StabNet: An Unsupervised Domain Adaptation Network for PET Image Segmentation via Dual Decoders and Stability-Guided Pseudo Labels](https://doi.org/10.1088/2057-1976/aece96) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
+| [Dual-Stage Temporal Filtering for Smooth Multi-DoF Hand Pose Estimation from Surface Electromyography](https://doi.org/10.3390/act0004758117) | 2026 | Actuators | — | — | Metadata verified | metadata_api |
 | [Dual-Vocabulary Language Model for Cross-Tokenizer Distillation](https://arxiv.org/abs/2609.33816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoCL: Dual-Path Online Continual Learning](https://arxiv.org/abs/2611.23598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamical Optimal Transport with $\mathfrak{so}(d)$-Invariance: From Theory to Computation](https://arxiv.org/abs/2607.16782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Effective dynamics of the Sinkhorn algorithm in the regime of low entropy regularization](https://arxiv.org/abs/2607.00665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of Answer Format Variation on Gender Bias in Large Language Models](https://arxiv.org/abs/2608.17516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EFF-IBOT: Forgery Localization via Bidirectional Feedback of Information Bottleneck and Optimal Transport](https://doi.org/10.21203/rs.3.rs-11199961/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Efficient Distribution Learning with Error Bounds in Wasserstein Distance](https://arxiv.org/abs/2602.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Imputation for Patch-based Missing Single-cell Data via Cluster-regularized Optimal Transport](https://doi.org/10.1145/3807503.3819480) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Refusal Ablation in LLM through Optimal Transport](https://arxiv.org/abs/2603.04355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eliminating Propagation Delay: Attention-Based Spatial-Temporal Fusion Graph Convolution Network for Traffic Flow Prediction](https://arxiv.org/abs/2607.24885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

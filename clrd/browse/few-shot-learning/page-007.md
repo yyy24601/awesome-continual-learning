@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Neural Compress-and-Forward for the Primitive Diamond Relay Channel](https://doi.org/10.1109/ieeeconf67917.2025.11443726) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No time to train! Training-Free Reference-Based Instance Segmentation](https://arxiv.org/abs/2507.02798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [O$^3$Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation](https://arxiv.org/abs/2509.06233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-Centric Cropping for Visual Few-Shot Classification](https://arxiv.org/abs/2508.00218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [CO3: Low-resource Contrastive Co-training for Generative Conversational Query Rewrite](https://doi.org/10.63317/5j5vnw4ytij4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CoCoP: Enhancing Text Classification with LLM through Code Completion Prompt](https://arxiv.org/abs/2411.08979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparative Analysis of Resource-Efficient CNN Architectures for Brain Tumor Classification](https://doi.org/10.1109/iccit64611.2024.11021970) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Composing Diffusion Policies for Few-shot Learning of Movement Trajectories](https://arxiv.org/abs/2410.17479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

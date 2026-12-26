@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Novel Reinforcement Learning Based Framework for Scalable MIMO Interference Alignment](https://doi.org/10.1109/jiot.2026.3710681) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BONO-Bench: A Comprehensive Test Suite for Bi-objective Numerical Optimization with Traceable Pareto Sets](https://doi.org/10.1145/3795775) | 2026 | ACM Transactions on Evolutionary Learning and Optimization | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Constrained Multi-Objective Optimization-Based Temporal Network Observability for Biomarker Identification of Individual Patients](https://doi.org/10.1109/jbhi.2024.3435418) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Gated X-TFC: Soft Domain Decomposition for Forward and Inverse Problems in Sharp-Gradient PDEs](https://doi.org/10.1016/j.neucom.2026.133090) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -12,6 +13,7 @@
 | [Large Language Model Aided Multi-objective Evolutionary Algorithm: A Low-cost Adaptive Approach](https://doi.org/10.1145/3787965) | 2026 | ACM Transactions on Evolutionary Learning and Optimization | C | — | Metadata verified | metadata_api |
 | [Low-altitude Multi-UAV-assisted Data Collection and Semantic Forwarding for Post-Disaster Relief](https://doi.org/10.1109/jiot.2026.3729628) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReSAFT: An Efficient Stuck-at Fault-Tolerant Scheme for ReRAM-based Process-in-Memory Accelerators](https://doi.org/10.1016/j.future.2026.108685) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Target Behavior Supervised for Cascading Contrastive Multi-Behavior Recommendation](https://doi.org/10.1145/3844611) | 2026 | ACM Transactions on Intelligent Systems and Technology | C | — | Metadata verified | metadata_api |
 | [The Quadratic Geometry of Flow Matching: Semantic Granularity Alignment for Text-to-Image Synthesis](https://doi.org/10.1002/cpe.70929) | 2026 | Concurrency and Computation: Practice and Experience | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-objective application placement in fog computing using graph neural network-based reinforcement learning](https://doi.org/10.1007/s11227-024-06439-5) | 2024 | The Journal of Supercomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniAda: Universal Adaptive Multi-objective Adversarial Attack for End-to-End Autonomous Driving Systems](https://doi.org/10.1109/tr.2024.3394894) | 2024 | IEEE Transactions on Reliability | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [CURE:Circuit-Aware Unlearning for LLM-based Recommendation](https://doi.org/10.1145/3799682.3840564) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Current Status and Future Prospects of Flexible Sensing Materials](https://doi.org/10.54097/cs6rt644) | 2026 | Highlights in Science Engineering and Technology | — | — | Metadata verified | metadata_api |
 | [Curvature-Equilibrated Policy Optimization for Deep Reinforcement Learning](https://arxiv.org/abs/2611.31680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CV-QAOA: Efficient Low-Depth Quantum Optimization of Continuous Variables](https://arxiv.org/abs/2610.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining](https://arxiv.org/abs/2611.32294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

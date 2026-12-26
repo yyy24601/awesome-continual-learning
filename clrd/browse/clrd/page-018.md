@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Introducing ReTiNA-Cinema: Real-Time Neuro-Augmented Cinema via Generative AI](https://arxiv.org/abs/2611.26469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [In Two Minds about Lifelong Learning: Exploring Hemispheric Redundancy and Specialisation in Neural Models](https://arxiv.org/abs/2608.19514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Invariant Pretraining for Robust Code Representations](https://arxiv.org/abs/2608.15412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Investigating catastrophic forgetting in sound event classification](https://arxiv.org/abs/2609.11447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Ischemic Digital Loss Following Sclerotherapy for Forearm Venous Malformation: A Preventable Catastrophic Complication](https://doi.org/10.1007/s00270-026-04390-x) | 2026 | CardioVascular and Interventional Radiology | — | — | Metadata verified | metadata_api |
+| [iSDFT: Information-Proximal Self-Distillation for Continual Learning in LLMs](https://arxiv.org/abs/2609.24646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Jais 3: Introducing Arabic-centric Agentic AI](https://arxiv.org/abs/2611.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [James Hutton and the origin of salt rocks: implications for the catastrophic v. uniformitarian controversy in the Messinian salinity crisis debate](https://doi.org/10.1144/gslspecpub2025-125) | 2026 | Geological Society, London, Special Publications | — | — | Metadata verified | metadata_api |
+| [Jev-DLC: Decision-Level Continual Learning from Typed Feedback](https://arxiv.org/abs/2610.31521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan](https://arxiv.org/abs/2611.34024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Joint Angle Estimation with Customized Wristband Based on Online Incremental Learning](https://arxiv.org/abs/2605.29771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Joint Continual Learning of Local Language Models and Cloud Offloading Decisions with Budget Constraints](https://arxiv.org/abs/2602.00166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -192,15 +204,3 @@
 | [Memory-Centric Continual Learning for AI Agents](https://arxiv.org/abs/2610.29357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Memory-Efficient Continual Learning with CLIP Models](https://arxiv.org/abs/2605.03866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MemSFT: Mitigating Alignment Tax with an External Parametric Memory](https://arxiv.org/abs/2607.25614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MEOW: Medical Open-World Interactive Segmentation](https://arxiv.org/abs/2611.13935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MePo++: Unifying Representation Refinement and Reconciliation for General Continual Learning](https://arxiv.org/abs/2609.05075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Merge-Based Vocabulary Extension Stalls at the Pre-Tokenizer: An English-Preserving Repair for Nepali, Tested in Continued Pretraining](https://arxiv.org/abs/2610.33016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Meta-Amortized Cognitive Modeling](https://arxiv.org/abs/2611.31914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction](https://arxiv.org/abs/2608.06253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Metacognitive Unison Self-Evolution](https://arxiv.org/abs/2611.38731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis](https://arxiv.org/abs/2603.23580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Metaplasticity as adaptive gradient preconditioning for incremental learning](https://arxiv.org/abs/2608.14634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes](https://doi.org/10.1007/978-3-032-37429-5_17) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [MI$^2$DAS: A Multi-Layer Intrusion Detection Framework with Incremental Learning for Securing Industrial IoT Networks](https://doi.org/10.5220/0014650100004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

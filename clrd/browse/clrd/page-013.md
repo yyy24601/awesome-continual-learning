@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/8662768/) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Candidate | curated_label |
+| [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2018 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Multiple Incremental Computation for Kernel Ridge Regression with Bayesian Uncertainty Modeling](https://doi.org/10.1016/j.future.2017.08.053) | 2018 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
+| [Incremental On-Line Learning: A Review and Comparison of State of the Art Algorithms](https://doi.org/10.1016/j.neucom.2017.06.084) | 2018 | Neurocomputing | C | — | Metadata verified | metadata_api |
+| [Self-Refreshing Memory in Artificial Neural Networks: Learning Temporal Sequences without Catastrophic Forgetting](https://doi.org/10.1080/09540090412331271199) | 2004 | Connection Science | C | — | Metadata verified | metadata_api |
 | [Pseudo-Recurrent Connectionist Networks: An Approach to the &#x27;Sensitivity-Stability&#x27; Dilemma](http://www.tandfonline.com/doi/abs/10.1080/095400997116595) | 1997 | Connection Science | C | — | Candidate | curated_label |
 | [Catastrophic Forgetting, Rehearsal and Pseudorehearsal](https://doi.org/10.1080/09540099550039318) | 1995 | Connection Science | C | — | Metadata verified | metadata_api |
 | [Catastrophic Forgetting; Catastrophic Interference; Stability; Plasticity; Rehearsal.](http://www.tandfonline.com/doi/abs/10.1080/09540099550039318) | 1995 | Connection Science | C | — | Candidate | curated_label |
@@ -14,6 +19,7 @@
 | [Towards Lifelong Aerial Autonomy: Geometric Memory Management for Continual Visual Place Recognition in Dynamic Environments](https://doi.org/10.1016/j.isprsjprs.2026.11.045) | 2027 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [0.5%&gt;100%: Bidirectional Reciprocal Learning for Referring Image Segmentation](https://arxiv.org/abs/2609.24510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [4316 Overall survival following palliative radiotherapy for catastrophic malignant airway events](https://doi.org/10.1016/s0167-8140%2826%2902176-6) | 2026 | Radiotherapy and Oncology | — | — | Metadata verified | metadata_api |
+| [4: Rescue VV ECMO for Catastrophic Airway Injury Following Suicide Attempt: A Lifesaving Intervention in a CICO Emergency](https://doi.org/10.1097/01.mat.0001180748.96738.f1) | 2026 | ASAIO Journal | — | — | Metadata verified | metadata_api |
 | [A Backpropagation-Free Feedback-Hebbian Network for Continual Learning Dynamics](https://arxiv.org/abs/2601.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Bellman Optimality Equation for Plasticity](https://arxiv.org/abs/2609.10776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Ability Transfer and Recovery via Modularized Parameters Localization](https://arxiv.org/abs/2601.09398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -99,6 +105,7 @@
 | [AIFIND: Artifact-Aware Interpreting Fine-Grained Alignment for Incremental Face Forgery Detection](https://doi.org/10.1145/3805622.3810877) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AIGS: Adaptive Incremental Gating System for Online Representation Learning in Non-Stationary Data Streams](https://arxiv.org/abs/2610.02661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AIM: Asymmetric Information Masking for Visual Question Answering Continual Learning](https://arxiv.org/abs/2604.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AJaP: An Adaptive Network for Hip Joint Angle Prediction in Assistive Walking With Continual Learning](https://doi.org/10.1109/tcds.2025.3582970) | 2026 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | metadata_api |
 | [A-JIT: Agentic Just-In-Time Software Construction](https://arxiv.org/abs/2609.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A lesson in preparedness: assessing the effectiveness of low-cost post-wildfire flood protection measures for the catastrophic flood in Kineta, Greece](https://doi.org/10.5194/hess-30-1487-2026) | 2026 | Hydrology and Earth System Sciences | — | — | Metadata verified | metadata_api |
 | [Algorithmic Scratchpads and Curriculum Staging for Arithmetic Reasoning in Tiny Transformers](https://arxiv.org/abs/2610.09003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -137,6 +144,7 @@
 | [An innovating approach to teaching applied to database design. Improvement of Action Learning in Lifelong Learning](https://arxiv.org/abs/2601.22175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Noise Optimum in Rehearsal-Free Continual Learning: Isolation, Mechanism, and Scope](https://arxiv.org/abs/2609.20162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Anon: Extrapolating Adaptivity Beyond SGD and Adam](https://arxiv.org/abs/2605.02317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Novel Minimally Invasive Technique for Hallux Fracture-Dislocation Fixation Using Hypodermic Needles: An Effective Solution for Disaster and Catastrophic Settings](https://doi.org/10.3390/japma116010004) | 2026 | Journal of the American Podiatric Medical Association | — | — | Metadata verified | metadata_api |
 | [Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation](https://arxiv.org/abs/2605.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Anytime Training with Schedule-Free Spectral Optimization](https://arxiv.org/abs/2605.23061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [APCoTTA: Continual Test-Time Adaptation for Semantic Segmentation of Airborne LiDAR Point Clouds](https://doi.org/10.1016/j.isprsjprs.2026.04.040) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Automated In-the-Wild Data Collection for Continual AI Generated Image Detection](https://doi.org/10.1145/3810988.3812662) | 2026 | Proceedings of the 5th ACM International Workshop on Multimedia AI against Disinformation | — | — | Metadata verified | metadata_api |
 | [Automated machine learning-based predictive models for multi-hazard catastrophic risk assessment in offshore wind turbines](https://doi.org/10.1016/j.oceaneng.2026.124800) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
-| [Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies](https://arxiv.org/abs/2611.11717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents](https://arxiv.org/abs/2602.10356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Autonomous Drift Learning in Data Streams: A Unified Perspective](https://arxiv.org/abs/2605.01295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution](https://arxiv.org/abs/2603.01145) | 2026 | LLA  Poster | — | — | Metadata verified | curated_label |
-| [AutoVote: Adaptive Learning Rate Modulation for Continual Test-Time Adaptation via Sensitivity Voting](https://openreview.net/forum?id=hQikAy7uCc) | 2026 | Crossref | — | — | Metadata verified | curated_label |
-| [A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training](https://arxiv.org/abs/2608.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A &quot;watch your replay videos&quot; reflection assignment on comparing programming without versus with generative AI: learning about programming, critical AI use and limitations, and reflection](https://doi.org/10.1145/3770762.3772668) | 2026 | Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.1 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation](https://arxiv.org/abs/2607.21588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

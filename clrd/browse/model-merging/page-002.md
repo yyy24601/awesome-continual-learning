@@ -60,6 +60,7 @@
 | [KinGuard: Hierarchical Kinship-Aware Fingerprinting to Defend Against Large Language Model Stealing](https://doi.org/10.1109/icassp55912.2026.11461731) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking generality in model merging: Task routing over unified label spaces](https://doi.org/10.1016/j.patcog.2026.115416) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation](https://doi.org/10.1162/coli.a.671) | 2025 | Computational Linguistics | B | — | Metadata verified | metadata_api |
+| [Commonness-aware spectral preprocessing for model merging](https://doi.org/10.1016/j.neucom.2026.136078) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic](https://arxiv.org/abs/2610.07990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Access Sets Matter: Budgeting Expert Reads for Scalable Weight-Space Model Merging](https://arxiv.org/abs/2605.29489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE-Brain-0.5: A Unified Embodied Foundational Model for Physical Agentic AI](https://arxiv.org/abs/2607.04426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,16 +112,17 @@
 | [Bus-Conditioned Zero-Shot Trajectory Generation via Task Arithmetic](https://arxiv.org/abs/2602.13071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging](https://arxiv.org/abs/2612.38977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging](https://arxiv.org/abs/2612.38977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Can Model Merging Improve Aggregation in DiLoCo?](https://arxiv.org/abs/2607.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs](https://arxiv.org/abs/2609.27262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CASS: Contribution-Aware Structured Sparsity for Model Merging](https://arxiv.org/abs/2609.34184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic](https://arxiv.org/abs/2605.18610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models](https://arxiv.org/abs/2612.34081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models](https://arxiv.org/abs/2612.34081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/abs/2611.33308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering](https://arxiv.org/abs/2610.09476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Spectral Regularization for Multi-Task Model Merging](https://arxiv.org/abs/2606.07289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the Speech and Translation Gap for Gĩkũyũ: CTC-Cleaned Adaptation, Mixed In-Context Prosody Fine-Tuning, and ASR-Guided Synthesis on Qwen3](https://doi.org/10.5281/zenodo.25562495) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CLR-voyance: Reinforcing Open-Ended Reasoning for Inpatient Clinical Decision Support with Outcome-Aware Rubrics](https://arxiv.org/abs/2605.09584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Personalized Adaptation via Federated-Local Model Merging](https://arxiv.org/abs/2602.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complete-Event Miss Probabilities and Selective Duration Truncation in a Cyclic Observation-Window Model](https://doi.org/10.5281/zenodo.25063529) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -147,7 +149,7 @@
 | [Data-Free Layer-Adaptive Merging via Fisher Information for Long-to-Short Reasoning LLMs](https://arxiv.org/abs/2603.21705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DC-Merge: Improving Model Merging with Directional Consistency](https://arxiv.org/abs/2603.06242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DenseTRF: Texture-Aware Unsupervised Representation Adaptation for Surgical Scene Dense Prediction](https://arxiv.org/abs/2605.11265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diet Your LLM: Dimension-wise Global Pruning of LLMs via Merging Task-specific Importance Score](https://arxiv.org/abs/2603.23985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Model Merging](https://arxiv.org/abs/2604.20985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation](https://arxiv.org/abs/2603.20470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +199,8 @@
 | [How to train your model organism](https://arxiv.org/abs/2610.10203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HR-Merge: Model Merging with Headroom-Weighted Residual Refinement](https://arxiv.org/abs/2611.27377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperFix: Combinatorial Nonlinear Correction for Task Vector Merging](https://arxiv.org/abs/2608.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IF-Merge: Model Merging with Iterative Function-Space Feedback](https://arxiv.org/abs/2612.32898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IF-Merge: Model Merging with Iterative Function-Space Feedback](https://arxiv.org/abs/2612.32898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks](https://arxiv.org/abs/2612.08151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spiking Personalized Federated Learning for Brain-Computer Interface-Enabled Immersive Communication](https://doi.org/10.1109/infocom59046.2026.11571348) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SplitCom: Communication-efficient Split Federated Fine-tuning of LLMs via Temporal Compression](https://arxiv.org/abs/2602.10564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SplitFed-CL: A Split Federated Co-Learning Framework for Medical Image Segmentation with Inaccurate Labels](https://doi.org/10.1109/icip61757.2026.11630066) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Split Federated Learning Architectures for High-Accuracy and Low-Delay Model Training](https://arxiv.org/abs/2603.08687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Split Federated Unlearning](https://arxiv.org/abs/2610.36465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SplitFT: An Adaptive Federated Split Learning System For LLMs Fine-Tuning](https://arxiv.org/abs/2604.26388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Split-n-Chain: Privacy-Preserving Multi-Node Split Learning with Blockchain-Based Auditability](https://doi.org/10.1007/s10586-026-06142-5) | 2026 | Cluster Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SplitReAlign: Partition-Aware Representation Realignment for Split Federated Unlearning](https://arxiv.org/abs/2611.25301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning](https://doi.org/10.1145/3830454.3846666) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Where Physics Meets Privacy: Federated PINNs for Privacy-Preserving Brain Tumor Biomechanical Modeling](https://arxiv.org/abs/2607.26207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label Skewed Federated Learning](https://arxiv.org/abs/2607.06616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Pays for Byzantine Robustness? Validity, Data-Share Dictatorships, and Fairness When Only a Few Hospitals Collaborate](https://arxiv.org/abs/2611.22904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Trains Matters: Federated Learning under Enrollment and Participation Selection Biases](https://arxiv.org/abs/2604.26604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Aggregation Latency in Edge Learning with Fractional Power Control](https://arxiv.org/abs/2607.29248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless AI Networks: Co-Adapting Communication Resources and Distributed Intelligence](https://arxiv.org/abs/2611.11774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Decentralized Federated Learning via Device Clustering and Inter-Cluster Link Enhancement](https://arxiv.org/abs/2607.08797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://doi.org/10.1109/jsac.2026.3745308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Categorical Data Clustering via Value Order Estimated Distance Metric Learning](https://doi.org/10.1145/3769772) | 2025 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CodeFormer++: Blind Face Restoration Using Deformable Registration and Deep Metric Learning](https://arxiv.org/abs/2510.04410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combined Hyperbolic and Euclidean Soft Triple Loss Beyond the Single Space Deep Metric Learning](https://arxiv.org/abs/2510.05643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing Contrastive and Triplet Loss: Variance Analysis and Optimization Behavior](https://arxiv.org/abs/2510.02161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Deep Metric Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2509.12540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Graph Neural Distance Metric Learning with Graph-Bert](https://arxiv.org/abs/2002.03427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Calibration in Deep Metric Learning With Cross-Example Softmax](https://arxiv.org/abs/2011.08824) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Elicitation using Deep Metric Learning and Psychometric Testing](https://doi.org/10.1007/978-3-030-67661-2_10) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning and Exploiting Interclass Visual Correlations for Medical Image Classification](https://arxiv.org/abs/2007.06371) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metric Learning vs Classification for Disentangled Music Representation Learning](https://arxiv.org/abs/2008.03729) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

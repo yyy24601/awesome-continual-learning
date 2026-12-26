@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EF-LLM: A Continual Learning-Based Framework for AI-Assisted Automation, Enhanced Sparse Prediction, and Hallucination Detection](https://arxiv.org/abs/2411.00852) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elite360M: Efficient 360 Multi-task Learning via Bi-projection Fusion and Cross-task Collaboration](https://arxiv.org/abs/2408.09336) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering HWNs with Efficient Data Labeling: A Clustered Federated Semi-Supervised Learning Approach](https://arxiv.org/abs/2401.10646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Asymmetric Knowledge Transfer in Multi-Task Learning with Self-Auxiliaries](https://arxiv.org/abs/2410.15875) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Real-World Polyphonic Piano Audio-to-Score Transcription with Hierarchical Decoding](https://arxiv.org/abs/2405.13527) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Facet Generation with LLM Editing](https://arxiv.org/abs/2403.16345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Radar Perception via Multi-Task Learning: Towards Refined Data for Sensor Fusion Applications](https://arxiv.org/abs/2404.06165) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EnhancedRL: An Enhanced-State Reinforcement Learning Algorithm for Multi-Task Fusion in Recommender Systems](https://arxiv.org/abs/2409.11678) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Code Generation Performance of Smaller Models by Distilling the Reasoning Ability of LLMs](https://arxiv.org/abs/2403.13271) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Criminal Case Matching through Diverse Legal Factors](https://arxiv.org/abs/2406.11172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Customer Service Chatbots with Context-Aware NLU through Selective Attention and Multi-task Learning](https://doi.org/10.1145/3703323.3703723) | 2024 | Proceedings of the 8th International Conference on Data Science and Management of Data (12th ACM IKDD CODS and 30th COMAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Event Causality Identification with Rationale and Structure-Aware Causal Question Answering](https://arxiv.org/abs/2403.11129) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Eye-Tracking Performance through Multi-Task Learning Transformer](https://doi.org/10.1007/978-3-031-61572-6_3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Fairness and Performance in Machine Learning Models: A Multi-Task Learning Approach with Monte-Carlo Dropout and Pareto Optimality](https://arxiv.org/abs/2404.08230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Function Name Prediction using Votes-Based Name Tokenization and Multi-Task Learning](https://doi.org/10.1145/3660782) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -192,15 +204,3 @@
 | [Multi-View Multi-Task Modeling with Speech Foundation Models for Speech Forensic Tasks](https://arxiv.org/abs/2410.12947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nacala-Roof-Material: Drone Imagery for Roof Detection, Classification, and Segmentation to Support Mosquito-borne Disease Risk Assessment](https://arxiv.org/abs/2406.04949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Negation Triplet Extraction with Syntactic Dependency and Semantic Consistency](https://arxiv.org/abs/2404.09830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural population geometry and optimal coding of tasks with shared latent structure](https://arxiv.org/abs/2402.16770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No More Tuning: Prioritized Multi-Task Learning with Lagrangian Differential Multiplier Methods](https://arxiv.org/abs/2412.12092) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Federated Multi-Task Split Learning for Heterogeneous Sources](https://arxiv.org/abs/2406.00150) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniSearchSage: Multi-Task Multi-Entity Embeddings for Pinterest Search](https://doi.org/10.1145/3589335.3648309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneDiff: A Generalist Model for Image Difference Captioning](https://arxiv.org/abs/2407.05645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Framework to Rule Them All: Unifying Multimodal Tasks with LLM Neural-Tuning](https://arxiv.org/abs/2408.03001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Train for Two Tasks: An Encrypted Traffic Classification Framework Using Supervised Contrastive Learning](https://arxiv.org/abs/2402.07501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Multiple Tasks and Their Relationships : Testing on Spam Email Data and EEG Signals Recorded in Construction Fields](https://arxiv.org/abs/2406.18311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Parallel Multi-Task Relationship Learning via Alternating Direction Method of Multipliers](https://arxiv.org/abs/2411.06135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open Knowledge Base Canonicalization with Multi-task Learning](https://arxiv.org/abs/2403.14733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-Set Video-based Facial Expression Recognition with Human Expression-sensitive Prompting](https://arxiv.org/abs/2404.17100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders](https://arxiv.org/abs/2608.23809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisCo: World Models with Discrete Camera Motion Control](https://arxiv.org/abs/2606.07967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discretizing Group-Convolutional Neural Networks for 3D Geometry in Feature Space](https://arxiv.org/abs/2605.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Power of a Dual-Layer Network Measure for Fatty Liver: A Methodological Validation on a Public Tongue-Image Dataset](https://doi.org/10.5281/zenodo.25039357) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Diversity-Aware Client Selection for Communication-Efficient Federated Learning](https://arxiv.org/abs/2611.09278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -31,7 +33,7 @@
 | [ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2605.29438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Communication between Heterogeneous Visual Agents through Decentralized Learning](https://arxiv.org/abs/2605.11695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Structure in the Marginal Attention Space of Language Models](https://arxiv.org/abs/2610.03109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding](https://arxiv.org/abs/2612.40991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones](https://arxiv.org/abs/2612.21977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [End-to-End Cell Detection via Instance-aware Graph Modeling](https://arxiv.org/abs/2609.15354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Sybil Resistance: Multiplying AI Agents Without Multiplying Evidence](https://arxiv.org/abs/2609.01873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,7 +101,7 @@
 | [HeterSEED: Semantics-Structure Decoupling for Heterogeneous Graph Learning under Heterophily](https://arxiv.org/abs/2605.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Testing of a Hybrid Machine Learning-Physics Global Atmosphere Model](https://doi.org/10.1029/2025av002075) | 2026 | AGU Advances | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training](https://arxiv.org/abs/2606.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective](https://arxiv.org/abs/2612.37375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective](https://arxiv.org/abs/2612.37375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How does fine-tuning improve sensorimotor representations in large language models?](https://arxiv.org/abs/2603.03313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Fragile Are Training-Free AI-Generated Image Detectors? A Controlled Audit of Score Direction, Preprocessing, and Compression](https://arxiv.org/abs/2606.20488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Hard Does It Think? Analyzing Step-Aware Reasoning Energy in LLM Chain-of-Thought Trajectories](https://arxiv.org/abs/2607.28674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,7 +152,7 @@
 | [Micro–Macro Relations Under Developmental Compression: An Exploratory Study of Representation Drift, Group-Structure Readout, and Predictive Sufficiency](https://doi.org/10.5281/zenodo.23763577) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Mind and Moral Status Attribution in Large Language Models](https://arxiv.org/abs/2612.19509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax and Adaptive Transfer Learning for Sparse Canonical Correlation Analysis](https://arxiv.org/abs/2610.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models](https://arxiv.org/abs/2612.41252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models](https://arxiv.org/abs/2612.41252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Modality-Depth Routing for Visual Reasoning in VLM Post-Training](https://arxiv.org/abs/2612.26203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Model-intrinsic, Weight-level, and Training-free Spectral Fingerprinting for Large Language Models](https://arxiv.org/abs/2610.30626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monotone Piecewise-Linear Harmonization of Multitemporal Multispectral Surface Reflectance With Unsupervised Deep Multiview Pseudoinvariant Features Learning](https://arxiv.org/abs/2610.21183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,6 +164,7 @@
 | [Multiple Extremal Integrals](https://doi.org/10.1214/26-ejp1494) | 2026 | Electronic Journal of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-task contrastive learning with graph attention networks for joint student learning outcome prediction and dropout risk assessment](https://doi.org/10.1007/s44163-026-02947-w) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Multivariate associations between structural brain networks, genetics, environments, and cognitive-psychopathological traits in children](https://doi.org/10.1162/imag.a.1459) | 2026 | Imaging Neuroscience | — | — | Metadata verified | metadata_api |
+| [Multi-view dynamic graph deep learning for surface defect identification from 3D point clouds](https://doi.org/10.1080/24725854.2026.2771792) | 2026 | IISE Transactions | — | — | Metadata verified | metadata_api |
 | [Musical Training, but not Mere Exposure to Music, Drives the Emergence of Chroma Equivalence in Artificial Neural Networks](https://arxiv.org/abs/2602.18635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Natural Language Controlled AI Image Editing: Evaluating Instruction Following, Identity Preservation, and Background Consistency](https://doi.org/10.5281/zenodo.25304854) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Navigating the Artificial Intelligence – Driven Classroom: Transforming Pedagogy, Assessment and Student Engagement](https://doi.org/10.65339/ijggsd.v1.i1.148) | 2026 | International Journal of Global Goals and Sustainable Development | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Pixenta: AI-Powered Intent-Aware Screenshot Assistant for Transforming Screenshots into Intelligent Actions](https://doi.org/10.22214/ijraset.2026.85686) | 2026 | International Journal for Research in Applied Science and Engineering Technology | — | — | Metadata verified | metadata_api |
 | [PixRestore: Unified Image Restoration via Pixel Diffusion Transformer](https://arxiv.org/abs/2608.16793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [polyview: A Python package for multi-view machine learning](https://arxiv.org/abs/2610.06491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PoseBench: Probing Pose Awareness in Visual Foundation Models](https://arxiv.org/abs/2611.10347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Consequences and Reinforcing Navigation Policies with Latent World Models](https://arxiv.org/abs/2608.26190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretrained Event Classification Model for High Energy Physics Analysis](https://doi.org/10.1088/1748-0221/21/08/p08006) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

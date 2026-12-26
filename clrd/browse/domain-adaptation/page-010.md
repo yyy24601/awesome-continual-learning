@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Charting the Future of Scholarly Knowledge with AI: A Community Perspective](https://arxiv.org/abs/2509.02581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChEmbed: Enhancing Chemical Literature Search Through Domain-Specific Text Embeddings](https://arxiv.org/abs/2508.01643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChemQuests: A Curated Chemistry Question-Answer Database Extracted from ChemRxiv papers](https://arxiv.org/abs/2505.05232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChiseLLM: Unleashing the Power of Reasoning LLMs for Chisel Agile Hardware Development](https://arxiv.org/abs/2504.19144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Class-incremental unsupervised domain adaptation for chiller fault diagnosis based on dual-model consistency pseudo-label weight optimization](https://doi.org/10.1016/j.ymssp.2025.113811) | 2025 | Mechanical Systems and Signal Processing | — | — | Metadata verified | metadata_api |
+| [ClearVision: Leveraging CycleGAN and SigLIP-2 for Robust All-Weather Classification in Traffic Camera Imagery](https://doi.org/10.1109/itsc60802.2025.11423656) | 2025 | IEEE 28th International Conference on Intelligent Transportation Systems (ITSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ClinText-SP and RigoBERTa Clinical: a new set of open resources for Spanish Clinical NLP](https://arxiv.org/abs/2503.18594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIPPan: Adapting CLIP as A Supervisor for Unsupervised Pansharpening](https://arxiv.org/abs/2511.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-Powered Domain Generalization and Domain Adaptation: A Comprehensive Survey](https://doi.org/10.1109/tpami.2026.3651700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-SVD: Efficient and Interpretable Vision-Language Adaptation via Singular Values](https://arxiv.org/abs/2509.03740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clone-Robust Weights in Metric Spaces: Handling Redundancy Bias for Benchmark Aggregation](https://doi.org/10.65109/mjwj6521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustered Federated Learning via Embedding Distributions](https://arxiv.org/abs/2506.07769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CMD: Constraining Multimodal Distribution for Domain Adaptation in Stereo Matching](https://arxiv.org/abs/2504.21302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COARSE: Collaborative Pseudo-Labeling with Coarse Real Labels for Off-Road Semantic Segmentation](https://doi.org/10.1109/iros60139.2025.11246694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code Driven Planning with Domain-Adaptive Critic](https://arxiv.org/abs/2509.19077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoDS: Enhancing Collaborative Perception in Heterogeneous Scenarios via Domain Separation](https://arxiv.org/abs/2510.13432) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Editable Model](https://arxiv.org/abs/2506.14146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Learning with Multiple Foundation Models for Source-Free Domain Adaptation](https://arxiv.org/abs/2511.19147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Perception Datasets for Autonomous Driving: A Review](https://arxiv.org/abs/2504.12696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complementary Human-AI Clinical Reasoning in Ophthalmology](https://arxiv.org/abs/2510.22414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositionality in Time Series: A Proof of Concept using Symbolic Dynamics and Compositional Data Augmentation](https://arxiv.org/abs/2508.20656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comprehensive Analysis of Transparency and Accessibility of ChatGPT, DeepSeek, And other SoTA Large Language Models](https://arxiv.org/abs/2502.18505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Data Synthesis Augmentation](https://arxiv.org/abs/2504.07426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark](https://arxiv.org/abs/2512.01495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embodied Domain Adaptation for Object Detection](https://arxiv.org/abs/2506.21860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-MLNet: Enhanced Mutual Learning for Universal Domain Adaptation with Sample-Specific Weighting](https://doi.org/10.1109/sibgrapi67909.2025.11223347) | 2025 | 38th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Empathy by Design: Aligning Large Language Models for Healthcare Dialogue](https://arxiv.org/abs/2512.06097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empowering GNNs for Domain Adaptation via Denoising Target Graph](https://arxiv.org/abs/2512.06236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Based Pseudo-Label Refining for Source-free Domain Adaptation](https://doi.org/10.1016/j.patrec.2025.04.004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Engineering RAG Systems for Real-World Applications: Design, Development, and Evaluation](https://doi.org/10.1007/978-3-032-04200-2_10) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Generation Systems](https://arxiv.org/abs/2601.05264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [English Please: Evaluating Machine Translation with Large Language Models for Multilingual Bug Reports](https://arxiv.org/abs/2502.14338) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Hybrid Transducer and Attention Encoder Decoder with Text Data](https://arxiv.org/abs/2506.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Generalization in Chain of Thought Reasoning for Smaller Models](https://arxiv.org/abs/2501.09804) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Human-Robot Collaboration: A Sim2Real Domain Adaptation Algorithm for Point Cloud Segmentation in Industrial Environments](https://arxiv.org/abs/2506.09552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Node-Level Graph Domain Adaptation by Alleviating Local Dependency](https://arxiv.org/abs/2512.13149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Retrieval-Augmented Generation with Two-Stage Retrieval: FlashRank Reranking and Query Expansion](https://doi.org/10.13140/rg.2.2.12631.74408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble of Pathology Foundation Models for MIDOG 2025 Track 2: Atypical Mitosis Classification](https://arxiv.org/abs/2509.02591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy minimization for domain adaptation in cell semantic segmentation](https://hdl.handle.net/2117/450932) | 2025 | UPCommons institutional repository (Universitat Politècnica de Catalunya) | — | — | Metadata verified | metadata_api |
-| [Evaluating LLMs for Zeolite Synthesis Event Extraction (ZSEE): A Systematic Analysis of Prompting Strategies](https://arxiv.org/abs/2512.15312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Open-Source Large Language Models for Technical Telecom Question Answering](https://arxiv.org/abs/2509.21949) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating the Robustness of Dense Retrievers in Interdisciplinary Domains](https://arxiv.org/abs/2506.21581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating User Experience in Conversational Recommender Systems: A Systematic Review Across Classical and LLM-Powered Approaches](https://arxiv.org/abs/2508.02096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidential Domain Adaptation for Remaining Useful Life Prediction with Incomplete Degradation](https://doi.org/10.1109/tim.2025.3551977) | 2025 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Examining and Adapting Time for Multilingual Classification via Mixture of Temporal Experts](https://arxiv.org/abs/2502.08825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Multilingual Sentiment Analysis for Sinhala, English and Code-Mixed Banking Reviews](https://doi.org/10.1109/icac69156.2025.11361448) | 2025 | 7th International Conference on Advancements in Computing (ICAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Explaining Time Series Classifiers with PHAR: Rule Extraction and Fusion from Post-hoc Attributions](https://arxiv.org/abs/2508.01687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

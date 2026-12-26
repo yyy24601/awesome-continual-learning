@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation](https://arxiv.org/abs/2609.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training deep physical neural networks with local physical information bottleneck](https://arxiv.org/abs/2602.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Deep Physics-Informed Kolmogorov-Arnold Networks](https://doi.org/10.1016/j.cma.2026.118761) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Translation from the Information Bottleneck Perspective: an Efficiency Analysis of Spatial Prepositions in Bitexts](https://doi.org/10.63317/35xqh9dxbax3) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UG-UMRE: Uncertainty-Guided Modality Augmentation and Distributional Calibration for Unified Multimodal Relation Extraction](https://doi.org/10.1145/3767308.3835772) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unifying Latent Collapse Metrics: What They Measure and What They Miss](https://arxiv.org/abs/2605.15965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Latent Personalization in LLMs](https://arxiv.org/abs/2609.33182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [SDMFFN: a novel specular detection median filtering fusion network for specular reflection removal in endoscopic images](https://doi.org/10.1088/2057-1976/ae291d) | 2025 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [Seeing What You Say: Expressive Image Generation from Speech](https://arxiv.org/abs/2511.03423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective LoRA for Visual Tokens and Attention Heads](https://arxiv.org/abs/2512.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semantic Communication based on Generative AI: A New Approach to Image Compression and Edge Optimization](https://arxiv.org/abs/2502.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Communication Unlearning: A Variational Information Bottleneck Approach for Backdoor Defense in Wireless Systems](https://doi.org/10.3390/fi18010017) | 2025 | Future Internet | — | — | Metadata verified | metadata_api |
-| [Semantic Feature Division Multiple Access for Digital Semantic Broadcast Channels](https://doi.org/10.1109/jiot.2025.3538764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Separable Computation of Information Measures](https://arxiv.org/abs/2501.15301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shared Spatial Memory Through Predictive Coding](https://arxiv.org/abs/2511.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [12 mJ per Class On-Device Online Few-Shot Class-Incremental Learning](https://doi.org/10.23919/date58400.2024.10546598) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Coding-Theoretic Analysis of Hyperspherical Prototypical Learning Geometry](https://arxiv.org/abs/2407.07664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cross-Lingual Meta-Learning Method Based on Domain Adaptation for Speech Emotion Recognition](https://arxiv.org/abs/2410.04633) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaFPP: Adapt-Focused Bi-Propagating Prototype Learning for Panoramic Activity Recognition](https://doi.org/10.1145/3664647.3680755) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Learning via a Negative Selection Strategy for Few-Shot Bioacoustic Event Detection](https://doi.org/10.1109/icme57554.2024.10687668) | 2024 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing Interpretability in Text Classification through Prototype Learning](https://arxiv.org/abs/2410.17546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Data Selection: A General Principle for Building Small Interpretable Models](https://arxiv.org/abs/2210.03921) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling Deep Learning for Interpretable Image Recognition](https://arxiv.org/abs/2210.08336) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Counterfactuals via Functional Mechanism](https://arxiv.org/abs/2208.02878) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Domain Generalization](https://arxiv.org/abs/2206.00047) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exemplar-free Online Continual Learning](https://doi.org/10.1109/icip46576.2022.9897554) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FairCLIP: Social Bias Elimination based on Attribute Prototype Learning and Representation Neutralization](https://arxiv.org/abs/2210.14562) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

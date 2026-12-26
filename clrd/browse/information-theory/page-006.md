@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unlearning Information Bottleneck: Machine Unlearning of Systematic Patterns and Biases](https://arxiv.org/abs/2405.14020) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Use-dependent Biases as Optimal Action under Information Bottleneck](https://arxiv.org/abs/2407.17793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VTrans: Accelerating Transformer Compression with Variational Information Bottleneck based Pruning](https://arxiv.org/abs/2406.05276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weakly Supervised Bayesian Shape Modeling from Unsegmented Medical Images](https://arxiv.org/abs/2405.09697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which bits went where? Past and future transfer entropy decomposition with the information bottleneck](https://arxiv.org/abs/2411.04992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Your decision path does matter in pre-training industrial recommenders with multi-source behaviors](https://arxiv.org/abs/2405.17132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$α$-TCVAE: On the relationship between Disentanglement and Diversity](https://arxiv.org/abs/2411.00588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Achievable and Analytic Solution to Information Bottleneck for Gaussian Mixtures](https://arxiv.org/abs/2302.03549) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [On Information Bottleneck for Gaussian Processes](https://arxiv.org/abs/2208.10136) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Compression for Minimizing Classification Error Probability: an Information-Theoretic Approach](https://arxiv.org/abs/2211.02012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto-optimal clustering with the primal deterministic information bottleneck](https://doi.org/10.3390/e24060771) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PatchGT: Transformer over Non-trainable Clusters for Learning Graph Representations](https://arxiv.org/abs/2211.14425) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Principled Paraphrase Generation with Parallel Corpora](https://arxiv.org/abs/2205.12213) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pruning Adversarially Robust Neural Networks without Adversarial Examples](https://arxiv.org/abs/2210.04311) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Energetic and Entropic Pathways in Molecular Systems](https://arxiv.org/abs/2203.07560) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging Information Retrieval to Enhance Spoken Language Understanding Prompts in Few-Shot Learning](https://doi.org/10.21437/interspeech.2025-175) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Shot Learning for Edge Detection on Point Clouds](https://doi.org/10.1109/tvcg.2025.3542475) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning for k-SAT](https://doi.org/10.1016/j.ic.2025.105385) | 2025 | Information and Computation | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision](https://doi.org/10.1109/wacv61041.2025.00631) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [BnBERT-iPET: Sparse Few-Shot Language Modeling for Bengali via Lottery Ticket Pruning](https://arxiv.org/abs/2608.05104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Single Distortion Artifacts and Multifactorial Clinical Quality: Few-shot Biparametric MRI Quality Assessment via Distortion-trained Prototypical Networks](https://arxiv.org/abs/2606.18872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cached Model-as-a-Resource: Provisioning Large Language Model Agents for Edge Intelligence in Space-air-ground Integrated Networks](https://doi.org/10.1109/ton.2025.3649068) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach](https://arxiv.org/abs/2608.18017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

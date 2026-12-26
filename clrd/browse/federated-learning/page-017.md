@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedLab: A Flexible Federated Learning Framework](https://arxiv.org/abs/2107.11621) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedPara: Low-Rank Hadamard Product for Communication-Efficient Federated Learning](https://arxiv.org/abs/2108.06098) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSoft: Soft Clustered Federated Learning with Proximal Local Updating](https://arxiv.org/abs/2112.06053) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinQA: A Dataset of Numerical Reasoning over Financial Data](https://arxiv.org/abs/2109.00122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FL-AGCNS: Federated Learning Framework for Automatic Graph Convolutional Network Search](https://arxiv.org/abs/2104.04141) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FL-NTK: A Neural Tangent Kernel-based Framework for Federated Learning Convergence Analysis](https://arxiv.org/abs/2105.05001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLOP: Federated Learning on Medical Datasets using Partial Networks](https://doi.org/10.1145/3447548.3467185) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GTG-Shapley: Efficient and Accurate Participant Contribution Evaluation in Federated Learning](https://arxiv.org/abs/2109.02053) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HAFLO: GPU-Based Acceleration for Federated Logistic Regression](https://arxiv.org/abs/2107.13797) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HarmoFL: Harmonizing Local and Global Drifts in Federated Learning on Heterogeneous Medical Images](https://arxiv.org/abs/2112.10775) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Information-Theoretic Bounds on the Generalization Error and Privacy Leakage in Federated Learning](https://arxiv.org/abs/2005.02503) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Intermittent Pulling with Local Compensation for Communication-Efficient Federated Learning](https://arxiv.org/abs/2001.08277) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Inverting Gradients -- How easy is it to break privacy in federated learning?](https://arxiv.org/abs/2003.14053) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Knowledge Federation: A Unified and Hierarchical Privacy-Preserving AI Framework](https://arxiv.org/abs/2002.01647) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Large-Scale Secure XGB for Vertical Federated Learning](https://doi.org/10.1145/3459637.3482361) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LASG: Lazily Aggregated Stochastic Gradients for Communication-Efficient Distributed Learning](https://arxiv.org/abs/2002.11360) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LDP-Fed: Federated Learning with Local Differential Privacy](https://arxiv.org/abs/2006.03637) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning from Peers at the Wireless Edge](https://arxiv.org/abs/2001.11567) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Detect Malicious Clients for Robust Federated Learning](https://arxiv.org/abs/2002.00211) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learn to Forget: Machine Unlearning via Neuron Masking](https://arxiv.org/abs/2003.10933) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

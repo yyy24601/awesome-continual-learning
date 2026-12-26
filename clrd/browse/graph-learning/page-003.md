@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating 3D Non-LTE Synthesis with Graph Neural Networks](https://doi.org/10.1051/0004-6361/202660077) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerating dynamic polarizability calculations of organic molecules using equivariant graph neural networks](https://arxiv.org/abs/2610.09389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating gas-network feasibility screening with a physics-informed graph neural network surrogate](https://doi.org/10.1016/j.egyai.2026.100876) | 2026 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating SO(2)-Equivariant Materials Models through Low-Precision Emulation](https://arxiv.org/abs/2610.35164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acceleration of an algebraic multigrid pressure solver using graph neural networks](https://arxiv.org/abs/2606.19251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate and Auditable ECG Classification via Visibility Graph Neural Networks](https://arxiv.org/abs/2610.41795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +81,7 @@
 | [A Hybrid Deep Learning Framework for Real-Time Intrusion Detection Using Graph Neural Networks and Transformer-Based Feature Fusion](https://doi.org/10.5281/zenodo.25046100) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](https://arxiv.org/abs/2612.01844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid GNN-FEM Framework for Phase-Field Fracture Simulation. Physics-Preserving Hybridization for Generalizable Surrogate Modeling](https://arxiv.org/abs/2606.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A hybrid temporal graph contrastive learning ensemble framework for intelligent blockchain attack classification](https://doi.org/10.1007/s10791-026-10950-z) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [A Hybrid TGN-SEAL Model for Dynamic Graph Link Prediction](https://doi.org/10.1140/epjds/s13688-026-00670-1) | 2026 | EPJ Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AICON: An operational global machine learning weather forecasting model](https://arxiv.org/abs/2608.24651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Cyber-Resilient Inventory Management Using Dynamic Asset Graphs, Contextual Risk Detection, and Secure Allocation](https://doi.org/10.63503/acset.200) | 2026 | Adroid Conference Series Engineering and Technology | — | — | Metadata verified | metadata_api |
@@ -165,6 +170,7 @@
 | [A Robust Watermark-based Fingerprint Framework for GNNs Ownership Verification](https://arxiv.org/abs/2609.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artemis: Anatomy-Resolved inTervention for Eliminating Multimodal NeuroImage confounderS](https://arxiv.org/abs/2606.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARTIFICIAL INTELLIGENCE AS A COMPUTATIONAL PARADIGM FOR FUNDAMENTAL SCIENCE](https://doi.org/10.52578/3135-0771-2026-4-27-35) | 2026 | Journal of Intelligent Digital Systems | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven personalized cancer therapeutics: from biomarker discovery to precision drug design](https://doi.org/10.3389/fonc.2026.1971509) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +178,8 @@
 | [Artificial Intelligence in Chemistry Research: Advancing the Synthesis of Biologically Active Natural Products and Heterocyclic Molecules](https://doi.org/10.5281/zenodo.25301868) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARTIFICIAL INTELLIGENCE IN DRUG DISCOVERY AND DEVELOPMENT](https://doi.org/10.5281/zenodo.25235623) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Social Media: Deep Learning Architectures, Transfer Learning, and Class Imbalance in Misinformation Detection](https://doi.org/10.48175/ijarsct-41812) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
+| [ARTIFICIAL INTELLIGENCE IN SORPTION MATERIALS CHEMISTRY: RECENT ADVANCES AND FUTURE PERSPECTIVES](https://doi.org/10.32014/2026.2518-1491.414) | 2026 | SERIES CHEMISTRY AND TECHNOLOGY | — | — | Metadata verified | metadata_api |
+| [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://doi.org/10.1109/tnse.2026.3768557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Comparison of Pretrained Graph Neural Networks and Gradient-Boosted Ensembles for ADMET Prediction on TDC and an Industrial Benchmark — code and per-seed results](https://doi.org/10.5281/zenodo.25457052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A systematic review of deep learning based intrusion detection for Internet of Things networks](https://doi.org/10.1007/s43926-026-00523-3) | 2026 | Discover Internet of Things | — | — | Metadata verified | metadata_api |
-| [A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking](https://arxiv.org/abs/2608.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ATGBuilder: Feature-Assisted Graph Learning for Activity Transition Graph Construction with Seed Supervision](https://arxiv.org/abs/2606.27080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A thematic classification of network-oriented approaches in manufacturing systems: A bibliometric analysis](https://doi.org/10.5281/zenodo.25118244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [A Theory of Random Graph Shift in Truncated-Spectrum vRKHS](https://arxiv.org/abs/2602.23880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ATLAS: A Foundation Neural Sampler for Amorphous Materials](https://arxiv.org/abs/2607.19198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks](https://doi.org/10.1145/3806645.3807597) | 2026 | Proceedings of the 35th International Symposium on High-Performance Parallel and Distributed Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AtlasULP: Domain-aware Universal Link Prediction via Relation Atlas](https://arxiv.org/abs/2611.07347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Atmospheric graph for wind power forecasting](https://arxiv.org/abs/2612.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

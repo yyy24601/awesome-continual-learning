@@ -121,7 +121,7 @@
 | [PerFact: Perception-Derived Fact Prompting for 3D Brain MRI Report Generation](https://arxiv.org/abs/2608.17926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction](https://arxiv.org/abs/2603.00149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects](https://arxiv.org/abs/2611.22990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots](https://arxiv.org/abs/2612.34892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots](https://arxiv.org/abs/2612.34892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Plato&#x27;s Key: The Shared Geometry of Language Models](https://arxiv.org/abs/2612.33762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pneumonia Detection on Chest X-Rays Derived from a U-Net Segmentation Model](https://arxiv.org/abs/2611.09943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poincaré Vision Transformer, a foundational model to analyze Poincaré maps](https://arxiv.org/abs/2611.36115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

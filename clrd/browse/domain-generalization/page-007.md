@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ViewDreamer: A Robot World Model beyond Fixed Camera Setups](https://arxiv.org/abs/2611.26981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI](https://doi.org/10.34133/icomputing.1851) | 2026 | Intelligent Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vision-only motion forecasting for unstructured indian traffic using class-wise ensemble LSTM and explainable AI](https://doi.org/10.1016/j.trip.2026.102425) | 2026 | Transportation Research Interdisciplinary Perspectives | — | — | Metadata verified | metadata_api |
+| [VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation](https://arxiv.org/abs/2608.25872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [V-JEPA Policy: Building Effective World-Action Models on Predictive Visual Latents](https://arxiv.org/abs/2609.37250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation](https://arxiv.org/abs/2612.21345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [VMSpec: A Decompiler-based Approach against Virtual Machine Obfuscation](https://arxiv.org/abs/2610.29566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VSRo-200: A Romanian Visual Speech Recognition Dataset for Studying Supervision and Multimodal Robustness](https://arxiv.org/abs/2607.08112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Watching Movies Like a Human: Egocentric Emotion Understanding for Embodied Companions](https://arxiv.org/abs/2604.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wave2Body: Rethinking mmWave Human Pose Estimation as Radar-to-Body Token Translation](https://arxiv.org/abs/2607.18875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaveRNet: Wavelet-Guided Frequency Learning for Multi-Source Domain-Generalized Retinal Vessel Segmentation](https://arxiv.org/abs/2601.05942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weakly Supervised Concept Learning for Object-centric Visual Reasoning](https://arxiv.org/abs/2605.08201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly-supervised Kidney Tumor Classification from CT Scans with Multi-Instance Learning and Anatomical Filtering](https://arxiv.org/abs/2609.07178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation](https://arxiv.org/abs/2607.06118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WED-Net: A Weather-Effect Disentanglement Network with Causal Augmentation for Urban Flow Prediction](https://doi.org/10.1145/3774904.3793059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Domain Generalization through Attenuation of Domain-Specific Information](https://arxiv.org/abs/2504.06781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization Under Posterior Drift](https://arxiv.org/abs/2510.04441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization using Action Sequences for Egocentric Action Recognition](https://arxiv.org/abs/2506.17685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization via Discrete Codebook Learning](https://arxiv.org/abs/2504.06572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization via Pareto Optimal Gradient Matching](https://arxiv.org/abs/2507.14227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalized Stereo Matching with Uncertainty-guided Data Augmentation](https://arxiv.org/abs/2508.01303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DONOD: Efficient and Generalizable Instruction Fine-Tuning for LLMs via Model-Intrinsic Dataset Pruning](https://arxiv.org/abs/2504.14810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DoSReMC: Domain Shift Resilient Mammography Classification using Batch Normalization Adaptation](https://arxiv.org/abs/2508.15452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Double Helix Diffusion for Cross-Domain Anomaly Image Generation](https://arxiv.org/abs/2509.12787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation](https://arxiv.org/abs/2511.22948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRAGON: Domain-specific Robust Automatic Data Generation for RAG Optimization](https://arxiv.org/abs/2505.10989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRIVE: Disfluency-Rich Synthetic Dialog Data Generation Framework for Intelligent Vehicle Environments](https://arxiv.org/abs/2507.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Axis RCCL: Representation-Complete Convergent Learning for Organic Chemical Space](https://arxiv.org/abs/2512.14418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

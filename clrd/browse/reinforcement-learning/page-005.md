@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing Quantum Reinforcement Learning with Differentiable Quantum Architecture Search and Adaptive Non-local Observables](https://arxiv.org/abs/2611.19182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Smart and Sustainable Utilities with AI at the Pattern Recognition Lab](https://doi.org/10.1007/978-3-032-43539-2_14) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [Advantage-based Temporal Attack in Reinforcement Learning](https://arxiv.org/abs/2602.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning](https://arxiv.org/abs/2611.38931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,6 +41,7 @@
 | [AgentVNE: LLM-Augmented Graph Reinforcement Learning for Affinity-Aware Multi-Agent Placement in Edge Agentic AI](https://arxiv.org/abs/2601.02021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aggregation method for virtual power plants and distributed resources based on multi-agent reinforcement learning](https://doi.org/10.1016/j.egyr.2026.110010) | 2026 | Energy Reports | — | — | Metadata verified | metadata_api |
 | [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Reinforcement Learning Framework for Energy-Efficient Capacitated Fleet Routing in Automotive Logistics](https://doi.org/10.29228/pastech.15) | 2026 | Proceedings of Automotive Science and Technology | — | — | Metadata verified | metadata_api |
 | [Agri-R1: Agricultural Reasoning for Disease Diagnosis via Automated-Synthesis and Reinforcement Learning](https://arxiv.org/abs/2601.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AHBid: An Adaptable Hierarchical Bidding Framework for Cross-Channel Advertising](https://doi.org/10.1145/3774904.3792322) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hessian-Free Actor-Critic Algorithm for Bi-Level Reinforcement Learning with Applications to LLM Fine-Tuning](https://arxiv.org/abs/2601.16399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +126,7 @@
 | [A position-aware framework for coordinated pushing and grasping in dense clutter via deep reinforcement learning](https://doi.org/10.1108/ria-01-2026-0009) | 2026 | Robotic Intelligence and Automation | — | — | Metadata verified | metadata_api |
 | [Appendix (Reinforcement learning for jet control to mitigate material intrusion at a coastal open-channel intake)](https://doi.org/10.5281/zenodo.25488959) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Application Research of Adaptive Reinforcement Learning Algorithm in Network Security Communication Optimization of Flood Disaster Warning System](https://doi.org/10.1142/s0218539326500579) | 2026 | International Journal of Reliability Quality and Safety Engineering | — | — | Metadata verified | metadata_api |
+| [Applications of Deep Reinforcement Learning to Mobile Robots: A Review from Single-Robot Decision-Making to Multi-Agent Coordination](https://doi.org/10.70267/cai.v4n1.0116) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Applying Reinforcement Learning in Empty Car Repositioning in Online Ride-Hailing Platforms](https://doi.org/10.1007/978-3-319-23519-6_1695-1) | 2026 | Encyclopedia of GIS | — | — | Metadata verified | metadata_api |
 | [Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges](https://arxiv.org/abs/2611.37849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries](https://arxiv.org/abs/2611.37128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,6 +140,7 @@
 | [A Reinforcement Learning-Based Model for Mapping and Goal-Directed Navigation Using Multiscale Place Fields](https://arxiv.org/abs/2601.03520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reinforcement Learning-based Transmission Expansion Framework Considering Strategic Bidding in Electricity Markets](https://doi.org/10.1109/pesgm58988.2026.11693158) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Reinforcement Learning Based Universal Sequence Design for Polar Codes](https://arxiv.org/abs/2601.20118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reinforcement Learning Framework for Adaptive Quality Inspection Policy Control in Smart Manufacturing](https://doi.org/10.5281/zenodo.25557707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Reinforcement Learning Method to Navigate SMEFT Operator Space](https://arxiv.org/abs/2611.21439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Relative-Budget Theory for Reinforcement Learning with Verifiable Rewards in Large Language Model Reasoning](https://arxiv.org/abs/2602.01523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are More Tokens Rational? Inference-Time Scaling in Language Models as Adaptive Resource Rationality](https://arxiv.org/abs/2602.10329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Autodiscover: A reinforcement learning recommendation system for the cold-start imbalance challenge in active learning, powered by graph-aware thompson sampling](https://arxiv.org/abs/2602.05087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoGrid: Automated Wireless Network Optimization using Digital Twins, Software-Defined Networking, and Edge-Cloud Intelligence](https://doi.org/10.5281/zenodo.25202125) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Automated Neural Network Auditing (ANNA) for Energy Market Settlements: A Machine and Reinforcement Learning-Based Approach](https://arxiv.org/abs/2611.30020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic Constraint Policy Optimization based on Continuous Constraint Interpolation Framework for Offline Reinforcement Learning](https://arxiv.org/abs/2601.23010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous AI Agents for Option Hedging: Enhancing Financial Stability through Shortfall Aware Reinforcement Learning](https://doi.org/10.1145/3829441.3829635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous AI Agents for Real-Time Affordable Housing Site Selection: Multi-Objective Reinforcement Learning Under Regulatory Constraints](https://arxiv.org/abs/2602.03940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents](https://arxiv.org/abs/2602.10356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous Navigation at the Nano-Scale: Algorithms, Architectures, and Constraints](https://arxiv.org/abs/2601.13252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

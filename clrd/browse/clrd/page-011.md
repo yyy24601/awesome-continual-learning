@@ -68,7 +68,6 @@
 | [ScaIL: Classifier Weights Scaling for Class Incremental Learning](https://doi.org/10.1109/wacv45572.2020.9093562) | 2020 | WACV | — | A | Metadata verified | metadata_api |
 | [SERIL: Noise Adaptive Speech Enhancement Using Regularization-based Incremental Learning](https://doi.org/10.21437/interspeech.2020-2213) | 2020 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Tell Me What This Is: Few-Shot Incremental Object Learning by a Robot](https://doi.org/10.1109/iros45743.2020.9341140) | 2020 | IROS | C | A | Metadata verified | metadata_api |
-| [Continual Learning with Knowledge Transfer for Sentiment Classification](https://www.cs.uic.edu/~liub/publications/ECML-PKDD-2020.pdf) | 2020 | ECML PKDD | B | A | Candidate | curated_label |
 | [RPSNet An Adaptive Random Path Selection Approach for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2020 | TPAMI | A | — | Conflict | curated_label |
 | [Adaptive Compression-based Lifelong Learning](https://arxiv.org/abs/1907.09695) | 2019 | BMVC | C | A | Metadata verified | curated_label |
 | [Continual Learning for Sentence Representations Using Conceptors](https://arxiv.org/abs/1904.09187) | 2019 | NAACL | B | A | Metadata verified | curated_label |
@@ -97,6 +96,7 @@
 | [Bridging Inter-Task Gap of Continual Self-Supervised Learning With External Data](https://doi.org/10.1109/tcsvt.2025.3626544) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | metadata_api |
 | [Buffer-free Class-Incremental Learning with Out-of-Distribution Detection](https://doi.org/10.1016/j.patcog.2025.112441) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [CASP: Few-Shot Class-Incremental Learning with CLS Token Attention Steering Prompts](https://doi.org/10.1016/j.patcog.2026.113306) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Class-incremental learning network for real-time anomaly recognition in surveillance environments](https://doi.org/10.1016/j.patcog.2025.112064) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [CLTR: Continual learning time-varying regularization for robust classification of noisy label images](https://doi.org/10.1016/j.patcog.2025.112137) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach](https://doi.org/10.1145/3820769) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
 | [Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification](https://doi.org/10.1109/icassp55912.2026.11461843) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -110,6 +110,7 @@
 | [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction](https://doi.org/10.1109/icassp55912.2026.11464858) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distribution-aware sampling of replay buffer for mitigating catastrophic forgetting](https://doi.org/10.1016/j.ins.2026.123640) | 2026 | Information Sciences | B | — | Metadata verified | metadata_api |
+| [Domain incremental learning for object detection](https://doi.org/10.1016/j.patcog.2025.111882) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory](https://doi.org/10.1109/icassp55912.2026.11462095) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FGGM: Fisher-Guided Gradient Masking for Continual Learning](https://doi.org/10.1109/icassp55912.2026.11462111) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -133,6 +134,7 @@
 | [Mistake gating leads to energy and memory efficient continual learning](https://doi.org/10.1162/neco.a.1602) | 2026 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Catastrophic Forgetting in Online Continual Learning With Dual-Margin Contrastive Replay](https://doi.org/10.1109/tcsvt.2025.3639309) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | metadata_api |
 | [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2025.112753) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Nearest-neighbor class prototype prompt and simulated logits for continual learning](https://doi.org/10.1016/j.patcog.2025.111933) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Negative-weighted knowledge distillation regularized graph convolutional network for multi-label class-incremental learning](https://doi.org/10.1016/j.patcog.2026.113657) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [OpenCIL: Benchmarking out-of-distribution detection in class incremental learning](https://doi.org/10.1016/j.patcog.2025.112163) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://doi.org/10.1109/tcsvt.2025.3596238) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -145,6 +147,7 @@
 | [SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11462142) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-Oriented Formation Decision via Reinforcement Learning: Herding an Attacking Swarm](https://doi.org/10.1109/tase.2026.3723454) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Metric Slingshot: Navigational Reuse as Width-Optimal Structural Decoupling in Continual Learning](https://doi.org/10.1162/neco.a.1590) | 2026 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [THMM-CLIP: Task-Guided Hierarchical Multi-Modal Alignment for Rehearsal-Free Class Incremental Learning](https://openreview.net/forum?id=IzlMqB9psN) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | curated_label |
 | [TIPS: Two-level prompt selection for more stability-plasticity balance in continual learning](https://doi.org/10.1016/j.patcog.2025.112276) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Towards Redundancy-Free Sub-networks in Continual Learning](https://doi.org/10.1016/j.patcog.2025.112020) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Incremental Learning with Concept Drift Detection and Prototype-based Embeddings for Graph Stream Classification](https://doi.org/10.1109/ijcnn60899.2024.10650724) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
 | [InfRS: Incremental Few-Shot Object Detection in Remote Sensing Images](https://doi.org/10.1109/tgrs.2024.3475482) | 2024 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning a Low-Rank Feature Representation: Achieving Better Trade-Off between Stability and Plasticity in Continual Learning](https://arxiv.org/abs/2312.08740) | 2024 | ICASSP | B | — | Metadata verified | curated_label |
-| [Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning](https://arxiv.org/abs/2407.01397) | 2024 | ICPR | C | B | Metadata verified | curated_label |
-| [Multi-Modal Continual Pre-Training For Audio Encoders](https://doi.org/10.1109/icassp48485.2024.10446424) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Multivariate Prototype Representation for Domain-Generalized Incremental Learning](https://doi.org/10.1016/j.cviu.2024.104215) | 2024 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

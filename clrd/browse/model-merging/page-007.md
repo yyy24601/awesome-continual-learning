@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FREE-Merging: Fourier Transform for Model Merging with Lightweight Experts](https://arxiv.org/abs/2411.16815) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FusionBench: A Comprehensive Benchmark of Deep Model Fusion](https://arxiv.org/abs/2406.03280) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Generalization Analysis of Stochastic Weight Averaging with General Sampling](https://proceedings.mlr.press/v235/wang24bl.html) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Geometry of the Loss Landscape in Overparameterized Neural Networks: Symmetries and Invariances](https://proceedings.mlr.press/v139/simsek21a/simsek21a.pdf) | 2021 (hint) | Unknown | — | — | Candidate | — |
 | [G-Merging: Graph Models Merging for Parameter-Efficient Multi-Task Knowledge Consolidation](https://openreview.net/pdf?id=FoTtvLkkfU) | 2026 (hint) | Unknown | — | — | Candidate | — |

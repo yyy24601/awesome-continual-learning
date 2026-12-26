@@ -4,6 +4,34 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hand-Object Contact Transition Detection in Egocentric Video](https://arxiv.org/abs/2611.13486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment](https://arxiv.org/abs/2612.19173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition](https://arxiv.org/abs/2611.12187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model](https://arxiv.org/abs/2605.31234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HAViT: Historical Attention Vision Transformer](https://doi.org/10.1109/cai68641.2026.11536489) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HBA-Net: Frequent-Pattern Weighted Hypergraph with Bidirectional Attention for Set-to-Set Recommendation](https://doi.org/10.3390/sym18122081) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
+| [HCFT: Hierarchical Convolutional Fusion Transformer for EEG Decoding](https://arxiv.org/abs/2601.12279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HDS-Net: Heterogeneous Dual-Branch Multi-Scale Network for Early Damage Recognition of Offshore Floating Wind Turbines](https://doi.org/10.3390/s26247968) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [HEART: Hierarchical Expert Adaptive Refinement Transformer for ECG Representation Learning](https://arxiv.org/abs/2611.30298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HELIX: Scaling Raw Audio Understanding with Hybrid Mamba-Attention Beyond the Quadratic Limit](https://arxiv.org/abs/2603.21316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HeterSEED: Semantics-Structure Decoupling for Heterogeneous Graph Learning under Heterophily](https://arxiv.org/abs/2605.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HFS-TriNet: A Three-Branch Collaborative Feature Learning Network for Prostate Cancer Classification from TRUS Videos](https://arxiv.org/abs/2604.22388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Contrastive Learning for Multimodal Data](https://arxiv.org/abs/2604.05462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Graph Representation Learning with Pooling-Induced Substructures](https://arxiv.org/abs/2611.14126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Mesh Transformers with Topology-Guided Pretraining for Morphometric Analysis of Brain Structures](https://arxiv.org/abs/2604.05215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Modeling of ICD Codes in EHR Foundation Models](https://arxiv.org/abs/2606.15447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Molecular Representation Learning via Fragment-Based Self-Supervised Embedding Prediction](https://arxiv.org/abs/2602.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Pooling for Sheaf Neural Networks](https://arxiv.org/abs/2606.20932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Pre-Training of Vision Encoders with Large Language Model](https://arxiv.org/abs/2604.00086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Semantic Correlation-Aware Masked Autoencoder for Unsupervised Audio-Visual Representation Learning](https://doi.org/10.1109/icme66108.2026.11791867) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchy-Guided Multimodal Representation Learning for Taxonomic Inference](https://arxiv.org/abs/2603.25573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiERO-StepG @ Ego4D Step Grounding Challenge: hierarchical activity understanding enables zero-shot step grounding](https://arxiv.org/abs/2605.31227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks](https://arxiv.org/abs/2601.10483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks](https://arxiv.org/abs/2612.33044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiRo: A Compact Four-Directional Hierarchical Reservoir Token-Mixer for Efficient Image Classification](https://doi.org/10.1145/3822454.3822478) | 2026 | Proceedings of the International Conference on Neuromorphic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HistoFusionNet: Histogram-Guided Fusion and Frequency-Adaptive Refinement for Nighttime Image Dehazing](https://arxiv.org/abs/2604.03800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HistoMet: A Pan-Cancer Deep Learning Framework for Prognostic Prediction of Metastatic Progression and Site Tropism from Primary Tumor Histopathology](https://arxiv.org/abs/2602.07608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +42,7 @@
 | [Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network](https://doi.org/10.1109/satml68715.2026.00011) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HoSAFC: Adaptive Structure-Attribute Fusion with Cut-Guided Learning for Attributed Bipartite Graph Clustering](https://arxiv.org/abs/2612.33810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HoT-SSM:Higher-order Temporal Knowledge Graph Reasoning with State Space Models for Health Care](https://arxiv.org/abs/2606.05994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective](https://arxiv.org/abs/2612.37375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective](https://arxiv.org/abs/2612.37375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning](https://arxiv.org/abs/2602.10622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How does feature learning reshape the function space?](https://arxiv.org/abs/2605.17718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Label Imbalance Shapes Geometry: A General Spectral Analysis of Multi-Label Neural Collapse](https://arxiv.org/abs/2605.01897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -28,6 +56,7 @@
 | [HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2604.08883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HumanNet: Scaling Human-centric Video Learning to One Million Hours](https://arxiv.org/abs/2605.06747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid ConvNeXt-Swin Model for AI Image Detection](https://arxiv.org/abs/2611.36298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid ensemble learning framework for robust heart disease classification](https://doi.org/10.53388/mds202710005) | 2026 | Medical Data Science | — | — | Metadata verified | metadata_api |
 | [Hybrid Federated and Split Learning for Privacy Preserving Clinical Prediction and Treatment Optimization](https://doi.org/10.1109/southeastcon63549.2026.11476559) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyBridge: Bridge-Guided Self-Supervised Hyperbolic Hypergraph Representation Learning](https://arxiv.org/abs/2611.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid LSTM–XGBoost Model for Multi-Horizon Weather Nowcasting at Formula 1 Circuits](https://doi.org/10.32877/bt.v9i2.4287) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
@@ -45,6 +74,7 @@
 | [Hyperparameter Transfer For Reinforcement Learning Post-Training](https://arxiv.org/abs/2612.02728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperTree: Scalable Unsupervised Hierarchy Discovery in Hyperbolic Space](https://arxiv.org/abs/2612.02190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://arxiv.org/abs/2606.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypothesis-Driven Artificial Intelligence in Complex Biological Systems: A Closed-Loop Discovery Framework](https://doi.org/10.24976/discov.med.202638215.289) | 2026 | Discovery Medicine | — | — | Metadata verified | metadata_api |
 | [Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid](https://arxiv.org/abs/2605.18959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HySpec Dataset: Cross-Sensor, Cross-Level Hyperspectral Patches for Representation Learning](https://doi.org/10.26165/juelich-data/xvzcrk) | 2026 | Jülich DATA | — | — | Metadata verified | metadata_api |
 | [HyVIC: A Metric-Driven Spatio-Spectral Hyperspectral Image Compression Architecture Based on Variational Autoencoders](https://doi.org/10.1109/jstars.2026.3750496) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -56,12 +86,13 @@
 | [Identify then Realize: Contrastive Learning of Latent Port-Hamiltonian Dynamics from Partial Observations](https://arxiv.org/abs/2605.16682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identity-Aware U-Net: Fine-grained Cell Segmentation via Identity-Aware Representation Learning](https://arxiv.org/abs/2604.09702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDIOLEX: Unified and Continuous Representations for Idiolectal and Stylistic Variation](https://arxiv.org/abs/2604.04704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Iditarod: What Makes a Good Distributed Trace Representation?](https://arxiv.org/abs/2612.29133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iditarod: What Makes a Good Distributed Trace Representation?](https://arxiv.org/abs/2612.29133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IDRL: An Individual-Aware Multimodal Depression-Related Representation Learning Framework for Depression Diagnosis](https://arxiv.org/abs/2603.11644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iGVLM: Dynamic Instruction-Guided Vision Encoding for Question-Aware Multimodal Understanding](https://arxiv.org/abs/2603.02748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IIT Patna at &quot;ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026&quot;](https://arxiv.org/abs/2612.28273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Image Classification via Random Dilated Convolution with Multi-Branch Feature Extraction and Context Excitation](https://arxiv.org/abs/2604.25188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imagine Before Concentration: Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval](https://arxiv.org/abs/2604.03653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Imbalance-Aware Intrusion Detection Using Deep Feature Selection](https://doi.org/10.37965/jait.2026.1725) | 2026 | Journal of Artificial Intelligence and Technology | — | — | Metadata verified | metadata_api |
 | [IMPACT-Seg: Consistent Anatomical Segmentation and Representation Learning Across CT, CBCT, and MRI](https://arxiv.org/abs/2611.32903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Bias of Mirror Flow in Homogeneous Neural Networks: Sparse and Dense Feature Learning](https://arxiv.org/abs/2605.19458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Neural Representation Facilitates Unified Universal Vision Encoding](https://arxiv.org/abs/2601.14256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,6 +126,7 @@
 | [Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment](https://arxiv.org/abs/2612.31935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes](https://arxiv.org/abs/2611.37847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intervention-Aware Multiscale Representation Learning from Imaging Phenomics and Perturbation Transcriptomics](https://arxiv.org/abs/2604.22832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intrinsic Manifold Topology Governs Nonlinear Convergence in Sinusoidal Implicit Neural Representations](https://doi.org/10.5281/zenodo.25557701) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.23888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Investigating Permutation-Invariant Discrete Representation Learning for Spatially Aligned Images](https://arxiv.org/abs/2604.01843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,6 +136,7 @@
 | [It Just Takes Two: Scaling Amortized Inference to Large Sets](https://arxiv.org/abs/2605.07972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining](https://arxiv.org/abs/2603.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JAEGER-Train and JAEGER-Bench: Human-Verified Datasets for Low-Oblique UAV Vision–Language Understanding](https://doi.org/10.21227/6m9z-0z92) | 2026 | IEEE DataPort | — | — | Metadata verified | metadata_api |
 | [JAISP: A Joint Rubin-Euclid Foundation Model for Cross-Instrument Source Detection and Astrometry](https://arxiv.org/abs/2611.31204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEPA-MSAC: A Joint-Embedding Predictive Architecture for Multimodal Sensing-Assisted Communications](https://arxiv.org/abs/2603.29796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,6 +154,7 @@
 | [Key Principles of Graph Machine Learning: Representation, Robustness, and Generalization](https://arxiv.org/abs/2602.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Khatri-Rao Clustering for Data Summarization](https://arxiv.org/abs/2603.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition](https://arxiv.org/abs/2612.38650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KineGait: A Multicenter Dataset of Bilateral Six-Degree-of-Freedom Knee Kinematics for Gait Representation Learning and Disease Recognition](https://doi.org/10.5281/zenodo.25591483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Knowledge-Embedded Latent Projection for Robust Representation Learning](https://arxiv.org/abs/2602.16709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Graph Modulated Deep Learning for Limited-Sample Clinical Data Analysis](https://arxiv.org/abs/2605.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Integrated Representation Learning for Crypto Anomaly Detection under Extreme Label Scarcity; Relational Domain-Logic Integration with Retrieval-Grounded Context and Path-Level Explanations](https://arxiv.org/abs/2601.12839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,37 +204,3 @@
 | [Learning from Brain Topography: A Hierarchical Local-Global Graph-Transformer Network for EEG Emotion Recognition](https://arxiv.org/abs/2601.10525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation](https://arxiv.org/abs/2605.25012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Language-Driven Sequence-Level Modal-Invariant Representations for Video-Based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2601.12062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning MDP abstractions from visual observations via latent quantization](https://doi.org/10.3217/ftp2b-kwq52) | 2026 | TUGraz OPEN Library (Graz University of Technology) | — | — | Metadata verified | metadata_api |
-| [Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation](https://arxiv.org/abs/2606.01047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Physiology-Informed Vocal Spectrotemporal Representations for Speech Emotion Recognition](https://arxiv.org/abs/2602.13259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Rate Transfer and Feature Learning Across Depth for Constrained Spectral Optimizers: Complete Scion](https://arxiv.org/abs/2611.15291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Reconstructive Embeddings in Reproducing Kernel Hilbert Spaces via the Representer Theorem](https://doi.org/10.1109/ojcs.2026.3682462) | 2026 | IEEE Open Journal of the Computer Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Representations from Incomplete EHR Data with Dual-Masked Autoencoding](https://arxiv.org/abs/2602.15159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Self-Explainable Edge Representations via Compositional Geometry](https://arxiv.org/abs/2612.28869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning Sparse Latent Predictive Foundation Model for Multimodal Neuroimaging](https://arxiv.org/abs/2606.14957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation](https://arxiv.org/abs/2612.30465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning Spectrally Expressive Music Representations through Frequency-Dependent and Structure-Preserving Spectrogram Modeling](https://arxiv.org/abs/2612.20515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention](https://arxiv.org/abs/2612.11848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data](https://arxiv.org/abs/2605.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning temporal embeddings from electronic health records of chronic kidney disease patients](https://arxiv.org/abs/2601.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Discover: A Generalized Framework for Raga Identification without Forgetting](https://doi.org/10.1109/ncc68160.2026.11478900) | 2026 | National Conference on Communications (NCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Solve Compositional Geometry Routing Problems](https://arxiv.org/abs/2605.18094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Test: Latent Representation Learning for Dynamic Instability Detection](https://arxiv.org/abs/2604.10967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning What to Transfer: Reasoning-Guided Multimodal Representation Learning for Cross-Domain Recommendation](https://arxiv.org/abs/2606.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning with Adaptive Prototype Manifolds for Out-of-Distribution Detection](https://arxiv.org/abs/2602.05349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learn Temporal Consistency For Robust Satellite Video Detector](https://arxiv.org/abs/2606.15112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold](https://arxiv.org/abs/2611.30955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lecture notes: From Gaussian processes to feature learning](https://arxiv.org/abs/2602.12855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEDGER: LLM-Evidence-Driven Graph-Encoded Clustering-Friendly Representations for Short Texts](https://arxiv.org/abs/2611.18806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking](https://doi.org/10.1145/3770743.3803986) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LEMON: a foundation model for nuclear morphology in Computational Pathology](https://arxiv.org/abs/2603.25802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Le MuMo JEPA: Multi-Modal Self-Supervised Representation Learning with Learnable Fusion Tokens](https://arxiv.org/abs/2603.24327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning](https://arxiv.org/abs/2603.10648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LESSViT: Robust Hyperspectral Representation Learning under Spectral Configuration Shift](https://arxiv.org/abs/2605.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Breath Cues and Feature Refinement for Generalizable Audio Deepfake Detection](https://arxiv.org/abs/2602.13596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Segmentation Representations for Efficient Classification: A Self-Configuring Framework Based on nnU-Net](https://arxiv.org/abs/2611.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yorùbá](https://doi.org/10.21437/speechprosody.2026-8) | 2026 | Speech Prosody | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Representation Learning](https://arxiv.org/abs/2604.10780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

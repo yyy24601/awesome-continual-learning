@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prompt-enhanced Federated Content Representation Learning for Cross-domain Recommendation](https://doi.org/10.1145/3589334.3645337) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RBLA: Rank-Based-LoRA-Aggregation for Fine-tuning Heterogeneous Models in FLaaS](https://arxiv.org/abs/2408.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Review of the low-lying excited baryons $Σ^&#42;(1/2^-)$](https://doi.org/10.1088/0256-307x/41/10/101401) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Finetuning of Foundation Models via Alternating Minimization of LoRA](https://arxiv.org/abs/2409.02346) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sample-efficient estimation of entanglement entropy through supervised learning](https://doi.org/10.1103/physreva.109.012403) | 2024 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SPD-CFL: Stepwise Parameter Dropout for Efficient Continual Federated Learning](https://arxiv.org/abs/2405.09394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StarCoder 2 and The Stack v2: The Next Generation](https://arxiv.org/abs/2402.19173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Study of SVOM/ECLAIRs inhomogeneities in the detection plane below 8 keV and their mitigation for the trigger performances](https://arxiv.org/abs/2401.13619) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SubjECTive-QA: Measuring Subjectivity in Earnings Call Transcripts&#x27; QA Through Six-Dimensional Feature Analysis](https://arxiv.org/abs/2410.20651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuperCLUE-Fin: Graded Fine-Grained Analysis of Chinese LLMs on Diverse Financial Tasks and Applications](https://arxiv.org/abs/2404.19063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [FedGraphNN: A Federated Learning System and Benchmark for Graph Neural Networks](https://arxiv.org/abs/2104.07145) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHM: Efficient Federated Learning for Heterogeneous Models via Low-rank Factorization](https://arxiv.org/abs/2111.14655) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedJAX: Federated learning simulation with JAX](https://arxiv.org/abs/2108.02117) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedLab: A Flexible Federated Learning Framework](https://arxiv.org/abs/2107.11621) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedPara: Low-Rank Hadamard Product for Communication-Efficient Federated Learning](https://arxiv.org/abs/2108.06098) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSoft: Soft Clustered Federated Learning with Proximal Local Updating](https://arxiv.org/abs/2112.06053) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinQA: A Dataset of Numerical Reasoning over Financial Data](https://arxiv.org/abs/2109.00122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FL-AGCNS: Federated Learning Framework for Automatic Graph Convolutional Network Search](https://arxiv.org/abs/2104.04141) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FL-NTK: A Neural Tangent Kernel-based Framework for Federated Learning Convergence Analysis](https://arxiv.org/abs/2105.05001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLOP: Federated Learning on Medical Datasets using Partial Networks](https://doi.org/10.1145/3447548.3467185) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

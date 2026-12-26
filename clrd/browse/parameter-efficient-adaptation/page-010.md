@@ -4,6 +4,28 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Introducing Routing Functions to Vision-Language Parameter-Efficient Fine-Tuning with Low-Rank Bottlenecks](https://arxiv.org/abs/2403.09377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Closer Look at Parameter-Efficient Tuning in Diffusion Models](https://arxiv.org/abs/2303.18181) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AIM: Adapting Image Models for Efficient Video Action Recognition](https://arxiv.org/abs/2302.03024) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Approximated Prompt Tuning for Vision-Language Pre-trained Models](https://arxiv.org/abs/2306.15706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AutoPEFT: Automatic Configuration Search for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2301.12132) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond Sole Strength: Customized Ensembles for Generalized Vision-Language Models](https://arxiv.org/abs/2311.17091) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [CLIP goes 3D: Leveraging Prompt Tuning for Language Grounded 3D Recognition](https://arxiv.org/abs/2303.11313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Contrastive Alignment of Vision to Language Through Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2303.11866) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Convolutional Visual Prompt for Robust Visual Perception](https://arxiv.org/abs/2303.00198) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Diversity-Aware Meta Visual Prompting](https://arxiv.org/abs/2303.08138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DTL: Disentangled Transfer Learning for Visual Recognition](https://arxiv.org/abs/2312.07856) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dual-path Adaptation from Image to Video Transformers](https://arxiv.org/abs/2303.09857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [From Visual Prompt Learning to Zero-Shot Transfer: Mapping Is All You Need](https://arxiv.org/abs/2303.05266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Instance-aware Dynamic Prompt Tuning for Pre-trained Point Cloud Models](https://arxiv.org/abs/2304.07221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [$k$NN-Adapter: Efficient Domain Adaptation for Black-Box Language Models](https://arxiv.org/abs/2302.10879) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LION: Implicit Vision Prompt Tuning](https://arxiv.org/abs/2303.09992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention](https://arxiv.org/abs/2303.16199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MixPHM: Redundancy-Aware Parameter-Efficient Tuning for Low-Resource Visual Question Answering](https://arxiv.org/abs/2303.01239) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-modal Prompting for Low-Shot Temporal Action Localization](https://arxiv.org/abs/2303.11732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multimodal Prompting with Missing Modalities for Visual Recognition](https://arxiv.org/abs/2303.03369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MV-Adapter: Multimodal Video Transfer Learning for Video Text Retrieval](https://arxiv.org/abs/2301.07868) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Offsite-Tuning: Transfer Learning without Full Model](https://arxiv.org/abs/2302.04870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Parameter-efficient Tuning of Large-scale Multimodal Foundation Model](https://arxiv.org/abs/2305.08381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Patch-Prompt Aligned Bayesian Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2303.09100) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

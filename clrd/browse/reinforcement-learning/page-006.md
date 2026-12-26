@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automatic Constraint Policy Optimization based on Continuous Constraint Interpolation Framework for Offline Reinforcement Learning](https://arxiv.org/abs/2601.23010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous AI Agents for Option Hedging: Enhancing Financial Stability through Shortfall Aware Reinforcement Learning](https://doi.org/10.1145/3829441.3829635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous AI Agents for Real-Time Affordable Housing Site Selection: Multi-Objective Reinforcement Learning Under Regulatory Constraints](https://arxiv.org/abs/2602.03940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents](https://arxiv.org/abs/2602.10356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous Navigation at the Nano-Scale: Algorithms, Architectures, and Constraints](https://arxiv.org/abs/2601.13252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Optical Alignment of Satellite-Based Entanglement Sources using Reinforcement Learning](https://arxiv.org/abs/2601.16968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Prompt Optimization and Agentic Planning in Multi-Agent Systems Using Q-Learning](https://doi.org/10.5281/zenodo.25302107) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment](https://arxiv.org/abs/2611.22445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,6 +31,7 @@
 | [BatCoder: Self-Supervised Bidirectional Code-Documentation Learning via Back-Translation](https://arxiv.org/abs/2602.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bathys: Advancing Deep Search Agents](https://arxiv.org/abs/2611.32660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Battery Energy Storage Sizing in PV Ramp-Rate Smoothing using Constraint-Aware Reinforcement Learning-Based Controller](https://arxiv.org/abs/2611.17612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand](https://doi.org/10.1016/j.est.2026.126534) | 2026 | Journal of Energy Storage | — | — | Metadata verified | metadata_api |
 | [Bayesian Conservative Policy Optimization (BCPO): A Novel Uncertainty-Calibrated Offline Reinforcement Learning with Credible Lower Bounds](https://arxiv.org/abs/2603.12284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Preference Learning for Test-Time Steerable Reward Models](https://arxiv.org/abs/2602.08819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beam Model Technical Report](https://arxiv.org/abs/2611.26358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +144,7 @@
 | [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified RGSL-Safe-GNN-PPO: Spectrally Certified Safe Deep Reinforcement Learning for Survivable Traffic Engineering in Programmable Networks](https://doi.org/10.5281/zenodo.25389511) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Certified Robustness for Deep Reinforcement Learning: A Survey](https://arxiv.org/abs/2612.40271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Certifying Hamilton-Jacobi Reachability Learned via Reinforcement Learning](https://arxiv.org/abs/2602.16475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Challenge-Response Quantum Reinforcement Learning with Application to Quantum-Assisted Authentication](https://doi.org/10.1007/s42484-026-00424-2) | 2026 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Combining Constrained Sampling and Reinforcement Learning for Manipulation](https://arxiv.org/abs/2602.08557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comfort as a Constraint or as a Cost in Reinforcement Learning and Model Predictive Building Control](https://arxiv.org/abs/2611.20889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning](https://arxiv.org/abs/2611.24244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Free Collective Navigation for a Swarm of UAVs via LiDAR-Based Deep Reinforcement Learning](https://arxiv.org/abs/2601.13657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication Methods in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.12886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communications-Incentivized Collaborative Reasoning in NetGPT through Agentic Reinforcement Learning](https://arxiv.org/abs/2602.00766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communicative On-Policy Distillation: Distilling Black-Box Teacher Capabilities through Communication for Long-Horizon Tasks](https://arxiv.org/abs/2611.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [compar:IA: The French Government&#x27;s LLM arena to collect French-language human prompts and preference data](https://arxiv.org/abs/2602.06669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparing Explanations is Not Enough, Explain the Change: New Standards are Needed to Explain Behavioral Shifts in Large Language Models](https://arxiv.org/abs/2602.02304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparison of symbolic regression algorithms in Star/galaxy/quasar separation](https://doi.org/10.1016/j.ascom.2026.101156) | 2026 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

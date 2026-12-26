@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CrashSage: A Large Language Model-Centered Framework for Contextual and Interpretable Traffic Crash Analysis](https://doi.org/10.1016/j.ait.2025.100030) | 2025 | Artificial Intelligence for Transportation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Domain Few-Shot Learning with Coalescent Projections and Latent Space Reservation](https://arxiv.org/abs/2507.15243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Few-Shot Segmentation via Ordinary Differential Equations over Time Intervals](https://arxiv.org/abs/2509.01299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Transfer and Few-Shot Learning for Personal Identifiable Information Recognition](https://arxiv.org/abs/2507.11862) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-lingual Few-shot Learning for Persian Sentiment Analysis with Incremental Adaptation](https://arxiv.org/abs/2507.11634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multiple Stochastic Prompt Tuning for Few-shot Adaptation under Extreme Domain Shift](https://arxiv.org/abs/2506.03926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Step Reasoning with Large Language Models, a Survey](https://doi.org/10.1145/3774896) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Network Traffic Classification Using Machine Learning, Transformer, and Large Language Models](https://doi.org/10.1109/icmi65310.2025.11141207) | 2025 | IEEE 4th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neural Compress-and-Forward for the Primitive Diamond Relay Channel](https://doi.org/10.1109/ieeeconf67917.2025.11443726) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

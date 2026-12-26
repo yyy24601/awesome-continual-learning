@@ -182,7 +182,7 @@
 | [Optimization with Region-Reduced ReLU Neural Networks](https://arxiv.org/abs/2609.31380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Federated Knowledge Distillation with Distributed Neural Architecture Search](https://arxiv.org/abs/2605.21322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Teacher-Student Partitioning for Scalable Knowledge Distillation on HPC Systems](https://arxiv.org/abs/2606.27797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute](https://arxiv.org/abs/2609.36374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Federated Distillation with Domain-Aware Proxy](https://arxiv.org/abs/2608.08525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OVD: On-policy Verbal Distillation](https://arxiv.org/abs/2601.21968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Practical GraphRAG: Efficient Knowledge Graph Construction and Hybrid Retrieval at Scale](https://arxiv.org/abs/2507.03226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Railway Domain Adaptation for LiDAR-based 3D Detection: Road-to-Rail and Sim-to-Real via SynDRA-BBox](https://arxiv.org/abs/2507.16413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Safe AI Clinicians: A Comprehensive Study on Large Language Model Jailbreaking in Healthcare](https://arxiv.org/abs/2501.18632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Space Group Determination from EBSD Patterns: The Role of Deep Learning and High-throughput Dynamical Simulations](https://doi.org/10.1021/acs.jpcc.6c01689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tracing Multilingual Knowledge Acquisition Dynamics in Domain Adaptation: A Case Study of English-Japanese Biomedical Adaptation](https://arxiv.org/abs/2510.12115) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training-Free Label Space Alignment for Universal Domain Adaptation](https://arxiv.org/abs/2509.17452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Kindai OCR with parallel textline images and self-attention feature distance-based loss](https://arxiv.org/abs/2508.08537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Deployment of Semantic Edge Inference Systems via Unsupervised Domain Adaption](https://arxiv.org/abs/2504.11873) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification](https://arxiv.org/abs/2507.08248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Neutrino Scattering: Domain Adaptation with GANs](https://doi.org/10.1103/kwjj-wp1c) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformers for molecular property prediction: Domain adaptation efficiently improves performance](https://arxiv.org/abs/2503.03360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TritonRL: Training LLMs to Think and Code Triton Without Cheating](https://arxiv.org/abs/2510.17891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRUST: Leveraging Text Robustness for Unsupervised Domain Adaptation](https://arxiv.org/abs/2508.06452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TULUN: Transparent and Adaptable Low-resource Machine Translation](https://arxiv.org/abs/2505.18683) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [T-VEC: A Telecom-Specific Vectorization Model with Enhanced Semantic Understanding via Deep Triplet Loss Fine-Tuning](https://arxiv.org/abs/2504.16460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UG-FedDA: Uncertainty-Guided Federated Domain Adaptation for Multi-Center Alzheimer&#x27;s Disease Detection](https://arxiv.org/abs/2512.05814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UI-Styler: Ultrasound Image Style Transfer with Class-Aware Prompts for Cross-Device Diagnosis Using a Frozen Black-Box Inference Network](https://arxiv.org/abs/2511.17155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ultra Memory-Efficient On-FPGA Training of Transformers via Tensor-Compressed Optimization](https://arxiv.org/abs/2501.06663) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Domain Adaptation for Vitiligo Segmentation in Clinical Photographs](https://arxiv.org/abs/2512.11791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Awareness on Unsupervised Domain Adaptation for Time Series Data](https://arxiv.org/abs/2508.18630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware Test-Time Training (UT$^3$) for Efficient On-the-fly Domain Adaptive Dense Regression](https://arxiv.org/abs/2509.03012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-guided alignment for unsupervised domain adaptation in regression](https://doi.org/10.1016/j.ress.2025.112143) | 2025 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Guided Selective Adaptation Enables Cross-Platform Predictive Fluorescence Microscopy](https://arxiv.org/abs/2511.12006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling](https://arxiv.org/abs/2506.07453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RL-CycleGAN: Reinforcement Learning Aware Simulation-To-Real](https://arxiv.org/abs/2006.09001) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation](https://arxiv.org/abs/2012.03358) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Self domain adapted network](https://arxiv.org/abs/2007.03162) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantically Adaptive Image-to-image Translation for Domain Adaptation of Semantic Segmentation](https://arxiv.org/abs/2009.01166) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple and effective localized attribute representations for zero-shot learning](https://arxiv.org/abs/2006.05938) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Source Data-absent Unsupervised Domain Adaptation through Hypothesis Transfer and Labeling Transfer](https://arxiv.org/abs/2012.07297) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SS-SFDA : Self-Supervised Source-Free Domain Adaptation for Road Segmentation in Hazardous Environments](https://arxiv.org/abs/2012.08939) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Structured Domain Adaptation with Online Relation Regularization for Unsupervised Person Re-ID](https://arxiv.org/abs/2003.06650) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Tent: Fully Test-time Adaptation by Entropy Minimization](https://arxiv.org/abs/2006.10726) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Transferring Cross-domain Knowledge for Video Sign Language Recognition](https://arxiv.org/abs/2003.03703) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Multi-Source Domain Adaptation](https://arxiv.org/abs/2011.02594) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation via Discriminative Manifold Embedding and Alignment](https://arxiv.org/abs/2002.08675) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation via Structurally Regularized Deep Clustering](https://arxiv.org/abs/2003.08607) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptive Object Detection using Forward-Backward Cyclic Adaptation](https://arxiv.org/abs/2002.00575) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Instance Segmentation in Microscopy Images via Panoptic Domain Adaptation and Task Re-weighting](https://arxiv.org/abs/2005.02066) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Intra-domain Adaptation for Semantic Segmentation through Self-Supervision](https://arxiv.org/abs/2004.07703) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Multi-Target Domain Adaptation Through Knowledge Distillation](https://arxiv.org/abs/2007.07077) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Vehicle Re-identification with Progressive Adaptation](https://arxiv.org/abs/2006.11486) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accelerating Deep Unsupervised Domain Adaptation with Transfer Channel Pruning](https://arxiv.org/abs/1904.02654) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comprehensive Survey on Transfer Learning](https://arxiv.org/abs/1911.02685) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active Adversarial Domain Adaptation](https://arxiv.org/abs/1904.07848) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adversarial Adaptation of Scene Graph Models for Understanding Civic Issues](https://arxiv.org/abs/1901.10124) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Cross-Domain Action Recognition with Co-Attention](https://arxiv.org/abs/1912.10405) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

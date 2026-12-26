@@ -200,7 +200,7 @@
 | [Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows](https://arxiv.org/abs/2612.19854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flexible and Scalable Bayesian Modelling of Spatio-Temporal Hawkes Processes](https://arxiv.org/abs/2603.28556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Transformed Implicit Processes for Function-Space Variational Inference](https://arxiv.org/abs/2606.01954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks](https://arxiv.org/abs/2612.32597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks](https://arxiv.org/abs/2612.32597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
 | [From Frequentist to Bayesian Contextual Optimization](https://arxiv.org/abs/2609.27534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?](https://arxiv.org/abs/2304.10224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Attention Memory](https://arxiv.org/abs/2302.09422) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://doi.org/10.1109/msr59073.2023.00033) | 2023 | IEEE/ACM 20th International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence](https://arxiv.org/abs/2304.06798) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning](https://arxiv.org/abs/2304.06309) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

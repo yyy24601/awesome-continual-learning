@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| Generalisation in Lifelong Reinforcement Learning through Logical Composition | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
 | Generalising without Forgetting for Lifelong Person Re-Identification | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
 | Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
@@ -110,6 +109,7 @@
 | [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://doi.org/10.21437/interspeech.2025-409) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning](https://doi.org/10.1109/tkde.2025.3544605) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
 | [Continual Test-Time Adaptation for Single Image Defocus Deblurring via Causal Siamese Networks](https://doi.org/10.1007/s11263-025-02363-0) | 2025 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
+| [Continual Unsupervised Generative Modeling](https://doi.org/10.1109/tpami.2025.3564188) | 2025 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks](https://arxiv.org/abs/2402.16767) | 2025 | TOIS | A | — | Metadata verified | curated_label |
 | [Decoupled PROB: Decoupled Query Initialization Tasks and Objectness-Class Learning for Open World Object Detection](https://doi.org/10.1109/wacv61041.2025.00796) | 2025 | WACV | — | A | Metadata verified | metadata_api |
@@ -136,7 +136,6 @@
 | [Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Edge Computing Environments](https://doi.org/10.1109/tsc.2025.3583174) | 2025 | IEEE Transactions on Services Computing | A | — | Metadata verified | metadata_api |
 | [Unsupervised Video Continual Learning via Non-Parametric Deep Embedded Clustering](https://arxiv.org/abs/2508.21773) | 2025 | BMVC | C | A | Metadata verified | curated_label |
 | [Weight Factorization and Centralization for Continual Learning in Speech Recognition](https://doi.org/10.21437/interspeech.2025-1701) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Continual Unsupervised Generative Modeling](https://ieeexplore.ieee.org/document/10977656) | 2025 | TPAMI | A | — | Candidate | curated_label |
 | [(ECML-PKDD) ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | ECML PKDD | B | A | Conflict | curated_label |
 | [Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction](https://aclanthology.org/2025.naacl-long.205.pdf) | 2025 | NAACL | B | A | Candidate | curated_label |
 | [On the Robustness of Generative Retrieval Models: An Out-of-Distribution Perspective](https://link.springer.com/chapter/10.1007/978-3-031-88711-6_26) | 2025 | ECIR | C | A | Candidate | curated_label |
@@ -154,6 +153,7 @@
 | [Continual Learning Optimizations for Auto-regressive Decoder of Multilingual ASR Systems](https://doi.org/10.21437/interspeech.2024-205) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Create Your World: Lifelong Text-to-Image Diffusion](https://arxiv.org/abs/2309.04430) | 2024 | TPAMI | A | — | Metadata verified | curated_label |
 | [Cross-FCL: Toward a Cross-Edge Federated Continual Learning Framework in Mobile Edge Computing Systems](https://doi.org/10.1109/tmc.2022.3223944) | 2024 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
+| [Cross-Modal Alternating Learning with Task-Aware Representations for Continual Learning](https://doi.org/10.1109/tmm.2023.3340551) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
 | [Federated Class-Incremental Learning With Dynamic Feature Extractor Fusion](https://doi.org/10.1109/tmc.2024.3419096) | 2024 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
 | [Federated Continual Learning via Knowledge Fusion: A Survey](https://doi.org/10.1109/tkde.2024.3363240) | 2024 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
 | [Few-Shot Class-Incremental Audio Classification Using Dynamically Expanded Classifier With Self-Attention Modified Prototypes](https://doi.org/10.1109/tmm.2023.3280011) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |

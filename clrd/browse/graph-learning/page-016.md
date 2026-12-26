@@ -4,6 +4,43 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hypergraph Neural Networks](https://arxiv.org/abs/1809.09401) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image Generation from Scene Graphs](https://arxiv.org/abs/1804.01622) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iterative Visual Reasoning Beyond Convolutions](https://arxiv.org/abs/1803.11189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jointly Multiple Events Extraction via Attention-based Graph Information Aggregation](https://doi.org/10.18653/v1/d18-1156) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large-Scale Learnable Graph Convolutional Networks](https://doi.org/10.1145/3219819.3219947) | 2018 | Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Deep Generative Models of Graphs](https://arxiv.org/abs/1803.03324) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MILE: A Multi-Level Framework for Scalable Graph Embedding](https://arxiv.org/abs/1802.09612) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MolGAN: An implicit generative model for small molecular graphs](https://arxiv.org/abs/1805.11973) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-dimensional Graph Convolutional Networks](https://arxiv.org/abs/1808.06099) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Filter Size in Graph Convolutional Networks](https://doi.org/10.1109/ssci.2018.8628758) | 2018 | IEEE Symposium Series on Computational Intelligence (SSCI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Predict then Propagate: Graph Neural Networks meet Personalized PageRank](https://arxiv.org/abs/1810.05997) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relational inductive biases, deep learning, and graph networks](https://arxiv.org/abs/1806.01261) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RGCNN: Regularized Graph CNN for Point Cloud Segmentation](https://arxiv.org/abs/1806.02952) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-supervised User Geolocation via Graph Convolutional Networks](https://arxiv.org/abs/1804.08049) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Session-based Recommendation with Graph Neural Networks](https://doi.org/10.1609/aaai.v33i01.3301346) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signed Graph Convolutional Network](https://arxiv.org/abs/1808.06354) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition](https://arxiv.org/abs/1801.07455) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpectralNet: Spectral Clustering using Deep Neural Networks](https://arxiv.org/abs/1801.01587) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Streaming Graph Neural Networks](https://arxiv.org/abs/1810.10627) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weisfeiler and Leman Go Neural: Higher-order Graph Neural Networks](https://arxiv.org/abs/1810.02244) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attributed Network Embedding for Learning in a Dynamic Environment](https://doi.org/10.1145/3132847.3132919) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CayleyNets: Graph Convolutional Neural Networks with Complex Rational Spectral Filters](https://arxiv.org/abs/1705.07664) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion Convolutional Recurrent Neural Network: Data-Driven Traffic Forecasting](https://arxiv.org/abs/1707.01926) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Edge-Conditioned Filters in Convolutional Neural Networks on Graphs](https://arxiv.org/abs/1704.02901) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Encoding Sentences with Graph Convolutional Networks for Semantic Role Labeling](https://arxiv.org/abs/1703.04826) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Learning with Graph Neural Networks](https://arxiv.org/abs/1711.04043) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Graph Attention Networks](https://arxiv.org/abs/1710.10903) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolutional Encoders for Syntax-aware Neural Machine Translation](https://arxiv.org/abs/1704.04675) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolutional Matrix Completion](https://arxiv.org/abs/1706.02263) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Approach of Relation Network and Localized Graph Convolutional Filtering for Breast Cancer Subtype Classification](https://arxiv.org/abs/1711.05859) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large-scale Point Cloud Semantic Segmentation with Superpoint Graphs](https://arxiv.org/abs/1711.09869) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Represent Programs with Graphs](https://arxiv.org/abs/1711.00740) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling Relational Data with Graph Convolutional Networks](https://arxiv.org/abs/1703.06103) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network Embedding as Matrix Factorization: Unifying DeepWalk, LINE, PTE, and node2vec](https://doi.org/10.1145/3159652.3159706) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Spatial Filtering with Graph Convolutional Neural Networks](https://doi.org/10.1109/jstsp.2017.2726981) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Situation Recognition with Graph Neural Networks](https://arxiv.org/abs/1708.04320) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting](https://doi.org/10.24963/ijcai.2018/505) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric deep learning: going beyond Euclidean data](https://doi.org/10.1109/msp.2017.2693418) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric deep learning on graphs and manifolds using mixture model CNNs](https://arxiv.org/abs/1611.08402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAM: Graph-based Attention Model for Healthcare Representation Learning](https://arxiv.org/abs/1611.07012) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

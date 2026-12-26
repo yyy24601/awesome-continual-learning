@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fully Decentralized Task Offloading in Multi-Access Edge Computing Systems](https://arxiv.org/abs/2404.02898) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fuzzy Mathematical Model For Optimizing Success Criteria Of Projects: A Project Management Application](https://arxiv.org/abs/2401.06822) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Optimization Modulo Theories](https://arxiv.org/abs/2404.16122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Genetic Algorithm for Multi-Objective Optimization of Container Allocation in Cloud Architecture](https://doi.org/10.1007/s10723-017-9419-x) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based algorithms for multi-objective bi-level optimization](https://doi.org/10.1007/s11425-023-2302-9) | 2024 | Science China Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Green Adaptation of Real-Time Web Services for Industrial CPS within a Cloud Environment](https://doi.org/10.1109/tii.2017.2693365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GS-EMA: Integrating Gradient Surgery Exponential Moving Average with Boundary-Aware Contrastive Learning for Enhanced Domain Generalization in Aneurysm Segmentation](https://arxiv.org/abs/2402.15239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Guided Multi-objective Generative AI to Enhance Structure-based Drug Design](https://arxiv.org/abs/2405.11785) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-in-the-Loop Multi-Robot Information Gathering with Inverse Submodular Maximization](https://arxiv.org/abs/2403.10991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HW-GPT-Bench: Hardware-Aware Architecture Benchmark for Language Models](https://arxiv.org/abs/2405.10299) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypernetwork-Driven Model Fusion for Federated Domain Generalization](https://arxiv.org/abs/2402.06974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperparameter Importance Analysis for Multi-Objective AutoML](https://doi.org/10.3233/faia240602) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image contrast enhancement based on the Schrödinger operator spectrum](https://arxiv.org/abs/2406.02264) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implementing Recycling Methods for Linear Systems in Python with an Application to Multiple Objective Optimization](https://arxiv.org/abs/2402.15941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Sensing and Communication for Edge Inference with End-to-End Multi-View Fusion](https://arxiv.org/abs/2404.10235) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Statistical Significance and Discriminative Power in Pattern Discovery](https://arxiv.org/abs/2401.12000) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [It’s Morphing Time: Unleashing the Potential of Multiple LLMs via Multi-objective Optimization](https://arxiv.org/abs/2407.00487) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jacobian Descent for Multi-Objective Optimization](https://arxiv.org/abs/2406.16232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Large Language Model-Aided Evolutionary Search for Constrained Multiobjective Optimization](https://arxiv.org/abs/2405.05767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

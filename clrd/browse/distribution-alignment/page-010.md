@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SPA-Q: Structure-Preserving Adaptive Post-Training Quantization for Monocular Depth Estimation](https://arxiv.org/abs/2611.04491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Dictionary Learning for Measure-Valued Data via Linearized Optimal Transport: Efficient Algorithms and Sample Complexity](https://arxiv.org/abs/2610.12924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Multivariate Distribution-to-Distribution Regression via Dependent Mixtures -- A Bayesian Semiparametric Approach](https://arxiv.org/abs/2611.36788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse optimal control in the Wasserstein space](https://arxiv.org/abs/2603.00373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity and uniform regularity for regularised optimal transport](https://arxiv.org/abs/2601.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity Hurts: Simple Linear Adapter Can Boost Generalized Category Discovery](https://arxiv.org/abs/2605.08183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatially Stratified Distillation for Heterogeneous Radar Place Recognition](https://arxiv.org/abs/2606.18687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Orthogonal Refinement for Robust RGB-Event Visual Object Tracking](https://doi.org/10.1109/icaisisas68969.2026.11567748) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatiotemporal Feature Alignment and Weighted Fusion in Collaborative Perception Enabled by Network Synchronization and Age of Information](https://doi.org/10.1109/tccn.2026.3717909) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -47,6 +53,7 @@
 | [Statistical Rates for Entropic Optimal Transport in the Discrete to SubGaussian Regime](https://arxiv.org/abs/2609.26647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StaX-Net: Stackelberg Interleaved Asymmetric Network for Cross-Modality Medical Image Translation](https://arxiv.org/abs/2610.34214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification](https://arxiv.org/abs/2605.06736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STDA: Stable Teacher–Student Domain Adaptation for UAV Object Detection Under Varying Imaging Conditions](https://doi.org/10.3390/electronics0004694550) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Steering by Influence: Curvature Aware Data Weighting for Activation Steering](https://arxiv.org/abs/2610.06383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Steering Neural Network Training through Interpretable Constraints Based on Partial Dependence](https://arxiv.org/abs/2607.08641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stigmergic optimal transport](https://arxiv.org/abs/2601.04111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Towards Truly Unsupervised Evaluation of Feature Selection -- Extended Version](https://arxiv.org/abs/2608.12057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TP-Blend: Textual-Prompt Attention Pairing for Precise Object-Style Blending in Diffusion Models](https://arxiv.org/abs/2601.08011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRACE: Theoretical Risk Attribution under Covariate-shift Effects](https://arxiv.org/abs/2602.10588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TracingFlow: A Simulation-Free Trajectory Inference Framework Based on Second-Order Dynamics](https://arxiv.org/abs/2608.21070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tractable Relaxations of Multivariate Stochastic Dominance via Optimal Transport and CVaR](https://arxiv.org/abs/2607.29560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tractable Schrödinger equations for sparse bicausal optimal transport](https://arxiv.org/abs/2612.05303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Non-Differentiable Networks via Optimal Transport](https://arxiv.org/abs/2605.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory Inference of Human Aging from Cross-Sectional DNA Methylation Data](https://arxiv.org/abs/2607.06583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory Prediction Method for person under WSN with Hierarchical Envelope Adversarial Domain Adaptation](https://arxiv.org/abs/2610.21132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transductive Generalization for GNNs via Optimal Transport](https://arxiv.org/abs/2603.09257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

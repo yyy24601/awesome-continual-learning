@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://doi.org/10.1109/bigdata66926.2025.11401675) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models](https://arxiv.org/abs/2506.03574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs](https://arxiv.org/abs/2502.07942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TabMixNN: A Unified Deep Learning Framework for Structural Mixed Effects Modeling on Tabular Data](https://arxiv.org/abs/2512.23787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach](https://arxiv.org/abs/2502.01145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-driven real-world super-resolution of document scans](https://arxiv.org/abs/2506.06953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Specific Sparse Feature Masks for Molecular Toxicity Prediction with Chemical Language Models](https://arxiv.org/abs/2512.11412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEM^3-Learning: Time-Efficient Multimodal Multi-Task Learning for Advanced Assistive Driving](https://arxiv.org/abs/2506.18084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation](https://doi.org/10.1109/acsac67867.2025.00097) | 2025 | IEEE Annual Computer Security Applications Conference (ACSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporal-Spatial Attention Network (TSAN) for DoS Attack Detection in Network Traffic](https://arxiv.org/abs/2503.16047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensorized Multi-Task Learning for Personalized Modeling of Heterogeneous Individuals with High-Dimensional Data](https://arxiv.org/abs/2508.15676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Docking Game: Loop Self-Play for Fast, Dynamic, and Accurate Prediction of Flexible Protein-Ligand Binding](https://arxiv.org/abs/2508.05006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The ICME 2025 Audio Encoder Capability Challenge](https://arxiv.org/abs/2501.15302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Efficient Multi-task Prompt Tuning for Recommendation](https://arxiv.org/abs/2408.17214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-task Uncertainties for Joint Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2402.10580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Preference Elicitation in Iterative Combinatorial Auctions with Many Participants](https://arxiv.org/abs/2403.19075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EF-LLM: A Continual Learning-Based Framework for AI-Assisted Automation, Enhanced Sparse Prediction, and Hallucination Detection](https://arxiv.org/abs/2411.00852) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elite360M: Efficient 360 Multi-task Learning via Bi-projection Fusion and Cross-task Collaboration](https://arxiv.org/abs/2408.09336) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empowering HWNs with Efficient Data Labeling: A Clustered Federated Semi-Supervised Learning Approach](https://arxiv.org/abs/2401.10646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling Asymmetric Knowledge Transfer in Multi-Task Learning with Self-Auxiliaries](https://arxiv.org/abs/2410.15875) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Real-World Polyphonic Piano Audio-to-Score Transcription with Hierarchical Decoding](https://arxiv.org/abs/2405.13527) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Facet Generation with LLM Editing](https://arxiv.org/abs/2403.16345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Radar Perception via Multi-Task Learning: Towards Refined Data for Sensor Fusion Applications](https://arxiv.org/abs/2404.06165) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnhancedRL: An Enhanced-State Reinforcement Learning Algorithm for Multi-Task Fusion in Recommender Systems](https://arxiv.org/abs/2409.11678) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Code Generation Performance of Smaller Models by Distilling the Reasoning Ability of LLMs](https://arxiv.org/abs/2403.13271) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Criminal Case Matching through Diverse Legal Factors](https://arxiv.org/abs/2406.11172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Customer Service Chatbots with Context-Aware NLU through Selective Attention and Multi-task Learning](https://doi.org/10.1145/3703323.3703723) | 2024 | Proceedings of the 8th International Conference on Data Science and Management of Data (12th ACM IKDD CODS and 30th COMAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Event Causality Identification with Rationale and Structure-Aware Causal Question Answering](https://arxiv.org/abs/2403.11129) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

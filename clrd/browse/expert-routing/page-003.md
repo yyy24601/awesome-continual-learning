@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Orchestration: Scalable Self-Evolving Multi-Agent Systems](https://arxiv.org/abs/2601.09742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Perturbation Selection for Contrastive Audio Decoding](https://arxiv.org/abs/2607.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Semantic Communication for Wireless Image Transmission Leveraging Mixture-of-Experts Mechanism](https://doi.org/10.1109/pimrc69400.2026.11711617) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models](https://arxiv.org/abs/2612.01154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays](https://arxiv.org/abs/2611.41045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition](https://arxiv.org/abs/2612.28615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts](https://doi.org/10.1145/3745756.3809211) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -55,7 +59,7 @@
 | [Algorithmic Contiguity from Low-Degree Heuristic II: Predicting Detection-Recovery Gaps](https://arxiv.org/abs/2604.17410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AliceAI-Foundation-80B-A3B-Base](https://arxiv.org/abs/2611.34529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection](https://arxiv.org/abs/2612.39426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE](https://arxiv.org/abs/2603.29259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population](https://arxiv.org/abs/2611.23474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A local language model layered with rule-based and neural detectors for clinical text de-identification: an open-source toolkit and evaluation](https://arxiv.org/abs/2611.12709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [BODHI: Precise OS Kernel Specification Inference](https://arxiv.org/abs/2605.23931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters](https://arxiv.org/abs/2612.24309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Boundary-aware Mixture-of-Experts with Calibrated Bayesian Uncertainty for Skin Cancer Detection and Multi-class Classification](https://doi.org/10.22266/ijies2026.1130.12) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
-| [Bounded-Depth O(log_16 L) Context Screening, 0xEB Host-KV Hysteresis, and Lock-Free On-GPU Particle Scheduling for Hybrid MoE Serving](https://doi.org/10.5281/zenodo.25429265) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [BraiNCA: brain-inspired neural cellular automata and applications to morphogenesis and motor control](https://doi.org/10.1162/isal.a.1033) | 2026 | ALIFE : Proceedings of the  Artificial Life Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BrainFIBRE: A Foundation Model via Information Decomposition for Brain Microstructure](https://arxiv.org/abs/2607.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG](https://arxiv.org/abs/2602.23410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

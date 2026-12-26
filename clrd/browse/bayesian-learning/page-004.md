@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Deep Learning: A Probabilistic Framework for Modeling Uncertainty in Structured Temporal Data](https://arxiv.org/abs/2601.05227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Gradient Variational Inference of Unmodeled Dynamics in State-Space With Applications](https://doi.org/10.1109/tie.2026.3692854) | 2026 | IEEE Transactions on Industrial Electronics | — | — | Metadata verified | metadata_api |
 | [Stochastic Spiking Neuron Based SNN Can be Inherently Bayesian](https://arxiv.org/abs/2602.07037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic variational inference for electrical resistivity tomography and time-domain induced polarization with adjoint-state gradients](https://doi.org/10.1088/1361-6420/aecd19) | 2026 | Inverse Problems | — | — | Metadata verified | metadata_api |
@@ -29,7 +30,7 @@
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Fluid Kernel Renormalization: Condensation of Hidden Units in Bayesian Neural Networks](https://arxiv.org/abs/2612.35680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Fluid Kernel Renormalization: Condensation of Hidden Units in Bayesian Neural Networks](https://arxiv.org/abs/2612.35680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ultra Low-Power, Lightweight, Probabilistic RSS-Based Path Reconstruction: A System for Landscape-Scale Bee Tracking](https://arxiv.org/abs/2608.27152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Diffusion Variational Inversion via Principled Posterior Matching](https://arxiv.org/abs/2605.25042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Demonstration of Plate Analysis, an algorithm for precise relative astrometry](https://doi.org/10.1117/1.jatis.11.2.028001) | 2025 | Journal of Astronomical Telescopes, Instruments, and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Designing an Optimal Sensor Network via Minimizing Information Loss](https://arxiv.org/abs/2512.05940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable neural network representation of multi-well, locally-convex potentials](https://arxiv.org/abs/2506.17242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentiated Thyroid Cancer Recurrence Classification Using Machine Learning Models and Bayesian Neural Networks with Varying Priors: A SHAP-Based Interpretation of the Best Performing Model](https://arxiv.org/abs/2507.18987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge Federation: A Unified and Hierarchical Privacy-Preserving AI Framework](https://arxiv.org/abs/2002.01647) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Large-Scale Secure XGB for Vertical Federated Learning](https://doi.org/10.1145/3459637.3482361) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LASG: Lazily Aggregated Stochastic Gradients for Communication-Efficient Distributed Learning](https://arxiv.org/abs/2002.11360) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LDP-Fed: Federated Learning with Local Differential Privacy](https://arxiv.org/abs/2006.03637) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learning from Peers at the Wireless Edge](https://arxiv.org/abs/2001.11567) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Detect Malicious Clients for Robust Federated Learning](https://arxiv.org/abs/2002.00211) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learn to Forget: Machine Unlearning via Neuron Masking](https://arxiv.org/abs/2003.10933) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Lightwave Power Transfer for Federated Learning-based Wireless Networks](https://arxiv.org/abs/2005.03977) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Differential Privacy based Federated Learning for Internet of Things](https://arxiv.org/abs/2004.08856) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Local SGD With a Communication Overhead Depending Only on the Number of Workers](https://arxiv.org/abs/2006.02582) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Helios: Heterogeneity-Aware Federated Learning with Dynamically Balanced Collaboration](https://arxiv.org/abs/1912.01684) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [HellaSwag: Can a Machine Really Finish Your Sentence?](https://arxiv.org/abs/1905.07830) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HHHFL: Hierarchical Heterogeneous Horizontal Federated Learning for Electroencephalography](https://arxiv.org/abs/1909.05784) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Federated Learning Across Heterogeneous Cellular Networks](https://arxiv.org/abs/1909.02362) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High Dimensional Restrictive Federated Model Selection with multi-objective Bayesian Optimization over shifted distributions](https://arxiv.org/abs/1902.08999) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Dimensional Stochastic Gradient Quantization for Communication-Efficient Edge Learning](https://doi.org/10.1109/tsp.2020.2983166) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HybridAlpha: An Efficient Approach for Privacy-Preserving Federated Learning](https://doi.org/10.1145/3338501.3357371) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyper-Sphere Quantization: Communication-Efficient SGD for Federated Learning](https://arxiv.org/abs/1911.04655) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Improving Federated Learning Personalization via Model Agnostic Meta Learning](https://arxiv.org/abs/1909.12488) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentive Design for Efficient Federated Learning in Mobile Networks: A Contract Theory Approach](https://arxiv.org/abs/1905.07479) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

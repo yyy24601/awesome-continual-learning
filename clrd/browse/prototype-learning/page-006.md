@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evolving Domain Generalization](https://arxiv.org/abs/2206.00047) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exemplar-free Online Continual Learning](https://doi.org/10.1109/icip46576.2022.9897554) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FairCLIP: Social Bias Elimination based on Attribute Prototype Learning and Representation Neutralization](https://arxiv.org/abs/2210.14562) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Semi-Supervised Learning with Prototypical Networks](https://arxiv.org/abs/2205.13921) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot bioacoustic event detection at the DCASE 2022 challenge](https://arxiv.org/abs/2207.07911) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot image segmentation for cross-institution male pelvic organs using registration-assisted prototypical learning](https://doi.org/10.1109/isbi52829.2022.9761453) | 2022 | IEEE 19th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

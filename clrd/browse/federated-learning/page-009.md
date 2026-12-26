@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Modulated learning for private and distributed regression with just a single sample per client device](https://arxiv.org/abs/2605.07233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoE Enhanced Federated Learning for Spatiotemporal Prediction](https://arxiv.org/abs/2606.10499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mohawk Nexus: A Claim-Bounded Open-Source Stack for Verifiable Federated Learning and Distributed Inference](https://doi.org/10.5281/zenodo.25542279) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Monotonicity Under Federated Aggregation: Measuring, Enforcing and Auditing Domain Constraints](https://arxiv.org/abs/2611.41279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MORPHFED: Federated Learning for Cross-institutional Blood Morphology Analysis](https://doi.org/10.1109/isbi61048.2026.11515420) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MOSAIC-FL, a micro-service based privacy-preserving framework with application to genomics](https://doi.org/10.5220/0015159200004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MOSAIC: Modality-agnostic Spectral Alignment for Federated Image-level Weakly Supervised Tumor Segmentation under Client-specific Missing Modalities](https://arxiv.org/abs/2608.19788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Probabilistic Feature Imputation and Uncertainty-Aware Multimodal Federated Aggregation](https://arxiv.org/abs/2604.12970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Federated Learning on Uncertain and Heterogeneous Data with Model Personalization](https://doi.org/10.1109/tetci.2026.3683744) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Process Mining-Enabled Federated Anomaly Detection for the Industrial IoT](https://arxiv.org/abs/2611.17869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Product Monte Carlo: Expectation Under a Product of Densities](https://arxiv.org/abs/2610.12702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProFed: Projection-Guided Personalized Federated Learning for Low-Dose CT Denoising](https://arxiv.org/abs/2603.13422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Profiling Privacy Preservation Against Gradient Inversion Attacks in Tabular Federated Learning](https://doi.org/10.1007/s10207-026-01360-9) | 2026 | International Journal of Information Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Progressive-Resolution Secure Aggregation for Federated Learning](https://arxiv.org/abs/2610.00695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Projected Penalty-Gradient Tracking for Communication-Efficient Byzantine-Resilient Federated Learning](https://arxiv.org/abs/2611.22929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CMI-MTL: Cross-Mamba interaction based multi-task learning for medical visual question answering](https://doi.org/10.2312/pg.20251303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoCoNUTS: Concentrating on Content while Neglecting Uninformative Textual Styles for AI-Generated Peer Review Detection](https://arxiv.org/abs/2509.04460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code-switching Speech Recognition Under the Lens: Model- and Data-Centric Perspectives](https://arxiv.org/abs/2509.24310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoinRobot: Generalized End-to-end Robotic Learning for Physical Intelligence](https://arxiv.org/abs/2503.05316) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Distillation Strategies for Parameter-Efficient Language Model Deployment](https://arxiv.org/abs/2507.15198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Management for Chronic Diseases and Depression: A Double Heterogeneity-based Multi-Task Learning Method](https://arxiv.org/abs/2511.16398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Perceiver: Elevating Vision-based 3D Object Detection via Local Density-Aware Spatial Occupancy](https://arxiv.org/abs/2507.21358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning](https://arxiv.org/abs/2508.01131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ColNet: Collaborative Optimization in Decentralized Federated Multi-task Learning Systems](https://arxiv.org/abs/2501.10347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combinatorial Optimization Perspective based Framework for Multi-behavior Recommendation](https://arxiv.org/abs/2502.02232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combo-Gait: Unified Transformer Framework for Multi-Modal Gait Recognition and Attribute Analysis](https://arxiv.org/abs/2510.10417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressing Multi-Task Model for Autonomous Driving via Pruning and Knowledge Distillation](https://arxiv.org/abs/2511.05557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Front-door Adjustment for Heterogeneous Treatment Assignment Effect Estimation Under Non-adherence](https://arxiv.org/abs/2505.05677) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Multi-Task Learning with Solvent-Aware Augmentation for Drug Discovery](https://arxiv.org/abs/2508.01799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contributions to Label-Efficient Learning in Computer Vision and Remote Sensing](https://arxiv.org/abs/2508.15973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation](https://arxiv.org/abs/2505.15333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Prompt Biasing for Contextualized End-to-End ASR Systems](https://arxiv.org/abs/2506.06252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLaVA-c: Continual Improved Visual Instruction Tuning](https://arxiv.org/abs/2506.08666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LMHLD: A Large-scale Multi-source High-resolution Landslide Dataset for Landslide Detection based on Deep Learning](https://arxiv.org/abs/2502.19866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Locating and Mitigating Gradient Conflicts in Point Cloud Domain Adaptation via Saliency Map Skewness](https://arxiv.org/abs/2504.15796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-rank bias, weight decay, and model merging in neural networks](https://arxiv.org/abs/2502.17340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M2H: Multi-Task Learning with Efficient Window-Based Cross-Task Attention for Monocular Spatial Perception](https://doi.org/10.1109/iros60139.2025.11246974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M3Net: Multimodal Multi-task Learning for 3D Detection, Segmentation, and Occupancy Prediction in Autonomous Driving](https://arxiv.org/abs/2503.18100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M3ST-DTI: A multi-task learning model for drug-target interactions based on multi-modal features and multi-stage alignment](https://arxiv.org/abs/2510.12445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning-Driven Enzyme Mining: Opportunities, Challenges, and Future Perspectives](https://arxiv.org/abs/2507.07666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Macro Graph of Experts for Billion-Scale Multi-Task Recommendation](https://arxiv.org/abs/2506.10520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Magnetic Tactile-Driven Soft Actuator for Intelligent Grasping and Firmness Evaluation](https://arxiv.org/abs/2512.00907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MapFM: Foundation Model-Driven HD Mapping with Multi-Task Contextual Learning](https://arxiv.org/abs/2506.15313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARRO: Multi-headed Attention for Rhetorical Role Labeling in Legal Documents](https://arxiv.org/abs/2503.10659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MassTool: A Multi-Task Search-Based Tool Retrieval Framework for Large Language Models](https://arxiv.org/abs/2507.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

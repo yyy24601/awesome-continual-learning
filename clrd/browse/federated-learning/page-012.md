@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Who Pays for Byzantine Robustness? Validity, Data-Share Dictatorships, and Fairness When Only a Few Hospitals Collaborate](https://arxiv.org/abs/2611.22904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Trains Matters: Federated Learning under Enrollment and Participation Selection Biases](https://arxiv.org/abs/2604.26604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless Aggregation Latency in Edge Learning with Fractional Power Control](https://arxiv.org/abs/2607.29248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless AI Networks: Co-Adapting Communication Resources and Distributed Intelligence](https://arxiv.org/abs/2611.11774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless Decentralized Federated Learning via Device Clustering and Inter-Cluster Link Enhancement](https://arxiv.org/abs/2607.08797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://doi.org/10.1109/jsac.2026.3745308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WuJun84048502/sr-wzs: SR-WZS v1.0.0 - Research Code and Experimental Summary Data](https://doi.org/10.5281/zenodo.25034613) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [XAI-SOH-FL: Enhancing SOH-FL with Adaptive Aggregation and Explainable AI for Intrusion Detection in Heterogeneous IoT](https://arxiv.org/abs/2606.00134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XFED: Non-Collusive Model Poisoning Attack Against Byzantine-Robust Federated Classifiers](https://arxiv.org/abs/2604.09489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +21,7 @@
 | [Zero-Trust Federated Learning for Connected Aftermarket Devices](https://arxiv.org/abs/2608.07591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [zk-DEAP: A Zero-Knowledge Decentralized Encrypted Aggregation Protocol](https://arxiv.org/abs/2611.10020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZorBA: Zeroth-order Federated Fine-tuning of LLMs with Heterogeneous Block Activation](https://doi.org/10.1109/infocom59046.2026.11571394) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [一种动态学习全局和个性化特征的联邦学习方法](https://doi.org/10.13682/j.issn.2095-6533.2026.06.006) | 2026 | Journal of Xi&#x27;an University of Post and Telecommunications | — | — | Metadata verified | metadata_api |
 | [Accelerating Differentially Private Federated Learning via Adaptive Extrapolation](https://arxiv.org/abs/2504.09850) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Client-level Assessment of Collaborative Backdoor Poisoning in Non-IID Federated Learning](https://doi.org/10.1109/icdcs63083.2025.00010) | 2025 | IEEE 45th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comprehensive Review of Techniques, Algorithms, Advancements, Challenges, and Clinical Applications of Multi-modal Medical Image Fusion for Improved Diagnosis](https://doi.org/10.1016/j.cmpb.2025.109014) | 2025 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [E-3SFC: Communication-Efficient Federated Learning with Double-way Features Synthesizing](https://arxiv.org/abs/2502.03092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EcoLoRA: Communication-Efficient Federated Fine-Tuning of Large Language Models](https://arxiv.org/abs/2506.02001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeAgentX: A Novel Framework for Agentic AI at the Edge in Military Communication Networks](https://arxiv.org/abs/2505.18457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeFLow: Serverless Federated Learning via Sequential Model Migration in Edge Networks](https://doi.org/10.1109/globecom59602.2025.11432357) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Client Selection in Federated Learning](https://arxiv.org/abs/2502.00036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Data Valuation Approximation in Federated Learning: A Sampling-based Approach](https://arxiv.org/abs/2504.16668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Deployment of Large Language Models on Resource-constrained Devices](https://arxiv.org/abs/2501.02438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Federated Learning Tiny Language Models for Mobile Network Feature Prediction](https://arxiv.org/abs/2504.01947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Full-Stack Private Federated Deep Learning with Post-Quantum Security](https://arxiv.org/abs/2505.05751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

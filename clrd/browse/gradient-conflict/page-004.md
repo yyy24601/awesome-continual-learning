@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integrated finite element-based multi-objective optimization, reliability assessment, and statistical validation of seismic performance in shape memory alloy-reinforced bridge piers](https://doi.org/10.1007/s41872-026-00489-9) | 2026 | Life Cycle Reliability and Safety Engineering | — | — | Metadata verified | metadata_api |
+| [Integrated Vessel-Truck Flow Optimization for Reliable and Low-Emission Port Freight Corridors](https://doi.org/10.21203/rs.3.rs-12048216/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Integrating Deep Learning Demand Forecasting with Multi-Objective Optimization for Circular Coffee Supply Chains: A Data-Driven Framework for Cost, Emissions, and Freshness Management](https://arxiv.org/abs/2606.08314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intention-Conditioned Conformal Occupancy Prediction for Chance-Constrained Lane Changes](https://doi.org/10.1109/lra.2026.3763497) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | metadata_api |
+| [Interest Entanglement: The Hidden Barrier to Blind Super-Resolution Optimization](https://arxiv.org/abs/2606.22353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interference-Aware Cross-Application Placement: A Multi-Objective Optimization Approach for Microservice Clusters](https://doi.org/10.1109/icsa66085.2026.00035) | 2026 | IEEE 23rd International Conference on Software Architecture (ICSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Intern-S2-Preview: Scientific Agentic Foundation Model](https://arxiv.org/abs/2608.13505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Investigation and Multi-objective Optimization of Abrasive Water Jet Machining of Hybrid Aluminium Composites Using Machine Learning Algorithm](https://doi.org/10.1201/9781003641179-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -87,6 +95,7 @@
 | [Movable Antenna for Integrated Sensing and Communication in Air Sea Ground Networks](https://arxiv.org/abs/2607.17041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPM-LLM4DSE: Reaching the Pareto Frontier in HLS with Multimodal Learning and LLM-Driven Exploration](https://doi.org/10.23919/date69613.2026.11539388) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MT-RWKV: A Lightweight VRWKV-Based Multi-Task Framework for Breast Ultrasound Lesion Localization and Image-Level Diagnosis](https://doi.org/10.3390/diagnostics16234000) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
 | [Multiclass Semantic Segmentation of Wildland Fire Images Using Context-Aware Centralized Copy-Paste Data Augmentation](https://arxiv.org/abs/2609.21241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multilingual Fine-Tuning via Localized Gradient Conflict Resolution](https://arxiv.org/abs/2606.05613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emotion Regression with Multi-Objective Optimization and VAD-Aware Audio Modeling for the 10th ABAW EMI Track](https://arxiv.org/abs/2603.13760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,11 +173,13 @@
 | [OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization](https://arxiv.org/abs/2605.20276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniNFT: Modality-wise Omni Diffusion Reinforcement for Joint Audio-Video Generation](https://arxiv.org/abs/2605.12480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniTaskonomy: When Does Visual Generation Improve Visual Understanding?](https://arxiv.org/abs/2609.38079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Exact Law Caps How Differently 3D Turbulence Mixes Heat, Salt, and Elements](https://doi.org/10.5281/zenodo.25510817) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [One Model for All: Multi-Objective Controllable Language Models](https://arxiv.org/abs/2604.04497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-parameter Filled Function Method for Non-convex Multi-objective Optimization Problems](https://arxiv.org/abs/2603.29338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Step, One Lead: Mitigating Higher-Order Interference in Multi-Domain Reinforcement Learning via Cross-Step Control](https://arxiv.org/abs/2609.06469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graph for 4D Cooperative Driving Reconstruction](https://arxiv.org/abs/2605.07910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Only Negative Spatial Curvature Unlocks Cosmic Acceleration Without Dark Energy](https://doi.org/10.5281/zenodo.25482472) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [On Surprising Effectiveness of Masking Updates in Adaptive Optimizers](https://arxiv.org/abs/2602.15322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overcoming &quot;Physics Shock&quot; in Earth Observation A Heteroscedastic Uncertainty Framework for PINN-based Flood Inference](https://arxiv.org/abs/2605.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parallel Adaptive Multi-Objective Evolutionary Learning of Discretized Bayesian Network Classifiers for Clinical Data](https://arxiv.org/abs/2605.29058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient adaptation methods for large-scale pre-trained models](https://doi.org/10.1117/12.3133599) | 2026 | International Conference on Optical Signal Processing and Intelligent Algorithms (OSPIA ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ParetoChat: An LLM-Based Interface for Interactive Multi-Objective Optimization](https://arxiv.org/abs/2610.23062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto Front Tracing in Higher Dimensions Using Numerical Integration](https://arxiv.org/abs/2611.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParetoM$^3$: Learning on the Pareto Set under Preference Guidance via Min-Max-Min Optimization](https://arxiv.org/abs/2611.18252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParetoPilot: Zero-Surrogate Offline Multi-Objective Optimization via Infer-Perturb-Guide Diffusion](https://arxiv.org/abs/2606.04468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParetoTransport: Generative Optimization by Mass Transport Toward The Pareto Front](https://arxiv.org/abs/2609.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows](https://arxiv.org/abs/2610.01663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Per-Loss Adapters for Gradient Conflict in Physics-Informed Neural Networks](https://arxiv.org/abs/2605.10136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Constrained Adaptive Flow Matching for Climate Downscaling](https://arxiv.org/abs/2604.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-driven spectrum-wise parameter identification of PEMFC equivalent-circuit models from EIS](https://doi.org/10.1016/j.rineng.2026.114857) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |

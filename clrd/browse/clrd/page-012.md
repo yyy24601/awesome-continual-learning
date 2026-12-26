@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning](https://arxiv.org/abs/2407.01397) | 2024 | ICPR | C | B | Metadata verified | curated_label |
+| [Multi-Modal Continual Pre-Training For Audio Encoders](https://doi.org/10.1109/icassp48485.2024.10446424) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Multivariate Prototype Representation for Domain-Generalized Incremental Learning](https://doi.org/10.1016/j.cviu.2024.104215) | 2024 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [New Insights on Relieving Task-Recency Bias for Online Class Incremental Learning](https://doi.org/10.1109/tcsvt.2023.3325651) | 2024 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | metadata_api |
 | [One-Shot Domain Incremental Learning](https://doi.org/10.1109/ijcnn60899.2024.10650928) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
 | [PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency](https://doi.org/10.1109/tro.2024.3422055) | 2024 | IEEE Transactions on Robotics | B | — | Metadata verified | metadata_api |
@@ -129,13 +132,16 @@
 | [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated continual learning for task-incremental and class-incremental problems: A survey](https://doi.org/10.1016/j.eswa.2025.129278) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Federated continual learning meets digital twins: A survey on methods, intersections and perspectives](https://doi.org/10.1016/j.neucom.2026.133366) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
+| [FOCUS: Frequency-Optimized Conditioning of DiffUSion Models for mitigating catastrophic forgetting during Test-Time Adaptation](https://doi.org/10.1007/s00138-026-01786-0) | 2026 | Machine Vision and Applications | C | — | Metadata verified | metadata_api |
 | [FSE: Continual Learning for Named Entity Recognition by Fast-Slow Experts](https://doi.org/10.1016/j.patrec.2026.07.027) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gated Adaptation for Continual Learning in Human Activity Recognition](https://doi.org/10.1109/jiot.2026.3717877) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Long-term Power Grid Planning via Answer Set Programming](https://doi.org/10.1017/s1471068426100490) | 2026 | Theory and Practice of Logic Programming | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://doi.org/10.1109/jiot.2026.3738829) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning](https://doi.org/10.1109/jiot.2026.3719001) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [Overcoming catastrophic forgetting in robotic manipulation via knowledge-compositional reinforcement learning](https://doi.org/10.1016/j.neucom.2025.131800) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Parameter-Efficient Continual Fine-Tuning: A Survey](https://doi.org/10.1016/j.neucom.2026.134502) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Qalb: Largest State-of-the-Art Urdu Large Language Model for 230M Speakers with Systematic Continued Pre-training](https://doi.org/10.1145/3839365) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Realistic Continual Learning Approach using Pre-trained Models](https://doi.org/10.1016/j.jvcir.2026.104970) | 2026 | Journal of Visual Communication and Image Representation | C | — | Metadata verified | metadata_api |
 | [REAL: Representation Enhanced Analytic Learning for Exemplar-free Class-incremental Learning](https://doi.org/10.1016/j.knosys.2025.114901) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Reducing catastrophic forgetting via gradient-based task organization in class-incremental learning](https://doi.org/10.1016/j.neucom.2026.134964) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Robust emotion recognition via bi-level self-supervised continual learning](https://arxiv.org/abs/2505.10575) | 2026 | Neurocomputing | C | — | Metadata verified | curated_label |
@@ -177,7 +183,6 @@
 | [Few-Shot Class-Incremental Audio Classification via Discriminative Prototype Learning](https://doi.org/10.1016/j.eswa.2023.120044) | 2023 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Online Continual Learning via the Knowledge Invariant and Spread-out Properties](https://doi.org/10.1016/j.eswa.2022.119004) | 2023 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Personalized Federated Continual Learning for Task-Incremental Biometrics](https://doi.org/10.1109/jiot.2023.3284843) | 2023 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Continual Self-Supervised Learning in Earth Observation with Embedding Regularization](https://ieeexplore.ieee.org/document/10283121) | 2023 | IGARSS | — | C | Candidate | curated_label |
 | [Continual Semi-Supervised Learning through Contrastive Interpolation Consistency](https://doi.org/10.1016/j.patrec.2022.08.006) | 2022 | Pattern Recognition Letters | C | — | Conflict | metadata_api |
 | [Intrusion Prevention through Optimal Stopping](https://doi.org/10.1109/tnsm.2022.3176781) | 2022 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | metadata_api |
 | [Learning Representations for New Sound Classes With Continual Self-Supervised Learning](https://doi.org/10.1109/lsp.2022.3229643) | 2022 | IEEE Signal Processing Letters | C | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Lifelong Generative Modeling](https://doi.org/10.1016/j.neucom.2020.02.115) | 2020 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [A Text Classification Framework for Simple and Effective Early Depression Detection Over Social Media Streams](https://doi.org/10.1016/j.eswa.2019.05.023) | 2019 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning for Sensor-based Activity Recognition: A Survey](https://doi.org/10.1016/j.patrec.2018.02.010) | 2019 | Pattern Recognition Letters | C | — | Metadata verified | metadata_api |
-| [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/8662768/) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Candidate | curated_label |
-| [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2018 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Multiple Incremental Computation for Kernel Ridge Regression with Bayesian Uncertainty Modeling](https://doi.org/10.1016/j.future.2017.08.053) | 2018 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
-| [Incremental On-Line Learning: A Review and Comparison of State of the Art Algorithms](https://doi.org/10.1016/j.neucom.2017.06.084) | 2018 | Neurocomputing | C | — | Metadata verified | metadata_api |
-| [Self-Refreshing Memory in Artificial Neural Networks: Learning Temporal Sequences without Catastrophic Forgetting](https://doi.org/10.1080/09540090412331271199) | 2004 | Connection Science | C | — | Metadata verified | metadata_api |

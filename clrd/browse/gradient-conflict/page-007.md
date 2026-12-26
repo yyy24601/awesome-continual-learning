@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast and the Furious: Hot Starts in Pursuit-Evasion Games](https://arxiv.org/abs/2510.10830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fastest mixing reversible Markov chain on friendship graph: Trade-off between transition probabilities among friends and convergence rate](https://doi.org/10.1016/j.sysconle.2019.07.001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAST-Q: Fast-track Exploration with Adversarially Balanced State Representations for Counterfactual Action Estimation in Offline Reinforcement Learning](https://doi.org/10.1145/3701716.3715224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching](https://arxiv.org/abs/2506.08518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine, I’ll Merge It Myself: A Multi-Fidelity Framework for Automated Model Merging](https://arxiv.org/abs/2502.04030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FIRM: Federated In-client Regularized Multi-objective Alignment for Large Language Models](https://arxiv.org/abs/2511.16992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flying Base Stations for Offshore Wind Farm Monitoring and Control: Holistic Performance Evaluation and Optimization](https://arxiv.org/abs/2507.07832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FoMEMO: Towards Foundation Models for Expensive Multi-objective Optimization](https://arxiv.org/abs/2509.03244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forward Once for All: Structural Parameterized Adaptation for Efficient Cloud-coordinated On-device Recommendation](https://arxiv.org/abs/2501.02837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fracture toughness and auxeticity in disordered metamaterials](https://arxiv.org/abs/2508.06505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Attention to Disaggregation: Tracing the Evolution of LLM Inference](https://arxiv.org/abs/2511.07422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Automation to Autonomy in Smart Manufacturing: A Bayesian Optimization Framework for Modeling Multi-Objective Experimentation and Sequential Decision Making](https://doi.org/10.1007/s00170-025-15407-z) | 2025 | The International Journal of Advanced Manufacturing Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Parameter to Representation: A Closed-Form Approach for Controllable Model Merging](https://arxiv.org/abs/2511.10943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Supervision to Exploration: What Does Protein Language Model Learn During Reinforcement Learning?](https://arxiv.org/abs/2510.01571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GaussianPSL: Soft partitioning for complex PSL problem](https://arxiv.org/abs/2509.17889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations](https://arxiv.org/abs/2505.19888) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generator Sets for the Minkowski Sum Problem -- Theory and Insights](https://arxiv.org/abs/2501.18420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genetic AI: Evolutionary Games for ab initio dynamic Multi-Objective Optimization](https://arxiv.org/abs/2501.19113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Optimization of Patterned Conductive Polymer Composite-based Strain Sensors Toward Enhanced Sensing Performance](https://arxiv.org/abs/2503.05603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Physics-Based Motion Imitation with Adversarial Differential Discriminators](https://doi.org/10.1145/3757377.3763819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Neural Networks in Electromagnetic and Nanophotonic Design](https://arxiv.org/abs/2505.03354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pinching-Antenna Systems-Assisted SWIPT: A Rate-Energy Trade-off Perspective](https://arxiv.org/abs/2511.22224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Placement, Orientation, and Resource Allocation Optimization for Cell-Free OIRS-aided OWC Network](https://arxiv.org/abs/2501.03378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Population-Based Search Method Using Uncertainty-related Pareto Front for Robust Multi-objective Optimization](https://arxiv.org/abs/2510.16386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Power-Capping Metric Evaluation for Improving Energy Efficiency in HPC Applications](https://arxiv.org/abs/2505.21758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Conditioned Multi-Objective RL for Integrated Command Tracking and Force Compliance in Humanoid Locomotion](https://arxiv.org/abs/2510.10851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Guided Multi-Objective UI Adaptation](https://doi.org/10.1145/3746059.3747645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference is More Than Comparisons: Rethinking Dueling Bandits with Augmented Human Feedback](https://arxiv.org/abs/2511.09047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Federated Learning for Fair and Efficient Urban Traffic Optimization](https://arxiv.org/abs/2511.06363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Synthetic Dataset of Individual Daily Trajectories for City-Scale Mobility Analytics](https://doi.org/10.1109/bigdata66926.2025.11401071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probing Preference Representations: A Multi-Dimensional Evaluation and Analysis Method for Reward Models](https://arxiv.org/abs/2511.12464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Profile Bayesian Optimization for Expensive Computer Experiments](https://arxiv.org/abs/2512.23581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progress on Data-Driven, Multi-Objective Quantum Optimization](https://arxiv.org/abs/2512.11479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PromptGuard: An Orchestrated Prompting Framework for Principled Synthetic Text Generation for Vulnerable Populations using LLMs with Enhanced Safety, Fairness, and Controllability](https://arxiv.org/abs/2509.08910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProSocialAlign: Preference Conditioned Test Time Alignment in Language Models](https://arxiv.org/abs/2512.06515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proto-Former: Unified Facial Landmark Detection by Prototype Transformer](https://arxiv.org/abs/2510.15338) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proven Approximation Guarantees in Multi-Objective Optimization: SPEA2 Beats NSGA-II](https://arxiv.org/abs/2505.01323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PSMOA: Policy Support Multi-Objective Optimization Algorithm for Decentralized Data Replication](https://doi.org/10.1109/icc52391.2025.11160807) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

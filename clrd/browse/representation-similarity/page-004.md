@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PoseBench: Probing Pose Awareness in Visual Foundation Models](https://arxiv.org/abs/2611.10347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Consequences and Reinforcing Navigation Policies with Latent World Models](https://arxiv.org/abs/2608.26190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretrained Event Classification Model for High Energy Physics Analysis](https://doi.org/10.1088/1748-0221/21/08/p08006) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Production of gravitational waves by inflationary transitions in aligned natural inflation](https://doi.org/10.1088/1475-7516/2026/03/025) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Profile Analysis of the Multiwavelength 2.1-year Oscillations of PG 1553+113](https://doi.org/10.33232/001c.171653) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Projected Gradient Unlearning for Text-to-Image Diffusion Models: Defending Against Concept Revival Attacks](https://doi.org/10.1109/smc63593.2026.11788727) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -65,6 +68,7 @@
 | [SlideMix: Enhancing Whole Slide Image Analysis via Multimodal Shuffling](https://arxiv.org/abs/2609.00396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SlimFormer++: Token Mixing Where It Matters for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2610.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sociodemographic and clinical factors associated with health-related quality of life among patients with endometrial cancer: a multicentre cross-sectional study](https://doi.org/10.1186/s12905-026-05082-x) | 2026 | BMC Women s Health | — | — | Metadata verified | metadata_api |
+| [Source dependency-aware hierarchical graph fusion network for intelligent resource matching in horse-riding education-industry integration](https://doi.org/10.1117/12.3142727) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Spatial Kernel Restricted Canonical Correlation Analysis: Population Targets, Identifiability, and Stability](https://arxiv.org/abs/2610.17830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](https://arxiv.org/abs/2612.18347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://doi.org/10.1109/aicconf69182.2026.11600693) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -139,7 +143,7 @@
 | [Vector Autoregression with Attention for High-Dimensional Time-Series](https://arxiv.org/abs/2612.32814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vermicompost Promotes Yield Increase by Enriching Acinetobacter to Improve Phosphorus and Potassium Supply at the Soybean Seedling Stage and Regulate Invertase Response at the Podding Stage](https://doi.org/10.3390/plants15233750) | 2026 | Plants | — | — | Metadata verified | metadata_api |
 | [Video Codec-Guided Training-Free Token Compression for Video Large Language Models](https://arxiv.org/abs/2610.12959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video KV Cache Compression via Coverage-Aware Selection](https://arxiv.org/abs/2612.31482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video KV Cache Compression via Coverage-Aware Selection](https://arxiv.org/abs/2612.31482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Vision Models Capture Complementary Representations in Children That Converge in Adults](https://arxiv.org/abs/2610.16860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weber&#x27;s Law in Transformer Magnitude Representations: Efficient Coding, Representational Geometry, and Psychophysical Laws in Language Models](https://arxiv.org/abs/2603.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Comparing Computational Pathology Foundation Models using Representational Similarity Analysis](https://arxiv.org/abs/2509.15482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of linear and nonlinear methods for decoding selective attention to speech from ear-EEG recordings](https://doi.org/10.1109/access.2025.3590490) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compounding Effect of Harsh Climate and Societal Disruptions on Food Prices in Early Modern Europe](https://arxiv.org/abs/2502.06080) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Feature Quality Assessment: Dataset and Baselines](https://doi.org/10.1145/3746027.3758309) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformal Prediction for Uncertainty Estimation in Drug-Target Interaction Prediction](https://arxiv.org/abs/2505.18890) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained or Unconstrained? Neural-Network-Based Equation Discovery from Data](https://doi.org/10.1016/j.cma.2024.117684) | 2025 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Copper Damascene Process-Based High-Performance Thin Film Lithium Tantalate Modulators](https://arxiv.org/abs/2505.04755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

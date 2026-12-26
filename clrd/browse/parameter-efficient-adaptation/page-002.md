@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P4Q: Learning to Prompt for Quantization in Low-Bit CLIP](https://doi.org/10.1145/3822594) | 2026 | ACM Transactions on Multimedia Computing Communications and Applications | B | — | Metadata verified | metadata_api |
 | [Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders](https://doi.org/10.1109/ijcnn69854.2026.11729932) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantization-Robust LLM Unlearning via Low-Rank Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11728780) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -24,8 +25,10 @@
 | [An efficient watermarking method for latent diffusion models via low-rank adaptation and dynamic loss weighting](https://doi.org/10.1016/j.eswa.2026.133172) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [COA-Tuning: Collaborative Adapter Tuning with Prompt Enhancement for Class-Incremental Medical Image Learning](https://doi.org/10.1145/3821635) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [CogPEFT-Sarc: Cognition-guided parameter-efficient fine-tuning of large language models for Chinese sarcasm detection](https://doi.org/10.1016/j.eswa.2026.135436) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Difficulty-controllable question-distractor pairs generation: a unified LLM framework combining Active Learning and Low-Rank Adaptation](https://doi.org/10.1080/09540091.2026.2778183) | 2026 | Connection Science | C | — | Metadata verified | metadata_api |
 | [Dual-Indicator Pneumonia Severity Scoring from Chest X-Rays via Targeted Parameter-Efficient Adaptation of a Large Medical VLM](https://doi.org/10.1109/jbhi.2026.3763798) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [FAN-LoRA: A Fourier-Adaptive Nonlinear Low-Rank Adaptor for Medical Foundation Model Domain Adaptation](https://doi.org/10.1111/exsy.70528) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
+| [ModernBERTurk: A Long-Context Turkish Language Model for High-Performance Question Answering Without Industrial-Scale Compute](https://doi.org/10.1145/3861337) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | metadata_api |
 | [NCERTQABench: A Large-Scale Bilingual Question Answering Dataset Grounded in Indian School Curriculum with Fine-Tuned Language Model Evaluation](https://doi.org/10.1145/3874842) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | metadata_api |
 | [Normality-Preserving Continual Industrial Anomaly Detection via Orthogonal LoRA Banks](https://doi.org/10.1016/j.neucom.2026.135021) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PriorNet: Prior-Guided Engagement Estimation from Face Video](https://doi.org/10.1007/s00138-026-01918-6) | 2026 | Machine Vision and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -46,11 +49,12 @@
 | [ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing](https://arxiv.org/abs/2605.14948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE-LoRA: Graph-Attentive Context Enhancement for Parameter-Efficient Adaptation of Medical Vision-Language Models](https://arxiv.org/abs/2603.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Adaptation Strategies for Time Series Foundation Models in Anomaly Detection](https://arxiv.org/abs/2601.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification](https://doi.org/10.1109/tbme.2026.3766486) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
 | [A Concise Survey of Parameter-Efficient Fine-Tuning Techniques for Medical Vision-Language Models](https://doi.org/10.1201/9781003792765-10) | 2026 | Biomedical Data Science | — | — | Metadata verified | metadata_api |
 | [A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing](https://arxiv.org/abs/2607.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Advice from Reviews via Mixture of LoRA Experts: A Two-LLM Pipeline for Issue Extraction and Business Recommendations](https://arxiv.org/abs/2601.12338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Hallucination Detection: Translating Latent Uncertainty into Agentic Critique](https://arxiv.org/abs/2608.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptable multimodal Key Information Extraction from Screenshots: Combining Vision and Language Information](https://arxiv.org/abs/2611.37351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptAD: Foundation Model Adaptation with Missing Modality Robustness for Alzheimer&#x27;s Disease Staging Across the Disease Continuum](https://arxiv.org/abs/2611.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptation Circuits for Compute-Efficient Fine-Tuning](https://arxiv.org/abs/2608.08336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -103,6 +107,7 @@
 | [A Light Bilevel Refinement Aligns Self-Supervised Representations for Stronger Task-Specific Learning](https://arxiv.org/abs/2609.33424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight LLM Framework for Disaster Humanitarian Information Classification](https://arxiv.org/abs/2602.12284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Align Before Aggregation: Basis-Consistent Federated LoRA under Heterogeneous Ranks](https://arxiv.org/abs/2611.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Meteorological Language Models with Self-Reflection In-Domain Instruction Data Augmentation](https://doi.org/10.3390/fi0004754531) | 2026 | Future Internet | — | — | Metadata verified | metadata_api |
 | [A Little Rank Goes a Long Way: Random Scaffolds with LoRA Adapters Are All You Need](https://arxiv.org/abs/2604.08749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All Quiet on the Neural Front: Language Models Do Not Report Injected Pain States](https://arxiv.org/abs/2611.10123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Locally Deployed Multimodal Retrieval System for Scientific Literature with Source-Traceable Graphical Evidence](https://doi.org/10.21203/rs.3.rs-12003634/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -111,6 +116,7 @@
 | [Always Learning, Always Mixing: Efficient and Simple Data Mixing All the Time](https://arxiv.org/abs/2605.15220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)](https://arxiv.org/abs/2611.14397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Measured Communication-Quality Frontier for Federated LoRA Fine-Tuning with Adaptive Phase-Switching](https://arxiv.org/abs/2609.13512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mini-Review of Hallucination in Large Language Models: Typology, Detection, Evaluation, and Mitigation Approaches](https://ph02.tci-thaijo.org/index.php/rmutk/article/view/262005) | 2026 | UTK RESEARCH JOURNAL | — | — | Metadata verified | metadata_api |
 | [A Model-Agnostic Physics-Guided Adapter for Few-Shot Transfer of Coastal Flood Prediction Models to Unseen Regions](https://arxiv.org/abs/2609.37565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized Low-Rank Adaptation for Model-Based Reinforcement Learning](https://arxiv.org/abs/2609.12278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortizing Federated Adaptation: Hypernetwork Driven LoRA for Personalized Foundation Models](https://arxiv.org/abs/2606.06154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,7 +141,7 @@
 | [Approximate Muon with low-rank adapters](https://arxiv.org/abs/2608.14492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting](https://arxiv.org/abs/2611.03339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCA: Adapter-Residual Credit Assignment When Token Signals Degenerate](https://arxiv.org/abs/2606.00257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Are Parameter-Efficient Fine-tuning Methods Really Different?](https://arxiv.org/abs/2610.09122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Vision Foundation Models Foundational for Electron Microscopy Image Segmentation?](https://arxiv.org/abs/2602.08505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Riemannian Geometry for Low-rank Adaptation](https://arxiv.org/abs/2610.08049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,6 +160,7 @@
 | [A Traffic Incident Detection Method Based on a Multimodal Large Language Model](https://doi.org/10.24846/v35i4y202604) | 2026 | Studies in Informatics and Control | — | — | Metadata verified | metadata_api |
 | [ATRIE: Adaptive Tuning for Robust Inference and Emotion in Persona-Driven Speech Synthesis](https://doi.org/10.1145/3805622.3810570) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ATTUNER: Recomputation-Free Agentic Context KV Reuse](https://arxiv.org/abs/2609.36722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A two-stage parameter-efficient transfer learning framework for Song Ci sentiment analysis based on Tang poetry](https://doi.org/10.1108/dta-06-2026-0657) | 2026 | Data Technologies and Applications | — | — | Metadata verified | metadata_api |
 | [Audio emotion recognition for atypical hearing](https://arxiv.org/abs/2609.31168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model](https://arxiv.org/abs/2607.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing SPDX License-Chain Compatibility Across Verified Hugging Face LoRA/PEFT Adapters](https://doi.org/10.5281/zenodo.25288880) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -178,6 +185,7 @@
 | [Awaken, Then Scale: Tiny Adaptation for MRI Reconstruction](https://arxiv.org/abs/2609.31813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A WDLoRA-Based Multimodal Generative Framework for Clinically Guided Corneal Confocal Microscopy Image Synthesis in Diabetic Neuropathy](https://arxiv.org/abs/2602.13693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A YOLOv11–SAM2 Cascaded Intelligent Landslide Recognition Method Enhanced by BiFPN and SCDown](https://doi.org/10.3390/rs18244408) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
+| [Backbone adaptation and multi-clip sampling for parameter-efficient recognition of nursing procedures from instructional videos](https://doi.org/10.3389/fdgth.2026.2003375) | 2026 | Frontiers in Digital Health | — | — | Metadata verified | metadata_api |
 | [Backbone-Specific LoRA Geometry: Orthogonality, Superposition, and Provenance](https://arxiv.org/abs/2611.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdooring Masked Diffusion Language Models](https://arxiv.org/abs/2605.19262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection](https://arxiv.org/abs/2610.00685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Benchmarking Linguistic Adaptation in Comparable-Sized LLMs: A Study of Llama-3.1-8B, Mistral-7B-v0.1, and Qwen3-8B on Romanized Nepali](https://arxiv.org/abs/2604.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training](https://arxiv.org/abs/2612.02551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking POS Tagging for the Tajik Language: A Comparative Study of Neural Architectures on the TajPersParallel Corpus](https://arxiv.org/abs/2605.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Between Gradient and Natural Gradient: A Continuum of LoRA Initializations](https://arxiv.org/abs/2607.26247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beware of the Batch Size: Hyperparameter Bias in Evaluating LoRA](https://arxiv.org/abs/2602.09492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Domain-Level Adaptation: Margin-Oriented Semantic-Appearance Interaction Correction for Personalized Federated Vision-Language Models](https://arxiv.org/abs/2610.01625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Feature Fusion: Contextual Bayesian PEFT for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Fine-Tuning: Evaluating Prompt Engineering and Prompt Tuning for Roman Urdu Hate Speech Detection](https://arxiv.org/abs/2611.04342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Generative Decoding: Discriminative Hidden-State Readout from a Native Omni-Modal LLM for Multimodal Sentiment Analysis](https://arxiv.org/abs/2606.05713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Inference-Only Deployment: Comparing Weight-Based Consolidation Against Cascading Compaction](https://arxiv.org/abs/2605.24657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

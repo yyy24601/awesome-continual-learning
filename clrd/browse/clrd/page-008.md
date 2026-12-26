@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MetaFSCIL: A Meta-Learning Approach for Few-Shot Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Chi_MetaFSCIL_A_Meta-Learning_Approach_for_Few-Shot_Class_Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Multimodal Continual Graph Learning with Neural Architecture Search](https://dl.acm.org/doi/10.1145/3485447.3512176) | 2022 | WWW | — | A&#42; | Candidate | curated_label |
+| [Not Just Selection, but Exploration: Online Class-Incremental Continual Learning via Dual View Consistency](https://openaccess.thecvf.com/content/CVPR2022/html/Gu_Not_Just_Selection_but_Exploration_Online_Class-Incremental_Continual_Learning_via_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Online Continual Learning through Mutual Information Maximization](https://proceedings.mlr.press/v162/guo22g.html) | 2022 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Online Task-free Continual Learning with Dynamic Sparse Distributed Memory](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/8170_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Pretrained Language Model in Continual Learning: A Comparative Study](https://openreview.net/pdf?id=figzpGMrdD) | 2022 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -35,6 +38,7 @@
 | [Continual Few-Shot Learning for Text Classification](https://doi.org/10.18653/v1/2021.emnlp-main.460) | 2021 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Continual Learning by Using Information of Each Class Holistically](https://doi.org/10.1609/aaai.v35i9.16952) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Continual Learning for Image-Based Camera Localization](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Continual_Learning_for_Image-Based_Camera_Localization_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual learning for named entity recognition](https://doi.org/10.1609/aaai.v35i15.17600) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Continual Learning for Task-oriented Dialogue System with Iterative Network Pruning, Expanding and Masking](https://arxiv.org/abs/2107.08173) | 2021 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Continual Learning in Recurrent Neural Networks](https://arxiv.org/abs/2006.12109) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Learning in Task-Oriented Dialogue Systems](https://arxiv.org/abs/2012.15504) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
@@ -133,7 +137,6 @@
 | [Bns: Building network structures dynamically for continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ac64504cc249b070772848642cffe6ff-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Class-Incremental Learning via Dual Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/77ee3bc58ce560b86c2b59363281e914-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Contextual Transformation Networks for Online Continual Learning](https://openreview.net/forum?id=zx:uX-BO7CH) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Continual learning for named entity recognition](https://www.amazon.science/publications/continual-learning-for-named-entity-recognition) | 2021 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
 | Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
@@ -167,6 +170,7 @@
 | [Continual Learning of Control Primitives: Skill Discovery via Reset-Games](https://proceedings.neurips.cc/paper_files/paper/2020/hash/3472ab80b6dff70c54758fd6dfc800c2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with extended kronecker-factored approximate curvature](https://arxiv.org/abs/2004.07507) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Model-Based Reinforcement Learning with Hypernetworks](https://arxiv.org/abs/2009.11997) | 2020 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://doi.org/10.18653/v1/2020.acl-main.573) | 2020 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Continuous Adaptation for Interactive Object Segmentation by Learning from Corrections](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2599_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continuous Meta-Learning without Tasks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/cc3f5463bc4d26bc38eadc8bcffbc654-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Coresets via bilevel optimization for continual learning and streaming](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aa2a77371374094fe9e0bc1de3f94ed9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Learning latent representations across multiple data domains using lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Learning to Incentivize Other Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ad7ed5d47b9baceb12045a929e7e2f66-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning to Learn with Feedback and Local Plasticity](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f291e10ec3263bd7724556d62e70e25d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Lifelong Policy Gradient Learning of Factored Policies for Faster Training Without Forgetting](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a58149d355f02887dfbe55ebb2b64ba3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Linear mode connectivity in multitask and continual learning](https://arxiv.org/abs/2010.04495) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [LIRA: Lifelong Image Restoration from Unknown Blended Distortions](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3072_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Maintaining discrimination and fairness in class incremental learning](https://arxiv.org/abs/1911.07053) | 2020 | CVPR | A | A&#42; | Conflict | curated_label |

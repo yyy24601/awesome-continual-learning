@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Generalization using Action Sequences for Egocentric Action Recognition](https://arxiv.org/abs/2506.17685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization via Discrete Codebook Learning](https://arxiv.org/abs/2504.06572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization via Pareto Optimal Gradient Matching](https://arxiv.org/abs/2507.14227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalized Stereo Matching with Uncertainty-guided Data Augmentation](https://arxiv.org/abs/2508.01303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DONOD: Efficient and Generalizable Instruction Fine-Tuning for LLMs via Model-Intrinsic Dataset Pruning](https://arxiv.org/abs/2504.14810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DoSReMC: Domain Shift Resilient Mammography Classification using Batch Normalization Adaptation](https://arxiv.org/abs/2508.15452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Double Helix Diffusion for Cross-Domain Anomaly Image Generation](https://arxiv.org/abs/2509.12787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation](https://arxiv.org/abs/2511.22948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DRAGON: Domain-specific Robust Automatic Data Generation for RAG Optimization](https://arxiv.org/abs/2505.10989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DRIVE: Disfluency-Rich Synthetic Dialog Data Generation Framework for Intelligent Vehicle Environments](https://arxiv.org/abs/2507.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Axis RCCL: Representation-Complete Convergent Learning for Organic Chemical Space](https://arxiv.org/abs/2512.14418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualGazeNet: A Biologically Inspired Dual-Gaze Query Network for Salient Object Detection](https://arxiv.org/abs/2511.18865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Path Stable Soft Prompt Generation for Domain Generalization](https://arxiv.org/abs/2505.18770) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-supervised Asymmetric Co-training for Semi-supervised Medical Domain Generalization](https://doi.org/10.1109/tmm.2025.3613080) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [LIMO: Less is More for Reasoning](https://arxiv.org/abs/2502.03387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Density-Based Anomaly Score Normalization for Domain Generalization](https://arxiv.org/abs/2509.10951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Performance vs. Out-of-Distribution Generalization: An Empirical Analysis of Personalized Federated Learning in Heterogeneous Data Environments](https://arxiv.org/abs/2510.24503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Rank Adaptive Structural Priors for Generalizable Diabetic Retinopathy Grading](https://arxiv.org/abs/2504.19362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LuKAN: A Kolmogorov-Arnold Network Framework for 3D Human Motion Prediction](https://arxiv.org/abs/2508.04847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning Pipeline for Denoising Low Signal-To-Noise Ratio and Out-of-Distribution Transmission Electron Microscopy Datasets](https://arxiv.org/abs/2512.04045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mamba-Sea: A Mamba-based Framework with Global-to-Local Sequence Augmentation for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2504.17515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MammoClean: Toward Reproducible and Bias-Aware AI in Mammography through Dataset Harmonization](https://arxiv.org/abs/2511.02400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mars Traversability Prediction: A Multi-modal Self-supervised Approach for Costmap Generation](https://arxiv.org/abs/2509.11082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MASA: Rethinking the Representational Bottleneck in LoRA with Multi-A Shared Adaptation](https://arxiv.org/abs/2510.06005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeanSE: Efficient Generative Speech Enhancement with Mean Flows](https://arxiv.org/abs/2509.21214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEASURE: Multi-scale Minimal Sufficient Representation Learning for Domain Generalization in Sleep Staging](https://arxiv.org/abs/2510.12070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Med-R1: Reinforcement Learning for Generalizable Medical Reasoning in Vision-Language Models](https://arxiv.org/abs/2503.13939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Med-RLVR: Emerging Medical Reasoning from a 3B base model via reinforcement Learning](https://arxiv.org/abs/2502.19655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MedVLM-R1: Incentivizing Medical Reasoning Capability of Vision-Language Models (VLMs) via Reinforcement Learning](https://arxiv.org/abs/2502.19634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

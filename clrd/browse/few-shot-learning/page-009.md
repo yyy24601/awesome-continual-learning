@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Object Detection using Oriented Window Learning Vi-sion Transformer: Roadway Assets Recognition](https://arxiv.org/abs/2406.10712) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Collaborative Data Distillation](https://arxiv.org/abs/2408.02266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-shot Learning for MIPs with SOS1 Constraints](https://doi.org/10.1007/s43069-024-00336-6) | 2024 | Operations Research Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning Meets Depth Diffusion in Multi-Object Videos](https://arxiv.org/abs/2408.16704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization](https://arxiv.org/abs/2405.18751) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Meta Learning to Bridge Vision and Language Models for Multimodal Few-Shot Learning](https://arxiv.org/abs/2302.14794) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning with Adaptive Weighted Loss for Imbalanced Cold-Start Recommendation](https://doi.org/10.1145/3583780.3614965) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-World Conditional Neural Processes](https://arxiv.org/abs/2302.10320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?](https://arxiv.org/abs/2304.10224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Attention Memory](https://arxiv.org/abs/2302.09422) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

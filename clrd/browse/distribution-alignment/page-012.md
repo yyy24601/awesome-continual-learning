@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unbalanced minibatch Optimal Transport; applications to Domain Adaptation](https://arxiv.org/abs/2103.03606) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Open Set Domain Adaptation using Optimal Transport](https://arxiv.org/abs/2010.01045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Computational Optimal Transport](https://doi.org/10.1561/9781680835519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentiable Deep Clustering with Cluster Size Constraints](https://arxiv.org/abs/1910.09036) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DeepJDOT: Deep Joint distribution optimal transport for unsupervised domain adaptation](https://arxiv.org/abs/1803.10081) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Joint distribution optimal transportation for domain adaptation](https://arxiv.org/abs/1705.08848) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Scaling Algorithms for Unbalanced Transport Problems](https://arxiv.org/abs/1607.05816) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

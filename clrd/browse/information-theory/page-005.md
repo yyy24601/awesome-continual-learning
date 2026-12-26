@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantic Communication based on Generative AI: A New Approach to Image Compression and Edge Optimization](https://arxiv.org/abs/2502.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Communication Unlearning: A Variational Information Bottleneck Approach for Backdoor Defense in Wireless Systems](https://doi.org/10.3390/fi18010017) | 2025 | Future Internet | — | — | Metadata verified | metadata_api |
+| [Semantic Feature Division Multiple Access for Digital Semantic Broadcast Channels](https://doi.org/10.1109/jiot.2025.3538764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Separable Computation of Information Measures](https://arxiv.org/abs/2501.15301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Spatial Memory Through Predictive Coding](https://arxiv.org/abs/2511.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning](https://arxiv.org/abs/2511.08003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiDGen: Structure-informed Diffusion for Generative modeling of Ligands for Proteins](https://arxiv.org/abs/2511.09529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SNN-Driven Multimodal Human Action Recognition via Sparse Spatial-Temporal Data Fusion](https://arxiv.org/abs/2502.13385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Towards Understanding Variants of Invariant Risk Minimization through the Lens of Calibration](https://arxiv.org/abs/2401.17541) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Turbo Equalization with Coarse Quantization using the Information Bottleneck Method](https://arxiv.org/abs/2409.09004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Source-Free Domain Adaptation](https://arxiv.org/abs/2403.07601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlearning Information Bottleneck: Machine Unlearning of Systematic Patterns and Biases](https://arxiv.org/abs/2405.14020) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Use-dependent Biases as Optimal Action under Information Bottleneck](https://arxiv.org/abs/2407.17793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VTrans: Accelerating Transformer Compression with Variational Information Bottleneck based Pruning](https://arxiv.org/abs/2406.05276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weakly Supervised Bayesian Shape Modeling from Unsegmented Medical Images](https://arxiv.org/abs/2405.09697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which bits went where? Past and future transfer entropy decomposition with the information bottleneck](https://arxiv.org/abs/2411.04992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

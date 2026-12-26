@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Siamese MAE Pretraining for Longitudinal Medical Images](https://doi.org/10.1109/tmi.2026.3745973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Variational Inference with Tuneable Stochastic Annealing](https://arxiv.org/abs/2504.03902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Weight Sharing for Bayesian Neural Networks](https://arxiv.org/abs/2505.17856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Kernel Regression VAE: A Computationally Efficient Surrogate for GP-VAEs in ICA](https://arxiv.org/abs/2508.09721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

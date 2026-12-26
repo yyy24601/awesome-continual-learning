@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCR: Proxy-based Contrastive Replay for Online Class-Incremental Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Lin_PCR_Proxy-Based_Contrastive_Replay_for_Online_Class-Incremental_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Perpetual Humanoid Control for Real-time Simulated Avatars](https://openaccess.thecvf.com/content/ICCV2023/html/Luo_Perpetual_Humanoid_Control_for_Real-time_Simulated_Avatars_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Policy Optimization for Continuous Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/2c53bc01e30711a08f6ac86919193022-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Preserving Linear Separability in Continual Learning by Backward Feature Projection](https://openaccess.thecvf.com/content/CVPR2023/html/Gu_Preserving_Linear_Separability_in_Continual_Learning_by_Backward_Feature_Projection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Progressive Prompts: Continual Learning for Language Models](https://arxiv.org/abs/2301.12314) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
 | [Prompt-augmented Temporal Point Process for Streaming Event Sequence](https://proceedings.neurips.cc/paper_files/paper/2023/hash/3c129892b4f9c8326aba665425a470c5-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Prototype-Sample Relation Distillation: Towards Replay-Free Continual Learning](https://proceedings.mlr.press/v202/asadi23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -43,13 +47,10 @@
 | Continual evaluation for lifelong learning: Identifying the stability gap | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Continual Learning of Language Models | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Continual Unsupervised Disentangling of Self-Organizing Representations | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_Contrastive_Continuity_on_Augmentation_Stability_Rehearsal_for_Continual_Self-Supervised_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| Cross-Modal Alternating Learning with Task-Aware Representations for Continual Learning | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
 | Decorate the Newcomers: Visual Domain Prompt for Continual Test Time Adaptation | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Decoupling Learning and Remembering: A Bilevel Memory Framework With Knowledge Projection for Task-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Decoupling_Learning_and_Remembering_A_Bilevel_Memory_Framework_With_Knowledge_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Direct preference optimization: Your language model is secretly a reward model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6a42b45af2b72e6e5b5e3a6fe695809f-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [DSI++: Updating Transformer Memory with New Documents](https://aclanthology.org/2023.emnlp-main.510) | 2023 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Endpoints Weight Fusion for Class Incremental Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2023/html/Xiao_Endpoints_Weight_Fusion_for_Class_Incremental_Semantic_Segmentation_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Enhancing Knowledge Transfer for Task Incremental Learning with Data-free Subnetwork](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d7b3cef7c31b94a4a533db83d01a8882-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Forgetting to remember: A scalable incremental learning framework for cross-task blind image quality assessment | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
@@ -107,9 +108,12 @@
 | [Continual Learning with Guarantees via Weight Interval Constraints](https://proceedings.mlr.press/v162/wolczyk22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning With Lifelong Vision Transformer](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Continual_Learning_With_Lifelong_Vision_Transformer_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Normalization: Rethinking Batch Normalization for Online Continual Learning](https://arxiv.org/abs/2203.16102) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Continual Object Detection via Prototypical Task Correlation Guided Gating Mechanism](https://doi.org/10.1109/cvpr52688.2022.00904) | 2022 | CVPR | A | A&#42; | Metadata verified | metadata_api |
+| [Continual pre-training of language models for math problem understanding with syntax-aware memory network](https://doi.org/10.18653/v1/2022.acl-long.408) | 2022 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Continual Prompt Tuning for Dialog State Tracking](https://arxiv.org/abs/2203.06654) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Continual Semantic Segmentation Leveraging Image-level Labels and Rehearsal](https://doi.org/10.24963/ijcai.2022/177) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
 | [Continual Sequence Generation with Adaptive Compositional Modules](https://doi.org/10.18653/v1/2022.acl-long.255) | 2022 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Test-Time Domain Adaptation](https://doi.org/10.1109/cvpr52688.2022.00706) | 2022 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Controlling Conditional Language Models without Catastrophic Forgetting](https://proceedings.mlr.press/v162/korbak22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Coscl: Cooperation of small continual learners is stronger than a big one](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2904_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Disentangling Transfer in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/2938ad0434a6506b125d8adaff084a4a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -191,7 +195,6 @@
 | [vCLIMB: A Novel Video Class Incremental Learning Benchmark](https://openaccess.thecvf.com/content/CVPR2022/html/Villa_vCLIMB_A_Novel_Video_Class_Incremental_Learning_Benchmark_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Balancing between Forgetting and Acquisition in Incremental Subpopulation Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3551_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual learning via sequential function-space variational inference](https://proceedings.mlr.press/v162/rudner22a.html) | 2022 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Continual pre-training of language models for math problem understanding with syntax-aware memory network](https://aclanthology.org/2022.acl-long.408/) | 2022 | ACL | A | A&#42; | Candidate | curated_label |
 | [Few-Shot Class-Incremental Learning for Named Entity Recognition](https://aclanthology.org/2022.acl-long.43/) | 2022 | ACL | A | A&#42; | Candidate | curated_label |
 | [Few-Shot Incremental Learning for Label-to-Image Translation](https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Few-Shot_Incremental_Learning_for_Label-to-Image_Translation_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Forget-free continual learning with winning subnetworks](https://arxiv.org/abs/2303.14962) | 2022 | ICML | A | A&#42; | Conflict | curated_label |
@@ -201,6 +204,3 @@
 | [incDFM: Incremental Deep Feature Modeling for Continual Novelty Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7176_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Lifelong Graph Learning](https://arxiv.org/abs/2202.10688) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Looking Back on Learned Experiences For Class/task Incremental Learning](https://openreview.net/pdf?id=RxplU3vmBx) | 2022 | ICLR | A | A&#42; | Candidate | curated_label |
-| [MetaFSCIL: A Meta-Learning Approach for Few-Shot Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Chi_MetaFSCIL_A_Meta-Learning_Approach_for_Few-Shot_Class_Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Multimodal Continual Graph Learning with Neural Architecture Search](https://dl.acm.org/doi/10.1145/3485447.3512176) | 2022 | WWW | — | A&#42; | Candidate | curated_label |
-| [Not Just Selection, but Exploration: Online Class-Incremental Continual Learning via Dual View Consistency](https://openaccess.thecvf.com/content/CVPR2022/html/Gu_Not_Just_Selection_but_Exploration_Online_Class-Incremental_Continual_Learning_via_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |

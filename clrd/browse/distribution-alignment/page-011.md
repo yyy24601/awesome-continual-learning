@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TracingFlow: A Simulation-Free Trajectory Inference Framework Based on Second-Order Dynamics](https://arxiv.org/abs/2608.21070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tractable Relaxations of Multivariate Stochastic Dominance via Optimal Transport and CVaR](https://arxiv.org/abs/2607.29560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tractable Schrödinger equations for sparse bicausal optimal transport](https://arxiv.org/abs/2612.05303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Non-Differentiable Networks via Optimal Transport](https://arxiv.org/abs/2605.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trajectory Inference of Human Aging from Cross-Sectional DNA Methylation Data](https://arxiv.org/abs/2607.06583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trajectory Prediction Method for person under WSN with Hierarchical Envelope Adversarial Domain Adaptation](https://arxiv.org/abs/2610.21132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transductive Generalization for GNNs via Optimal Transport](https://arxiv.org/abs/2603.09257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transition-Aware best-of-N sampling for Longitudinal Chest X-ray Reports](https://arxiv.org/abs/2606.28393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transitions in optimal matchings with concave costs on the line](https://arxiv.org/abs/2611.37875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transport based embeddings with topological guarantees](https://arxiv.org/abs/2608.23762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,6 +161,7 @@
 | [Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions](https://arxiv.org/abs/2611.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Closing the Modality Gap Hurts Cross-Modal Retrieval](https://arxiv.org/abs/2612.33336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM](https://doi.org/10.3390/app162412599) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps](https://arxiv.org/abs/2609.27033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XPos3R: Cross-Modal Transformer for Intraoperative 2D/3D Registration](https://arxiv.org/abs/2609.10733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Xéoryx II - Fundamental Limits of Classical Information Transfer: Exponential Quantum-Classical Search Separations, Verification Barriers, Sharp Sampling Laws, Compressed Record Reuse, and Communication-Retrieval Tradeoffs](https://doi.org/10.5281/zenodo.25159118) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Mini-batch Optimal Transport via Partial Transportation](https://arxiv.org/abs/2108.09645) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Unbalanced minibatch Optimal Transport; applications to Domain Adaptation](https://arxiv.org/abs/2103.03606) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Open Set Domain Adaptation using Optimal Transport](https://arxiv.org/abs/2010.01045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Computational Optimal Transport](https://doi.org/10.1561/9781680835519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Differentiable Deep Clustering with Cluster Size Constraints](https://arxiv.org/abs/1910.09036) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [DeepJDOT: Deep Joint distribution optimal transport for unsupervised domain adaptation](https://arxiv.org/abs/1803.10081) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Joint distribution optimal transportation for domain adaptation](https://arxiv.org/abs/1705.08848) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

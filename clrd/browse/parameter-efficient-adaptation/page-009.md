@@ -4,6 +4,28 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [System Report for CCL25-Eval Task 5: New Dataset and LoRA-Fine-Tuned Qwen2.5](https://arxiv.org/abs/2606.12392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TabLoRA: Parameter-Efficient Low-Rank Ensemble Learning for Large-Scale Tabular Data](https://arxiv.org/abs/2607.10077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning](https://arxiv.org/abs/2605.15284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAG: Calibrating SAM3 for Universal Image Segmentation without Dense Supervision](https://arxiv.org/abs/2610.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taking Shortcuts for Categorical VQA Using Super Neurons](https://arxiv.org/abs/2603.10781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TALAN: Task-Aligned Latent Adaptation Networks for Targeted Post-Training of Large Language Models](https://arxiv.org/abs/2606.06902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Talking with the Latents -- how to convert your LLM into an astronomer](https://arxiv.org/abs/2602.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TaoMate-R1: Temporal Role Specialization for Streaming Multi-Reference Video Generation](https://arxiv.org/abs/2611.14307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://doi.org/10.1109/isbi61048.2026.11516023) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TAP-SLF: Parameter-Efficient Adaptation of Vision Foundation Models for Multi-Task Ultrasound Image Analysis](https://arxiv.org/abs/2603.00433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Aware LoRA Adapter Composition via Similarity Retrieval in Vector Databases](https://arxiv.org/abs/2602.21222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-disentangled Low-Rank Adaptation for Versatile Audio-visual Multi-modal Learning Tasks within a Unified Framework](https://arxiv.org/abs/2608.24209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Format as a Factor in Adaptation: A Controlled Comparison of LoRA and Full Fine-Tuning for Prompt-Safety Classification](https://arxiv.org/abs/2610.33813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Oriented Rank Adaptation for Continual Learning in Text Classification](https://arxiv.org/abs/2610.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts](https://arxiv.org/abs/2605.07256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TB-AVA: Text as a Semantic Bridge for Audio-Visual Parameter Efficient Finetuning](https://arxiv.org/abs/2605.11572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teaching a Multilingual Translation Model Regional Varieties: Castilian and Latin American Spanish, Asturian, Aragonese and Aranese with MADLAD-400-3B-MT](https://arxiv.org/abs/2611.33831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teaching Speech Enhancement Models to Sing: Domain Adaptation from Speech Enhancement to Singing Voice Separation](https://arxiv.org/abs/2607.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEFL: Prediction-Residual-Guided Rolling Forecasting for Multi-Horizon Time Series](https://arxiv.org/abs/2602.22520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TelecomGPT-R1: A Unified Open-Source Reasoner for the Telecom Stack](https://doi.org/10.1109/iswcs69382.2026.11713740) | 2026 | 20th International Symposium on Wireless Communication Systems (ISWCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TemporalDoRA: Temporal PEFT for Robust Surgical Video Question Answering](https://arxiv.org/abs/2603.09696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Evidence-Parameter Co-Alignment for LLM Reasoning over Temporal Knowledge Graphs](https://arxiv.org/abs/2610.28176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TerraMARS: A Domain-Adapted Small-Language-Model Pipeline for Mars Terraforming Literature](https://arxiv.org/abs/2606.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Compositional Generalization in Diffusion Models via Concept Discovery](https://arxiv.org/abs/2605.07078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,7 +178,7 @@
 | [Why LoRA Resists Label Noise: A Theoretical Framework for Noise-Robust Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](https://arxiv.org/abs/2612.39364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](https://arxiv.org/abs/2612.39364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Workload Identification with Physical Side Channels for AI Governance](https://arxiv.org/abs/2609.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2HDR: HDR Image Generation in a Perceptually Uniform Space](https://arxiv.org/abs/2602.04814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,25 +204,3 @@
 | [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DGL: Dynamic Global-Local Prompt Tuning for Text-Video Retrieval](https://arxiv.org/abs/2401.10588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Dynamic Adapter Meets Prompt Tuning: Parameter-Efficient Transfer Learning for Point Cloud Analysis](https://arxiv.org/abs/2403.01439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Introducing Routing Functions to Vision-Language Parameter-Efficient Fine-Tuning with Low-Rank Bottlenecks](https://arxiv.org/abs/2403.09377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Closer Look at Parameter-Efficient Tuning in Diffusion Models](https://arxiv.org/abs/2303.18181) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AIM: Adapting Image Models for Efficient Video Action Recognition](https://arxiv.org/abs/2302.03024) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Approximated Prompt Tuning for Vision-Language Pre-trained Models](https://arxiv.org/abs/2306.15706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AutoPEFT: Automatic Configuration Search for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2301.12132) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond Sole Strength: Customized Ensembles for Generalized Vision-Language Models](https://arxiv.org/abs/2311.17091) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CLIP goes 3D: Leveraging Prompt Tuning for Language Grounded 3D Recognition](https://arxiv.org/abs/2303.11313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Contrastive Alignment of Vision to Language Through Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2303.11866) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Convolutional Visual Prompt for Robust Visual Perception](https://arxiv.org/abs/2303.00198) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Diversity-Aware Meta Visual Prompting](https://arxiv.org/abs/2303.08138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [DTL: Disentangled Transfer Learning for Visual Recognition](https://arxiv.org/abs/2312.07856) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dual-path Adaptation from Image to Video Transformers](https://arxiv.org/abs/2303.09857) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [From Visual Prompt Learning to Zero-Shot Transfer: Mapping Is All You Need](https://arxiv.org/abs/2303.05266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Instance-aware Dynamic Prompt Tuning for Pre-trained Point Cloud Models](https://arxiv.org/abs/2304.07221) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [$k$NN-Adapter: Efficient Domain Adaptation for Black-Box Language Models](https://arxiv.org/abs/2302.10879) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LION: Implicit Vision Prompt Tuning](https://arxiv.org/abs/2303.09992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention](https://arxiv.org/abs/2303.16199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MixPHM: Redundancy-Aware Parameter-Efficient Tuning for Low-Resource Visual Question Answering](https://arxiv.org/abs/2303.01239) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-modal Prompting for Low-Shot Temporal Action Localization](https://arxiv.org/abs/2303.11732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multimodal Prompting with Missing Modalities for Visual Recognition](https://arxiv.org/abs/2303.03369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MV-Adapter: Multimodal Video Transfer Learning for Video Text Retrieval](https://arxiv.org/abs/2301.07868) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

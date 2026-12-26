@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Product Monte Carlo: Expectation Under a Product of Densities](https://arxiv.org/abs/2610.12702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProFed: Projection-Guided Personalized Federated Learning for Low-Dose CT Denoising](https://arxiv.org/abs/2603.13422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Profiling Privacy Preservation Against Gradient Inversion Attacks in Tabular Federated Learning](https://doi.org/10.1007/s10207-026-01360-9) | 2026 | International Journal of Information Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Progressive-Resolution Secure Aggregation for Federated Learning](https://arxiv.org/abs/2610.00695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Projected Penalty-Gradient Tracking for Communication-Efficient Byzantine-Resilient Federated Learning](https://arxiv.org/abs/2611.22929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Projection-Based Federated Learning on Compact Submanifolds with Geometry-Independent Differential Privacy](https://arxiv.org/abs/2610.33712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProMoE-FL: Prototype-conditioned Mixture of Experts for Multimodal Federated Learning with Missing Modalities](https://arxiv.org/abs/2607.06633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PromptGate Client Adaptive Vision Language Gating for Open Set Federated Active Learning](https://arxiv.org/abs/2603.07163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,6 +176,7 @@
 | [Sensing-Native Over-the-Air Federated Learning](https://arxiv.org/abs/2606.17117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separate Aggregation of Split Network for Personalized Federated Learning](https://arxiv.org/abs/2605.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seq 627_ Genesis-Layer Archival Provenance of September–October 2024 Pre-Notebook Primary Logs (&quot;Episode 0&quot;): Early Decentralized Compute &amp; Federated Learning Literacy, CNN/OMP-K/Nobel Recognition-Lag Study, Longitudinal Cognitive Arc from Subjective AI Framing to HIC Verification, Embodied Physical-Layer Gaps, and Credential Redaction Hygiene](https://doi.org/10.5281/zenodo.25431632) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Seq 675_ Epistemic and Statutory Boundary Audit of an Open-Source Federated-Learning AI Proposal for Countering Anonymous and Fluid Crime Networks: Data Sovereignty, Multi-Vendor Model Governance, and Zero-PII Archival Hygiene](https://doi.org/10.5281/zenodo.25618273) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Server-Side Sparse Assignment for Federated Mixture-of-Experts](https://arxiv.org/abs/2611.07093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SettleFL: Trustless and Scalable Reward Settlement Protocol for Federated Learning on Permissionless Blockchains (Extended version)](https://arxiv.org/abs/2602.23167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shallow Probes Are Sufficient for Near-Oracle Personalization Depth Allocation in Federated Learning](https://doi.org/10.1109/sin71704.2026.11797255) | 2026 | 18th International Conference on Security of Information and Networks (SIN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [SP-CACW: Convergence-Aware Client Weighting for Selfish Personalized Learning](https://arxiv.org/abs/2606.29322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpeechLLM Meets Federated Learning for End-to-End ASR: English and Italian Case Studies](https://doi.org/10.1109/flics70075.2026.11621898) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SPES: Memory-Efficient Decentralized Pretraining of Mixture-of-Experts Language Models](https://arxiv.org/abs/2602.11543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks](https://arxiv.org/abs/2612.08151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiking Personalized Federated Learning for Brain-Computer Interface-Enabled Immersive Communication](https://doi.org/10.1109/infocom59046.2026.11571348) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SplitCom: Communication-efficient Split Federated Fine-tuning of LLMs via Temporal Compression](https://arxiv.org/abs/2602.10564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SplitFed-CL: A Split Federated Co-Learning Framework for Medical Image Segmentation with Inaccurate Labels](https://doi.org/10.1109/icip61757.2026.11630066) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Split Federated Learning Architectures for High-Accuracy and Low-Delay Model Training](https://arxiv.org/abs/2603.08687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Split Federated Unlearning](https://arxiv.org/abs/2610.36465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

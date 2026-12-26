@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Solving the Clustering Reasoning Problems by Modeling a Deep-Learning-Based Probabilistic Model](https://arxiv.org/abs/2403.03173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SOPHON: Non-Fine-Tunable Learning to Restrain Task Transferability For Pre-trained Models](https://doi.org/10.1109/sp54263.2024.00234) | 2024 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Squeezing Lemons with Hammers: An Evaluation of AutoML and Tabular Deep Learning for Data-Scarce Classification Applications](https://arxiv.org/abs/2405.07662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stackelberg Meta-Learning Based Shared Control for Assistive Driving](https://arxiv.org/abs/2403.10736) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stacking for Probabilistic Short-term Load Forecasting](https://arxiv.org/abs/2406.10718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Approximation with Delayed Updates: Finite-Time Rates under Markovian Sampling](https://arxiv.org/abs/2402.11800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structural Knowledge-Driven Meta-Learning for Task Offloading in Vehicular Networks with Integrated Communications, Sensing and Computing](https://doi.org/10.1016/j.jiixd.2024.02.005) | 2024 | Journal of Information and Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sup3r: A Semi-Supervised Algorithm for increasing Sparsity, Stability, and Separability in Hierarchy Of Time-Surfaces architectures](https://arxiv.org/abs/2404.12402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survival modeling using deep learning, machine learning and statistical methods: A comparative analysis for predicting mortality after hospital admission](https://arxiv.org/abs/2403.06999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System-Aware Neural ODE Processes for Few-Shot Bayesian Optimization](https://arxiv.org/abs/2406.02352) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Talking to Machines: do you read me?](https://arxiv.org/abs/2407.02354) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Cross-Attention for Dynamic Embedding and Tokenization of Multimodal Electronic Health Records](https://arxiv.org/abs/2403.04012) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://doi.org/10.14778/3665844.3665863) | 2024 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Interplay of Learning, Analytics, and Artificial Intelligence in Education: A Vision for Hybrid Intelligence](https://doi.org/10.1111/bjet.13514) | 2024 | British Journal of Educational Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Bayesian Data Selection](https://arxiv.org/abs/2406.12560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Graph Contrastive Learning: A Survey and Beyond](https://arxiv.org/abs/2405.11868) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust and Interpretable EMG-based Hand Gesture Recognition using Deep Metric Meta Learning](https://arxiv.org/abs/2404.15360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Physical-world Backdoor Attacks on Lane Detection](https://doi.org/10.1145/3664647.3680766) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards robust prediction of material properties for nuclear reactor design under scarce data -- a study in creep rupture property](https://arxiv.org/abs/2405.17862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Universal Medical Image Registration via Sharpness-Aware Meta-Continual Learning](https://arxiv.org/abs/2406.17575) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer-based Federated Learning for Multi-Label Remote Sensing Image Classification](https://doi.org/10.1109/igarss53475.2024.10641701) | 2024 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Low-Rank Adaptive Structural Priors for Generalizable Diabetic Retinopathy Grading](https://arxiv.org/abs/2504.19362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LuKAN: A Kolmogorov-Arnold Network Framework for 3D Human Motion Prediction](https://arxiv.org/abs/2508.04847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning Pipeline for Denoising Low Signal-To-Noise Ratio and Out-of-Distribution Transmission Electron Microscopy Datasets](https://arxiv.org/abs/2512.04045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mamba-Sea: A Mamba-based Framework with Global-to-Local Sequence Augmentation for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2504.17515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MammoClean: Toward Reproducible and Bias-Aware AI in Mammography through Dataset Harmonization](https://arxiv.org/abs/2511.02400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mars Traversability Prediction: A Multi-modal Self-supervised Approach for Costmap Generation](https://arxiv.org/abs/2509.11082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MASA: Rethinking the Representational Bottleneck in LoRA with Multi-A Shared Adaptation](https://arxiv.org/abs/2510.06005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeanSE: Efficient Generative Speech Enhancement with Mean Flows](https://arxiv.org/abs/2509.21214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEASURE: Multi-scale Minimal Sufficient Representation Learning for Domain Generalization in Sleep Staging](https://arxiv.org/abs/2510.12070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Med-R1: Reinforcement Learning for Generalizable Medical Reasoning in Vision-Language Models](https://arxiv.org/abs/2503.13939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Med-RLVR: Emerging Medical Reasoning from a 3B base model via reinforcement Learning](https://arxiv.org/abs/2502.19655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedVLM-R1: Incentivizing Medical Reasoning Capability of Vision-Language Models (VLMs) via Reinforcement Learning](https://arxiv.org/abs/2502.19634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedXAI: A Retrieval-Augmented and Self-Verifying Framework for Knowledge-Guided Medical Image Analysis](https://arxiv.org/abs/2512.10098) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Cross-Task Generalization in Protein Mutation Property Prediction](https://arxiv.org/abs/2510.20943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaTPT: Meta Test-time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2512.12268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Simulate, Refocus and Ensemble: An Attention-Refocusing Scheme for Domain Generalization](https://arxiv.org/abs/2507.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulating Distribution Dynamics: Liquid Temporal Feature Evolution for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2511.09909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization for Multimodal Cross-Cancer Prognosis via Dirac Rebalancer and Distribution Entanglement](https://arxiv.org/abs/2507.08340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single Domain Generalization in Diabetic Retinopathy: A Neuro-Symbolic Learning Approach](https://arxiv.org/abs/2509.02918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single Domain Generalization with Adversarial Memory](https://arxiv.org/abs/2503.06288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single Domain Generalization with Model-aware Parametric Batch-wise Mixup](https://arxiv.org/abs/2502.16064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-Domain Generalized Object Detection by Balancing Domain Diversity and Invariance](https://arxiv.org/abs/2502.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-to-mix Modality Alignment with Multimodal Large Language Model for Document Image Machine Translation](https://arxiv.org/abs/2507.07572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SING-SQL: A Synthetic Data Generation Framework for In-Domain Text-to-SQL Translation](https://arxiv.org/abs/2509.25672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sleep Stage Classification across Heterogeneous EEG/EOG Channels with Multi-Channel Differential Transformer](https://doi.org/10.1007/s11571-026-10574-5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smaller But Better: Unifying Layout Generation with Smaller Large Language Models](https://arxiv.org/abs/2502.14005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SmaRT: Style-Modulated Robust Test-Time Adaptation for Cross-Domain Brain Tumor Segmentation in MRI](https://arxiv.org/abs/2509.17925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Solutions for Mitotic Figure Detection and Atypical Classification in MIDOG 2025](https://arxiv.org/abs/2509.02597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPARE: Single-Pass Annotation with Reference-Guided Evaluation for Automatic Process Supervision and Reward Modelling](https://arxiv.org/abs/2506.15498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPAR: Scalable LLM-based PDDL Domain Generation for Aerial Robotics](https://arxiv.org/abs/2509.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

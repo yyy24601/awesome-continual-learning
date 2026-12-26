@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fiducial Focus Augmentation for Facial Landmark Detection](https://arxiv.org/abs/2402.15044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FiLo: Zero-Shot Anomaly Detection by Fine-Grained Description and High-Quality Localization](https://doi.org/10.1145/3664647.3680685) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fine-Tuning Text-To-Image Diffusion Models for Class-Wise Spurious Feature Generation](https://doi.org/10.1109/icip51287.2024.10647627) | 2024 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Functional Generalized Canonical Correlation Analysis for studying multiple longitudinal variables](https://doi.org/10.1093/biomtc/ujae113) | 2024 | Biometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

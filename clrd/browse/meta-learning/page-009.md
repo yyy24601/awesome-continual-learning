@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Learning for Cold-Start Personalization in Prompt-Tuned LLMs](https://doi.org/10.1109/cbase67452.2025.11335518) | 2025 | 4th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning for Cross-Task Generalization in Protein Mutation Property Prediction](https://arxiv.org/abs/2510.20943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning for Resource Allocation in Uplink Multi-Active STAR-RIS-aided NOMA System](https://doi.org/10.1109/lwc.2024.3523355) | 2025 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning for Speeding Up Large Model Inference in Decentralized Environments](https://arxiv.org/abs/2508.09194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Fourier Neural Operators for Hessian Inversion and Enhanced Variational Data Assimilation](https://arxiv.org/abs/2509.22949) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning in Self-Play Regret Minimization](https://arxiv.org/abs/2504.18917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Multi-armed Bandits for Beam Tracking in 5G and 6G Networks](https://arxiv.org/abs/2512.05680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Neural Process for Implied Volatility Surfaces with SABR-induced Priors](https://arxiv.org/abs/2509.11928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Learning not to Learn: Robustly Informing Meta-Learning under Nuisance-Varying Families](https://arxiv.org/abs/2503.04570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning of Gibbs states for many-body Hamiltonians with applications to Quantum Boltzmann Machines](https://doi.org/10.1103/7mh8-fyqv) | 2025 | Physical Review Applied | — | — | Metadata verified | metadata_api |
+| [Meta-learning of shared linear representations beyond well-specified linear regression](https://arxiv.org/abs/2501.18975) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Online Dynamics Model Adaptation in Off-Road Autonomous Driving](https://doi.org/10.15607/rss.2025.xxi.139) | 2025 | Robotics: Science and Systems XXI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-learning optimizes predictions of missing links in real-world networks](https://arxiv.org/abs/2508.09069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Reinforcement Learning for Crypto-Return Prediction](https://arxiv.org/abs/2509.09751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning Slice-to-Volume Reconstruction in Fetal Brain MRI using Implicit Neural Representations](https://arxiv.org/abs/2505.09565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning the Optimal Mixture of Strategies for Online Portfolio Selection](https://arxiv.org/abs/2505.03659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning three-factor plasticity rules for structured credit assignment with sparse feedback](https://arxiv.org/abs/2512.09366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning to Explore via Memory Density Feedback](https://arxiv.org/abs/2503.02831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Transformers to Improve In-Context Generalization](https://arxiv.org/abs/2507.05019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaLint: Easy-to-Hard Generalization for Code Linting](https://arxiv.org/abs/2507.11687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaLLMix : An XAI Aided LLM-Meta-learning Based Approach for Hyper-parameters Optimization](https://arxiv.org/abs/2509.09387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2025 | Chemical Engineering Research and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Multimodal Active Learning: Efficient Learning with Limited Paired Data](https://arxiv.org/abs/2510.03247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Neurocognitive-Inspired Intelligence: From AI&#x27;s Structural Mimicry to Human-Like Functional Cognition](https://arxiv.org/abs/2510.13826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations](https://arxiv.org/abs/2511.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TradingGroup: A Multi-Agent Trading System with Self-Reflection and Data-Synthesis](https://arxiv.org/abs/2508.17565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://doi.org/10.69997/sct.185977) | 2025 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UMC: Unified Resilient Controller for Legged Robots with Joint Malfunctions](https://arxiv.org/abs/2502.03035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertain Multi-Objective Recommendation via Orthogonal Meta-Learning Enhanced Bayesian Optimization](https://arxiv.org/abs/2502.13180) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Multimodal Fusion for Oral Lesion Classification](https://arxiv.org/abs/2511.12268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs](https://doi.org/10.1145/3696410.3714818) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unsupervised Multi-Attention Meta Transformer for Rotating Machinery Fault Diagnosis](https://arxiv.org/abs/2509.09251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unveiling Malware Patterns: A Self-analysis Perspective](https://arxiv.org/abs/2501.06071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VaxPulse: Active Global Vaccine Infodemic Risk Assessment](https://arxiv.org/abs/2507.04222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual Model Selection using Feature Importance Clusters in Fairness-Performance Similarity Optimized Space](https://arxiv.org/abs/2510.22209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Do Temporal Graph Learning Models Learn?](https://arxiv.org/abs/2510.09416) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding](https://arxiv.org/abs/2505.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [World Models in Artificial Intelligence: Sensing, Learning, and Reasoning Like a Child](https://arxiv.org/abs/2503.15168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You can monitor your hydration level using your smartphone camera](https://doi.org/10.1109/tim.2025.3584508) | 2025 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

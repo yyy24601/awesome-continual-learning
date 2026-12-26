@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Artificial Intelligence in Cybersecurity: A Comprehensive Review of Emerging Threats, Intelligent Defense Mechanisms, and Future Challenges](https://doi.org/10.70445/gtst.2.6.2026.101-120) | 2026 | Global Trends in Science and Technology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Fraud Detection and Cybersecurity](https://doi.org/10.26634/jdf.4.2.968) | 2026 | i-manager s Journal on Digital Forensics &amp; Cyber Security | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence in malaria surveillance: promise, pitfalls, and pathways forward](https://doi.org/10.1186/s12936-026-06253-9) | 2026 | Malaria Journal | — | — | Metadata verified | metadata_api |
 | [ARTIFICIAL INTELLIGENCE IN MODERN PHARMACEUTICAL RESEARCH: EMERGING APPLICATIONS AND FUTURE PERSPECTIVES](https://doi.org/10.5281/zenodo.25276961) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Compression Footprints as Security Signals for Model-Poisoning Defense in Federated Learning](https://arxiv.org/abs/2609.40312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression](https://arxiv.org/abs/2603.13795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concordia: Self-Improving Synthetic Tables for Federated LLMs](https://arxiv.org/abs/2605.09855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional GraphGANFed: Optimizing Graph-Structured Molecule Generation in Federated Generative Adversarial Networks](https://arxiv.org/abs/2608.24610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pareto-optimal clustering with the primal deterministic information bottleneck](https://doi.org/10.3390/e24060771) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatchGT: Transformer over Non-trainable Clusters for Learning Graph Representations](https://arxiv.org/abs/2211.14425) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Principled Paraphrase Generation with Parallel Corpora](https://arxiv.org/abs/2205.12213) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pruning Adversarially Robust Neural Networks without Adversarial Examples](https://arxiv.org/abs/2210.04311) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Energetic and Entropic Pathways in Molecular Systems](https://arxiv.org/abs/2203.07560) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qubit seriation: Improving data-model alignment using spectral ordering](https://arxiv.org/abs/2211.15978) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R2-Trans:Fine-Grained Visual Categorization with Redundancy Reduction](https://arxiv.org/abs/2204.10095) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Renyi Fair Information Bottleneck for Image Classification](https://arxiv.org/abs/2203.04950) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

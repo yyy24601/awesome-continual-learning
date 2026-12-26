@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Federated Learning in Unreliable Wireless Networks: A Client Selection Approach](https://arxiv.org/abs/2502.17260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning on Edge Devices with Domain Heterogeneity](https://arxiv.org/abs/2505.10128) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning with Confidence-Weighted Filtering and GAN-Based Completion under Noisy and Incomplete Data](https://arxiv.org/abs/2505.09733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning with Global Sensitivity Estimation for Financial Risk Management](https://arxiv.org/abs/2502.17694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Personalised Mean Estimation for the Gaussian Mixture Model](https://arxiv.org/abs/2504.19955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Knowledge Distillation in Federated Learning: Counteracting Backdoor Attacks](https://arxiv.org/abs/2502.00587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Over-the-Air Computation with Type-Based Multiple Access](https://arxiv.org/abs/2502.19014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Route-and-Aggregate Decentralized Federated Learning Under Communication Errors](https://arxiv.org/abs/2503.22186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Runtime Backdoor Detection for Federated Learning via Representational Dissimilarity Analysis](https://arxiv.org/abs/2503.04473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAFE: Self-Adjustment Federated Learning Framework for Remote Sensing Collaborative Perception](https://arxiv.org/abs/2504.03700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Personalized Federated Continual Learning via Multi-granularity Prompt](https://doi.org/10.1145/3637528.3671948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Fine-Tuning for LLMs via Data-Driven Heterogeneous Model Architectures](https://arxiv.org/abs/2411.19128) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Instruction Tuning via Neural Architecture Search](https://arxiv.org/abs/2402.16919) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-enhanced Federated Content Representation Learning for Cross-domain Recommendation](https://doi.org/10.1145/3589334.3645337) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RBLA: Rank-Based-LoRA-Aggregation for Fine-tuning Heterogeneous Models in FLaaS](https://arxiv.org/abs/2408.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Review of the low-lying excited baryons $Σ^&#42;(1/2^-)$](https://doi.org/10.1088/0256-307x/41/10/101401) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Finetuning of Foundation Models via Alternating Minimization of LoRA](https://arxiv.org/abs/2409.02346) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample-efficient estimation of entanglement entropy through supervised learning](https://doi.org/10.1103/physreva.109.012403) | 2024 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPD-CFL: Stepwise Parameter Dropout for Efficient Continual Federated Learning](https://arxiv.org/abs/2405.09394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StarCoder 2 and The Stack v2: The Next Generation](https://arxiv.org/abs/2402.19173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

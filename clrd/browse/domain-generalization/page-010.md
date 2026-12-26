@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Single Domain Generalization in Diabetic Retinopathy: A Neuro-Symbolic Learning Approach](https://arxiv.org/abs/2509.02918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single Domain Generalization with Adversarial Memory](https://arxiv.org/abs/2503.06288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single Domain Generalization with Model-aware Parametric Batch-wise Mixup](https://arxiv.org/abs/2502.16064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single-Domain Generalized Object Detection by Balancing Domain Diversity and Invariance](https://arxiv.org/abs/2502.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single-to-mix Modality Alignment with Multimodal Large Language Model for Document Image Machine Translation](https://arxiv.org/abs/2507.07572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SING-SQL: A Synthetic Data Generation Framework for In-Domain Text-to-SQL Translation](https://arxiv.org/abs/2509.25672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sleep Stage Classification across Heterogeneous EEG/EOG Channels with Multi-Channel Differential Transformer](https://doi.org/10.1007/s11571-026-10574-5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smaller But Better: Unifying Layout Generation with Smaller Large Language Models](https://arxiv.org/abs/2502.14005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SmaRT: Style-Modulated Robust Test-Time Adaptation for Cross-Domain Brain Tumor Segmentation in MRI](https://arxiv.org/abs/2509.17925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Solutions for Mitotic Figure Detection and Atypical Classification in MIDOG 2025](https://arxiv.org/abs/2509.02597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPARE: Single-Pass Annotation with Reference-Guided Evaluation for Automatic Process Supervision and Reward Modelling](https://arxiv.org/abs/2506.15498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPAR: Scalable LLM-based PDDL Domain Generation for Aerial Robotics](https://arxiv.org/abs/2509.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse-View 3D Reconstruction: Recent Advances and Open Challenges](https://arxiv.org/abs/2507.16406) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Reasoners for Continuous Variables in Any Domain](https://arxiv.org/abs/2507.10768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpatialThinker: Reinforcing Scene Graph-Grounded Spatial Reasoning via Dense Rewards](https://arxiv.org/abs/2511.07403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
