@@ -1,60 +1,60 @@
 {
-  "arxiv_id": 8267,
+  "arxiv_id": 8269,
   "audit": {
-    "arxiv_pending": 1664,
-    "ccf_rank_matches": 1781,
+    "arxiv_pending": 1315,
+    "ccf_rank_matches": 1787,
     "checked_this_run": {
       "Crossref": 80,
-      "arXiv": 350
+      "arXiv": 351
     },
-    "crossref_pending": 8137,
+    "crossref_pending": 8077,
     "errors": {},
-    "explicit_exact_matches": 6890,
-    "icore_rank_matches": 1486,
+    "explicit_exact_matches": 7274,
+    "icore_rank_matches": 1483,
     "rank_note": "Provisional match against attributed 2026 transcription; not independently validated official ranking.",
-    "records": 9331,
-    "run_utc": "2026-12-25T11:46:10.422141+00:00",
+    "records": 9351,
+    "run_utc": "2026-12-26T11:15:41.080310+00:00",
     "states": {
       "Crossref": {
         "ambiguous": 4,
-        "matched": 1045,
-        "no_exact_match": 78,
-        "not_found": 16,
+        "matched": 1098,
+        "no_exact_match": 101,
+        "not_found": 20,
         "title_conflict": 51,
-        "unattempted": 8137
+        "unattempted": 8077
       },
       "arXiv": {
-        "matched": 6453,
-        "title_conflict": 150,
-        "unattempted": 2728
+        "matched": 6803,
+        "title_conflict": 151,
+        "unattempted": 2397
       }
     },
     "warning": "Exact bibliographic matches are not full-text verification. Unresolved or conflicting records retained.",
-    "with_explicit_audit": 7110
+    "with_explicit_audit": 7506
   },
-  "doi": 1112,
-  "identity_review": 334,
-  "metadata_verified": 8645,
-  "paper_url": 9232,
+  "doi": 1169,
+  "identity_review": 338,
+  "metadata_verified": 8686,
+  "paper_url": 9257,
   "raw_seed_records": 4245,
-  "records": 9331,
+  "records": 9351,
   "scope": "all venues, no rank filter",
   "source_counts": {
     "ContinualAI/continual-learning-papers": 331,
-    "Crossref": 1047,
+    "Crossref": 1100,
     "ECNU-ICALK/Foundation-LMs-based-Continual-Learning": 102,
     "Ghy0501/Awesome-Continual-Learning-in-Generative-Models": 127,
     "LAMDA-CL/CIL_Survey": 12,
     "LouisDo2108/Awesome-Continual-Learning-for-Information-Retrieval": 40,
     "LucyDYu/Awesome-Multimodal-Continual-Learning": 54,
-    "OpenReview": 136,
+    "OpenReview": 139,
     "PepperJao/Survey-for-Continual-Learning-with-Domain-Shift": 3,
     "Sen1553/Awesome-Continual-Reinforcement-Learning": 55,
     "Songlin-Dong/Awesome-Embodied-Continual-Learning": 50,
     "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": 10,
     "Wang-ML-Lab/llm-continual-learning-survey": 205,
     "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": 96,
-    "arXiv": 8131,
+    "arXiv": 8133,
     "erfanMhi/awesome-continual-representation-learning": 3,
     "feifeiobama/Awesome-Continual-Learning": 325,
     "jhairgallardo/awesome-continual-self-supervised-learning": 117,
@@ -102,29 +102,29 @@
       "skipped": "provider rate limit or time budget"
     },
     "arXiv": {
-      "complete": false,
+      "complete": true,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 200
+      "parsed": 180
     },
     "crossref:catastrophic forgetting": {
       "complete": true,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 18
+      "parsed": 11
     },
     "crossref:class incremental learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
+      "parsed": 1
     },
     "crossref:continual learning": {
-      "complete": false,
+      "complete": true,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 4
+      "parsed": 3
     },
     "crossref:domain incremental learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "parsed": 1
     },
     "crossref:incremental learning": {
       "complete": false,
@@ -134,7 +134,7 @@
     "crossref:lifelong learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "parsed": 1
     },
     "crossref:online continual learning": {
       "complete": false,
@@ -149,7 +149,7 @@
     "openreview:catastrophic forgetting": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 3
+      "parsed": 0
     },
     "openreview:class incremental learning": {
       "complete": false,
@@ -159,17 +159,17 @@
     "openreview:continual learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
+      "parsed": 0
     },
     "openreview:domain incremental learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "parsed": 1
     },
     "openreview:incremental learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "parsed": 2
     },
     "openreview:lifelong learning": {
       "complete": false,
@@ -179,12 +179,12 @@
     "openreview:online continual learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
+      "parsed": 0
     },
     "openreview:task incremental learning": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "parsed": 3
     }
   },
   "terms": [
@@ -198,7 +198,7 @@
     "online continual learning"
   ],
   "venue_counts": {
-    "(unresolved)": 342,
+    "(unresolved)": 344,
     "10th IFIP International Conference on New Technologies, Mobility and Security (NTMS)": 1,
     "10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)": 1,
     "13th International Conference on Control, Mechatronics and Automation (ICCMA)": 1,
@@ -207,6 +207,7 @@
     "26th International Conference on Intelligent User Interfaces": 1,
     "27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA)": 2,
     "28th International Symposium on Research in Attacks, Intrusions and Defenses (RAID)": 1,
+    "29th Computer Vision Winter Workshop": 1,
     "29th International Conference on Computer Supported Cooperative Work in Design (CSCWD)": 1,
     "2nd International Conference on Intelligent Autonomous Systems (ICoIAS)": 1,
     "30th European Signal Processing Conference (EUSIPCO)": 1,
@@ -219,24 +220,27 @@
     "42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)": 1,
     "4th International Conference on Computer Technologies (ICCTech)": 1,
     "58th ACM/IEEE Design Automation Conference (DAC)": 1,
+    "62nd ACM/IEEE Design Automation Conference (DAC)": 1,
     "A preliminary version of this work was presented at the Federated L": 1,
     "AAAI": 81,
     "AAAI Workshop": 1,
     "ACCV Workshop": 1,
     "ACL": 57,
-    "ACM MM": 13,
+    "ACM MM": 12,
     "ACM MM 22": 2,
     "ACM MM 23": 1,
     "ACM MM2021": 1,
     "ACM Transactions on Autonomous and Adaptive Systems": 1,
     "ACM Transactions on Computing for Healthcare": 1,
     "ACM Transactions on Embedded Computing Systems": 1,
+    "ACM Transactions on Multimedia Computing, Communications, and Applications": 1,
     "ACM/IEEE 51st Annual International Symposium on Computer Architecture (ISCA)": 1,
     "ACML": 1,
     "AI": 1,
     "AI Communications": 1,
     "AI Perspectives": 1,
     "AISTATS": 5,
+    "ASAIO Journal": 1,
     "Adaptive Behavior": 1,
     "Advanced Engineering Informatics": 1,
     "Advances in Artificial Intelligence and Machine Learning": 1,
@@ -250,12 +254,12 @@
     "Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC )": 1,
     "Andreas S. Tolias. arXiv": 1,
     "Anonymous Preprint Submission": 1,
-    "Applications of Evolutionary Computation": 1,
     "Applied Intelligence": 1,
     "Applied Sciences": 3,
     "Applied Soft Computing": 3,
     "Aquacultural Engineering": 1,
     "Artificial Intelligence Review": 3,
+    "Artificial Intelligence and Digital Technology": 1,
     "Artificial Intelligence and Law": 1,
     "Artificial Intelligence for Security and Defence Applications IV": 1,
     "Artificial Intelligence in Medicine": 1,
@@ -270,6 +274,7 @@
     "Bangladesh Journal of Medical Science": 1,
     "Bioengineering": 1,
     "Biomechanics and Modeling in Mechanobiology": 1,
+    "Biotechnology and Bioengineering": 1,
     "Blood Pressure": 1,
     "Burns": 1,
     "CATS@ICML26 Poster": 3,
@@ -283,6 +288,7 @@
     "CVPR Workshop": 30,
     "CVPRW 21": 1,
     "Cancers": 1,
+    "CardioVascular and Interventional Radiology": 1,
     "Chaos, Solitons &amp; Fractals": 1,
     "Chinese Journal of Mechanical Engineering": 1,
     "Chinese Physics Letters": 1,
@@ -299,7 +305,7 @@
     "Cognitive Computation": 2,
     "Cognitive Neurodynamics": 1,
     "Cognitive Systems Research": 1,
-    "Communications in Computer and Information Science": 4,
+    "Communications in Computer and Information Science": 6,
     "Communications of the ACM": 1,
     "Communications of the Acm": 1,
     "Companion Proceedings of the ACM on Web Conference": 1,
@@ -322,10 +328,10 @@
     "EACL": 1,
     "EAIS": 1,
     "ECAI": 1,
-    "ECCV": 53,
+    "ECCV": 52,
     "ECCV Workshop": 2,
     "ECIR": 2,
-    "ECML PKDD": 5,
+    "ECML PKDD": 4,
     "EGU General Assembly": 1,
     "EMNLP": 36,
     "ENNLP21": 1,
@@ -345,13 +351,14 @@
     "Fifteenth ACM Conference on Recommender Systems": 1,
     "Fluvial Geomorphology": 1,
     "Frontiers in Artificial Intelligence": 1,
-    "Frontiers in Artificial Intelligence and Applications": 4,
+    "Frontiers in Artificial Intelligence and Applications": 5,
     "Frontiers in Climate": 1,
     "Frontiers in Computational Neuroscience": 2,
     "Frontiers in Human Neuroscience": 1,
     "Frontiers in Neural Circuits": 1,
     "Frontiers in Neurorobotics": 2,
     "Frontiers in Neuroscience": 2,
+    "Frontiers in Psychiatry": 1,
     "Frontiers in Psychology": 2,
     "Frontiers in Robotics and AI": 3,
     "Frontiers of Computer Science": 1,
@@ -364,7 +371,7 @@
     "Geomatics, Natural Hazards and Risk": 1,
     "Health Data Science": 1,
     "Health Economics and Policy": 1,
-    "Health Policy and Planning": 1,
+    "Health Policy and Planning": 2,
     "Hellenic Journal of Nursing Science": 1,
     "History of European Ideas": 1,
     "Hydrology and Earth System Sciences": 1,
@@ -444,16 +451,17 @@
     "IEEE Spoken Language Technology Workshop (SLT)": 5,
     "IEEE Trans. Cogn. Dev. Syst": 1,
     "IEEE Transactions on Affective Computing": 1,
-    "IEEE Transactions on Artificial Intelligence": 3,
+    "IEEE Transactions on Artificial Intelligence": 4,
     "IEEE Transactions on Audio, Speech and Language Processing": 5,
     "IEEE Transactions on Biomedical Circuits and Systems": 1,
     "IEEE Transactions on Circuits and Systems for Video Technology": 8,
-    "IEEE Transactions on Cognitive and Developmental Systems": 7,
+    "IEEE Transactions on Cognitive and Developmental Systems": 8,
     "IEEE Transactions on Components, Packaging and Manufacturing Technology": 1,
     "IEEE Transactions on Computational Imaging": 1,
     "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems": 1,
     "IEEE Transactions on Computers": 1,
     "IEEE Transactions on Cybernetics": 1,
+    "IEEE Transactions on Emerging Topics in Computational Intelligence": 1,
     "IEEE Transactions on Evolutionary Computation": 2,
     "IEEE Transactions on Geoscience and Remote Sensing": 3,
     "IEEE Transactions on Image Processing": 5,
@@ -464,7 +472,7 @@
     "IEEE Transactions on Machine Learning in Communications and Networking": 2,
     "IEEE Transactions on Magnetics": 1,
     "IEEE Transactions on Mobile Computing": 7,
-    "IEEE Transactions on Multimedia": 3,
+    "IEEE Transactions on Multimedia": 4,
     "IEEE Transactions on Network Science and Engineering": 4,
     "IEEE Transactions on Network and Service Management": 3,
     "IEEE Transactions on Parallel and Distributed Systems": 1,
@@ -484,8 +492,8 @@
     "IEEE/ACM Transactions on Audio, Speech, and Language Processing": 3,
     "IEEE/ASME Transactions on Mechatronics": 1,
     "IEEE/CAA Journal of Automatica Sinica": 1,
-    "IGARSS": 1,
-    "IJCAI": 20,
+    "IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium": 1,
+    "IJCAI": 21,
     "IJCAI Workshop": 1,
     "IJCNN": 19,
     "INTERSPEECH": 44,
@@ -573,8 +581,11 @@
     "Journal of Optical Communications and Networking": 1,
     "Journal of Physics: Conference Series": 2,
     "Journal of Safety Science and Resilience": 1,
+    "Journal of Tribology": 1,
     "Journal of Vascular Surgery Cases, Innovations and Techniques": 1,
+    "Journal of Visual Communication and Image Representation": 1,
     "Journal of the American Medical Informatics Association": 1,
+    "Journal of the American Podiatric Medical Association": 1,
     "Journal of the Brazilian Computer Society": 1,
     "Journal of the London Mathematical Society": 1,
     "Jurnal Administrasi Kesehatan Indonesia": 1,
@@ -590,14 +601,15 @@
     "Laurent Itti. arXiv": 1,
     "Lawrence Erlbaum": 1,
     "Learning and Memory: A Comprehensive Reference": 1,
-    "Lecture Notes in Computer Science": 45,
+    "Lecture Notes in Computer Science": 49,
     "Lecture Notes in Computer Science (Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)": 1,
     "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)": 1,
     "Lecture Notes in Networks and Systems": 3,
     "MICCAI": 1,
     "Machine Learning": 4,
+    "Machine Learning for Biomedical Imaging": 1,
     "Machine Learning: Science and Technology": 3,
-    "Machine Vision and Applications": 1,
+    "Machine Vision and Applications": 2,
     "Medical Image Analysis": 2,
     "Medical Research Archives": 1,
     "Minerals": 1,
@@ -606,17 +618,18 @@
     "Multimedia Tools and Applications": 2,
     "NAACL": 13,
     "NICE": 1,
+    "Nano Futures": 1,
     "Natural Language Engineering": 1,
     "Nature": 1,
     "Nature Communications": 4,
-    "Nature Machine Intelligence": 5,
+    "Nature Machine Intelligence": 6,
     "Nature Neuroscience": 1,
     "NeurIPS": 237,
     "NeurIPS Workshop": 7,
     "Neural Computation": 6,
     "Neural Computing and Applications": 1,
     "Neural Networks": 22,
-    "Neurocomputing": 18,
+    "Neurocomputing": 19,
     "Ocean Engineering": 1,
     "Optica": 1,
     "PLOS ONE": 4,
@@ -625,7 +638,7 @@
     "PNAS": 1,
     "PRL": 2,
     "PRX Quantum": 1,
-    "Pattern Recognition": 22,
+    "Pattern Recognition": 25,
     "Pattern Recognition Letters": 3,
     "PeerJ Computer Science": 1,
     "Philosophy &amp; Technology": 1,
@@ -665,6 +678,7 @@
     "Proceedings of the 29th Annual International Conference on Mobile Computing and Networking": 1,
     "Proceedings of the 29th International Conference on Intelligent User Interfaces": 1,
     "Proceedings of the 30th ACM International Conference on Multimedia": 3,
+    "Proceedings of the 30th International Conference on Intelligent User Interfaces": 1,
     "Proceedings of the 31st ACM International Conference on Multimedia": 2,
     "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering": 1,
     "Proceedings of the 32nd ACM International Conference on Information and Knowledge Management": 3,
@@ -703,6 +717,7 @@
     "RLBRew 3": 1,
     "RMIT University": 1,
     "RSS Pioneers": 1,
+    "Radiology: Artificial Intelligence": 1,
     "Radiotherapy and Oncology": 1,
     "RecSys": 1,
     "Reliability Engineering &amp; System Safety": 3,
@@ -725,6 +740,7 @@
     "Smart Health": 1,
     "Springer": 1,
     "Stochastics and Partial Differential Equations: Analysis and Computations": 1,
+    "Structural Mechanics in Reactor Technology": 1,
     "Studies in Computational Intelligence": 2,
     "Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits)": 1,
     "Synthesis Lectures on Artificial Intelligence and Machine Learning": 1,
@@ -781,7 +797,7 @@
     "Zenodo preprint": 1,
     "and Christian Henning": 1,
     "and Eden Belouadah": 1,
-    "arXiv": 6419,
+    "arXiv": 6406,
     "arXiv21": 1,
     "arXiv22": 3,
     "arXiv23": 5,
@@ -789,12 +805,12 @@
     "npj Digital Medicine": 1
   },
   "venue_review": 169,
-  "venue_unresolved": 342,
+  "venue_unresolved": 344,
   "version": "3.0",
   "warning": "Provisional candidates; no rank, venue, citation or open-access exclusion. Source coverage is not proof of exhaustiveness.",
   "window": [
-    "2026-03-01",
-    "2026-03-31"
+    "2026-02-01",
+    "2026-02-28"
   ],
   "year_counts": {
     "1980": 1,
@@ -829,12 +845,12 @@
     "2019": 327,
     "2020": 500,
     "2021": 615,
-    "2022": 239,
-    "2023": 1107,
+    "2022": 242,
+    "2023": 1108,
     "2024": 1245,
     "2025": 2018,
-    "2026": 2664,
-    "unknown": 123
+    "2026": 2684,
+    "unknown": 119
   },
-  "year_unknown": 123
+  "year_unknown": 119
 }
