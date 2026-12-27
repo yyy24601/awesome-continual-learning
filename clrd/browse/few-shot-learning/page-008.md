@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Chat-like Asserts Prediction with the Support of Large Language Model](https://arxiv.org/abs/2407.21429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models](https://arxiv.org/abs/2409.13989) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Classification of Radiological Text in Small and Imbalanced Datasets in a Non-English Language](https://arxiv.org/abs/2409.20147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class-Incremental Few-Shot Event Detection](https://arxiv.org/abs/2404.01767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLCE: An Approach to Refining Cross-Entropy and Contrastive Learning for Optimized Learning Fusion](https://arxiv.org/abs/2402.14551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinical information extraction for Low-resource languages with Few-shot learning using Pre-trained language models and Prompting](https://doi.org/10.1017/nlp.2024.52) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ClinicalMamba: A Generative Clinical Language Model on Longitudinal Clinical Notes](https://arxiv.org/abs/2403.05795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP Adaptation by Intra-modal Overlap Reduction](https://arxiv.org/abs/2409.11338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CO3: Low-resource Contrastive Co-training for Generative Conversational Query Rewrite](https://doi.org/10.63317/5j5vnw4ytij4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CoCoP: Enhancing Text Classification with LLM through Code Completion Prompt](https://arxiv.org/abs/2411.08979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Analysis of Resource-Efficient CNN Architectures for Brain Tumor Classification](https://doi.org/10.1109/iccit64611.2024.11021970) | 2024 | 27th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Composing Diffusion Policies for Few-shot Learning of Movement Trajectories](https://arxiv.org/abs/2410.17479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +204,3 @@
 | [Modularized Networks for Few-shot Hateful Meme Detection](https://doi.org/10.1145/3589334.3648145) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://doi.org/10.1109/tensymp61132.2024.10752197) | 2024 | IEEE Region 10 Symposium (TENSYMP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://doi.org/10.1109/mipr62202.2024.00048) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Music auto-tagging in the long tail: A few-shot approach](https://arxiv.org/abs/2409.07730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NAVCON: A Cognitively Inspired and Linguistically Grounded Corpus for Vision and Language Navigation](https://arxiv.org/abs/2412.13026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating Data Scarcity using Foundation Models: A Benchmark of Few-Shot and Zero-Shot Learning Approaches in Medical Imaging](https://arxiv.org/abs/2408.08058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://doi.org/10.1109/icnp61940.2024.10858569) | 2024 | IEEE 32nd International Conference on Network Protocols (ICNP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neural-Bayesian Program Learning for Few-shot Dialogue Intent Parsing](https://arxiv.org/abs/2410.06190) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Slot Interpreters: Grounding Object Semantics in Emergent Slot Representations](https://arxiv.org/abs/2403.07887) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NODE-Adapter: Neural Ordinary Differential Equations for Better Vision-Language Reasoning](https://arxiv.org/abs/2407.08672) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Npix2Cpix: A GAN-Based Image-to-Image Translation Network With Retrieval- Classification Integration for Watermark Retrieval From Historical Document Images](https://doi.org/10.1109/access.2024.3424662) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

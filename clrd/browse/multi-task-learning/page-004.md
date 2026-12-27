@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OneDrive: Unified Multi-Paradigm Driving with Vision-Language-Action Models](https://arxiv.org/abs/2604.17915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneEmo: A Unified Multimodal Reasoning Model for Emotion Perception, Understanding, and Interaction](https://arxiv.org/abs/2608.06013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One LLM to Train Them All: Multi-Task Learning Framework for Fact-Checking](https://arxiv.org/abs/2601.11293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Model, Many Skills: Parameter-Efficient Fine-Tuning for Multitask Code Analysis](https://arxiv.org/abs/2603.09978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +78,7 @@
 | [STProtein: predicting spatial protein expression from multi-omics data](https://arxiv.org/abs/2602.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Aware Graph Multi-Task Learning for Dynamic Sparse OD Demand Prediction](https://arxiv.org/abs/2606.21022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning](https://arxiv.org/abs/2607.19384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supporting Experimental Data for PCSF-Based Multi-Task Learning for Banana Leaf Disease and Severity Analysis](https://doi.org/10.17632/zjnkxn3cgn) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [SurGPT: A Multi-Task Foundation Model for Robotic Surgical Skills Assessment and Gesture Recognition](https://arxiv.org/abs/2610.25426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Syntax Without Semantics: Teaching Large Language Models to Code in an Unseen Language](https://arxiv.org/abs/2605.15607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabPFN-MT: A Natively Multitask In-Context Learner for Tabular Data](https://arxiv.org/abs/2605.20234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Causal-Inspired Multitask Learning for Video-Based Human Pose Estimation](https://arxiv.org/abs/2501.14356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterization of Transfer Using Multi-task Learning Curves](https://arxiv.org/abs/2512.24866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chunk Knowledge Generation Model for Enhanced Information Retrieval: A Multi-task Learning Approach](https://arxiv.org/abs/2509.15658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Citation Recommendation based on Argumentative Zoning of User Queries](https://doi.org/10.1016/j.joi.2024.101607) | 2025 | Journal of Informetrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Clinical QA 2.0: Multi-Task Learning for Answer Extraction and Categorization](https://arxiv.org/abs/2502.13108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

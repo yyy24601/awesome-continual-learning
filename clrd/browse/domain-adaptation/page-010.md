@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CFL: On the Use of Characteristic Function Loss for Domain Alignment in Machine Learning](https://arxiv.org/abs/2511.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Challenging DINOv3 Foundation Model under Low Inter-Class Variability: A Case Study on Fetal Brain Ultrasound](https://arxiv.org/abs/2511.01915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Charting the Future of Scholarly Knowledge with AI: A Community Perspective](https://arxiv.org/abs/2509.02581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChEmbed: Enhancing Chemical Literature Search Through Domain-Specific Text Embeddings](https://arxiv.org/abs/2508.01643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemQuests: A Curated Chemistry Question-Answer Database Extracted from ChemRxiv papers](https://arxiv.org/abs/2505.05232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [EHR-R1: A Reasoning-Enhanced Foundational Language Model for Electronic Health Record Analysis](https://arxiv.org/abs/2510.25628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ElimPCL: Eliminating Noise Accumulation with Progressive Curriculum Labeling for Source-Free Domain Adaptation](https://arxiv.org/abs/2503.23712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark](https://arxiv.org/abs/2512.01495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embodied Domain Adaptation for Object Detection](https://arxiv.org/abs/2506.21860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-MLNet: Enhanced Mutual Learning for Universal Domain Adaptation with Sample-Specific Weighting](https://doi.org/10.1109/sibgrapi67909.2025.11223347) | 2025 | 38th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

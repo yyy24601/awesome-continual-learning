@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Calibrated Prediction Powered Inference](https://arxiv.org/abs/2609.34156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Denoising of Low-Rank Plus Sparse Matrices under Ambient and Rank Growth](https://arxiv.org/abs/2601.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer-learned Kolosov-Muskhelishvili Informed Neural Networks for Fracture Mechanics](https://doi.org/10.1016/j.tafmec.2026.105582) | 2026 | Theoretical and Applied Fracture Mechanics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transfer Learning Across Fast- and Full-Simulation Domains in High-Energy Physics](https://arxiv.org/abs/2605.07471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Across Policy Regimes in Adaptive Multi-Agent Systems](https://arxiv.org/abs/2607.09685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning-aided, artificial intelligence approach to evaluate optical properties of materials for classical and quantum photonic applications](https://arxiv.org/abs/2610.15904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning and Experience Replay for Automotive Aerodynamic Surrogates](https://arxiv.org/abs/2611.28435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Architectures for Scalable Multi-Fidelity Bayesian Optimization](https://arxiv.org/abs/2607.23404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning-Based Comparison of MobileNetV2 and ResNet34 for Static American Sign Language Alphabet Classification](https://doi.org/10.63158/journalisi.v8i6.1939) | 2026 | Journal of Information Systems and Informatics | — | — | Metadata verified | metadata_api |
@@ -23,6 +29,7 @@
 | [Transfer Learning for Evolving Domains](https://arxiv.org/abs/2609.13039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for FHIR Questionnaire Terminology Binding](https://arxiv.org/abs/2606.15449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning for functional linear regression via control variates](https://arxiv.org/abs/2601.17217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Health State Assessment of Complex Equipment: A Review](https://doi.org/10.54097/jceim.288) | 2026 | Journal of Computing and Electronic Information Management | — | — | Metadata verified | metadata_api |
 | [Transfer Learning for Linear Discriminant Analysis with a Shared Classification Signal](https://arxiv.org/abs/2607.06936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Loan Recovery Prediction under Distribution Shifts with Heterogeneous Feature Spaces](https://arxiv.org/abs/2604.02832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Meta-analysis Under Covariate Shift](https://doi.org/10.1109/ichi69079.2026.00067) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [A Lightweight and Explainable DenseNet-121 Framework for Grape Leaf Disease Classification](https://doi.org/10.1109/iccit68739.2025.11490211) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [All-in-One Transferring Image Compression from Human Perception to Multi-Machine Perception](https://arxiv.org/abs/2504.12997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Macro- and Micro-Hierarchical Transfer Learning Framework for Cross-Domain Fake News Detection](https://doi.org/10.1145/3696410.3714517) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Model Zoo on Phase Transitions in Neural Networks](https://arxiv.org/abs/2504.18072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multimodal Lightweight Approach to Fault Diagnosis of Induction Motors in High-Dimensional Dataset](https://arxiv.org/abs/2501.03746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-output Gaussian Process Regression with Negative Transfer Mitigation for Generating Boundary Test Scenarios of Multi-UAV Systems](https://doi.org/10.1016/j.rineng.2025.107366) | 2025 | Results in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Adaptive ML Framework for Power Converter Monitoring via Federated Transfer Learning](https://doi.org/10.1109/tpel.2025.3559132) | 2025 | IEEE Transactions on Power Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An AI-driven framework for the prediction of personalised health response to air pollution](https://arxiv.org/abs/2505.10556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Amplitude-Encoding-Based Classical-Quantum Transfer Learning framework: Outperforming Classical Methods in Image Recognition](https://arxiv.org/abs/2502.20184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An analysis of data variation and bias in image-based dermatological datasets for machine learning classification](https://arxiv.org/abs/2501.08962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

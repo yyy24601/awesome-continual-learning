@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Drug–target interaction prediction with local higher-order modeling and global aggregation](https://doi.org/10.3389/fmolb.2026.2053627) | 2026 | Frontiers in Molecular Biosciences | — | — | Metadata verified | metadata_api |
+| [DSpinGNN: A Physics-Informed Equivariant Graph Neural Network for Dynamic Magnetic Exchange Prediction in Strain-Deformed Monolayer CrI$_3$](https://arxiv.org/abs/2606.11685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Attention Heterogeneous GNN for Multi-robot Collaborative Area Search via Deep Reinforcement Learning](https://arxiv.org/abs/2601.03686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Enhancement Product Bundling: Bridging Interactive Graph and Large Language Model](https://doi.org/10.3390/electronics15122659) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Graph Multi-Agent Reinforcement Learning for Handover Optimization](https://arxiv.org/abs/2603.24634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Flo: A data-driven limited-area storm surge model](https://arxiv.org/abs/2601.02090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FloodFusionNet: A Multi-Hybrid Explainable Framework Integrating a Temporal Transformer, Graph Attention, Weather Forecasting and a Bayesian Network for Multi-Day River Flood Risk Prediction in India](https://doi.org/10.5281/zenodo.24979675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization](https://arxiv.org/abs/2612.32703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

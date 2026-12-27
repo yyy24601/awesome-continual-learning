@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inferring intercity economic interaction via graph neural networks](https://doi.org/10.1057/s41599-026-09979-8) | 2026 | Humanities and Social Sciences Communications | — | — | Metadata verified | metadata_api |
+| [Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation](https://arxiv.org/abs/2607.10642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring the dynamics of glass-forming liquids from static structure across thermal states](https://arxiv.org/abs/2603.13820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring the Turbulent Breakup of Colloidal Aggregates Using Graph Neural Networks](https://doi.org/10.1016/j.ijmultiphaseflow.2026.105906) | 2026 | International Journal of Multiphase Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information Principle Guided Structure Refinement for Robust Signed Graph Learning](https://arxiv.org/abs/2612.07320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Machine learning and high accuracy: Neural preconditioners for computational gravity](https://arxiv.org/abs/2611.16106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning-Enhanced Tabu Search for Tactical Wireless Network Design](https://arxiv.org/abs/2608.28627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning exploration of binding energy distributions of H2O at astrochemically relevant dust grain surfaces](https://arxiv.org/abs/2602.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning for Event Reconstruction in Imaging Atmospheric Cherenkov Telescopes](https://arxiv.org/abs/2606.11741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks](https://arxiv.org/abs/2611.16634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine-learning-guided simplification of spinor-helicity expressions](https://arxiv.org/abs/2612.37832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning in Fish Farming](https://doi.org/10.1007/978-3-032-10362-8_3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

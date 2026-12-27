@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SuRe: Surprise-Driven Prioritised Replay for Continual LLM Learning](https://arxiv.org/abs/2511.22367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surgical Video Understanding with Label Interpolation](https://arxiv.org/abs/2509.18802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://doi.org/10.1109/bigdata66926.2025.11401675) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models](https://arxiv.org/abs/2506.03574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs](https://arxiv.org/abs/2502.07942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Efficient Low-Resolution Face Recognition via Bridge Distillation](https://arxiv.org/abs/2409.11786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-domain Text Recognition Deep Neural Network Parameterization with Residual Adapters](https://arxiv.org/abs/2401.00971) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-task Prompt Tuning for Recommendation](https://arxiv.org/abs/2408.17214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-task Uncertainties for Joint Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2402.10580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Preference Elicitation in Iterative Combinatorial Auctions with Many Participants](https://arxiv.org/abs/2403.19075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

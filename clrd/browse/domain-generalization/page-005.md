@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLMs Depend on Specialist Tools for Out-of-Distribution Generalization in MS/MS Structural Elucidation](https://arxiv.org/abs/2611.03308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts](https://arxiv.org/abs/2603.13352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local well-posedness for a moving rigid region in Surface Quasi-Geostrophic equations](https://arxiv.org/abs/2605.23289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability](https://arxiv.org/abs/2604.06628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking How to Leverage Cheap Physics for Data-Efficient Neural Operators](https://arxiv.org/abs/2611.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Pretraining for Specialized Design Data: Evidence from the JONES-19 Cultural Design Dataset](https://arxiv.org/abs/2608.00135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Scribble-Guided Image Editing: Generalization, Instruction Adherence, and Multi-Tasking](https://arxiv.org/abs/2605.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Scribble-Guided Image Editing: Generalization, Instruction Adherence, and Multi-Tasking](https://arxiv.org/abs/2605.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Role of LLMs in Time Series Forecasting](https://arxiv.org/abs/2602.14744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Time Series Domain Generalization via Structure-Stratified Calibration](https://arxiv.org/abs/2603.02756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)](https://arxiv.org/abs/2611.31921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +53,7 @@
 | [Semantic-aided 3D Change Detection in Large-scale Multi-temporal Urban Point Clouds](https://doi.org/10.5194/isprs-archives-l-2-w2-2026-103-2026) | 2026 | The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences | — | — | Metadata verified | metadata_api |
 | [Semantically Orthogonal Framework for Citation Classification: Disentangling Intent and Content](https://doi.org/10.1007/978-3-032-05409-8_12) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Anchoring for Robotic Action Representations](https://arxiv.org/abs/2607.13597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seq 688_ Systems Architecture for Biological System Integrity: Converging Satellite-Driven PALM-4U Urban LES, Wastewater-Based Epidemiology, EVEscape–Willow QM/MM Hybrid Virology, and Hardware-Enforced Biosecurity Governance Under HIC Principles](https://doi.org/10.5281/zenodo.25640010) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Shared relational geometry between human and machine quality spaces: label-free alignment, language-free controls, and cross-domain generalisation](https://doi.org/10.5281/zenodo.25212148) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SHED Light on Segmentation for Dense Prediction](https://arxiv.org/abs/2601.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHED: Style-Homogenized Embedding Alignment for Domain Generalization](https://arxiv.org/abs/2605.16973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [VersusQ: Pairwise Margin Reasoning for Generalizable Video Quality Assessment](https://arxiv.org/abs/2605.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VesselSim: learning 3D blood vessel segmentation without expert annotations](https://arxiv.org/abs/2605.26277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VFM$^{4}$SDG: Unveiling the Power of VFMs for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2604.21502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](https://arxiv.org/abs/2606.16140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video World Models Need Predictable Latents](https://arxiv.org/abs/2610.34663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NakshiKanthaBD: A dataset of Bangladeshi nakshi kantha embroidery motif images for multi-class classification](https://doi.org/10.17632/p5j8hvt6k7) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Natural Language Processing in Education: Research Trends and Future Directions](https://doi.org/10.54536/ajiri.v5i2.9261) | 2026 | American Journal of Interdisciplinary Research and Innovation | — | — | Metadata verified | metadata_api |
+| [Natural Product–Protein Interaction Prediction Using Bidirectional Residue–Atom Cross-Attention and Transfer Learning](https://doi.org/10.26434/chemrxiv.15013879/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
+| [navyanagireddy/hydraulic-valve-fault-recognition: Hydraulic Valve Fault Recognition v1.0](https://doi.org/10.5281/zenodo.25434244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Nearest-Neighbour Matching on Unbounded Supports and Covariate Shift Transfer](https://arxiv.org/abs/2605.16027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nepali Currency Denomination Classification Using Convolutional Neural Networks (CNNs) and MobileNetV2: An Experimental Comparison](https://arxiv.org/abs/2611.33713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Net4Meows: A Lightweight Convolutional Architecture for Cat Vocalization Classification on Real-Time Embedded Applications](https://doi.org/10.3390/ani16243968) | 2026 | Animals | — | — | Metadata verified | metadata_api |
@@ -119,6 +124,7 @@
 | [Probe Generalization as Subspace Selection for OOD Deception Detection](https://arxiv.org/abs/2609.02893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProCUA-SFT Technical Report](https://arxiv.org/abs/2606.17321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagation Structure-Semantic Transfer Learning for Robust Fake News Detection](https://arxiv.org/abs/2604.23974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Protected Dual-Track Auditing of AI Intrusion Detectors Under Network Shift: Rare-Miss Discovery and Negative Transfer](https://doi.org/10.13140/rg.2.2.13137.57441) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Proteus: A Self-Evolving Red Team for Agent Skill Ecosystems](https://arxiv.org/abs/2605.11891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [prudhvisaikoppaka/team-projectk-vision: Phase II Project Submission](https://doi.org/10.5281/zenodo.25500815) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PTL-PINNs: Perturbation-Guided Transfer Learning with Physics- Informed Neural Networks for Nonlinear Systems](https://arxiv.org/abs/2601.12093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Risk-Aware Gating of CNN-Selected Control-Filter Initialization for Multichannel Active Noise Control Under Joint Noise and Secondary-Path Mismatch](https://doi.org/10.3390/app162412168) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [RML-FUSION &#124; Resource-constrained multilingual learning and reliability-aware information fusion](https://doi.org/10.5281/zenodo.25455757) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [RobustDefect-LLM: Explainable and Robustness-Aware Industrial Surface Defect Classification with Decision Support and AI-Assisted Reporting](https://arxiv.org/abs/2608.08589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robustness of transferability estimation metrics for medical imaging](https://arxiv.org/abs/2608.09999) | 2026 | IT University Of Copenhagen (IT University of Copenhagen) | — | — | Metadata verified | metadata_api |
-| [Robust parameter design in additive manufacturing using Gaussian process transfer learning: research software](https://doi.org/10.5281/zenodo.25310932) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Robust Transfer Learning for Paper ECG Recognition](https://arxiv.org/abs/2609.39581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models](https://arxiv.org/abs/2612.25706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Transfer Learning with Side Information](https://arxiv.org/abs/2603.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.99) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

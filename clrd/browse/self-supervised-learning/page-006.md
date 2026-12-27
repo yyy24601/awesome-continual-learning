@@ -181,6 +181,7 @@
 | [Evolving Dexterous Robots from Scratch](https://arxiv.org/abs/2609.33101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experimental Results for CMSCL-Net: A Cascaded Multi-Scale Temporal Network with Supervised Contrastive Learning for EEG-Based Cognitive Workload Assessment in Human–Computer Interaction](https://doi.org/10.5281/zenodo.25650749) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://doi.org/10.1145/3767308.3838608) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning](https://arxiv.org/abs/2612.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fake It Right: Injecting Anatomical Logic into Synthetic Supervised Pre-training for Medical Segmentation](https://arxiv.org/abs/2603.00979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Far from the Crowd: Scalable Self-Supervised Learning via Geographic Isolation](https://arxiv.org/abs/2608.19766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation](https://arxiv.org/abs/2603.25993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VSC-DETR-SP: a lightweight deep learning framework for real-time alfalfa seed pods at different maturity stages](https://doi.org/10.1016/j.atech.2026.102771) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
+| [VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation](https://arxiv.org/abs/2603.20731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WASD: Wasserstein-based Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2610.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak-to-Strong Knowledge Distillation Accelerates Visual Learning](https://arxiv.org/abs/2604.15451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeatherSeg: Weather-Robust Image Segmentation using Teacher-Student Dual Learning and Classifier-Updating Attention](https://arxiv.org/abs/2604.22824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

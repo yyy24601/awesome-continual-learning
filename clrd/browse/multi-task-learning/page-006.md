@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight Prompt Biasing for Contextualized End-to-End ASR Systems](https://arxiv.org/abs/2506.06252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLaVA-c: Continual Improved Visual Instruction Tuning](https://arxiv.org/abs/2506.08666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LMHLD: A Large-scale Multi-source High-resolution Landslide Dataset for Landslide Detection based on Deep Learning](https://arxiv.org/abs/2502.19866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locating and Mitigating Gradient Conflicts in Point Cloud Domain Adaptation via Saliency Map Skewness](https://arxiv.org/abs/2504.15796) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-rank bias, weight decay, and model merging in neural networks](https://arxiv.org/abs/2502.17340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Stereotype Detection as a Catalyst for Enhanced Bias Detection: A Multi-Task Learning Approach](https://arxiv.org/abs/2507.01715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STRelay: A Universal Spatio-Temporal Relaying Framework for Location Prediction over Human Trajectory Data](https://arxiv.org/abs/2508.16620) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Learning with Evolving Tasks and Performance Guarantees](https://arxiv.org/abs/2501.05089) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SuRe: Surprise-Driven Prioritised Replay for Continual LLM Learning](https://arxiv.org/abs/2511.22367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surgical Video Understanding with Label Interpolation](https://arxiv.org/abs/2509.18802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

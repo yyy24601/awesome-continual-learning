@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HecVL: Hierarchical Video-Language Pretraining for Zero-shot Surgical Phase Recognition](https://arxiv.org/abs/2405.10075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How reliable are remote sensing maps calibrated over large areas? A matter of scale?](https://arxiv.org/abs/2408.03953) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving GPU Multi-Tenancy Through Dynamic Multi-Instance GPU Reconfiguration](https://arxiv.org/abs/2407.13126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Interpretability and Robustness for the Detection of AI-Generated Images](https://arxiv.org/abs/2406.15035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Industrial Language-Image Dataset (ILID): Adapting Vision Foundation Models for Industrial Settings](https://doi.org/10.1016/j.procir.2024.10.084) | 2024 | Procedia CIRP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Jailbreaking Attack against Multimodal Large Language Model](https://arxiv.org/abs/2402.02309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Listening to Multi-talker Conversations: Modular and End-to-end Perspectives](https://arxiv.org/abs/2402.08932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning for accuracy in density functional approximations](https://doi.org/10.1002/jcc.27366) | 2024 | Journal of Computational Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine learning in wastewater treatment: insights from modelling a pilot denitrification reactor](https://arxiv.org/abs/2412.14030) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Translation Advancements of Low-Resource Indian Languages by Transfer Learning](https://doi.org/10.18653/v1/2024.wmt-1.69) | 2024 | Proceedings of the Ninth Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://doi.org/10.1117/12.2587348) | 2021 | Thirteenth International Conference on Machine Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Florence: A New Foundation Model for Computer Vision](https://arxiv.org/abs/2111.11432) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Policy on &quot;CartPole&quot; game and its&#x27; expansibility to F1Tenth Autonomous Vehicles](https://arxiv.org/abs/2103.08396) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Greedy Scheduling: A Neural Network Method to Reduce Task Failure in Software Crowdsourcing](https://doi.org/10.5220/0010407604100419) | 2021 | Proceedings of the 23rd International Conference on Enterprise Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hierarchical Bayesian Bandits](https://arxiv.org/abs/2111.06929) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Automated Machine Learning from Transfer Learning](https://arxiv.org/abs/2103.00241) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving White-box Robustness of Pre-processing Defenses via Joint Adversarial Training](https://arxiv.org/abs/2106.05453) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Theoretic Representation Distillation](https://arxiv.org/abs/2112.00459) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Invariant Representations across Domains and Tasks](https://arxiv.org/abs/2103.05114) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Rich Nearest Neighbor Representations from Self-supervised Ensembles](https://arxiv.org/abs/2110.10293) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging The Topological Consistencies of Learning in Deep Neural Networks](https://arxiv.org/abs/2111.15651) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Citation Recommendation based on Argumentative Zoning of User Queries](https://doi.org/10.1016/j.joi.2024.101607) | 2025 | Journal of Informetrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Clinical QA 2.0: Multi-Task Learning for Answer Extraction and Categorization](https://arxiv.org/abs/2502.13108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMI-MTL: Cross-Mamba interaction based multi-task learning for medical visual question answering](https://doi.org/10.2312/pg.20251303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoNUTS: Concentrating on Content while Neglecting Uninformative Textual Styles for AI-Generated Peer Review Detection](https://arxiv.org/abs/2509.04460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code-switching Speech Recognition Under the Lens: Model- and Data-Centric Perspectives](https://arxiv.org/abs/2509.24310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Leveraging Multi-Task Learning for Multi-Label Power System Security Assessment](https://arxiv.org/abs/2505.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging multi-task learning to improve the detection of SATD and vulnerability](https://doi.org/10.1109/icpc66645.2025.00017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation](https://arxiv.org/abs/2505.15333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Prompt Biasing for Contextualized End-to-End ASR Systems](https://arxiv.org/abs/2506.06252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLaVA-c: Continual Improved Visual Instruction Tuning](https://arxiv.org/abs/2506.08666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

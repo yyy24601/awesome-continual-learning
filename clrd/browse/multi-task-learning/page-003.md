@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decentralized Multitask Learning over Learned Task Graphs](https://arxiv.org/abs/2608.26989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Optimization with Mixed Affine Constraints](https://arxiv.org/abs/2602.04479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEE-LJP: Document-level Event Extraction for Complex Legal Judgment Prediction](https://doi.org/10.24846/v35i4y202601) | 2026 | Studies in Informatics and Control | — | — | Metadata verified | metadata_api |
 | [Deep Learning-Based Active Trim Panels for Enhanced Aircraft Interior Noise Control](https://arxiv.org/abs/2608.02421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [OccWAM: Occupancy World-Action Models with Joint Scene-to-Ego Flow Matching](https://arxiv.org/abs/2610.17688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniCamera: A Unified Framework for Multi-task Video Generation with Arbitrary Camera Control](https://arxiv.org/abs/2604.06010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneDrive: Unified Multi-Paradigm Driving with Vision-Language-Action Models](https://arxiv.org/abs/2604.17915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

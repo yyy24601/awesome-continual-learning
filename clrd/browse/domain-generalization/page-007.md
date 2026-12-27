@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](https://arxiv.org/abs/2606.16140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video World Models Need Predictable Latents](https://arxiv.org/abs/2610.34663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViewDreamer: A Robot World Model beyond Fixed Camera Setups](https://arxiv.org/abs/2611.26981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI](https://doi.org/10.34133/icomputing.1851) | 2026 | Intelligent Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vision-only motion forecasting for unstructured indian traffic using class-wise ensemble LSTM and explainable AI](https://doi.org/10.1016/j.trip.2026.102425) | 2026 | Transportation Research Interdisciplinary Perspectives | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Domain Generalization in-the-Wild: Disentangling Classification from Domain-Aware Representations](https://arxiv.org/abs/2508.21769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization of Pathological Image Segmentation by Patch-Level and WSI-Level Contrastive Learning](https://arxiv.org/abs/2508.07539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization through Attenuation of Domain-Specific Information](https://arxiv.org/abs/2504.06781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization Under Posterior Drift](https://arxiv.org/abs/2510.04441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

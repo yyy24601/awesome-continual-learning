@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MLSD: A Novel Few-Shot Learning Approach to Enhance Cross-Target and Cross-Domain Stance Detection](https://arxiv.org/abs/2509.03725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-Agnostic Meta-Learning for Fault Diagnosis of Induction Motors in Data-Scarce Environments with Varying Operating Conditions and Electric Drive Noise](https://doi.org/10.1109/tec.2025.3556100) | 2025 | IEEE Transactions on Energy Conversion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modeling Narrative Structure in Latin Epic Poetry with Automatically Generated Story Grammars](https://arxiv.org/abs/2502.12276) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Merging is Secretly Certifiable: Non-Vacuous Generalisation Bounds for Low-Shot Learning](https://arxiv.org/abs/2505.15798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mortgage Language Model: Domain-Adaptive Pretraining with Residual Instruction, Alignment Tuning, and Task-Specific Routing](https://arxiv.org/abs/2511.21101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSGCoOp: Multiple Semantic-Guided Context Optimization for Few-Shot Learning](https://doi.org/10.1109/icvrv67992.2025.00073) | 2025 | International Conference on Virtual Reality and Visualization (ICVRV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Distillation from Speech and Music Representation Models](https://arxiv.org/abs/2506.07237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Operator Few-Shot Learning for Generalization Across PDE Families](https://arxiv.org/abs/2508.01211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiple Stochastic Prompt Tuning for Few-shot Adaptation under Extreme Domain Shift](https://arxiv.org/abs/2506.03926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Step Reasoning with Large Language Models, a Survey](https://doi.org/10.1145/3774896) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Network Traffic Classification Using Machine Learning, Transformer, and Large Language Models](https://doi.org/10.1109/icmi65310.2025.11141207) | 2025 | IEEE 4th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Compress-and-Forward for the Primitive Diamond Relay Channel](https://doi.org/10.1109/ieeeconf67917.2025.11443726) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No time to train! Training-Free Reference-Based Instance Segmentation](https://arxiv.org/abs/2507.02798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [CellularLint: A Systematic Approach to Identify Inconsistent Behavior in Cellular Network Specifications](https://arxiv.org/abs/2407.13742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chain of Stance: Stance Detection with Large Language Models](https://arxiv.org/abs/2408.04649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChatGPT and general-purpose AI count fruits in pictures surprisingly well](https://arxiv.org/abs/2404.08515) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chat-like Asserts Prediction with the Support of Large Language Model](https://arxiv.org/abs/2407.21429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models](https://arxiv.org/abs/2409.13989) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Classification of Radiological Text in Small and Imbalanced Datasets in a Non-English Language](https://arxiv.org/abs/2409.20147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Class-Incremental Few-Shot Event Detection](https://arxiv.org/abs/2404.01767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLCE: An Approach to Refining Cross-Entropy and Contrastive Learning for Optimized Learning Fusion](https://arxiv.org/abs/2402.14551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinical information extraction for Low-resource languages with Few-shot learning using Pre-trained language models and Prompting](https://doi.org/10.1017/nlp.2024.52) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ClinicalMamba: A Generative Clinical Language Model on Longitudinal Clinical Notes](https://arxiv.org/abs/2403.05795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP Adaptation by Intra-modal Overlap Reduction](https://arxiv.org/abs/2409.11338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CO3: Low-resource Contrastive Co-training for Generative Conversational Query Rewrite](https://doi.org/10.63317/5j5vnw4ytij4) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoCoP: Enhancing Text Classification with LLM through Code Completion Prompt](https://arxiv.org/abs/2411.08979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

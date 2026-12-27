@@ -77,7 +77,7 @@
 | [FedCVESA: Taking Away Training Data in Federated Learning via Correlation Value Encoding and Segmented Aggregation](https://arxiv.org/abs/2607.07314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCVU: Federated Learning for Cross-View Video Understanding](https://arxiv.org/abs/2603.21647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift](https://arxiv.org/abs/2604.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning](https://arxiv.org/abs/2612.34186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning](https://arxiv.org/abs/2612.34186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedDermaSeg: Federated Learning for Dermatological Image Segmentation](https://doi.org/10.1007/978-3-032-48949-4_38) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
 | [FedDis: A Causal Disentanglement Framework for Federated Traffic Prediction](https://arxiv.org/abs/2601.22578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://doi.org/10.1109/tvt.2026.3688509) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

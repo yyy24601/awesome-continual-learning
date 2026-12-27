@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Covariance Operator Estimation: Sparsity, Lengthscale, and Ensemble Kalman Filters](https://arxiv.org/abs/2310.16933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAC: Detector-Agnostic Spatial Covariances for Deep Local Features](https://arxiv.org/abs/2305.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Estimation, Tracking, and System Identification of Deterministic and Stochastic Optical Spot Dynamics](https://doi.org/10.1364/oe.486642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data sparse multilevel covariance estimation in optimal complexity](https://arxiv.org/abs/2301.11992) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Designing Differentially Private Estimators in High Dimensions](https://arxiv.org/abs/2006.01944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Noise Covariance Matrices Estimation in Sensor Networks](https://arxiv.org/abs/2003.14022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does jackknife scale really matter for accurate large-scale structure covariances?](https://doi.org/10.1093/mnras/stab1720) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Polarized FDD Massive MIMO: A Comprehensive Framework](https://arxiv.org/abs/2008.11182) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

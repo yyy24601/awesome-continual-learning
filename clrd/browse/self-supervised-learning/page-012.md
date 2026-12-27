@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology](https://arxiv.org/abs/2609.02118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SyNeT: Synthetic Negatives for Traversability Learning](https://doi.org/10.1109/lra.2026.3704050) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SynH-Rank: Quality-Aware Code Search via Diverse Data Synthesis and Hierarchical Ranking Training](https://doi.org/10.1145/3834680.3834684) | 2026 | Proceedings of the 17th International Conference on Internetware | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SYNPRED: A Synergistic Approach to Multimodal Learning for Clinical Prediction](https://doi.org/10.1007/978-3-032-38172-9_56) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [VISReg: Variance-Invariance-Sketching Regularization for JEPA training](https://arxiv.org/abs/2606.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction](https://arxiv.org/abs/2612.04844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VitaTouch: Property-Aware Vision-Tactile-Language Model for Robotic Quality Inspection in Manufacturing](https://arxiv.org/abs/2604.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

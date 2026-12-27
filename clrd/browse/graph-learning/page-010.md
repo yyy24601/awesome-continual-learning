@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Machine Learning for Event Reconstruction in Imaging Atmospheric Cherenkov Telescopes](https://arxiv.org/abs/2606.11741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks](https://arxiv.org/abs/2611.16634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine-learning-guided simplification of spinor-helicity expressions](https://arxiv.org/abs/2612.37832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning in Fish Farming](https://doi.org/10.1007/978-3-032-10362-8_3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning the Strong Disorder Renormalization Group Method for Disordered Quantum Spin Chains](https://doi.org/10.1088/2632-2153/ae88b7) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning with Applications in Power Systems (ECE 6378): Course Materials](https://doi.org/10.6084/m9.figshare.35302207) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes](https://arxiv.org/abs/2607.11896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Counting Graphs for Modal Logic with Counting](https://arxiv.org/abs/2610.26187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Rule to Bring Them All: Investigating Transport Connectivity in Public Transport Route Generation for Equitable Access](https://arxiv.org/abs/2602.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration](https://arxiv.org/abs/2611.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Halting vs Converging in Recurrent Graph Neural Networks](https://arxiv.org/abs/2604.25551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

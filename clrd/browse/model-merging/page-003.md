@@ -126,6 +126,7 @@
 | [Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging](https://arxiv.org/abs/2612.13282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Routing Drift Alone Does Not Diagnose Failure in Merged MoE LLMs](https://arxiv.org/abs/2609.32821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAFE-Merge: Data-Free Continual Model Merging with General Knowledge Preservation](https://arxiv.org/abs/2608.01184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Reinforcement Learning by Composition: Task Arithmetic as a Substitute for Constrained Optimization](https://doi.org/10.13140/rg.2.2.34521.97122) | 2026 | Unknown | — | — | Metadata verified | — |
 | [SAM-on-the-Curve: Sharpness-Aware Mode Connectivity for Robust Weight-Space Interpolation](https://arxiv.org/abs/2609.17748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Linear Mode Connectivity and Merging to Billion Parameter Pretrained Transformers](https://arxiv.org/abs/2606.23607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Securing the Floor and Raising the Ceiling: A Merging-based Paradigm for Multi-modal Search Agents](https://arxiv.org/abs/2603.01416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Video2Skill: From Streaming Experience to Reusable Embodied Skills](https://arxiv.org/abs/2609.36691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WARP: Weight-Space Analysis for Recovering Training Data Portfolios](https://arxiv.org/abs/2607.01686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

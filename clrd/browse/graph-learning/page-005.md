@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COMBA: Cross Batch Aggregation for Learning Large Graphs with Context Gating State Space Models](https://arxiv.org/abs/2602.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combating Spurious Correlations in Graph Interpretability via Self-Reflection](https://arxiv.org/abs/2601.11021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commissioning and Low Latency Operation of the Graph Neural Network Electromagnetic Calorimeter Trigger at the Belle II Experiment](https://arxiv.org/abs/2607.09347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communicating Credit Risk with Large Language Models: Evaluation of Explanations from Standard and Alternative Data-Based Models](https://arxiv.org/abs/2608.17715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Aware Heterogeneous Graph Learning for Decentralized Multi-Human Multi-Robot Task Allocation](https://arxiv.org/abs/2609.32935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DroneShield-AI: A Multi-Modal Sensor Fusion Framework for Real-Time Autonomous Drone Threat Detection, Behavioral Intent Classification, and Swarm Intelligence in Contested Airspace](https://arxiv.org/abs/2606.11687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Droop-Aware Foundation Model Power Flow](https://arxiv.org/abs/2609.23723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drug Synergy Prediction via Residual Graph Isomorphism Networks and Attention Mechanisms](https://arxiv.org/abs/2604.21473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drug–target interaction prediction with local higher-order modeling and global aggregation](https://doi.org/10.3389/fmolb.2026.2053627) | 2026 | Frontiers in Molecular Biosciences | — | — | Metadata verified | metadata_api |
-| [DSpinGNN: A Physics-Informed Equivariant Graph Neural Network for Dynamic Magnetic Exchange Prediction in Strain-Deformed Monolayer CrI$_3$](https://arxiv.org/abs/2606.11685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

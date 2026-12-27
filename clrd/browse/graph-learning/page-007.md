@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization](https://arxiv.org/abs/2612.32703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage](https://arxiv.org/abs/2612.31805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries](https://doi.org/10.1016/j.cma.2026.119037) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fluid-DiT: Graph-Free Diffusion Transformers for Fluid Flow Simulations Learning](https://arxiv.org/abs/2608.07161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +56,7 @@
 | [GaLoRA: Parameter-Efficient Graph-Aware LLMs for Node Classification](https://arxiv.org/abs/2603.10298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gated Fusion of Graph Neural Networks and ChemBERTa for BACE1 Inhibitor Classification: A Controlled Evaluation — Supporting Data and Code](https://doi.org/10.5281/zenodo.25646209) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Gated Graph Neural Networks for Learning Hidden Independent Cascade Dynamics](https://arxiv.org/abs/2610.04033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gate the Filter, Not the Message: Node-Channel Mixtures for Pre-Propagation GNNs](https://arxiv.org/abs/2606.01660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GATNextHop: A GAT for Shortest Path Routing with Cross-Topology Generalization](https://arxiv.org/abs/2608.23917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Graph Modelling Analysis of Speech-Gesture Interaction for Aphasia Severity Estimation](https://arxiv.org/abs/2602.20163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Negative Feedback Bias Correction Framework for Adaptive Heterophily Modeling](https://arxiv.org/abs/2603.03662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphNetz: Statistical Benchmarking of Graph Neural Networks with Paired Tests and Rank Aggregation](https://arxiv.org/abs/2605.09099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](https://arxiv.org/abs/2602.17954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Network-based Algorithm Selection for the Traveling Salesman Problem: A Systematic Study of Cost and Rank Losses under Distinct Budget Regimes](https://arxiv.org/abs/2607.18632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Network-Based DDoS Protection for Data Center Infrastructure](https://arxiv.org/abs/2603.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

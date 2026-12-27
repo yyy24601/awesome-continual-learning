@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Light Dark Matter eXperiment](https://doi.org/10.31526/phep.2025.25) | 2026 | Progress in High Energy Physics  PHEP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Theoretically and Practically Efficient Resistance Distance Computation on Large Graphs](https://doi.org/10.14778/3811243.3811244) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Theory-guided relational learning for data product pricing: An interpretable meta-path-guided graph neural network approach](https://arxiv.org/abs/2611.04508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic Descriptors from Molecular Dynamics as Machine Learning Features for Extrapolable Property Prediction](https://arxiv.org/abs/2603.12017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic-Inspired Explainable GeoAI: Uncovering Regime-Dependent Mechanisms in Heterogeneous Spatial Systems](https://arxiv.org/abs/2604.04339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Sharp Edges of Calabi-Yau Manifolds: Designing Symmetric Models for Ricci-flat Metrics](https://arxiv.org/abs/2606.26892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Spatial Confounding Endgame: Resolution, Roughness, and the Limits of Effect Estimation](https://arxiv.org/abs/2611.38577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Statistical Significance of the Inclusion of Graph Neural Networks in the Financial Time Series Forecasting Problem](https://arxiv.org/abs/2605.21192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,6 +51,7 @@
 | [Toward Generalizable Graph Learning for 3D Engineering AI: Explainable Workflows for CAE Mode Shape Classification and CFD Field Prediction](https://arxiv.org/abs/2604.07781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward more expressive graphs: LLM-driven bias mitigation and semantic smoothing for text-attributed graphs](https://doi.org/10.1186/s40537-026-01631-1) | 2026 | Journal Of Big Data | — | — | Metadata verified | metadata_api |
 | [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://arxiv.org/abs/2611.23729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Reliable and Interpretable GNNs for Real‐World Materials Problems](https://doi.org/10.1002/mgea.70123) | 2026 | Materials Genome Engineering Advances | — | — | Metadata verified | metadata_api |
 | [Towards Adaptive Federated Graph Clustering: A Global Community-aware Contrastive Learning-based Approach](https://arxiv.org/abs/2609.26063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a First Step to Private Unlearning for Graph Neural Networks](https://doi.org/10.1007/978-981-92-9108-3_2) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [Towards a GraphNARX model for structural dynamics](https://arxiv.org/abs/2610.23103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [When the Tool Decides: LLM Agents Defer Blindly to Graph Neural Network Tools, and Stronger Backbones Defer More](https://arxiv.org/abs/2606.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Zero Is Competitive: A Descriptive Pilot of Transformer and Gate-Graph Surrogates on Random-Angle Quantum Circuits](https://arxiv.org/abs/2611.19985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Modal Logic Meets Machine Learning: Graph Neural Networks](https://arxiv.org/abs/2612.02011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where Privacy Belongs: Placement Diagnosis and Certified Selection for Private Counterfactual Explanations on Graphs](https://arxiv.org/abs/2609.37667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits](https://arxiv.org/abs/2612.33979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which alloy composition,what process parameters? Inferring the recipe from optimized metallic microstructure and texture](https://arxiv.org/abs/2610.08165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Graph Shift Operator? A Spectral Answer to an Empirical Question](https://arxiv.org/abs/2602.06557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Should Teach? Confidence-Aware Dual-Teacher Learning for Few-Shot Node Classification on Text-Attributed Graphs](https://doi.org/10.1145/3799682.3839917) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Why Does Graph Learning Fail to Fully Benefit from a Text Teacher?](https://arxiv.org/abs/2608.25741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Multi-Layer Message Passing Works: Completeness Theory for Graph Neural Network Interatomic Potentials](https://arxiv.org/abs/2609.00528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

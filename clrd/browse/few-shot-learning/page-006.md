@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoLoR-GAN: Continual Few-Shot Learning with Low-Rank Adaptation in Generative Adversarial Networks](https://arxiv.org/abs/2510.13869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complementary Learning Approach for Text Classification using Large Language Models](https://doi.org/10.2139/ssrn.5577090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence-calibrated covariate shift correction for few-shot classification in Vision-Language Models](https://arxiv.org/abs/2502.07847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contributions to Label-Efficient Learning in Computer Vision and Remote Sensing](https://arxiv.org/abs/2508.15973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConvoGen: Enhancing Conversational AI with Synthetic Data: A Multi-Agent Approach](https://doi.org/10.1109/cai64502.2025.00046) | 2025 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Convolutional-neural-operator-based transfer learning for solving PDEs](https://arxiv.org/abs/2512.17969) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinate Matrix Machine: A Human-level Concept Learning to Classify Very Similar Documents](https://arxiv.org/abs/2512.23749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models](https://arxiv.org/abs/2503.16022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-effective Instruction Learning for Pathology Vision and Language Analysis](https://doi.org/10.1038/s43588-025-00818-5) | 2025 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cough Classification using Few-Shot Learning](https://arxiv.org/abs/2509.09515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterspeech for Mitigating the Influence of Media Bias: Comparing Human and LLM-Generated Responses](https://arxiv.org/abs/2508.15855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrashSage: A Large Language Model-Centered Framework for Contextual and Interpretable Traffic Crash Analysis](https://doi.org/10.1016/j.ait.2025.100030) | 2025 | Artificial Intelligence for Transportation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Few-Shot Learning with Coalescent Projections and Latent Space Reservation](https://arxiv.org/abs/2507.15243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Few-Shot Segmentation via Ordinary Differential Equations over Time Intervals](https://arxiv.org/abs/2509.01299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications](https://arxiv.org/abs/2504.06486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MixPro: Simple yet Effective Data Augmentation for Prompt-based Learning](https://doi.org/10.1007/s13042-025-02548-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MLSD: A Novel Few-Shot Learning Approach to Enhance Cross-Target and Cross-Domain Stance Detection](https://arxiv.org/abs/2509.03725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Meta-Learning for Fault Diagnosis of Induction Motors in Data-Scarce Environments with Varying Operating Conditions and Electric Drive Noise](https://doi.org/10.1109/tec.2025.3556100) | 2025 | IEEE Transactions on Energy Conversion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Modeling Narrative Structure in Latin Epic Poetry with Automatically Generated Story Grammars](https://arxiv.org/abs/2502.12276) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Merging is Secretly Certifiable: Non-Vacuous Generalisation Bounds for Low-Shot Learning](https://arxiv.org/abs/2505.15798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mortgage Language Model: Domain-Adaptive Pretraining with Residual Instruction, Alignment Tuning, and Task-Specific Routing](https://arxiv.org/abs/2511.21101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSGCoOp: Multiple Semantic-Guided Context Optimization for Few-Shot Learning](https://doi.org/10.1109/icvrv67992.2025.00073) | 2025 | International Conference on Virtual Reality and Visualization (ICVRV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Distillation from Speech and Music Representation Models](https://arxiv.org/abs/2506.07237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Operator Few-Shot Learning for Generalization Across PDE Families](https://arxiv.org/abs/2508.01211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiple Stochastic Prompt Tuning for Few-shot Adaptation under Extreme Domain Shift](https://arxiv.org/abs/2506.03926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Step Reasoning with Large Language Models, a Survey](https://doi.org/10.1145/3774896) | 2025 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Network Traffic Classification Using Machine Learning, Transformer, and Large Language Models](https://doi.org/10.1109/icmi65310.2025.11141207) | 2025 | IEEE 4th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

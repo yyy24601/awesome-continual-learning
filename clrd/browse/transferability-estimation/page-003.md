@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fidelis: Exploiting Task Similarity for Low-overhead Distributed Workflow Audit and Replay](https://doi.org/10.5281/zenodo.23992521) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning](https://arxiv.org/abs/2608.18361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Filtered Reasoning Score: Evaluating Reasoning Quality on a Model&#x27;s Most-Confident Traces](https://arxiv.org/abs/2604.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting](https://arxiv.org/abs/2611.14117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching with Missing Data](https://arxiv.org/abs/2607.28698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Force convergence in Monte Carlo Lyman-alpha radiative transfer](https://arxiv.org/abs/2607.08726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formalizing Forgetting: Theory of Forgetting for Online Continual Learning](https://arxiv.org/abs/2610.14787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fourier Decay for Aperiodic Gibbs Measures Under $C^{1+ε}$ IFS Projection](https://arxiv.org/abs/2612.25744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,6 +40,7 @@
 | [Guided Uncertainty-Aware Robust Domain Transfer](https://arxiv.org/abs/2609.35654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Haiku to Opus in Just 10 bits: LLMs Unlock Large Compression Gains](https://arxiv.org/abs/2604.02343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Rooted PUF Fingerprinting for Device-Level Traceability in Knowledge Distillation](https://arxiv.org/abs/2609.31968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heat, Floods and Flies: UAV-AI Early Warning and Adaptive Integrated Pest Management for Extreme Weather in South Punjab, Pakistan](https://doi.org/10.46660/int.j.econ.environ.geol..v17i4.829) | 2026 | International Journal of Economic and Environmental Geology | — | — | Metadata verified | metadata_api |
 | [Heterogeneity-Aware Dataset Scheduling for Efficient Audio Large Language Model Training](https://arxiv.org/abs/2605.19101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How do Self-Supervised Remote Sensing Vision Models Transfer to Downstream Tasks?](https://arxiv.org/abs/2606.13896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Far Do Foundation Models Transfer to Infant Signals? A Cross-Dataset Transfer Audit with a Unified Need Ontology](https://arxiv.org/abs/2608.08989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -51,6 +57,7 @@
 | [iMED: A Multi-Endoscope Dataset for Surgical 3D Perception](https://doi.org/10.1007/978-3-032-37393-9_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Adversarial Transferability on Vision-Language Pre-training Models via Surrogate-Specific Bias Correction](https://arxiv.org/abs/2606.10571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Power Grid Cascading Failure Analysis with GRU-Gated Graph Attention](https://arxiv.org/abs/2605.07010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Pedological and Environmental Covariates for Machine-Learning-Based Mapping of Soil Organic Carbon in Tropical Soils of Southwestern Nigeria](https://doi.org/10.5281/zenodo.25630044) | 2026 | Blue Nile Journal of Agricultural Research | — | — | Metadata verified | metadata_api |
 | [Intent-Driven Digital Capability Reputation: Evaluating the Trustworthiness and Historical Performance of Distributed Internet Services](https://doi.org/10.5281/zenodo.24050197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Interphase and Filler Network Engineering for Durable Multifunctional Polymer Nanocomposites: A Review](https://doi.org/10.3390/polym18243197) | 2026 | Polymers | — | — | Metadata verified | metadata_api |
 | [Inter-Year Transfer of Altitude-Dependent Spectrum Activity Models Using Minimal Calibration](https://arxiv.org/abs/2601.03234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,6 +72,7 @@
 | [Large Language Models Do Not Always Need Readable Language](https://arxiv.org/abs/2606.19857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay](https://arxiv.org/abs/2609.25053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laundering AI Authority with Adversarial Examples](https://arxiv.org/abs/2605.04261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leaf age affects the detectability and temporal transferability of hyperspectral water-stress signals in zucchini](https://doi.org/10.3389/fhort.2026.2046648) | 2026 | Frontiers in Horticulture | — | — | Metadata verified | metadata_api |
 | [Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations](https://arxiv.org/abs/2611.35224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Potential Energy Surfaces of Hydrogen Atom Transfer Reactions in Peptides](https://doi.org/10.1039/d6dd00054a) | 2026 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition](https://arxiv.org/abs/2604.08761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems](https://arxiv.org/abs/2612.00358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](https://arxiv.org/abs/2612.31054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Style or Content? Evaluating Style Classifiers with Controlled Content Overlap](https://arxiv.org/abs/2606.07103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Subject-Held-Out Evaluation of Deep Ground Reaction Force Estimators Across Two Laboratories: Leakage and Cross-Laboratory Transfer](https://arxiv.org/abs/2611.15966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SurfacePrint: Typographic Fingerprints of LLMs](https://arxiv.org/abs/2611.35225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SwiftVR: Real-Time One-Step Generative Video Restoration](https://arxiv.org/abs/2606.09516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Aware LoRA Adapter Composition via Similarity Retrieval in Vector Databases](https://arxiv.org/abs/2602.21222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-similarity dependent reconfiguration of compositional modules and geometry in frontal cortex](https://doi.org/10.1038/s41467-026-79520-7) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
-| [Technical note: Soil MIR-FTIR spectral signatures reveal a measurable link to soil greenhouse gas flux potential](https://doi.org/10.5194/bg-23-9057-2026) | 2026 | Biogeosciences | — | — | Metadata verified | metadata_api |

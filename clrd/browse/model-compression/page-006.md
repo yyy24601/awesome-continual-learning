@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight 3D Object Detection via Mamba-Based Knowledge Distillation](https://doi.org/10.1109/lra.2026.3719203) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lightweight Deep Learning Methods for Industrial Product Surface Defect Detection](https://doi.org/10.9734/jerr/2026/v28i122080) | 2026 | Journal of Engineering Research and Reports | — | — | Metadata verified | metadata_api |
 | [Lightweight Federated Learning Model Using Grouping Techniques](https://doi.org/10.59992/ijci.2026.v5n12p5) | 2026 | International Journal of Computers and Informatics | — | — | Metadata verified | metadata_api |
 | [Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment](https://arxiv.org/abs/2607.26238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight RT-DETR enhanced with occlusion tolerance and network pruning for piglet multi-behavior detection under complex breeding scenarios](https://doi.org/10.1016/j.atech.2026.102831) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [PEAK: Pure Logit Distillation via Multi-Granularity Knowledge Transfer](https://doi.org/10.26599/tst.2026.9010008) | 2026 | Tsinghua Science and Technology | — | — | Metadata verified | metadata_api |
 | [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images](https://doi.org/10.3390/biomedinformatics6060131) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
-| [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

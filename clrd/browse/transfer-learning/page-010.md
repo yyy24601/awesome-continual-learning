@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Model Zoo on Phase Transitions in Neural Networks](https://arxiv.org/abs/2504.18072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multimodal Lightweight Approach to Fault Diagnosis of Induction Motors in High-Dimensional Dataset](https://arxiv.org/abs/2501.03746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-output Gaussian Process Regression with Negative Transfer Mitigation for Generating Boundary Test Scenarios of Multi-UAV Systems](https://doi.org/10.1016/j.rineng.2025.107366) | 2025 | Results in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An Adaptive ML Framework for Power Converter Monitoring via Federated Transfer Learning](https://doi.org/10.1109/tpel.2025.3559132) | 2025 | IEEE Transactions on Power Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An AI-driven framework for the prediction of personalised health response to air pollution](https://arxiv.org/abs/2505.10556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Amplitude-Encoding-Based Classical-Quantum Transfer Learning framework: Outperforming Classical Methods in Image Recognition](https://arxiv.org/abs/2502.20184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An analysis of data variation and bias in image-based dermatological datasets for machine learning classification](https://arxiv.org/abs/2501.08962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Effective End-to-End Solution for Multimodal Action Recognition](https://arxiv.org/abs/2506.09345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An efficient plant disease detection using transfer learning approach](https://doi.org/10.1038/s41598-025-02271-w) | 2025 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Embedded Real-time Object Alert System for Visually Impaired: A Monocular Depth Estimation based Approach through Computer Vision](https://arxiv.org/abs/2507.08165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Explainable YOLO-Based Dyslexia Detection in Synthetic Handwriting Data](https://arxiv.org/abs/2501.15263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explorative Curriculum Learning for Strongly Correlated Electron Systems](https://arxiv.org/abs/2505.00233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Cultural Nuances in Emotion Perception Across 15 African Languages](https://arxiv.org/abs/2503.19642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Graph Learning Tasks with Pure LLMs: A Comprehensive Benchmark and Investigation](https://arxiv.org/abs/2502.18771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Group Convolutional Networks for Sign Problem Mitigation via Contour Deformation](https://arxiv.org/abs/2502.04104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Image Transforms derived from Eye Gaze Variables for Progressive Autism Diagnosis](https://arxiv.org/abs/2506.09065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Transfer Learning for Deep Learning Polyp Detection in Colonoscopy Images Using YOLOv8](https://arxiv.org/abs/2502.00133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Visual Prompting: Robustness Inheritance and Beyond](https://arxiv.org/abs/2506.06823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and Fourier Features for Transfer Learning of Interatomic Potentials](https://arxiv.org/abs/2505.05652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fault Detection in New Wind Turbines with Limited Data by Generative Transfer Learning](https://doi.org/10.1016/j.egyai.2025.100626) | 2025 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

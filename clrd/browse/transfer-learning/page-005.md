@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation](https://arxiv.org/abs/2610.36280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluasi Komparatif Arsitektur ResNet18, ResNet50, dan EfficientNetB0 Teroptimasi untuk Klasifikasi Hama Tanaman Multikelas](https://doi.org/10.70428/as239z22) | 2026 | Journal of Informatics and Electronics Engineering | — | — | Metadata verified | metadata_api |
+| [Evaluating Account-Boosting Triage Without Publisher Ban Labels: Leakage Audits, Subgroup False Positives, and Negative Transfer in 5v5 Games.](https://doi.org/10.5281/zenodo.25168543) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Evaluating EfficientNet Variants for Colon Histopathology Classification Through Hybrid Deep Feature Learning](https://doi.org/10.53525/jster.2094332) | 2026 | Journal of Scientific Technology and Engineering Research | — | — | Metadata verified | metadata_api |
 | [Evaluating Monolingual and Multilingual Large Language Models for Greek Question Answering: The DemosQA Benchmark](https://doi.org/10.1016/j.nlp.2026.100234) | 2026 | Natural Language Processing Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Persian-Adapted vs. Multilingual Base Checkpoints for Low-Resource Kurdish Automatic Speech Recognition](https://doi.org/10.63841/iue34507) | 2026 | Academic Journal of International University of Erbil | — | — | Metadata verified | metadata_api |
 | [Evaluating Semantic and Spatial Guidance for Foundation Model Segmentation of Small-Scale PV in Remote Sensing Imagery](https://arxiv.org/abs/2608.10801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Inheritance Between Feedforward and Convolutional Networks via Model Projection](https://arxiv.org/abs/2602.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Edge AI, Federated Learning, and Transfer Learning for Next-Generation Precision Agriculture](https://doi.org/10.3390/agriculture16242805) | 2026 | Agriculture | — | — | Metadata verified | metadata_api |
-| [Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review](https://doi.org/10.3390/en19246154) | 2026 | Energies | — | — | Metadata verified | metadata_api |

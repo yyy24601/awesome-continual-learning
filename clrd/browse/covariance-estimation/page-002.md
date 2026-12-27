@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond](https://arxiv.org/abs/2611.24228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [gamME: Semiparametric Generalized Additive Models with Measurement Error](https://doi.org/10.32614/cran.package.gamme) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/abs/2612.30663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Gaussian comparison above the median](https://arxiv.org/abs/2607.06874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,7 +43,7 @@
 | [KST07 — Dynamic Soft Constraints via the Khánh Invariant: λ(t), Softness Flow, the l = 3 Barrier, and an Application to Economics](https://doi.org/10.5281/zenodo.25265714) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Language as a Sensor: Calibrated Spatial Belief Estimation in 3D Scenes from Natural Language](https://arxiv.org/abs/2606.08666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Covariance Matrix Estimation by Penalized Log‐Det Heuristics](https://doi.org/10.1002/sam.70115) | 2026 | Statistical Analysis and Data Mining The ASA Data Science Journal | — | — | Metadata verified | metadata_api |
-| [LCRNet: Localized Covariance Representation Learning for EEG Decoding](https://arxiv.org/abs/2612.38277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LCRNet: Localized Covariance Representation Learning for EEG Decoding](https://arxiv.org/abs/2612.38277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lean 4 formalization of &quot;Robust Mean Estimation With Auxiliary Samples&quot; (arXiv:2501.18095)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.18095) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Arbitrary Finite Gaussian Location Mixtures](https://doi.org/10.5281/zenodo.23385522) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning Geometry-Aware Virtual Fixtures From Sparse Demonstrations](https://arxiv.org/abs/2609.32958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Uncertainty Quantification for the Fission Matrix Method: A Rigorous Mathematical Framework and Computationally Efficient Alternatives](https://arxiv.org/abs/2609.33161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding and Mitigating Dataset Corruption in LLM Steering](https://arxiv.org/abs/2603.03206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Portfolio Shrinkage](https://doi.org/10.1093/rfs/hhag084) | 2026 | Review of Financial Studies | — | — | Metadata verified | metadata_api |

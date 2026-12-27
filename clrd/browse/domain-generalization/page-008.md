@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization Under Posterior Drift](https://arxiv.org/abs/2510.04441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization using Action Sequences for Egocentric Action Recognition](https://arxiv.org/abs/2506.17685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization via Discrete Codebook Learning](https://arxiv.org/abs/2504.06572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization via Pareto Optimal Gradient Matching](https://arxiv.org/abs/2507.14227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond](https://arxiv.org/abs/2503.10460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-Weight Cross-Modal Enhancement Method with Benchmark Construction for UAV-based Open-Vocabulary Object Detection](https://arxiv.org/abs/2509.06011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIMO: Less is More for Reasoning](https://arxiv.org/abs/2502.03387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Density-Based Anomaly Score Normalization for Domain Generalization](https://arxiv.org/abs/2509.10951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Performance vs. Out-of-Distribution Generalization: An Empirical Analysis of Personalized Federated Learning in Heterogeneous Data Environments](https://arxiv.org/abs/2510.24503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

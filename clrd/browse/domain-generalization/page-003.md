@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://doi.org/10.1038/s41598-026-77303-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymmetric Adaptation-based Real-time Fault Diagnosis Under Transitional Operating Conditions](https://doi.org/10.1109/icaisisas68969.2026.11567749) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Efficient Continuous DEM Reconstruction under Limited Target-Resolution Supervision](https://arxiv.org/abs/2609.29864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Long-Horizon Learning for Learned Optimization](https://arxiv.org/abs/2607.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts](https://arxiv.org/abs/2610.06147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data](https://arxiv.org/abs/2608.02580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

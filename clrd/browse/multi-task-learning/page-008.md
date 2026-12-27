@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Multi-task Uncertainties for Joint Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2402.10580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Preference Elicitation in Iterative Combinatorial Auctions with Many Participants](https://arxiv.org/abs/2403.19075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EF-LLM: A Continual Learning-Based Framework for AI-Assisted Automation, Enhanced Sparse Prediction, and Hallucination Detection](https://arxiv.org/abs/2411.00852) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elite360M: Efficient 360 Multi-task Learning via Bi-projection Fusion and Cross-task Collaboration](https://arxiv.org/abs/2408.09336) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering HWNs with Efficient Data Labeling: A Clustered Federated Semi-Supervised Learning Approach](https://arxiv.org/abs/2401.10646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-task Neural Networks for Pain Intensity Estimation using Electrocardiogram and Demographic Factors](https://doi.org/10.1007/978-3-031-37496-8_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Representation Learning for Mixed Integer Linear Programming](https://arxiv.org/abs/2412.14409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-View Multi-Task Modeling with Speech Foundation Models for Speech Forensic Tasks](https://arxiv.org/abs/2410.12947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nacala-Roof-Material: Drone Imagery for Roof Detection, Classification, and Segmentation to Support Mosquito-borne Disease Risk Assessment](https://arxiv.org/abs/2406.04949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

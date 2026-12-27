@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification](https://arxiv.org/abs/2612.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel Methods for Catheter and Guidewire Segmentation in X-ray Fluoroscopy under a Federated Learning Setting](https://arxiv.org/abs/2609.06876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NuclearDiffusion: Text-to-Image Foundation Models for Learning Nuclear Energy Concepts](https://arxiv.org/abs/2608.04030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates](https://arxiv.org/abs/2612.35468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OEMA: Ontology-Enhanced Multi-Agent Collaboration Framework for Zero-Shot Clinical Named Entity Recognition](https://doi.org/10.1093/jamiaopen/ooag049) | 2026 | JAMIA Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions](https://arxiv.org/abs/2607.00369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S-GRPO: Unified Post-Training for Large Vision-Language Models](https://arxiv.org/abs/2604.16557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHAPE: Structure-aware Hierarchical Unsupervised Domain Adaptation with Plausibility Evaluation for Medical Image Segmentation](https://arxiv.org/abs/2603.21904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ShobdoSetu: A Data-Centric Framework for Bengali Long-Form Speech Recognition and Speaker Diarization](https://arxiv.org/abs/2603.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sigma-Hunter: A Domain-Specific Language Model for Threat Hunting and Detection Engineering](https://doi.org/10.1109/milcom67113.2026.11819921) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

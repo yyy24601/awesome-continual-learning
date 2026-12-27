@@ -120,7 +120,7 @@
 | [A Discrete Radon Transform Based on the Area of Cube-Plane Intersection](https://arxiv.org/abs/2603.13503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Distributed Accelerated Preconditioned ADMM for Solving Quadratically Regularized Optimal Transport on Bipartite Graphs](https://arxiv.org/abs/2610.09512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Admissibility Alignment](https://arxiv.org/abs/2601.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning](https://doi.org/10.1145/3767308.3836104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning](https://doi.org/10.1145/3767308.3836104) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
 | [Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdvDyn: An Emissivity-based Physical Adversarial Patch for Dynamic Infrared Attack](https://arxiv.org/abs/2610.22434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Attacks Against MLLMs via Progressive Resolution Processing and Adaptive Feature Alignment](https://arxiv.org/abs/2605.09902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

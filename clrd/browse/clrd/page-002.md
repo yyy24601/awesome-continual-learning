@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge Fusion of Large Language Models Via Modular SkillPacks](https://proceedings.iclr.cc/paper_files/paper/2026/hash/32ebb6b560ee58abbdae834e5f37cb5d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation](https://doi.org/10.18653/v1/2026.acl-long.550) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls](https://proceedings.mlr.press/v306/jiang26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LANGUAGE-AWARE COMPLEMENTARY DECOMPOSITION FOR EXEMPLAR-FREE DOMAIN- INCREMENTAL LEARNING](https://openreview.net/forum?id=3rYEcqAt5c) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Large Language Models Explore by Latent Distilling](https://proceedings.mlr.press/v306/zeng26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -34,6 +36,7 @@
 | [MARLIN: Multi-Agent Reinforcement Learning for Incremental DAG Discovery](https://doi.org/10.1609/aaai.v40i27.39450) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MASkills: Continual Skills Optimization for Multi-Agent LLM Systems](https://doi.org/10.18653/2026.findings-emnlp.1453) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Matryoshka Continual Learning: Nested Representations for Continual Learning](https://openreview.net/forum?id=fpY4neF0kD) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Maximizing Incremental Information Entropy for Contrastive Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc1d640f841f752c689aae20b31198c1-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MCCE: A Framework for Multi-LLM Collaborative Search in Discrete Spaces with Similarity-Filtered Preference Learning](https://proceedings.mlr.press/v306/ran26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MEAL: A Benchmark for Continual Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v306/tomilin26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery](https://proceedings.mlr.press/v306/gao26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [TS-Memory: Plug-and-Play Memory for Time Series Foundation Models](https://doi.org/10.1145/3770855.3817614) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TSRL: Trigger-based Supervised Reinforcement Learning for Continual Agent Training](https://doi.org/10.18653/2026.findings-emnlp.19) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation](https://proceedings.mlr.press/v306/hu26w.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning](https://proceedings.mlr.press/v306/tiwari26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers](https://doi.org/10.18653/2026.findings-emnlp.217) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Two Checkpoints Are Enough: Data-Free Post-Hoc Repair of Catastrophic Forgetting](https://openreview.net/forum?id=hIjDO9q4uH) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |

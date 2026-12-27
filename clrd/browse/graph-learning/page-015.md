@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Where Privacy Belongs: Placement Diagnosis and Certified Selection for Private Counterfactual Explanations on Graphs](https://arxiv.org/abs/2609.37667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits](https://arxiv.org/abs/2612.33979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which alloy composition,what process parameters? Inferring the recipe from optimized metallic microstructure and texture](https://arxiv.org/abs/2610.08165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Graph Shift Operator? A Spectral Answer to an Empirical Question](https://arxiv.org/abs/2602.06557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Should Teach? Confidence-Aware Dual-Teacher Learning for Few-Shot Node Classification on Text-Attributed Graphs](https://doi.org/10.1145/3799682.3839917) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Why Does Graph Learning Fail to Fully Benefit from a Text Teacher?](https://arxiv.org/abs/2608.25741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Multi-Layer Message Passing Works: Completeness Theory for Graph Neural Network Interatomic Potentials](https://arxiv.org/abs/2609.00528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Self-Inconsistency Arises in GNN Explanations and How to Exploit It](https://arxiv.org/abs/2605.07527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Will the Carbon Border Adjustment Mechanism Impact European Electricity Prices? A GNN-Based Network Analysis](https://doi.org/10.1109/pesgm58988.2026.11693804) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WiPEM: Physical-Environment-Embedded Learning Model for Spatially Consistent Wireless Channel Multipath Generation](https://arxiv.org/abs/2612.32728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [GAMENet: Graph Augmented MEmory Networks for Recommending Medication Combination](https://arxiv.org/abs/1809.01852) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeniePath: Graph Neural Networks with Adaptive Receptive Paths](https://arxiv.org/abs/1802.00910) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Capsule Convolutional Neural Networks](https://arxiv.org/abs/1805.08090) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Convolutional Networks for Text Classification](https://arxiv.org/abs/1809.05679) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Convolutional Neural Networks for Web-Scale Recommender Systems](https://doi.org/10.1145/3219819.3219890) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Convolution over Pruned Dependency Trees Improves Relation Extraction](https://arxiv.org/abs/1809.10185) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks: A Review of Methods and Applications](https://arxiv.org/abs/1812.08434) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-to-Sequence Learning using Gated Graph Neural Networks](https://arxiv.org/abs/1806.09835) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperGCN: A New Method of Training Graph Convolutional Networks on Hypergraphs](https://arxiv.org/abs/1809.02589) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

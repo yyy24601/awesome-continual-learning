@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [&#96;FOSTER&#96;: Feature Boosting and Compression for Class-incremental Learning. ECCV 2022](https://arxiv.org/abs/2204.04662) | 2022 | ECCV | B | A&#42; | Conflict | curated_label |
+| [Helpful or harmful: Intertask association in continual learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5666_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [How Well Do Unsupervised Learning Algorithms Model Human Real-time and Life-long Learning?](https://proceedings.neurips.cc/paper_files/paper/2022/hash/8dfc3a2720a4112243a285b98e0d4415-Abstract-Datasets_and_Benchmarks.html) | 2022 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [incDFM: Incremental Deep Feature Modeling for Continual Novelty Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7176_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Lifelong Graph Learning](https://arxiv.org/abs/2202.10688) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
+| [Looking Back on Learned Experiences For Class/task Incremental Learning](https://openreview.net/pdf?id=RxplU3vmBx) | 2022 | ICLR | A | A&#42; | Candidate | curated_label |
 | [MetaFSCIL: A Meta-Learning Approach for Few-Shot Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Chi_MetaFSCIL_A_Meta-Learning_Approach_for_Few-Shot_Class_Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Multimodal Continual Graph Learning with Neural Architecture Search](https://dl.acm.org/doi/10.1145/3485447.3512176) | 2022 | WWW | — | A&#42; | Candidate | curated_label |
 | [Not Just Selection, but Exploration: Online Class-Incremental Continual Learning via Dual View Consistency](https://openaccess.thecvf.com/content/CVPR2022/html/Gu_Not_Just_Selection_but_Exploration_Online_Class-Incremental_Continual_Learning_via_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -139,8 +145,6 @@
 | [Contextual Transformation Networks for Online Continual Learning](https://openreview.net/forum?id=zx:uX-BO7CH) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
-| Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
-| Deep continual learning for emerging emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data](https://openaccess.thecvf.com/content/ICCV2021/html/Li_Else-Net_Elastic_Semantic_Network_for_Continual_Action_Recognition_From_Skeleton_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Generative vs. Discriminative: Rethinking The Meta-Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b4e267d84075f66ebd967d95331fcc03-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Hyper-LifelongGAN: Scalable Lifelong Learning for Image Conditioned Generation](https://openaccess.thecvf.com/content/CVPR2021/html/Zhai_Hyper-LifelongGAN_Scalable_Lifelong_Learning_for_Image_Conditioned_Generation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [itaml: An incremental task-agnostic meta-learning approach](https://arxiv.org/abs/2003.11652) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [La-MAML: Look-ahead Meta Learning for Continual Learning](https://arxiv.org/abs/2007.13904) | 2020 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [LAMOL: LAnguage MOdeling for Lifelong Language Learning](https://arxiv.org/abs/1909.03329) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning from the Past: Continual Meta-Learning with Bayesian Graph Neural Networks](https://doi.org/10.1609/aaai.v34i04.5942) | 2020 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Learning latent representations across multiple data domains using lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
-| [Learning to Incentivize Other Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ad7ed5d47b9baceb12045a929e7e2f66-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning to Learn with Feedback and Local Plasticity](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f291e10ec3263bd7724556d62e70e25d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robustness of transferability estimation metrics for medical imaging](https://arxiv.org/abs/2608.09999) | 2026 | IT University Of Copenhagen (IT University of Copenhagen) | — | — | Metadata verified | metadata_api |
+| [Robust parameter design in additive manufacturing using Gaussian process transfer learning: research software](https://doi.org/10.5281/zenodo.25310932) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Robust Transfer Learning for Paper ECG Recognition](https://arxiv.org/abs/2609.39581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models](https://arxiv.org/abs/2612.25706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Transfer Learning with Side Information](https://arxiv.org/abs/2603.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.99) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RPM-Distill: Physiology-guided Adaptive Cross-modal Distillation for Robust Remote Physiological Measurement](https://arxiv.org/abs/2606.28089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RRM-GPT: A Framework and Vision for Radio Resource Management Foundation Models](https://arxiv.org/abs/2610.04296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -29,7 +35,7 @@
 | [Selective Transfer Learning for Groundwater Level Anomaly Forecasting: Accuracy-Risk Trade-offs](https://arxiv.org/abs/2610.37733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models](https://arxiv.org/abs/2611.38190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2607.17668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Distillation for Multi-Objective Alignment](https://arxiv.org/abs/2612.38087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Evolving Multimedia Verification through Memory Consolidation of Contestation Experiences](https://arxiv.org/abs/2609.27175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised learning for zebrafish embryo phenotype evaluation: Systematic comparison of algorithms, label-efficient classification, and transfer learning](https://arxiv.org/abs/2611.20269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-Aware Task Clustering for Constructive and Cooperative Multi-Tasking](https://arxiv.org/abs/2607.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR](https://arxiv.org/abs/2606.25178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable FB-GNN-MBE Framework for Potential Energy Surfaces: Data-Adaptive Transfer Learning in Deep Learned Many-Body Expansion Theory](https://doi.org/10.1063/5.0337921) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Low-Dimensional Representations of Aircraft Surface Fields](https://arxiv.org/abs/2609.12185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Calibrated Prediction Powered Inference](https://arxiv.org/abs/2609.34156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Denoising of Low-Rank Plus Sparse Matrices under Ambient and Rank Growth](https://arxiv.org/abs/2601.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer-learned Kolosov-Muskhelishvili Informed Neural Networks for Fracture Mechanics](https://doi.org/10.1016/j.tafmec.2026.105582) | 2026 | Theoretical and Applied Fracture Mechanics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transfer Learning Across Fast- and Full-Simulation Domains in High-Energy Physics](https://arxiv.org/abs/2605.07471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Across Policy Regimes in Adaptive Multi-Agent Systems](https://arxiv.org/abs/2607.09685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning-aided, artificial intelligence approach to evaluate optical properties of materials for classical and quantum photonic applications](https://arxiv.org/abs/2610.15904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

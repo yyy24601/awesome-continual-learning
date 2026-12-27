@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Local Density-Based Anomaly Score Normalization for Domain Generalization](https://arxiv.org/abs/2509.10951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Performance vs. Out-of-Distribution Generalization: An Empirical Analysis of Personalized Federated Learning in Heterogeneous Data Environments](https://arxiv.org/abs/2510.24503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adaptive Structural Priors for Generalizable Diabetic Retinopathy Grading](https://arxiv.org/abs/2504.19362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LuKAN: A Kolmogorov-Arnold Network Framework for 3D Human Motion Prediction](https://arxiv.org/abs/2508.04847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning Pipeline for Denoising Low Signal-To-Noise Ratio and Out-of-Distribution Transmission Electron Microscopy Datasets](https://arxiv.org/abs/2512.04045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Simple Mechanistic Explanations for Out-Of-Context Reasoning](https://arxiv.org/abs/2507.08218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](https://arxiv.org/abs/2505.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulate, Refocus and Ensemble: An Attention-Refocusing Scheme for Domain Generalization](https://arxiv.org/abs/2507.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulating Distribution Dynamics: Liquid Temporal Feature Evolution for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2511.09909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single Domain Generalization for Multimodal Cross-Cancer Prognosis via Dirac Rebalancer and Distribution Entanglement](https://arxiv.org/abs/2507.08340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

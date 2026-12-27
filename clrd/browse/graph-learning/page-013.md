@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SEMA-GUARD: Semantic and Graph-Based Vulnerability Detection in Assembly Code](https://arxiv.org/abs/2609.17254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantically Enriching Investor Micro-blogs for Opinion-Aware Emotion Analysis: A Practical Approach](https://arxiv.org/abs/2605.03092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-supervised Instruction Tuning for Large Language Models on Text-Attributed Graphs](https://arxiv.org/abs/2601.12807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Learning for Photon-Proton Discrimination at LHAASO-KM2A](https://arxiv.org/abs/2612.28185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Learning on Graphs using Graph Neural Networks](https://arxiv.org/abs/2602.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separating charm and bottom decay electrons with point-cloud deep learning on the charged-hadron environment](https://arxiv.org/abs/2607.02225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequence Diffusion Model for Temporal Link Prediction in Continuous-Time Dynamic Graph](https://arxiv.org/abs/2601.23233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [The fate of a grain boundary is governed by its network environment](https://arxiv.org/abs/2612.24899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995)](https://doi.org/10.5281/zenodo.25420504) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The impact of sensor placement on graph-neural-network-based leakage detection](https://arxiv.org/abs/2603.24076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Light Dark Matter eXperiment](https://doi.org/10.31526/phep.2025.25) | 2026 | Progress in High Energy Physics  PHEP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Theoretically and Practically Efficient Resistance Distance Computation on Large Graphs](https://doi.org/10.14778/3811243.3811244) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Theory-guided relational learning for data product pricing: An interpretable meta-path-guided graph neural network approach](https://arxiv.org/abs/2611.04508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermodynamic Descriptors from Molecular Dynamics as Machine Learning Features for Extrapolable Property Prediction](https://arxiv.org/abs/2603.12017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermodynamic-Inspired Explainable GeoAI: Uncovering Regime-Dependent Mechanisms in Heterogeneous Spatial Systems](https://arxiv.org/abs/2604.04339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

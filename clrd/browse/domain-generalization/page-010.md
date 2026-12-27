@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Simulating Distribution Dynamics: Liquid Temporal Feature Evolution for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2511.09909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single Domain Generalization for Multimodal Cross-Cancer Prognosis via Dirac Rebalancer and Distribution Entanglement](https://arxiv.org/abs/2507.08340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization in Diabetic Retinopathy: A Neuro-Symbolic Learning Approach](https://arxiv.org/abs/2509.02918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization with Adversarial Memory](https://arxiv.org/abs/2503.06288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization with Model-aware Parametric Batch-wise Mixup](https://arxiv.org/abs/2502.16064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

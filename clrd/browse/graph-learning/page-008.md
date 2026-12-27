@@ -4,7 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](https://arxiv.org/abs/2602.17954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Network-based Algorithm Selection for the Traveling Salesman Problem: A Systematic Study of Cost and Rank Losses under Distinct Budget Regimes](https://arxiv.org/abs/2607.18632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Network-Based DDoS Protection for Data Center Infrastructure](https://arxiv.org/abs/2603.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Network based Hierarchy-Aware Embeddings of Knowledge Graphs: Applications to Yeast Phenotype Prediction](https://doi.org/10.1177/29498732261469314) | 2026 | Neurosymbolic Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Neural Network-Based Methods for Brain Tumor MRI Classification: A Review](https://doi.org/10.59746/pcbgss03) | 2026 | Journal of Al-Farabi For Engineering Sciences | — | — | Metadata verified | metadata_api |
 | [Graph Neural Network based non-local models: Toward application to RANS turbulence modeling](https://arxiv.org/abs/2611.18858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural network-based prediction of atomic charges and optimization of Lennard–Jones parameters for organic molecular crystals](https://doi.org/10.35848/1347-4065/aec88a) | 2026 | Japanese Journal of Applied Physics | — | — | Metadata verified | metadata_api |
 | [Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams](https://doi.org/10.1016/j.rineng.2026.113372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Incremental GNN Embedding Computation on Streaming Graphs](https://doi.org/10.1109/icde65706.2026.00176) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inductive Biases in Field-Level Cosmological Inference from Galaxy Catalogs](https://doi.org/10.3847/1538-4357/aea400) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inductive Correlation Clustering with Graph Neural Networks](https://doi.org/10.1145/3799682.3840656) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inferring intercity economic interaction via graph neural networks](https://doi.org/10.1057/s41599-026-09979-8) | 2026 | Humanities and Social Sciences Communications | — | — | Metadata verified | metadata_api |
-| [Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation](https://arxiv.org/abs/2607.10642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring the dynamics of glass-forming liquids from static structure across thermal states](https://arxiv.org/abs/2603.13820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring the Turbulent Breakup of Colloidal Aggregates Using Graph Neural Networks](https://doi.org/10.1016/j.ijmultiphaseflow.2026.105906) | 2026 | International Journal of Multiphase Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

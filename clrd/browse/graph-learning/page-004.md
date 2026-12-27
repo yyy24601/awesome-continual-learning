@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Systematic Comparison of Pretrained Graph Neural Networks and Gradient-Boosted Ensembles for ADMET Prediction on TDC and an Industrial Benchmark — code and per-seed results](https://doi.org/10.5281/zenodo.25457052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [A systematic review of deep learning based intrusion detection for Internet of Things networks](https://doi.org/10.1007/s43926-026-00523-3) | 2026 | Discover Internet of Things | — | — | Metadata verified | metadata_api |
 | [A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking](https://arxiv.org/abs/2608.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATGBuilder: Feature-Assisted Graph Learning for Activity Transition Graph Construction with Seed Supervision](https://arxiv.org/abs/2606.27080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A thematic classification of network-oriented approaches in manufacturing systems: A bibliometric analysis](https://doi.org/10.5281/zenodo.25118244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Colored Graph Signal Diffusion Models](https://arxiv.org/abs/2610.17282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Color Refinement Distinguishes Connected Rooted Outerplanar Graphs](https://arxiv.org/abs/2611.18391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Columnar-Embedder: A Biologically Inspired Cortical Architecture for Binary Sparse Distributed Graph Representations](https://arxiv.org/abs/2608.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COMBA: Cross Batch Aggregation for Learning Large Graphs with Context Gating State Space Models](https://arxiv.org/abs/2602.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combating Spurious Correlations in Graph Interpretability via Self-Reflection](https://arxiv.org/abs/2601.11021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

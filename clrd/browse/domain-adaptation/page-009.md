@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vision-Language-Guided Pseudo-Labels for Unsupervised Domain Adaptation in Semantic Segmentation for Waste Sorting](https://arxiv.org/abs/2609.00898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Transformer-Conditioned UNet for Domain-Adaptive Semantic Segmentation](https://arxiv.org/abs/2605.16393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Prompting Meets Feature Reconstruction-Based Anomaly Detection with Dual-Teacher Supervision](https://arxiv.org/abs/2606.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViT-Lithology: A Vision Transformer-Based Transfer Learning Framework for Remote Sensing Lithological Mapping](https://doi.org/10.5281/zenodo.25331174) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models](https://arxiv.org/abs/2605.20774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Causal Inference Isn&#x27;t Special: Why It&#x27;s Just Another Prediction Problem](https://arxiv.org/abs/2504.04320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certainty and Uncertainty Guided Active Domain Adaptation](https://arxiv.org/abs/2505.19421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFD-copilot: leveraging domain-adapted large language model and model context protocol to enhance simulation automation](https://arxiv.org/abs/2512.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFL: On the Use of Characteristic Function Loss for Domain Alignment in Machine Learning](https://arxiv.org/abs/2511.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Challenging DINOv3 Foundation Model under Low Inter-Class Variability: A Case Study on Fetal Brain Ultrasound](https://arxiv.org/abs/2511.01915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

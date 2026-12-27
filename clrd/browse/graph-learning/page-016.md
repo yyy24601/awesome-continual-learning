@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Convolutional Networks for Text Classification](https://arxiv.org/abs/1809.05679) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolutional Neural Networks for Web-Scale Recommender Systems](https://doi.org/10.1145/3219819.3219890) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Convolution over Pruned Dependency Trees Improves Relation Extraction](https://arxiv.org/abs/1809.10185) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks: A Review of Methods and Applications](https://arxiv.org/abs/1812.08434) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-to-Sequence Learning using Gated Graph Neural Networks](https://arxiv.org/abs/1806.09835) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperGCN: A New Method of Training Graph Convolutional Networks on Hypergraphs](https://arxiv.org/abs/1809.02589) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypergraph Neural Networks](https://arxiv.org/abs/1809.09401) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Generation from Scene Graphs](https://arxiv.org/abs/1804.01622) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative Visual Reasoning Beyond Convolutions](https://arxiv.org/abs/1803.11189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

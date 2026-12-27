@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PSO-Merging: Merging Models Based on Particle Swarm Optimization](https://arxiv.org/abs/2508.19839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Sparse Expert Merging and Bit-packed inference](https://arxiv.org/abs/2511.04805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models](https://arxiv.org/abs/2506.05176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R$^2$M: Real-Aware Residual Model Merging for Robust and Generalizable Deepfake Detection](https://arxiv.org/abs/2509.24367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -203,4 +204,3 @@
 | [Model-GLUE: Democratized LLM Scaling for A Large Model Zoo in the Wild](https://arxiv.org/abs/2410.05357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging and Safety Alignment: One Bad Model Spoils the Bunch](https://arxiv.org/abs/2406.14563) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Model Tells You Where to Merge: Adaptive KV Cache Merging for LLMs on Long-Context Tasks](https://arxiv.org/abs/2407.08454) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

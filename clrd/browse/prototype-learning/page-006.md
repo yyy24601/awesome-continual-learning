@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Zero-Shot Object Counting with Language-Vision Models](https://arxiv.org/abs/2309.13097) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Prototypical Networks](https://arxiv.org/abs/2211.12479) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AniWho : A Quick and Accurate Way to Classify Anime Character Faces in Images](https://arxiv.org/abs/2208.11012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Task-aware Dual Similarity Network for Fine-grained Few-shot Learning](https://arxiv.org/abs/2210.12348) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automatically Discovering Novel Visual Categories with Self-supervised Prototype Learning](https://arxiv.org/abs/2208.00979) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoProtoNet: Interpretability for Prototypical Networks](https://arxiv.org/abs/2204.00929) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Care for the Mind Amid Chronic Diseases: An Interpretable AI Approach Using IoT](https://arxiv.org/abs/2211.04509) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class Prototype-based Cleaner for Label Noise Learning](https://arxiv.org/abs/2212.10766) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COARSE3D: Class-Prototypes for Contrastive Learning in Weakly-Supervised 3D Point Cloud Segmentation](https://arxiv.org/abs/2210.01784) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coarse Retinal Lesion Annotations Refinement via Prototypical Learning](https://arxiv.org/abs/2208.14294) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Concept-level Debugging of Part-Prototype Networks](https://arxiv.org/abs/2205.15769) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Construction of Large-Scale Misinformation Labeled Datasets from Social Media Discourse using Label Refinement](https://doi.org/10.1145/3485447.3512271) | 2022 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross Domain Few-Shot Learning via Meta Adversarial Training](https://arxiv.org/abs/2202.05713) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Selection: A General Principle for Building Small Interpretable Models](https://arxiv.org/abs/2210.03921) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupling Deep Learning for Interpretable Image Recognition](https://arxiv.org/abs/2210.08336) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Counterfactuals via Functional Mechanism](https://arxiv.org/abs/2208.02878) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Domain Generalization](https://arxiv.org/abs/2206.00047) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exemplar-free Online Continual Learning](https://doi.org/10.1109/icip46576.2022.9897554) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FairCLIP: Social Bias Elimination based on Attribute Prototype Learning and Representation Neutralization](https://arxiv.org/abs/2210.14562) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

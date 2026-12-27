@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to Learn with Indispensable Connections](https://arxiv.org/abs/2304.02862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [L-HYDRA: Multi-Head Physics-Informed Neural Networks](https://doi.org/10.1016/j.jcp.2025.113947) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Log Parsing with Prompt-based Few-shot Learning](https://doi.org/10.1109/icse48619.2023.00204) | 2023 | IEEE/ACM 45th International Conference on Software Engineering (ICSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Low-Shot Learning for Fictional Claim Verification](https://arxiv.org/abs/2304.02769) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LSFSL: Leveraging Shape Information in Few-shot Learning](https://arxiv.org/abs/2304.06672) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M$^3$Net: Multi-view Encoding, Matching, and Fusion for Few-shot Fine-grained Action Recognition](https://doi.org/10.1145/3581783.3612221) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MasakhaNEWS: News Topic Classification for African languages](https://arxiv.org/abs/2304.09972) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Siamese Network for Few-Shot Text Classification](https://arxiv.org/abs/2302.03507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Learning to Bridge Vision and Language Models for Multimodal Few-Shot Learning](https://arxiv.org/abs/2302.14794) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning with Adaptive Weighted Loss for Imbalanced Cold-Start Recommendation](https://doi.org/10.1145/3583780.3614965) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-World Conditional Neural Processes](https://arxiv.org/abs/2302.10320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?](https://arxiv.org/abs/2304.10224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Attention Memory](https://arxiv.org/abs/2302.09422) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://doi.org/10.1109/msr59073.2023.00033) | 2023 | IEEE/ACM 20th International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

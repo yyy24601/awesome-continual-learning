@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RL-CycleGAN: Reinforcement Learning Aware Simulation-To-Real](https://arxiv.org/abs/2006.09001) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation](https://arxiv.org/abs/2012.03358) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Self domain adapted network](https://arxiv.org/abs/2007.03162) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Adaptive Image-to-image Translation for Domain Adaptation of Semantic Segmentation](https://arxiv.org/abs/2009.01166) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple and effective localized attribute representations for zero-shot learning](https://arxiv.org/abs/2006.05938) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [arXiv 3 Jun 2019](https://arxiv.org/abs/1906.00684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 4 Jun 2018](https://arxiv.org/abs/1806.01376) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 5 Dec 2024](https://arxiv.org/abs/2412.04073) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 6 Jul 2018](https://arxiv.org/abs/1807.02552) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 8 June 2020](https://arxiv.org/abs/2006.04323) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

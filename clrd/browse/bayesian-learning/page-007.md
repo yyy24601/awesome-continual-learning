@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,5 +204,3 @@
 | [Weak neural variational inference for solving Bayesian inverse problems without forward models: applications in elastography](https://arxiv.org/abs/2407.20697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WISER: multimodal variational inference for full-waveform inversion without dimensionality reduction](https://doi.org/10.1190/geo2024-0483.1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Only Accept Samples Once: Fast, Self-Correcting Stochastic Variational Inference](https://arxiv.org/abs/2406.02838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-inflation in the Multivariate Poisson Lognormal Family](https://arxiv.org/abs/2405.14711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/abs/1506.02142) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

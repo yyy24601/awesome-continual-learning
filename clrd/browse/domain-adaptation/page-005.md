@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation of Neural Machine Translation within the Framework of the Integral Description of Speech Genres: Universalization vs Specification](https://doi.org/10.29025/2079-6021-2026-4-29-38) | 2026 | Current Issues in Philology and Pedagogical Linguistics | — | — | Metadata verified | metadata_api |
 | [Domain adaptation of Russian ModernBERT for long legal documents](https://arxiv.org/abs/2610.06715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of SAM 2.1 for Building-Component Segmentation in Image-Based 3D Reconstruction](https://arxiv.org/abs/2610.12786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of the Pyannote Diarization Pipeline for Conversational Indonesian Audio](https://arxiv.org/abs/2601.03684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +103,7 @@
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control](https://arxiv.org/abs/2606.28476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Family Dependence of Unlabeled Test-Time Adaptation and Single-Marginal Ceilings in Domain Shattering](https://doi.org/10.5281/zenodo.25631349) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Family Dependence of Unlabeled Test-Time Adaptation and Single-Marginal Ceilings in Domain Shattering](https://doi.org/10.5281/zenodo.25616459) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Fast and Efficient Bin Picking: Occlusion-Aware Vacuum Grasping and Active Learning for Sim-to-Real Domain Adaptation](https://doi.org/10.5445/ir/1000200896) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
 | [Fast and scalable transformer pipeline for binary black hole detection](https://doi.org/10.1103/3j8j-tl1z) | 2026 | Physical Review D | — | — | Metadata verified | metadata_api |
 | [Fast Generative Grasping via Lie Group-Constrained MeanFlow](https://arxiv.org/abs/2608.26076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Hybrid quantum learning for imbalanced blood-cell classification: domain adaptation and classifier design](https://arxiv.org/abs/2611.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ICM: Intra-class Mixing for Domain Adaptation in Adverse Weather](https://arxiv.org/abs/2609.27533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDEAL: A Multimodal Domain Adaptation Framework for EEG-Eye Emotion Recognition](https://arxiv.org/abs/2609.39421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Gems from Roman RAPIDly](https://doi.org/10.1088/1538-3873/ae7904) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Identifying Topological Invariants of Non-Hermitian Systems via Domain-Adaptive Multimodal Model for Mathematics](https://doi.org/10.1016/j.physleta.2026.132040) | 2026 | Physics Letters A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

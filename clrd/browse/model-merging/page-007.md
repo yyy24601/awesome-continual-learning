@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Forgetting before Learning: Utilizing Parametric Arithmetic for Knowledge Updating in Large Language Model](https://arxiv.org/abs/2311.08011) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FREE-Merging: Fourier Transform for Model Merging with Lightweight Experts](https://arxiv.org/abs/2411.16815) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FusionBench: A Comprehensive Benchmark of Deep Model Fusion](https://arxiv.org/abs/2406.03280) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Generalization Analysis of Stochastic Weight Averaging with General Sampling](https://proceedings.mlr.press/v235/wang24bl.html) | 2024 (hint) | Unknown | — | — | Candidate | — |

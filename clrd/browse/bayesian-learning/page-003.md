@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Covariance Smoothing of Bayesian Neural Networks for Online Adaptation](https://arxiv.org/abs/2609.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Self Diagnostics (FSD): Physics-Grounded Visual Biomarker Inference from Smartphone Video via Inverse Problems and Operator Learning](https://arxiv.org/abs/2606.19372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Bias and Tangent-Space Geometry in Variational Inference](https://arxiv.org/abs/2603.08925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +33,7 @@
 | [How to Approximate Inference with Subtractive Mixture Models](https://arxiv.org/abs/2604.16714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human population dynamics as a Bayesian inverse transport problem](https://doi.org/10.1103/nrg2-2xj9) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IC cards reveal long-term socioeconomic heterogeneity in railway-use behavior during the COVID-19 pandemic](https://doi.org/10.1016/j.tbs.2026.101480) | 2026 | Travel Behaviour and Society | — | — | Metadata verified | metadata_api |
 | [Identifying cross-species communication with XenoComm](https://doi.org/10.1186/s13059-026-04381-8) | 2026 | Genome biology | — | — | Metadata verified | metadata_api |
 | [Impact of Gaia-Sausage-Enceladus merger revealed by a single cosmic clock: thick-to-thin disc transition, gas disc shrinking and bar formation](https://arxiv.org/abs/2610.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,6 +121,7 @@
 | [PAC-DP: PAC-Bayesian Diffusion Policy Learning](https://doi.org/10.1109/lra.2026.3761597) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PanelGP: A Probabilistic Factor Model for Asset-Return Panels](https://arxiv.org/abs/2611.04040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAPA: Online Personalized Active Preference Alignment](https://arxiv.org/abs/2607.00486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallax: Population‐Boosted Neural Amortized Inference for NLME Models](https://doi.org/10.1002/psp4.70382) | 2026 | CPT: Pharmacometrics &amp; Systems Pharmacology | — | — | Metadata verified | metadata_api |
 | [Parameter Learning in Active Inference via Variational Message Passing](https://arxiv.org/abs/2610.30899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Variational Autoencoder](https://arxiv.org/abs/2612.36387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pathwise Learning of Stochastic Dynamical Systems with Partial Observations](https://arxiv.org/abs/2601.21860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [State estimations and noise identifications with intermittent corrupted observations via Bayesian variational inference](https://arxiv.org/abs/2604.02738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Geometry of Group Actions: Symmetry, Transport, Estimation](https://arxiv.org/abs/2611.10111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts](https://arxiv.org/abs/2612.31670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem](https://arxiv.org/abs/2611.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stein Variational Uncertainty-Adaptive Model Predictive Control](https://arxiv.org/abs/2604.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stepwise Variational Inference with Vine Copulas](https://arxiv.org/abs/2603.22959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

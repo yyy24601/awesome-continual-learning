@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scaling of Wireless Foundation Models via Representation Diversity and Multi-Branch Architectures](https://arxiv.org/abs/2610.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCCL-DT: Semantic-Conflict-Aware Contrastive Learning with Dual-Rule Teacher Distillation for Zero-Shot Chest X-Ray Diagnosis](https://arxiv.org/abs/2610.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception](https://arxiv.org/abs/2605.27009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCHK-HTC: Sibling Contrastive Learning with Hierarchical Knowledge-Aware Prompt Tuning for Hierarchical Text Classification](https://arxiv.org/abs/2604.15998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Syn2DRE: Synergistic Dual Teacher-Student Framework for Document-level Relation Extraction](https://arxiv.org/abs/2611.09342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synapse: Evolving Job-Person Fit with Explainable Two-phase Retrieval and LLM-guided Genetic Resume Optimization](https://arxiv.org/abs/2604.02539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynCo: Learning Cross-Modal Synergy by Contrasting Interaction Residuals](https://arxiv.org/abs/2609.32846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology](https://arxiv.org/abs/2609.02118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -177,7 +177,7 @@
 | [LAtte: Hyperbolic Lorentz Attention for Cross-Subject EEG Classification](https://arxiv.org/abs/2603.10881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer-Guided UAV Tracking: Enhancing Efficiency and Occlusion Robustness](https://arxiv.org/abs/2602.13636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layout-Aware Representation Learning for Open-Set ID Fraud Discovery](https://arxiv.org/abs/2605.05215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LCRNet: Localized Covariance Representation Learning for EEG Decoding](https://arxiv.org/abs/2612.38277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LCRNet: Localized Covariance Representation Learning for EEG Decoding](https://arxiv.org/abs/2612.38277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lean 4 formalization of &quot;Can Kernel Methods Explain How the Data Affects Neural Collapse?&quot; (arXiv:2406.02105)](https://github.com/google-deepmind/formal-papers-2024/tree/main/arxiv/2406.02105) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Generalized Neural Collapse for a Large Number of Classes&quot; (arXiv:2310.05351)](https://github.com/google-deepmind/formal-papers-2023/tree/main/arxiv/2310.05351) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Neural collapse in the orthoplex regime&quot; (arXiv:2603.20587)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2603.20587) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

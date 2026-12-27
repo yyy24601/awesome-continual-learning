@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](https://arxiv.org/abs/2612.31054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Style or Content? Evaluating Style Classifiers with Controlled Content Overlap](https://arxiv.org/abs/2606.07103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subject-Held-Out Evaluation of Deep Ground Reaction Force Estimators Across Two Laboratories: Leakage and Cross-Laboratory Transfer](https://arxiv.org/abs/2611.15966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurfacePrint: Typographic Fingerprints of LLMs](https://arxiv.org/abs/2611.35225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SwiftVR: Real-Time One-Step Generative Video Restoration](https://arxiv.org/abs/2606.09516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Aware LoRA Adapter Composition via Similarity Retrieval in Vector Databases](https://arxiv.org/abs/2602.21222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-similarity dependent reconfiguration of compositional modules and geometry in frontal cortex](https://doi.org/10.1038/s41467-026-79520-7) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
+| [Technical note: Soil MIR-FTIR spectral signatures reveal a measurable link to soil greenhouse gas flux potential](https://doi.org/10.5194/bg-23-9057-2026) | 2026 | Biogeosciences | — | — | Metadata verified | metadata_api |
 | [Temporally constraining source imaging estimates in an underdetermined neural system with eigenmodes of cortical geometry](https://arxiv.org/abs/2609.00809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Alignment Floor: How Persona Customization Breaks Safety in Weakly-Aligned LLMs](https://arxiv.org/abs/2605.27382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Language of Elution: Autoregressive Prediction of the Next Feature in Untargeted LC-HRMS Lipidomics](https://arxiv.org/abs/2606.05225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Feedback-based Modal Mutual Search for Attacking Vision-Language Pre-training Models](https://arxiv.org/abs/2409.06726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot Model Extraction Attacks against Sequential Recommender Systems](https://arxiv.org/abs/2411.11677) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FinSQL: Model-Agnostic LLMs-based Text-to-SQL Framework for Financial Analysis](https://arxiv.org/abs/2401.10506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HecVL: Hierarchical Video-Language Pretraining for Zero-shot Surgical Phase Recognition](https://arxiv.org/abs/2405.10075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How reliable are remote sensing maps calibrated over large areas? A matter of scale?](https://arxiv.org/abs/2408.03953) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving GPU Multi-Tenancy Through Dynamic Multi-Instance GPU Reconfiguration](https://arxiv.org/abs/2407.13126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Interpretability and Robustness for the Detection of AI-Generated Images](https://arxiv.org/abs/2406.15035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Industrial Language-Image Dataset (ILID): Adapting Vision Foundation Models for Industrial Settings](https://doi.org/10.1016/j.procir.2024.10.084) | 2024 | Procedia CIRP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Jailbreaking Attack against Multimodal Large Language Model](https://arxiv.org/abs/2402.02309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Listening to Multi-talker Conversations: Modular and End-to-end Perspectives](https://arxiv.org/abs/2402.08932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

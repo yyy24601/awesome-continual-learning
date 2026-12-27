@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Universal Portfolio Shrinkage](https://doi.org/10.1093/rfs/hhag084) | 2026 | Review of Financial Studies | — | — | Metadata verified | metadata_api |
 | [Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay](https://arxiv.org/abs/2608.27662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of harmonic-space likelihood methods for LiteBIRD B-mode polarisation analysis](https://arxiv.org/abs/2610.18036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile](https://doi.org/10.1186/s12889-026-29442-2) | 2026 | BMC Public Health | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Co-trading networks for modeling dynamic interdependency structures and estimating high-dimensional covariances in US equity markets](https://arxiv.org/abs/2302.09382) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence](https://arxiv.org/abs/2305.12981) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance estimation using h-statistics in Monte Carlo and multilevel Monte Carlo methods](https://arxiv.org/abs/2311.01336) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance Operator Estimation: Sparsity, Lengthscale, and Ensemble Kalman Filters](https://arxiv.org/abs/2310.16933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

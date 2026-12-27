@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Polarized FDD Massive MIMO: A Comprehensive Framework](https://arxiv.org/abs/2008.11182) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble sampler for infinite-dimensional inverse problems](https://doi.org/10.1007/s11222-021-10004-y) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation of Large Financial Covariances: A Cross-Validation Approach](https://arxiv.org/abs/2012.05757) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation of Shortest Path Covariance Matrices](https://arxiv.org/abs/2011.09986) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

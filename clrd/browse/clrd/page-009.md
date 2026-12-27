@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning from the Past: Continual Meta-Learning with Bayesian Graph Neural Networks](https://doi.org/10.1609/aaai.v34i04.5942) | 2020 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [Learning latent representations across multiple data domains using lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
+| [Learning to Incentivize Other Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ad7ed5d47b9baceb12045a929e7e2f66-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning to Learn with Feedback and Local Plasticity](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f291e10ec3263bd7724556d62e70e25d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Policy Gradient Learning of Factored Policies for Faster Training Without Forgetting](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a58149d355f02887dfbe55ebb2b64ba3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Linear mode connectivity in multitask and continual learning](https://arxiv.org/abs/2010.04495) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [LIRA: Lifelong Image Restoration from Unknown Blended Distortions](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3072_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -192,8 +196,6 @@
 | [AndroidControl-CL / Android-CL Benchmark](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [&#96;BiC&#96;: Large Scale Incremental Learning. CVPR2019](https://arxiv.org/abs/1905.13260) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | [&#91;&#42;&#42;CVPR&#x27;21 Workshop&#42;&#42;&#93; Continual learning in cross-modal retrieval](https://openaccess.thecvf.com/content/CVPR2021W/CLVision/Papers/Wang_Continual_Learning_in_Cross-Modal_Retrieval_CVPRW_2021_Paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
-| Data Augmented Flatness-aware Gradient Projection for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Decomposed Knowledge Distillation for Class-Incremental Semantic Segmentation | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
 | Deep Reinforcement Learning amidst Continual Structured Non-Stationarity | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | [&#96;DER&#96;: DER: Dynamically Expandable Representation for Class Incremental Learning. CVPR2021](https://arxiv.org/abs/2103.16788) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | Discrete Key-Value Bottleneck | Unknown | ICML | A | A&#42; | Candidate | curated_label |
@@ -202,5 +204,3 @@
 | Efficient Test-Time Model Adaptation without Forgetting | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | Exploring Orthogonality in Open World Object Detection | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Factored Adaptation for Non-Stationary Reinforcement Learning | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| [&#96;GEM&#96;: Gradient Episodic Memory for Continual Learning. NIPS2017](https://arxiv.org/abs/1706.08840) | Unknown | NeurIPS | A | A&#42; | Conflict | curated_label |
-| Generalisation in Lifelong Reinforcement Learning through Logical Composition | Unknown | ICLR | A | A&#42; | Candidate | curated_label |

@@ -169,6 +169,7 @@
 | [DnNP: Denoising Input Uncertainty in Neural Processes](https://arxiv.org/abs/2611.14424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-Splat: Bayesian Nonparametric Complexity Control for Gaussian Splatting](https://arxiv.org/abs/2607.10912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRL-Based Antenna Position Optimization For MA-Assisted OTFS System Under Imperfect CSI](https://doi.org/10.1109/lcomm.2026.3688633) | 2026 | IEEE Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [drmr: An R package with pre-compiled cmdstan code for dynamic range models](https://doi.org/10.5281/zenodo.25661097) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Dynamic Consumer Demand at Large Scale](https://arxiv.org/abs/2605.23703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-preserving Bayesian neural networks via hierarchical sparsity-promoting priors](https://arxiv.org/abs/2610.17023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Deep Gaussian Process Surrogates via Mini-Batch Latent MAP Estimation](https://arxiv.org/abs/2610.38038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks](https://arxiv.org/abs/2612.32597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
 | [From Frequentist to Bayesian Contextual Optimization](https://arxiv.org/abs/2609.27534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Shallow Bayesian Neural Networks to Gaussian Processes: General Convergence, Identifiability and Scalable Inference](https://arxiv.org/abs/2602.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

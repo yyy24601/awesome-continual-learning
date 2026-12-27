@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Greedy Scheduling: A Neural Network Method to Reduce Task Failure in Software Crowdsourcing](https://doi.org/10.5220/0010407604100419) | 2021 | Proceedings of the 23rd International Conference on Enterprise Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Bayesian Bandits](https://arxiv.org/abs/2111.06929) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Automated Machine Learning from Transfer Learning](https://arxiv.org/abs/2103.00241) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving White-box Robustness of Pre-processing Defenses via Joint Adversarial Training](https://arxiv.org/abs/2106.05453) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Theoretic Representation Distillation](https://arxiv.org/abs/2112.00459) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Invariant Representations across Domains and Tasks](https://arxiv.org/abs/2103.05114) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Rich Nearest Neighbor Representations from Self-supervised Ensembles](https://arxiv.org/abs/2110.10293) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging The Topological Consistencies of Learning in Deep Neural Networks](https://arxiv.org/abs/2111.15651) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2110.08733) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making CNNs Interpretable by Building Dynamic Sequential Decision Forests with Top-down Hierarchy Learning](https://arxiv.org/abs/2106.02824) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measurement of inclusive charged-current $ν_{\numu}$ scattering on hydrocarbon at {&lt;Enu&gt;} 6 GeV with low three-momentum transfer](https://doi.org/10.1103/physrevd.106.032001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

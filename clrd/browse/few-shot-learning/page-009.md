@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://doi.org/10.1109/mipr62202.2024.00048) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Music auto-tagging in the long tail: A few-shot approach](https://arxiv.org/abs/2409.07730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NAVCON: A Cognitively Inspired and Linguistically Grounded Corpus for Vision and Language Navigation](https://arxiv.org/abs/2412.13026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating Data Scarcity using Foundation Models: A Benchmark of Few-Shot and Zero-Shot Learning Approaches in Medical Imaging](https://arxiv.org/abs/2408.08058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://doi.org/10.1109/icnp61940.2024.10858569) | 2024 | IEEE 32nd International Conference on Network Protocols (ICNP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Neural-Bayesian Program Learning for Few-shot Dialogue Intent Parsing](https://arxiv.org/abs/2410.06190) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Slot Interpreters: Grounding Object Semantics in Emergent Slot Representations](https://arxiv.org/abs/2403.07887) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NODE-Adapter: Neural Ordinary Differential Equations for Better Vision-Language Reasoning](https://arxiv.org/abs/2407.08672) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Npix2Cpix: A GAN-Based Image-to-Image Translation Network With Retrieval- Classification Integration for Watermark Retrieval From Historical Document Images](https://doi.org/10.1109/access.2024.3424662) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Object Detection using Oriented Window Learning Vi-sion Transformer: Roadway Assets Recognition](https://arxiv.org/abs/2406.10712) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Collaborative Data Distillation](https://arxiv.org/abs/2408.02266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-shot Learning for MIPs with SOS1 Constraints](https://doi.org/10.1007/s43069-024-00336-6) | 2024 | Operations Research Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +204,3 @@
 | [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning More Discriminative Local Descriptors for Few-shot Learning](https://arxiv.org/abs/2305.08721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to detect an animal sound from five examples](https://doi.org/10.1016/j.ecoinf.2023.102258) | 2023 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Learn with Indispensable Connections](https://arxiv.org/abs/2304.02862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [L-HYDRA: Multi-Head Physics-Informed Neural Networks](https://doi.org/10.1016/j.jcp.2025.113947) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Log Parsing with Prompt-based Few-shot Learning](https://doi.org/10.1109/icse48619.2023.00204) | 2023 | IEEE/ACM 45th International Conference on Software Engineering (ICSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Low-Shot Learning for Fictional Claim Verification](https://arxiv.org/abs/2304.02769) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LSFSL: Leveraging Shape Information in Few-shot Learning](https://arxiv.org/abs/2304.06672) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M$^3$Net: Multi-view Encoding, Matching, and Fusion for Few-shot Fine-grained Action Recognition](https://doi.org/10.1145/3581783.3612221) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MasakhaNEWS: News Topic Classification for African languages](https://arxiv.org/abs/2304.09972) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning Siamese Network for Few-Shot Text Classification](https://arxiv.org/abs/2302.03507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta Learning to Bridge Vision and Language Models for Multimodal Few-Shot Learning](https://arxiv.org/abs/2302.14794) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning with Adaptive Weighted Loss for Imbalanced Cold-Start Recommendation](https://doi.org/10.1145/3583780.3614965) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-World Conditional Neural Processes](https://arxiv.org/abs/2302.10320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

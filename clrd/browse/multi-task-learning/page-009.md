@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Nacala-Roof-Material: Drone Imagery for Roof Detection, Classification, and Segmentation to Support Mosquito-borne Disease Risk Assessment](https://arxiv.org/abs/2406.04949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Negation Triplet Extraction with Syntactic Dependency and Semantic Consistency](https://arxiv.org/abs/2404.09830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural population geometry and optimal coding of tasks with shared latent structure](https://arxiv.org/abs/2402.16770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No More Tuning: Prioritized Multi-Task Learning with Lagrangian Differential Multiplier Methods](https://arxiv.org/abs/2412.12092) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Universal Representations: A Uniﬁed Look at Multiple Task and Domain Learning](https://arxiv.org/abs/2204.02744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoMTL: A Programming Framework for Automating Efficient Multi-Task Learning](https://arxiv.org/abs/2110.13076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Conflict-Averse Gradient Descent for Multi-task Learning](https://arxiv.org/abs/2110.14048) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Factors of Influence for Transfer Learning across Diverse Appearance Domains and Task Types](https://arxiv.org/abs/2103.13318) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Semi-Supervised and Domain-Adaptive Semantic Segmentation with Self-Supervised Depth Estimation](https://arxiv.org/abs/2108.12545) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

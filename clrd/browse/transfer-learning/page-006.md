@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Edge AI, Federated Learning, and Transfer Learning for Next-Generation Precision Agriculture](https://doi.org/10.3390/agriculture16242805) | 2026 | Agriculture | — | — | Metadata verified | metadata_api |
+| [Intelligent Evolution and Prospects of Lithium-Ion Battery Fault-Diagnosis Technologies for Real-World EVs: A Review](https://doi.org/10.3390/en19246154) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Intensity-based Segmentation of Tissue Images Using a U-Net with a Pretrained ResNet-34 Encoder: Application to Mueller Microscopy](https://arxiv.org/abs/2602.09787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [INTENT-CONDITIONED FUSION FOR HYBRID LEXICAL-SEMANTIC FINANCIAL SEARCH: AN EMPIRICAL STUDY OF ACCURACY AND SCALING TRADE-OFFS](https://doi.org/10.30574/ijsra.2026.21.3.2080) | 2026 | International Journal of Science and Research Archive | — | — | Metadata verified | metadata_api |
@@ -91,6 +95,7 @@
 | [LightHybridNet: A Lightweight Hybrid Deep Learning Framework for Efficient Multi-Label Ophthalmic Disease Classification in Imbalanced Fundus Images](https://arxiv.org/abs/2610.20671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Transfer Learning for DRL-Based Energy-Aware Cluster-Head Selection under Scenario Shifts in Wireless Sensor Networks](https://doi.org/10.1051/e3sconf/202676700067) | 2026 | E3S Web of Conferences | — | — | Metadata verified | metadata_api |
+| [LignoSCWG-ML: Public reproducibility package for explainable domain adaptation in supercritical water gasification](https://doi.org/10.5281/zenodo.25575703) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Linearization Error in the Frequency-Domain Transfer Matrix Method, Viewed Through Pipeline Leak Characterization](https://doi.org/10.3390/w18243140) | 2026 | Water | — | — | Metadata verified | metadata_api |
 | [Linear probing enables Ship-Radiated Noise recognition with pretrained audio embeddings](https://doi.org/10.1016/j.ecoinf.2026.103709) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LISynSeg: Data-Centric Label-to-Image Synthesis for Cross-Modality Whole-Heart Segmentation](https://arxiv.org/abs/2608.31073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Multi-Task Learning for Heterogeneous Prediction from Video Game State with Transfer Learning](https://doi.org/10.1109/cog67430.2026.11778820) | 2026 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Learning for Sparsely-Labeled Time Series: A Case Study on Cold-Hardiness Modeling](https://arxiv.org/abs/2609.09062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](https://arxiv.org/abs/2609.35429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NakshiKanthaBD: A dataset of Bangladeshi nakshi kantha embroidery motif images for multi-class classification](https://doi.org/10.17632/p5j8hvt6k7) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
-| [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Natural Language Processing in Education: Research Trends and Future Directions](https://doi.org/10.54536/ajiri.v5i2.9261) | 2026 | American Journal of Interdisciplinary Research and Innovation | — | — | Metadata verified | metadata_api |
-| [Natural Product–Protein Interaction Prediction Using Bidirectional Residue–Atom Cross-Attention and Transfer Learning](https://doi.org/10.26434/chemrxiv.15013879/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
-| [navyanagireddy/hydraulic-valve-fault-recognition: Hydraulic Valve Fault Recognition v1.0](https://doi.org/10.5281/zenodo.25434244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

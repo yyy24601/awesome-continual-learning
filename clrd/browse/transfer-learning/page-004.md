@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compute‐Aware Remaining Useful Life Prediction via Stage‐Aware Token‐Risk Routing and a Residual Expert](https://doi.org/10.1002/qre.70538) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
+| [Computed tomography-based transformer model for non-invasive prediction of portal venous pressure in chronic liver diseases](https://doi.org/10.3748/wjg.121435) | 2026 | World Journal of Gastroenterology | — | — | Metadata verified | metadata_api |
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Confessions of a Masked MDP](https://arxiv.org/abs/2610.28360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access](https://arxiv.org/abs/2611.38874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,13 +41,14 @@
 | [Cross‐Domain Learning in the Establishment of SAFE and the Ukraine Facility: From ‘Failing Forward’ to ‘Succeeding Forward’ in EU Financial Assistance Integration?](https://doi.org/10.1111/jcms.70210) | 2026 | JCMS: Journal of Common Market Studies | — | — | Metadata verified | metadata_api |
 | [Cross-Domain Offshore Wind Power Forecasting: Transfer Learning Through Meteorological Clusters](https://doi.org/10.1017/eds.2026.10055) | 2026 | Environmental Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross domain Persistent Monitoring for Hybrid Aerial Underwater Vehicles](https://doi.org/10.1109/cros69211.2026.11565775) | 2026 | Brazilian Conference on Robotics (CROS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Domain Transfer Learning for Automated Classification of Fossil Chondrichthyan Teeth: Code and GBIF Provenance Manifest (v1.0)](https://doi.org/10.5281/zenodo.25656119) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Cross-Domain Transfer of Hyperspectral Foundation Models](https://arxiv.org/abs/2604.26478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Transfer with Particle Physics Foundation Models: From Jets to Neutrino Interactions](https://arxiv.org/abs/2604.12364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Vessel Segmentation via Latent Similarity Mining and Iterative Co-Optimization](https://doi.org/10.1109/isbi61048.2026.11515774) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Environment Neural Reranking for Sample-Efficient Action Selection in Text-Based Agents](https://arxiv.org/abs/2606.02204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires](https://arxiv.org/abs/2608.06662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires](https://doi.org/10.1021/acsanm.6c03788) | 2026 | ACS Applied Nano Materials | — | — | Metadata verified | metadata_api |
 | [Cross-geometry transfer and model collapse in point cloud calorimeter shower generation](https://arxiv.org/abs/2609.28661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-household Transfer Learning Approach with LSTM-based Demand Forecasting](https://doi.org/10.1109/cai68641.2026.11536156) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -147,6 +150,7 @@
 | [Distance generalization in transformers: why bother with positional encoding?](https://arxiv.org/abs/2609.11913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry](https://doi.org/10.1021/acs.jctc.6c01131) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributionally Robust Transfer Learning with Structurally Missing Covariates, with Application to Cross-National Cardiac Arrest Prediction](https://arxiv.org/abs/2605.24212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does History Have a Direction? Historical Explanation, Social Science, and the Assumptions of Economics](https://doi.org/10.5281/zenodo.25657425) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs](https://arxiv.org/abs/2604.19765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain adaptation for EEG-based emotion recognition: a survey](https://doi.org/10.3389/fnins.2026.1977018) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
 | [Domain-Adapted Diffusion Models for Conditional Independence Testing](https://arxiv.org/abs/2609.33490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EnvShip: A Unified Framework for Context-Aware and Cross-Region Vessel Trajectory Forecasting](https://arxiv.org/abs/2606.15240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation](https://arxiv.org/abs/2610.36280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluasi Komparatif Arsitektur ResNet18, ResNet50, dan EfficientNetB0 Teroptimasi untuk Klasifikasi Hama Tanaman Multikelas](https://doi.org/10.70428/as239z22) | 2026 | Journal of Informatics and Electronics Engineering | — | — | Metadata verified | metadata_api |
-| [Evaluating Account-Boosting Triage Without Publisher Ban Labels: Leakage Audits, Subgroup False Positives, and Negative Transfer in 5v5 Games.](https://doi.org/10.5281/zenodo.25168543) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Evaluating EfficientNet Variants for Colon Histopathology Classification Through Hybrid Deep Feature Learning](https://doi.org/10.53525/jster.2094332) | 2026 | Journal of Scientific Technology and Engineering Research | — | — | Metadata verified | metadata_api |

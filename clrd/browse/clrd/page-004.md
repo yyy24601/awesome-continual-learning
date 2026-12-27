@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Divide-and-Conquer for Enhancing Unlabeled Learning, Stability, and Plasticity in Semi-supervised Continual Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Duan_Divide-and-Conquer_for_Enhancing_Unlabeled_Learning_Stability_and_Plasticity_in_Semi-supervised_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding](https://openaccess.thecvf.com/content/ICCV2025/html/Yu_DocThinker_Explainable_Multimodal_Large_Language_Models_with_Rule-based_Reinforcement_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Don&#x27;t Half-listen: Capturing Key-part Information in Continual Instruction Tuning](https://arxiv.org/abs/2403.10056) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Do Your Best and Get Enough Rest for Continual Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Kang_Do_Your_Best_and_Get_Enough_Rest_for_Continual_Learning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2025/html/Li_DPC_Dual-Prompt_Collaboration_for_Tuning_Vision-Language_Models_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DPCore: Dynamic Prompt Coreset for Continual Test-Time Adaptation](https://proceedings.mlr.press/v267/zhang25bf.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Boosting Multiple Views for pretrained-based Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/480e563034dbb6d1dd622d8eab7d129b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [BrainUICL: An Unsupervised Individual Continual Learning Framework for EEG Applications](https://proceedings.iclr.cc/paper_files/paper/2025/hash/deb06c4a6d757b51166fef8ab6c607ec-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [CAN: Leveraging Clients As Navigators for Generative Replay in Federated Continual Learning](https://proceedings.mlr.press/v267/rong25a.html) | 2025 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [C-CLIP: Multimodal Continual Learning for Vision-Language Model](https://proceedings.iclr.cc/paper_files/paper/2025/hash/72fb9ab442fc60b7ae5d53bf6b478273-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
-| [Coreset Selection via Reducible Loss in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/24a8d40f6656e542f3fd43bac678e71b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |

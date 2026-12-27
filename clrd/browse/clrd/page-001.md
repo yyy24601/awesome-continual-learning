@@ -116,6 +116,7 @@
 | [Decentralized and Lifelong-Adaptive Multi-Agent Collaborative Learning](https://openreview.net/forum?id=hPQczAb3Kc) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Decomposing and Composing: Towards Efficient Vision-Language Continual Learning via Rank-1 Expert Pool in a Single LoRA](https://doi.org/10.1609/aaai.v40i25.39240) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled Reasoning with Implicit Fact Tokens (DRIFT): A Dual-Model Framework for Efficient Long-Context Inference](https://doi.org/10.18653/v1/2026.findings-acl.1897) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decouple Your Discovery and Memory in Continual Generalized Category Discovery](https://doi.org/10.1109/cvpr54509.2026.02335) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Deep and shallow biases in language models](https://doi.org/10.18653/2026.emnlp-main.430) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning](https://doi.org/10.1609/aaai.v40i28.39561) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning](https://doi.org/10.1109/cvpr54509.2026.03010) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
@@ -148,6 +149,7 @@
 | [Energy-Structured Low-Rank Adaptation for Continual Learning](https://proceedings.mlr.press/v306/li26eq.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting](https://arxiv.org/abs/2604.18075) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Entropy-Adaptive Fine-Tuning: Resolving Confident Conflicts to Mitigate Forgetting](https://doi.org/10.18653/2026.findings-emnlp.703) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evolutionary Strategies at Scale lead to Catastrophic Forgetting](https://doi.org/10.18653/v1/2026.acl-short.18) | 2026 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [EW-DETR:Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer](https://arxiv.org/abs/2602.20985) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Exemplar-Free Class Incremental Learning via Preserving Class-Discriminative Structure](https://openreview.net/forum?id=lh01X7C4fp) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Expandable, Compressible, Mineable: Open-World Thermal Image Restoration](https://proceedings.mlr.press/v306/li26cp.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [KeepLoRA: Continual Learning with Residual Gradient Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dc3ca8bcd613e43ce540352b58d55d6d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots](https://doi.org/10.1109/icra57385.2026.11697528) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Knowledge Fusion of Large Language Models Via Modular SkillPacks](https://proceedings.iclr.cc/paper_files/paper/2026/hash/32ebb6b560ee58abbdae834e5f37cb5d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation](https://doi.org/10.18653/v1/2026.acl-long.550) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
