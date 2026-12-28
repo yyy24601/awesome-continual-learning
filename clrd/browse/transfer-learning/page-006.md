@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IndicEval: A Bilingual Indian Educational Evaluation Framework for Large Language Models](https://arxiv.org/abs/2602.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Indonesian Batik Motif Classification Using MobileNetV2 Transfer Learning with Staged Fine-Tuning and Grad-CAM-Based Explainable AI](https://doi.org/10.63158/journalisi.v8i6.1983) | 2026 | Journal of Information Systems and Informatics | — | — | Metadata verified | metadata_api |
+| [Industrial3D: A Water-Treatment TLS Point Cloud Dataset and Cross-Paradigm Benchmark for MEP Scene Understanding](https://arxiv.org/abs/2603.28660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferential Evaluation of Surrogate-Derived Models under Covariate Shift](https://arxiv.org/abs/2608.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Preserving Domain Transfer with Unlabeled Data in Misspecified Simulation-Based Inference](https://arxiv.org/abs/2605.05652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INGLIZ-O‘ZBEK TILI KONTAKTLARIDA INTERFERENSIYA VA NATIVIZATSIYA: KORPUS-LINGVISTIK TAHLIL MEZONLARI VA FARQLASH PARAMETRLARI](https://doi.org/10.67227/817tf092) | 2026 | Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar | — | — | Metadata verified | metadata_api |
+| [Inheritance Between Feedforward and Convolutional Networks via Model Projection](https://arxiv.org/abs/2602.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Edge AI, Federated Learning, and Transfer Learning for Next-Generation Precision Agriculture](https://doi.org/10.3390/agriculture16242805) | 2026 | Agriculture | — | — | Metadata verified | metadata_api |
@@ -22,6 +31,7 @@
 | [Intra-YOLO: A Small Object Detection Model for Caries and Molar-Incisor Hypomineralization in Intraoral Photography Based on Transfer Learning with Reinforcement Learning](https://arxiv.org/abs/2605.28157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction to Computer Vision](https://arxiv.org/abs/2609.39627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Investigating Quantum Bottleneck Effects in Transfer Learning for MRI Brain Tumor Segmentation](https://doi.org/10.12785/ijcds/1571351673) | 2026 | International Journal of Computing and Digital Systems | — | — | Metadata verified | metadata_api |
 | [Investigating the Benefit of Transfer Learning from the Locus Coeruleus for Substantia Nigra Pars Compacta Segmentation](https://arxiv.org/abs/2611.21229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IoT Botnet Detection on Devices Excluded from Training: Temporal CNN vs. Tree-Based Classifier](https://doi.org/10.5281/zenodo.25461937) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation](https://arxiv.org/abs/2603.16340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Multi-model approach for autonomous driving: A comprehensive study on traffic sign-, vehicle- and lane detection and behavioral cloning](https://doi.org/10.13052/jmm1550-4646.2253) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
 | [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiscale Lempel-Ziv Complexity and Sparse Prototype Alignment Mechanism for Cross-Condition and Cross-Device Fault Diagnosis](https://doi.org/10.3390/e28121425) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
-| [Multi-Scale Multi-Kernel Domain Adaptation Network For Fault Diagnosis with Variable Working Conditions](https://doi.org/10.1088/2631-8695/aecf1c) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
-| [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task and Transfer Learning for Federated Learning Applications](https://doi.org/10.1109/tetci.2025.3637797) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
-| [Multitask Conditional Generative Adversarial Network Enables Automatic Whole Knee Cartilage and Menisci Segmentation and Reliable $T_{1ρ}$ and $T_2$ Quantification Without High-Resolution Morphological Images](https://arxiv.org/abs/2610.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-Task Learning for Heterogeneous Prediction from Video Game State with Transfer Learning](https://doi.org/10.1109/cog67430.2026.11778820) | 2026 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Task Learning for Sparsely-Labeled Time Series: A Case Study on Cold-Hardiness Modeling](https://arxiv.org/abs/2609.09062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](https://arxiv.org/abs/2609.35429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

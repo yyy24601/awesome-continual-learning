@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Segmented Confidence Sequences and Multi-Scale Adaptive Confidence Segments for Anomaly Detection in Nonstationary Time Series](https://doi.org/10.1145/3787120.378713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SegOTA: Accelerating Over-the-Air Federated Learning with Segmented Transmission](https://arxiv.org/abs/2504.09745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Explanation in Social AI Agents](https://doi.org/10.1007/978-3-031-63028-6_29) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Identifying Internal Model-Based Online Optimization](https://arxiv.org/abs/2511.20411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Caching for Low-Cost LLM Serving: From Offline Learning to Online Adaptation](https://arxiv.org/abs/2508.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-analytical eddy-viscosity and backscattering closures for 2D geophysical turbulence](https://arxiv.org/abs/2504.09670) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Online Learning on the Edge by Transforming Knowledge from Teacher Models](https://arxiv.org/abs/2512.16866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensor Scheduling in Intrusion Detection Games with Uncertain Payoffs](https://arxiv.org/abs/2504.14725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sentiment Analysis in Learning Management Systems Understanding Student Feedback at Scale](https://arxiv.org/abs/2506.05490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sepsyn-OLCP: An Online Learning-based Framework for Early Sepsis Prediction with Uncertainty Quantification using Conformal Prediction](https://arxiv.org/abs/2503.14663) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoPerfect: High-Accuracy Monocular Depth Estimation and 3D Reconstruction for Endoscopic Surgery via NeRF-Stereo Fusion](https://arxiv.org/abs/2410.04041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Aware UAV-Enabled Target Tracking: Online Optimization with Location Constraints](https://arxiv.org/abs/2407.12472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-efficient SNN Architecture using 3nm FinFET Multiport SRAM-based CIM with Online Learning](https://arxiv.org/abs/2410.09130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Students&#x27; Learning Process Through Self-Generated Tests](https://doi.org/10.1007/s10956-013-9447-7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Successor Representations for Task Generalization in Offline-to-Online Reinforcement Learning](https://arxiv.org/abs/2405.07223) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EON-1: A Brain-Inspired Processor for Near-Sensor Extreme Edge Online Feature Extraction](https://arxiv.org/abs/2406.17285) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equal Merit Does Not Imply Equality: Discrimination at Equilibrium in a Hiring Market with Symmetric Agents](https://arxiv.org/abs/2412.15162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimation and Control of Motor Core Temperature with Online Learning of Thermal Model Parameters: Application to Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2020.2990889) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating the Effectiveness of Video Anomaly Detection in the Wild: Online Learning and Inference for Real-world Deployment](https://arxiv.org/abs/2404.18747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

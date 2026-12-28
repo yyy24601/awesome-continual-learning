@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Investigating the Robustness of Knowledge Tracing Models in the Presence of Student Concept Drift](https://arxiv.org/abs/2511.00704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is it Bigger than a Breadbox: Efficient Cardinality Estimation for Real World Workloads](https://arxiv.org/abs/2510.03386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JASDA: Introducing Job-Aware Scheduling in Scheduler-Driven Job Atomization](https://arxiv.org/abs/2510.14599) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Koopman Operator Based Linear Model Predictive Control for 2D Quadruped Trotting, Bounding, and Gait Transition](https://arxiv.org/abs/2507.14605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Koopman Operator Based Linear Model Predictive Control for Quadruped Trotting](https://arxiv.org/abs/2508.08259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Last-Iterate Analyses of FTRL with the 1/2-Tsallis Entropy in Stochastic Bandits](https://arxiv.org/abs/2510.22819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Last-iterate Convergence for Symmetric, General-sum, $2 \times 2$ Games Under The Exponential Weights Dynamic](https://arxiv.org/abs/2502.08063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Last-Iterate Convergence of No-Regret Learning for Equilibria in Bargaining Games](https://arxiv.org/abs/2507.03150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lattice: Learning to Efficiently Compress the Memory](https://arxiv.org/abs/2504.05646) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning and Computation of $Φ$-Equilibria at the Frontier of Tractability](https://arxiv.org/abs/2502.18582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Scheduzz: Constraint-based Fuzz Driver Generation with Dual Scheduling](https://arxiv.org/abs/2507.18289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCOPE: Prompt Evolution for Enhancing Agent Effectiveness](https://arxiv.org/abs/2512.15374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing the Bigger Picture: 3D Latent Mapping for Mobile Manipulation Policy Learning](https://arxiv.org/abs/2510.03885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Segmented Confidence Sequences and Multi-Scale Adaptive Confidence Segments for Anomaly Detection in Nonstationary Time Series](https://doi.org/10.1145/3787120.378713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SegOTA: Accelerating Over-the-Air Federated Learning with Segmented Transmission](https://arxiv.org/abs/2504.09745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Explanation in Social AI Agents](https://doi.org/10.1007/978-3-031-63028-6_29) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Identifying Internal Model-Based Online Optimization](https://arxiv.org/abs/2511.20411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Caching for Low-Cost LLM Serving: From Offline Learning to Online Adaptation](https://arxiv.org/abs/2508.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-analytical eddy-viscosity and backscattering closures for 2D geophysical turbulence](https://arxiv.org/abs/2504.09670) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Online Learning on the Edge by Transforming Knowledge from Teacher Models](https://arxiv.org/abs/2512.16866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

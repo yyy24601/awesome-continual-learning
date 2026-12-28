@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparing and Integrating Different Notions of Representational Correspondence in Neural Systems](https://arxiv.org/abs/2509.21628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparing Computational Pathology Foundation Models using Representational Similarity Analysis](https://arxiv.org/abs/2509.15482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparison of linear and nonlinear methods for decoding selective attention to speech from ear-EEG recordings](https://doi.org/10.1109/access.2025.3590490) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Compounding Effect of Harsh Climate and Societal Disruptions on Food Prices in Early Modern Europe](https://arxiv.org/abs/2502.06080) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Feature Quality Assessment: Dataset and Baselines](https://doi.org/10.1145/3746027.3758309) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Prediction for Uncertainty Estimation in Drug-Target Interaction Prediction](https://arxiv.org/abs/2505.18890) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained or Unconstrained? Neural-Network-Based Equation Discovery from Data](https://doi.org/10.1016/j.cma.2024.117684) | 2025 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Battery-powered Embedded Systems](https://arxiv.org/abs/2411.17184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence of fractal structures in hadrons](https://doi.org/10.1140/epja/s10050-024-01313-7) | 2024 | The European Physical Journal A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining the Unexplained: Revealing Hidden Correlations for Better Interpretability](https://arxiv.org/abs/2412.01365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring new territory: Calibration-free decoding for c-VEP BCI](https://doi.org/10.3217/978-3-99161-014-4-057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Selection Based on Wasserstein Distance](https://arxiv.org/abs/2411.07217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A functional-data approach to the Argo data](https://arxiv.org/abs/2006.05020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lepskiĭ-type stopping rule for the covariance estimation of multi-dimensional Lévy processes](https://arxiv.org/abs/2011.12697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Riemannian Framework for Low-Rank Structured Elliptical Models](https://arxiv.org/abs/2001.01141) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Stochastic Covariance Shrinkage Approach in Ensemble Transform Kalman Filtering](https://arxiv.org/abs/2003.00354) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Combinatorial Multi-Study Factor Analysis](https://arxiv.org/abs/2007.12616) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian nonstationary and nonparametric covariance estimation for large spatial data](https://arxiv.org/abs/2012.05967) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Byzantine-Resilient High-Dimensional Federated Learning](https://arxiv.org/abs/2006.13041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data](https://arxiv.org/abs/2005.07866) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Channel covariance estimation in multiuser massive MIMO systems with an approach based on infinite dimensional Hilbert spaces](https://arxiv.org/abs/2006.07007) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constraints on primordial non-Gaussianity using multitracer technique for skew spectrum](https://doi.org/10.3847/1538-4357/abc420) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Estimation for Matrix-valued Data](https://arxiv.org/abs/2004.05281) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance estimation with nonnegative partial correlations](https://arxiv.org/abs/2007.15252) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Networks for Direction-of-Arrival Estimation in Low SNR](https://doi.org/10.1109/tsp.2021.3089927) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing Differentially Private Estimators in High Dimensions](https://arxiv.org/abs/2006.01944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Noise Covariance Matrices Estimation in Sensor Networks](https://arxiv.org/abs/2003.14022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does jackknife scale really matter for accurate large-scale structure covariances?](https://doi.org/10.1093/mnras/stab1720) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Polarized FDD Massive MIMO: A Comprehensive Framework](https://arxiv.org/abs/2008.11182) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble sampler for infinite-dimensional inverse problems](https://doi.org/10.1007/s11222-021-10004-y) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation of Large Financial Covariances: A Cross-Validation Approach](https://arxiv.org/abs/2012.05757) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

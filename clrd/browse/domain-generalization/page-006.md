@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability](https://arxiv.org/abs/2604.06628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking How to Leverage Cheap Physics for Data-Efficient Neural Operators](https://arxiv.org/abs/2611.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Pretraining for Specialized Design Data: Evidence from the JONES-19 Cultural Design Dataset](https://arxiv.org/abs/2608.00135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Scribble-Guided Image Editing: Generalization, Instruction Adherence, and Multi-Tasking](https://arxiv.org/abs/2605.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Role of LLMs in Time Series Forecasting](https://arxiv.org/abs/2602.14744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Time Series Domain Generalization via Structure-Stratified Calibration](https://arxiv.org/abs/2603.02756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +135,7 @@
 | [Theoretical Grounding of Out-Of-Distribution Detection With Reinforcement Learning Optimizer](https://arxiv.org/abs/2606.17477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Paradigm Shift: A Comprehensive Survey on Large Vision Language Models for Multimodal Fake News Detection](https://doi.org/10.1016/j.cosrev.2026.100893) | 2026 | Computer Science Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Periodic Table of LLM Reasoning: A Structured Survey of Reasoning Paradigms, Methods, and Failure Modes](https://arxiv.org/abs/2606.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [THE PROCESSING-CONDITIONED PROJECTION AND LABELING THEORY (PCPLT): A Multidimensional, Medium-General and Criterion-General Theoretical Framework of Individual Processing Configurations, Subjective Projection, and Attribute Labeling](https://doi.org/10.5281/zenodo.25652443) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [THE PROTECTIVE-AGENT CATEGORY-OVERLAP PARADOX (PACOP): A Universal Mechanical and Systemic Theory of Protective-Agent Inclusion, Category-Based Classification Dilemmas, Operational Overlap, Semantic Divergence, Systemic Contradiction, Paradoxical Outcomes, and Protective Nullification](https://doi.org/10.5281/zenodo.24947176) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Semantic Lifecycle in Embodied AI: Acquisition, Representation and Storage via Foundation Models](https://arxiv.org/abs/2601.08876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THE STATE-ALIGNED INPUT DISTRIBUTION-REALIZATION THEORY](https://doi.org/10.5281/zenodo.25135055) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Universal Bounds for Out-of-Distribution Unitary Learning](https://arxiv.org/abs/2610.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation Design Determines Measured Performance: Out-of-Distribution Generalization and the Limits of Clinical Translation in hERG Cardiotoxicity Prediction for Veterinary Drugs](https://doi.org/10.5626/jok.2026.53.12.1529) | 2026 | Journal of KIISE | — | — | Metadata verified | metadata_api |
-| [Value-order Decomposition for Generalist Anomaly Detection](https://arxiv.org/abs/2606.14475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VersusQ: Pairwise Margin Reasoning for Generalizable Video Quality Assessment](https://arxiv.org/abs/2605.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VesselSim: learning 3D blood vessel segmentation without expert annotations](https://arxiv.org/abs/2605.26277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VFM$^{4}$SDG: Unveiling the Power of VFMs for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2604.21502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -132,6 +132,7 @@
 | [A Meta Reinforcement Learning Approach to Goals-Based Wealth Management](https://doi.org/10.1016/j.jfds.2026.100186) | 2026 | The Journal of Finance and Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Multi-directional Meta-Learning Framework for Class-Generalizable Anomaly Detection](https://arxiv.org/abs/2601.19833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-model approach using XAI and anomaly detection to predict asteroid hazards](https://doi.org/10.1007/s42979-026-04720-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An encoding-level reweight robust meta-learning framework for compound fault diagnosis with unreliable labels](https://doi.org/10.1016/j.ress.2026.114106) | 2026 | Reliability Engineering &amp; System Safety | — | — | Metadata verified | metadata_api |
 | [An End-to-End Hybrid Framework for Rumour Detection in Low-Resources Algerian Dialect](https://arxiv.org/abs/2606.13411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Strategy for Artificial Intelligence: Training Foundation Models Directly on Human Brain Data](https://arxiv.org/abs/2601.12053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An IoT Driven Hybrid Stacking Ensemble Framework With Optuna Optimized Meta Learning for Real Time Student Stress Detection Using Physiological Signals](https://doi.org/10.37385/494mpy69) | 2026 | Journal of Applied Engineering and Technological Science (JAETS) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Bridging meta-learning and nonlinear dynamic inversion for robust control under parametric uncertainties](https://doi.org/10.1016/j.ast.2026.114552) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | metadata_api |
 | [Bridging Neural Tangent Kernel Analysis and Reinforcement Learning for Deep Function Approximation](https://arxiv.org/abs/2611.03435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Tree-Neural Fusion for Fine-Grained Vegetation Community Classification](https://arxiv.org/abs/2607.24160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

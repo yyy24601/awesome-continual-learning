@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ideaconsult/qubounds: qubounds 0.1.0](https://doi.org/10.5281/zenodo.25305805) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Identifiability and likelihood estimation for homogeneous angular regression with random coefficients](https://arxiv.org/abs/2607.06790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying Informative Configurations for Training Machine Learning Potentials](https://arxiv.org/abs/2612.10220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying parameter couplings and uncertainties of mixed-noise stochastic systems via full-covariance Gaussian mixture network](https://arxiv.org/abs/2608.15198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements](https://arxiv.org/abs/2608.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [I Know What I Don&#x27;t Know: Latent Posterior Factor Models for Multi-Evidence Probabilistic Reasoning](https://arxiv.org/abs/2603.15670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Importance-Sampling Estimation of Gaussian Molecular Shape Overlap: Exact Union Volumes and Confidence-Bounded Virtual Screening](https://arxiv.org/abs/2607.20766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impossibility of Distribution-Free Predictive Inference for Individual Treatment Effects](https://arxiv.org/abs/2605.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,6 +83,7 @@
 | [Latent Confidence Alignment for LLM Self-Assessment](https://doi.org/10.1109/iri69576.2026.00024) | 2026 | IEEE International Conference on Information Reuse and Integration for Data Science (IRI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees](https://arxiv.org/abs/2611.34275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](https://arxiv.org/abs/2611.32590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lead-aware conformal calibration for multilabel ECG classification with reduced leads](https://doi.org/10.51594/csitrj.v7i11.2405) | 2026 | Computer Science &amp; IT Research Journal | — | — | Metadata verified | metadata_api |
 | [LeafLens AI: Leakage-Aware Evaluation and Confidence Calibration Analysis for Image-Based Plant Disease Classification](https://doi.org/10.5281/zenodo.25383611) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Leakage-safe temporal stacking with conformal prediction intervals for supply chain demand forecasting](https://doi.org/10.5281/zenodo.25015442) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning a Food World Model That Predicts the Next State from Production Data](https://arxiv.org/abs/2611.28319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,6 +152,7 @@
 | [Machine Psychology in Education: A Systematic Scoping Review of Psychological Paradigms for Evaluating Generative AI Tutors and Simulated Learners](https://doi.org/10.17605/osf.io/u5hms) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Making Conformal Predictors Robust in Healthcare Settings: a Case Study on EEG Classification](https://arxiv.org/abs/2602.19483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MammoMix: Leveraging Mixture of Experts for Robust Mammogram Breast Detection](https://doi.org/10.1007/978-981-95-4972-6_22) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MandiPulse Research: crisis-time coverage of forecast intervals for Indian vegetable prices](https://doi.org/10.5281/zenodo.25623405) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Manifold Constrained Conformal Prediction for Spatial Events](https://arxiv.org/abs/2607.10008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marginally Useful: An Information-Gap Identity in Conformal Prediction](https://arxiv.org/abs/2608.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MARGIN: Runtime Confidence Calibration for Multi-Agent Foundation Model Coordination](https://arxiv.org/abs/2605.22949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [More with LESS -- Local Scene Representations for Tactile Imaging](https://doi.org/10.15607/rss.2026.xxii.167) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology](https://arxiv.org/abs/2612.16184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Motion Planning in Dynamic Environments: A Survey from Classical to Modern Methods](https://arxiv.org/abs/2606.02677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation](https://arxiv.org/abs/2611.19706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MRUF: Multi-granularity Routing with Uncertainty-Aware Fusion for Robust Multimodal Sentiment Analysis](https://doi.org/10.1109/smc63593.2026.11788108) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes](https://arxiv.org/abs/2612.19495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Conformal Prediction with Personalized Statistical Validity](https://arxiv.org/abs/2606.00717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Framework for Audit Risk Assessment with Explicit Uncertainty and Evidence Conflict Modeling](https://doi.org/10.1145/3844275.3844321) | 2026 | Proceedings of the  2nd International Conference on Artificial Intelligence and Digital Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Channel Feature Fusion and Monte Carlo Dropout for Uncertainty-Aware Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.15234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi‐Criteria Dynamic Weighting for Batch Mode Active Learning in Aero‐Engine Remaining Useful Life Prediction](https://doi.org/10.1002/qre.70549) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |

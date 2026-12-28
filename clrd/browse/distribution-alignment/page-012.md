@@ -4,6 +4,45 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [YOLO2MLLM: object-centric cross-architecture distillation for spatially aware multimodal large language models](https://doi.org/10.1117/12.3139380) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
+| [Your GFlowNet Secretly Learns an Optimal Transport Plan](https://arxiv.org/abs/2606.06272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Generalizable Graph Anomaly Detection with Mixture of Riemannian Experts](https://arxiv.org/abs/2602.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Low-Field MRI Enhancement via Diffusion-Based Adaptive Contrast Transport](https://arxiv.org/abs/2603.01913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ūriṣhveon II - Mutating Meta-Geometric Adaptive Tensor for Language-Free Closed-Loop Learning, Hidden Topology Recovery and Minimax-Optimal Six-Probe Sparse Hessian Reconstruction](https://doi.org/10.5281/zenodo.25303051) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [BVI-Mamba: Video Enhancement Using a Visual State-Space Model for Low-Light and Underwater Environments](https://doi.org/10.1117/12.3053998) | 2025 | Machine Learning from Challenging Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://doi.org/10.1109/lra.2025.3615532) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Person Pose Estimation Evaluation Using Optimal Transportation and Improved Pose Matching](https://doi.org/10.23919/mva65244.2025.11175085) | 2025 | 19th International Conference on Machine Vision and Applications (MVA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Privacy-Preserving Screening for Record Linkage](https://doi.org/10.1109/icde65448.2025.00280) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RepSFNet : A Single Fusion Network with Structural Reparameterization for Crowd Counting](https://doi.org/10.1109/avss65446.2025.11149882) | 2025 | IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Align Your Intents: Offline Imitation Learning via Optimal Transport](https://arxiv.org/abs/2402.13037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Optimal Transport for Efficient, Unsupervised Anomaly Detection on Industrial Data](https://doi.org/10.1109/bigdata62323.2024.10825081) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [P$^2$OT: Progressive Partial Optimal Transport for Deep Imbalanced Clustering](https://arxiv.org/abs/2401.09266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Reflected Schrödinger Bridge for Constrained Generative Modeling](https://arxiv.org/abs/2401.03228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SP$^2$OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering](https://arxiv.org/abs/2404.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Cross-Domain Image Retrieval via Prototypical Optimal Transport](https://arxiv.org/abs/2402.18411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Characterizing Out-of-Distribution Error via Optimal Transport](https://arxiv.org/abs/2305.15640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DAOT: Domain-Agnostically Aligned Optimal Transport for Domain-Adaptive Crowd Counting](https://doi.org/10.1145/3581783.3611793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decentralized Entropic Optimal Transport for Distributed Distribution Comparison](https://arxiv.org/abs/2301.12065) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling](https://arxiv.org/abs/2304.00917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-guided Entropic Neural Optimal Transport](https://arxiv.org/abs/2304.06094) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/abs/2302.00482) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel Class Discovery for Long-tailed Recognition](https://arxiv.org/abs/2308.02989) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [OTMatch: Improving Semi-Supervised Learning with Optimal Transport](https://arxiv.org/abs/2310.17455) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Recent Advances in Optimal Transport for Machine Learning](https://arxiv.org/abs/2306.16156) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Scalable Optimal Transport Methods in Machine Learning: A Contemporary Survey](https://doi.org/10.1109/tpami.2024.3379571) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Training-free Linear Image Inverses via Flows](https://arxiv.org/abs/2310.04432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem](https://arxiv.org/abs/2303.05978) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Diffusion Implicit Bridges for Image-to-Image Translation](https://arxiv.org/abs/2203.08382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Optimal Transport with General Cost Functionals](https://arxiv.org/abs/2205.15403) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering](https://arxiv.org/abs/2205.11506) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Mini-batch Optimal Transport via Partial Transportation](https://arxiv.org/abs/2108.09645) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Unbalanced minibatch Optimal Transport; applications to Domain Adaptation](https://arxiv.org/abs/2103.03606) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Open Set Domain Adaptation using Optimal Transport](https://arxiv.org/abs/2010.01045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Computational Optimal Transport](https://doi.org/10.1561/9781680835519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

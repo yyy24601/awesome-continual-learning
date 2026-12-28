@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Digital Skin, Digital Bias: Uncovering Tone-Based Biases in LLMs and Emoji Embeddings](https://doi.org/10.1145/3774904.3792508) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dilepton emission assists the search for the QCD critical point](https://doi.org/10.1103/nmsb-hw7w) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dimensionality-Aware Anomaly Detection in Learned Representations of Self-Supervised Speech Models](https://arxiv.org/abs/2605.02715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders](https://arxiv.org/abs/2608.23809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisCo: World Models with Discrete Camera Motion Control](https://arxiv.org/abs/2606.07967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discretizing Group-Convolutional Neural Networks for 3D Geometry in Feature Space](https://arxiv.org/abs/2605.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,7 +191,7 @@
 | [Optimal Spectral Algorithms for Correlated Two-view Models in High Dimensions](https://arxiv.org/abs/2605.19364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing IoT Intrusion Detection with Tabular Foundation Models for Smart City Forensics](https://arxiv.org/abs/2604.11394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification](https://arxiv.org/abs/2606.19838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](https://arxiv.org/abs/2612.37670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PALM: Physically-Anchored Latent-timescale Mamba for Stable Representations under Distribution Shift](https://arxiv.org/abs/2605.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of Multilingual Pretrained Speech Models Under Extreme Data Scarcity: A Systematic Scaling and Representation Stability Study](https://doi.org/10.3390/app162412211) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [PARASYMPATHETIC MODULATION AND SELF-REPORTED EXECUTIVE FUNCTION CHANGES FOLLOWING CENTERING PRAYER IN ADULTS WITH ADHD: A PRELIMINARY CASE STUDY REPORT](https://doi.org/10.30574/wjarr.2026.32.3.3065) | 2026 | World Journal of Advanced Research and Reviews | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Physics-Inspired Proactive Channel Sampling for Data Down Scaling in Wireless AI Model Training](https://arxiv.org/abs/2612.08665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pick, Don&#x27;t Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection](https://arxiv.org/abs/2611.36943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PILOT: Calibration-free online SSVEP decoding at unseen frequencies with population stimulus priors](https://doi.org/10.64898/2026.12.07.772147) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [Pixenta: AI-Powered Intent-Aware Screenshot Assistant for Transforming Screenshots into Intelligent Actions](https://doi.org/10.22214/ijraset.2026.85686) | 2026 | International Journal for Research in Applied Science and Engineering Technology | — | — | Metadata verified | metadata_api |
-| [PixRestore: Unified Image Restoration via Pixel Diffusion Transformer](https://arxiv.org/abs/2608.16793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [polyview: A Python package for multi-view machine learning](https://arxiv.org/abs/2610.06491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

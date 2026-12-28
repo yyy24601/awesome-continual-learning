@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Selective LoRA for Visual Tokens and Attention Heads](https://arxiv.org/abs/2512.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Semantic Communication based on Generative AI: A New Approach to Image Compression and Edge Optimization](https://arxiv.org/abs/2502.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Communication Unlearning: A Variational Information Bottleneck Approach for Backdoor Defense in Wireless Systems](https://doi.org/10.3390/fi18010017) | 2025 | Future Internet | — | — | Metadata verified | metadata_api |
 | [Semantic Feature Division Multiple Access for Digital Semantic Broadcast Channels](https://doi.org/10.1109/jiot.2025.3538764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Towards Tracing Trustworthiness Dynamics: Revisiting Pre-training Period of Large Language Models](https://arxiv.org/abs/2402.19465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Understanding Variants of Invariant Risk Minimization through the Lens of Calibration](https://arxiv.org/abs/2401.17541) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Turbo Equalization with Coarse Quantization using the Information Bottleneck Method](https://arxiv.org/abs/2409.09004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Source-Free Domain Adaptation](https://arxiv.org/abs/2403.07601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

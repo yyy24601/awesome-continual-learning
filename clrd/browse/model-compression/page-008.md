@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Mean Expected Calibration Error (SMECE): A Calibration Metric for Probabilistic Labels](https://arxiv.org/abs/2603.14092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Quantization: Model Compression Via Weight Coupling](https://arxiv.org/abs/2601.21219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Temporal Alignment Distillation for Camera-to-mmWave Radar Human Activity Recognition](https://arxiv.org/abs/2610.36637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](https://arxiv.org/abs/2607.00382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTexSZ: Heterogeneous Vision-Text Knowledge Distillation for EEG Seizure Detection](https://arxiv.org/abs/2608.21445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Volume LXV — Chip-65 C99 Ternary ML Engine (BitNet b1.58 + 2:4 Pruning + F_4409 Seal) &amp; Digital Solver 60D: Predictive Digital Meteorology](https://doi.org/10.5281/zenodo.25082382) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

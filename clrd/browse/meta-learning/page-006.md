@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs](https://arxiv.org/abs/2611.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No-Harm Physics-Informed Inverse Learning with Residual-Calibrated Uncertainty](https://arxiv.org/abs/2606.07153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NoiseRater: Meta-Learned Noise Valuation for Diffusion Model Training](https://arxiv.org/abs/2605.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonparametric heterogeneous causal mediation with orthogonal machine learning](https://arxiv.org/abs/2609.08097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TeachUp: Facilitating Early-Stage Teachers to Learn Instructional Strategies from Classroom Videos with Reflective Support](https://doi.org/10.1145/3830398.3830693) | 2026 | Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Temporal-Aligned Meta-Learning for Risk Management: A Stacking Approach for Multi-Source Credit Scoring](https://arxiv.org/abs/2601.07588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Meta-Adaptation with Self-Synthesis](https://arxiv.org/abs/2603.03524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

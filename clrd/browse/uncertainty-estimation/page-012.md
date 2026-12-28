@@ -4,9 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts](https://arxiv.org/abs/2605.02072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weighted Bayesian Conformal Prediction](https://arxiv.org/abs/2604.06464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains](https://arxiv.org/abs/2607.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weighted conformal prediction under covariate shift: process limits, estimated weights and efficiency](https://arxiv.org/abs/2611.20052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Aware Benchmark of Uncertainty and Feature-Space Detectors — Experimental Results and Reproducibility Materials](https://doi.org/10.6084/m9.figshare.35364391) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [What governs soil degradation of plant fibre composites? An explainable machine learning answer](https://doi.org/10.1016/j.matdes.2026.117887) | 2026 | Materials &amp; Design | — | — | Metadata verified | metadata_api |
+| [What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models](https://arxiv.org/abs/2605.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Can Learned Uncertainty Be Trusted? An Audit of Distributional Reinforcement Learning](https://arxiv.org/abs/2607.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes](https://doi.org/10.5281/zenodo.25652703) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Does Consensus Beat Voting? A Critical Analysis of Statistical Label Fusion in Medical Image Segmentation](https://arxiv.org/abs/2607.19402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination](https://arxiv.org/abs/2605.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Do We Need LLMs? A Diagnostic for Language-Driven Bandits](https://arxiv.org/abs/2604.05859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Environments Shift: Safe Planning with Generative Priors and Robust Conformal Prediction](https://arxiv.org/abs/2602.12616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Foundation Models Disagree: Representational Heterogeneity for Calibrated Uncertainty in Whole-Slide Image Classification](https://arxiv.org/abs/2611.26159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Is a Conformal Guarantee Fair? Auditing Silent Subgroup Under-Coverage in Alzheimer&#x27;s Disease Longitudinal Prediction](https://arxiv.org/abs/2608.04254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Is a Wearable ECG Signal Fit for Purpose? A Critical Review of Task-Specific Signal Quality and AI-Based Abstention](https://doi.org/10.3390/bios0004731180) | 2026 | Biosensors | — | — | Metadata verified | metadata_api |
 | [When Modalities Fail to Tango: Conformal Backdoor Detection in Multimodal Contrastive Learning](https://arxiv.org/abs/2608.04052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Personal Memory Has No Single Answer: Evaluating LLM Agents under Irreducible Conflict](https://arxiv.org/abs/2608.13921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Should a Language Model Trust Itself? Same-Model Self-Verification as a Conditional Confidence Signal](https://arxiv.org/abs/2605.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Should a Motor-Imagery BCI Act? Gating Commands with Conformal Prediction](https://doi.org/10.5281/zenodo.25668883) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Should an Automated Admissions Classifier Abstain? Distribution-Free Uncertainty Quantification via Split Conformal Prediction](https://doi.org/10.5281/zenodo.25298651) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When should a plant be measured? Phenology-guided adaptive sensing for breeding](https://doi.org/10.3389/fpls.2026.2010862) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
 | [When Should LLMs Be Less Specific? Selective Abstraction for Reliable Long-Form Text Generation](https://arxiv.org/abs/2602.11908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

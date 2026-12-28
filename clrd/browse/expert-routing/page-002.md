@@ -152,6 +152,7 @@
 | [Enhanced recommendation with hypergraph mixture of experts](https://doi.org/10.1016/j.eswa.2025.129333) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Enhancing mixture-of-experts model with prior knowledge for infrared and visible image fusion in complex degraded environments](https://doi.org/10.1016/j.eswa.2025.129844) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Enhancing Protein Structure Learning Using a Size-Guided Conditional Mixture-of-Experts](https://doi.org/10.1109/jbhi.2025.3607904) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [Federated Mixture‐of‐Experts and Large Language Models for Medical AI: A Survey](https://doi.org/10.1111/exsy.70544) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
 | [FM-LLM: A frequency-enhanced mixture-of-experts framework for adapting LLMs to time series forecasting](https://doi.org/10.1016/j.knosys.2026.115776) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GMGaze: MoE-Based Context-Aware Gaze Estimation with CLIP and Multiscale Transformer](https://doi.org/10.1016/j.knosys.2026.116120) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hetero-MedSAM: Lightweight medical image segmentation via heterogeneous mixture of experts and evolutionary pruning](https://doi.org/10.1016/j.patrec.2026.10.021) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Adaptive Context Matters: Towards Provable Multi-Modality Guidance for Super-Resolution](https://arxiv.org/abs/2605.10470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Dynamic Routing for Cross-Modal Gesture Understanding in Immersive Interaction](https://doi.org/10.3791/75534) | 2026 | Journal of Visualized Experiments | — | — | Metadata verified | metadata_api |
 | [Adaptive Inverted-Index Routing for Granular Mixtures-of-Experts](https://arxiv.org/abs/2605.04952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Knowledge Retrieval in Retrieval-Augmented Generation: Dynamic Routing Between Vector Search and Knowledge Graphs](https://doi.org/10.51244/ijrsi.2026.1311000131) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |

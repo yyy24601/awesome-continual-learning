@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking POS Tagging for the Tajik Language: A Comparative Study of Neural Architectures on the TajPersParallel Corpus](https://arxiv.org/abs/2605.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Between Gradient and Natural Gradient: A Continuum of LoRA Initializations](https://arxiv.org/abs/2607.26247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beware of the Batch Size: Hyperparameter Bias in Evaluating LoRA](https://arxiv.org/abs/2602.09492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Domain-Level Adaptation: Margin-Oriented Semantic-Appearance Interaction Correction for Personalized Federated Vision-Language Models](https://arxiv.org/abs/2610.01625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Development and Evaluation of a YOLO–CLIP Hybrid AI Framework for Real-Time Fire and Fall Detection: Implications for Shipyard and Marine Industrial Safety Monitoring](https://doi.org/10.3390/jmse0004673451) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Development and Preliminary Evaluation of a Domain-Specific Large Language Model for Tuberculosis Care in South Africa](https://arxiv.org/abs/2604.19776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing](https://arxiv.org/abs/2606.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection](https://arxiv.org/abs/2610.22929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

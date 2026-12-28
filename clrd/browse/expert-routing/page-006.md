@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FlatAttention: Dataflow and Fabric Collectives Co-Optimization for Large Attention-Based Model Inference on Tile-Based Accelerators](https://arxiv.org/abs/2604.02110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Routing via Uncertainty Decomposition](https://arxiv.org/abs/2605.07805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlexMoE: Learning One-for-All Multi-Budget Expert Pruning for Flexible MoE Deployment](https://arxiv.org/abs/2606.27866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexMoRE: A Flexible Mixture of Rank-heterogeneous Experts for Efficient Federatedly-trained Large Language Models](https://arxiv.org/abs/2602.08818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts](https://arxiv.org/abs/2612.19716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FL-MHSM: Spatially-adaptive Fusion and Ensemble Learning for Flood-Landslide Multi-Hazard Susceptibility Mapping at Regional Scale](https://doi.org/10.1109/jstars.2026.3743755) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -40,6 +43,7 @@
 | [From Static Firebase Based Site to Dynamic Next.js SSR Platform: Evolution of AureliaHealth](https://doi.org/10.5281/zenodo.25077121) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [From Urban Mobility to Epidemic Dynamics: A Mixture-of-Experts Framework with Preference Alignment for Policy Scenario Simulation](https://arxiv.org/abs/2608.20512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](https://arxiv.org/abs/2612.16993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FrontierShift: Adaptive Kernel Scheduling and GPU Frequency Control for Energy-Efficient Sparse LLM Training (Proposal)](https://doi.org/10.5281/zenodo.25686200) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Frugal Knowledge Graph Construction with Local LLMs: A Zero-Shot Pipeline, Self-Consistency and Wisdom of Artificial Crowds](https://arxiv.org/abs/2604.11104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Pipeline Inference Optimization for MiMo-V2.5 Series: Pushing Hybrid SWA Efficiency to the Limit](https://arxiv.org/abs/2607.13095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fuse-All MoE Inference Kernel with Load Balancing on TPUs](https://arxiv.org/abs/2611.17857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Improving Vectorized HD Map Construction With Decoder-level Mixture-of-experts](https://doi.org/10.5302/j.icros.2026.26.0287) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Incast-Free MoE Rate-Based Scheduling](https://arxiv.org/abs/2607.26340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incompressible Knowledge Probes: Estimating Black-Box LLM Parameter Counts via Factual Capacity](https://arxiv.org/abs/2604.24827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Indic-Task Gains and Regressions after Reinforcement Learning](https://arxiv.org/abs/2611.16228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Induced Correlation Mixture-of-Experts in Federated Fusion](https://arxiv.org/abs/2612.25509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Inference-Aware Congestion Control for Distributed MoE Inference](https://arxiv.org/abs/2611.32083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Neutron-Star Properties from Post-merger Gravitational-wave Spectra with Neural Networks](https://doi.org/10.1103/7tkj-bcjn) | 2026 | Physical Review D | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vision-TTT: Efficient and Expressive Visual Representation Learning with Test-Time Training](https://arxiv.org/abs/2603.00518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VISReg: Variance-Invariance-Sketching Regularization for JEPA training](https://arxiv.org/abs/2606.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction](https://arxiv.org/abs/2612.04844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VitaTouch: Property-Aware Vision-Tactile-Language Model for Robotic Quality Inspection in Manufacturing](https://arxiv.org/abs/2604.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Multi-Level Attention and Contrastive Learning for Enhanced Text Classification with an Optimized Transformer](https://arxiv.org/abs/2501.13467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Contrastive Representation Learning in Augmented Biomedical Knowledge Graphs](https://arxiv.org/abs/2501.01644) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuQ: Self-Supervised Music Representation Learning with Mel Residual Vector Quantization](https://arxiv.org/abs/2501.01108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -183,6 +183,7 @@
 | [Domain Generalization via Text-Anchored Information Bottleneck](https://arxiv.org/abs/2607.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization with Quantum Enhancement for Medical Image Classification: A Lightweight Approach for Cross-Center Deployment](https://arxiv.org/abs/2601.17862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalized Adaptive Semantic Communication for Collaborative Perception](https://doi.org/10.1109/iccc70295.2026.11680176) | 2026 | IEEE/CIC International Conference on Communications in China (ICCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain-Generalized Instance Segmentation Based on Appearance Domain Randomization and Shared-Prototype Boundary Auxiliary Supervision](https://doi.org/10.3390/s0004744922) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [Domain-Invariant Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2603.28555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRAFE: Domain-Robust Asymmetric Fusion of Heterogeneous Detection Transformers for Cross-City Fine-Grained Traffic Object Detection](https://arxiv.org/abs/2608.16632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning](https://doi.org/10.1145/3799902.3811114) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Efficient classical training of model-free quantum photonic reservoir](https://arxiv.org/abs/2604.12441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Continuous DEM Reconstruction under Limited Target-Resolution Supervision](https://arxiv.org/abs/2609.29864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Long-Horizon Learning for Learned Optimization](https://arxiv.org/abs/2607.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts](https://arxiv.org/abs/2610.06147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

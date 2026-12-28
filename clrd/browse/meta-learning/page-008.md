@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DiffCoord: Differentiable Coordination for Distributed Multi-Agent Trajectory Optimization](https://arxiv.org/abs/2509.01630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Directed-MAML: Meta Reinforcement Learning Algorithm with Task-directed Approximation](https://arxiv.org/abs/2510.00212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Quality-Diversity Algorithms via Meta-Black-Box Optimization](https://arxiv.org/abs/2502.02190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Meta-Learning Driven Lightweight Phase Shift Compression for IRS-Assisted Wireless Systems](https://doi.org/10.1109/globecom59602.2025.11432548) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning Driven Movable-Antenna-assisted Full-Duplex RSMA for Multi-User Communication: Performance and Optimization](https://arxiv.org/abs/2504.03982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning ecological priors from large language models explains human learning and decision making](https://arxiv.org/abs/2509.00116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-learning enhanced adaptive robot control strategy for automated PCB assembly](https://doi.org/10.1016/j.jmsy.2024.11.009) | 2025 | Journal of Manufacturing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

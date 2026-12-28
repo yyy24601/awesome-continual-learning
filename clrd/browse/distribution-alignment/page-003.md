@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Approximating Measures on Function Spaces: Transport and Truncation](https://arxiv.org/abs/2609.17802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximation and computation of the geodesic Sinkhorn distance](https://arxiv.org/abs/2610.02007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Provably Convergent and Practical Algorithm for Gromov--Wasserstein Optimal Transport](https://arxiv.org/abs/2605.04175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -80,6 +81,7 @@
 | [Barycentric Projections of Optimal Transport Plans on Riemannian Manifolds](https://arxiv.org/abs/2606.07926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bass martingales need not stretch](https://arxiv.org/abs/2611.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Batch-Size Phase Transitions in Minibatch Optimal Transport Flow Matching](https://doi.org/10.5281/zenodo.25629912) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Additive Regression Tree Copula Processes for Scalable Distributional Prediction](https://arxiv.org/abs/2601.04913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: Cross-Domain Co-Training of Generative Robot Policies via Best-Effort Adaptation](https://arxiv.org/abs/2605.08571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behavioral and Representational Evidence of Binomial Ordering Preferences in Large Language Models](https://arxiv.org/abs/2606.21645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +174,7 @@
 | [Chaos propagation in genetic algorithms: An optimal transport approach](https://doi.org/10.1112/blms.70333) | 2026 | Bulletin of the London Mathematical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterization of timelike curvature bounds via optimal transport](https://arxiv.org/abs/2612.06249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Heterogeneous Rates in Finite Mixture Estimation via Partial Optimal Transport](https://arxiv.org/abs/2609.16622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [chiba-ai-med/ImageRegistration-experiments3: Cross-modal spatial alignment benchmark (MSI vs ST) - paper code snapshot](https://doi.org/10.5281/zenodo.25587072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Choosing the basis to compare multivariate distributions: bases, copulas and optimal transport](https://arxiv.org/abs/2611.11004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChordEdit: One-Step Low-Energy Transport for Image Editing](https://arxiv.org/abs/2602.19083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChronoLens: Measuring Language Change Across Time, Languages, and Linguistic Levels](https://arxiv.org/abs/2608.03507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +200,7 @@
 | [CM-GAI: Continuum Mechanistic Generative Artificial Intelligence Theory for Data Dynamics](https://arxiv.org/abs/2601.20462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse geometry of metric measure spaces](https://arxiv.org/abs/2609.30700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse-Graining Optimal Transport for Rollout-Free Post-Training of Flow Matching](https://arxiv.org/abs/2610.41269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoCoFIP values of couplings for conditional flow matching, computed before the test flows were trained](https://doi.org/10.5281/zenodo.25684329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Code and Synthetic Benchmarks for: When Should Magnetic and Induced Polarization Images Be Coupled? Screening and Registration by Unbalanced Transport](https://doi.org/10.5281/zenodo.25658677) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodecMotion-OAD: Efficient Online Action Detection with Compressed-Domain Motion](https://arxiv.org/abs/2610.26915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COG: Confidence-aware Optimal Geometric Correspondence for Unsupervised Single-reference Novel Object Pose Estimation](https://arxiv.org/abs/2603.00493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CogniVerse: Revolutionizing Multi-Modal Retrieval-Augmented Generation with Cognitive Reflection and Geometric Reasoning](https://arxiv.org/abs/2605.29602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coherent Control in Phase Space: Steering Dynamics with Protocols Designed via Optimal Transport](https://arxiv.org/abs/2612.04004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Planning for UAV-UGV Teams under Operational Constraints via Masked Error-bounded Neuro-Symbolic Diffusion](https://arxiv.org/abs/2610.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport](https://arxiv.org/abs/2609.34899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

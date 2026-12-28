@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Ensembling Vision-Language Models for Chart Data Extraction](https://arxiv.org/abs/2605.27298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Organized Conformal Prediction: Reducing Regional Coverage Gaps with Unsupervised Group Discovery](https://arxiv.org/abs/2606.29403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Conformal Prediction with Equivariant Bootstrapping for Image Uncertainty Quantification](https://arxiv.org/abs/2605.18655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Laplace Approximation for Bayesian Uncertainty Quantification](https://arxiv.org/abs/2605.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning, Dialect Adaptation and Uncertainty-Aware Automatic Speech Recognition for Hausa Language: A Systematic Literature Review](https://doi.org/10.5281/zenodo.25625375) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Self-Supervised Uncertainty Estimation For Super-Resolution of Satellite Images](https://arxiv.org/abs/2603.14074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Self-Distillation for Language Model Uncertainty](https://arxiv.org/abs/2602.04577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SemHash-LLM: A Multi-Granularity Semantic Hashing Framework for Document Deduplication](https://doi.org/10.1109/caibda70336.2026.11621091) | 2026 | 6th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Semi-Dense Matching Uncertainty Is Not Just Local Confidence](https://arxiv.org/abs/2608.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction](https://arxiv.org/abs/2612.07719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensor-Adaptive Infrared Spectral Reconstruction with Plug-and-Play Diffusion Priors](https://arxiv.org/abs/2607.05636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction](https://arxiv.org/abs/2612.15174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,6 +158,7 @@
 | [The Origins of Stochasticity: Comprehensive Investigations on Uncertainty Quantification for Large Language Models](https://arxiv.org/abs/2606.22792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Price of Greenwashing: Algorithmic Verification and Market Discipline using Conformal Machine Learning](https://arxiv.org/abs/2610.02225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Price of Hard Coverage Constraints in Online Conformal Prediction](https://arxiv.org/abs/2611.22646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Price of Rolling Coverage in Online Conformal Prediction](https://doi.org/10.5281/zenodo.25699121) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Thermodynamic Screening of Pharmaceutical Routes for Strongly Exothermic Steps Using Machine Learning](https://arxiv.org/abs/2612.28550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Big Bang Nucleosynthesis in Joint Cosmological Analyses](https://arxiv.org/abs/2609.12065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The segmentation ceiling: why explicit left-ventricular masks do not improve learned ejection-fraction regression](https://arxiv.org/abs/2609.19730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,6 +169,7 @@
 | [Three Costs of Amortizing Gaussian Process Inference with Neural Processes](https://arxiv.org/abs/2605.21798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIDE: Token-Level Credit Assignment via Entropy-Gated Bounded Deviation](https://arxiv.org/abs/2605.03327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TILARA: Template-Independent Line-by-line Algorithm for Radial velocity Analysis. I. Description of the code and application on a Sun-like star](https://doi.org/10.1051/0004-6361/202558095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-causal feature referencing and cell-level conformal prediction for lithium-ion battery state-of-health estimation across datasets: Replication materials](https://doi.org/10.5281/zenodo.25640437) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Time-uniform conformal and PAC prediction](https://arxiv.org/abs/2602.06297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Time-Varying Model Averaging of Multi-layer Network Vector Autoregressions](https://arxiv.org/abs/2606.25292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tintin2310/biobert-evidence-calibration: v1.0.1](https://doi.org/10.5281/zenodo.25247039) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [TrAC: Trace-Conditioned Answer Consistency for Efficient Uncertainty Quantification in LLMs](https://arxiv.org/abs/2608.00422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trading Confidence: Comprehensive Uncertainty Estimation in Algorithmic Trading](https://arxiv.org/abs/2607.02864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training LLMs with Reinforcement Learning over Digital Twin Representations for Reasoning-Intensive Surgical VideoQA](https://arxiv.org/abs/2606.17279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory-Based Difficulty Scoring for Reliable Learning on Tabular Data](https://arxiv.org/abs/2605.24680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory Design and Budgeted Querying for Digital Twin Calibration](https://arxiv.org/abs/2608.08631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory-Level Physics-Informed Uncertainty Quantification](https://arxiv.org/abs/2612.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferable uncertainty-quantified AI for decision-grade microplastic monitoring](https://doi.org/10.21203/rs.3.rs-11381062/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Transformer-Accelerated Interpolated Data-Driven Reachability Analysis from Noisy Data](https://arxiv.org/abs/2604.02157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformer-Enhanced Data-Driven Output Reachability with Conformal Coverage Guarantees](https://arxiv.org/abs/2604.02173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transition-Based Digital Twin Modelling for Alzheimer&#x27;s Disease under Sparse Longitudinal Data](https://arxiv.org/abs/2606.09671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TREA-Net: A Transferable Residual Epidemiological Adaptation Network for Dengue Incidence Forecasting](https://arxiv.org/abs/2607.26854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRIAGE: Type-Routed Interventions via Aleatoric-Epistemic Gated Estimation in Robotic Manipulation and Adaptive Perception -- Don&#x27;t Treat All Uncertainty the Same](https://arxiv.org/abs/2603.08128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TriCal: Joint Risk-Controlled Calibration of Sampling and Prediction Sets for Open-Ended Language Generation](https://arxiv.org/abs/2612.11321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRIE: An Evaluation Framework for Stochastic PDE Surrogates](https://arxiv.org/abs/2607.00196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tri-LLM Cooperative Federated Zero-Shot Intrusion Detection with Semantic Disagreement and Trust-Aware Aggregation](https://arxiv.org/abs/2602.00219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TropMol v2.0 - Machine Learning Models (Caipora and Boitatá)](https://doi.org/10.5281/zenodo.25538988) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

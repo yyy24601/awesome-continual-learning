@@ -4,6 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enabling Validation for Robust Few-Shot Recognition](https://arxiv.org/abs/2506.04713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Encouraging Good Processes Without the Need for Good Answers: Reinforcement Learning for LLM Agent Planning](https://arxiv.org/abs/2508.19598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-end Deep Reinforcement Learning for Stochastic Multi-objective Optimization in C-VRPTW](https://arxiv.org/abs/2512.01518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Efficient Trajectory Control and Resource Allocation in Multi-UAV-assisted MEC via Deep Reinforcement Learning](https://arxiv.org/abs/2508.00261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Transfer and Data Collection from Batteryless Sensors in Low-altitude Wireless Networks](https://arxiv.org/abs/2507.07481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Data-driven Topology Design Methodology with Multi-level Mesh and Correlation-based Mutation for Stress-related Multi-objective Optimization](https://doi.org/10.1007/s00158-025-04029-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Evolutionary Multi-Objective Deep Reinforcement Learning for Reliable and Efficient Wireless Rechargeable Sensor Networks](https://arxiv.org/abs/2510.21127) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Ideal Objective Vector Estimation for Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2505.21903) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced SPS Velocity-adaptive Scheme: Access Fairness in 5G NR V2I Networks](https://arxiv.org/abs/2501.08037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Throughput and Seamless Handover Solutions for Urban 5G-Vehicle C-Band Integrated Satellite-Terrestrial Networks](https://doi.org/10.1109/tcomm.2025.3591162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Diffusion Model Stability for Image Restoration via Gradient Management](https://doi.org/10.1145/3746027.3754582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensuring Reliability via Hyperparameter Selection: Review and Advances](https://arxiv.org/abs/2502.04206) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Loss Functions for Graph Neural Networks: Towards Pretraining and Generalization](https://arxiv.org/abs/2506.14114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation of Multi- and Single-objective Learning Algorithms for Imbalanced Data](https://arxiv.org/abs/2511.12191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoIR: Towards All-in-One Image Restoration via Evolutionary Frequency Modulation](https://arxiv.org/abs/2512.05104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvolKV: Evolutionary KV Cache Compression for LLM Inference](https://arxiv.org/abs/2509.08315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoPS: Evolutionary Patch Selection for Whole Slide Image Analysis in Computational Pathology](https://arxiv.org/abs/2511.07560) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability and Continual Learning meet Federated Learning at the Network Edge](https://arxiv.org/abs/2504.08536) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring the fusion power plant design space: comparative analysis of positive and negative triangularity tokamaks through optimization](https://doi.org/10.1088/1741-4326/ae27e6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extended Factorization Machine Annealing for Rapid Discovery of Transparent Conducting Materials](https://arxiv.org/abs/2507.23160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fading the Digital Ink: A Universal Black-Box Attack Framework for 3DGS Watermarking Systems](https://arxiv.org/abs/2508.07263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAIR-MATCH: A Multi-Objective Framework for Bias Mitigation in Reciprocal Dating Recommendations](https://arxiv.org/abs/2507.01063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FairMT: Fairness for Heterogeneous Multi-Task Learning](https://arxiv.org/abs/2512.00469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness-Aware Insurance Pricing: A Multi-Objective Optimization Approach](https://arxiv.org/abs/2512.24747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software](https://arxiv.org/abs/2512.21348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fantastic Multi-Task Gradient Updates and How to Find Them In a Cone](https://arxiv.org/abs/2502.00217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and the Furious: Hot Starts in Pursuit-Evasion Games](https://arxiv.org/abs/2510.10830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fastest mixing reversible Markov chain on friendship graph: Trade-off between transition probabilities among friends and convergence rate](https://doi.org/10.1016/j.sysconle.2019.07.001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAST-Q: Fast-track Exploration with Adversarially Balanced State Representations for Counterfactual Action Estimation in Offline Reinforcement Learning](https://doi.org/10.1145/3701716.3715224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,30 +204,3 @@
 | [Offline Multi-Task Multi-Objective Data-Driven Evolutionary Algorithm with Language Surrogate Model and Implicit Q-Learning](https://arxiv.org/abs/2512.15149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Goal, Many Challenges: Robust Preference Optimization Amid Content-Aware and Multi-Source Noise](https://arxiv.org/abs/2503.12301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Iterative Self-Alignment for Radiology Report Generation](https://arxiv.org/abs/2505.11983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning-guided Learning Rate Adaptation via Gradient Alignment](https://arxiv.org/abs/2506.08419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Supportedness in Multi-Objective Combinatorial Optimization](https://arxiv.org/abs/2501.13842) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Distribution of Solutions for Crowding Distance on Linear Pareto Fronts of Two-Objective Optimization Problems](https://arxiv.org/abs/2504.17222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transmission Sequence Design with ISI Matching in Molecular Communication](https://arxiv.org/abs/2503.12647) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Beamforming for Joint Bistatic Positioning and Monostatic Sensing](https://arxiv.org/abs/2501.11392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Network Performance and Resource Allocation in HAPS-UAV Integrated Sensing and Communication Systems for 6G](https://arxiv.org/abs/2507.14310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Utility-Scale Solar Siting for Local Economic Benefits and Regional Decarbonization](https://doi.org/10.1016/j.enpol.2025.114834) | 2025 | Energy Policy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Orchestrating Human-AI Teams: The Manager Agent as a Unifying Research Challenge](https://arxiv.org/abs/2510.02557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OTPTO: Joint Product Selection and Inventory Optimization in Fresh E-commerce Front-End Warehouses](https://arxiv.org/abs/2505.23421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Over-the-Air Fair Federated Learning via Multi-Objective Optimization](https://arxiv.org/abs/2501.03392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parametric Pareto Set Learning for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2511.05815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pared: Model selection using multi-objective optimization](https://arxiv.org/abs/2505.21730) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto Continual Learning: Preference-Conditioned Learning and Adaption for Dynamic Stability-Plasticity Trade-off](https://arxiv.org/abs/2503.23390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParetoLens: A Visual Analytics Framework for Exploring Solution Sets of Multi-objective Evolutionary Algorithms](https://arxiv.org/abs/2501.02857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto Multi-Objective Alignment for Language Models](https://arxiv.org/abs/2508.07768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto-NRPA: A Novel Monte-Carlo Search Algorithm for Multi-Objective Optimization](https://doi.org/10.3233/faia251394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto Optimal Algorithmic Recourse in Multi-cost Function](https://arxiv.org/abs/2502.07214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto-optimality of Majoranas in hybrid platforms](https://arxiv.org/abs/2510.07406) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pareto sensitivity, most-changing sub-fronts, and knee solutions](https://arxiv.org/abs/2501.16993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PBench: Workload Synthesizer with Real Statistics for Cloud Analytics Benchmarking](https://arxiv.org/abs/2506.16379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEO: Improving Bi-Factorial Preference Alignment with Post-Training Policy Extrapolation](https://arxiv.org/abs/2503.01233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning-Driven Beamforming Optimization for Integrated Sensing and Communication Systems](https://arxiv.org/abs/2510.06709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Transcranial Electrical Stimulation: A Review of Computational Modeling and Optimization](https://arxiv.org/abs/2509.01192) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PHWSOA: A Pareto-based Hybrid Whale-Seagull Scheduling for Multi-Objective Tasks in Cloud Computing](https://arxiv.org/abs/2512.09568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Based Motion Imitation with Adversarial Differential Discriminators](https://doi.org/10.1145/3757377.3763819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Neural Networks in Electromagnetic and Nanophotonic Design](https://arxiv.org/abs/2505.03354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pinching-Antenna Systems-Assisted SWIPT: A Rate-Energy Trade-off Perspective](https://arxiv.org/abs/2511.22224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

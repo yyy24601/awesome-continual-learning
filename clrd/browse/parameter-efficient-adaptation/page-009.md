@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Synthetic Data Augmentation for Multi-Task Chinese Porcelain Classification: A Stable Diffusion Approach](https://arxiv.org/abs/2601.14791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System Report for CCL25-Eval Task 5: New Dataset and LoRA-Fine-Tuned Qwen2.5](https://arxiv.org/abs/2606.12392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabLoRA: Parameter-Efficient Low-Rank Ensemble Learning for Large-Scale Tabular Data](https://arxiv.org/abs/2607.10077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning](https://arxiv.org/abs/2605.15284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAG: Calibrating SAM3 for Universal Image Segmentation without Dense Supervision](https://arxiv.org/abs/2610.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA](https://doi.org/10.54254/2755-2721/2025.ast28253) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AG-SDM: Aquascape generation based on stable diffusion model with low-rank adaptation](https://doi.org/10.1002/cav.2252) | 2024 | Computer Animation and Virtual Worlds | — | — | Metadata verified | metadata_api |
-| [DGL: Dynamic Global-Local Prompt Tuning for Text-Video Retrieval](https://arxiv.org/abs/2401.10588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dynamic Adapter Meets Prompt Tuning: Parameter-Efficient Transfer Learning for Point Cloud Analysis](https://arxiv.org/abs/2403.01439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

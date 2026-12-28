@@ -49,6 +49,7 @@
 | [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining](https://arxiv.org/abs/2604.14198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mix Merge: Improving LLM Pre-Training by Merging Across Data Mixtures](https://arxiv.org/abs/2612.34421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mixture-Trained Merging for Unified Multi-Objective Models](https://arxiv.org/abs/2610.01238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [VC-Soup: Value-Consistency Guided Multi-Value Alignment for Large Language Models](https://arxiv.org/abs/2603.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video2Skill: From Streaming Experience to Reusable Embodied Skills](https://arxiv.org/abs/2609.36691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WARP: Weight-Space Analysis for Recovering Training Data Portfolios](https://arxiv.org/abs/2607.01686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

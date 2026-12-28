@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimistic Information Directed Sampling](https://arxiv.org/abs/2402.15411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimistic Regret Bounds for Online Learning in Adversarial Markov Decision Processes](https://arxiv.org/abs/2405.02188) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Age of Information in Internet of Vehicles Over Error-Prone Channels](https://arxiv.org/abs/2412.13204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oracle-Efficient Hybrid Online Learning with Unknown Distribution](https://arxiv.org/abs/2401.15520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Distribution Adaptation in Offline RL: Counterfactual Reasoning via Causal Normalizing Flows](https://arxiv.org/abs/2405.03892) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [packetLSTM: Dynamic LSTM Framework for Streaming Data with Varying Feature Space](https://arxiv.org/abs/2410.17394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter Estimation in Optimal Tolling for Traffic Networks Under the Markovian Traffic Equilibrium](https://arxiv.org/abs/2409.19765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-Based Contrastive Learning and Memory Consolidation for Online Unsupervised Continual Learning](https://arxiv.org/abs/2409.16391) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlanNetX: Learning an Efficient Neural Network Planner from MPC for Longitudinal Control](https://arxiv.org/abs/2404.18863) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polynomial Convergence of Bandit No-Regret Dynamics in Congestion Games](https://arxiv.org/abs/2401.09628) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Online Hyperparameter Optimization for Class-Incremental Learning](https://doi.org/10.1609/aaai.v37i7.26070) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning and Disambiguations of Partial Concept Classes](https://arxiv.org/abs/2303.17578) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning and Optimization for Queues with Unknown Demand Curve and Service Distribution](https://arxiv.org/abs/2303.03399) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning Based Mobile Robot Controller Adaptation for Slip Reduction](https://arxiv.org/abs/2301.13283) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning for Equilibrium Pricing in Markets under Incomplete Information](https://doi.org/10.1287/opre.2024.1051) | 2023 | Operations Research | — | — | Metadata verified | metadata_api |
-| [Online Learning for Incentive-Based Demand Response](https://arxiv.org/abs/2303.15617) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning for Scheduling MIP Heuristics](https://arxiv.org/abs/2304.03755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning for the Random Feature Model in the Student-Teacher Framework](https://arxiv.org/abs/2303.14083) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning Guided Curvature Approximation: A Quasi-Newton Method with Global Non-Asymptotic Superlinear Convergence](https://arxiv.org/abs/2302.08580) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning in a Creator Economy](https://arxiv.org/abs/2305.11381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

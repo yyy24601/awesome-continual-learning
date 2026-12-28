@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Source-Free Domain Adaptation](https://arxiv.org/abs/2403.07601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlearning Information Bottleneck: Machine Unlearning of Systematic Patterns and Biases](https://arxiv.org/abs/2405.14020) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Use-dependent Biases as Optimal Action under Information Bottleneck](https://arxiv.org/abs/2407.17793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VTrans: Accelerating Transformer Compression with Variational Information Bottleneck based Pruning](https://arxiv.org/abs/2406.05276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [On Benefits and Challenges of Conditional Interframe Video Coding in Light of Information Theory](https://arxiv.org/abs/2210.07737) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Information Bottleneck for Gaussian Processes](https://arxiv.org/abs/2208.10136) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Compression for Minimizing Classification Error Probability: an Information-Theoretic Approach](https://arxiv.org/abs/2211.02012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -56,6 +56,7 @@
 | [Supervise Relations, Not Answers: Relational State Identification for Spatial World Models](https://arxiv.org/abs/2611.41228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervision, Not Architecture: A Controlled Study of Transformer Backbones for Local Feature Learning](https://arxiv.org/abs/2611.36414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SUP-MCRL: Subject-aware Unified Pseudo-feature Coded Multimodal Contrastive Representation Learning for EEG Visual Decoding](https://arxiv.org/abs/2606.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supplementary materials for &#x27;A Deployable Single-Sensor Hazard Recognition Framework for Scaffold Construction via Ensemble Distillation&#x27;](https://doi.org/10.5281/zenodo.25664701) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning](https://arxiv.org/abs/2612.11472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SurgPhase: Time efficient pituitary tumor surgery phase recognition via an interactive web platform](https://arxiv.org/abs/2603.24897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surrogate‐Based Seismic Risk Assessment Leveraging Supervised Data‐Driven Feature Extraction for the Excitation Characterization](https://doi.org/10.1002/eqe.70342) | 2026 | Earthquake Engineering &amp; Structural Dynamics | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [UniD-Shift: Towards Unified Semantic Segmentation via Interpretable Share-Private Multimodal Decomposition](https://arxiv.org/abs/2605.07356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniDWM: Towards a Unified Driving World Model via Multifaceted Representation Learning](https://arxiv.org/abs/2602.01536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNIEGO: Proxies as Mediators for Unified Egocentric Video Representation Learning](https://arxiv.org/abs/2606.20559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uni-Encoder Meets Multi-Encoders: Representation Before Fusion for Brain Tumor Segmentation with Missing Modalities](https://arxiv.org/abs/2604.22177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

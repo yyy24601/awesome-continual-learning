@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Instance Discrimination for Link Prediction](https://arxiv.org/abs/2605.20257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance Segmentation and Fine-grained Classification for Urban Buildings with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning](https://arxiv.org/abs/2609.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstrAct: Towards Action-Centric Understanding in Instructional Videos](https://arxiv.org/abs/2604.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstructMixup: Instruction-Guided Salient Patch Editing for Robust Data Augmentation](https://arxiv.org/abs/2607.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MetaGEM: Bottom-Up Reconstruction of Genome-Scale Metabolic Networks via Deep Enzyme-Metabolite Anchoring](https://arxiv.org/abs/2605.14812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metamaterials that learn to change shape](https://doi.org/10.1038/s41567-026-03226-2) | 2026 | Nature Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metric-Aware Principal Component Analysis (MAPCA):A Unified Framework for Scale-Invariant Representation Learning](https://arxiv.org/abs/2604.14249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

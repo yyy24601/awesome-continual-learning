@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fluctuations of subgraph counts in exponential random graphs](https://arxiv.org/abs/2610.28078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fragility of Minimum-Variance Portfolios](https://arxiv.org/abs/2607.18624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Manipulation to Abstraction: The Impact of Flexible Decomposition on Numerical Competence in Primary School](https://arxiv.org/abs/2604.13190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional linear regression from sparse to dense designs: a pooling-ridge method and minimax optimality](https://doi.org/10.1214/26-aos2666) | 2026 | The Annals of Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters](https://arxiv.org/abs/2612.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond](https://arxiv.org/abs/2611.24228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [gamME: Semiparametric Generalized Additive Models with Measurement Error](https://doi.org/10.32614/cran.package.gamme) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging](https://arxiv.org/abs/2612.30663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -12,6 +17,7 @@
 | [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://doi.org/10.1175/aies-d-26-0013.1) | 2026 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARBOR: Honest Adaptive Risk‐Bounded Borrowing From Multiple Historical Controls in Clinical Trials](https://doi.org/10.1002/sim.70867) | 2026 | Statistics in Medicine | — | — | Metadata verified | metadata_api |
 | [Hedging market risk and uncertainty via a robust portfolio approach](https://arxiv.org/abs/2604.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heuristic Quality Coefficients for Interferometric Phase Linking](https://doi.org/10.1016/j.isprsjprs.2026.04.015) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Variational Kalman Filtering](https://arxiv.org/abs/2607.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,7 +45,7 @@
 | [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Conditional Maximum Likelihood Estimation of Beta Regression for Panel Data with Higher-Order Autoregressive Errors](https://doi.org/10.1080/27684520.2026.2772197) | 2026 | Research in Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Kernel Divergence-Maximizing Linear Projection for Supervised Dimensionality Reduction](https://arxiv.org/abs/2612.37145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kernel Divergence-Maximizing Linear Projection for Supervised Dimensionality Reduction](https://arxiv.org/abs/2612.37145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [KST07 — Dynamic Soft Constraints via the Khánh Invariant: λ(t), Softness Flow, the l = 3 Barrier, and an Application to Economics](https://doi.org/10.5281/zenodo.25265714) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Language as a Sensor: Calibrated Spatial Belief Estimation in 3D Scenes from Natural Language](https://arxiv.org/abs/2606.08666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Covariance Matrix Estimation by Penalized Log‐Det Heuristics](https://doi.org/10.1002/sam.70115) | 2026 | Statistical Analysis and Data Mining The ASA Data Science Journal | — | — | Metadata verified | metadata_api |
@@ -59,13 +65,14 @@
 | [MarketGANs: Multivariate financial time-series data augmentation using generative adversarial networks](https://arxiv.org/abs/2601.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Market Regime-Based Multi-Asset Portfolio Optimization Using Nested Clustered Optimization for Tactical Asset Allocation](https://arxiv.org/abs/2610.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Martingalized U-statistics-based sequential inference: a blessing of degeneracy](https://arxiv.org/abs/2611.00753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Massive-Scale Covariance Estimation for Array Processing](https://arxiv.org/abs/2612.29757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Massive-Scale Covariance Estimation for Array Processing](https://arxiv.org/abs/2612.29757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mean Spatial Frequency Decoupling for Learning-Based Uplink-to-Downlink Covariance Conversion in FDD Massive MIMO](https://arxiv.org/abs/2610.00596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate backlash in Twitter and Reddit archives: Lexical definitions, recorded responses and participant turnover](https://arxiv.org/abs/2610.07634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate credibility? Talk, emissions, and corporate debt composition](https://arxiv.org/abs/2611.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Median Radial Function: A Robust, Covariance-Free Framework and Applications](https://arxiv.org/abs/2605.13439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mens: Nonlinear shrinkage estimation in nonparanormal models for financial applications](https://arxiv.org/abs/2607.19825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes](https://arxiv.org/abs/2612.35086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [michelbierlaire/biogeme: Biogeme 3.3.6](https://doi.org/10.5281/zenodo.25601766) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes](https://arxiv.org/abs/2612.35086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints](https://arxiv.org/abs/2612.01712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces](https://hal.science/hal-05886156v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Mitigating Overconfidence in Nonlinear Kalman Filters via Covariance Recalibration](https://doi.org/10.1016/j.automatica.2026.113295) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -86,7 +93,7 @@
 | [NOTO2024: Research code for predictability and identifiability of postseismic deformation after the 2024 Noto Peninsula earthquake](https://doi.org/10.5281/zenodo.25285244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [On covariation estimation for multivariate continuous Itô semimartingales with noise in non-synchronous observation schemes](https://doi.org/10.1016/j.jmva.2013.05.002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Dominant Eigenvectors of Toeplitz Covariance Matrices](https://arxiv.org/abs/2612.41330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Dominant Eigenvectors of Toeplitz Covariance Matrices](https://arxiv.org/abs/2612.41330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On Eigenvector Statistics of Large-Dimensional Sample Covariance Matrices with Applications](https://arxiv.org/abs/2610.12928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Sided Product-Scale Upper Bounds for Nested Complex Wishart Extremes](https://arxiv.org/abs/2608.15137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Augmented Plug-in Inference for Multi-group Fair Prediction](https://arxiv.org/abs/2610.29099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +109,7 @@
 | [Optimal Covariance Estimates for Schrödinger Semigroups with White Noise in $d=1,2$](https://arxiv.org/abs/2607.17393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Covariance Estimation for Condition Number Loss in the Spiked model](https://doi.org/10.1016/j.ecosta.2024.04.004) | 2026 | Econometrics and Statistics | — | — | Metadata verified | metadata_api |
 | [Optimizing LQ45 Portfolio Allocation via Tuned Deep Sequence Forecasting and the Multi-Predator Hippopotamus Algorithm](https://doi.org/10.5281/zenodo.24784957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Oral Healthcare Needs and Dental Service Utilization in Patients with Chronic Kidney Disease: An Andersen-Informed Secondary Analysis with Contemporary Renal Function Reclassification](https://doi.org/10.20944/preprints202612.2573.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [Orthogonal inference for machine learning forecasts](https://arxiv.org/abs/2611.33187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outlier-robust Autocovariance Least Square Estimation via Iteratively Reweighted Least Square](https://arxiv.org/abs/2603.08158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outlier-robust nonsmooth stochastic optimization](https://doi.org/10.23952/jnva.10.2026.2.02) | 2026 | Journal of Nonlinear and Variational Analysis | — | — | Metadata verified | metadata_api |
@@ -116,6 +124,7 @@
 | [Physics-Constrained Dynamic Identification and Uncertainty Quantification for Underactuated Systems](https://doi.org/10.3390/robotics15120268) | 2026 | Robotics | — | — | Metadata verified | metadata_api |
 | [Physics-Informed Singular-Value Learning for Cross-Covariances Forecasting in Financial Markets](https://doi.org/10.1016/j.frl.2026.110602) | 2026 | Finance Research Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Portfolio Diversification Revisited: An Out-of-Sample Comparison of Twenty-One Strategies Across Asset Universes and Rebalancing Frequencies](https://doi.org/10.3390/math14213941) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
+| [PPNET software for design-based inference on network homophily and mixing](https://doi.org/10.5281/zenodo.25483796) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Precision-Aware Hierarchical Spectrum Search for Finite-Precision MUSIC DOA Estimation](https://arxiv.org/abs/2610.29059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting transcriptome-wide responses to genetic and chemical perturbations from a small gene panel](https://doi.org/10.64898/2026.12.01.770668) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Private Adaptive Covariance Estimation via Gaussian Graphical Models](https://arxiv.org/abs/2605.24295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,6 +134,7 @@
 | [Prospective Importance-based Cognitive Pilot Design for Semantic Sensing in ISAC Systems](https://arxiv.org/abs/2611.12082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Protein Language Models Fail To Capture Contact Predictions Under Invariant Relabeling](https://arxiv.org/abs/2611.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PULSE: A Personalized Early-Warning Framework for Detecting Loss of Ecological Resilience Following Antibiotic Perturbation](https://doi.org/10.6084/m9.figshare.34962097) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [Quadratic Variation Portfolio Optimization: The Value of Information Between Path Risk and Terminal Variance](https://doi.org/10.5281/zenodo.25696338) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [QuantNiti: An Explainable, Regime-Adaptive Multi-Factor Portfolio Intelligence System with Hierarchical Risk Parity and Discrete Execution for Retail Financial Markets](https://doi.org/10.55041/ijsrem69710) | 2026 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | — | — | Metadata verified | metadata_api |
 | [Quantum Algebraic Diversity: Single-Copy Density Matrix Estimation via Group-Structured Measurements](https://arxiv.org/abs/2604.03725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Assisted Optimal Rebalancing with Uncorrelated Asset Selection for Algorithmic Trading Walk-Forward QUBO Scheduling via QAOA](https://arxiv.org/abs/2603.16904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,7 +147,8 @@
 | [Refining Covariance Matrix Estimation in Stochastic Gradient Descent Through Bias Reduction](https://arxiv.org/abs/2604.21203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REG3A and SAA1 in acute myocardial infarction: integrated risk versus ventricular dysfunction](https://doi.org/10.1016/j.ijcha.2026.102063) | 2026 | IJC Heart &amp; Vasculature | — | — | Metadata verified | metadata_api |
 | [Regularized covariance estimation from partially observed interferometric data](https://arxiv.org/abs/2606.19065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Renewable sparse tensor-on-tensor regression with modewise subspace correction](https://arxiv.org/abs/2612.39497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Renewable sparse tensor-on-tensor regression with modewise subspace correction](https://arxiv.org/abs/2612.39497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Replicable Covariance Estimation under Relative Matrix Losses](https://doi.org/10.5281/zenodo.25617295) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Research on Improving Markowitz Portfolio Optimization](https://doi.org/10.54254/2754-1169/2026.38036) | 2026 | Advances in Economics Management and Political Sciences | — | — | Metadata verified | metadata_api |
 | [Resting-State EEG and WHOQOL-BREF Quality-of-Life Dataset: De-identified Recordings and Questionnaire Responses from 31 Adults (Version 2.0)](https://doi.org/10.6084/m9.figshare.34266555) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Riemannian Newton Methods with Statistical Inference](https://arxiv.org/abs/2611.00949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,15 +163,17 @@
 | [Robust Ultra-High-Dimensional Variable Selection With Correlated Structure Using Group Testing](https://arxiv.org/abs/2602.07258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoPoLL: Robust Panel of LLM Judges](https://arxiv.org/abs/2606.30931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SAKI-RoPE: Score-Aware Low-Rank Key Indexing with RoPE-Aware Covariance and Random-Matrix Noise Analysis](https://arxiv.org/abs/2608.03228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample rates for covariance estimation on the sphere](https://arxiv.org/abs/2612.37746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sample rates for covariance estimation on the sphere](https://arxiv.org/abs/2612.37746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Scalable composite likelihood inference for directed probit networks](https://arxiv.org/abs/2611.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Statistical Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2608.30845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Screening-Off Information and Conditional Risk in Portfolio Choice](https://arxiv.org/abs/2607.05320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Normalizing Denominators in Rational Covariance Estimators](https://arxiv.org/abs/2608.20223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shifting Efficient Frontiers in Contemporary Stock Markets: Evidence on the Time-Varying Mean–Variance Opportunity Set of the Indian Equity Market, 2005–2026](https://restitutionlawreview.co.uk/index.php/rlr/article/view/446) | 2026 | Restitution Law Review | — | — | Metadata verified | metadata_api |
+| [Short-Video Upward Comparison and Depressive Symptoms](https://doi.org/10.5281/zenodo.25469647) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Shrinkage Estimators for Mean and Covariance: Evidence on Portfolio Efficiency Across Market Dimensions](https://arxiv.org/abs/2601.20643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-pass Possibilistic Clustering with Damped Window Footprints](https://arxiv.org/abs/2603.06889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Somatic Symptom Burden in Irritable Bowel Syndrome: R Analysis Code](https://doi.org/10.5281/zenodo.25695947) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sparse Covariance Neural Networks](https://doi.org/10.1109/tsp.2026.3714283) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sparse Longitudinal Functional Principal Component Analysis for Episodic Ambulatory Behavioral Assessments](https://arxiv.org/abs/2606.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Separable Factor Analysis in the Complex Domain with an Application to Local Field Potential Data](https://arxiv.org/abs/2608.21551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +203,4 @@
 | [\textit{Euclid} preparation. Baryon acoustic oscillations extraction techniques: comparison and optimisation](https://doi.org/10.1051/0004-6361/202660781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Al-Sunni Constraint Linking the Hubble Ratio to the Radial Acceleration Relation (A Prospective Test with SN Athena and an Independent Galactic Sample)](https://doi.org/10.5281/zenodo.24277077) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Decision Geometry of Covariance Estimation for the Global Minimum-Variance Portfolio under Heavy Tails](https://arxiv.org/abs/2606.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Effects of Operational Complexity and Audit Delay on Audit Quality: The Moderating Role of Firm Size in Food and Beverage Companies Listed on the Indonesia Stock Exchange](https://doi.org/10.65310/4emayd97) | 2026 | International Journal of Economic and Business Research | — | — | Metadata verified | metadata_api |
-| [The Fundamental Structure of Risk: From Characteristics to Covariance](https://arxiv.org/abs/2607.24410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tight Bounds for Vertically Distributed Differentially Private Covariance Estimation via a Quasi-Gaussian Exponential Mechanism](https://arxiv.org/abs/2612.20070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Topics in Missing Data and Deep Learning Theory](https://doi.org/10.17863/cam.137371) | 2026 | Apollo (University of Cambridge) | — | — | Metadata verified | metadata_api |
-| [TorchDCM: A Unified PyTorch-Native Package for Discrete Choice Modeling](https://arxiv.org/abs/2608.19231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tractable Gaussian Phase Retrieval with Heavy Tails and Adversarial Corruption with Near-Linear Sample Complexity](https://arxiv.org/abs/2601.18245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Denoising of Low-Rank Plus Sparse Matrices under Ambient and Rank Growth](https://arxiv.org/abs/2601.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Point Dependent Wild Bootstrap for Weakly Dependent Estimating Equations](https://arxiv.org/abs/2609.32369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Step MV-DeepONet: Probabilistic Operator Learning for Uncertainty Propagation Driven by Random Input Fields](https://arxiv.org/abs/2608.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-centering as subset ANOVA: edge regression and higher-order theory](https://arxiv.org/abs/2608.01364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Covariance, Biased Spectrum: Sampling in Spectral Regularization](https://arxiv.org/abs/2612.35753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Quantification for the Fission Matrix Method: A Rigorous Mathematical Framework and Computationally Efficient Alternatives](https://arxiv.org/abs/2609.33161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding and Mitigating Dataset Corruption in LLM Steering](https://arxiv.org/abs/2603.03206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Economics of Diabetes: Economic Development, Urbanization, and Diabetes Prevalence in a Global Panel of Economies, 1990–2022](https://doi.org/10.65166/m57f6992) | 2026 | International Journal of Health &amp; Business Analytics | — | — | Metadata verified | metadata_api |

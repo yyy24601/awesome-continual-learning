@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Generalization for Semantic Segmentation: A Survey](https://arxiv.org/abs/2510.03540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization in-the-Wild: Disentangling Classification from Domain-Aware Representations](https://arxiv.org/abs/2508.21769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization of Pathological Image Segmentation by Patch-Level and WSI-Level Contrastive Learning](https://arxiv.org/abs/2508.07539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization through Attenuation of Domain-Specific Information](https://arxiv.org/abs/2504.06781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization Under Posterior Drift](https://arxiv.org/abs/2510.04441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization using Action Sequences for Egocentric Action Recognition](https://arxiv.org/abs/2506.17685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Leveraging Multilingual Training for Authorship Representation: Enhancing Generalization across Languages and Domains](https://arxiv.org/abs/2509.16531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging the Cross-Domain &amp; Cross-Linguistic Corpus for Low Resource NMT: A Case Study On Bhili-Hindi-English Parallel Corpus](https://arxiv.org/abs/2511.00486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Vision-Language Models for Visual Grounding and Analysis of Automotive UI](https://arxiv.org/abs/2505.05895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception](https://arxiv.org/abs/2512.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond](https://arxiv.org/abs/2503.10460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Light-Weight Cross-Modal Enhancement Method with Benchmark Construction for UAV-based Open-Vocabulary Object Detection](https://arxiv.org/abs/2509.06011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LIMO: Less is More for Reasoning](https://arxiv.org/abs/2502.03387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

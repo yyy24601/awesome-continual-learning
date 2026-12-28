@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SketchAnimator: Animate Sketch via Motion Customization of Text-to-Video Diffusion Models](https://doi.org/10.1109/vcip63160.2024.10849934) | 2024 | IEEE International Conference on Visual Communications and Image Processing (VCIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Solving the Clustering Reasoning Problems by Modeling a Deep-Learning-Based Probabilistic Model](https://arxiv.org/abs/2403.03173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOPHON: Non-Fine-Tunable Learning to Restrain Task Transferability For Pre-trained Models](https://doi.org/10.1109/sp54263.2024.00234) | 2024 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Squeezing Lemons with Hammers: An Evaluation of AutoML and Tabular Deep Learning for Data-Scarce Classification Applications](https://arxiv.org/abs/2405.07662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

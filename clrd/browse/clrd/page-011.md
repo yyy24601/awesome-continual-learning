@@ -4,6 +4,35 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Feature Learning and Global Variance-Driven Classifier Alignment for Long-Tail Class Incremental Learning](https://doi.org/10.1109/wacv57701.2024.00011) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sequential Editing for Lifelong Training of Speech Recognition Models](https://doi.org/10.21437/interspeech.2024-2027) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://doi.org/10.1109/wacv57701.2024.00173) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://doi.org/10.1109/iros58592.2024.10801543) | 2024 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [What Happens in Continued Pre-Training? Analysis of Self-Supervised Speech Models with Continued Pre-Training for Colloquial Finnish ASR](https://doi.org/10.21437/interspeech.2024-476) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Evolve: Enhancing Unsupervised Continual Learning With Multiple Experts](https://openaccess.thecvf.com/content/WACV2024/html/Yu_Evolve_Enhancing_Unsupervised_Continual_Learning_With_Multiple_Experts_WACV_2024_paper.html) | 2024 | WACV | — | A | Candidate | curated_label |
+| [InfoUCL: Learning Informative Representations for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10553275) | 2024 | TMM | A | — | Candidate | curated_label |
+| [Plasticity-Optimized Complementary Networks for Unsupervised Continual](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |
+| [Adapter-Based Extension of Multi-Speaker Text-to-Speech Model for New Speakers](https://doi.org/10.21437/interspeech.2023-2313) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Adapter Incremental Continual Learning of Efficient Audio Spectrogram Transformers](https://doi.org/10.21437/interspeech.2023-1189) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [An Investigation of the Combination of Rehearsal and Knowledge Distillation in Continual Learning for Spoken Language Understanding](https://doi.org/10.21437/interspeech.2023-198) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Class-incremental continual learning into the extended derverse](https://doi.org/10.1109/tpami.2022.3206549) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
+| [CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-503) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Complementary Calibration: Boosting General Continual Learning with Collaborative Distillation and Self-Supervision](https://doi.org/10.1109/tip.2022.3230457) | 2023 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
+| [CoReS: Compatible Representations via Stationarity](https://doi.org/10.1109/tpami.2023.3259542) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
+| [DeCoR: Defy Knowledge Forgetting by Predicting Earlier Audio Codes](https://doi.org/10.21437/interspeech.2023-2297) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement](https://doi.org/10.21437/interspeech.2023-613) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Few-Shot Class-incremental Audio Classification Using Adaptively-refined Prototypes](https://doi.org/10.21437/interspeech.2023-1380) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Few-Shot Class-incremental Audio Classification Using Stochastic Classifier](https://doi.org/10.21437/interspeech.2023-1610) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks](https://doi.org/10.1109/tpami.2022.3200865) | 2023 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Prototype Networks for Continual Graph Representation Learning](https://doi.org/10.1109/tpami.2022.3186909) | 2023 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Inherit with Distillation and Evolve with Contrast: Exploring Class Incremental Semantic Segmentation Without Exemplar Memory](https://doi.org/10.1109/tpami.2023.3273574) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
+| [L2R: Lifelong Learning for First-stage Retrieval with Backward-Compatible Representations](https://arxiv.org/abs/2308.11512) | 2023 | CIKM | B | A | Metadata verified | curated_label |
+| [Mitigating Catastrophic Forgetting for Few-Shot Spoken Word Classification Through Meta-Learning](https://doi.org/10.21437/interspeech.2023-385) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Multi-label Classification via Adaptive Resonance Theory-based Clustering](https://doi.org/10.1109/tpami.2022.3230414) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Online Continual Learning in Keyword Spotting for Low-Resource Devices via Pooling High-Order Temporal Statistics](https://doi.org/10.21437/interspeech.2023-90) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Rehearsal-Free Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-788) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Revisiting Distillation for Continual Learning on Visual Question Localized-Answering in Robotic Surgery](https://arxiv.org/abs/2307.12045) | 2023 | MICCAI | B | A | Metadata verified | curated_label |
 | [ROAD: The ROad event Awareness Dataset for Autonomous Driving](https://doi.org/10.1109/tpami.2022.3150906) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Sequence-Level Knowledge Distillation for Class-Incremental End-to-End Spoken Language Understanding](https://doi.org/10.21437/interspeech.2023-242) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -81,6 +110,7 @@
 | [Overcoming Catastrophic Forgetting During Domain Adaptation of Neural Machine Translation](https://www.aclweb.org/anthology/N19-1209) | 2019 | NAACL | B | A | Candidate | curated_label |
 | [Adaptive Correlation Filters with Long-Term and Short-Term Memory for Object Tracking](https://doi.org/10.1007/s11263-018-1076-4) | 2018 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [A Functional Regression approach to Facial Landmark Tracking](https://doi.org/10.1109/tpami.2017.2745568) | 2018 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Extreme Value Machine](https://doi.org/10.1109/tpami.2017.2707495) | 2018 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Exemplar-Supported Generative Reproduction for Class Incremental Learning](https://ieeexplore.ieee.org/document/9034001) | 2018 | BMVC | C | A | Candidate | curated_label |
 | [Diffusion-Based Adaptive Distributed Detection: Steady-State Performance in the Slow Adaptation Regime](https://doi.org/10.1109/tit.2016.2580665) | 2016 | IEEE Transactions on Information Theory | A | — | Metadata verified | metadata_api |
 | [ATLAS: Adaptive Topology- and Load-Aware Scheduling](https://doi.org/10.1109/tmc.2013.2296040) | 2014 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
@@ -111,7 +141,7 @@
 | [Confusion distillation for Continual Self-Supervised Learning](https://doi.org/10.1016/j.patcog.2026.114071) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Continual face forgery detection based on relation-aware spatial-frequency interaction aggregation and contrastive learning](https://doi.org/10.1016/j.patcog.2025.112456) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Continual Graph Learning: A Survey](https://doi.org/10.1016/j.patcog.2026.113600) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
-| [Continual Learning with Vision-Language Models via Semantic-Geometry Preservation](https://doi.org/10.1109/tcsvt.2026.3723096) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Learning with Vision-Language Models via Semantic-Geometry Preservation](https://doi.org/10.1109/tcsvt.2026.3723096) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Conflict | metadata_api |
 | [CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation](https://doi.org/10.1109/ijcnn69854.2026.11729562) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Incremental Image Classification via Domain-Specific Prototypes and Contrastive Learning](https://openreview.net/forum?id=XCRPgtoGmS) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | curated_label |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -174,33 +204,3 @@
 | [CL-BioGAN: Biologically-Inspired Cross-Domain Continual Learning for Hyperspectral Anomaly Detection](https://doi.org/10.1109/tgrs.2025.3561174) | 2025 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | metadata_api |
 | [Context selectivity with dynamic availability enables lifelong continual learning](https://doi.org/10.1016/j.neunet.2025.107728) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Learning in the Presence of Repetition](https://doi.org/10.1016/j.neunet.2024.106920) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Continual learning of conjugated visual representations through higher-order motion flows](https://arxiv.org/abs/2409.11441) | 2025 | Neural Networks | B | — | Metadata verified | curated_label |
-| [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://arxiv.org/abs/2501.04217) | 2025 | ICASSP | B | — | Metadata verified | curated_label |
-| [Continual Unsupervised Domain Adaptation for Audio Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10890538) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Continuously Learning New Words in Automatic Speech Recognition](https://doi.org/10.1109/icassp49660.2025.10889216) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning](https://doi.org/10.1109/tcsvt.2025.3529423) | 2025 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CPT-Boosted Wav2vec2.0: Towards Noise Robust Speech Recognition for Classroom Environments](https://doi.org/10.1109/icassp49660.2025.10890830) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Dark Experience for Incremental Keyword Spotting](https://doi.org/10.1109/icassp49660.2025.10890228) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Deep progressive reinforcement learning-based flexible resource scheduling framework for IRS and UAV-assisted MEC system](https://doi.org/10.1109/tnnls.2023.3341067) | 2025 | TNNLS | B | — | Metadata verified | metadata_api |
-| [Domain-Incremental Learning for Audio Classification](https://doi.org/10.1109/icassp49660.2025.10890481) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Enhancing Consistency and Mitigating Bias: A Data Replay Approach for Incremental Learning](https://doi.org/10.1016/j.neunet.2024.107053) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Explainable federated class incremental learning for Encrypted Network Traffic classification](https://doi.org/10.1016/j.comnet.2025.111448) | 2025 | Computer Networks | B | — | Metadata verified | metadata_api |
-| [FedCTTA: A Collaborative Approach to Continual Test-Time Adaptation in Federated Learning](https://doi.org/10.1109/ijcnn64981.2025.11228519) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot Keyword-incremental Learning Using Compositional Information](https://doi.org/10.1109/icassp49660.2025.10889790) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10889357) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Improving Forward Compatibility in Class Incremental Learning by Increasing Representation Rank and Feature Richness](https://doi.org/10.1016/j.neunet.2024.106969) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Personalized Federated Class-Incremental Learning through Critical Parameter Transfer](https://doi.org/10.1109/icassp49660.2025.10887681) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [PKI: Prior Knowledge-Infused Neural Network for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neunet.2025.107724) | 2025 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SacFL: Self-Adaptive Federated Continual Learning for Resource-Constrained End Devices](https://doi.org/10.1109/tnnls.2025.3565827) | 2025 | TNNLS | B | — | Metadata verified | metadata_api |
-| [Sparse personalized federated class-incremental learning](https://doi.org/10.1016/j.ins.2025.121992) | 2025 | Information Sciences | B | — | Metadata verified | metadata_api |
-| [UCIL: An Unsupervised Class Incremental Learning Approach for Sound Event Detection](https://doi.org/10.1109/icassp49660.2025.10887631) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [What Affects the Performance of Fake Audio Detection? Analyzing Factors in a Continual Learning Setting](https://doi.org/10.1109/icassp49660.2025.10888114) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
-| [CoLeCLIP: Continual Learning of CLIP with Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/10950105/) | 2025 | TNNLS | B | — | Candidate | curated_label |
-| [Knowledge Refinement for Unsupervised Lifelong Person Re-Identification](https://ieeexplore.ieee.org/document/11084498) | 2025 | ICIP | C | B | Candidate | curated_label |
-| [Multi-Prototype Grouping for Continual Learning in Visual Question Answering](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10890400) | 2025 | ICASSP | B | — | Candidate | curated_label |
-| [Adversarially Diversified Rehearsal Memory (ADRM): Mitigating Memory Overfitting Challenge in Continual Learning](https://doi.org/10.1109/ijcnn60899.2024.10649925) | 2024 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Self-Organizing Clustering System for Unsupervised Distribution Shift Detection](https://doi.org/10.1109/ijcnn60899.2024.10650314) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
-| [A Survey on Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neunet.2023.10.039) | 2024 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Class-Incremental Learning for Multi-Label Audio Classification](https://doi.org/10.1109/icassp48485.2024.10447952) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Continual Action Assessment via Task-Consistent Score-Discriminative Feature Distribution Modeling](https://doi.org/10.1109/tcsvt.2024.3396692) | 2024 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | metadata_api |

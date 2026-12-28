@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Almost sharp covariance and Wishart-type matrix estimation](https://arxiv.org/abs/2307.09190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of wall-modelled particle/mesh PDF methods for turbulent parietal flows](https://doi.org/10.1515/mcma-2023-2017) | 2023 | Monte Carlo Methods and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Parameter-Free Two-Bit Covariance Estimator with Improved Operator Norm Error Rate](https://arxiv.org/abs/2308.16059) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Application of fused graphical lasso to statistical inference for multiple sparse precision matrices](https://arxiv.org/abs/2303.01326) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Simple Method for Predicting Covariance Matrices of Financial Returns](https://arxiv.org/abs/2305.19484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Covariance Estimation for Multi-group Matrix-variate Data](https://arxiv.org/abs/2302.09211) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Better and Simpler Lower Bounds for Differentially Private Statistical Estimation](https://arxiv.org/abs/2310.06289) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Catoni: Sharper Rates for Heavy-Tailed and Robust Mean Estimation](https://arxiv.org/abs/2311.13010) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal inference in network experiments: regression-based analysis and design-based properties](https://arxiv.org/abs/2309.07476) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustered Policy Decision Ranking](https://arxiv.org/abs/2311.12970) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Bearing Estimation Using Set Membership Methods](https://arxiv.org/abs/2304.07996) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combined Invariant Subspace \&amp; Frequency-Domain Subspace Method for Identification of Discrete-Time MIMO Linear Systems](https://doi.org/10.1016/j.sysconle.2023.105641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Concentration inequalities for high-dimensional linear processes with dependent innovations](https://arxiv.org/abs/2307.12395) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-trading networks for modeling dynamic interdependency structures and estimating high-dimensional covariances in US equity markets](https://arxiv.org/abs/2302.09382) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence](https://arxiv.org/abs/2305.12981) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance estimation using h-statistics in Monte Carlo and multilevel Monte Carlo methods](https://arxiv.org/abs/2311.01336) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Operator Estimation: Sparsity, Lengthscale, and Ensemble Kalman Filters](https://arxiv.org/abs/2310.16933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAC: Detector-Agnostic Spatial Covariances for Deep Local Features](https://arxiv.org/abs/2305.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Estimation, Tracking, and System Identification of Deterministic and Stochastic Optical Spot Dynamics](https://doi.org/10.1364/oe.486642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Unbiased Statistical Estimation and Valid Confidence Intervals Under Differential Privacy](https://doi.org/10.5705/ss.202022.0276) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wild Bootstrap for Instrumental Variables Regressions with Weak and Few Clusters](https://arxiv.org/abs/2108.13707) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Approach to Spherical Factor Analysis for Binary Data](https://arxiv.org/abs/2008.05109) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A functional-data approach to the Argo data](https://arxiv.org/abs/2006.05020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Lepskiĭ-type stopping rule for the covariance estimation of multi-dimensional Lévy processes](https://arxiv.org/abs/2011.12697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Riemannian Framework for Low-Rank Structured Elliptical Models](https://arxiv.org/abs/2001.01141) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Stochastic Covariance Shrinkage Approach in Ensemble Transform Kalman Filtering](https://arxiv.org/abs/2003.00354) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Combinatorial Multi-Study Factor Analysis](https://arxiv.org/abs/2007.12616) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian nonstationary and nonparametric covariance estimation for large spatial data](https://arxiv.org/abs/2012.05967) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Resilient High-Dimensional Federated Learning](https://arxiv.org/abs/2006.13041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data](https://arxiv.org/abs/2005.07866) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Channel covariance estimation in multiuser massive MIMO systems with an approach based on infinite dimensional Hilbert spaces](https://arxiv.org/abs/2006.07007) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraints on primordial non-Gaussianity using multitracer technique for skew spectrum](https://doi.org/10.3847/1538-4357/abc420) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance Estimation for Matrix-valued Data](https://arxiv.org/abs/2004.05281) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance estimation with nonnegative partial correlations](https://arxiv.org/abs/2007.15252) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Networks for Direction-of-Arrival Estimation in Low SNR](https://doi.org/10.1109/tsp.2021.3089927) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing Differentially Private Estimators in High Dimensions](https://arxiv.org/abs/2006.01944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Noise Covariance Matrices Estimation in Sensor Networks](https://arxiv.org/abs/2003.14022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Does jackknife scale really matter for accurate large-scale structure covariances?](https://doi.org/10.1093/mnras/stab1720) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

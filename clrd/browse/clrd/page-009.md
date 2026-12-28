@@ -4,6 +4,34 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous Meta-Learning without Tasks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/cc3f5463bc4d26bc38eadc8bcffbc654-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Coresets via bilevel optimization for continual learning and streaming](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aa2a77371374094fe9e0bc1de3f94ed9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dark experience for general continual learning: a strong, simple baseline](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b704ea2c39778f07c617f6b7ce480e9e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dataset Condensation with Gradient Matching](https://arxiv.org/abs/2006.05929) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Deep Reinforcement and InfoMax Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/26588e932c7ccfa1df309280702fe1b5-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | EMNLP | B | A&#42; | Metadata verified | curated_label |
+| [Don&#x27;t Stop Pretraining: Adapt Language Models to Domains and Tasks](https://arxiv.org/abs/2004.10964) | 2020 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion](https://arxiv.org/abs/1912.08795) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Eec: Learning to encode and regenerate images for continual learning](https://arxiv.org/abs/2101.04904) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Efficient continual learning with modular networks and task-driven priors](https://arxiv.org/abs/2012.12631) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [ERNIE 2.0: A Continual Pre-Training Framework for Language Understanding](https://doi.org/10.1609/aaai.v34i05.6428) | 2020 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2004.10956) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Firefly Neural Architecture Descent: a General Approach for Growing Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/fdbe012e2e11314b96402b32c0df26b7-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Gan memory with no forgetting](https://proceedings.neurips.cc/paper_files/paper/2020/hash/bf201d5407a6509fa536afc4b380577e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Gaussian Gated Linear Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c0356641f421b381e475776b602a5da8-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Generalized variational continual learning](https://arxiv.org/abs/2011.12328) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Generative Continual Concept Learning](https://arxiv.org/abs/1906.03744) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Graph-Based Continual Learning](https://arxiv.org/abs/2007.04813) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Imbalanced Continual Learning with Partitioning Reservoir Sampling](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1912_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Improved Schemes for Episodic Memory-based Lifelong Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0b5e29aa1acf8bdc5d8935d7036fa4f5-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Improving Optical Flow on a Pyramid Level](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6440_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incorporating BERT into Parallel Sequence Decoding with Adapters](https://proceedings.neurips.cc/paper_files/paper/2020/hash/7a6a74cbe87bc60030a4bd041dd47b78-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental Few-Shot Object Detection](https://arxiv.org/abs/2003.04668) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Incremental Learning In Online Scenario](https://arxiv.org/abs/2003.13191) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Incremental Meta-Learning via Indirect Discriminant Alignment](https://arxiv.org/abs/2002.04162) | 2020 | ECCV | B | A&#42; | Metadata verified | curated_label |
+| [itaml: An incremental task-agnostic meta-learning approach](https://arxiv.org/abs/2003.11652) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [La-MAML: Look-ahead Meta Learning for Continual Learning](https://arxiv.org/abs/2007.13904) | 2020 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
+| [LAMOL: LAnguage MOdeling for Lifelong Language Learning](https://arxiv.org/abs/1909.03329) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from the Past: Continual Meta-Learning with Bayesian Graph Neural Networks](https://doi.org/10.1609/aaai.v34i04.5942) | 2020 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Learning latent representations across multiple data domains using lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Learning to Incentivize Other Learning Agents](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ad7ed5d47b9baceb12045a929e7e2f66-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -176,31 +204,3 @@
 | [Adaptive Skills, Adaptive Partitions (ASAP)](https://proceedings.neurips.cc/paper_files/paper/2016/hash/98d6f58ab0dafbb86b083a001561bb34-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Boosting Convolutional Neural Network for Facial Action Unit Recognition](https://proceedings.neurips.cc/paper_files/paper/2016/hash/d09bf41544a3365a46c9077ebb5e35c3-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Net2Net: Accelerating Learning via Knowledge Transfer](https://arxiv.org/abs/1511.05641) | 2016 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Progressive neural networks](https://arxiv.org/abs/1606.04671) | 2016 | ICML | A | A&#42; | Conflict | curated_label |
-| Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
-| [Lifelong-RL: Lifelong Relaxation Labeling for Separating Entities and Aspects in Opinion Targets.](http://www.ncbi.nlm.nih.gov/pubmed/29756130) | 2016 | EMNLP | B | A&#42; | Candidate | curated_label |
-| Using Task Features for Zero-Shot Knowledge Transfer in Lifelong Learning | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
-| [A PAC-Bayesian Bound for Lifelong Learning](https://arxiv.org/abs/1311.2838) | 2014 | ICML | A | A&#42; | Metadata verified | curated_label |
-| Error-driven incremental learning in deep convolutional neural network for large-scale image classification | 2014 | ACM MM | A | A&#42; | Candidate | curated_label |
-| [Active task selection for lifelong machine learning](https://doi.org/10.1609/aaai.v27i1.8684) | 2013 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Revisiting natural gradient for deep networks](https://arxiv.org/abs/1301.3584) | 2013 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Compete to Compute](http://papers.nips.cc/paper/5059-compete-to-compute.pdf) | 2013 | NeurIPS | A | A&#42; | Candidate | curated_label |
-| [ELLA: An Efficient Lifelong Learning Algorithm](http://proceedings.mlr.press/v28/ruvolo13.html) | 2013 | ICML | A | A&#42; | Candidate | curated_label |
-| Lifelong machine learning systems: Beyond learning algorithms | 2013 | AAAI | A | A&#42; | Candidate | curated_label |
-| Recurrent transition hierarchies for continual learning: A general overview | 2011 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Toward an Architecture for Never-Ending Language Learning](https://www.aaai.org/ocs/index.php/AAAI/AAAI10/paper/view/1879) | 2010 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Is Learning The N-Th Thing Any Easier Than Learning The First?](http://papers.nips.cc/paper/1034-is-learning-the-n-th-thing-any-easier-than-learning-the-first.pdf) | 1996 | NeurIPS | A | A&#42; | Candidate | curated_label |
-| [Explanation-Based Neural Network Learning for Robot Control](https://papers.nips.cc/paper/614-explanation-based-neural-network-learning-for-robot-control.pdf) | 1993 | NeurIPS | A | A&#42; | Candidate | curated_label |
-| AdaNet: Adaptive Structural Learning of Artificial Neural Networks | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| [AndroidControl-CL / Android-CL Benchmark](https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
-| [&#96;BiC&#96;: Large Scale Incremental Learning. CVPR2019](https://arxiv.org/abs/1905.13260) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| [&#91;&#42;&#42;CVPR&#x27;21 Workshop&#42;&#42;&#93; Continual learning in cross-modal retrieval](https://openaccess.thecvf.com/content/CVPR2021W/CLVision/Papers/Wang_Continual_Learning_in_Cross-Modal_Retrieval_CVPRW_2021_Paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
-| Deep Reinforcement Learning amidst Continual Structured Non-Stationarity | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| [&#96;DER&#96;: DER: Dynamically Expandable Representation for Class Incremental Learning. CVPR2021](https://arxiv.org/abs/2103.16788) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| Discrete Key-Value Bottleneck | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Distribution-aware Knowledge Prototyping for Non-exemplar Lifelong Person Re-identification | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Dynamic Regret of Policy Optimization in Non-stationary Environments | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| Efficient Test-Time Model Adaptation without Forgetting | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Exploring Orthogonality in Open World Object Detection | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Factored Adaptation for Non-Stationary Reinforcement Learning | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |

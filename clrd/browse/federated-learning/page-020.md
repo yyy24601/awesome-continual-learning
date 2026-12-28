@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CRFL: Certifiably Robust Federated Learning against Backdoor Attacks. ICML 2021](https://arxiv.org/abs/2106.08283) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cronus: Robust and Heterogeneous Collaborative Learning with Black-Box Knowledge Transfer. 2019-12-24](https://arxiv.org/abs/1912.11279) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dancing in the Dark: Private Multi-Party Machine Learning in an Untrusted Setting. 2018-11-23](https://arxiv.org/abs/1811.09712) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Data Poisoning Attacks on Federated Machine Learning. 2020-04-19](https://arxiv.org/abs/2004.10020) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DBA: Distributed Backdoor Attacks against Federated Learning. ICLR 2020](https://openreview.net/pdf?id=rkgyS0VFvr) | Unknown | Unknown | — | — | Candidate | — |
+| [Decentralized Bayesian Learning over Graphs. 2019-05](https://arxiv.org/abs/1905.10466) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decentralized Differentially Private Segmentation with PATE. 2020-04](https://arxiv.org/abs/2004.06567) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decentralized Differentially Private Segmentation with PATE. MICCAI 2020 Under Review. 2020-04](https://arxiv.org/abs/2004.06567) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decentralized Policy-Based Private Analytics. 2020-03-14](https://arxiv.org/abs/2003.06612) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training. ICLR 2018. 2017-12-05](https://arxiv.org/abs/1712.01887) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Deep Models Under the GAN: Information Leakage from Collaborative Deep Learning. ACM CCS 2017. 2017-02-14](https://arxiv.org/abs/1702.07464) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Device Heterogeneity in Federated Learning: A Superquantile Approach. 2020-02](https://arxiv.org/abs/2002.11223) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentially Private AirComp Federated Learning with Power Adaptation Harnessing Receiver Noise. 2020-04](https://arxiv.org/abs/2004.06337) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentially Private Federated Learning: A Client Level Perspective. NIPS 2017 Workshop](https://arxiv.org/abs/1712.07557) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentially Private Federated Learning for Resource-Constrained Internet of Things. 2020-03](https://arxiv.org/abs/2003.12705) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentially-private Federated Neural Architecture Search. 2020-06](https://arxiv.org/abs/2006.10559) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentially Private Federated Variational Inference. NeurIPS 2019 FL Workshop. 2019-11-24](https://arxiv.org/abs/1911.10563) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Discrete-Time Cox Models](https://arxiv.org/abs/2006.08997) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) Distributed Differentially Private Averaging with Improved Utility and Robustness to Malicious Parties. 2020-06-12](https://arxiv.org/abs/2006.07218) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Distributed Dual Coordinate Ascent in General Tree Networks and Its Application in Federated Learning](https://arxiv.org/abs/1703.04785) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dynamic Sampling and Selective Masking for Communication-Efficient Federated Learning. 2020-05-21](https://arxiv.org/abs/2003.09603) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Eavesdrop the Composition Proportion of Training Labels in Federated Learning. 2019-10-14](https://arxiv.org/abs/1910.06044) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Efficient Privacy Preserving Edge Computing Framework for Image Classification. 2020-05-10](https://arxiv.org/abs/2005.04563) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ELFISH: Resource-Aware Federated Learning on Heterogeneous Edge Devices](https://arxiv.org/abs/1912.01684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

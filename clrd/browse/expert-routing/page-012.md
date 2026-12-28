@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TriRoute: Unified Learned Routing for Joint Adaptive Attention, Experts, and KV-Cache Allocation](https://arxiv.org/abs/2607.06601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSEmbed: Unlocking Task Scaling in Universal Multimodal Embeddings](https://arxiv.org/abs/2603.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning](https://arxiv.org/abs/2607.08940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TuringLLM: Efficiently Scaling Foundation Models Toward Physical AI](https://arxiv.org/abs/2608.30567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Turning Commodity Edge and Active-3B MoE Models into Persistent Cognitive Agents: Zero-Overhead Wrapper Recovery, Deterministic Precomputation, and Hybrid Escalation in AME v4.8](https://doi.org/10.5281/zenodo.24991140) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Two Black Boxes, One Solver: Encoder Probing and Decoder Attribution for Neural Multi-Attribute VRP under Hard-Mask and Recourse Decoders](https://arxiv.org/abs/2607.04487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Layer Script-Bleed Suppression, Empirical Cartridge Scaling, and Compact Quantized Deployment in Sparse Mixture-of-Experts: An Empirical Study on Qwen4-35B-A3B](https://doi.org/10.5281/zenodo.25027679) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Two-stage quantile PV forecasting with median-based online correction and sparse mixture-of-experts](https://doi.org/10.1016/j.ecmx.2026.102516) | 2026 | Energy Conversion and Management X | — | — | Metadata verified | metadata_api |
 | [Tying the Loop -- Tied Expert Layers in Mixture-of-Experts Language Models](https://arxiv.org/abs/2606.16825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UAV-Assisted Cooperative Edge Inference for Low-Altitude Economy via MoE-based Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2605.19290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,6 +100,7 @@
 | [When Do Attention Circuits Form? Developmental Trajectories of Capability and Attention-Sink Emergence Across Three 1B-ClassArchitectures](https://arxiv.org/abs/2606.02378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Bigger Help? A Controlled Study of LLM Scale for Ontology Learning](https://arxiv.org/abs/2608.31118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Context Routing Help? A Systematic Study of Multi-Modal Fusion in Time Series Forecasting](https://arxiv.org/abs/2608.25128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Packing Ternary Weights Pay Off? Dense and Mixture-of-Experts Models on Apple Silicon](https://doi.org/10.5281/zenodo.25680871) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Sparse MoE Help in Vision? The Role of Backbone Compute Leverage in Sparse Routing](https://arxiv.org/abs/2605.15484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Efficiency Becomes Fragility: Exploiting Dynamic Routing Vulnerabilities in Adaptive UAV Tracking](https://doi.org/10.1145/3767308.3835106) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When Fewer Experts Generate More Tokens: Routing Gain and Stopping in Reasoning MoEs](https://arxiv.org/abs/2612.20396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +111,7 @@
 | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](https://arxiv.org/abs/2612.24012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Which way does Sgr A&#42; spin? A dynamical route through S301](https://arxiv.org/abs/2612.26763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Should Own the Expert Cache? Kernel-Managed Tiering for Trillion-Parameter MoE Inference](https://arxiv.org/abs/2608.12103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Post-Training Expert-Tied Depth Looping Works: Functional Half-Step Attenuation, Expert Re-Routing Dynamics, and Strictly-Causal Bandit Depth Routing in MoE LLMs](https://doi.org/10.5281/zenodo.25646608) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [WiFo-E: A Scalable Wireless Foundation Model for End-to-End FDD Precoding in Communication Networks](https://arxiv.org/abs/2601.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](https://arxiv.org/abs/2604.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,10 +204,3 @@
 | [Exploring Routing Strategies for Multilingual Mixture-of-Experts Models](https://openreview.net/forum?id=ey1XXNzcIZS) | Unknown | Unknown | — | — | Candidate | — |
 | [Interpretable Mixture of Experts for Structured Data](https://arxiv.org/abs/2206.02107) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Jul 2024&#93; &#91;Paper](https://arxiv.org/abs/2407.21770) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Mixture-of-Experts with Expert Choice Routing](https://arxiv.org/abs/2101.03961) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MoEfication: Conditional Computation of Transformer Models for Efficient Inference](https://arxiv.org/abs/2110.01786) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SE-MoE: A Scalable and Efficient Mixture-of-Experts Distributed Training and Inference System](https://arxiv.org/abs/2205.10034) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Sep 2024&#93; &#91;Paper](https://arxiv.org/abs/2409.02060) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Sparse Fusion Mixture-of-Experts are Domain Generalizable Learners](https://arxiv.org/abs/2206.04046) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient](https://openreview.net/forum?id=U1edbV4kNu_) | Unknown | Unknown | — | — | Candidate | — |
-| [Switch-NeRF: Learning Scene Decomposition with Mixture of Experts for Large-scale Neural Radiance Fields](https://openreview.net/forum?id=PQ2zoIZqvm) | Unknown | Unknown | — | — | Candidate | — |

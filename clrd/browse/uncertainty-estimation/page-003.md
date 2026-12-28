@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asymptotic length of conformal prediction intervals under different tail allocations](https://arxiv.org/abs/2604.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic Risk Calibration for Selective Question Answering](https://arxiv.org/abs/2608.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Evaluation of Black-Box Uncertainty Estimation Methods for Large Language Models](https://arxiv.org/abs/2606.19868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A System for Name and Address Parsing with Large Language Models](https://arxiv.org/abs/2601.18014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [CLDRoute: Conditional Latent Diffusion for Routability Map Generation in Physical Design](https://arxiv.org/abs/2607.16674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-Invariant Conformal Prediction Intervals for Multi-Horizon Solar and Wind Forecasting](https://arxiv.org/abs/2607.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinically Aware Synthetic Image Generation for Concept Coverage in Chest X-ray Models](https://arxiv.org/abs/2603.15525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinical Pathways as Safety Specifications for Physical AI in Hospital Wards](https://arxiv.org/abs/2607.19827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

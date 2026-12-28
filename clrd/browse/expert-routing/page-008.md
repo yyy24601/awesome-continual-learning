@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MicroFuse: Protein-to-Genome Expert Fusion for Microbial Operon Reasoning](https://arxiv.org/abs/2605.08815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises](https://arxiv.org/abs/2612.37199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MIH1 and TQT: Zero-LUT Trellis Quantization with Mechanized Lean 4 Verification Across 35B to 1.1T MoE Models](https://doi.org/10.5281/zenodo.25071076) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [MILD: Multi-Intent Learning and Disambiguation for Proactive Failure Prediction in Intent-based Networking](https://doi.org/10.1109/noms69089.2026.11668334) | 2026 | NOMS - IEEE Network Operations and Management Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiM-DiT: MoE in MoE with Diffusion Transformers for All-in-One Image Restoration](https://arxiv.org/abs/2603.02710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MiMo-V2-Flash Technical Report](https://arxiv.org/abs/2601.02780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [nibbler: lossless speculative decoding for Qwen3.6-35B-A3B on Apple silicon](https://doi.org/10.5281/zenodo.25417408) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [No Expert Left Behind: Calibrating MoE Quantization from the Router Itself](https://arxiv.org/abs/2612.29854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Conservative Sinkhorn: Optimal Transport with Dissipation](https://arxiv.org/abs/2612.40052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://arxiv.org/abs/2611.26835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Maxwellian Velocity Statistics in Supercooled Liquids and Their Possible Relation to Super-Arrhenius Viscosity](https://arxiv.org/abs/2606.31985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models](https://arxiv.org/abs/2612.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](https://arxiv.org/abs/2611.34112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

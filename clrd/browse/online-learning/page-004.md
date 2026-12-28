@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Find Something You Can&#x27;t Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finite-Time Analysis of Supervisory Switching Control via Graph-Structured Model Evaluation](https://arxiv.org/abs/2611.36397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Online Representation Learning Based on Similarity Matching](https://arxiv.org/abs/2606.01546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning](https://arxiv.org/abs/2609.15631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Optimal Separators for Minor-Free and Induced-Minor-Free Graphs in Linear Time via Follow the Regularized Leader](https://arxiv.org/abs/2611.05756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluid Antennas Enabled UAV Communication Systems: Fundamentals, Challenges, and Future Directions](https://arxiv.org/abs/2610.35047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,6 +49,7 @@
 | [High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond](https://arxiv.org/abs/2603.20696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Many Random Bits Does No-Regret Learning Need? The Price of Noisy Action Observations](https://doi.org/10.5281/zenodo.25678298) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
 | [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://doi.org/10.1364/eceoc.2026.we2_c5) | 2026 | European Conference on Optical Communications (ECOC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass](https://arxiv.org/abs/2603.17841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omniprediction for All Mixable Proper Losses and Beyond](https://arxiv.org/abs/2610.41023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-shot acceleration of transient PDE solvers via online-learned preconditioners](https://doi.org/10.1016/j.cpc.2026.110304) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model](https://arxiv.org/abs/2604.09480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Adaptive Kernel Mixing for Gaussian Process Decision Making](https://doi.org/10.1016/j.peva.2026.102595) | 2026 | Performance Evaluation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online and Blended Postsecondary Learning: An Evidence-Based Perspective](https://doi.org/10.4324/9781003623601) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |

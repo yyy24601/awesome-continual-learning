@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Energy-efficient SNN Architecture using 3nm FinFET Multiport SRAM-based CIM with Online Learning](https://arxiv.org/abs/2410.09130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Students&#x27; Learning Process Through Self-Generated Tests](https://doi.org/10.1007/s10956-013-9447-7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensemble Successor Representations for Task Generalization in Offline-to-Online Reinforcement Learning](https://arxiv.org/abs/2405.07223) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EON-1: A Brain-Inspired Processor for Near-Sensor Extreme Edge Online Feature Extraction](https://arxiv.org/abs/2406.17285) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equal Merit Does Not Imply Equality: Discrimination at Equilibrium in a Hiring Market with Symmetric Agents](https://arxiv.org/abs/2412.15162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimation and Control of Motor Core Temperature with Online Learning of Thermal Model Parameters: Application to Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2020.2990889) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating the Effectiveness of Video Anomaly Detection in the Wild: Online Learning and Inference for Real-world Deployment](https://arxiv.org/abs/2404.18747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Multi-Scale Normalization for Time Series Forecasting under Distribution Shifts](https://arxiv.org/abs/2409.19718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Examining the Role of Peer Acknowledgements on Social Annotations: Unraveling the Psychological Underpinnings](https://arxiv.org/abs/2401.12956) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experiences from Integrating Large Language Model Chatbots into the Classroom](https://arxiv.org/abs/2406.04817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Optimal Control in Both Steady State and Transient Process with Unknown Disturbances](https://doi.org/10.1109/tac.2025.3596182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Gait Design for a Soft Quadruped Robot via Multi-fidelity Bayesian Optimization](https://arxiv.org/abs/2406.07065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Real-time Bidding Strategy For EV Aggregators in Wholesale Electricity Markets](https://arxiv.org/abs/2404.09460) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimistic Information Directed Sampling](https://arxiv.org/abs/2402.15411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimistic Regret Bounds for Online Learning in Adversarial Markov Decision Processes](https://arxiv.org/abs/2405.02188) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Age of Information in Internet of Vehicles Over Error-Prone Channels](https://arxiv.org/abs/2412.13204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Oracle-Efficient Hybrid Online Learning with Unknown Distribution](https://arxiv.org/abs/2401.15520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Adaptation in Offline RL: Counterfactual Reasoning via Causal Normalizing Flows](https://arxiv.org/abs/2405.03892) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [packetLSTM: Dynamic LSTM Framework for Streaming Data with Varying Feature Space](https://arxiv.org/abs/2410.17394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter Estimation in Optimal Tolling for Traffic Networks Under the Markovian Traffic Equilibrium](https://arxiv.org/abs/2409.19765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

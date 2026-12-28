@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Model Tells You Where to Merge: Adaptive KV Cache Merging for LLMs on Long-Context Tasks](https://arxiv.org/abs/2407.08454) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMA: Masked Orthogonal Matrix Alignment for Zero-Additional-Parameter Model Merging](https://arxiv.org/abs/2412.13526) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multi-Behavior Collaborative Filtering with Partial Order Graph Convolutional Networks](https://arxiv.org/abs/2402.07659) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Extracting and Combining Abilities For Building Multi-lingual Ability-enhanced Large Language Models](https://aclanthology.org/2025.emnlp-main.887.pdf) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Faster, Smaller, and Smarter: Task-Aware Expert Merging for Online MoE Inference](https://arxiv.org/abs/2509.21966) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FedFisher: Leveraging Fisher Information for One-Shot Federated Learning](https://proceedings.mlr.press/v238/jhunjhunwala24a/jhunjhunwala24a.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Fine-tuning Aligned Classifiers for Merging Outputs: Towards a Superior Evaluation Protocol in Model Merging](https://arxiv.org/abs/2412.13526) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

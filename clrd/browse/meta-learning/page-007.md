@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Adaptive Intelligence Hypothesis: A Cross-Domain Theoretical Framework](https://doi.org/10.21203/rs.3.rs-12204211/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [The DeepXube Software Package for Solving Pathfinding Problems with Learned Heuristic Functions and Search](https://arxiv.org/abs/2603.23873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The emergence of curiosity: a dynamical consequence of learning](https://arxiv.org/abs/2612.36587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Deep Active Inference Agents for Delayed and Long-Horizon Environments](https://arxiv.org/abs/2505.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepBridge: A Unified and Production-Ready Framework for Multi-Dimensional Machine Learning Validation](https://arxiv.org/abs/2512.19744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Unrolled Meta-Learning for Multi-Coil and Multi-Modality MRI with Adaptive Optimization](https://arxiv.org/abs/2505.11518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://doi.org/10.59297/r9q00255) | 2025 | Proceedings of the International ISCRAM Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

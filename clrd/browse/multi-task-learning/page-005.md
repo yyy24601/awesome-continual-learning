@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Characterization of Transfer Using Multi-task Learning Curves](https://arxiv.org/abs/2512.24866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chunk Knowledge Generation Model for Enhanced Information Retrieval: A Multi-task Learning Approach](https://arxiv.org/abs/2509.15658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Citation Recommendation based on Argumentative Zoning of User Queries](https://doi.org/10.1016/j.joi.2024.101607) | 2025 | Journal of Informetrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clinical QA 2.0: Multi-Task Learning for Answer Extraction and Categorization](https://arxiv.org/abs/2502.13108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMI-MTL: Cross-Mamba interaction based multi-task learning for medical visual question answering](https://doi.org/10.2312/pg.20251303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Leveraging Large Language Models for enzymatic reaction prediction and characterization](https://arxiv.org/abs/2505.05616) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging LLM for Stuttering Speech: A Unified Architecture Bridging Recognition and Event Detection](https://arxiv.org/abs/2505.22005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Multi-Task Learning for Multi-Label Power System Security Assessment](https://arxiv.org/abs/2505.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging multi-task learning to improve the detection of SATD and vulnerability](https://doi.org/10.1109/icpc66645.2025.00017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation](https://arxiv.org/abs/2505.15333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

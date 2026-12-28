@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ensemble Deep Learning untuk Deteksi Penyakit Daun Teh Berbasis Citra Digital](https://doi.org/10.24433/co.3743521.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
+| [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [EnvShip: A Unified Framework for Context-Aware and Cross-Region Vessel Trajectory Forecasting](https://arxiv.org/abs/2606.15240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation](https://arxiv.org/abs/2610.36280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluasi Komparatif Arsitektur ResNet18, ResNet50, dan EfficientNetB0 Teroptimasi untuk Klasifikasi Hama Tanaman Multikelas](https://doi.org/10.70428/as239z22) | 2026 | Journal of Informatics and Electronics Engineering | — | — | Metadata verified | metadata_api |
 | [Evaluating Account-Boosting Triage Without Publisher Ban Labels: Leakage Audits, Subgroup False Positives, and Negative Transfer in 5v5 Games.](https://doi.org/10.5281/zenodo.25168543) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -16,6 +23,7 @@
 | [Evaluating the resolution of AI-based accelerated MR reconstruction using a deep learning-based model observer](https://arxiv.org/abs/2602.22535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating transfer learning strategies for improving dairy cattle body weight prediction in small farms using depth-image and point-cloud data](https://arxiv.org/abs/2601.01044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Transfer Learning Strategies for Land Cover Classification Using Sentinel-2 Imagery](https://doi.org/10.32877/bt.v9i2.4220) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
+| [Evaluation and Web Deployment of ResNet-18 for Single-Object Organic and Non-Organic Waste Classification](https://doi.org/10.25047/jtit.v13i2.534) | 2026 | Jurnal Teknologi Informasi dan Terapan | — | — | Metadata verified | metadata_api |
 | [EVA: Towards a universal model of the immune system](https://arxiv.org/abs/2602.10168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event-Level Emotion Recognition in the Wild Using Deep Facial Expression Analysis](https://doi.org/10.1109/sist61674.2026.11596138) | 2026 | IEEE 6th International Conference on Smart Information Systems and Technologies (SIST) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Every Coin Has Two Sides: On the Dual Nature of Generalization in On-Policy Distillation of Large Language Models](https://arxiv.org/abs/2608.16647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,6 +120,7 @@
 | [Generative Modeling‐Enabled Thermal History Synthesis for Print Trajectory Information Protection in Metal‐Based Additive Manufacturing](https://doi.org/10.1002/jcis.70009) | 2026 | Journal of Computing and Information Science in Engineering | — | — | Metadata verified | metadata_api |
 | [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative vs. Encoder Models for Multilingual NER: A Comprehensive Empirical Study on Naamapadam](https://arxiv.org/abs/2608.29959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Genetic programming with multi-source transfer learning for scheduling applications in Edge and Fog computing](https://doi.org/10.1016/j.swevo.2026.102665) | 2026 | Swarm and Evolutionary Computation | — | — | Metadata verified | metadata_api |
 | [Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling](https://arxiv.org/abs/2609.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLASS: Graph-Language Alignment with Spherical Scoring for Transferable Graph-Level Anomaly Detection](https://arxiv.org/abs/2609.05253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incremental Evaluation and Training in Relational Deep Learning](https://arxiv.org/abs/2608.13023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In defense of the two-stage framework for open-set domain adaptive semantic segmentation](https://arxiv.org/abs/2601.01439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IndicEval: A Bilingual Indian Educational Evaluation Framework for Large Language Models](https://arxiv.org/abs/2602.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Indonesian Batik Motif Classification Using MobileNetV2 Transfer Learning with Staged Fine-Tuning and Grad-CAM-Based Explainable AI](https://doi.org/10.63158/journalisi.v8i6.1983) | 2026 | Journal of Information Systems and Informatics | — | — | Metadata verified | metadata_api |
-| [Industrial3D: A Water-Treatment TLS Point Cloud Dataset and Cross-Paradigm Benchmark for MEP Scene Understanding](https://arxiv.org/abs/2603.28660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferential Evaluation of Surrogate-Derived Models under Covariate Shift](https://arxiv.org/abs/2608.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Preserving Domain Transfer with Unlabeled Data in Misspecified Simulation-Based Inference](https://arxiv.org/abs/2605.05652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INGLIZ-O‘ZBEK TILI KONTAKTLARIDA INTERFERENSIYA VA NATIVIZATSIYA: KORPUS-LINGVISTIK TAHLIL MEZONLARI VA FARQLASH PARAMETRLARI](https://doi.org/10.67227/817tf092) | 2026 | Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar | — | — | Metadata verified | metadata_api |
-| [Inheritance Between Feedforward and Convolutional Networks via Model Projection](https://arxiv.org/abs/2602.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

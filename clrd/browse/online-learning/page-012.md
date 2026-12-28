@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Learning Based Mobile Robot Controller Adaptation for Slip Reduction](https://arxiv.org/abs/2301.13283) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Equilibrium Pricing in Markets under Incomplete Information](https://doi.org/10.1287/opre.2024.1051) | 2023 | Operations Research | — | — | Metadata verified | metadata_api |
+| [Online Learning for Incentive-Based Demand Response](https://arxiv.org/abs/2303.15617) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for Scheduling MIP Heuristics](https://arxiv.org/abs/2304.03755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning for the Random Feature Model in the Student-Teacher Framework](https://arxiv.org/abs/2303.14083) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning Guided Curvature Approximation: A Quasi-Newton Method with Global Non-Asymptotic Superlinear Convergence](https://arxiv.org/abs/2302.08580) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning in a Creator Economy](https://arxiv.org/abs/2305.11381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning in Dynamically Changing Environments](https://arxiv.org/abs/2302.00103) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Smooth Functions](https://arxiv.org/abs/2301.01434) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Wheel Odometry Correction for Mobile Robots with Attention-based Neural Network](https://doi.org/10.1109/case56687.2023.10260407) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

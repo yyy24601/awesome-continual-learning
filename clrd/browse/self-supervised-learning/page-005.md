@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CAMMSR: Category-Guided Attentive Mixture of Experts for Multimodal Sequential Recommendation](https://doi.org/10.1109/icde65706.2026.00166) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Can Frontier LLMs Match Natively Multimodal Embeddings? A Comparison on Hard-Negative Text-to-Image Retrieval](https://arxiv.org/abs/2608.11343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?](https://arxiv.org/abs/2604.18134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Motion-Language Models Ground Structure? STRIDE for Evaluating the Evaluators](https://arxiv.org/abs/2609.32462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Data for: Evidence of predictive information compression in latent space in humans during speech listening](https://doi.org/10.5281/zenodo.25015234) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Processing for Offline Evaluation in Recommender Systems: a Survey](https://arxiv.org/abs/2609.31696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Selection Effects on Self-Supervised Learning of Audio Representations for French Audiovisual Broadcasts](https://doi.org/10.63317/4kdn23nttrh4) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dataset-Level Regularization for Joint-Embedding Self-Supervised Learning](https://arxiv.org/abs/2610.20158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring new territory: Calibration-free decoding for c-VEP BCI](https://doi.org/10.3217/978-3-99161-014-4-057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Selection Based on Wasserstein Distance](https://arxiv.org/abs/2411.07217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fiducial Focus Augmentation for Facial Landmark Detection](https://arxiv.org/abs/2402.15044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FiLo: Zero-Shot Anomaly Detection by Fine-Grained Description and High-Quality Localization](https://doi.org/10.1145/3664647.3680685) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fine-Tuning Text-To-Image Diffusion Models for Class-Wise Spurious Feature Generation](https://doi.org/10.1109/icip51287.2024.10647627) | 2024 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

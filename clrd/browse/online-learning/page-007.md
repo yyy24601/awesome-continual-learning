@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Online Optimization for Microgrids with Renewable Energy Sources](https://arxiv.org/abs/2512.04778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Parallel Downloader for Large Genomic Datasets](https://arxiv.org/abs/2508.05511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive prediction theory combining offline and online learning](https://arxiv.org/abs/2512.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive, Robust and Scalable Bayesian Filtering for Online Learning](https://arxiv.org/abs/2505.07267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptivity and Universality: Problem-dependent Universal Regret for Online Convex Optimization](https://arxiv.org/abs/2511.19937) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaSlicing: Adaptive Online Network Slicing under Continual Network Dynamics in Open Radio Access Networks](https://doi.org/10.1109/infocom55648.2025.11044475) | 2025 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Federated Fine-Tuning Paradigm of Foundation Models in Heterogenous Wireless Networks](https://doi.org/10.1109/globecom59602.2025.11432417) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A feedback control optimizer for online and hardware-aware training of Spiking Neural Networks](https://doi.org/10.1109/nice65350.2025.11065428) | 2025 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Fundamental Convergence Rate Bound for Gradient Based Online Optimization Algorithms with Exact Tracking](https://arxiv.org/abs/2508.21335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Gapped Scale-Sensitive Dimension and Lower Bounds for Offset Rademacher Complexity](https://arxiv.org/abs/2509.20618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks](https://arxiv.org/abs/2502.13006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation: When MAB Meets LLM](https://arxiv.org/abs/2506.04594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating the Impact of Personalized AI Tutors on Language Learning Performance](https://arxiv.org/abs/2505.02443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating the Robustness of Knowledge Tracing Models in the Presence of Student Concept Drift](https://arxiv.org/abs/2511.00704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is it Bigger than a Breadbox: Efficient Cardinality Estimation for Real World Workloads](https://arxiv.org/abs/2510.03386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JASDA: Introducing Job-Aware Scheduling in Scheduler-Driven Job Atomization](https://arxiv.org/abs/2510.14599) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman Operator Based Linear Model Predictive Control for 2D Quadruped Trotting, Bounding, and Gait Transition](https://arxiv.org/abs/2507.14605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman Operator Based Linear Model Predictive Control for Quadruped Trotting](https://arxiv.org/abs/2508.08259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Last-Iterate Analyses of FTRL with the 1/2-Tsallis Entropy in Stochastic Bandits](https://arxiv.org/abs/2510.22819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Last-iterate Convergence for Symmetric, General-sum, $2 \times 2$ Games Under The Exponential Weights Dynamic](https://arxiv.org/abs/2502.08063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

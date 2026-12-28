@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Privacy-Preserving ASR: Speaker-Level Machine Unlearning](https://doi.org/10.21437/interspeech.2026-2458) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [USAD 2.0: Scaling Representation Distillation for Universal Audio Understanding](https://doi.org/10.21437/interspeech.2026-1296) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VeRe-Flow: Guiding Flow Matching toward Clean Speech via Velocity Contrastive Regularization and Representation Alignment for Noise-Robust Bandwidth Expansion](https://doi.org/10.21437/interspeech.2026-712) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vernata: Self-Supervised Learning of LiDAR Point Representations](https://doi.org/10.1109/iros61738.2026.11777369) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [AI DRIVEN GEO-SPATIAL INTELLIGENCE FRAMEWORK FOR AERIAL THREAT DETECTION USING SELF-SUPERVISED LEARNING](https://doi.org/10.5281/zenodo.24998275) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion](https://doi.org/10.25258/ijddt.16.79s.118) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [A Joint Synthetic Housing-Household Inventory](https://doi.org/10.1016/j.cities.2026.107299) | 2026 | Cities | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Light Bilevel Refinement Aligns Self-Supervised Representations for Stronger Task-Specific Learning](https://arxiv.org/abs/2609.33424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

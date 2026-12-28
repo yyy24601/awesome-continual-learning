@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated learning with heavy-tailed gradient noise and communication noise: a variance-reduction based algorithm](https://arxiv.org/abs/2606.22466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Hypergradient-based Online Update of Aggregation Weights](https://arxiv.org/abs/2605.00458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Incomplete Data: When to Use Complete Cases and When to Weight](https://arxiv.org/abs/2605.20125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Locally Learned Spiking Neural Networks](https://arxiv.org/abs/2612.14881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Multi-Partner OneFlorida+ Consortium Data for Predicting Major Postoperative Complications](https://arxiv.org/abs/2603.16723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated learning without moving patient data: what eight pull requests to Fed-BioMed show about the reliability work underneath the promise](https://doi.org/10.5281/zenodo.25577511) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Federated Learning with Uncertainty Quantification on Pseudo Label Exchange](https://arxiv.org/abs/2611.33395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Lightweight Intrusion Detection in Drone Swarms with Knowledge Distillation](https://arxiv.org/abs/2607.17025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation](https://arxiv.org/abs/2612.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Local Structural Intelligence Framework for Secure Collaborative Health Monitoring of Distributed Marine Infrastructure Systems](https://doi.org/10.36956/sms.v8i4.106257) | 2026 | Sustainable Marine Structures | — | — | Metadata verified | metadata_api |
 | [Federated LoRA Adaptation of BiomedCLIP Across Four International Chest X-Ray Cohorts](https://arxiv.org/abs/2609.02101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,7 +75,8 @@
 | [FedIncome: Federated Learning for Income Estimation in Digital Lending Under Data Sovereignty Constraints](https://arxiv.org/abs/2609.27654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning](https://arxiv.org/abs/2612.10914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedJigsaw: Multi-Agent Collaborative Model Reassembly for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2608.01861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedKD Audio Deepfake Detection](https://doi.org/10.5281/zenodo.25635731) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [FedKD Audio Deepfake Detection](https://doi.org/10.5281/zenodo.25635731) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [FedKD Audio Deepfake Detection](https://doi.org/10.5281/zenodo.25635730) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [FedKDX: Federated Learning with Negative Knowledge Distillation for Enhanced Healthcare AI Systems](https://arxiv.org/abs/2601.04587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedKPer: Tackling Generalization and Personalization in Medical Federated Learning via Knowledge Personalization](https://doi.org/10.1109/icip61757.2026.11630303) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedKRSO: Communication and Memory Efficient Federated Fine-Tuning of Large Language Models](https://doi.org/10.1109/infocom59046.2026.11571261) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fractional-Order Federated Learning](https://doi.org/10.1109/tai.2026.3666843) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fractional Order Federated Learning for Battery Electric Vehicle Energy Consumption Modeling](https://arxiv.org/abs/2602.12567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRIEND: Federated Learning for Joint Optimization of multi-RIS Configuration and Eavesdropper Intelligent Detection in B5G Networks](https://doi.org/10.1109/icin69025.2026.11481830) | 2026 | 29th Conference on Innovation in Clouds, Internet and Networks (ICIN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FROM ALGORITHMS TO BIOENGINEERING: A COMPREHENSIVE REVIEW OF ARTIFICIAL INTELLIGENCE IN BIOTECHNOLOGY](https://doi.org/10.64013/bbasrjlifess.v2026i1.78) | 2026 | Journal of Life and Social Sciences | — | — | Metadata verified | metadata_api |
-| [From Classifier Heads to Encoder Prototypes: Personalized Federated Learning with Head-Derived Clustering](https://arxiv.org/abs/2610.30075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Coordinate Matching to Structural Alignment: Rethinking Prototype Alignment in Heterogeneous Federated Learning](https://arxiv.org/abs/2605.05959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning](https://arxiv.org/abs/2609.02984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](https://arxiv.org/abs/2610.26953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From mentoring to co-creation: research visions for trustworthy data \&amp;amp; AI pipelines from the ADBIS 2025 doctoral consortium school](https://arxiv.org/abs/2612.24091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Metamaterials to Intelligent Wireless Environments: A 25-Year Review of IRS/RIS Evolution, Intelligence, and Deployment Readiness](https://doi.org/10.3390/electronics0004733785) | 2026 | Electronics | — | — | Metadata verified | metadata_api |

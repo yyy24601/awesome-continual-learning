@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-learning enhanced adaptive robot control strategy for automated PCB assembly](https://doi.org/10.1016/j.jmsy.2024.11.009) | 2025 | Journal of Manufacturing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Cold-Start Personalization in Prompt-Tuned LLMs](https://doi.org/10.1109/cbase67452.2025.11335518) | 2025 | 4th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Cross-Task Generalization in Protein Mutation Property Prediction](https://arxiv.org/abs/2510.20943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Resource Allocation in Uplink Multi-Active STAR-RIS-aided NOMA System](https://doi.org/10.1109/lwc.2024.3523355) | 2025 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Towards Foundational Models for Dynamical System Reconstruction: Hierarchical Meta-Learning via Mixture of Experts](https://arxiv.org/abs/2502.05335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2025 | Chemical Engineering Research and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Multimodal Active Learning: Efficient Learning with Limited Paired Data](https://arxiv.org/abs/2510.03247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Neurocognitive-Inspired Intelligence: From AI&#x27;s Structural Mimicry to Human-Like Functional Cognition](https://arxiv.org/abs/2510.13826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

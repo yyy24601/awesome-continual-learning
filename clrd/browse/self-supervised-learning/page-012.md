@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Syn2DRE: Synergistic Dual Teacher-Student Framework for Document-level Relation Extraction](https://arxiv.org/abs/2611.09342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synapse: Evolving Job-Person Fit with Explainable Two-phase Retrieval and LLM-guided Genetic Resume Optimization](https://arxiv.org/abs/2604.02539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SynCo: Learning Cross-Modal Synergy by Contrasting Interaction Residuals](https://arxiv.org/abs/2609.32846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology](https://arxiv.org/abs/2609.02118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SyNeT: Synthetic Negatives for Traversability Learning](https://doi.org/10.1109/lra.2026.3704050) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SynH-Rank: Quality-Aware Code Search via Diverse Data Synthesis and Hierarchical Ranking Training](https://doi.org/10.1145/3834680.3834684) | 2026 | Proceedings of the 17th International Conference on Internetware | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -28,6 +31,7 @@
 | [Teaching DINOv3 About Partial 3D Geometry: A Self-Supervised Geometry-Aware Approach](https://arxiv.org/abs/2610.21802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teeth2Point: A Two-Stage Dental CBCT ROI-to-Point Segmentation Framework](https://arxiv.org/abs/2608.18667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TeMo: Temperature Modulation for Multimodal Contrastive Learning](https://arxiv.org/abs/2609.07540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal-Aware Self-Supervised Learning for Video Understanding Through Predictive Frame Interpolation Masking](https://doi.org/10.12785/ijcds/1571282674) | 2026 | International Journal of Computing and Digital Systems | — | — | Metadata verified | metadata_api |
 | [Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning](https://arxiv.org/abs/2603.02935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Fusion Transformer with Lightweight Autoencoder for Short-Term Solar Power Forecasting](https://doi.org/10.47852/bonviewjcce620210851) | 2026 | Journal of Computational and Cognitive Engineering | — | — | Metadata verified | metadata_api |
 | [Temporal Prototyping and Hierarchical Alignment for Unsupervised Video-based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2604.21324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Vision Foundation Models in Radiology: A Scoping Review of Data, Methodology, Evaluation and Clinical Translation](https://arxiv.org/abs/2607.07219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Pretraining for Efficient Online Reinforcement Learning](https://arxiv.org/abs/2611.38518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Transformers &amp; Foundation Models: ViT, Self-Supervised Learning, CLIP and DINOv3](https://doi.org/10.5281/zenodo.25145042) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Vision-TTT: Efficient and Expressive Visual Representation Learning with Test-Time Training](https://arxiv.org/abs/2603.00518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VISReg: Variance-Invariance-Sketching Regularization for JEPA training](https://arxiv.org/abs/2606.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction](https://arxiv.org/abs/2612.04844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

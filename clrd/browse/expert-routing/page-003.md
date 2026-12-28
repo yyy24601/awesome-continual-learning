@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Knowledge Retrieval in Retrieval-Augmented Generation: Dynamic Routing Between Vector Search and Knowledge Graphs](https://doi.org/10.51244/ijrsi.2026.1311000131) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
 | [ADAPTIVE MIXTURE-OF-EXPERTS WITH SMOOTH ROUTING BASED ON PINNs FOR GENERALIZED NONLINEAR OSCILLATORS](https://doi.org/10.1142/s0218348x26501811) | 2026 | Fractals | — | — | Metadata verified | metadata_api |
 | [Adaptive Nucleus Truncation for Long-Form Reasoning](https://arxiv.org/abs/2606.13982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Orchestration: Scalable Self-Evolving Multi-Agent Systems](https://arxiv.org/abs/2601.09742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiMoE: Brain-Inspired Experts for EEG-Dominant Affective State Recognition](https://doi.org/10.1109/icme66108.2026.11791368) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BioFact-MoE: Biologically Factorized Mixture of Experts for Vision-Language Prognostic Modeling in Hepatocellular Carcinoma](https://arxiv.org/abs/2605.26376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Birkhoff Decompositions and Photonic Interconnects Wait! Don&#x27;t Forget the Compute!](https://doi.org/10.1145/3789240.3822610) | 2026 | Proceedings of the ACM SIGCOMM  Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

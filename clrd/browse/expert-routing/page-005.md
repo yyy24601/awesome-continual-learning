@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diagonal Approximation in Prime-Square Chains](https://arxiv.org/abs/2612.00975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing](https://arxiv.org/abs/2606.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models](https://arxiv.org/abs/2601.12397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](https://arxiv.org/abs/2612.28874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -94,6 +95,7 @@
 | [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](https://arxiv.org/abs/2604.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Pre-Training with Token Superposition](https://arxiv.org/abs/2605.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient, VRAM-Constrained xLM Inference on Clients](https://arxiv.org/abs/2604.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EIDOS: Dual-Frame Lattice Quantization for Mixture-of-Experts at 2.125 Bits](https://doi.org/10.83249/pw5w-wf02) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
 | [Elastic VRAM for Long-Context Mixture-of-Experts Inference on an 8 GB Consumer GPU](https://doi.org/10.5281/zenodo.25074327) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](https://arxiv.org/abs/2608.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving](https://doi.org/10.1145/3828523.3857077) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -104,6 +106,7 @@
 | [EMO: Pretraining Mixture of Experts for Emergent Modularity](https://arxiv.org/abs/2605.06663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture](https://arxiv.org/abs/2603.18771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMS-FL: Federated Tuning of Mixture-of-Experts in Satellite-Terrestrial Networks via Expert-Driven Model Splitting](https://arxiv.org/abs/2602.19485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Encodex ZeroLattice: Sub-2.2-Bit Single-GPU Inference for 95B Hybrid Mixture-of-Experts Models via Double-Quantization Lattice Coding and Sparse Activation Preservation](https://doi.org/10.5281/zenodo.25685994) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [End-to-End Autonomous Guidance Method Integrated With Mixture-of-Experts for Intelligent Vehicles](https://doi.org/10.1109/tvt.2025.3603267) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | metadata_api |
 | [End-to-end differentiable network traffic simulation with dynamic route choice](https://arxiv.org/abs/2604.11380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnergyLens: Interpretable Closed-Form Energy Models for Multimodal LLM Inference Serving](https://arxiv.org/abs/2605.10556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,7 +155,7 @@
 | [Expert-Space Exploration in MoE Reinforcement Learning](https://arxiv.org/abs/2609.13058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Streaming: Accelerating Low-Batch MoE Inference via Multi-chiplet Architecture and Dynamic Expert Trajectory Scheduling](https://arxiv.org/abs/2603.27624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Threshold Routing for Autoregressive Language Modeling with Dynamic Computation Allocation and Load Balancing](https://arxiv.org/abs/2603.11535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expert-Tied Depth Looping for Post-Training Expansion of Hybrid MoE Language Models on Stock Inference Engines](https://doi.org/10.5281/zenodo.25646608) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Expert-Tied Depth Looping for Post-Training Expansion of Hybrid MoE Language Models on Stock Inference Engines](https://doi.org/10.5281/zenodo.25646608) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Expert Upcycling: Shifting the Compute-Efficient Frontier of Mixture-of-Experts](https://arxiv.org/abs/2604.19835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](https://arxiv.org/abs/2612.06435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [FlashBoot: Sub-Second Weight Loading for Large Models at Rack Scale](https://arxiv.org/abs/2608.08482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement for Mixture-of-Experts Inference on Edge Devices](https://arxiv.org/abs/2601.17063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flash-Resident by Design: Co-Designing Mixture-of-Experts Architectures, Working-Set Objectives, and Zero-Copy Direct-I/O Streaming Across 139M–15.7B Scales](https://doi.org/10.5281/zenodo.25641514) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [FlatAttention: Dataflow and Fabric Collectives Co-Optimization for Large Attention-Based Model Inference on Tile-Based Accelerators](https://arxiv.org/abs/2604.02110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Routing via Uncertainty Decomposition](https://arxiv.org/abs/2605.07805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexMoE: Learning One-for-All Multi-Budget Expert Pruning for Flexible MoE Deployment](https://arxiv.org/abs/2606.27866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

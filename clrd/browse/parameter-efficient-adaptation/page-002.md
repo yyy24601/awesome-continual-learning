@@ -42,6 +42,7 @@
 | [3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model](https://arxiv.org/abs/2611.11964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [5% &gt; 100%: Flatness Preference is All You Need for Multimodal Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.10488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [5-Dialects-BN: Unmasking the Impact of Transliteration on Bangla Dialectal LLMs](https://arxiv.org/abs/2609.09964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [5 Ugly Failure Traps Wrecking AI SOC Triage (and How to Fix Them)](https://doi.org/10.5281/zenodo.25634106) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Benchmark Study of Segmentation Models and Adaptation Strategies for Landslide Detection from Satellite Imagery](https://arxiv.org/abs/2604.16663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Categorical Atlas of Parameter-Efficient Fine-Tuning: Cones, Orbits, and Gauges](https://arxiv.org/abs/2610.12728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AccentES: A Spoken Corpus of Regional Spanish Accents from Spain](https://doi.org/10.21950/sj89ir) | 2026 | e-cienciaDatos | — | — | Metadata verified | metadata_api |
@@ -122,7 +123,7 @@
 | [An Adapter-free Fine-tuning Approach for Tuning 3D Foundation Models](https://arxiv.org/abs/2603.23730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting](https://arxiv.org/abs/2611.41213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission](https://arxiv.org/abs/2609.24312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analysis of Quantized and Efficiently Adapted Protein Language Models](https://arxiv.org/abs/2610.00665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of Quantized and Efficiently Adapted Protein Language Models](https://doi.org/10.5281/zenodo.25642938) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Analyzing Quality-Latency-Resource Trade-offs in a Technical Documentation RAG Assistant Using LoRA Adaptation](https://arxiv.org/abs/2605.28222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing Speech Condition Effects in Dysarthric ASR: A Layer-wise Probing Study](https://arxiv.org/abs/2608.01865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anchor-Regularized Adaptation for Generalizable AI-Generated Image Detection with DINOv3](https://doi.org/10.1145/3767308.3836598) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Benchmarking Linguistic Adaptation in Comparable-Sized LLMs: A Study of Llama-3.1-8B, Mistral-7B-v0.1, and Qwen3-8B on Romanized Nepali](https://arxiv.org/abs/2604.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training](https://arxiv.org/abs/2612.02551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking POS Tagging for the Tajik Language: A Comparative Study of Neural Architectures on the TajPersParallel Corpus](https://arxiv.org/abs/2605.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

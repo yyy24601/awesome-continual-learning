@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparsely gated tiny linear experts](https://arxiv.org/abs/2606.07414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.18623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sparse Mixture-of-Experts Routing in Visual Diffusion Transformers:Diagnosis, Boundary Calibration and Evolutionary Roadmap from Routing Collapse to Selective Deadlock](https://arxiv.org/abs/2605.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Spectral LoRA: Routed Experts for Medical VLMs](https://arxiv.org/abs/2604.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity is Combinatorial Depth: Quantifying MoE Expressivity via Tropical Geometry](https://arxiv.org/abs/2602.03204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsity Moves Computation: How FFN Architecture Reshapes Attention in Small Transformers](https://arxiv.org/abs/2605.09403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatially Adaptive Convolutions via Attention-Routed Expert Mixtures](https://arxiv.org/abs/2612.07446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Semantic Expert Routing Architecture with Mixture-of-Experts for Referring Image Segmentation](https://arxiv.org/abs/2603.12538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Graph Mixture of Experts for Highway Traffic Flow Prediction](https://doi.org/10.1109/mits.2025.3614710) | 2026 | IEEE Intelligent Transportation Systems Magazine | — | — | Metadata verified | metadata_api |
 | [Spatiotemporal Multi-Task Graph Transformer for Trip-Level Transit Prediction](https://arxiv.org/abs/2606.00572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +124,7 @@
 | [The Giant Hippocampus: From Structural Monoculture to a System of Systems](https://arxiv.org/abs/2607.19973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Harness Decides: Building a Local Coding Agent in a Home Lab](https://doi.org/10.5281/zenodo.25144638) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler](https://arxiv.org/abs/2611.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Hidden Operating System Inside Large Language Models: Convergent Control Machinery, Modular Knowledge Cartridges, and Cross-Model Co-Processing (26B-397B)](https://doi.org/10.5281/zenodo.25676412) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation](https://arxiv.org/abs/2607.28269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Internal Anatomy of Strategic Choice in Large Language Models](https://arxiv.org/abs/2609.07478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Intruder Threshold: A Spectral Law for LoRA Fine-Tuning](https://arxiv.org/abs/2607.23711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [TriG-Net: a segmentation-guided multi-branch framework for glioma segmentation, MGMT methylation prediction, and survival estimation with multi-perspective explainability](https://doi.org/10.1186/s13040-026-00619-0) | 2026 | BioData Mining | — | — | Metadata verified | metadata_api |
 | [TrimMoE A communication aware and adaptive depth framework for distributed edge inference](https://arxiv.org/abs/2608.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriMoE: Augmenting GPU with AMX-Enabled CPU and DIMM-NDP for High-Throughput MoE Inference via Offloading](https://doi.org/10.1145/3770743.3803959) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TriRoute: Unified Learned Routing for Joint Adaptive Attention, Experts, and KV-Cache Allocation](https://arxiv.org/abs/2607.06601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TSEmbed: Unlocking Task Scaling in Universal Multimodal Embeddings](https://arxiv.org/abs/2603.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning](https://arxiv.org/abs/2607.08940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TuringLLM: Efficiently Scaling Foundation Models Toward Physical AI](https://arxiv.org/abs/2608.30567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Turning Commodity Edge and Active-3B MoE Models into Persistent Cognitive Agents: Zero-Overhead Wrapper Recovery, Deterministic Precomputation, and Hybrid Escalation in AME v4.8](https://doi.org/10.5281/zenodo.24991140) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Two Black Boxes, One Solver: Encoder Probing and Decoder Attribution for Neural Multi-Attribute VRP under Hard-Mask and Recourse Decoders](https://arxiv.org/abs/2607.04487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Layer Script-Bleed Suppression, Empirical Cartridge Scaling, and Compact Quantized Deployment in Sparse Mixture-of-Experts: An Empirical Study on Qwen4-35B-A3B](https://doi.org/10.5281/zenodo.25027679) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

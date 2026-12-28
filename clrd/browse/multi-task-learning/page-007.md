@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [STRelay: A Universal Spatio-Temporal Relaying Framework for Location Prediction over Human Trajectory Data](https://arxiv.org/abs/2508.16620) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supervised Learning with Evolving Tasks and Performance Guarantees](https://arxiv.org/abs/2501.05089) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuRe: Surprise-Driven Prioritised Replay for Continual LLM Learning](https://arxiv.org/abs/2511.22367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surgical Video Understanding with Label Interpolation](https://arxiv.org/abs/2509.18802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://doi.org/10.1109/bigdata66926.2025.11401675) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Efficient and Effective Weight-Ensembling Mixture of Experts for Multi-Task Model Merging](https://arxiv.org/abs/2410.21804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Data Labeling and Optimal Device Scheduling in HWNs Using Clustered Federated Semi-Supervised Learning](https://arxiv.org/abs/2412.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Low-Resolution Face Recognition via Bridge Distillation](https://arxiv.org/abs/2409.11786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-domain Text Recognition Deep Neural Network Parameterization with Residual Adapters](https://arxiv.org/abs/2401.00971) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-task Prompt Tuning for Recommendation](https://arxiv.org/abs/2408.17214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

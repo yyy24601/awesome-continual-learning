@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception](https://arxiv.org/abs/2512.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond](https://arxiv.org/abs/2503.10460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-Weight Cross-Modal Enhancement Method with Benchmark Construction for UAV-based Open-Vocabulary Object Detection](https://arxiv.org/abs/2509.06011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LIMO: Less is More for Reasoning](https://arxiv.org/abs/2502.03387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Density-Based Anomaly Score Normalization for Domain Generalization](https://arxiv.org/abs/2509.10951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Performance vs. Out-of-Distribution Generalization: An Empirical Analysis of Personalized Federated Learning in Heterogeneous Data Environments](https://arxiv.org/abs/2510.24503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adaptive Structural Priors for Generalizable Diabetic Retinopathy Grading](https://arxiv.org/abs/2504.19362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Semi-Supervised Anomaly Detection in Brain MRI Using a Domain-Agnostic Deep Reinforcement Learning Approach](https://arxiv.org/abs/2508.01137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Set Pivot Learning: Redefining Generalized Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shift-Aware Calibration for Fine-Tuned CLIP: Leveraging Image-Text Alignment](https://arxiv.org/abs/2501.19060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Should Bias be Eliminated? A General Framework to Use Bias for OOD Generalization](https://arxiv.org/abs/2507.17001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple Mechanistic Explanations for Out-Of-Context Reasoning](https://arxiv.org/abs/2507.08218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](https://arxiv.org/abs/2505.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulate, Refocus and Ensemble: An Attention-Refocusing Scheme for Domain Generalization](https://arxiv.org/abs/2507.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

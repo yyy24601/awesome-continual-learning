@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://arxiv.org/abs/2611.26835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Maxwellian Velocity Statistics in Supercooled Liquids and Their Possible Relation to Super-Arrhenius Viscosity](https://arxiv.org/abs/2606.31985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models](https://arxiv.org/abs/2612.05130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](https://arxiv.org/abs/2611.34112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NOVA: Technology-Architecture Co-Design of Near-Memory Processing for Attention-SSM-MoE Hybrid LLM Inference](https://arxiv.org/abs/2608.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel Algorithms and Model Architectures for DeepLearning in Intelligent Systems: A ComprehensiveSurvey of Methods, Evaluation, and ScalableDeployment](https://doi.org/10.21203/rs.3.rs-12185036/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [NOWJ@COLIEE 2026: Adaptive Pipelines for Legal Retrieval and Reasoning](https://arxiv.org/abs/2607.16603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +58,7 @@
 | [Output Dilution: Redundant but Fragile Representations in MoE Models](https://arxiv.org/abs/2608.25231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outside the Purview of the Reward: Capability Drift in Multilingual Post-Training](https://arxiv.org/abs/2611.15717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving](https://arxiv.org/abs/2611.11857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Owned Units at Scale: Zero-Forgetting Continual Learning with gov_mask on a 763-Billion-Parameter Mixture-of-Experts Model](https://doi.org/10.5281/zenodo.25700437) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](https://arxiv.org/abs/2612.02987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pacing Branch Parallelism in LLM Serving](https://arxiv.org/abs/2605.06914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Packet-wise multi-hop quantum routing of hybrid quantum-classical packets](https://arxiv.org/abs/2611.13625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,6 +76,7 @@
 | [PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction](https://arxiv.org/abs/2604.00074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-MoE Mamba: A Patch-Ordered Mixture-of-Experts State Space Architecture for Medical Image Segmentation](https://doi.org/10.1109/chase69719.2026.00046) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Path-Constrained Mixture-of-Experts](https://arxiv.org/abs/2603.18297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Path Language: Distilling a Trillion-Parameter Mixture-of-Experts&#x27; Routing Paths as Discrete Thoughts](https://doi.org/10.5281/zenodo.25676665) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://doi.org/10.1145/3830454.3832747) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PathMoE: Interpretable Multimodal Interaction Experts for Pediatric Brain Tumor Classification](https://arxiv.org/abs/2603.01547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pattern Selectivity is Not Task-Causal Structure: A Cross-Architecture Mechanistic Study of Composed-Task Circuits in 1B-Class Language Models](https://arxiv.org/abs/2606.05378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios](https://arxiv.org/abs/2601.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recognition-Conditioned Reasoning: A Training-Free Multimodal-LLM Pipeline for Fine-Grained Micro-Action Understanding](https://doi.org/10.1145/3767308.3837682) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Redesign Mixture-of-Experts Routers with Manifold Power Iteration](https://arxiv.org/abs/2606.12397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models](https://arxiv.org/abs/2608.01784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reformulate LLM Reinforcement Learning for Efficient Training under Black-box Discrepancy](https://arxiv.org/abs/2606.08779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion](https://doi.org/10.5281/zenodo.25288871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Refusal Steering Creates Capable and Dangerous Agents](https://arxiv.org/abs/2612.01145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regime-Gated Residual Mixture-of-Experts for Cross-Sectional Volatility Forecasting](https://doi.org/10.1145/3858063.3858798) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2604.07298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoMTL: A Programming Framework for Automating Efficient Multi-Task Learning](https://arxiv.org/abs/2110.13076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Conflict-Averse Gradient Descent for Multi-task Learning](https://arxiv.org/abs/2110.14048) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Factors of Influence for Transfer Learning across Diverse Appearance Domains and Task Types](https://arxiv.org/abs/2103.13318) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Semi-Supervised and Domain-Adaptive Semantic Segmentation with Self-Supervised Depth Estimation](https://arxiv.org/abs/2108.12545) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Level Task Parameters: A Robust Multi-task Weighting Framework](https://arxiv.org/abs/2106.06129) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

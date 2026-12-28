@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-task Representation Learning for Mixed Integer Linear Programming](https://arxiv.org/abs/2412.14409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-View Multi-Task Modeling with Speech Foundation Models for Speech Forensic Tasks](https://arxiv.org/abs/2410.12947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nacala-Roof-Material: Drone Imagery for Roof Detection, Classification, and Segmentation to Support Mosquito-borne Disease Risk Assessment](https://arxiv.org/abs/2406.04949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Negation Triplet Extraction with Syntactic Dependency and Semantic Consistency](https://arxiv.org/abs/2404.09830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [SkillNet-NLU: A Sparsely Activated Model for General-Purpose Natural Language Understanding](https://arxiv.org/abs/2203.03312) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Edge-Efficient Dense Predictions with Synergistic Multi-Task Neural Architecture Search](https://arxiv.org/abs/2210.01384) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Representations: A Uniﬁed Look at Multiple Task and Domain Learning](https://arxiv.org/abs/2204.02744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoMTL: A Programming Framework for Automating Efficient Multi-Task Learning](https://arxiv.org/abs/2110.13076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Conflict-Averse Gradient Descent for Multi-task Learning](https://arxiv.org/abs/2110.14048) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

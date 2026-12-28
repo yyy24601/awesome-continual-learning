@@ -168,6 +168,7 @@
 | [Semiparametric Bayesian structure learning of nonparanormal directed acyclic graphs with local--global shrinkage](https://arxiv.org/abs/2609.13007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SENS-ASR: Semantic Embedding injection in Neural-transducer for Streaming Automatic Speech Recognition](https://doi.org/10.63317/2bpj98q88wzi) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sentence Curve Language Models](https://arxiv.org/abs/2602.01807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seq 711_ Quantum Ridgelet Transform (QRT) for Neural Network Sparsification: Amplitude Encoding, Radon–QFT Operator Factorization, and Subtractive Winning-Ticket Extraction Under HIC Governance](https://doi.org/10.5281/zenodo.25672377) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sequence-to-Sequence Refinement for EEND-VC Diarization with a Shared Encoder](https://arxiv.org/abs/2611.02709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Serving-Aligned Entire-Space Conversion Modeling via Click-Through Rate Knowledge Distillation](https://arxiv.org/abs/2611.15137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SETAREH Transform: A Sorting-Assisted Haar-Wavelet Sparsification Method for Approximate Inner-Product Computation](https://arxiv.org/abs/2610.23338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [SMETA-ZSL:Semantic Meta-Alignment for Zero-Shot Threat Classification](https://arxiv.org/abs/2607.09936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMILE: Bridging Continuous Optimization and Discrete Symbolic Recovery](https://arxiv.org/abs/2609.04639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Social-JEPA: Emergent Geometric Isomorphism](https://arxiv.org/abs/2603.02263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

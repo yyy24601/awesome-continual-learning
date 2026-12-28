@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Clinical Pathways as Safety Specifications for Physical AI in Hospital Wards](https://arxiv.org/abs/2607.19827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClinNet: Evidential Ordinal Regression with Bilateral Asymmetry and Prototype Memory for Knee Osteoarthritis Grading](https://arxiv.org/abs/2601.17315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-form predictive coding via hierarchical Gaussian filters](https://arxiv.org/abs/2605.20293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cloud-Native Evaluation-as-a-Service: A Microservices Architecture for Scalable AI Monitoring with Conformal Guarantees](https://arxiv.org/abs/2607.21623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +16,7 @@
 | [Code and derived data for: Cell-level conformal uncertainty and end-of-life alarms for lithium-ion cells under random-walk duty cycles](https://doi.org/10.5281/zenodo.25569433) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code and validation data for geographical transferability and conformal uncertainty of groundwater contaminant predictions in the Middle Benue Trough, Nigeria](https://doi.org/10.5281/zenodo.25432209) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CODE: Cross-Modal Calibration and Dynamic Suppression for Open World Object Detection](https://doi.org/10.1145/3767308.3836545) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Code, Data and Results for &quot;Weather-Regime-Aware Conformal Prediction and Explainable Machine Learning for Day-Ahead Solar Irradiation Forecasting and Sustainable Photovoltaic Planning in Arid Regions&quot;](https://doi.org/10.5281/zenodo.25667824) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for: Aggregate calibration does not ensure regional reliability of predictive uncertainty in satellite image reconstruction](https://doi.org/10.5281/zenodo.25550872) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for: Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening](https://doi.org/10.5281/zenodo.25361598) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for: From classification to evidence: calibrated likelihood ratios for sex estimation from intraoral occlusal photographs combining deep learning and arch landmarks](https://doi.org/10.5281/zenodo.25391738) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](https://arxiv.org/abs/2609.27955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CUBF: a risk-aware framework for accurate pancreas and tumor segmentation](https://doi.org/10.1186/s12880-026-03185-3) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
 | [CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening](https://arxiv.org/abs/2601.02562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cycle-Consistent and Uncertainty-Aware Neural Surrogates for Tokamak Edge Plasmas](https://arxiv.org/abs/2607.21407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D2LDM: A Dual-Stage Latent Diffusion Framework for Transferable Demand Forecasting](https://doi.org/10.21872/annual2026_17064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |

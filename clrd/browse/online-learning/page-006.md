@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reliable Abstention under Adversarial Injections: Tight Lower Bounds and New Upper Bounds](https://arxiv.org/abs/2602.20111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remedial online teaching in theory and practice online summer course: Balance between summer and course](https://doi.org/10.65106/apubs.2005.3471) | 2026 | ASCILITE Publications | — | — | Metadata verified | metadata_api |
+| [Replacing Tunable Parameters in Weather and Climate Models with State-Dependent Functions using Reinforcement Learning](https://doi.org/10.1029/2026ms005745) | 2026 | Journal of Advances in Modeling Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Replicable Constrained Bandits](https://arxiv.org/abs/2602.14580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Drift in Continual Learning: LoRA versus N-gram Memory](https://arxiv.org/abs/2610.14921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on the Effectiveness of Online and Blended Learning](https://doi.org/10.4324/9781003623601-7) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
 | [Research on the Impact of Digital Rural Construction in China on Farmers&#x27; Livelihood Resilience](https://doi.org/10.21203/rs.3.rs-11441314/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -90,6 +94,7 @@
 | [Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics](https://arxiv.org/abs/2610.13142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Dependent Regret and Constraint Violation Bounds for Online Convex Optimization with Time-Varying Constraints](https://arxiv.org/abs/2603.14319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Reinforcement Learning for Bayesian Persuasion : Application to Intelligent Interactive Driving](https://arxiv.org/abs/2607.13576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Students’ Perceptions on the Use of Digital Learning Platforms in Developing 21st-Century Skills: A Systematic Literature Review](https://doi.org/10.33687/ijef.003.05.00198) | 2026 | International Journal of Education Foundations | — | — | Metadata verified | metadata_api |
 | [Submodular Policy Learning for Distributed Task Allocation in Open Multi-Agent Systems](https://arxiv.org/abs/2608.14390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Swap Regret Minimization Through Response-Based Approachability](https://arxiv.org/abs/2602.06264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWGDN: Improving Gated Delta Networks with Sliding-Window Attention](https://arxiv.org/abs/2611.33257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,10 +158,12 @@
 | [Tube-Based Robust Data-Driven Predictive Control for Linear Time-Invariant Systems](https://arxiv.org/abs/2604.15252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics](https://arxiv.org/abs/2611.06442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinLoop: Simulation-in-the-Loop Digital Twins for Online Multi-Agent Reinforcement Learning](https://doi.org/10.1109/mdm71479.2026.00092) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Typology and Conditions for Implementing Blended Learning Models in Higher Education Institutions](https://doi.org/10.58962/2708-4809.siuty.2027.06) | 2026 | Spiritual-intellectual upbringing and teaching of youth in the 21st century | — | — | Metadata verified | metadata_api |
 | [UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks](https://arxiv.org/abs/2611.14281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning](https://arxiv.org/abs/2607.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UTILIZATION OF ONLINE LEARNING SYSTEM FOR ENHANCEMENT OF STORY HOUR’S PROGRAMME OF PUBLIC LIBRARIES IN SOUTH-EAST, NIGERIA.](https://doi.org/10.61955/qozpqr) | 2026 | Heartbeat Journal of Library and Information Science | — | — | Metadata verified | metadata_api |
 | [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards](https://arxiv.org/abs/2612.32883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Adaptive Budgeted Multi-Armed Bandits for IoT with Dynamic Resource Constraints](https://doi.org/10.1109/globecom59602.2025.11432479) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models](https://arxiv.org/abs/2508.07570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive, Efficient and Fair Resource Allocation in Cloud Datacenters leveraging Weighted A3C Deep Reinforcement Learning](https://arxiv.org/abs/2506.00929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Online Optimization for Microgrids with Renewable Energy Sources](https://arxiv.org/abs/2512.04778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Parallel Downloader for Large Genomic Datasets](https://arxiv.org/abs/2508.05511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive prediction theory combining offline and online learning](https://arxiv.org/abs/2512.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive, Robust and Scalable Bayesian Filtering for Online Learning](https://arxiv.org/abs/2505.07267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptivity and Universality: Problem-dependent Universal Regret for Online Convex Optimization](https://arxiv.org/abs/2511.19937) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AdaSlicing: Adaptive Online Network Slicing under Continual Network Dynamics in Open Radio Access Networks](https://doi.org/10.1109/infocom55648.2025.11044475) | 2025 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Federated Fine-Tuning Paradigm of Foundation Models in Heterogenous Wireless Networks](https://doi.org/10.1109/globecom59602.2025.11432417) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

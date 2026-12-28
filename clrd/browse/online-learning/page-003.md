@@ -103,6 +103,7 @@
 | [Design-based causal inference for ROC curves](https://arxiv.org/abs/2611.34057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Adaptive Affective Chatbots for Online Learning: Trade-offs Between User Control, Automation, and Transparency](https://arxiv.org/abs/2610.03803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing and Evaluating Instructor Training for an Online Machine Learning Course](https://doi.org/10.18260/1-2--58628) | 2026 | ASEE Annual Conference &amp; Exposition | — | — | Metadata verified | metadata_api |
+| [DESIGNING AN ONLINE ENGLISH COURSE FOR HOTEL GUEST SERVICES: AN ESP-ORIENTED INSTRUCTIONAL FRAMEWORK](https://doi.org/10.36989/didaktik.v12i04.22212) | 2026 | Didaktik: Jurnal Ilmiah PGSD STKIP Subang | — | — | Metadata verified | metadata_api |
 | [Designing for online communities of learning](https://doi.org/10.65106/apubs.2005.3478) | 2026 | ASCILITE Publications | — | — | Metadata verified | metadata_api |
 | [Designing Human-GenAI Interaction for cMOOC Discussion Facilitation: Effects of a Collaborative AI-in-the-Loop Workflow on Social and Cognitive Presence](https://arxiv.org/abs/2603.29285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing real-time Koopman-based predictive control from nonlinear distributed-parameter models: Application to ethanol steam reforming](https://arxiv.org/abs/2612.33745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -147,6 +148,7 @@
 | [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Synchronous vs. Asynchronous Communication on Student Outcomes](https://doi.org/10.4018/979-8-3373-9068-0.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Using Blended Learning in Teaching English Language for Students of English Department at Badakhshan University](https://doi.org/10.63810/mg8ggs39) | 2026 | Pamir International Journal of Social Science | — | — | Metadata verified | metadata_api |
+| [Effects of an interaction-enhanced model of online piano instruction on teacher–student interaction and musical performance: A quasi-experimental study](https://doi.org/10.12975/rastmd.20261445) | 2026 | rast müzikoloji dergisi | — | — | Metadata verified | metadata_api |
 | [Efficient and Robust Online Learning to Rank in Decentralized Systems](https://arxiv.org/abs/2606.12246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Exploration at Scale](https://arxiv.org/abs/2603.17378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient learning by implicit exploration in bandit problems with side observations](https://arxiv.org/abs/2604.24555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +203,4 @@
 | [FBSDiff++: Improved Frequency Band Substitution of Diffusion Features for Efficient and Highly Controllable Text-Driven Image-to-Image Translation](https://arxiv.org/abs/2601.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Find Something You Can&#x27;t Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-Time Analysis of Supervisory Switching Control via Graph-Structured Model Evaluation](https://arxiv.org/abs/2611.36397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Online Representation Learning Based on Similarity Matching](https://arxiv.org/abs/2606.01546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FENOMENOLOGI PENGALAMAN MAHASISWA PENDIDIKAN EKONOMI UNESA MENGHADAPI PROBLEMATIKA DALAM PEMBELAJARAN DARING](https://doi.org/10.51878/learning.v7i1.18137) | 2026 | LEARNING: Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran | — | — | Metadata verified | metadata_api |

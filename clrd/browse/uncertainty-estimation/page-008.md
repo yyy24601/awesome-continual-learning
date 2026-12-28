@@ -4,12 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation](https://arxiv.org/abs/2611.19706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MRUF: Multi-granularity Routing with Uncertainty-Aware Fusion for Robust Multimodal Sentiment Analysis](https://doi.org/10.1109/smc63593.2026.11788108) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes](https://arxiv.org/abs/2612.19495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent Conformal Prediction with Personalized Statistical Validity](https://arxiv.org/abs/2606.00717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent Framework for Audit Risk Assessment with Explicit Uncertainty and Evidence Conflict Modeling](https://doi.org/10.1145/3844275.3844321) | 2026 | Proceedings of the  2nd International Conference on Artificial Intelligence and Digital Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Channel Feature Fusion and Monte Carlo Dropout for Uncertainty-Aware Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.15234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi‐Criteria Dynamic Weighting for Batch Mode Active Learning in Aero‐Engine Remaining Useful Life Prediction](https://doi.org/10.1002/qre.70549) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Multi-Decadal Effective Decline of Chlordecone in Martinique Soils: Bayesian Inference from Left-Censored Monitoring Data](https://doi.org/10.1016/j.envpol.2026.129598) | 2026 | Environmental Pollution | — | — | Metadata verified | metadata_api |
 | [Multifidelity Monte Carlo for Efficient Estimation of Drag-Coefficient Statistics in Rarefied Satellite Aerodynamics](https://arxiv.org/abs/2604.21943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Fidelity Quantile Regression](https://arxiv.org/abs/2605.10406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Granularity Conformal Prediction for Reliable Neural-Operator Automotive Aerodynamic Surrogates](https://arxiv.org/abs/2607.17297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration](https://arxiv.org/abs/2605.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Skin Lesion Classification with Swin Transformer and Clinical Metadata Fusion](https://arxiv.org/abs/2608.07574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimode process monitoring based on adaptive normalization and uncertainty estimation](https://doi.org/10.1016/j.cjche.2026.04.023) | 2026 | Chinese Journal of Chemical Engineering | — | — | Metadata verified | metadata_api |
 | [Multi-Prior Knowledge Driving and Evidential Calibration for Trustworthy Brain Tumor Segmentation](https://doi.org/10.24433/co.3072346.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Multiscale Hypersonic Boundary Layer Reconstruction via Spectral Binning and Subdomain-wise Conditional Diffusion](https://arxiv.org/abs/2606.15023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-source conformal prediction: leveraging heterogeneity via localization](https://arxiv.org/abs/2609.14531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Probing unknown nonperturbative effects in $b \to s \ell\ell$ with inclusive and exclusive observables](https://arxiv.org/abs/2605.06567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [probly: Uncertainty-Aware Machine Learning](https://arxiv.org/abs/2611.29762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProbPlug: A Plugin Uncertainty Network for Reliable Confidence in LLM Binary Classification](https://arxiv.org/abs/2609.10122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProfileField — spatial profile simulation after a strong context model: covariance-faithful sampling and cross-fitted residual models for GEDI](https://doi.org/10.21203/rs.3.rs-11645636/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Profile Screening and Frequency-Secure Operating Limit Derivation for Data Center Microgrids](https://arxiv.org/abs/2611.23504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Project Caliper &amp; The Operative American Reality](https://doi.org/10.5281/zenodo.25470502) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Prompt PerturbAItions: Mechanisms of LLM Response Inconsistencies](https://arxiv.org/abs/2605.30913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Propagating the prior from far to near offset: A self-supervised diffusion framework for progressively recovering near-offsets of towed-streamer data](https://arxiv.org/abs/2602.01909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Propagation-Consistent Wireless Environment Digital Twin Construction Under Sparse Measurements](https://arxiv.org/abs/2605.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prospective validation of geostatistical and machine-learning air pollution maps at later-opened monitors](https://doi.org/10.5281/zenodo.25632550) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Protection Levels for Vision-Based Pose Estimation](https://doi.org/10.1109/dasc70579.2026.11787967) | 2026 | AIAA DATC/IEEE 45th Digital Avionics Systems Conference (DASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

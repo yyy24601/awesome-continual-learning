@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anisotropic Permeability Tensor Prediction from Porous Media Microstructure via Physics-Informed Progressive Transfer Learning with Hybrid CNN-Transformer](https://arxiv.org/abs/2603.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://doi.org/10.1109/aim65483.2026.11658248) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Non-stationary, Amortized, Transfer Learning Approach for Modeling Italian Air Quality](https://doi.org/10.1016/j.spasta.2026.101034) | 2026 | Spatial Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Approach for Testing Water Safety Using Deep Learning Inference of Microscopic Images of Unincubated Water Samples](https://doi.org/10.1007/s13201-026-02974-z) | 2026 | Applied Water Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Transfer Learning Approach for Mental Stability Classification from Voice Signal](https://arxiv.org/abs/2601.16793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,6 +124,7 @@
 | [Borrowing Strength Across Stores: Transfer Learning for Choice-Based Revenue Management](https://arxiv.org/abs/2610.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Brain Tumor Classification Using MRI Images (BrTCMI)](https://doi.org/10.17632/8kdbnj3gjb) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Brain Tumor Detection From MRI Images Using Convolutional Neural Network (CNN)](https://doi.org/10.1097/jce.0000000000000796) | 2026 | Journal of Clinical Engineering | — | — | Metadata verified | metadata_api |
 | [Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation](https://arxiv.org/abs/2606.01783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breast Cancer Classification in Ultrasound Images Using Two-Phase EfficientNetB7 Transfer Learning](https://doi.org/10.55041/ijcope.v2i12.046) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Comparative Evaluation of Pre-trained Convolutional Neural Networks for Multi-class Skin Lesion Classification: Impact of Fine-Tuning vs. Frozen-Base Transfer Learning](https://doi.org/10.7759/cureus.121167) | 2026 | Cureus | — | — | Metadata verified | metadata_api |
 | [Comparative Study of Word Alignment Algorithms for a Russian-English Pair](https://doi.org/10.25205/1818-7935-2026-24-3-41-52) | 2026 | Vestnik NSU Series Linguistics and Intercultural Communication | — | — | Metadata verified | metadata_api |
 | [Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials](https://doi.org/10.26434/chemrxiv.15014523/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
-| [Comparison of CNN Architectures for the Best Model in Wild Medicinal Plant Classification Based on Mobile](https://doi.org/10.32664/smatika.v16i04.2589) | 2026 | SMATIKA JURNAL | — | — | Metadata verified | metadata_api |
-| [Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning](https://arxiv.org/abs/2610.32913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Component Pooling Trained Across Orientations for Few-Shot Remote Sensing Scene Classification](https://arxiv.org/abs/2610.33518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization](https://arxiv.org/abs/2601.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

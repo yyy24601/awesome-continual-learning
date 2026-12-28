@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Effects of Operational Complexity and Audit Delay on Audit Quality: The Moderating Role of Firm Size in Food and Beverage Companies Listed on the Indonesia Stock Exchange](https://doi.org/10.65310/4emayd97) | 2026 | International Journal of Economic and Business Research | — | — | Metadata verified | metadata_api |
+| [The Fundamental Structure of Risk: From Characteristics to Covariance](https://arxiv.org/abs/2607.24410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tight Bounds for Vertically Distributed Differentially Private Covariance Estimation via a Quasi-Gaussian Exponential Mechanism](https://arxiv.org/abs/2612.20070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Topics in Missing Data and Deep Learning Theory](https://doi.org/10.17863/cam.137371) | 2026 | Apollo (University of Cambridge) | — | — | Metadata verified | metadata_api |
+| [TorchDCM: A Unified PyTorch-Native Package for Discrete Choice Modeling](https://arxiv.org/abs/2608.19231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tractable Gaussian Phase Retrieval with Heavy Tails and Adversarial Corruption with Near-Linear Sample Complexity](https://arxiv.org/abs/2601.18245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Denoising of Low-Rank Plus Sparse Matrices under Ambient and Rank Growth](https://arxiv.org/abs/2601.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Point Dependent Wild Bootstrap for Weakly Dependent Estimating Equations](https://arxiv.org/abs/2609.32369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Step MV-DeepONet: Probabilistic Operator Learning for Uncertainty Propagation Driven by Random Input Fields](https://arxiv.org/abs/2608.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [U-centering as subset ANOVA: edge regression and higher-order theory](https://arxiv.org/abs/2608.01364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbiased Covariance, Biased Spectrum: Sampling in Spectral Regularization](https://arxiv.org/abs/2612.35753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for the Fission Matrix Method: A Rigorous Mathematical Framework and Computationally Efficient Alternatives](https://arxiv.org/abs/2609.33161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Mitigating Dataset Corruption in LLM Steering](https://arxiv.org/abs/2603.03206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the LKJ Distribution: Properties and JAGS/OpenBUGS Implementation](https://doi.org/10.35566/jbds0278) | 2026 | Journal of Behavioral Data Science | — | — | Metadata verified | metadata_api |
+| [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Portfolio Shrinkage](https://doi.org/10.1093/rfs/hhag084) | 2026 | Review of Financial Studies | — | — | Metadata verified | metadata_api |
 | [Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay](https://arxiv.org/abs/2608.27662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of harmonic-space likelihood methods for LiteBIRD B-mode polarisation analysis](https://arxiv.org/abs/2610.18036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,9 +26,10 @@
 | [Vine Copula VAR:From Recursive Margins to Joint Forecast Inference](https://arxiv.org/abs/2610.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vyntri: Analytic Adaptation of Frozen Pretrained Vision Representations for CPU-Constrained Image Classification](https://doi.org/10.5281/zenodo.25446420) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Asynchronicity Meets Price Staleness: Robust Estimation of High-Frequency Covariance](https://doi.org/10.1080/07350015.2026.2755404) | 2026 | Journal of Business and Economic Statistics | — | — | Metadata verified | metadata_api |
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast Iterative Robust Principal Component Analysis Method](https://arxiv.org/abs/2506.16013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [With random regressors, least squares inference is robust to correlated errors with unknown correlation structure](https://arxiv.org/abs/2410.05567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Noise Covariance Estimation under Colored Noise using Dynamic Expectation Maximization](https://arxiv.org/abs/2308.07797) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Data Fusion Method for Quantile Treatment Effects](https://arxiv.org/abs/2307.07918) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Almost sharp covariance and Wishart-type matrix estimation](https://arxiv.org/abs/2307.09190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analysis of wall-modelled particle/mesh PDF methods for turbulent parietal flows](https://doi.org/10.1515/mcma-2023-2017) | 2023 | Monte Carlo Methods and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Parameter-Free Two-Bit Covariance Estimator with Improved Operator Norm Error Rate](https://arxiv.org/abs/2308.16059) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Application of fused graphical lasso to statistical inference for multiple sparse precision matrices](https://arxiv.org/abs/2303.01326) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Simple Method for Predicting Covariance Matrices of Financial Returns](https://arxiv.org/abs/2305.19484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Covariance Estimation for Multi-group Matrix-variate Data](https://arxiv.org/abs/2302.09211) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Better and Simpler Lower Bounds for Differentially Private Statistical Estimation](https://arxiv.org/abs/2310.06289) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Catoni: Sharper Rates for Heavy-Tailed and Robust Mean Estimation](https://arxiv.org/abs/2311.13010) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal inference in network experiments: regression-based analysis and design-based properties](https://arxiv.org/abs/2309.07476) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustered Policy Decision Ranking](https://arxiv.org/abs/2311.12970) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Bearing Estimation Using Set Membership Methods](https://arxiv.org/abs/2304.07996) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combined Invariant Subspace \&amp; Frequency-Domain Subspace Method for Identification of Discrete-Time MIMO Linear Systems](https://doi.org/10.1016/j.sysconle.2023.105641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concentration inequalities for high-dimensional linear processes with dependent innovations](https://arxiv.org/abs/2307.12395) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-trading networks for modeling dynamic interdependency structures and estimating high-dimensional covariances in US equity markets](https://arxiv.org/abs/2302.09382) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence](https://arxiv.org/abs/2305.12981) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance estimation using h-statistics in Monte Carlo and multilevel Monte Carlo methods](https://arxiv.org/abs/2311.01336) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

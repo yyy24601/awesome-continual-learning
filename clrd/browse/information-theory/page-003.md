@@ -118,6 +118,7 @@
 | [Reliability-aware Cross-sample Enhancement for Robust Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.30470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replicating TRACE: A Practitioner&#x27;s Guide to Its Threshold and Particle Budget](https://arxiv.org/abs/2609.01108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replication code for: Congestion-Deconfounded Spatiotemporal Graph Transformer and Pareto-Safe Control for Interactive Parametric Public Art in Simulated Urban Plazas](https://doi.org/10.5281/zenodo.25059910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Replication code for: Ontology-Marginalized Reference Attention for Controllable Intangible Cultural Heritage Image Generation under Incomplete Metadata](https://doi.org/10.5281/zenodo.25673994) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation Before Weighting: Semantic Retention in Frozen 3D Foundation-Model Fusion](https://arxiv.org/abs/2609.12099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning and Generative AI Technologies: Yoshua Bengio’s Contributions to Intelligent Systems](https://doi.org/10.59646/865/33) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Resource-matched acquisition of functional assessment data for dementia progression forecasting](https://doi.org/10.1016/j.array.2026.101519) | 2026 | Array | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Towards Diverse and Comprehensive Benchmarks for Mutual Information Estimation](https://arxiv.org/abs/2607.03487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards interpretable machine learning models for the physical layer of 6G](http://urn.fi/URN:ISBN:978-952-61-6231-7) | 2026 | UEF eRepo (University of Eastern Finland) | — | — | Metadata verified | metadata_api |
 | [Towards Pretraining Text Encoders for TabPFN](https://arxiv.org/abs/2606.04876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tracing the Arrow of Time: Diagnosing Temporal Information Flow in Video-LLMs](https://arxiv.org/abs/2605.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

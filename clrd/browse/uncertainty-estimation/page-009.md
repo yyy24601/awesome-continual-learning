@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS](https://arxiv.org/abs/2612.40160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProfileField — spatial profile simulation after a strong context model: covariance-faithful sampling and cross-fitted residual models for GEDI](https://doi.org/10.21203/rs.3.rs-11645636/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Profile Screening and Frequency-Secure Operating Limit Derivation for Data Center Microgrids](https://arxiv.org/abs/2611.23504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Project Caliper &amp; The Operative American Reality](https://doi.org/10.5281/zenodo.25470502) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Prompt PerturbAItions: Mechanisms of LLM Response Inconsistencies](https://arxiv.org/abs/2605.30913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Propagating the prior from far to near offset: A self-supervised diffusion framework for progressively recovering near-offsets of towed-streamer data](https://arxiv.org/abs/2602.01909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Propagation-Consistent Wireless Environment Digital Twin Construction Under Sparse Measurements](https://arxiv.org/abs/2605.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prospective validation of geostatistical and machine-learning air pollution maps at later-opened monitors](https://doi.org/10.5281/zenodo.25632550) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Protection Levels for Vision-Based Pose Estimation](https://doi.org/10.1109/dasc70579.2026.11787967) | 2026 | AIAA DATC/IEEE 45th Digital Avionics Systems Conference (DASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Provably Guaranteed Polytopic Uncertainty Quantification for SLAM](https://doi.org/10.15607/rss.2026.xxii.053) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions](https://arxiv.org/abs/2611.39398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PUC: Posterior Uncertainty Calibration for Training-Free Diffusion Guidance](https://doi.org/10.1145/3862739.3863326) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
@@ -162,6 +171,7 @@
 | [Sampling Parallelism for Fast and Efficient Bayesian Learning](https://doi.org/10.1145/3815572.3815745) | 2026 | Proceedings of the Platform for Advanced Scientific Computing Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SA-ResGS: Self-Augmented Residual 3D Gaussian Splatting for Next Best View Selection](https://arxiv.org/abs/2601.03024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAVOR: Self-Aware Visual Grounding via Confidence-Calibrated Reinforcement Learning for Multimodal Hallucination Mitigation](https://arxiv.org/abs/2609.16601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaffold-Aware Machine Learning and Explainable Toxicophore Stability for In Silico Drug-Induced Liver Injury Assessment](https://doi.org/10.22037/ijmtfm.v16.53862) | 2026 | International Journal of Medical Toxicology and Forensic Medicine | — | — | Metadata verified | metadata_api |
 | [Scalable Bayesian full waveform inversion via dual augmented Lagrangian SVGD](https://arxiv.org/abs/2603.24751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Bayesian Optimization for Efficient Exploration of Moire Patterns](https://arxiv.org/abs/2611.12010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Data-Driven Reachability Analysis and Control via Koopman Operators with Conformal Coverage Guarantees](https://arxiv.org/abs/2601.01076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +192,7 @@
 | [SCP-NL2TL: Selective Conformal Prediction with Semantic Verification for Natural Language to Temporal Logic Specifications](https://arxiv.org/abs/2608.05439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [scprism](https://doi.org/10.5281/zenodo.25036162) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction](https://arxiv.org/abs/2612.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SEASONAL AND CONDITIONAL COVERAGE OF CONFORMAL PREDICTION INTERVALS FOR GRIDDED DAILY SOLAR IRRADIATION IN FIVE TURKISH CITIES](https://doi.org/10.51477/mejs.2071529) | 2026 | Middle East Journal of Science | — | — | Metadata verified | metadata_api |
 | [Seasonal day–night surface urban heat island indices, built-environment drivers, and GeoAI attribution uncertainty for Ahvaz, Iran (2024)](https://doi.org/10.5281/zenodo.25094429) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models](https://arxiv.org/abs/2612.09158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SegWithU: Uncertainty as Perturbation Energy for Single-Forward-Pass Risk-Aware Medical Image Segmentation](https://arxiv.org/abs/2604.15271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Self-Aware Knowledge Probing: Evaluating Language Models&#x27; Relational Knowledge through Confidence Calibration](https://arxiv.org/abs/2601.18901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Certification of High-Risk AI Systems: The Example of AI-based Facial Emotion Recognition](https://arxiv.org/abs/2601.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SELFDOUBT: Uncertainty Quantification for Reasoning LLMs via the Hedge-to-Verify Ratio](https://arxiv.org/abs/2604.06389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Ensembling Vision-Language Models for Chart Data Extraction](https://arxiv.org/abs/2605.27298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Organized Conformal Prediction: Reducing Regional Coverage Gaps with Unsupervised Group Discovery](https://arxiv.org/abs/2606.29403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Conformal Prediction with Equivariant Bootstrapping for Image Uncertainty Quantification](https://arxiv.org/abs/2605.18655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Laplace Approximation for Bayesian Uncertainty Quantification](https://arxiv.org/abs/2605.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning, Dialect Adaptation and Uncertainty-Aware Automatic Speech Recognition for Hausa Language: A Systematic Literature Review](https://doi.org/10.5281/zenodo.25625375) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Self-Supervised Uncertainty Estimation For Super-Resolution of Satellite Images](https://arxiv.org/abs/2603.14074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Self-Distillation for Language Model Uncertainty](https://arxiv.org/abs/2602.04577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SemHash-LLM: A Multi-Granularity Semantic Hashing Framework for Document Deduplication](https://doi.org/10.1109/caibda70336.2026.11621091) | 2026 | 6th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Semi-Dense Matching Uncertainty Is Not Just Local Confidence](https://arxiv.org/abs/2608.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

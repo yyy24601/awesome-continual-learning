@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Effectiveness of self-supervised pre-training for speech recognition](https://arxiv.org/abs/1911.03912) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Learning of Visual Representations from Uncurated Instructional Videos](https://arxiv.org/abs/1912.06430) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ERNIE: Enhanced Language Representation with Informative Entities](https://arxiv.org/abs/1905.07129) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Grained Action Retrieval Through Multiple Parts-of-Speech Embeddings](https://arxiv.org/abs/1908.03477) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Pre-Training for Speech with Autoregressive Predictive Coding](https://arxiv.org/abs/1910.12607) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Just Go with the Flow: Self-Supervised Scene Flow Estimation](https://arxiv.org/abs/1912.00497) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Correspondence from the Cycle-Consistency of Time](https://arxiv.org/abs/1903.07593) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparison of CNN Architectures for the Best Model in Wild Medicinal Plant Classification Based on Mobile](https://doi.org/10.32664/smatika.v16i04.2589) | 2026 | SMATIKA JURNAL | — | — | Metadata verified | metadata_api |
+| [Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning](https://arxiv.org/abs/2610.32913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Component Pooling Trained Across Orientations for Few-Shot Remote Sensing Scene Classification](https://arxiv.org/abs/2610.33518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization](https://arxiv.org/abs/2601.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compute‐Aware Remaining Useful Life Prediction via Stage‐Aware Token‐Risk Routing and a Residual Expert](https://doi.org/10.1002/qre.70538) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Computed tomography-based transformer model for non-invasive prediction of portal venous pressure in chronic liver diseases](https://doi.org/10.3748/wjg.121435) | 2026 | World Journal of Gastroenterology | — | — | Metadata verified | metadata_api |
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -29,6 +33,7 @@
 | [Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo](https://arxiv.org/abs/2611.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COVID-19 pandemic, imaging and artificial intelligence (AI) with transfer learning](https://doi.org/10.7546/sb.40.04.04.2026) | 2026 | Series on Biomechanics | — | — | Metadata verified | metadata_api |
 | [CRC-SAM: SAM-Based Multi-Modal Segmentation and Quantification of Colorectal Cancer in CT, Colonoscopy, and Histology Images](https://doi.org/10.1109/isbi61048.2026.11515679) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Crop Disease Diagnosis and Remedy Recommendation System Using Deep Learning](https://doi.org/10.56726/irjmets106531) | 2026 | International Research Journal of Modernization in Engineering Technology and Science | — | — | Metadata verified | metadata_api |
 | [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attentive Bayesian Low-Rank Adaptation for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Cultivar Prediction of Blueberry Soluble Solids Content Based on Hyperspectral Imaging and Transfer Learning](https://doi.org/10.1007/s12161-026-03408-x) | 2026 | Food Analytical Methods | — | — | Metadata verified | metadata_api |
@@ -126,6 +131,7 @@
 | [Development of a Deep Reinforcement Learning Approach for Transition State Search in Molecular Systems: A Transferable Model Across Structural and Dimensional Variations](https://arxiv.org/abs/2610.39329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dexterous Robotic Hands in the Foundation-Model Era: A Full-Stack Survey of Hardware, Data, Cross-Embodiment Transfer, Learning, and Evaluation](https://arxiv.org/abs/2611.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning](https://arxiv.org/abs/2612.38838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diabetic Retinopathy Prediction Using Machine Learning](https://doi.org/10.5281/zenodo.25654616) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Quantum Architecture Search with Quantum Transfer Learning for Brain Foundation Model](https://arxiv.org/abs/2612.10250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differential deformation of small-scale strike-slip faults in the Ordos Basin, China](https://doi.org/10.1130/b39298.1) | 2026 | Geological Society of America Bulletin | — | — | Metadata verified | metadata_api |
@@ -170,6 +176,7 @@
 | [Dynamics Creation through Neural Dynamical Transfer Learning](https://doi.org/10.1103/ccgv-hgjb) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Detection of Autism Spectrum Disorder in Children Using Transfer Learning and Explainable Deep Learning](https://doi.org/10.84143/je0y6g96) | 2026 | Unknown | — | — | Metadata verified | — |
 | [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge AI Detecção e Contagem de Troncos](https://doi.org/10.5281/zenodo.25350035) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Edible and Ornamental Flowers Dataset: Balanced Top-View and Front-View Images of Eight Classes from the Philippines](https://doi.org/10.17632/vwdsc772j9) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
@@ -197,10 +204,3 @@
 | [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Deep Learning untuk Deteksi Penyakit Daun Teh Berbasis Citra Digital](https://doi.org/10.24433/co.3743521.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
-| [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [EnvShip: A Unified Framework for Context-Aware and Cross-Region Vessel Trajectory Forecasting](https://arxiv.org/abs/2606.15240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

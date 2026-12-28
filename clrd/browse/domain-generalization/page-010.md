@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Should Bias be Eliminated? A General Framework to Use Bias for OOD Generalization](https://arxiv.org/abs/2507.17001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simple Mechanistic Explanations for Out-Of-Context Reasoning](https://arxiv.org/abs/2507.08218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](https://arxiv.org/abs/2505.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulate, Refocus and Ensemble: An Attention-Refocusing Scheme for Domain Generalization](https://arxiv.org/abs/2507.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulating Distribution Dynamics: Liquid Temporal Feature Evolution for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2511.09909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization for Multimodal Cross-Cancer Prognosis via Dirac Rebalancer and Distribution Entanglement](https://arxiv.org/abs/2507.08340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Domain Generalization in Diabetic Retinopathy: A Neuro-Symbolic Learning Approach](https://arxiv.org/abs/2509.02918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

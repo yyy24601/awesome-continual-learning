@@ -156,6 +156,7 @@
 | [Align the Pair, Not the Sample: Representation Alignment for Faster and Better One-Step Generators](https://arxiv.org/abs/2611.29547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignVTOFF: Texture-Spatial Feature Alignment for High-Fidelity Virtual Try-Off](https://arxiv.org/abs/2601.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alleviating Limited Effectiveness and Multi-Class Collapse in Deep Graph-level Clustering](https://arxiv.org/abs/2611.06052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [All low eigenvalues of a diffusion are controlled by those of its marginal](https://doi.org/10.5281/zenodo.25582804) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [All-pole centroids in the Wasserstein metric with applications to clustering of spectral densities](https://arxiv.org/abs/2602.14583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AllShowers: One model for all calorimeter showers](https://doi.org/10.21468/scipostphys.21.3.076) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Almost stochastic dominance via optimal transport](https://arxiv.org/abs/2607.28215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [anyakrakusuma: A Python Library for Entropic Schrödinger Bridges on Idealized Geometries](https://arxiv.org/abs/2607.18184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation](https://arxiv.org/abs/2610.42031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Phase-Space Inclusive Figure of Merit Based in Optimal Transport for Validating Monte Carlo Reweightings](https://arxiv.org/abs/2609.30418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approximating Measures on Function Spaces: Transport and Truncation](https://arxiv.org/abs/2609.17802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

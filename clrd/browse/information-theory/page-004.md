@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tracing the Arrow of Time: Diagnosing Temporal Information Flow in Video-LLMs](https://arxiv.org/abs/2605.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation](https://arxiv.org/abs/2609.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training deep physical neural networks with local physical information bottleneck](https://arxiv.org/abs/2602.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Deep Physics-Informed Kolmogorov-Arnold Networks](https://doi.org/10.1016/j.cma.2026.118761) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Scaling Graph-Based Dependency Parsing with Arc Vectorization and Attention-Based Refinement](https://arxiv.org/abs/2501.09451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SDMFFN: a novel specular detection median filtering fusion network for specular reflection removal in endoscopic images](https://doi.org/10.1088/2057-1976/ae291d) | 2025 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [Seeing What You Say: Expressive Image Generation from Speech](https://arxiv.org/abs/2511.03423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective LoRA for Visual Tokens and Attention Heads](https://arxiv.org/abs/2512.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

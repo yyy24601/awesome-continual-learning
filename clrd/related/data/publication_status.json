@@ -2,10 +2,10 @@
   "application": {
     "anchor_with_identity_flag_retained": 4,
     "existing_venue_conflict": 144,
-    "index_matches": 7894,
+    "index_matches": 7888,
     "official_matches": 4616
   },
-  "arxiv_journal_ref_hints": 3189,
+  "arxiv_journal_ref_hints": 3206,
   "evidence_titles": 12327,
   "note": "Official proceedings match uses exact normalized title and compatible year; anchor entries also carry arXiv IDs. Author-reported journal references remain hints; no claim all venues are confirmed. Source catalogs remain unchanged; evidence overlay is applied in the browser.",
   "source_attempts_this_run": 3,
@@ -130,13 +130,13 @@
       "error": "HTTPError",
       "http_status": 403,
       "state": "error",
-      "utc": "2026-12-27T11:25:44.203441+00:00"
+      "utc": "2026-12-28T13:46:40.067158+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018.py?day=all": {
       "error": "HTTPError",
       "http_status": 403,
       "state": "error",
-      "utc": "2026-12-27T11:25:45.489472+00:00"
+      "utc": "2026-12-28T13:46:41.177329+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018?day=all": {
       "error": "ValueError",
@@ -154,7 +154,7 @@
       "error": "HTTPError",
       "http_status": 403,
       "state": "error",
-      "utc": "2026-12-27T11:25:46.905227+00:00"
+      "utc": "2026-12-28T13:46:42.287892+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2019.py?day=all": {
       "error": "ValueError",
@@ -495,5 +495,5 @@
       "year": 2024
     }
   },
-  "utc": "2026-12-27T11:25:49.010657+00:00"
+  "utc": "2026-12-28T13:46:44.292767+00:00"
 }

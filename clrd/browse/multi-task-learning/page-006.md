@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging multi-task learning to improve the detection of SATD and vulnerability](https://doi.org/10.1109/icpc66645.2025.00017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation](https://arxiv.org/abs/2505.15333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Prompt Biasing for Contextualized End-to-End ASR Systems](https://arxiv.org/abs/2506.06252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLaVA-c: Continual Improved Visual Instruction Tuning](https://arxiv.org/abs/2506.08666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LMHLD: A Large-scale Multi-source High-resolution Landslide Dataset for Landslide Detection based on Deep Learning](https://arxiv.org/abs/2502.19866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [STEMTOX: From Collaborative Tags to Fine-Grained Toxic Meme Detection via Entropy-Guided Multi-Task Learning](https://doi.org/10.1162/tacl.a.801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepback: Enhanced Disentanglement for Voice Conversion via Multi-Task Learning](https://arxiv.org/abs/2501.15613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stereotype Detection as a Catalyst for Enhanced Bias Detection: A Multi-Task Learning Approach](https://arxiv.org/abs/2507.01715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STRelay: A Universal Spatio-Temporal Relaying Framework for Location Prediction over Human Trajectory Data](https://arxiv.org/abs/2508.16620) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervised Learning with Evolving Tasks and Performance Guarantees](https://arxiv.org/abs/2501.05089) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

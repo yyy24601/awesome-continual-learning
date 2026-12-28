@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Artificial Intelligence-Driven Cyber Threat Intelligence Fusion and Dynamic Risk Assessment for IoT Security: A Systematic Literature Review](https://doi.org/10.33003/fjs-2026-1023-6727) | 2026 | FUDMA Journal of Sciences | — | — | Metadata verified | metadata_api |
+| [Artificial intelligence-driven multi-omics and multi-modal integration: a new paradigm for precision diagnosis and treatment of cholangiocarcinoma](https://doi.org/10.1016/j.tranon.2026.103160) | 2026 | Translational Oncology | — | — | Metadata verified | metadata_api |
+| [Artificial Intelligence-Enabled Federated Learning in Vascular Surgery: A Framework for Collaborative, Privacy Preserving Research](https://doi.org/10.1016/j.ejvs.2025.09.075) | 2026 | European Journal of Vascular and Endovascular Surgery | — | — | Metadata verified | metadata_api |
+| [Artificial intelligence-enabled fluorescence-guided surgery: from optical signal interpretation to intelligent surgical decision support](https://doi.org/10.3389/fonc.2026.2020777) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Cybersecurity: A Comprehensive Review of Emerging Threats, Intelligent Defense Mechanisms, and Future Challenges](https://doi.org/10.70445/gtst.2.6.2026.101-120) | 2026 | Global Trends in Science and Technology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Fraud Detection and Cybersecurity](https://doi.org/10.26634/jdf.4.2.968) | 2026 | i-manager s Journal on Digital Forensics &amp; Cyber Security | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence in malaria surveillance: promise, pitfalls, and pathways forward](https://doi.org/10.1186/s12936-026-06253-9) | 2026 | Malaria Journal | — | — | Metadata verified | metadata_api |
@@ -144,6 +148,7 @@
 | [Choose Wisely and Privately: Proactive Client Selection for Fair and Efficient Federated Learning](https://arxiv.org/abs/2605.20975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHRONOS: A Hardware-Assisted Phase-Decoupled Framework for Secure Federated Learning in IoT](https://doi.org/10.1002/cpe.70891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAD: A Clustered Label-Agnostic Federated Learning Framework for Joint Anomaly Detection and Attack Classification](https://arxiv.org/abs/2605.06571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Claim-evidence coding data and rulebook for blockchain-integrated federated learning in IoMT](https://doi.org/10.5281/zenodo.25644653) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Class-Competence Aggregation: Output-Layer Routing for Federated Multiclass DDoS Detection under Class-Concentrated Non-IID Data](https://arxiv.org/abs/2611.16772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class-wise Contribution Estimation via Logit Maximization for Federated Learning](https://arxiv.org/abs/2605.18892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clean-label Poisoning Attack and Defense Game for Federated Learning in Vehicular Networks](https://doi.org/10.1109/vtc2026-fall68024.2026.11758158) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs](https://arxiv.org/abs/2609.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems](https://arxiv.org/abs/2603.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Per-Player Local Methods for Multiplayer Federated Learning: Exact Convergence via Increment Sharing](https://arxiv.org/abs/2611.08686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Proximal Federated Learning for Non-Convex Composite Optimization on Heterogeneous Data](https://arxiv.org/abs/2603.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression Footprints as Security Signals for Model-Poisoning Defense in Federated Learning](https://arxiv.org/abs/2609.40312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression](https://arxiv.org/abs/2603.13795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concordia: Self-Improving Synthetic Tables for Federated LLMs](https://arxiv.org/abs/2605.09855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
