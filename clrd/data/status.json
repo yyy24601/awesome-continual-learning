@@ -1,47 +1,47 @@
 {
-  "arxiv_id": 8288,
+  "arxiv_id": 8283,
   "audit": {
-    "arxiv_pending": 633,
-    "ccf_rank_matches": 1844,
+    "arxiv_pending": 284,
+    "ccf_rank_matches": 1845,
     "checked_this_run": {
       "Crossref": 80,
-      "arXiv": 352
+      "arXiv": 350
     },
-    "crossref_pending": 7992,
+    "crossref_pending": 7906,
     "errors": {},
-    "explicit_exact_matches": 8034,
-    "icore_rank_matches": 1522,
+    "explicit_exact_matches": 8405,
+    "icore_rank_matches": 1517,
     "rank_note": "Provisional match against attributed 2026 transcription; not independently validated official ranking.",
-    "records": 9425,
-    "run_utc": "2026-12-28T13:38:25.846917+00:00",
+    "records": 9416,
+    "run_utc": "2026-12-29T12:58:22.958133+00:00",
     "states": {
       "Crossref": {
         "ambiguous": 4,
-        "matched": 1219,
-        "no_exact_match": 130,
-        "not_found": 23,
-        "title_conflict": 57,
-        "unattempted": 7992
+        "matched": 1272,
+        "no_exact_match": 150,
+        "not_found": 24,
+        "title_conflict": 60,
+        "unattempted": 7906
       },
       "arXiv": {
-        "matched": 7496,
-        "title_conflict": 159,
-        "unattempted": 1770
+        "matched": 7842,
+        "title_conflict": 157,
+        "unattempted": 1417
       }
     },
     "warning": "Exact bibliographic matches are not full-text verification. Unresolved or conflicting records retained.",
-    "with_explicit_audit": 8288
+    "with_explicit_audit": 8666
   },
-  "doi": 1299,
-  "identity_review": 365,
-  "metadata_verified": 8780,
-  "paper_url": 9337,
+  "doi": 1356,
+  "identity_review": 359,
+  "metadata_verified": 8806,
+  "paper_url": 9333,
   "raw_seed_records": 4245,
-  "records": 9425,
+  "records": 9416,
   "scope": "all venues, no rank filter",
   "source_counts": {
-    "ContinualAI/continual-learning-papers": 333,
-    "Crossref": 1221,
+    "ContinualAI/continual-learning-papers": 331,
+    "Crossref": 1274,
     "ECNU-ICALK/Foundation-LMs-based-Continual-Learning": 102,
     "Ghy0501/Awesome-Continual-Learning-in-Generative-Models": 127,
     "LAMDA-CL/CIL_Survey": 12,
@@ -50,11 +50,11 @@
     "OpenReview": 159,
     "PepperJao/Survey-for-Continual-Learning-with-Domain-Shift": 3,
     "Sen1553/Awesome-Continual-Reinforcement-Learning": 55,
-    "Songlin-Dong/Awesome-Embodied-Continual-Learning": 52,
+    "Songlin-Dong/Awesome-Embodied-Continual-Learning": 50,
     "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": 10,
     "Wang-ML-Lab/llm-continual-learning-survey": 205,
     "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": 147,
-    "arXiv": 8144,
+    "arXiv": 8141,
     "erfanMhi/awesome-continual-representation-learning": 3,
     "feifeiobama/Awesome-Continual-Learning": 325,
     "jhairgallardo/awesome-continual-self-supervised-learning": 117,
@@ -63,180 +63,17 @@
     "prprbr/awesome-lifelong-continual-learning": 21,
     "sun-hailong/Awesome-Incremental-Learning-with-Pre-trained-Models": 61,
     "swagshaw/Awesome-Speech-and-Audio-Continual-Learning": 156,
-    "xialeiliu/Awesome-Incremental-Learning": 1010,
+    "xialeiliu/Awesome-Incremental-Learning": 1006,
     "xjwangsjtu/Continual-Learning-Papers": 42,
     "yyy24601/awesome-continual-learning": 599
   },
   "sources": {
-    "ContinualAI/continual-learning-papers": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 367
-    },
-    "ECNU-ICALK/Foundation-LMs-based-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 107
-    },
-    "Ghy0501/Awesome-Continual-Learning-in-Generative-Models": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 129
-    },
-    "LAMDA-CL/CIL_Survey": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 12
-    },
-    "LouisDo2108/Awesome-Continual-Learning-for-Information-Retrieval": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 41
-    },
-    "LucyDYu/Awesome-Multimodal-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 61
-    },
-    "OSU-MLB/awesome-continual-learning-robotics-embodied-ai": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "OpenAlex:catastrophic forgetting": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:continual adaptation": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:continual fine tuning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:continual instruction tuning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:continual learning": {
-      "complete": false,
-      "error_type": "HTTPError",
-      "http_status": 401
-    },
-    "OpenAlex:continual pretraining": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:incremental learning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "OpenAlex:lifelong learning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "PepperJao/Survey-for-Continual-Learning-with-Domain-Shift": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 3
-    },
-    "RenaissanceT/Continual_Learning_for_Time_Series_Survey_and_Evaluation": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "Sen1553/Awesome-Continual-Reinforcement-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 55
-    },
-    "Songlin-Dong/Awesome-Embodied-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 140
-    },
-    "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 11
-    },
-    "Wang-ML-Lab/llm-continual-learning-survey": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 207
-    },
-    "WilliamYi96/awesome-continual-zero-shot-learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 141
-    },
-    "arXiv": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 200
-    },
-    "crossref:catastrophic forgetting": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 19
-    },
-    "crossref:continual adaptation": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
-    },
-    "crossref:continual fine tuning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "crossref:continual instruction tuning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "crossref:continual learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
-    },
-    "crossref:continual pretraining": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "crossref:incremental learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
-    "crossref:lifelong learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
     "dblp:catastrophic forgetting": {
       "complete": false,
       "error_type": "JSONDecodeError",
       "http_status": null
     },
-    "dblp:continual adaptation": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "dblp:continual fine tuning": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "dblp:continual instruction tuning": {
+    "dblp:class incremental learning": {
       "complete": false,
       "error_type": "JSONDecodeError",
       "http_status": null
@@ -246,7 +83,7 @@
       "error_type": "JSONDecodeError",
       "http_status": null
     },
-    "dblp:continual pretraining": {
+    "dblp:domain incremental learning": {
       "complete": false,
       "error_type": "JSONDecodeError",
       "http_status": null
@@ -261,94 +98,21 @@
       "error_type": "JSONDecodeError",
       "http_status": null
     },
-    "erfanMhi/awesome-continual-representation-learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 3
-    },
-    "feifeiobama/Awesome-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 331
-    },
-    "jhairgallardo/awesome-continual-self-supervised-learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 117
-    },
-    "lucaznguyen/Awesome-Federated-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 194
-    },
-    "lywang3081/Awesome-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 517
-    },
-    "openreview:catastrophic forgetting": {
+    "dblp:online continual learning": {
       "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
+      "error_type": "JSONDecodeError",
+      "http_status": null
     },
-    "openreview:continual adaptation": {
+    "dblp:task incremental learning": {
       "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
-    "openreview:continual fine tuning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
-    "openreview:continual instruction tuning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "openreview:continual learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
-    },
-    "openreview:continual pretraining": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
-    "openreview:incremental learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "openreview:lifelong learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "prprbr/awesome-lifelong-continual-learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 21
-    },
-    "rezahabibi96/awesome-general-continual-learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
+      "error_type": "JSONDecodeError",
+      "http_status": null
     },
     "semantic:catastrophic forgetting": {
       "complete": false,
       "skipped": "provider rate limit or time budget"
     },
-    "semantic:continual adaptation": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "semantic:continual fine tuning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "semantic:continual instruction tuning": {
+    "semantic:class incremental learning": {
       "complete": false,
       "skipped": "provider rate limit or time budget"
     },
@@ -357,7 +121,7 @@
       "error_type": "HTTPError",
       "http_status": 429
     },
-    "semantic:continual pretraining": {
+    "semantic:domain incremental learning": {
       "complete": false,
       "skipped": "provider rate limit or time budget"
     },
@@ -369,25 +133,13 @@
       "complete": false,
       "skipped": "provider rate limit or time budget"
     },
-    "sun-hailong/Awesome-Incremental-Learning-with-Pre-trained-Models": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 61
+    "semantic:online continual learning": {
+      "complete": false,
+      "skipped": "provider rate limit or time budget"
     },
-    "swagshaw/Awesome-Speech-and-Audio-Continual-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 156
-    },
-    "xialeiliu/Awesome-Incremental-Learning": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1013
-    },
-    "xjwangsjtu/Continual-Learning-Papers": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 42
+    "semantic:task incremental learning": {
+      "complete": false,
+      "skipped": "provider rate limit or time budget"
     }
   },
   "terms": [
@@ -395,18 +147,20 @@
     "incremental learning",
     "lifelong learning",
     "catastrophic forgetting",
-    "continual adaptation",
-    "continual pretraining",
-    "continual instruction tuning",
-    "continual fine tuning"
+    "class incremental learning",
+    "task incremental learning",
+    "domain incremental learning",
+    "online continual learning"
   ],
   "venue_counts": {
-    "(unresolved)": 357,
+    "(unresolved)": 356,
     "10th IFIP International Conference on New Technologies, Mobility and Security (NTMS)": 1,
     "10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)": 1,
     "13th International Conference on Control, Mechatronics and Automation (ICCMA)": 1,
     "18th ACM Conference on Recommender Systems": 1,
     "20th IIAI International Congress on Advanced Applied Informatics (IIAI-AAI)": 1,
+    "20th International Joint Symposium on Artificial Intelligence and Natural Language Processing (iSAI-NLP)": 1,
+    "23rd European Signal Processing Conference (EUSIPCO)": 1,
     "26th International Conference on Intelligent User Interfaces": 1,
     "26th International Symposium on Quality Electronic Design (ISQED)": 1,
     "27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA)": 2,
@@ -428,11 +182,10 @@
     "58th ACM/IEEE Design Automation Conference (DAC)": 1,
     "62nd ACM/IEEE Design Automation Conference (DAC)": 1,
     "A preliminary version of this work was presented at the Federated L": 1,
-    "AAAI": 84,
+    "AAAI": 85,
     "AAAI Workshop": 1,
-    "ACCV Workshop": 1,
     "ACL": 60,
-    "ACM MM": 15,
+    "ACM MM": 13,
     "ACM MM 22": 2,
     "ACM MM 23": 1,
     "ACM MM2021": 1,
@@ -496,7 +249,7 @@
     "COLING": 3,
     "CSUR": 2,
     "CVIU": 2,
-    "CVPR": 280,
+    "CVPR": 277,
     "CVPR Workshop": 31,
     "CVPRW 21": 1,
     "Cancers": 1,
@@ -523,12 +276,13 @@
     "Companion Proceedings of the ACM on Web Conference": 1,
     "Companion of the  ACM International Joint Conference on Pervasive and Ubiquitous Computing": 1,
     "Composites and Advanced Materials": 1,
-    "Computer": 1,
+    "Computer": 2,
     "Computer Communications": 1,
     "Computer Networks": 1,
     "Computer Physics Communications": 1,
     "Computer Vision and Image Understanding": 2,
     "Computers &amp; Education": 1,
+    "Computers &amp; Structures": 1,
     "Concurrency and Computation Practice and Experience": 1,
     "Conference on Biomimetic and Biohybrid Systems": 1,
     "Connection Science": 4,
@@ -563,6 +317,7 @@
     "Environmental safety and natural resources": 1,
     "European Journal of Heart Failure": 1,
     "European Journal of Operational Research": 1,
+    "Expert Systems": 1,
     "Expert Systems with Applications": 9,
     "Fifteenth ACM Conference on Recommender Systems": 1,
     "Fluvial Geomorphology": 1,
@@ -601,7 +356,7 @@
     "ICIP": 1,
     "ICLR": 259,
     "ICLR Workshop": 1,
-    "ICML": 198,
+    "ICML": 195,
     "ICML Workshop": 13,
     "ICMLW 19": 1,
     "ICPR": 10,
@@ -634,6 +389,7 @@
     "IEEE Consumer Electronics Magazine": 1,
     "IEEE Control Systems Letters": 1,
     "IEEE Embedded Systems Letters": 2,
+    "IEEE Fifth International Conference on Cloud Computing": 1,
     "IEEE Geoscience and Remote Sensing Letters": 2,
     "IEEE INFOCOM  - IEEE Conference on Computer Communications": 1,
     "IEEE Industrial Electronics Magazine": 1,
@@ -694,7 +450,7 @@
     "IEEE Transactions on Machine Learning in Communications and Networking": 2,
     "IEEE Transactions on Magnetics": 1,
     "IEEE Transactions on Mobile Computing": 7,
-    "IEEE Transactions on Multimedia": 7,
+    "IEEE Transactions on Multimedia": 9,
     "IEEE Transactions on Network Science and Engineering": 5,
     "IEEE Transactions on Network and Service Management": 3,
     "IEEE Transactions on Parallel and Distributed Systems": 1,
@@ -712,13 +468,13 @@
     "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)": 1,
     "IEEE/ACM International Workshop on Body of Knowledge for Software Sustainability (BoKSS)": 1,
     "IEEE/ACM TASLP": 1,
-    "IEEE/ACM Transactions on Audio, Speech, and Language Processing": 3,
+    "IEEE/ACM Transactions on Audio, Speech, and Language Processing": 4,
     "IEEE/ASME Transactions on Mechatronics": 1,
     "IEEE/CAA Journal of Automatica Sinica": 1,
     "IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium": 1,
     "IJCAI": 21,
     "IJCAI Workshop": 1,
-    "IJCNN": 21,
+    "IJCNN": 23,
     "INTERSPEECH": 44,
     "IROS": 13,
     "ISPRS Journal of Photogrammetry and Remote Sensing": 1,
@@ -752,13 +508,14 @@
     "International Journal for Equity in Health": 1,
     "International Journal of Advances in Applied Sciences": 1,
     "International Journal of Computational Intelligence Systems": 1,
-    "International Journal of Computer Assisted Radiology and Surgery": 1,
+    "International Journal of Computer Assisted Radiology and Surgery": 2,
     "International Journal of Computer Science and Information Technology": 1,
     "International Journal of Computer Vision": 7,
     "International Journal of Cooperative Information Systems": 1,
     "International Journal of Educational Technology in Higher Education": 1,
     "International Journal of Environmental Research and Public Health": 1,
     "International Journal of GEOMATE": 1,
+    "International Journal of Hydromechatronics": 1,
     "International Journal of Machine Learning and Cybernetics": 2,
     "International Journal of Management Science and Engineering Management": 1,
     "International Journal of Mathematics in Operational Research": 1,
@@ -834,7 +591,8 @@
     "Laurent Itti. arXiv": 1,
     "Lawrence Erlbaum": 1,
     "Learning and Memory: A Comprehensive Reference": 1,
-    "Lecture Notes in Computer Science": 52,
+    "Lecture Notes in Business Information Processing": 1,
+    "Lecture Notes in Computer Science": 54,
     "Lecture Notes in Computer Science (Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)": 1,
     "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)": 1,
     "Lecture Notes in Networks and Systems": 5,
@@ -842,7 +600,7 @@
     "MICCAI": 1,
     "Machine Learning": 4,
     "Machine Learning for Biomedical Imaging": 1,
-    "Machine Learning: Science and Technology": 3,
+    "Machine Learning: Science and Technology": 4,
     "Machine Vision and Applications": 2,
     "Medical Image Analysis": 2,
     "Medical Research Archives": 1,
@@ -856,14 +614,14 @@
     "Nanophotonics": 1,
     "Natural Language Engineering": 1,
     "Nature": 1,
-    "Nature Communications": 6,
+    "Nature Communications": 5,
     "Nature Machine Intelligence": 6,
     "Nature Neuroscience": 1,
     "NeurIPS": 245,
     "NeurIPS Workshop": 7,
     "Neural Computation": 7,
     "Neural Computing and Applications": 1,
-    "Neural Networks": 23,
+    "Neural Networks": 24,
     "Neurocomputing": 19,
     "Ocean Engineering": 1,
     "Optica": 1,
@@ -880,7 +638,7 @@
     "Physica A: Statistical Mechanics and its Applications": 1,
     "Physical Review A": 1,
     "Physical Review E": 1,
-    "Physical Review Letters": 1,
+    "Physical Review Letters": 2,
     "Physics Procedia": 1,
     "Prehospital and Disaster Medicine": 1,
     "Probability in the Engineering and Informational Sciences": 2,
@@ -901,6 +659,7 @@
     "Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications": 1,
     "Proceedings of the 20th Annual SIGdial Meeting on Discourse and Dialogue": 1,
     "Proceedings of the 21st ACM Conference on Embedded Networked Sensor Systems": 1,
+    "Proceedings of the 22nd ACM international conference on Multimedia": 1,
     "Proceedings of the 23rd International Conference on Informatics in Control, Automation and Robotics": 1,
     "Proceedings of the 24th Annual Conference of the Cognitive Science Society": 1,
     "Proceedings of the 27th ACM International Conference on Multimedia": 1,
@@ -913,15 +672,16 @@
     "Proceedings of the 29th ACM International Conference on Multimedia": 1,
     "Proceedings of the 29th Annual International Conference on Mobile Computing and Networking": 1,
     "Proceedings of the 29th International Conference on Intelligent User Interfaces": 1,
+    "Proceedings of the 2nd International Conference on Image Processing and Vision Engineering": 1,
     "Proceedings of the 30th ACM International Conference on Multimedia": 3,
     "Proceedings of the 30th International Conference on Intelligent User Interfaces": 1,
-    "Proceedings of the 31st ACM International Conference on Multimedia": 2,
+    "Proceedings of the 31st ACM International Conference on Multimedia": 3,
     "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering": 1,
     "Proceedings of the 32nd ACM International Conference on Information and Knowledge Management": 3,
     "Proceedings of the 32nd ACM International Conference on Multimedia": 5,
     "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management": 2,
     "Proceedings of the 33rd ACM International Conference on Multimedia": 2,
-    "Proceedings of the 34th ACM International Conference on Information and Knowledge Management": 3,
+    "Proceedings of the 34th ACM International Conference on Information and Knowledge Management": 4,
     "Proceedings of the 34th ACM International Conference on Multimedia": 1,
     "Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering": 1,
     "Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology": 1,
@@ -941,6 +701,7 @@
     "Proceedings of the First Workshop on Language Grounding for Robotics": 1,
     "Proceedings of the Genetic and Evolutionary Computation Conference": 2,
     "Proceedings of the ISES Solar World Congress": 1,
+    "Proceedings of the International Astronomical Union": 1,
     "Proceedings of the National Academy of Sciences": 3,
     "Proceedings of the Nineteenth ACM Conference on Recommender Systems": 1,
     "Proceedings of the Sixteenth Annual Conference of the Cognitive Science Society": 1,
@@ -976,6 +737,7 @@
     "Second International Conference on Computing, Machine Learning, and Data Science (CMLDS )": 1,
     "Sensors": 3,
     "Seventeenth International Conference on Graphics and Image Processing (ICGIP )": 1,
+    "Signal Processing": 1,
     "Smart Health": 1,
     "Springer": 1,
     "Stochastics and Partial Differential Equations: Analysis and Computations": 1,
@@ -995,7 +757,7 @@
     "TIP": 1,
     "TMLR": 9,
     "TMM": 3,
-    "TNNLS": 19,
+    "TNNLS": 20,
     "TOIS": 2,
     "TOMM": 1,
     "TPAMI": 45,
@@ -1041,20 +803,20 @@
     "Zenodo preprint": 1,
     "and Christian Henning": 1,
     "and Eden Belouadah": 1,
-    "arXiv": 6342,
+    "arXiv": 6317,
     "arXiv21": 1,
     "arXiv22": 3,
     "arXiv23": 5,
     "bioRxiv": 1,
     "npj Digital Medicine": 1
   },
-  "venue_review": 168,
-  "venue_unresolved": 357,
+  "venue_review": 167,
+  "venue_unresolved": 356,
   "version": "3.0",
   "warning": "Provisional candidates; no rank, venue, citation or open-access exclusion. Source coverage is not proof of exhaustiveness.",
   "window": [
-    "2026-11-23",
-    "2026-12-28"
+    "2025-01-01",
+    "2025-12-31"
   ],
   "year_counts": {
     "1980": 1,
@@ -1087,14 +849,14 @@
     "2017": 88,
     "2018": 194,
     "2019": 327,
-    "2020": 501,
-    "2021": 616,
+    "2020": 500,
+    "2021": 615,
     "2022": 244,
     "2023": 1108,
     "2024": 1247,
-    "2025": 2022,
-    "2026": 2750,
-    "unknown": 117
+    "2025": 2019,
+    "2026": 2749,
+    "unknown": 114
   },
-  "year_unknown": 117
+  "year_unknown": 114
 }

@@ -1,5 +1,15 @@
 {
   "attempts": {
+    "annual-2025": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2025-12-31",
+      "last_attempt_utc": "2026-12-29T12:51:38.802110+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "dblp,semantic",
+      "start": "2025-01-01"
+    },
     "annual-2026": {
       "complete": false,
       "completed_offsets": [],
