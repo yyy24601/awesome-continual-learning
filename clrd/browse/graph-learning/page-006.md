@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Do Recipes Have Personas? Characterizing and Generating Creator Style in Attributed Procedural Graphs](https://arxiv.org/abs/2608.24369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Double Metric Learning for Building Directed Graphs with Chain Connections for the ATLAS ITk Detector](https://arxiv.org/abs/2605.14131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DPU or GPU for Accelerating Neural Networks Inference -- Why not both? Split CNN Inference](https://doi.org/10.1109/socc71045.2026.11773994) | 2026 | IEEE 39th International System-on-Chip Conference (SOCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception](https://arxiv.org/abs/2612.40135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DRIFT: A Benchmark for Task-Free Continual Graph Learning with Continuous Distribution Shifts](https://arxiv.org/abs/2605.12998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DroneShield-AI: A Multi-Modal Sensor Fusion Framework for Real-Time Autonomous Drone Threat Detection, Behavioral Intent Classification, and Swarm Intelligence in Contested Airspace](https://arxiv.org/abs/2606.11687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Droop-Aware Foundation Model Power Flow](https://arxiv.org/abs/2609.23723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Drug Synergy Prediction via Residual Graph Isomorphism Networks and Attention Mechanisms](https://arxiv.org/abs/2604.21473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drug–target interaction prediction with local higher-order modeling and global aggregation](https://doi.org/10.3389/fmolb.2026.2053627) | 2026 | Frontiers in Molecular Biosciences | — | — | Metadata verified | metadata_api |
 | [DSpinGNN: A Physics-Informed Equivariant Graph Neural Network for Dynamic Magnetic Exchange Prediction in Strain-Deformed Monolayer CrI$_3$](https://arxiv.org/abs/2606.11685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Attention Heterogeneous GNN for Multi-robot Collaborative Area Search via Deep Reinforcement Learning](https://arxiv.org/abs/2601.03686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -16,6 +24,7 @@
 | [Dual tensor-guided consistent bipartite graph learning for incomplete multi-view clustering](https://doi.org/10.1016/j.asoc.2026.117111) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [DuConTE: Dual-Granularity Text Encoder with Topology-Constrained Attention for Text-attributed Graphs](https://arxiv.org/abs/2604.17411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs](https://arxiv.org/abs/2612.37080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Learning with Residual Stacked Gated Recurrent Unit for Remaining Useful Life Prediction of Rolling Bearings](https://doi.org/10.37965/jdmd.2026.1804) | 2026 | Journal of Dynamics Monitoring and Diagnostics | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Neural Network with Adaptive Features Selection for RGB-D Based Indoor Scene Recognition](https://arxiv.org/abs/2604.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic graph representation learning-based model for abnormal customer fund-flow monitoring and risk propagation prediction](https://doi.org/10.1117/12.3139697) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
@@ -56,6 +65,7 @@
 | [Efficient Dynamic Algorithms for Graph Neural Networks with Non-Linear Propagation](https://arxiv.org/abs/2609.32929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Higher-order Subgraph Attribution via Message Passing](https://arxiv.org/abs/2605.22385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction](https://arxiv.org/abs/2612.43776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Lookahead Encoding and Abstracted Width for Learning General Policies in Classical Planning](https://arxiv.org/abs/2605.18674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts](https://arxiv.org/abs/2610.02795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +148,7 @@
 | [Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector](https://arxiv.org/abs/2604.14232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable quantum-inspired temporal graph learning for detection, staging, and progression forecasting of Parkinson&#x27;s disease: a confound-aware multimodal benchmark](https://doi.org/10.3389/fnins.2026.2044146) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
 | [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explaining Large Entities in Entity Matching](https://arxiv.org/abs/2612.41038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Temporal Graph Neural Networks via Feature-induced Information Flow](https://arxiv.org/abs/2606.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Temporal Graph Predictions With Shapley Values](https://arxiv.org/abs/2604.24078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explicit Electric Potential-Embedded Machine Learning Framework: A Unified Description from Atomic to Electronic Scales](https://arxiv.org/abs/2604.07322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Finding Connections: Membership Inference Attacks for the Multi-Table Synthetic Data Setting](https://arxiv.org/abs/2602.07126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finding Patient Zero in Temporal Contact Networks: A Comparative Study](https://arxiv.org/abs/2611.23175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Grained Network Traffic Classification with Contextual QoS Profiling](https://arxiv.org/abs/2603.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Traceability for Transparent ML Pipelines](https://arxiv.org/abs/2601.14971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetuning-Free Diffusion Model with Adaptive Constraint Guidance for Inorganic Crystal Structure Generation](https://doi.org/10.1007/s44207-026-00021-y) | 2026 | Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Finite-Time Node Separation in Recurrent Graph Neural Networks with Persistent Gaussian Perturbations](https://arxiv.org/abs/2609.13920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finsler Geometry, Graph Neural Networks, and You](https://arxiv.org/abs/2606.17185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FireGraphNet: Sub-daily wildfire spread prediction with directed graph neural networks](https://arxiv.org/abs/2610.19191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fixed Points Without Fixed Diffusion: Implicit Neural Sheaves for Convergent Test-Time Computation](https://arxiv.org/abs/2609.30277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLASH: Efficient Impact Fall Detection with Unified Hypergraph State-Space Model](https://doi.org/10.1109/icip61757.2026.11630266) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FlashSchNet: Fast and Accurate Coarse-Grained Neural Network Molecular Dynamics](https://arxiv.org/abs/2602.13140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flo: A data-driven limited-area storm surge model](https://arxiv.org/abs/2601.02090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FloodFusionNet: A Multi-Hybrid Explainable Framework Integrating a Temporal Transformer, Graph Attention, Weather Forecasting and a Bayesian Network for Multi-Day River Flood Risk Prediction in India](https://doi.org/10.5281/zenodo.24979675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Persistent Backdoor Attacks in Continual Learning](https://arxiv.org/abs/2409.13864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Personalized Federated Domain-Incremental Learning based on Adaptive Knowledge Matching](https://arxiv.org/abs/2407.05005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Negative Reservoir for Incremental Learning in Recommender Systems](https://arxiv.org/abs/2403.03993) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pick-a-back: Selective Device-to-Device Knowledge Transfer in Federated Continual Learning](https://doi.org/10.1007/978-3-031-73030-6_10) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [PILoRA: Prototype Guided Incremental LoRA for Federated Class-Incremental Learning](https://doi.org/10.1007/978-3-031-73650-6_9) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [PIP: Prototypes-Injected Prompt for Federated Class Incremental Learning](https://doi.org/10.1145/3627673.3679794) | 2024 | Proceedings of the 33rd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | metadata_api |
@@ -170,7 +167,6 @@
 | [TinyCL: An Efficient Hardware Architecture for Continual Learning on Autonomous Systems](https://arxiv.org/abs/2402.09780) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TongGu: Mastering Classical Chinese Understanding with Knowledge-Grounded Large Language Models](https://arxiv.org/abs/2407.03937) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Topology-aware Embedding Memory for Continual Learning on Expanding Networks](https://arxiv.org/abs/2401.13200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Toward industrial use of continual learning : new metrics proposal for class incremental learning](https://arxiv.org/abs/2404.06972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation](https://arxiv.org/abs/2405.00715) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Adaptive Human-centric Video Anomaly Detection: A Comprehensive Framework and A New Benchmark](https://arxiv.org/abs/2408.14329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards a Dynamic Future with Adaptable Computing and Network Convergence (ACNC)](https://arxiv.org/abs/2403.07573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +200,7 @@
 | [Tower: An Open Multilingual Large Language Model for Translation-Related Tasks](https://arxiv.org/abs/2402.17733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training Self-localization Models for Unseen Unfamiliar Places via Teacher-to-Student Data-Free Knowledge Transfer](https://arxiv.org/abs/2403.10552) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Train-On-Request: An On-Device Continual Learning Workflow for Adaptive Real-World Brain Machine Interfaces](https://arxiv.org/abs/2409.09161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transformers for Supervised Online Continual Learning](https://arxiv.org/abs/2403.01554) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Trimming the Risk: Towards Reliable Continuous Training for Deep Learning Inspection Systems](https://arxiv.org/abs/2409.09108) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [TV100: A TV Series Dataset that Pre-Trained CLIP Has Not Seen](https://arxiv.org/abs/2404.12407) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Türkçe Dil Modellerinin Performans Karşılaştırması Performance Comparison of Turkish Language Models](https://arxiv.org/abs/2404.17010) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

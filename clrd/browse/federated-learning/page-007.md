@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning Under Temporal Drift -- Mitigating Catastrophic Forgetting via Experience Replay](https://arxiv.org/abs/2601.13456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning vs TabPFN: Does Data Federation Still Add Value for Rare Clinical Outcomes?](https://arxiv.org/abs/2612.08752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Dynamic Neighbor Guidance and Power-Law-Weighted Gradient History Extrapolation Under Non-IID Data](https://doi.org/10.3390/electronics0004613629) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Federated Learning with Energy-Based Structured Probabilistic Inference](https://arxiv.org/abs/2606.30161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning with heavy-tailed gradient noise and communication noise: a variance-reduction based algorithm](https://arxiv.org/abs/2606.22466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Hypergradient-based Online Update of Aggregation Weights](https://arxiv.org/abs/2605.00458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Incomplete Data: When to Use Complete Cases and When to Weight](https://arxiv.org/abs/2605.20125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://doi.org/10.1109/icc59461.2026.11586784) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundation model-based federated learning for machine fault diagnosis](https://doi.org/10.1016/j.cjme.2026.100233) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](https://arxiv.org/abs/2612.37342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fractional-Order Federated Learning](https://doi.org/10.1109/tai.2026.3666843) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

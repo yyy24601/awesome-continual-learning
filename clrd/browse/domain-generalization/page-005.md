@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving](https://arxiv.org/abs/2603.03765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiG-DETR: Local-in-Global Reassembly in Latent Space for Aerial Object Detection](https://arxiv.org/abs/2610.09511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LinStereo: Linear-Complexity Global Attention for Multi-Scale Iterative Stereo Matching](https://arxiv.org/abs/2606.25437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Based Scientific Peer Review: Methods, Benchmarks, and Reliability Challenges](https://arxiv.org/abs/2606.25057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,6 +76,7 @@
 | [Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training](https://arxiv.org/abs/2601.03256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry](https://doi.org/10.1109/lra.2026.3707361) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.1) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Narrow Neurons Mediate Broad Misalignments](https://arxiv.org/abs/2612.41736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion](https://arxiv.org/abs/2603.10584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Deep Learning-Based Detection Method for Abnormal Traffic of the Internet of Thing Devices](https://doi.org/10.13052/jcsm2245-1439.1562) | 2026 | Journal of Cyber Security and Mobility | — | — | Metadata verified | metadata_api |
 | [Residual Cross-Modal Fusion Networks for Audio-Visual Navigation](https://arxiv.org/abs/2601.08868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Cross-View Geo-Localization: A Probabilistic Motivation](https://arxiv.org/abs/2612.02623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift](https://arxiv.org/abs/2612.07281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Feature Perturbation for Single-Source Domain Generalization: A Representation-Space Analysis and Spectral Case Study](https://arxiv.org/abs/2611.00091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

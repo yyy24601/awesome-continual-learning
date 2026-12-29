@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structural Hierarchy and Geometry in Molecular Representation Learning](https://arxiv.org/abs/2608.29886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Visual Target Learning For Cross-Subject eeg-to-image retrieval](https://arxiv.org/abs/2609.36971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-Guided Diffusion Model for EEG-Based Visual Cognition Reconstruction](https://doi.org/10.1088/1741-2552/aed046) | 2026 | Journal of Neural Engineering | — | — | Metadata verified | metadata_api |
+| [Structure-guided molecular design with contrastive 3D protein-ligand learning](https://arxiv.org/abs/2604.19562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-Guided Self-Supervised Diffusion for Low-Dose CT Reconstruction](https://doi.org/10.3390/app0004649187) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [Structure Observation Driven Image-Text Contrastive Learning for Computed Tomography Report Generation](https://doi.org/10.1007/978-3-031-96625-5_15) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-Preserving Graph Contrastive Learning for Mathematical Information Retrieval](https://arxiv.org/abs/2603.08012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structuring Semantic Embeddings for Principle Evaluation: A Prototype-Guided Contrastive Learning Approach](https://arxiv.org/abs/2608.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning](https://arxiv.org/abs/2607.06629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stylistic-STORM (ST-STORM) : Perceiving the Semantic Nature of Appearance](https://arxiv.org/abs/2604.16086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subimage Overlap Prediction: Task-Aligned Self-Supervised Pretraining For Semantic Segmentation In Remote Sensing Imagery](https://doi.org/10.1109/wacvw68408.2026.00153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models](https://arxiv.org/abs/2612.32939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subject-Relative Micro-Motion and Sleep Dynamics for Near-Infrared Video Sleep Staging](https://arxiv.org/abs/2609.05550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subspace Clustering on Incomplete Data with Self-Supervised Contrastive Learning](https://arxiv.org/abs/2602.00262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SUGFW+: An Uncertainty-guided Feature Weighting Framework for Cold Start Active Adaptation of SAM in Medical Image Segmentation](https://arxiv.org/abs/2608.16110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supervised Contrastive Learning Framework for Electroencephalography-based Air-writing Recognition](https://arxiv.org/abs/2603.19846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supplementary material for: Self-Supervised Learning for Skin Lesion Classification: A Critical Review of Methods, Label Efficiency and Evaluation Practices](https://doi.org/10.5281/zenodo.25138182) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Surface-volume self-supervised representation learning of brain MRI for genetic discovery](https://arxiv.org/abs/2610.02114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurgVista: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics](https://arxiv.org/abs/2606.19889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurgWorld: Learning Surgical Representations Beyond Observation via Latent Prediction](https://arxiv.org/abs/2611.11140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Syn2DRE: Synergistic Dual Teacher-Student Framework for Document-level Relation Extraction](https://arxiv.org/abs/2611.09342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synapse: Evolving Job-Person Fit with Explainable Two-phase Retrieval and LLM-guided Genetic Resume Optimization](https://arxiv.org/abs/2604.02539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynCo: Learning Cross-Modal Synergy by Contrasting Interaction Residuals](https://arxiv.org/abs/2609.32846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [Variational views for self-supervised learning in radio astronomy](https://doi.org/10.1093/rasti/rzag037) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vascular anatomy-aware self-supervised pre-training for X-ray angiogram analysis](https://doi.org/10.1109/tbme.2026.3745895) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VCP-DCN: Beyond Visual Concealed Property via Depth Collaborative Network for Camouflaged Object Detection](https://arxiv.org/abs/2607.27843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VerilogCL: A Contrastive Learning Framework for Robust LLM-Based Verilog Generation](https://arxiv.org/abs/2604.18162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VGGT-$Ω$](https://arxiv.org/abs/2605.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning](https://arxiv.org/abs/2604.13425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport](https://doi.org/10.1007/s00138-026-01956-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViCLSR: A Supervised Contrastive Learning Framework with Natural Language Inference for Natural Language Understanding Tasks](https://doi.org/10.1007/s13042-026-03186-2) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VID-AD: A Dataset for Image-Level Logical Anomaly Detection under Vision-Induced Distraction](https://arxiv.org/abs/2603.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding](https://arxiv.org/abs/2607.14935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video Understanding: Through A Temporal Lens](https://arxiv.org/abs/2602.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViMoWear: Visual Motion-Guided sEMG-IMU Representation Learning for Subject-Independent Thumb Gesture Recognition](https://arxiv.org/abs/2609.27595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VINO: Video-driven Invariance for Non-contextual Objects via Structural Prior Guided De-contextualization](https://arxiv.org/abs/2603.07222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Virtual Category-Guided Continual Generalized Category Discovery](https://arxiv.org/abs/2607.04984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D--2D Registration for Liver Laparoscopy](https://arxiv.org/abs/2607.17810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViSA: Visited-State Augmentation for Goal-Space Generalization in Contrastive Reinforcement Learning](https://doi.org/10.1109/lra.2026.3761578) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VIScore: Diagnosing Planning-Relevant Quality in Latent World Models](https://arxiv.org/abs/2608.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Core Guided Contrastive Learning for Balanced Multi-modal Prognosis Prediction of Stroke](https://arxiv.org/abs/2605.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Foundation Models as Generalist Tokenizers for Image Generation](https://arxiv.org/abs/2605.18390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Foundation Models in Radiology: A Scoping Review of Data, Methodology, Evaluation and Clinical Translation](https://arxiv.org/abs/2607.07219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Pretraining for Efficient Online Reinforcement Learning](https://arxiv.org/abs/2611.38518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Transformers &amp; Foundation Models: ViT, Self-Supervised Learning, CLIP and DINOv3](https://doi.org/10.5281/zenodo.25145042) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

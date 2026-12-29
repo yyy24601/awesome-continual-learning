@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-modal Transfer Learning for Dynamic Facial Emotion Recognition in the Wild](https://arxiv.org/abs/2504.21248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Modal Variable-Rate CSI Reconstruction for FDD Massive MIMO Systems](https://arxiv.org/abs/2501.11926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-modal wound classification using wound image and location by Xception and Gaussian Mixture Recurrent Neural Network (GMRNN)](https://arxiv.org/abs/2505.08086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Platform Methane Plume Detection via Model and Domain Adaptation](https://arxiv.org/abs/2506.06348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-property directed generative design of inorganic materials through Wyckoff-augmented transfer learning](https://arxiv.org/abs/2503.16784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning for Identification of Porcelain in Song and Yuan Dynasties](https://arxiv.org/abs/2503.14231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-View Contrastive Learning for Robust Domain Adaptation in Medical Time Series Analysis](https://arxiv.org/abs/2506.22393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Music for All: Representational Bias and Cross-Cultural Adaptability of Music Generation Models](https://arxiv.org/abs/2502.07328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Transferable Learning of Reaction Pathways from Geometric Priors](https://arxiv.org/abs/2504.15370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Across Fixed-Income Product Classes](https://arxiv.org/abs/2505.07676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Analysis of Variational Quantum Circuits](https://doi.org/10.1109/icasspw65056.2025.11011037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning and Explainable AI for Brain Tumor Classification: A Study Using MRI Data from Bangladesh](https://doi.org/10.1109/sti64222.2024.10951092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification](https://arxiv.org/abs/2507.08248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Assisted Fast Design Migration Over Technology Nodes: A Study on Transformer Matching Network](https://doi.org/10.1109/ims40175.2024.10600344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Assisted XgBoost For Adaptable Cyberattack Detection In Battery Packs](https://doi.org/10.1016/j.ifacol.2025.12.356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning electronic structure: millielectron volt accuracy for sub-million-atom moiré semiconductor](https://arxiv.org/abs/2501.12452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

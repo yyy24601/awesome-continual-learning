@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Effective Gaussian Management for High-fidelity Scene Reconstruction](https://arxiv.org/abs/2509.12742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effectiveness of Prompt Optimization in NL2SQL Systems](https://doi.org/10.1145/3735079.3735325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Design of Compliant Mechanisms Using Multi-Objective Optimization](https://doi.org/10.7712/150125.13662.205003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Resource Allocation for Multi-User and Multi-Target MIMO-OFDM Underwater ISAC](https://arxiv.org/abs/2512.12611) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Resource Management for Secure and Low-Latency O-RAN Communication](https://arxiv.org/abs/2503.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Routing of Inference Requests across LLM Instances in Cloud-Edge Computing](https://arxiv.org/abs/2507.15553) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electric Vehicle Routing Problem with Time Windows and Station-based or Route-based Charging Options](https://arxiv.org/abs/2509.07402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electrocatalyst discovery through text mining and multi-objective optimization](https://arxiv.org/abs/2502.20860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Validation for Robust Few-Shot Recognition](https://arxiv.org/abs/2506.04713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Encouraging Good Processes Without the Need for Good Answers: Reinforcement Learning for LLM Agent Planning](https://arxiv.org/abs/2508.19598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [New approach for the quantification of uncertainties in reaction modeling via data-driven multi-objective optimization](https://arxiv.org/abs/2507.06370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Next-Generation Event-Driven Architectures: Performance, Scalability, and Intelligent Orchestration Across Messaging Frameworks](https://arxiv.org/abs/2510.04404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [nodeWSNsec: A hybrid metaheuristic approach for reliable security and node deployment in WSNs](https://arxiv.org/abs/2508.16619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-linear Multi-objective Optimization with Probabilistic Branch and Bound](https://arxiv.org/abs/2506.04554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonmonotone Trust-Region Methods for Optimization of Set-Valued Mapping of Finite Cardinality](https://arxiv.org/abs/2509.14426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Just for Archiving: Provable Benefits of Reusing the Archive in Evolutionary Multi-objective Optimization](https://arxiv.org/abs/2508.16993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OASI: Objective-Aware Surrogate Initialization for Multi-Objective Bayesian Optimization in TinyML Keyword Spotting](https://doi.org/10.1109/les.2026.3710915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline Multi-Task Multi-Objective Data-Driven Evolutionary Algorithm with Language Surrogate Model and Implicit Q-Learning](https://arxiv.org/abs/2512.15149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Goal, Many Challenges: Robust Preference Optimization Amid Content-Aware and Multi-Source Noise](https://arxiv.org/abs/2503.12301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Iterative Self-Alignment for Radiology Report Generation](https://arxiv.org/abs/2505.11983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

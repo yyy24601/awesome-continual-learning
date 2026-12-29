@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MRN: Multiplexed Routing Network for Incremental Multilingual Text Recognition](https://arxiv.org/abs/2305.14758) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-agent Continual Coordination via Progressive Task Contextualization](https://arxiv.org/abs/2305.13937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-environment lifelong deep reinforcement learning for medical imaging](https://arxiv.org/abs/2306.00188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multimodal Parameter-Efficient Few-Shot Class Incremental Learning](https://doi.org/10.1109/iccvw60793.2023.00364) | 2023 | ICCV Workshop | — | — | Metadata verified | metadata_api |
 | [MultIOD: Rehearsal-free Multihead Incremental Object Detector](https://arxiv.org/abs/2309.05334) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-scale Feature Alignment for Continual Learning of Unlabeled Domains](https://arxiv.org/abs/2302.01287) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [NAPA-VQ: Neighborhood Aware Prototype Augmentation with Vector Quantization for Continual Learning](https://arxiv.org/abs/2308.09297) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Task Relation Distillation and Prototypical Pseudo Label for Incremental Named Entity Recognition](https://arxiv.org/abs/2308.08793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Taxonomic Class Incremental Learning](https://arxiv.org/abs/2304.05547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teacher Agent: A Knowledge Distillation-Free Framework for Rehearsal-based Video Incremental Learning](https://arxiv.org/abs/2306.00393) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Teaching Digital Manufacturing Experimenting Blended-Learning Models By Combining MOOC And On-site Workshops In FabLabs](https://arxiv.org/abs/2303.04019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Teamwork Is Not Always Good: An Empirical Study of Classifier Drift in Class-incremental Information Extraction](https://arxiv.org/abs/2305.16559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Technical Report for ICCV 2023 Visual Continual Learning Challenge: Continuous Test-time Adaptation for Semantic Segmentation](https://arxiv.org/abs/2310.13533) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Testing the Limits of Unified Sequence to Sequence LLM Pretraining on Diverse Table Data Tasks](https://arxiv.org/abs/2310.00789) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

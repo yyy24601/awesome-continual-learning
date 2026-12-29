@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid quantum learning for imbalanced blood-cell classification: domain adaptation and classifier design](https://arxiv.org/abs/2611.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ICM: Intra-class Mixing for Domain Adaptation in Adverse Weather](https://arxiv.org/abs/2609.27533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDEAL: A Multimodal Domain Adaptation Framework for EEG-Eye Emotion Recognition](https://arxiv.org/abs/2609.39421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Gems from Roman RAPIDly](https://doi.org/10.1088/1538-3873/ae7904) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifying Topological Invariants of Non-Hermitian Systems via Domain-Adaptive Multimodal Model for Mathematics](https://doi.org/10.1016/j.physleta.2026.132040) | 2026 | Physics Letters A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IFRS Compliance Verification: An Open Multi-LLM Benchmark and Content-Conditioned Ensemble Classifier](https://arxiv.org/abs/2611.13595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,6 +124,7 @@
 | [LocQE: Principled Domain Adaptation for Localisation Quality Estimation by Leveraging Post-Edits](https://doi.org/10.18653/2026.wmt-main.12) | 2026 | Proceedings of the Eleventh Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Log anomaly detection via Meta Learning and Prototypical Networks for Cross domain generalization](https://arxiv.org/abs/2601.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Logging-Curve Reconstruction for Multi-Scale Geophysical Data Fusion: Methods, Challenges and Future Directions](https://doi.org/10.70267/cai.v3n8.173181) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends](https://arxiv.org/abs/2612.45128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LP-LLM: End-to-End Real-World Degraded License Plate Text Recognition via Large Multimodal Models](https://arxiv.org/abs/2601.09116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LuMon: A Comprehensive Benchmark and Development Suite with Novel Datasets for Lunar Monocular Depth Estimation](https://arxiv.org/abs/2604.09352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese](https://arxiv.org/abs/2611.23454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,6 +154,7 @@
 | [Million-scale multimodal pollen microscopy with expert-guided foundation models](https://arxiv.org/abs/2606.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Gap: Quantifying the Domain Gap in Cross-Sensor Diffusion Super-Resolution](https://arxiv.org/abs/2606.28039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mine-JEPA: In-Domain Self-Supervised Learning for Mine-Like Object Classification in Side-Scan Sonar](https://arxiv.org/abs/2604.00383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MineralPose: Scaling Data for Generalizable Grain Analysis in Rock Thin Sections](https://arxiv.org/abs/2612.44977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minkowski-Type Wasserstein Metrics and Barycenters for Location-Scale Mixtures with Application to Domain Adaptation](https://arxiv.org/abs/2606.26482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mira-Embeddings-V1: Domain-Adapted Semantic Reranking for Recruitment via LLM-Synthesized Data](https://arxiv.org/abs/2604.17738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIRANDA: MId-feature RANk-adversarial Domain Adaptation toward climate change-robust ecological forecasting with deep learning](https://arxiv.org/abs/2604.00800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Neighbourhood Transformer: Switchable Attention for Monophily-Aware Graph Learning](https://arxiv.org/abs/2604.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](https://arxiv.org/abs/2612.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NetUDA: A Novel Intrusion Detection Framework via Unsupervised Domain Adaptation in IoT Network Environments](https://doi.org/10.21203/rs.3.rs-11498818/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Network-Level Vehicle Delay Estimation at Heterogeneous Signalized Intersections](https://doi.org/10.1177/03611981261465426) | 2026 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neural Aided Adaptive Innovation-Based Invariant Kalman Filter](https://arxiv.org/abs/2603.26709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Machine Translation for Low-Resource Tangkhul--English](https://arxiv.org/abs/2606.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Organ Transplantation (NOT): Checkpoint-Based Modular Adaptation for Transformer Models](https://arxiv.org/abs/2601.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Queries Need Rewriting: When Prompt-Only LLM Refinement Helps and Hurts Dense Retrieval](https://arxiv.org/abs/2603.13301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using deep learning for predicting cleansing quality of colon capsule endoscopy images](https://arxiv.org/abs/2601.13412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable selection with regular vine copulas: Markov blanket recovery by voting over structures](https://arxiv.org/abs/2612.22211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VGGA: Geometry-Grounded Autoencoder for Video Generation](https://arxiv.org/abs/2610.16204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual-Advantage On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2605.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Disentangled Diffusion Autoencoders: Scalable Counterfactual Generation for Foundation Models](https://arxiv.org/abs/2601.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](https://arxiv.org/abs/2607.00382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViTexSZ: Heterogeneous Vision-Text Knowledge Distillation for EEG Seizure Detection](https://arxiv.org/abs/2608.21445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Volume LXV — Chip-65 C99 Ternary ML Engine (BitNet b1.58 + 2:4 Pruning + F_4409 Seal) &amp; Digital Solver 60D: Predictive Digital Meteorology](https://doi.org/10.5281/zenodo.25082382) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [VSC-DETR-SP: a lightweight deep learning framework for real-time alfalfa seed pods at different maturity stages](https://doi.org/10.1016/j.atech.2026.102771) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | metadata_api |
 | [VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation](https://arxiv.org/abs/2603.20731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

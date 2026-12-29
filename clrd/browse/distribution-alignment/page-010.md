@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning](https://arxiv.org/abs/2612.28701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal Reshaping for GRPO in Weak-Feedback Agentic Code Repair](https://arxiv.org/abs/2605.07276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty](https://arxiv.org/abs/2609.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simultaneous Neural Optimal Transport](https://arxiv.org/abs/2609.37424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn algorithms for entropic vector quantile regression](https://arxiv.org/abs/2603.21554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn Ambiguity Sets for Distributionally Robust Control: Convexity, Weak Compactness, and Tractability](https://arxiv.org/abs/2605.03845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn-Drifting Generative Models](https://arxiv.org/abs/2603.12366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn Hamiltonian Monte Carlo for Entropic Optimal Transport Generalized Bayes](https://arxiv.org/abs/2607.28015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn-Knopp balancing with generalised martingale-type constraints](https://arxiv.org/abs/2606.26739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sinkhorn Linearization and the Spectral Proxy: Unifying the Statistical and Algorithmic Theory of Feature-Parameterized Inverse Optimal Transport via a Single Spectral Sandwich](https://arxiv.org/abs/2608.13201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SinkSLOT: Sinkhorn via Sparse Lifted Optimal Transport](https://arxiv.org/abs/2608.28262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sketch and Text Synergy: Fusing Structural Contours and Descriptive Attributes for Fine-Grained Image Retrieval](https://arxiv.org/abs/2604.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space](https://doi.org/10.1145/3829340.3842307) | 2026 | Proceedings of the SIGGRAPH Asia  Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -192,15 +204,3 @@
 | [The quantum optimal transport amplitude method for SU (N ) gauge theory with gluon, quark, and hadron scattering benchmarks](https://doi.org/10.13140/rg.2.2.10381.78567) | 2026 | Unknown | — | — | Metadata verified | — |
 | [The quasi-convex Rockafellar theorem](https://arxiv.org/abs/2610.20542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Reproducibility Receipt: The Registered Band Held at a Second Seat](https://doi.org/10.5281/zenodo.25446759) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Thermodynamic Bounds from Otto--Villani Functional Inequalities](https://doi.org/10.1103/6zkl-1vnk) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Thermodynamic geometry of friction on graphs: Resistance, commute times, and optimal transport](https://doi.org/10.1103/bhr1-lplt) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Thermodynamic Origin of Degree-Day Scaling in Phase-Change Systems](https://arxiv.org/abs/2602.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Semigeostrophic--Euler Limit via Perturbative Monge--Ampère Estimates](https://arxiv.org/abs/2601.04797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Shape of Forgetting: Modeling Retrained Outputs for Machine Unlearning](https://arxiv.org/abs/2612.34452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The sharp isoperimetric inequality for varifolds in codimension two](https://arxiv.org/abs/2609.22447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Sharp Slicing Conjecture for Symmetric Convex Bodies and Its Entropy Form Stand or Fall Together, Equality Cases Included](https://doi.org/10.5281/zenodo.25664165) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Skin-Restricted Reinhard Transform:Uniqueness under a Lightness-Preserving Constraint](https://arxiv.org/abs/2609.28424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Trajectory Is Not the Watermark: A Statistical Theory of Recoverability for Generative Models](https://doi.org/10.13140/rg.2.2.28623.73122) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

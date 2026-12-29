@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology](https://arxiv.org/abs/2612.16184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Motion Planning in Dynamic Environments: A Survey from Classical to Modern Methods](https://arxiv.org/abs/2606.02677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation](https://arxiv.org/abs/2611.19706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MRUF: Multi-granularity Routing with Uncertainty-Aware Fusion for Robust Multimodal Sentiment Analysis](https://doi.org/10.1109/smc63593.2026.11788108) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes](https://arxiv.org/abs/2612.19495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Probing radial flow via the differential flow coefficient $v_0(p_T)$ using CMS open data](https://arxiv.org/abs/2611.30904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing the baryonic--dark matter connection in galaxy clusters using X-rays with gated recurrent unit neural networks](https://doi.org/10.1051/0004-6361/202662173) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probing unknown nonperturbative effects in $b \to s \ell\ell$ with inclusive and exclusive observables](https://arxiv.org/abs/2605.06567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [probly: Uncertainty-Aware Machine Learning](https://arxiv.org/abs/2611.29762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProbPlug: A Plugin Uncertainty Network for Reliable Confidence in LLM Binary Classification](https://arxiv.org/abs/2609.10122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

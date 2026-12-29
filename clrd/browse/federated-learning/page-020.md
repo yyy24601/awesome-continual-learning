@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Byzantine-Robust Federated Machine Learning through Adaptive Model Averaging. 2019-09-11](https://arxiv.org/abs/1909.05125) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Can You Really Backdoor Federated Learning?. NeruIPS 2019. 2019-11-18](https://arxiv.org/abs/1911.07963) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(Clustering) Federated Clustering via Matrix Factorization Models: From Model Averaging to Gradient Sharing](https://arxiv.org/abs/2002.04930) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Coded Federated Learning. Presented at the Wireless Edge Intelligence Workshop, IEEE GLOBECOM 2019](https://arxiv.org/abs/2002.09574) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Communication-Efficient Decentralized Learning with Sparsification and Adaptive Peer Selection. 2020-02-22](https://arxiv.org/abs/2002.09692) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Communication-Efficient Learning of Deep Networks from Decentralized Data. 2016-02. AISTAT 2017](https://arxiv.org/abs/1602.05629) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Communication-Efficient Massive UAV Online Path Control: Federated Learning Meets Mean-Field Game Theory. 2020-03](https://arxiv.org/abs/2003.04451) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Comprehensive Privacy Analysis of Deep Learning: Passive and Active White-box Inference Attacks against Centralized and Federated Learning. 2018-12-03](https://arxiv.org/abs/1812.00910) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Continual Local Training for Better Initialization of Federated Models. 2020](https://arxiv.org/abs/2005.12657) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CRFL: Certifiably Robust Federated Learning against Backdoor Attacks. ICML 2021](https://arxiv.org/abs/2106.08283) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Cronus: Robust and Heterogeneous Collaborative Learning with Black-Box Knowledge Transfer. 2019-12-24](https://arxiv.org/abs/1912.11279) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Dancing in the Dark: Private Multi-Party Machine Learning in an Untrusted Setting. 2018-11-23](https://arxiv.org/abs/1811.09712) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

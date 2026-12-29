@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdapCsiNet: Environment-Adaptive CSI Feedback via Scene Graph-Aided Deep Learning](https://doi.org/10.1109/globecom59602.2025.11431744) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Approach to Enhance Machine Learning Scheduling Algorithms During Runtime Using Reinforcement Learning in Metascheduling Applications](https://arxiv.org/abs/2509.20520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Budgeted Multi-Armed Bandits for IoT with Dynamic Resource Constraints](https://doi.org/10.1109/globecom59602.2025.11432479) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models](https://arxiv.org/abs/2508.07570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive, Efficient and Fair Resource Allocation in Cloud Datacenters leveraging Weighted A3C Deep Reinforcement Learning](https://arxiv.org/abs/2506.00929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Online Optimization for Microgrids with Renewable Energy Sources](https://arxiv.org/abs/2512.04778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Parallel Downloader for Large Genomic Datasets](https://arxiv.org/abs/2508.05511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive prediction theory combining offline and online learning](https://arxiv.org/abs/2512.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Inference Offloading for Cost-Sensitive Binary Classification at the Edge](https://arxiv.org/abs/2509.15674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Influence branching for learning to solve mixed-integer programs online](https://arxiv.org/abs/2510.04273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Optimal Matrix Multiplicative Weight Update and Its Quantum Applications](https://arxiv.org/abs/2509.08911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integral Online Algorithms for Set Cover and Load Balancing with Convex Objectives](https://arxiv.org/abs/2508.18383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrated Offline and Online Learning to Solve a Large Class of Scheduling Problems](https://arxiv.org/abs/2501.04253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks](https://arxiv.org/abs/2502.13006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation: When MAB Meets LLM](https://arxiv.org/abs/2506.04594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating the Impact of Personalized AI Tutors on Language Learning Performance](https://arxiv.org/abs/2505.02443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

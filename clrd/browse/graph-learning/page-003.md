@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning](https://arxiv.org/abs/2612.01854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerated descriptor-free path sampling for protein-ligand binding kinetics](https://arxiv.org/abs/2607.15101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating 3D Non-LTE Synthesis with Graph Neural Networks](https://doi.org/10.1051/0004-6361/202660077) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating dynamic polarizability calculations of organic molecules using equivariant graph neural networks](https://arxiv.org/abs/2610.09389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,12 +86,11 @@
 | [A hybrid temporal graph contrastive learning ensemble framework for intelligent blockchain attack classification](https://doi.org/10.1007/s10791-026-10950-z) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [A Hybrid TGN-SEAL Model for Dynamic Graph Link Prediction](https://doi.org/10.1140/epjds/s13688-026-00670-1) | 2026 | EPJ Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AICON: An operational global machine learning weather forecasting model](https://arxiv.org/abs/2608.24651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AI-Driven Cyber-Resilient Inventory Management Using Dynamic Asset Graphs, Contextual Risk Detection, and Secure Allocation](https://doi.org/10.63503/acset.200) | 2026 | Adroid Conference Series Engineering and Technology | — | — | Metadata verified | metadata_api |
+| [AI-Driven Cyber-Resilient Inventory Management Using Dynamic Asset Graphs, Contextual Risk Detection, and Secure Allocation](https://doi.org/10.63503/acset.200) | 2026 | Adroid Conference Series: Engineering and Technology | — | — | Metadata verified | metadata_api |
 | [AI-driven Inverse Design of Complex Oxide Thin Films for Semiconductor Devices](https://arxiv.org/abs/2603.09744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Multi-Agent Simulation of Stratified Polyamory Systems: A Computational Framework for Optimizing Social Reproductive Efficiency](https://arxiv.org/abs/2603.20678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Multi-Hop Relay Selection for Smart Urban NR-V2X Networks via Learning-to-Optimize Graph Neural Networks](https://doi.org/10.1109/smartnets69662.2026.11604994) | 2026 | International Conference on Smart Applications, Communications and Networking (SmartNets) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI-Driven Real-Time Relay Optimisation in Smart Urban NR-V2X Networks via Learning-to-Optimise Graph Neural Networks](https://doi.org/10.1109/iaict71158.2026.11620883) | 2026 | IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AI-Driven Smart Tourism Ecosystems and Social Entrepreneurship for Sustainable Green Destination Development](https://doi.org/10.4018/979-8-2600-1624-4.ch002) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [AI-Enabled Image-Based Hybrid Vision/Force Control of Tendon-Driven Aerial Continuum Manipulators](https://arxiv.org/abs/2604.18961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Enabled Qubit Loss Detection and Replenishment Strategy for Atom Array Quantum Computing](https://arxiv.org/abs/2604.14269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI, IoT, Digital Twins, and Edge Computing in Transportation: A Comparative Bibliometric and Science-Mapping Analysis](https://doi.org/10.3390/info17121278) | 2026 | Information | — | — | Metadata verified | metadata_api |
@@ -156,6 +157,7 @@
 | [Approximating SPR Distance Between Phylogenetic Trees with Graph Neural Networks](https://arxiv.org/abs/2607.18311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices](https://arxiv.org/abs/2610.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence](https://arxiv.org/abs/2611.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Projection-Based Learning Framework for Candidate Vectors in Smoothed Aggregation Algebraic Multigrid](https://arxiv.org/abs/2612.41713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [APT-DeepGuard: Detecting Advanced Persistent Threats via Interaction-Aware Provenance Graph Learning](https://doi.org/10.20295/2413-2527-2026-448-34-49) | 2026 | Intellectual Technologies on Transport | — | — | Metadata verified | metadata_api |
 | [APT-MCL: An Adaptive APT Detection System Based on Multi-View Collaborative Provenance Graph Learning](https://arxiv.org/abs/2601.08328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks](https://arxiv.org/abs/2611.01473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication](https://arxiv.org/abs/2604.25972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Asymmetric Focal Loss Improves Graph Neural Network Prediction of Drug-Drug Interactions](https://arxiv.org/abs/2607.07611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

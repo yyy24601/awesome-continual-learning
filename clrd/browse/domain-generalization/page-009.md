@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Let Synthetic Data Shine: Domain Reassembly and Soft-Fusion for Single Domain Generalization](https://arxiv.org/abs/2503.13617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Multilingual Training for Authorship Representation: Enhancing Generalization across Languages and Domains](https://arxiv.org/abs/2509.16531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging the Cross-Domain &amp; Cross-Linguistic Corpus for Low Resource NMT: A Case Study On Bhili-Hindi-English Parallel Corpus](https://arxiv.org/abs/2511.00486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Vision-Language Models for Visual Grounding and Analysis of Automotive UI](https://arxiv.org/abs/2505.05895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception](https://arxiv.org/abs/2512.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond](https://arxiv.org/abs/2503.10460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-Weight Cross-Modal Enhancement Method with Benchmark Construction for UAV-based Open-Vocabulary Object Detection](https://arxiv.org/abs/2509.06011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Self-Supervised Visual Prompting for Cross-Domain Road Damage Detection](https://arxiv.org/abs/2511.12410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-aware Random Convolution and Source Matching for Domain Generalization in Medical Image Segmentation](https://doi.org/10.1109/access.2026.3687116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Data Augmentation Enhanced Invariant Risk Minimization for Medical Image Domain Generalization](https://arxiv.org/abs/2502.05593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-KG: Using Knowledge Graphs to Construct Benchmarks for Measuring Semantic Similarity](https://arxiv.org/abs/2511.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Anomaly Detection in Brain MRI Using a Domain-Agnostic Deep Reinforcement Learning Approach](https://arxiv.org/abs/2508.01137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Set Pivot Learning: Redefining Generalized Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shift-Aware Calibration for Fine-Tuned CLIP: Leveraging Image-Text Alignment](https://arxiv.org/abs/2501.19060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

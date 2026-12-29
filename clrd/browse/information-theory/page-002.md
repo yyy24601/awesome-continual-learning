@@ -127,6 +127,7 @@
 | [Derivation of the Born Rule and Operational Quantum Formalism in the Accessibility Framework through Boundary Reduction](https://arxiv.org/abs/2604.27125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing lensless imaging systems to maximize information capture](https://doi.org/10.1364/optica.570334) | 2026 | Optica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Hallucination in LLMs: Tracing the Topological Signatures of Impaired Context Sharing](https://arxiv.org/abs/2609.21096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection](https://arxiv.org/abs/2612.42308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DICT: Data Injection and Contrastive Trajectory Refinement for Conditional Image Generation with Diffusion Models](https://arxiv.org/abs/2607.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difference in Task Performance on Sparse Speech Representations](https://arxiv.org/abs/2612.18817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Indexing: the Beginning and the End](https://arxiv.org/abs/2607.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://arxiv.org/abs/2612.12325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information-aware structural compression for robust large-model channel prediction under packet loss](https://doi.org/10.3389/frcmn.2026.1980962) | 2026 | Frontiers in Communications and Networks | — | — | Metadata verified | metadata_api |
-| [Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control](https://arxiv.org/abs/2612.08855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Measure Less, Know More: Self-Supervised Test-Time Feature Acquisition](https://arxiv.org/abs/2610.03454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEGA-CL: A Molecular Foundation Model for Generalizable ADMET Prediction through Graph External Attention and Contrastive Learning](https://arxiv.org/abs/2607.24314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping](https://arxiv.org/abs/2604.08364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEIDNet: Multimodal generative AI framework for inverse materials design](https://doi.org/10.1038/s41524-026-02153-3) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MemAdapter: Fast Alignment across Agent Memory Paradigms via Generative Subgraph Retrieval](https://arxiv.org/abs/2602.08369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Membership Inference Attacks Expose Participation Privacy in ECG Foundation Encoders](https://doi.org/10.1016/j.smhl.2026.100680) | 2026 | Smart Health | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Memory-Augmented Spiking Networks: Synergistic Integration of Complementary Mechanisms for Neuromorphic Vision](https://doi.org/10.1109/nice69539.2026.11567488) | 2026 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MemReranker: Reasoning-Aware Reranking for Agent Memory Retrieval](https://arxiv.org/abs/2605.06132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-CLIP: Metadata-Conditioned Contrastive Learning for Zero-Shot Disease Inference](https://arxiv.org/abs/2610.33674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface](https://arxiv.org/abs/2610.11316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaGEM: Bottom-Up Reconstruction of Genome-Scale Metabolic Networks via Deep Enzyme-Metabolite Anchoring](https://arxiv.org/abs/2605.14812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metamaterials that learn to change shape](https://doi.org/10.1038/s41567-026-03226-2) | 2026 | Nature Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Metric-Aware Principal Component Analysis (MAPCA):A Unified Framework for Scale-Invariant Representation Learning](https://arxiv.org/abs/2604.14249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MG-REPA: Multi-Granularity Representation Alignment for Generative Target Speaker Extraction](https://arxiv.org/abs/2610.32161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIAR: Modality Interaction and Alignment Representation Fuison for Multimodal Emotion](https://arxiv.org/abs/2601.02414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation](https://arxiv.org/abs/2611.10714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PersonaGest: Personalized Co-Speech Gesture Generation with Semantic-Guided Hierarchical Motion Representation](https://arxiv.org/abs/2605.07252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](https://arxiv.org/abs/2612.21787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Personalizing Incremental Video Search with Hybrid Text and ID Embeddings](https://doi.org/10.1145/3773078.3831896) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Phase-Constrained Self-Supervised Reconstruction and Denoising for Ultra-High-Resolution MRI](https://arxiv.org/abs/2611.11121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phenotyping TPF via Self-Supervised Learning: A Label-Agnostic Framework with Expert Validation](https://arxiv.org/abs/2606.17295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phishing Detection in Ethereum via Temporal Graph Contrastive Learning](https://arxiv.org/abs/2605.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phoenix TTS: High-Fidelity Synthesis and Voice Conversion via Flow-Matching-Driven Speech Tokenization](https://arxiv.org/abs/2608.11737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras](https://arxiv.org/abs/2612.04983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physical probes expose and alleviate chemical-environment collapse in molecular representations](https://arxiv.org/abs/2605.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physical Self-Supervised Learning: IMU Sensing without Manual Labels](https://doi.org/10.1145/3745756.3809252) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Physics-Aligned Self-Supervised Learning for Scientific Imaging](https://arxiv.org/abs/2607.28868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Aware Self-Supervised Pretraining on Multi-Domain Raman Spectra](https://arxiv.org/abs/2610.23955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-based self-supervised learning of a deep network for single-shot in-line hologram reconstruction](https://doi.org/10.1109/tci.2026.3694142) | 2026 | IEEE Transactions on Computational Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Physics-consistent self-supervised learning framework with multiple regularization constraints for 3D multi-particle reconstruction in digital holography](https://doi.org/10.1364/ao.620022) | 2026 | Applied Optics | — | — | Metadata verified | metadata_api |
-| [Physics-Driven Zero-Shot MRI Reconstruction with Non-local Image Priors](https://arxiv.org/abs/2606.15110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry](https://doi.org/10.1145/3862868.3871236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Physics-Informed Self-Supervised Learning for Joint Wire Calibration and Interaction Position Reconstruction in Multi-Wire Parallel Plate Avalanche Counters](https://arxiv.org/abs/2609.28604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Experience-Enhanced Learning: One Size Still does not Fit All in Automatic Database](https://arxiv.org/abs/2111.10813) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Factored couplings in multi-marginal optimal transport via difference of convex programming](https://arxiv.org/abs/2110.00629) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://doi.org/10.1117/12.2587348) | 2021 | Thirteenth International Conference on Machine Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Florence: A New Foundation Model for Computer Vision](https://arxiv.org/abs/2111.11432) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient Policy on &quot;CartPole&quot; game and its&#x27; expansibility to F1Tenth Autonomous Vehicles](https://arxiv.org/abs/2103.08396) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Greedy Scheduling: A Neural Network Method to Reduce Task Failure in Software Crowdsourcing](https://doi.org/10.5220/0010407604100419) | 2021 | Proceedings of the 23rd International Conference on Enterprise Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Bayesian Bandits](https://arxiv.org/abs/2111.06929) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Automated Machine Learning from Transfer Learning](https://arxiv.org/abs/2103.00241) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

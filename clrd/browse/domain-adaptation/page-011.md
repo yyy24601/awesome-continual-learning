@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Domain-adaptive Continual Pretraining for the Process Industry in the German Language](https://arxiv.org/abs/2504.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Domain Generalization in Wireless Networks with Scarce Multi-Modal Data](https://arxiv.org/abs/2510.04359) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Inference under Label Shift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2508.17780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EfficientXpert: Efficient Domain Adaptation for Large Language Models via Propagation-Aware Pruning](https://arxiv.org/abs/2511.19935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EGFormer: Towards Efficient and Generalizable Multimodal Semantic Segmentation](https://arxiv.org/abs/2505.14014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EgoCross: Benchmarking Multimodal Large Language Models for Cross-Domain Egocentric Video Question Answering](https://arxiv.org/abs/2508.10729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EHR-R1: A Reasoning-Enhanced Foundational Language Model for Electronic Health Record Analysis](https://arxiv.org/abs/2510.25628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ElimPCL: Eliminating Noise Accumulation with Progressive Curriculum Labeling for Source-Free Domain Adaptation](https://arxiv.org/abs/2503.23712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark](https://arxiv.org/abs/2512.01495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embodied Domain Adaptation for Object Detection](https://arxiv.org/abs/2506.21860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-MLNet: Enhanced Mutual Learning for Universal Domain Adaptation with Sample-Specific Weighting](https://doi.org/10.1109/sibgrapi67909.2025.11223347) | 2025 | 38th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Empathy by Design: Aligning Large Language Models for Healthcare Dialogue](https://arxiv.org/abs/2512.06097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Investigating Domain Gaps for Indoor 3D Object Detection](https://doi.org/10.1145/3746027.3758275) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IRepair: An Intent-Aware Approach to Repair Data-Driven Errors in Large Language Models](https://arxiv.org/abs/2502.07072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ISAC: From Human to Environmental Sensing](https://arxiv.org/abs/2507.13766) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is ChatGPT-5 Ready for Mammogram VQA?](https://arxiv.org/abs/2508.11628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is the medical image segmentation problem solved? A survey of current developments and future directions](https://arxiv.org/abs/2508.20139) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ixi-GEN: Efficient Industrial sLLMs through Domain Adaptive Continual Pretraining](https://arxiv.org/abs/2507.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IYKYK: Using language models to decode extremist cryptolects](https://arxiv.org/abs/2506.05635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Similarity Item Exploration and Overlapped User Guidance for Multi-Modal Cross-Domain Recommendation](https://arxiv.org/abs/2502.16068) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Source-Environment Adaptation for Deep Learning-Based Underwater Acoustic Source Ranging](https://arxiv.org/abs/2503.23262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning](https://arxiv.org/abs/2504.17264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KGBridge: Knowledge-Guided Prompt Learning for Non-overlapping Cross-Domain Recommendation](https://arxiv.org/abs/2511.02181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Completes the Vision: A Multimodal Entity-aware Retrieval-Augmented Generation Framework for News Image Captioning](https://arxiv.org/abs/2511.21002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

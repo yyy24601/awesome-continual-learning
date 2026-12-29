@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sample-Efficient Online Learning in LM Agents via Hindsight Trajectory Rewriting](https://arxiv.org/abs/2510.10304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scale-Invariant Regret Matching and Online Learning with Optimal Convergence: Bridging Theory and Practice in Zero-Sum Games](https://arxiv.org/abs/2510.04407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scheduzz: Constraint-based Fuzz Driver Generation with Dual Scheduling](https://arxiv.org/abs/2507.18289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCOPE: Prompt Evolution for Enhancing Agent Effectiveness](https://arxiv.org/abs/2512.15374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seeing the Bigger Picture: 3D Latent Mapping for Mobile Manipulation Policy Learning](https://arxiv.org/abs/2510.03885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segmented Confidence Sequences and Multi-Scale Adaptive Confidence Segments for Anomaly Detection in Nonstationary Time Series](https://doi.org/10.1145/3787120.378713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SegOTA: Accelerating Over-the-Air Federated Learning with Segmented Transmission](https://arxiv.org/abs/2504.09745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Explanation in Social AI Agents](https://doi.org/10.1007/978-3-031-63028-6_29) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Efficient Online Learning for Networks of Two-Compartment Spiking Neurons](https://arxiv.org/abs/2402.15969) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Sampling for Data-Driven Frequency Stability Constraint via Forward-Mode Automatic Differentiation](https://arxiv.org/abs/2407.15045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoGaussian: Dynamic Scene Understanding from Egocentric Video with 3D Gaussian Splatting](https://arxiv.org/abs/2406.19811) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eliciting Problem Specifications via Large Language Models](https://arxiv.org/abs/2405.12147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embracing Massive Medical Data](https://arxiv.org/abs/2407.04687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EndoPerfect: High-Accuracy Monocular Depth Estimation and 3D Reconstruction for Endoscopic Surgery via NeRF-Stereo Fusion](https://arxiv.org/abs/2410.04041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Aware UAV-Enabled Target Tracking: Online Optimization with Location Constraints](https://arxiv.org/abs/2407.12472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

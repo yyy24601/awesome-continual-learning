@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hydrogen-Based integrated energy system driven by linear Fresnel reflector solar collectors and integrated with LNG cold Energy: 4E analysis and Multi-Objective optimization](https://doi.org/10.1016/j.seta.2026.105685) | 2026 | Sustainable Energy Technologies and Assessments | — | — | Metadata verified | metadata_api |
+| [Hydrological regime-aware multi-objective reinforcement learning for adaptive operation of inter-basin water transfer systems](https://doi.org/10.5194/egusphere-2026-7068) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Hypervolume-based column-and-constraint generation for bi-objective two-stage robust mixed-integer programs](https://arxiv.org/abs/2611.10892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of diversity on bounded archives for multi-objective local search](https://arxiv.org/abs/2602.04745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impacts of Single-objective Landscapes on Multi-objective Optimization](https://doi.org/10.1109/cec55065.2022.9870226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implementasi Kombinasi Metode AHP-MOORA dalam Penentuan Prioritas Rekomendasi Wisata Pantai di Kabupaten Tuban](https://doi.org/10.23887/wms.v20i3.123183) | 2026 | Wahana Matematika dan Sains: Jurnal Matematika, Sains, dan Pembelajarannya | — | — | Metadata verified | metadata_api |
 | [Improved Convergence Rates for Stochastic Multi-Gradient Descent which Close the Gap: A Proof by AI](https://arxiv.org/abs/2607.18174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,6 +97,7 @@
 | [MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment](https://arxiv.org/abs/2612.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Modeling the Mechanical, Thermal, and Electromagnetic Shielding Performance of Hybrid Epoxy Composites via Explainable Artificial Intelligence and a Multi-Objective Optimization Approach](https://doi.org/10.19113/sdufenbed.2073998) | 2026 | Süleyman Demirel Üniversitesi Fen Bilimleri Enstitüsü Dergisi | — | — | Metadata verified | metadata_api |
 | [MODULE: A Mutual-Promoting Deep Unfolding Framework Towards Degradation-Robust Multi-modal Image Fusion](https://arxiv.org/abs/2611.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving](https://arxiv.org/abs/2612.43201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-ELA: Rigorously Expanding Exploratory Landscape Features for Automated Algorithm Selection in Continuous Multi-Objective Optimisation](https://arxiv.org/abs/2602.00098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOELIGA: a multi-objective evolutionary approach for feature selection with local improvement](https://arxiv.org/abs/2603.20934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -118,6 +123,7 @@
 | [Multi-Objective Compliance-Integrated Coevolution For Simulated And Real-World Deployment Of Multi-Robot Marine Autonomy](https://arxiv.org/abs/2607.26279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Coverage via Constraint Active Search](https://arxiv.org/abs/2602.15595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Cutting–Packing Optimization for Radioactive Waste Management in Nuclear Facility Decommissioning](https://doi.org/10.1080/00295639.2026.2774606) | 2026 | Nuclear Science and Engineering | — | — | Metadata verified | metadata_api |
+| [Multi-Objective Dueling Bandits for Fixed-Confidence Pareto Set Identification](https://arxiv.org/abs/2612.43351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Evolutionary Optimization of Chance-Constrained Multiple-Choice Knapsack Problems with Implicit Probability Distributions](https://arxiv.org/abs/2603.08209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.6084/m9.figshare.35281036) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.1080/15567249.2026.2775445) | 2026 | Energy Sources Part B Economics Planning and Policy | — | — | Conflict | metadata_api |
@@ -198,9 +204,3 @@
 | [One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graph for 4D Cooperative Driving Reconstruction](https://arxiv.org/abs/2605.07910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Only Negative Spatial Curvature Unlocks Cosmic Acceleration Without Dark Energy](https://doi.org/10.5281/zenodo.25482472) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
-| [On Surprising Effectiveness of Masking Updates in Adaptive Optimizers](https://arxiv.org/abs/2602.15322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Structural Non-Preservation of Epistemic Behaviour under Policy Transformation](https://arxiv.org/abs/2602.21424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM](https://doi.org/10.1145/3770743.3804259) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Open-MOPD: Diagnosing and Fixing Capability Imbalance in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2608.19098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

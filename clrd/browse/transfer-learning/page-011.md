@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Energy-Based Transfer for Reinforcement Learning](https://arxiv.org/abs/2506.16590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Consumption Reduction for UAV Trajectory Training : A Transfer Learning Approach](https://arxiv.org/abs/2501.11243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhance Exploration in Safe Reinforcement Learning with Contrastive Representation Learning](https://doi.org/10.1007/978-981-96-5887-9_1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing ALS Progression Tracking with Semi-Supervised ALSFRS-R Scores Estimated from Ambient Home Health Monitoring](https://arxiv.org/abs/2507.09460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Brain Tumor Segmentation Using Channel Attention and Transfer learning](https://arxiv.org/abs/2501.11196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Cocoa Pod Disease Classification via Transfer Learning and Ensemble Methods: Toward Robust Predictive Modeling](https://arxiv.org/abs/2504.12992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Flexibility in Smart Manufacturing: System Property Enabled Multiagent Approach for Mobile Robot Scheduling in Multiproduct Flexible Manufacturing Systems](https://arxiv.org/abs/2504.20053) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Multi-modal cascade feature transfer for polymer property prediction](https://arxiv.org/abs/2505.03704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Latent Fusion of ECG Leads for Early Assessment of Pulmonary Hypertension](https://arxiv.org/abs/2503.13470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Magic Elevating Depression Detection with a Fusion of Text and Audio Intelligence](https://arxiv.org/abs/2501.16813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-modal Transfer Learning for Dynamic Facial Emotion Recognition in the Wild](https://arxiv.org/abs/2504.21248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Variable-Rate CSI Reconstruction for FDD Massive MIMO Systems](https://arxiv.org/abs/2501.11926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-modal wound classification using wound image and location by Xception and Gaussian Mixture Recurrent Neural Network (GMRNN)](https://arxiv.org/abs/2505.08086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Platform Methane Plume Detection via Model and Domain Adaptation](https://arxiv.org/abs/2506.06348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-property directed generative design of inorganic materials through Wyckoff-augmented transfer learning](https://arxiv.org/abs/2503.16784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

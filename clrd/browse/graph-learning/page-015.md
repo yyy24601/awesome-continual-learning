@@ -4,10 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Concealed Links Cannot Be Recovered: A Structural Identifiability Bound and Evaluation Pitfalls in Offshore Leak Networks](https://arxiv.org/abs/2609.26171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Design Rules Break: Benchmark Composition Determines Whether Label Informativeness Predicts GNN Aggregator Choice](https://arxiv.org/abs/2606.10249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Distortion Helps: Secure GNN Precoding with Nonlinear Power Amplifiers](https://arxiv.org/abs/2606.23141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Advection-Aware Graph Nowcasting Help? A Controlled Study of Distributed Solar Ramp Forecasting with a Self-Supervised Cloud-Motion Estimator](https://arxiv.org/abs/2609.30286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When does a spectral prior help graph learning? Connectivity-loss estimation under road-network disruptions](https://arxiv.org/abs/2609.11166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When does distribution shift break graph neural networks calibration?](https://arxiv.org/abs/2607.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Learning Beat Heuristics? A Case Study in Kubernetes Scheduler Score Plugins](https://arxiv.org/abs/2609.22142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When GNNs Fail: Quantifying and Overcoming Temporal Correlation Volatility in Time Series](https://arxiv.org/abs/2608.07333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Graph Structure Becomes a Liability: A Critical Re-Evaluation of Graph Neural Networks for Bitcoin Fraud Detection under Temporal Distribution Shift](https://arxiv.org/abs/2604.19514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models](https://arxiv.org/abs/2606.03712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Is a Cheap Fairness Edit Safe? Screening Post-Hoc Edits in Two-Sided Matching Markets](https://arxiv.org/abs/2610.36649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Is a Relation Worth Trusting? Manipulation Costs, Exposure, and the Trust Trap in Multi-Relational Graph Learning](https://arxiv.org/abs/2610.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Links Mislead: Label-Free Structural Polarity for Zero-Shot Classification of Web Pages](https://arxiv.org/abs/2610.41464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Missingness Follows the Graph: Beyond Feature Propagation for Missing Features](https://arxiv.org/abs/2610.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When the Tool Decides: LLM Agents Defer Blindly to Graph Neural Network Tools, and Stronger Backbones Defer More](https://arxiv.org/abs/2606.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Zero Is Competitive: A Descriptive Pilot of Transformer and Gate-Graph Surrogates on Random-Angle Quantum Circuits](https://arxiv.org/abs/2611.19985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Modal Logic Meets Machine Learning: Graph Neural Networks](https://arxiv.org/abs/2612.02011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Privacy Belongs: Placement Diagnosis and Certified Selection for Private Counterfactual Explanations on Graphs](https://arxiv.org/abs/2609.37667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits](https://arxiv.org/abs/2612.33979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which alloy composition,what process parameters? Inferring the recipe from optimized metallic microstructure and texture](https://arxiv.org/abs/2610.08165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Graph Shift Operator? A Spectral Answer to an Empirical Question](https://arxiv.org/abs/2602.06557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks](https://arxiv.org/abs/2612.44017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Should Teach? Confidence-Aware Dual-Teacher Learning for Few-Shot Node Classification on Text-Attributed Graphs](https://doi.org/10.1145/3799682.3839917) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Why Does Graph Learning Fail to Fully Benefit from a Text Teacher?](https://arxiv.org/abs/2608.25741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Multi-Layer Message Passing Works: Completeness Theory for Graph Neural Network Interatomic Potentials](https://arxiv.org/abs/2609.00528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +204,3 @@
 | [Representation Learning for Dynamic Graphs: A Survey](https://arxiv.org/abs/1905.11485) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Hierarchical Recurrent Graph Neural Network for City-Wide Parking Availability Prediction](https://arxiv.org/abs/1911.10516) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Temporal Deep Graph Infomax](https://arxiv.org/abs/1904.06316) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Strategies for Pre-training Graph Neural Networks](https://arxiv.org/abs/1905.12265) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Graph Convolutional Neural Networks](https://arxiv.org/abs/1801.03226) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Attack and Defense on Graph Data: A Survey](https://doi.org/10.1109/tkde.2022.3201243) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Attacks on Neural Networks for Graph Data](https://doi.org/10.1145/3219819.3220078) | 2018 | Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Graph-to-Sequence Model for AMR-to-Text Generation](https://arxiv.org/abs/1805.02473) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention Models in Graphs: A Survey](https://arxiv.org/abs/1807.07984) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian graph convolutional neural networks for semi-supervised classification](https://arxiv.org/abs/1811.11103) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deeper Insights into Graph Convolutional Networks for Semi-Supervised Learning](https://arxiv.org/abs/1801.07606) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Graph Infomax](https://arxiv.org/abs/1809.10341) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepInf: Social Influence Prediction with Deep Learning](https://doi.org/10.1145/3219819.3220077) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning on Graphs: A Survey](https://arxiv.org/abs/1812.04202) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Multi-View Spatial-Temporal Network for Taxi Demand Prediction](https://arxiv.org/abs/1802.08714) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Scattering Transforms on Graphs](https://arxiv.org/abs/1806.08829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Graph CNN for Learning on Point Clouds](https://arxiv.org/abs/1801.07829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FastGCN: Fast Learning with Graph Convolutional Networks via Importance Sampling](https://arxiv.org/abs/1801.10247) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GaAN: Gated Attention Networks for Learning on Large and Spatiotemporal Graphs](https://arxiv.org/abs/1803.07294) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAMENet: Graph Augmented MEmory Networks for Recommending Medication Combination](https://arxiv.org/abs/1809.01852) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeniePath: Graph Neural Networks with Adaptive Receptive Paths](https://arxiv.org/abs/1802.00910) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Capsule Convolutional Neural Networks](https://arxiv.org/abs/1805.08090) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

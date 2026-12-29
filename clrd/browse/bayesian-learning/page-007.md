@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [First spiral arm detection using dynamical mass measurements of the Milky Way disk](https://doi.org/10.1051/0004-6361/202449199) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [VI-PANN: Harnessing Transfer Learning and Uncertainty-Aware Variational Inference for Improved Generalization in Audio Pattern Recognition](https://doi.org/10.1109/access.2024.3372423) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Weak neural variational inference for solving Bayesian inverse problems without forward models: applications in elastography](https://arxiv.org/abs/2407.20697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WISER: multimodal variational inference for full-waveform inversion without dimensionality reduction](https://doi.org/10.1190/geo2024-0483.1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You Only Accept Samples Once: Fast, Self-Correcting Stochastic Variational Inference](https://arxiv.org/abs/2406.02838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

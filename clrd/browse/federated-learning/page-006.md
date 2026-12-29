@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Uncertainty Quantification in Decentralized Prognostics via Federated Conformal Prediction](https://doi.org/10.21872/annual2026_16064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Entropy-Guided Tensor Compression for Multimodal Federated Learning on Edge Devices](https://arxiv.org/abs/2607.06651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropy-Regularized Probabilistic Gates for Sparse Model Discovery in Scarce-Data Federated Learning](https://arxiv.org/abs/2607.00275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EPCTS v1.0.0: Explainable and Privacy-Preserving Real-time Cyber Threat Monitoring for Industrial IoT](https://doi.org/10.5281/zenodo.25592345) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Equivalence Between Nested Gibbs Measures and Log-Linear Combinations of Gibbs Measures](https://arxiv.org/abs/2609.19988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERIS: Enhancing the Privacy-Utility-Scalability Trade-Off in Federated Learning via Federated Shard Aggregation](https://arxiv.org/abs/2602.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ethical Considerations in Federated Learning in Mental Healthcare](https://doi.org/10.1201/9781003766612-6) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Federated Learning over Human-Body Communication for On-Body Edge Intelligence: A Survey, Taxonomy, and BODYFED-HBC Scheduling Vignette](https://arxiv.org/abs/2605.24062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Learning to Preserve Privacy in Web Attacks Classification](https://doi.org/10.2991/978-94-6239-919-8_24) | 2026 | Atlantis Highlights in Computer Sciences | — | — | Metadata verified | metadata_api |
-| [Federated Learning Under Temporal Drift -- Mitigating Catastrophic Forgetting via Experience Replay](https://arxiv.org/abs/2601.13456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning vs TabPFN: Does Data Federation Still Add Value for Rare Clinical Outcomes?](https://arxiv.org/abs/2612.08752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Dynamic Neighbor Guidance and Power-Law-Weighted Gradient History Extrapolation Under Non-IID Data](https://doi.org/10.3390/electronics0004613629) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Federated Learning with Energy-Based Structured Probabilistic Inference](https://arxiv.org/abs/2606.30161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

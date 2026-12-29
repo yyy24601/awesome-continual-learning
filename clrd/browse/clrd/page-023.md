@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](https://arxiv.org/abs/2611.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Rise of Agentic Testing: Multi-Agent Systems for Robust Software Quality Assurance](https://arxiv.org/abs/2601.02454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Stability Gap in Continual Reinforcement Learning](https://arxiv.org/abs/2611.26252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Structural Bias of $\ell_2$-Regularized Cross-Entropy Heads in Class-Incremental Learning: Characterization, Limits, and a Gauge-Anchoring Fix](https://arxiv.org/abs/2612.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -33,7 +32,7 @@
 | [Towards AGI A Pragmatic Approach Towards Self Evolving Agent](https://arxiv.org/abs/2601.11658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Continual Learning: Mitigating Forgetting With Subspace Tuning](https://arxiv.org/abs/2610.22293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Continual Test-Time Adaptation of Vision-Language Models in Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2608.29923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards general embodied intelligence: integrating large language models, knowledge bases, and reasoning capabilities to build the next generation of AI agents](https://arxiv.org/abs/2608.19794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Towards general embodied intelligence: integrating large language models, knowledge bases, and reasoning capabilities to build the next generation of AI agents](https://doi.org/10.1504/ijhm.2026.154223) | 2026 | International Journal of Hydromechatronics | — | — | Metadata verified | metadata_api |
 | [Towards Human-like Physical Intelligence: Lifelong Vision-Language-Action Learning for Robotic Manipulation](https://arxiv.org/abs/2607.14852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning](https://doi.org/10.15607/rss.2026.xxii.086) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Modality-Agnostic Continual Domain-Incremental Brain Lesion Segmentation](https://arxiv.org/abs/2601.13927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -63,6 +62,7 @@
 | [Training LLMs to Follow Reasoning Instructions with Minimal Edits](https://arxiv.org/abs/2611.26342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training Transformers for KV Cache Compressibility](https://arxiv.org/abs/2605.05971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Train Separately, Merge Together: Modular Post-Training with Mixture-of-Experts](https://arxiv.org/abs/2604.18473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Train While You Fight -- Technical Requirements for Advanced Distributed Learning Platforms](https://doi.org/10.1007/978-3-032-27997-2_1) | 2026 | Lecture Notes in Business Information Processing | — | — | Metadata verified | metadata_api |
 | [Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](https://arxiv.org/abs/2610.26749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation](https://arxiv.org/abs/2612.08551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transformer self-attention encoder-decoder with multimodal deep learning for response time series forecasting and digital twin support in wind structural health monitoring](https://doi.org/10.1016/j.compstruc.2026.108216) | 2026 | Computers &amp;amp; Structures | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -80,8 +80,8 @@
 | [Tunable MAGMAX: Preference-Aware Model Merging for Continual Learning](https://arxiv.org/abs/2605.20803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think](https://arxiv.org/abs/2611.34579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TuringLLM: Efficiently Scaling Foundation Models Toward Physical AI](https://arxiv.org/abs/2608.30567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [TwinOR: Photorealistic Digital Twins of Dynamic Operating Rooms for Embodied AI Research](https://doi.org/10.1007/s11548-026-03644-w) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | metadata_api |
 | [Twin: Playing an Unknown Game with a Test-Time Digital Twin](https://arxiv.org/abs/2608.14490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Two-Stage Bengali Sentiment Classification: Domain Adaptation Through Continual Learning and Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Type-Balanced Contextual Learning for Incremental Named Entity Recognition](https://doi.org/10.1109/tai.2026.3730658) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TypiCore: A Hybrid Active Query Strategy for Class-Incremental Learning on Time Series](https://arxiv.org/abs/2607.17632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [U–CARE–PM: A real-time gating framework for catastrophic risk in critical utility projects](https://doi.org/10.5267/j.jpm.2025.9.001) | 2026 | Journal of Project Management | — | — | Metadata verified | metadata_api |

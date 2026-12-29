@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Network-Aware Bilinear Tokenization for Brain Functional Connectivity Representation Learning](https://arxiv.org/abs/2605.14048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Collapse Dynamics: Depth, Activation, Regularisation, and Feature Norm Threshold](https://arxiv.org/abs/2604.00230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Collapse Inspired Representation Filtering for Reliable Tourism Knowledge Base](https://doi.org/10.1007/978-981-92-8113-8_7) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
+| [Neural collapse in the orthoplex regime](https://arxiv.org/abs/2603.20587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Community Attention for multi-domain representation learning in deepfake image detection](https://doi.org/10.1016/j.compeleceng.2026.111754) | 2026 | Computers &amp; Electrical Engineering | — | — | Metadata verified | metadata_api |
 | [Neural Field Tokenizations with Hierarchy and Spatial Locality Priors](https://arxiv.org/abs/2606.08204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Information Causality: A Random-Access Capacity Law for Representation Learning](https://arxiv.org/abs/2605.09316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural network-based encoding in free-viewing fMRI with gaze-aware models](https://doi.org/10.51628/001c.158956) | 2026 | Neurons, Behavior, Data analysis, and Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Rank Is Not Capacity: Spectral Occupancy for Latent Graph Models](https://arxiv.org/abs/2605.11142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI](https://arxiv.org/abs/2611.35258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://arxiv.org/abs/2611.34298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RATS! Patches Talk Through Registers: Emergent Parts in Register Attention Transformers](https://arxiv.org/abs/2606.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCGDet3D: Rethinking 4D Radar-Camera Fusion-based 3D Object Detection with Enhanced Radar Feature Encoding](https://arxiv.org/abs/2605.21112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCSG-YOLO: Source code for reliability-aware fusion and condition-guided learning for aerial visible–infrared oriented object detection](https://doi.org/10.5281/zenodo.25621197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning](https://arxiv.org/abs/2612.20363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-time event-level zero-shot learning at 150 ns: towards a foundation model for particle physics experiment triggering](https://arxiv.org/abs/2611.28355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

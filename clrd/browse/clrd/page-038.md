@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [$FastDoc$: Domain-Specific Fast Continual Pre-training Technique using Document-Level Metadata and Taxonomy](https://arxiv.org/abs/2306.06190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fast Traversability Estimation for Wild Visual Navigation](https://arxiv.org/abs/2305.08510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FDCNet: Feature Drift Compensation Network for Class-Incremental Weakly Supervised Object Localization](https://doi.org/10.1145/3581783.3612450) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
-| [FeCAM: Exploiting the Heterogeneity of Class Distributions in Exemplar-Free Continual Learning](https://arxiv.org/abs/2309.14062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedAL: Black-Box Federated Knowledge Distillation Enabled by Adversarial Learning](https://arxiv.org/abs/2311.16584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fed-CPrompt: Contrastive Prompt for Rehearsal-Free Federated Continual Learning](https://arxiv.org/abs/2307.04869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Continual Learning for Socially Aware Robotics](https://doi.org/10.1109/ro-man57019.2023.10309661) | 2023 | 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | metadata_api |
@@ -204,3 +200,7 @@
 | [ModuleFormer: Modularity Emerges from Mixture-of-Experts](https://arxiv.org/abs/2306.04640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mole Recruitment: Poisoning of Image Classifiers via Selective Batch Sampling](https://arxiv.org/abs/2303.17080) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Morse Neural Networks for Uncertainty Quantification](https://arxiv.org/abs/2307.00667) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MRN: Multiplexed Routing Network for Incremental Multilingual Text Recognition](https://arxiv.org/abs/2305.14758) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-agent Continual Coordination via Progressive Task Contextualization](https://arxiv.org/abs/2305.13937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-environment lifelong deep reinforcement learning for medical imaging](https://arxiv.org/abs/2306.00188) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multimodal Parameter-Efficient Few-Shot Class Incremental Learning](https://doi.org/10.1109/iccvw60793.2023.00364) | 2023 | ICCV Workshop | — | — | Metadata verified | metadata_api |

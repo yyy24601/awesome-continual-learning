@@ -71,6 +71,7 @@
 | [A Fisher-Geometric View of Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.26525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models](https://arxiv.org/abs/2608.06699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All-in-One: A Composable Attack on LLM Transformations](https://arxiv.org/abs/2610.33298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A lower bound on the number of hidden Standard Model copies from the Bullet Cluster](https://doi.org/10.5281/zenodo.25697446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Altair-Nidhogg: Which Model-Merging Theories Hold for a One-Pass Decision Encoder? Soups, Task Arithmetic, TIES and DARE Against Joint Training and Prediction Ensembling](https://arxiv.org/abs/2611.27550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AMARIS: Merging Generalist and Specialist LLMs via Adaptive Subspace Inheritance](https://arxiv.org/abs/2611.27369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMELIA: A Family of Multi-task End-to-end Language Models for Argumentation](https://doi.org/10.1177/19462174251413169) | 2026 | Argument &amp;amp; Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,6 +194,7 @@
 | [Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training](https://arxiv.org/abs/2605.09608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models](https://arxiv.org/abs/2609.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAM: Group-wise Rank-Aware Model Merging via Subspace Alignment](https://arxiv.org/abs/2610.29110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models](https://arxiv.org/abs/2612.43744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Higher-Order Weight Writers: A Code-Blind Degree Law, an Algebra of Models, and Zeta Functions of Writer Dynamics](https://doi.org/10.5281/zenodo.25306377) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [HimmBO: High-Dimensional Interactive Model-Merging Bayesian Optimization for Image Generation](https://arxiv.org/abs/2610.30875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/abs/2612.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [IF-Merge: Model Merging with Iterative Function-Space Feedback](https://arxiv.org/abs/2612.32898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry](https://arxiv.org/abs/2612.21257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,10 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-model approach for autonomous driving: A comprehensive study on traffic sign-, vehicle- and lane detection and behavioral cloning](https://doi.org/10.13052/jmm1550-4646.2253) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
+| [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiscale Lempel-Ziv Complexity and Sparse Prototype Alignment Mechanism for Cross-Condition and Cross-Device Fault Diagnosis](https://doi.org/10.3390/e28121425) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
 | [Multi-Scale Multi-Kernel Domain Adaptation Network For Fault Diagnosis with Variable Working Conditions](https://doi.org/10.1088/2631-8695/aecf1c) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
 | [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Transfer Learning via Selective Latent Graph Fusion](https://arxiv.org/abs/2612.42739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task and Transfer Learning for Federated Learning Applications](https://doi.org/10.1109/tetci.2025.3637797) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [Multitask Conditional Generative Adversarial Network Enables Automatic Whole Knee Cartilage and Menisci Segmentation and Reliable $T_{1ρ}$ and $T_2$ Quantification Without High-Resolution Morphological Images](https://arxiv.org/abs/2610.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resonant Microstructures as Dirac-type Sources for Acoustic Wave Control](https://arxiv.org/abs/2605.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ResoSeg: Resonance Tagger using Transformer and Segment Model](https://arxiv.org/abs/2609.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Restoring Neural Network Plasticity for Faster Transfer Learning](https://doi.org/10.1007/978-3-032-11733-5_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Air-Ground Collaboration: A Progressive Cross-Task Benchmark and Socialized Learning Framework](https://arxiv.org/abs/2606.18841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis](https://doi.org/10.1007/978-3-032-48949-4_27) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
-| [Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](https://arxiv.org/abs/2610.32039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

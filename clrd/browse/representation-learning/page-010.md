@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RATS! Patches Talk Through Registers: Emergent Parts in Register Attention Transformers](https://arxiv.org/abs/2606.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RCGDet3D: Rethinking 4D Radar-Camera Fusion-based 3D Object Detection with Enhanced Radar Feature Encoding](https://arxiv.org/abs/2605.21112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RCSG-YOLO: Source code for reliability-aware fusion and condition-guided learning for aerial visible–infrared oriented object detection](https://doi.org/10.5281/zenodo.25621197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning](https://arxiv.org/abs/2612.20363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-time event-level zero-shot learning at 150 ns: towards a foundation model for particle physics experiment triggering](https://arxiv.org/abs/2611.28355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Glottis Detection Framework via Spatial-decoupled Feature Learning for Nasal Transnasal Intubation](https://doi.org/10.1016/j.birob.2026.100325) | 2026 | Biomimetic Intelligence and Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Real-Time Human Detection for Aerial Captured Video Sequences via Deep Models](https://arxiv.org/abs/2601.00391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Human Frontal View Synthesis from a Single Image](https://arxiv.org/abs/2603.15433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Spatio-Spectroscopic Representation Learning using Unsupervised Convolutional Long-Short Term Memory Networks](https://arxiv.org/abs/2602.18426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://doi.org/10.1109/aicconf69182.2026.11600693) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatiotemporal Graph Transformer for 3D Neighborhood Interaction and Quality Prediction in Metal Additive Manufacturing](https://arxiv.org/abs/2606.10227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://doi.org/10.21437/odyssey.2026-3) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SpecTM: Spectral Targeted Masking for Trustworthy Foundation Models](https://doi.org/10.1109/igarss60577.2026.11731247) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spectra as Language: Large Language Models for Scalable Stellar Parameter and Abundance Inference](https://arxiv.org/abs/2605.22162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Alignment in Forward-Backward Representations via Temporal Abstraction](https://arxiv.org/abs/2603.20103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Condition for $μ$P under Width-Depth Scaling](https://arxiv.org/abs/2603.00541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

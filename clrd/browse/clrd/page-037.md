@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [CITB: A Benchmark for Continual Instruction Tuning](https://arxiv.org/abs/2310.14510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class-Adaptive Sampling Policy for Efficient Continual Learning](https://arxiv.org/abs/2311.16485) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class-Incremental Continual Learning for General Purpose Healthcare Models](https://arxiv.org/abs/2311.04301) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class-Incremental Grouping Network for Continual Audio-Visual Learning](https://arxiv.org/abs/2309.05281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class-Incremental Learning of Plant and Disease Detection: Growing Branches with Knowledge Distillation](https://arxiv.org/abs/2304.06619) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-Incremental Learning using Diffusion Model for Distillation and Replay](https://arxiv.org/abs/2306.17560) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-Incremental Learning Using Generative Experience Replay Based on Time-aware Regularization](https://arxiv.org/abs/2310.03898) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +200,7 @@
 | [Extending Multilingual Machine Translation through Imitation Learning](https://arxiv.org/abs/2311.08538) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Failure-Sentient Composition For Swarm-Based Drone Services](https://arxiv.org/abs/2305.13892) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Context Adaptation in Cost-Aware Continual Learning](https://arxiv.org/abs/2306.03887) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [$FastDoc$: Domain-Specific Fast Continual Pre-training Technique using Document-Level Metadata and Taxonomy](https://arxiv.org/abs/2306.06190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Fast Traversability Estimation for Wild Visual Navigation](https://arxiv.org/abs/2305.08510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FDCNet: Feature Drift Compensation Network for Class-Incremental Weakly Supervised Object Localization](https://doi.org/10.1145/3581783.3612450) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
+| [FeCAM: Exploiting the Heterogeneity of Class Distributions in Exemplar-Free Continual Learning](https://arxiv.org/abs/2309.14062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

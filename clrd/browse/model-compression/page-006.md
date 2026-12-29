@@ -4,7 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](https://arxiv.org/abs/2611.37247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Let the Data Decide: Supervision Analysis, Capability Trade-offs, and Adaptive Objective Routing in Continued Pre-Training via Off-Policy Distillation](https://arxiv.org/abs/2607.16246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Industrial Foundation Models at the Edge of Particle Physics Detectors via Distillation Learning and Hardware Co-design](https://arxiv.org/abs/2609.23385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Multimodal LLMs for Built Environment and Housing Attribute Assessment from Street-View Imagery](https://arxiv.org/abs/2604.21102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LIE: LiDAR-only HD Map Construction with Intensity Enhancement via Online Knowledge Distillation](https://arxiv.org/abs/2605.01478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models](https://arxiv.org/abs/2605.19729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lift-Aware Generational Distillation: Iterative Target Refinement and Automatic Stopping in Weakly Supervised Video Anomaly Detection](https://doi.org/10.3390/app162412500) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [LightSEAD: Lightweight SE(3)-Aware Keypoint Detector through Selective Knowledge Distillation](https://arxiv.org/abs/2611.23661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight 3D Object Detection via Mamba-Based Knowledge Distillation](https://doi.org/10.1109/lra.2026.3719203) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization](https://arxiv.org/abs/2612.41698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Deep Learning Methods for Industrial Product Surface Defect Detection](https://doi.org/10.9734/jerr/2026/v28i122080) | 2026 | Journal of Engineering Research and Reports | — | — | Metadata verified | metadata_api |
 | [Lightweight Federated Learning Model Using Grouping Techniques](https://doi.org/10.59992/ijci.2026.v5n12p5) | 2026 | International Journal of Computers and Informatics | — | — | Metadata verified | metadata_api |
 | [Lightweight Image Classification of Raptor Species for Edge Devices: Rare-Species Dataset Expansion via Video Frame Extraction, Knowledge Distillation, and TensorRT Deployment](https://arxiv.org/abs/2607.26238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Pairwise-Independent Dithering for Single-Stage Hadamard Quantization](https://arxiv.org/abs/2608.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanoDent-KD: From Generalist Knowledge Distillation to Cross-Dataset Specialist Detection and Embedded Deployment in Panoramic Radiographs](https://arxiv.org/abs/2610.25256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parallelism-Aligned Pruning and Round-Aware Context Reuse for On-Device Multimodal Agents](https://arxiv.org/abs/2611.02601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Retrievers for Polish and European Languages](https://arxiv.org/abs/2609.12913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PatchFormer: A Patch-Based Time Series Foundation Model with Hierarchical Masked Reconstruction and Cross-Domain Transfer Learning for Zero-Shot Multi-Horizon Forecasting](https://arxiv.org/abs/2601.20845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Patch Knowledge Transfer for Efficient AI-Generated Image Quality Assessment](https://doi.org/10.1109/icme66108.2026.11791390) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pathway-Structured Privileged Distillation for Deployable Computational Pathology](https://arxiv.org/abs/2606.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCC: Pivotal Channel Compensation for Layer Pruning of Large Language Models](https://arxiv.org/abs/2611.30183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PDF: PUF-based DNN Fingerprinting for Knowledge Distillation Traceability](https://arxiv.org/abs/2602.23587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEAK: Pure Logit Distillation via Multi-Granularity Knowledge Transfer](https://doi.org/10.26599/tst.2026.9010008) | 2026 | Tsinghua Science and Technology | — | — | Metadata verified | metadata_api |
-| [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
-| [Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images](https://doi.org/10.3390/biomedinformatics6060131) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |

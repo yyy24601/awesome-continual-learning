@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UniBCI: Towards a Unified Pretrained Model for Invasive Brain-Computer Interfaces](https://arxiv.org/abs/2605.00061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniCRR: A Unified Contrastive Reconstruction-Retrieval Framework for Robust 3D Point-Cloud Representation Learning under Partial Observation](https://doi.org/10.62762/tetai.2026.691117) | 2026 | ICCK Transactions on Emerging Topics in Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [UniD-Shift: Towards Unified Semantic Segmentation via Interpretable Share-Private Multimodal Decomposition](https://arxiv.org/abs/2605.07356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniDWM: Towards a Unified Driving World Model via Multifaceted Representation Learning](https://arxiv.org/abs/2602.01536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNIEGO: Proxies as Mediators for Unified Egocentric Video Representation Learning](https://arxiv.org/abs/2606.20559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uni-Encoder Meets Multi-Encoders: Representation Before Fusion for Brain Tumor Segmentation with Missing Modalities](https://arxiv.org/abs/2604.22177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Multi-Foundation-Model Slide Representation for Pan-Cancer Recognition and Text-Guided Tumor Localization](https://arxiv.org/abs/2604.22846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Unsupervised and Sparsely-Supervised 3D Object Detection by Semantic Pseudo-Labeling and Prototype Learning](https://arxiv.org/abs/2602.21484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

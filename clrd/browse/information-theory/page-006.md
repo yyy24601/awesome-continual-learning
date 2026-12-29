@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Turbo Equalization with Coarse Quantization using the Information Bottleneck Method](https://arxiv.org/abs/2409.09004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Source-Free Domain Adaptation](https://arxiv.org/abs/2403.07601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlearning Information Bottleneck: Machine Unlearning of Systematic Patterns and Biases](https://arxiv.org/abs/2405.14020) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Use-dependent Biases as Optimal Action under Information Bottleneck](https://arxiv.org/abs/2407.17793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Neural Topic Modeling with Deep Mutual Information Estimation](https://arxiv.org/abs/2203.06298) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Benefits and Challenges of Conditional Interframe Video Coding in Light of Information Theory](https://arxiv.org/abs/2210.07737) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Information Bottleneck for Gaussian Processes](https://arxiv.org/abs/2208.10136) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

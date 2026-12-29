@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elastic Spiking Transformers for Efficient Gesture Understanding](https://doi.org/10.1109/fg67764.2026.11556944) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Electrocardiogram Classification with Transformers Using Koopman and Wavelet Features](https://arxiv.org/abs/2603.08339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electron Density as an Inductive Bias for Molecular Representation Learning](https://arxiv.org/abs/2612.07781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models](https://arxiv.org/abs/2611.41351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding-Aware Feature Discovery: Bridging Latent Representations and Interpretable Features in Event Sequences](https://arxiv.org/abs/2603.15713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +44,7 @@
 | [Evaluating EfficientNet Variants for Colon Histopathology Classification Through Hybrid Deep Feature Learning](https://doi.org/10.53525/jster.2094332) | 2026 | Journal of Scientific Technology and Engineering Research | — | — | Metadata verified | metadata_api |
 | [Evaluating Tabular Representation Learning for Network Intrusion Detection](https://doi.org/10.1109/csr69374.2026.11759614) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolution of artificial intelligence in medical image analysis: from discriminative to generative AI](https://doi.org/10.35848/1347-4065/aed372) | 2026 | Japanese Journal of Applied Physics | — | — | Metadata verified | metadata_api |
 | [Evolution of Residual Populations in nGPT](https://arxiv.org/abs/2612.14983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Excerpts from Subgraph Pattern Mining Final Report: Pattern Mining in Labeled Temporal Networks via Representation Learning](https://doi.org/10.2172/17433982) | 2026 | OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information) | — | — | Metadata verified | metadata_api |
 | [EX-FIQA: Leveraging Intermediate Early eXit Representations from Vision Transformers for Face Image Quality Assessment](https://doi.org/10.1109/fg67764.2026.11557000) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -178,6 +182,7 @@
 | [GNSS Zenith Tropospheric Delay Forecasting Across Diverse Terrain: A Deep Learning and Explainable AI Approach](https://doi.org/10.5281/zenodo.25228441) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Gold Exploration using Representations from a Multispectral Autoencoder](https://arxiv.org/abs/2602.06748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GO-OSC and VASH: Geometry-Aware Representation Learning for Early Degradation Detection in Oscillatory Systems](https://arxiv.org/abs/2601.17396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPR-Urban-VN: A Physics-Validated Dual-Frequency Benchmark for Subsurface Detection and Depth Estimation in Tropical Urban Pavements](https://arxiv.org/abs/2612.43178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GQA-μP: The maximal parameterization update for grouped query attention](https://arxiv.org/abs/2605.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GradAttn: Replacing Fixed Residual Connections with Task-Modulated Attention Pathways](https://arxiv.org/abs/2603.26756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraD-IBD: Graph Representation Learning from Diagnosis Trajectories for Early Detection of Inflammatory Bowel Disease](https://arxiv.org/abs/2605.27799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Group-balanced logit calibration for base–novel balance in generalized few-shot remote sensing scene classification](https://doi.org/10.1080/10106049.2026.2776972) | 2026 | Geocarto International | — | — | Conflict | metadata_api |
 | [Group-balanced logit calibration for base–novel balance in generalized few-shot remote sensing scene classification](https://doi.org/10.6084/m9.figshare.35329070) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning](https://arxiv.org/abs/2602.19206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry](https://arxiv.org/abs/2612.03749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HAC: Parameter-Efficient Hyperbolic Adaptation of CLIP for Zero-Shot VQA](https://arxiv.org/abs/2604.23665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction](https://arxiv.org/abs/2611.40029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CXR-LT 2026 Challenge: Projection-Aware Multi-Label and Zero-Shot Chest X-Ray Classification](https://doi.org/10.1109/isbi61048.2026.11515904) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DARE-EEG: A Foundation Model for Mining Dual-Aligned Representation of EEG](https://arxiv.org/abs/2605.18298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DASM: Domain-Aware Sharpness Minimization for Multi-Domain Voice Stream Steganalysis](https://arxiv.org/abs/2605.19955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DAS-PMVC: A Framework for Partial Multi-View Clustering via Dual Alignment and Structure Enhancement](https://doi.org/10.1145/3767308.3835163) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data-Efficient Multimodal Alignment for Histopathology-based Molecular Prediction](https://arxiv.org/abs/2606.29949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient RF Fingerprinting via Pre-Training on Ambient Over-the-Air Signals](https://arxiv.org/abs/2612.18358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data for: Evidence of predictive information compression in latent space in humans during speech listening](https://doi.org/10.5281/zenodo.25015234) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Data Processing for Offline Evaluation in Recommender Systems: a Survey](https://arxiv.org/abs/2609.31696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Selection Effects on Self-Supervised Learning of Audio Representations for French Audiovisual Broadcasts](https://doi.org/10.63317/4kdn23nttrh4) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dataset-Level Regularization for Joint-Embedding Self-Supervised Learning](https://arxiv.org/abs/2610.20158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DaX: Learning General Pathology Representations Across Scales](https://arxiv.org/abs/2606.06983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,6 +22,7 @@
 | [Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting](https://arxiv.org/abs/2612.25262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepEHR: a lightweight EHR foundation model for decision support in ICUs](https://arxiv.org/abs/2612.09222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Deepfake Synthesis vs. Detection: An Uneven Contest](https://arxiv.org/abs/2602.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepInv: A Novel Self-supervised Learning Approach for Fast and Accurate Diffusion Inversion](https://arxiv.org/abs/2601.01487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Algorithms and Models: An Overview](https://doi.org/10.5281/zenodo.25604047) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -149,6 +159,7 @@
 | [End-to-End Self-Supervised RGB-T Tracking without Modality Misleading](https://arxiv.org/abs/2609.37162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Semantic ID Generation for Generative Advertisement Recommendation](https://arxiv.org/abs/2602.10445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhanced community detection in multiplex networks using contrastive learning and Cuckoo search algorithm with a novel assembly technique](https://doi.org/10.1007/s12530-026-09897-9) | 2026 | Evolving Systems | — | — | Metadata verified | metadata_api |
 | [Enhanced Self-Supervised Multi-Image Super-Resolution for Camera Array Images](https://arxiv.org/abs/2604.06816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning](https://arxiv.org/abs/2612.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Exploring Representation Autoencoders for Text-to-Audio Generation](https://arxiv.org/abs/2610.26881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data](https://arxiv.org/abs/2609.03391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exposure Is Not Commitment: Double-Stratified Evaluation of Latent Monitors for Tool-Using Agents](https://arxiv.org/abs/2610.37679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expression of Concern: Contrastive learning-driven spatiotemporal dynamically adaptive framework for stylized 3D human motion generation](https://doi.org/10.1371/journal.pone.0364477) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
-| [Expressivity In Multimodal Contrastive Learning](https://arxiv.org/abs/2608.17203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExStereo: Lifting 2D Vision-Language-Action Models to 3D with Explicit Stereo Representations](https://arxiv.org/abs/2610.04805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extended Field-of-View Passive mmWave Imaging Using Implicit Neural Representations](https://arxiv.org/abs/2611.03396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extracting accent features in spoken Brazilian Portuguese without sociolinguistic labels](https://doi.org/10.14209/sbrt.2026.1571299957) | 2026 | Anais do XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning](https://arxiv.org/abs/2606.13260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [F2F-AP: Flow-to-Future Asynchronous Policy for Real-time Dynamic Manipulation](https://arxiv.org/abs/2604.02408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Face-Guided Sentiment Boundary Enhancement for Weakly-Supervised Temporal Sentiment Localization](https://arxiv.org/abs/2603.14750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Facet-Aware Multi-Head Mixture-of-Experts Model with Text-Enhanced Pre-training for Sequential Recommendation](https://arxiv.org/abs/2601.12301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning](https://arxiv.org/abs/2612.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fake It Right: Injecting Anatomical Logic into Synthetic Supervised Pre-training for Medical Segmentation](https://arxiv.org/abs/2603.00979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

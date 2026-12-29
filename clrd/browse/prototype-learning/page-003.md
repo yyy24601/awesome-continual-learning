@@ -96,6 +96,7 @@
 | [Fractional Memory–driven Velvet Worm Optimized Prototype Networks for Few-shot Indian Script Recognition](https://doi.org/10.5614/itbj.ict.res.appl.2027.21.1.5) | 2026 | Journal of ICT Research and Applications | — | — | Metadata verified | metadata_api |
 | [F\textsuperscript{2}LP-AP: Fast \&amp; Flexible Label Propagation with Adaptive Propagation Kernel](https://arxiv.org/abs/2604.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FuTCR: Future-Targeted Contrast and Repulsion for Continual Panoptic Segmentation](https://arxiv.org/abs/2605.12451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](https://arxiv.org/abs/2612.45161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gated Prototype Transfer for Zero-Support Medical Vision Language Model](https://arxiv.org/abs/2610.28350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Incremental Learning under Concept Drift across Evolving Data Streams](https://doi.org/10.1145/3774904.3792379) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProMeta: Few-shot PROTAC-targeted degradation prediction across E3 ligases](https://arxiv.org/abs/2609.09891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoAoA: Few-Shot Angle-of-Arrival Estimation using Prototypical Networks](https://arxiv.org/abs/2604.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging](https://arxiv.org/abs/2609.13340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

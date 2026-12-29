@@ -132,6 +132,7 @@
 | [Alternating Gradient Flow Utility: A Unified Metric for Structural Pruning and Dynamic Routing in Deep Networks](https://arxiv.org/abs/2603.12354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching](https://arxiv.org/abs/2611.23229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMRD: Adaptive Multi-Teacher Relational Distillation for Lightweight Speech Emotion Recognition](https://arxiv.org/abs/2607.25289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AMScale-D Technical Report](https://arxiv.org/abs/2612.41739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multimodal large language model framework for early sepsis detection in ICU patients using EHR text, vital signs, and laboratory biomarkers](https://doi.org/10.1038/s41598-026-81766-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [A Multi-Prototype-Guided Federated Knowledge Distillation Approach in AI-RAN Enabled Multi-Access Edge Computing System](https://arxiv.org/abs/2603.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Sensor Fusion Parking Barrier System with Lightweight Vision on Edge](https://arxiv.org/abs/2603.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/abs/2603.29768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Billions of Sketches Reveal Hidden Cultural Variation in Human Concepts](https://arxiv.org/abs/2607.07267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BioKD: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition](https://arxiv.org/abs/2608.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiSCo-LLM: Lookup-Free Binary Spherical Coding for Extreme Low-Bit Large Language Model Compression](https://arxiv.org/abs/2607.08643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

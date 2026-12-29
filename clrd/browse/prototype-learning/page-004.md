@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging](https://arxiv.org/abs/2609.13340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoConNet: Prototypical Augmentation and Alignment for Open-Set Few-Shot Image Classification](https://doi.org/10.1016/j.displa.2026.103364) | 2026 | Displays | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ProtoFlow: Mitigating Forgetting in Class-Incremental Remote Sensing Segmentation via Low-Curvature Prototype Flow](https://arxiv.org/abs/2604.03212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoGestalt: Interpretable Prototypes for Facial Phenotyping and Diagnosis of Rare Genetic Disorders](https://arxiv.org/abs/2611.08125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes](https://arxiv.org/abs/2512.12982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemiVT-Surge: Semi-Supervised Video Transformer for Surgical Phase Recognition](https://arxiv.org/abs/2506.01471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulation-based Inference for Gravitational-waves from Intermediate-Mass Binary Black Holes in Real Noise](https://doi.org/10.1093/mnras/staf1282) | 2025 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sparse Prototype Network for Explainable Pedestrian Behavior Prediction](https://doi.org/10.1109/lra.2025.3550728) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

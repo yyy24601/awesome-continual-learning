@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](https://arxiv.org/abs/2601.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic and environmental assessment, local-to-global sensitivity analysis, and multi-objective optimization of a green hydrogen steelmaking system based on solid oxide electrolysis cells](https://doi.org/10.1016/j.fuel.2026.139505) | 2026 | Fuel | — | — | Metadata verified | metadata_api |
+| [Thermomechanical performance prediction and multi-task optimization of organic working fluid aerostatic thrust bearings based on deep learning](https://doi.org/10.1016/j.icheatmasstransfer.2026.113162) | 2026 | International Communications in Heat and Mass Transfer | — | — | Metadata verified | metadata_api |
+| [The Road Taken: The Role of Optimizers at the Edge of Stability](https://arxiv.org/abs/2608.18415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Three Axes of Success: A Three-Dimensional Framework for Career Decision-Making](https://arxiv.org/abs/2601.17023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Think When Needed: Adaptive Reasoning-Driven Multimodal Embeddings with a Dual-LoRA Architecture](https://arxiv.org/abs/2605.14448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIDE: Time-Decoupled Iterative On-Policy Distillation for Aesthetics and Realism in Text-to-Image Generation](https://arxiv.org/abs/2612.06998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Timescale-aware surrogate-assisted multi-objective optimization of battery cell design for energy density, fast charging, and degradation](https://doi.org/10.1016/j.apenergy.2026.129413) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology as a Design Variable: Joint Architecture-Sizing Optimization for SRAM](https://arxiv.org/abs/2611.09248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Integrated Sensing, Communication, Charging in Massive Low-Altitude Wireless Network](https://doi.org/10.1109/tvt.2026.3740038) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [DT-MPC: Synthesizing Derivation-Free Model Predictive Control from Power Converter Netlists via Physics-Informed Neural Digital Twins](https://arxiv.org/abs/2512.12026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2505.11117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Trajectory Optimization and Power Control for Hierarchical UAV Swarms in 6G Aerial Access Network](https://arxiv.org/abs/2508.18702) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Gaussian Management for High-fidelity Scene Reconstruction](https://arxiv.org/abs/2509.12742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effectiveness of Prompt Optimization in NL2SQL Systems](https://doi.org/10.1145/3735079.3735325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Design of Compliant Mechanisms Using Multi-Objective Optimization](https://doi.org/10.7712/150125.13662.205003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Resource Allocation for Multi-User and Multi-Target MIMO-OFDM Underwater ISAC](https://arxiv.org/abs/2512.12611) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Resource Management for Secure and Low-Latency O-RAN Communication](https://arxiv.org/abs/2503.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Routing of Inference Requests across LLM Instances in Cloud-Edge Computing](https://arxiv.org/abs/2507.15553) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electric Vehicle Routing Problem with Time Windows and Station-based or Route-based Charging Options](https://arxiv.org/abs/2509.07402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electrocatalyst discovery through text mining and multi-objective optimization](https://arxiv.org/abs/2502.20860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

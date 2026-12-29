@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MedMix: Specialization-Consistent Federated Sparse MoEs under Modality Heterogeneity](https://arxiv.org/abs/2608.13911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Med-MMFL: A Multimodal Federated Learning Benchmark in Healthcare](https://arxiv.org/abs/2602.04416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEMOA: Massive Mixtures of Online Agents via Mean-Field Decentralized Nash Equilibria](https://arxiv.org/abs/2605.05492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation](https://doi.org/10.2139/ssrn.7129255) | 2026 | SSRN Electronic Journal | — | — | Metadata verified | metadata_api |
+| [MineGrad: Gradient Inversion Attacks on LoRA Fine-Tuning](https://arxiv.org/abs/2608.01521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Backdoor Attacks in Federated Learning Using PPA and MiniMax Game Theory](https://arxiv.org/abs/2603.28652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Explanation Leakage in Financial Fraud Detection Systems](https://arxiv.org/abs/2608.22607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Heterogeneity-Induced Drift in Hierarchical Sign-Based Federated Learning](https://arxiv.org/abs/2602.02355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +177,7 @@
 | [Privacy Leakage in Federated Learning: Gradient-Based Client Identity Inference and Defenses for Inertial Sensing in Vehicular Edge Networks](https://doi.org/10.1109/vtc2026-fall68024.2026.11758404) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy Leakage in Federated Learning in Radiology Reports: A Comparative Evaluation of Tokenizer-Driven Privacy Risks](https://arxiv.org/abs/2607.14205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Limits of Quantum Noise in Federated Quantum Learning: Theory and Certified Audits for Intrusion Detection](https://doi.org/10.5281/zenodo.25595005) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks](https://arxiv.org/abs/2612.43684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-Preserving and Verifiable Approximate Distributed Coded Computing](https://arxiv.org/abs/2607.02187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-Preserving Artificial Intelligence for Securing Digital Government Services: A Federated Learning Framework for China and Nigeria](https://doi.org/10.5281/zenodo.25569417) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Privacy-preserving Chunk Scheduling in a BitTorrent Implementation of Federated Learning](https://doi.org/10.1109/2575-8411.2026.00075) | 2026 | IEEE 46th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Privacy-Preserving Hierarchical Forecasting](https://arxiv.org/abs/2612.01166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-Preserving IoT Network Malware Detection via Federated Learning with LLM-Driven Explainable Threat Intelligence](https://doi.org/10.4108/eetiot.14688) | 2026 | EAI Endorsed Transactions on Internet of Things | — | — | Metadata verified | metadata_api |
 | [Privacy-Preserving Machine Learning for IoT: A Cross-Paradigm Survey and Future Roadmap](https://arxiv.org/abs/2603.13570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRIVACY-PRESERVING MACHINE LEARNING FOR SECURE AND TRUSTWORTHY CYBERSECURITY IN DISTRIBUTED COMPUTING ENVIRONMENTS](https://doi.org/10.25258/ijddt.16.84s.89) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
-| [Privacy Preserving Machine Learning Workflow: from Anonymization to Personalized Differential Privacy Budgets in Federated Learning](https://doi.org/10.1109/flics70075.2026.11621941) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Privacy-Preserving Over-the-Air Federated Learning over Cell-Free Massive MIMO System with User-Centric Clustering](https://arxiv.org/abs/2610.37424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems](https://arxiv.org/abs/2612.06675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Privacy-Preserving Personalized Federated Learning (PPP-FL) for Medical Imaging](https://arxiv.org/abs/2610.27470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy Preserving Recommender Systems Balancing Personalization with Privacy](https://arxiv.org/abs/2607.13328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Data Labeling and Optimal Device Scheduling in HWNs Using Clustered Federated Semi-Supervised Learning](https://arxiv.org/abs/2412.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Low-Resolution Face Recognition via Bridge Distillation](https://arxiv.org/abs/2409.11786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-domain Text Recognition Deep Neural Network Parameterization with Residual Adapters](https://arxiv.org/abs/2401.00971) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-task Prompt Tuning for Recommendation](https://arxiv.org/abs/2408.17214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-task Uncertainties for Joint Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2402.10580) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-task learning via robust regularized clustering with non-convex group penalties](https://arxiv.org/abs/2404.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with LLMs for Implicit Sentiment Analysis: Data-level and Task-level Automatic Weight Learning](https://arxiv.org/abs/2412.09046) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Multi-Fidelity Learning of Properties for Energetic Materials](https://arxiv.org/abs/2408.14488) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Neural Networks for Pain Intensity Estimation using Electrocardiogram and Demographic Factors](https://doi.org/10.1007/978-3-031-37496-8_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [cmaes: A Simple yet Practical Python Library for CMA-ES](https://arxiv.org/abs/2402.01373) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coherent Collections of Rules Describing Exceptional Materials Identified with a Multi-Objective Optimization of Subgroups](https://arxiv.org/abs/2403.18437) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Ground-Space Communications via Evolutionary Multi-objective Deep Reinforcement Learning](https://arxiv.org/abs/2404.07450) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Pareto Set Learning in Multiple Multi-Objective Optimization Problems](https://arxiv.org/abs/2404.01224) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Secret and Covert Communications for Multi-User Multi-Antenna Uplink UAV Systems: Design and Optimization](https://arxiv.org/abs/2407.05738) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compact Ka-Band Metalens Antenna Enabled by Physics Assisted Particle Swarm Optimization (PA-PSO) Algorithm](https://arxiv.org/abs/2402.10924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Consistency and Discrepancy-Based Contrastive Tripartite Graph Learning for Recommendations](https://doi.org/10.1145/3637528.3672056) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained multi-objective optimization for multi-UAV planning](https://doi.org/10.1007/s12652-018-0930-0) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Multi-objective Optimization with Deep Reinforcement Learning Assisted Operator Selection](https://arxiv.org/abs/2402.12381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Learning Optimizations for Auto-regressive Decoder of Multilingual ASR systems](https://doi.org/10.21437/interspeech.2024-205) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Policy Gradient: Aligning LLMs on sequence-level scores in a supervised-friendly fashion](https://arxiv.org/abs/2406.19185) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

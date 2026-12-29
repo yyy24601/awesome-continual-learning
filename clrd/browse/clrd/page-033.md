@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Data-Free Generative Replay for Class-Incremental Learning on Imbalanced Data](https://arxiv.org/abs/2406.09052) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Data-Incremental Continual Offline Reinforcement Learning](https://arxiv.org/abs/2404.12639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Data Stream Sampling with Fuzzy Task Boundaries and Noisy Labels](https://arxiv.org/abs/2404.04871) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DDFAD: Dataset Distillation Framework for Audio Data](https://arxiv.org/abs/2407.10446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Decision Boundary-aware Knowledge Consolidation Generates Better Instance-Incremental Learner](https://arxiv.org/abs/2406.03065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Decoding Radiologists&#x27; Intentions: A Novel System for Accurate Region Identification in Chest X-ray Image Analysis](https://arxiv.org/abs/2404.18981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +201,6 @@
 | [InstructionCP: A fast approach to transfer Large Language Models into target language](https://arxiv.org/abs/2405.20175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instruction Pre-Training: Language Models are Supervised Multitask Learners](https://arxiv.org/abs/2406.14491) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating kNN with Foundation Models for Adaptable and Privacy-Aware Image Classification](https://arxiv.org/abs/2402.12500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Integrating Present and Past in Unsupervised Continual Learning](https://arxiv.org/abs/2404.19132) | 2024 | CoLLAs | — | — | Metadata verified | curated_label |
+| [Interactive Continual Learning Architecture for Long-Term Personalization of Home Service Robots](https://arxiv.org/abs/2403.03462) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Introducing Adaptive Continuous Adversarial Training (ACAT) to Enhance ML Robustness](https://arxiv.org/abs/2403.10461) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

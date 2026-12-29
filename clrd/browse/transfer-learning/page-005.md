@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Deep Learning untuk Deteksi Penyakit Daun Teh Berbasis Citra Digital](https://doi.org/10.24433/co.3743521.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Evaluation and Training in Relational Deep Learning](https://arxiv.org/abs/2608.13023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In defense of the two-stage framework for open-set domain adaptive semantic segmentation](https://arxiv.org/abs/2601.01439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

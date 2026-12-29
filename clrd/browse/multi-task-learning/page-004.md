@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OccWAM: Occupancy World-Action Models with Joint Scene-to-Ego Flow Matching](https://arxiv.org/abs/2610.17688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniCamera: A Unified Framework for Multi-task Video Generation with Arbitrary Camera Control](https://arxiv.org/abs/2604.06010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneDrive: Unified Multi-Paradigm Driving with Vision-Language-Action Models](https://arxiv.org/abs/2604.17915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneEmo: A Unified Multimodal Reasoning Model for Emotion Perception, Understanding, and Interaction](https://arxiv.org/abs/2608.06013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Building Tailored Speech Recognizers for Japanese Speaking Assessment](https://arxiv.org/abs/2509.20655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating Biophysical Models for Grape Phenology Prediction via Multi-Task Learning](https://arxiv.org/abs/2508.03898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Multitask Learning Enhance Model Explainability?](https://arxiv.org/abs/2508.06966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Catheter Detection and Segmentation in X-ray Images via Multi-task Learning](https://arxiv.org/abs/2503.02717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal-Inspired Multitask Learning for Video-Based Human Pose Estimation](https://arxiv.org/abs/2501.14356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

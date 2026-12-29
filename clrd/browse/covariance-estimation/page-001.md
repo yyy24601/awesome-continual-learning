@@ -133,6 +133,7 @@
 | [Covariance-adapting algorithm for semi-bandits with application to sparse rewards](https://arxiv.org/abs/2604.13738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance-Adjusted Spatial Depth Functions in Classification of High Data Dimensional Classification: Regularized, Diagonalized and Eigenvalue-Weighted Approaches](https://doi.org/10.48198/njpas/26.a31) | 2026 | Nigerian Journal of Pure and Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Covariance estimation for derivatives of functional data using an additive penalty in P-splines](https://arxiv.org/abs/2602.20029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Estimation in Spatial Functional Data: From Sparse to Dense Sampling](https://arxiv.org/abs/2612.41558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance estimation techniques for ensemble data assimilation](https://doi.org/10.5281/zenodo.25386563) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Covariance Shrinkage and Weight Regularization in Mean–Variance Portfolio Optimization: Evidence from U.S. Equities](https://doi.org/10.47260/jafb/1712) | 2026 | Journal of Applied Finance and Banking | — | — | Metadata verified | metadata_api |
 | [Covariance shrinkage for cosmological inference with Sellentin-Heavens-type likelihoods](https://arxiv.org/abs/2606.18446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,6 +196,7 @@
 | [Federated Differentially Private Optimization via Low-Rank Preconditioning](https://arxiv.org/abs/2610.31069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fewer simulations, sharper covariances: Reducing mock covariance noise with Zeldovich approximation control variates](https://doi.org/10.1103/tttv-bycj) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fingerprint Analysis for Climate Change Detection and Attribution under a Latent Factor Model](https://arxiv.org/abs/2609.13488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finite Mixtures of Expectile Regression Models](https://arxiv.org/abs/2612.44299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-sample-calibrated age-aware innovation trust for resilient multi-agent control under delayed and adversarial communication](https://doi.org/10.21203/rs.3.rs-11986859/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Finite-Sample Distribution Theory and Efficient Large-Scale Inference for Online Quantile Regression](https://arxiv.org/abs/2610.05869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Performance and Cluster-Robust Inference of the Adjusted Minimum Mean Squared Error Fixed-Effects Estimator](https://doi.org/10.51583/ijltemas.2026.151100187) | 2026 | International Journal of Latest Technology in Engineering Management &amp; Applied Science | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Finite-Smoothing Efficiency and Inference in Single-Index Models](https://arxiv.org/abs/2611.22384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher Scoring for Exact Matérn Covariance Estimation through Stable Smoothness Optimization](https://arxiv.org/abs/2601.11437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed Effects Adaptive Robust Shrinkage Covariance (FE-ARSC): A New Covariance Estimator for Short Panel Data Models](https://doi.org/10.5281/zenodo.22702656) | 2026 | MAS Journal of Applied Sciences | — | — | Metadata verified | metadata_api |
-| [Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark](https://arxiv.org/abs/2611.34959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling](https://arxiv.org/abs/2606.11110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

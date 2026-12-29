@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Lexical Difficulty Prediction with Context-Aligned Contrastive Learning and Ridge Ensembling](https://arxiv.org/abs/2605.08950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Molecular-Morphology Contrastive Pretraining using Deep-Learning-based Morphology Profiles](https://arxiv.org/abs/2609.30433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Router Security using BERT](https://arxiv.org/abs/2601.00783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Semi-Supervised Contrastive Learning via Entropy-Weighted Confidence Integration of Anchor-Positive Pairs](https://doi.org/10.1109/ievc69170.2026.11508288) | 2026 | IIEEJ International Conference on Image Electronics and Visual Computing (IEVC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Signals, Declining Encoder: A Known-Answer Test of Label-Free Monitoring in Self-Supervised Learning](https://arxiv.org/abs/2610.35766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the Accuracy of Community Detection on Signed Networks via Community Refinement and Contrastive Learning](https://doi.org/10.1145/3774904.3792859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IMUDINO: Self-distilled Foundation Model for Inertial Sensing](https://arxiv.org/abs/2611.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Increasing Width Allows Greedy Layer-wise Training to Rival End-to-End Backpropagation in Self-Supervised Learning](https://arxiv.org/abs/2610.00753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Industrial equipment fault detection technology based on temporal convolutional network and self-supervised comparative learning](https://doi.org/10.1177/01423312261512001) | 2026 | Transactions of the Institute of Measurement and Control | — | — | Metadata verified | metadata_api |
+| [Inferring Dislocation Microstructures from X-ray Diffraction via Cross-Modal Contrastive Learning](https://arxiv.org/abs/2609.12713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Guided Selective Modality-Interest Alignment for Multimodal Recommendation](https://arxiv.org/abs/2608.27950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Constraints for Continual Vision-Language-Action Alignment](https://arxiv.org/abs/2603.13335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information theoretic underpinning of self-supervised learning by clustering](https://arxiv.org/abs/2605.11870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inpainting physics: self-supervised learning for context-driven fluid simulation](https://arxiv.org/abs/2605.08832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Input-Aware Dynamic Backdoor Attack Against Quantum Neural Networks](https://arxiv.org/abs/2607.11843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance Discrimination for Link Prediction](https://arxiv.org/abs/2605.20257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance Segmentation and Fine-grained Classification for Urban Buildings with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning](https://arxiv.org/abs/2609.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstrAct: Towards Action-Centric Understanding in Instructional Videos](https://arxiv.org/abs/2604.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +113,7 @@
 | [Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems](https://arxiv.org/abs/2612.35302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](https://arxiv.org/abs/2612.10396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Graph and the Embedding Together: Classifier-Independent Rewiring for Heterophilic Node Classification](https://arxiv.org/abs/2609.32613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the Radio Sky: Representation Learning from Visibilities to Data Archives](https://arxiv.org/abs/2612.43970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Perceive &quot;Where&quot;: Spatial Pretext Tasks for Robust Self-Supervised Learning](https://arxiv.org/abs/2605.09963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Rank Explanations for Recommendation with Language Models](https://arxiv.org/abs/2611.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to reconstruct from saturated data: audio declipping and high-dynamic range imaging](https://arxiv.org/abs/2602.22279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [MCDA: Multi-View Graph Contrastive Learning with Dynamic Topology Augmentation for Functional MRI Analysis](https://arxiv.org/abs/2610.26322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCL-ASF: Ground-Based Hyperspectral Small-Target Detection via Multi-Perturbation Spectral–Spatial Complementary Representation](https://doi.org/10.3390/s26247943) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://doi.org/10.1145/3774904.3792495) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Measure Less, Know More: Self-Supervised Test-Time Feature Acquisition](https://arxiv.org/abs/2610.03454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEGA-CL: A Molecular Foundation Model for Generalizable ADMET Prediction through Graph External Attention and Contrastive Learning](https://arxiv.org/abs/2607.24314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping](https://arxiv.org/abs/2604.08364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEIDNet: Multimodal generative AI framework for inverse materials design](https://doi.org/10.1038/s41524-026-02153-3) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MemAdapter: Fast Alignment across Agent Memory Paradigms via Generative Subgraph Retrieval](https://arxiv.org/abs/2602.08369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Membership Inference Attacks Expose Participation Privacy in ECG Foundation Encoders](https://doi.org/10.1016/j.smhl.2026.100680) | 2026 | Smart Health | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Memory-Augmented Spiking Networks: Synergistic Integration of Complementary Mechanisms for Neuromorphic Vision](https://doi.org/10.1109/nice69539.2026.11567488) | 2026 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MemReranker: Reasoning-Aware Reranking for Agent Memory Retrieval](https://arxiv.org/abs/2605.06132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-CLIP: Metadata-Conditioned Contrastive Learning for Zero-Shot Disease Inference](https://arxiv.org/abs/2610.33674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface](https://arxiv.org/abs/2610.11316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaGEM: Bottom-Up Reconstruction of Genome-Scale Metabolic Networks via Deep Enzyme-Metabolite Anchoring](https://arxiv.org/abs/2605.14812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metamaterials that learn to change shape](https://doi.org/10.1038/s41567-026-03226-2) | 2026 | Nature Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Metric-Aware Principal Component Analysis (MAPCA):A Unified Framework for Scale-Invariant Representation Learning](https://arxiv.org/abs/2604.14249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

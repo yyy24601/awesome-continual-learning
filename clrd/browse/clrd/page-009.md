@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Continuous Meta-Learning without Tasks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/cc3f5463bc4d26bc38eadc8bcffbc654-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Coresets via bilevel optimization for continual learning and streaming](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aa2a77371374094fe9e0bc1de3f94ed9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Dark experience for general continual learning: a strong, simple baseline](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b704ea2c39778f07c617f6b7ce480e9e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dataset Condensation with Gradient Matching](https://arxiv.org/abs/2006.05929) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Deep Reinforcement and InfoMax Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/26588e932c7ccfa1df309280702fe1b5-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | EMNLP | B | A&#42; | Metadata verified | curated_label |
@@ -191,6 +188,7 @@
 | [Differentiable Programs with Neural Libraries](https://proceedings.mlr.press/v70/gaunt17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Encoder based lifelong learning](https://doi.org/10.1109/iccv.2017.148) | 2017 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Expert Gate: Lifelong Learning with a Network of Experts](https://arxiv.org/abs/1611.06194) | 2017 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Fast online incremental learning on mixture streaming data](https://doi.org/10.1609/aaai.v31i1.10874) | 2017 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Gradient episodic memory for continual learning](https://arxiv.org/abs/1706.08840) | 2017 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [iCaRL: Incremental Classifier and Representation Learning](https://arxiv.org/abs/1611.07725) | 2017 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Incremental Learning of Object Detectors Without Catastrophic Forgetting](https://arxiv.org/abs/1708.06977) | 2017 | ICCV | A | A&#42; | Metadata verified | curated_label |
@@ -198,9 +196,11 @@
 | [Neurogenesis-Inspired Dictionary Learning: Online Model Adaption in a Changing World](https://arxiv.org/abs/1701.06106) | 2017 | IJCAI | B | A&#42; | Metadata verified | curated_label |
 | [Overcoming catastrophic forgetting by incremental moment matching](https://proceedings.neurips.cc/paper_files/paper/2017/hash/f708f064faaf32a43e4d3c784e6af9ea-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Streaming Sparse Gaussian Process Approximations](https://proceedings.neurips.cc/paper_files/paper/2017/hash/f31b20466ae89669f9741e047487eb37-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| Fast online incremental learning on mixture streaming data | 2017 | AAAI | A | A&#42; | Candidate | curated_label |
 | Lifelong learning of action representations with deep neural self-organization | 2017 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Neural discrete representation learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Adaptive Skills, Adaptive Partitions (ASAP)](https://proceedings.neurips.cc/paper_files/paper/2016/hash/98d6f58ab0dafbb86b083a001561bb34-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Boosting Convolutional Neural Network for Facial Action Unit Recognition](https://proceedings.neurips.cc/paper_files/paper/2016/hash/d09bf41544a3365a46c9077ebb5e35c3-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [Net2Net: Accelerating Learning via Knowledge Transfer](https://arxiv.org/abs/1511.05641) | 2016 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Progressive neural networks](https://arxiv.org/abs/1606.04671) | 2016 | ICML | A | A&#42; | Conflict | curated_label |
+| Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |

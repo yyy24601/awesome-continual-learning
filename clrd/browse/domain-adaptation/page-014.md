@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tourism Question Answer System in Indian Language using Domain-Adapted Foundation Models](https://arxiv.org/abs/2511.23235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward General and Robust LLM-enhanced Text-attributed Graph Learning](https://doi.org/10.1145/3805622.3810684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Low-Latency End-to-End Voice Agents for Telecommunications Using Streaming ASR, Quantized LLMs, and Real-Time TTS](https://arxiv.org/abs/2508.04721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Real-World Table Agents: Capabilities, Workflows, and Design Principles for LLM-based Table Intelligence](https://arxiv.org/abs/2507.10281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Generalizable Speech Marker for Parkinson&#x27;s Disease Diagnosis](https://arxiv.org/abs/2501.03581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Problem-Oriented Domain Adaptation Framework for Machine Learning](https://arxiv.org/abs/2501.04528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Conditional Feature Alignment for Cross-Domain Counting](https://arxiv.org/abs/2506.17137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Harnessing the Collaborative Power of Large and Small Models for Domain Tasks](https://arxiv.org/abs/2504.17421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Next-Generation Intelligent Maintenance: Collaborative Fusion of Large and Small Models](https://arxiv.org/abs/2506.05854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Open-world Generalized Deepfake Detection: General Feature Extraction via Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.12339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Practical Emotion Recognition: An Unsupervised Source-Free Approach for EEG Domain Adaptation](https://doi.org/10.1109/taffc.2026.3713402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Practical GraphRAG: Efficient Knowledge Graph Construction and Hybrid Retrieval at Scale](https://arxiv.org/abs/2507.03226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Learn Faster and Forget Slower via Fast and Stable Task Adaptation](https://arxiv.org/abs/2007.01388) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning High-Resolution Domain-Specific Representations with a GAN Generator](https://arxiv.org/abs/2006.10451) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Texture Invariant Representation for Domain Adaptation of Semantic Segmentation](https://arxiv.org/abs/2003.00867) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mining Label Distribution Drift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2006.09565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moment-Based Domain Adaptation: Learning Bounds and Algorithms](https://arxiv.org/abs/2004.10618) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-level colonoscopy malignant tissue detection with adversarial CAC-UNet](https://arxiv.org/abs/2006.15954) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Miner: Object-Adaptive Region Mining for Weakly-Supervised Semantic Segmentation](https://arxiv.org/abs/2006.07834) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Source Domain Adaptation for Text Classification via DistanceNet-Bandits](https://arxiv.org/abs/2001.04362) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-source Domain Adaptation for Visual Sentiment Classification](https://arxiv.org/abs/2001.03886) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mutual learning network for multi-source domain adaptation](https://arxiv.org/abs/2003.12944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Deep Clustering for Unsupervised Representation Learning](https://arxiv.org/abs/2006.10645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

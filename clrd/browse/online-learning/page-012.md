@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online and Offline Learning of Player Objectives from Partial Observations in Dynamic Games](https://arxiv.org/abs/2302.01999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online estimation methods for irregular autoregressive models](https://arxiv.org/abs/2302.10785) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Hyperparameter Optimization for Class-Incremental Learning](https://doi.org/10.1609/aaai.v37i7.26070) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning and Disambiguations of Partial Concept Classes](https://arxiv.org/abs/2303.17578) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning and Optimization for Queues with Unknown Demand Curve and Service Distribution](https://arxiv.org/abs/2303.03399) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning Based Mobile Robot Controller Adaptation for Slip Reduction](https://arxiv.org/abs/2301.13283) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning for Equilibrium Pricing in Markets under Incomplete Information](https://doi.org/10.1287/opre.2024.1051) | 2023 | Operations Research | — | — | Metadata verified | metadata_api |
 | [Online Learning for Incentive-Based Demand Response](https://arxiv.org/abs/2303.15617) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

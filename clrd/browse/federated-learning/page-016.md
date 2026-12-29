@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FQPDR: Federated Quantum Neural Network for Privacy-preserving Early Detection of Diabetic Retinopathy](https://doi.org/10.1007/s12065-024-00971-2) | 2024 | Evolutionary Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-tuned LLM with Quantization](https://arxiv.org/abs/2411.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous LoRA for Federated Fine-tuning of On-Device Foundation Models](https://arxiv.org/abs/2401.06432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperColorization: Propagating spatially sparse noisy spectral clues for reconstructing hyperspectral images](https://doi.org/10.1364/oe.508017) | 2024 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [$\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens](https://arxiv.org/abs/2402.13718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting Millimeter Emission from IMEGIN galaxies NGC 2146 and NGC 2976](https://doi.org/10.1051/0004-6361/202449738) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LawGPT: A Chinese Legal Knowledge-Enhanced Large Language Model](https://arxiv.org/abs/2406.04614) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LegalAgentBench: Evaluating LLM Agents in Legal Domain](https://arxiv.org/abs/2412.17259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LexEval: A Comprehensive Chinese Legal Benchmark for Evaluating Large Language Models](https://arxiv.org/abs/2409.20288) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIFBench: Evaluating the Instruction Following Performance and Stability of Large Language Models in Long-Context Scenarios](https://arxiv.org/abs/2411.07037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limitations of Agents Simulated by Predictive Models](https://arxiv.org/abs/2402.05829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [CRFL: Certifiably Robust Federated Learning against Backdoor Attacks](https://arxiv.org/abs/2106.08283) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Critical Learning Periods in Federated Learning](https://arxiv.org/abs/2109.05613) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling](https://arxiv.org/abs/2106.05223) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review](https://arxiv.org/abs/2103.06268) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curse or Redemption? How Data Heterogeneity Affects the Robustness of Federated Learning](https://arxiv.org/abs/2102.00655) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private Federated Knowledge Graphs Embedding](https://doi.org/10.1145/3459637.3482252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dynabench: Rethinking Benchmarking in NLP](https://arxiv.org/abs/2104.14337) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Device Scheduling with Multi-Job Federated Learning](https://arxiv.org/abs/2112.05928) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emerging Trends in Federated Learning: From Model Fusion to Federated X Learning](https://doi.org/10.1007/s13042-024-02119-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FairFed: Enabling Group Fairness in Federated Learning](https://arxiv.org/abs/2110.00857) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fed2: Feature-Aligned Federated Learning](https://arxiv.org/abs/2111.14248) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

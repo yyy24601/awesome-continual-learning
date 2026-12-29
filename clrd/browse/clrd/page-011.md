@@ -4,14 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Robust Feature Learning and Global Variance-Driven Classifier Alignment for Long-Tail Class Incremental Learning](https://doi.org/10.1109/wacv57701.2024.00011) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sequential Editing for Lifelong Training of Speech Recognition Models](https://doi.org/10.21437/interspeech.2024-2027) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://doi.org/10.1109/wacv57701.2024.00173) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://doi.org/10.1109/iros58592.2024.10801543) | 2024 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [What Happens in Continued Pre-Training? Analysis of Self-Supervised Speech Models with Continued Pre-Training for Colloquial Finnish ASR](https://doi.org/10.21437/interspeech.2024-476) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Evolve: Enhancing Unsupervised Continual Learning With Multiple Experts](https://openaccess.thecvf.com/content/WACV2024/html/Yu_Evolve_Enhancing_Unsupervised_Continual_Learning_With_Multiple_Experts_WACV_2024_paper.html) | 2024 | WACV | — | A | Candidate | curated_label |
 | [InfoUCL: Learning Informative Representations for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10553275) | 2024 | TMM | A | — | Candidate | curated_label |
 | [Plasticity-Optimized Complementary Networks for Unsupervised Continual](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |
 | [Adapter-Based Extension of Multi-Speaker Text-to-Speech Model for New Speakers](https://doi.org/10.21437/interspeech.2023-2313) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -26,6 +20,7 @@
 | [Few-Shot Class-incremental Audio Classification Using Adaptively-refined Prototypes](https://doi.org/10.21437/interspeech.2023-1380) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Few-Shot Class-incremental Audio Classification Using Stochastic Classifier](https://doi.org/10.21437/interspeech.2023-1610) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks](https://doi.org/10.1109/tpami.2022.3200865) | 2023 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Forgetting to remember: A scalable incremental learning framework for cross-task blind image quality assessment](https://doi.org/10.1109/tmm.2023.3242143) | 2023 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
 | [Hierarchical Prototype Networks for Continual Graph Representation Learning](https://doi.org/10.1109/tpami.2022.3186909) | 2023 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inherit with Distillation and Evolve with Contrast: Exploring Class Incremental Semantic Segmentation Without Exemplar Memory](https://doi.org/10.1109/tpami.2023.3273574) | 2023 | TPAMI | A | — | Metadata verified | metadata_api |
 | [L2R: Lifelong Learning for First-stage Retrieval with Backward-Compatible Representations](https://arxiv.org/abs/2308.11512) | 2023 | CIKM | B | A | Metadata verified | curated_label |
@@ -204,3 +199,8 @@
 | [CL-BioGAN: Biologically-Inspired Cross-Domain Continual Learning for Hyperspectral Anomaly Detection](https://doi.org/10.1109/tgrs.2025.3561174) | 2025 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | metadata_api |
 | [Context selectivity with dynamic availability enables lifelong continual learning](https://doi.org/10.1016/j.neunet.2025.107728) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Learning in the Presence of Repetition](https://doi.org/10.1016/j.neunet.2024.106920) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [Continual learning of conjugated visual representations through higher-order motion flows](https://arxiv.org/abs/2409.11441) | 2025 | Neural Networks | B | — | Metadata verified | curated_label |
+| [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://arxiv.org/abs/2501.04217) | 2025 | ICASSP | B | — | Metadata verified | curated_label |
+| [Continual Unsupervised Domain Adaptation for Audio Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10890538) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Continuously Learning New Words in Automatic Speech Recognition](https://doi.org/10.1109/icassp49660.2025.10889216) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |

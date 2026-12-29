@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DeepRV: Accelerating Spatiotemporal Inference with Pre-trained Neural Priors](https://arxiv.org/abs/2503.21473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demonstration of Plate Analysis, an algorithm for precise relative astrometry](https://doi.org/10.1117/1.jatis.11.2.028001) | 2025 | Journal of Astronomical Telescopes, Instruments, and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Designing an Optimal Sensor Network via Minimizing Information Loss](https://arxiv.org/abs/2512.05940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable neural network representation of multi-well, locally-convex potentials](https://arxiv.org/abs/2506.17242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Splitting Regularized Wasserstein Proximal Algorithms for Nonsmooth Sampling Problems](https://arxiv.org/abs/2502.16773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability-based Generalization Bounds for Variational Inference](https://arxiv.org/abs/2502.12353) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Mean-Field Variational Inference](https://arxiv.org/abs/2506.07856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stable Derivative Free Gaussian Mixture Variational Inference for Bayesian Inverse Problems](https://arxiv.org/abs/2501.04259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

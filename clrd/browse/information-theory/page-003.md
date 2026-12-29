@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control](https://arxiv.org/abs/2612.08855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information bottleneck for learning the phase space of dynamics from high-dimensional observations](https://arxiv.org/abs/2604.24662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://arxiv.org/abs/2609.37220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Learning for Faithful Time Series Forecasting Explanations](https://arxiv.org/abs/2607.28124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Towards A Unified Information Bottleneck Framework for Time Series Explanations](https://arxiv.org/abs/2608.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Diverse and Comprehensive Benchmarks for Mutual Information Estimation](https://arxiv.org/abs/2607.03487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards interpretable machine learning models for the physical layer of 6G](http://urn.fi/URN:ISBN:978-952-61-6231-7) | 2026 | UEF eRepo (University of Eastern Finland) | — | — | Metadata verified | metadata_api |
-| [Towards Pretraining Text Encoders for TabPFN](https://arxiv.org/abs/2606.04876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

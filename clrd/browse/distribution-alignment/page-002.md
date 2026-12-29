@@ -184,6 +184,7 @@
 | [Anatomy-guided structured segmentation and continuous geometric modeling of lumbar intervertebral discs in three-dimensional magnetic resonance imaging](https://doi.org/10.3389/fmed.2026.2012599) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Anatomy-Informed Neural Networks: Encoding Anatomic Priors in Loss and Architecture, with an SE(3) Formulation of Guidewire-Induced Aortoiliac Deformation](https://arxiv.org/abs/2608.21332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Average-Case Talagrand Inequality with Applications to Quantum Speedups](https://arxiv.org/abs/2612.10644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport](https://arxiv.org/abs/2612.18458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An econometrician&#x27;s guide to optimal transport](https://arxiv.org/abs/2604.04227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Entropy Flow on Weighted Graphs: Theory and Applications](https://arxiv.org/abs/2604.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [An Unbalanced Optimal Transport Framework for AI-Based Surgical Planning in Rhinoplasty: Development and Proof-of-Concept Study](https://doi.org/10.2196/107274) | 2026 | JMIR AI | — | — | Metadata verified | metadata_api |
 | [anyakrakusuma: A Python Library for Entropic Schrödinger Bridges on Idealized Geometries](https://arxiv.org/abs/2607.18184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation](https://arxiv.org/abs/2610.42031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Phase-Space Inclusive Figure of Merit Based in Optimal Transport for Validating Monte Carlo Reweightings](https://arxiv.org/abs/2609.30418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

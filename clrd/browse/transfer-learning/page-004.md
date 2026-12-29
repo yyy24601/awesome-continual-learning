@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparative Study of Word Alignment Algorithms for a Russian-English Pair](https://doi.org/10.25205/1818-7935-2026-24-3-41-52) | 2026 | Vestnik NSU Series Linguistics and Intercultural Communication | — | — | Metadata verified | metadata_api |
+| [Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials](https://doi.org/10.26434/chemrxiv.15014523/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
 | [Comparison of CNN Architectures for the Best Model in Wild Medicinal Plant Classification Based on Mobile](https://doi.org/10.32664/smatika.v16i04.2589) | 2026 | SMATIKA JURNAL | — | — | Metadata verified | metadata_api |
 | [Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning](https://arxiv.org/abs/2610.32913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component Pooling Trained Across Orientations for Few-Shot Remote Sensing Scene Classification](https://arxiv.org/abs/2610.33518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://doi.org/10.1038/s41598-026-68118-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

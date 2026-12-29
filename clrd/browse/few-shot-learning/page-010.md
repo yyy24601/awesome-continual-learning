@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to detect an animal sound from five examples](https://doi.org/10.1016/j.ecoinf.2023.102258) | 2023 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Learn with Indispensable Connections](https://arxiv.org/abs/2304.02862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [L-HYDRA: Multi-Head Physics-Informed Neural Networks](https://doi.org/10.1016/j.jcp.2025.113947) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Log Parsing with Prompt-based Few-shot Learning](https://doi.org/10.1109/icse48619.2023.00204) | 2023 | IEEE/ACM 45th International Conference on Software Engineering (ICSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

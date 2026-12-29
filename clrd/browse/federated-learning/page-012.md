@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VertCoHiRF: Decentralized Vertical Clustering Beyond k-means](https://arxiv.org/abs/2602.07279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [vFedProtoQNAS: Prototype-Guided Personalized Quantum Neural Architecture Search for Virtual Federated Learning](https://arxiv.org/abs/2610.01718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Volume 25: Decentralization and Data Sovereignty: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)](https://doi.org/10.5281/zenodo.25643439) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [VR-VFL: Joint Rate and Client Selection for Vehicular Federated Learning Under Imperfect CSI](https://doi.org/10.1109/icc59461.2026.11587519) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [WaSA: Wavelet Scattering Autoencoders for Unsupervised Offline Detection of Malicious Clients in Federated Learning](https://doi.org/10.1109/coins69995.2026.11715581) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Watermarking for Byzantine Robust LLM Training](https://arxiv.org/abs/2610.14289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WDBC Synth100K – Synthetic Breast Cancer Classification Data for Federated Learning, Gradient Clipping and Explanation Stability](https://doi.org/10.5281/zenodo.25663657) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning](https://arxiv.org/abs/2612.10896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Helps Weak Hospitals in Federated Medical Image Segmentation? Pretraining Matters More Than Per-Site Tuning or Personalization](https://doi.org/10.5281/zenodo.25026197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [What You Type Is What Leaks: Privacy in Federated Training of GUI Agents](https://arxiv.org/abs/2612.15112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Agentic AI Meets Integrated Sensing and Communication](https://arxiv.org/abs/2608.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Clients Are Orchestrated: Strategic Gradient Manipulation to Defeat Federated Learning Servers with Efficient Defense](https://arxiv.org/abs/2609.27124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Decentralized Personalization for Federated Medical Image Segmentation via Gossip Contrastive Mutual Learning](https://doi.org/10.1109/tmi.2025.3549292) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Semantic Federated Learning for Real-Time Public Safety Tasks: Challenges, Methods, and Directions](https://arxiv.org/abs/2504.05107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Time Series Classification with ROCKET Features](https://arxiv.org/abs/2504.17617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding FL Defenses: Systemization, Pitfalls, and Remedies](https://arxiv.org/abs/2502.05211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Defending Against Gradient Inversion Attacks for Biomedical Images via Learnable Data Perturbation](https://arxiv.org/abs/2503.16542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Defending the Edge: Representative-Attention Defense against Backdoor Attacks in Federated Learning](https://arxiv.org/abs/2505.10297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Delay Optimization of a Federated Learning-based UAV-aided IoT network](https://arxiv.org/abs/2502.06284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demo: A Practical Testbed for Decentralized Federated Learning on Physical Edge Devices](https://arxiv.org/abs/2505.08033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Denoising and Adaptive Online Vertical Federated Learning for Sequential Multi-Sensor Data in Industrial Internet of Things](https://arxiv.org/abs/2501.01693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deploying Large AI Models on Resource-Limited Devices with Split Federated Learning](https://doi.org/10.1109/tmc.2026.3681351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Design and implementation of a distributed security threat detection system integrating federated learning and multimodal LLM](https://arxiv.org/abs/2502.17763) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially-Private Multi-Tier Federated Learning: A Formal Analysis and Evaluation](https://arxiv.org/abs/2502.02877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

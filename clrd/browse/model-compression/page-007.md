@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter-Efficient Retrievers for Polish and European Languages](https://arxiv.org/abs/2609.12913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatchFormer: A Patch-Based Time Series Foundation Model with Hierarchical Masked Reconstruction and Cross-Domain Transfer Learning for Zero-Shot Multi-Horizon Forecasting](https://arxiv.org/abs/2601.20845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Patch Knowledge Transfer for Efficient AI-Generated Image Quality Assessment](https://doi.org/10.1109/icme66108.2026.11791390) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pathway-Structured Privileged Distillation for Deployable Computational Pathology](https://arxiv.org/abs/2606.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PCC: Pivotal Channel Compensation for Layer Pruning of Large Language Models](https://arxiv.org/abs/2611.30183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PDF: PUF-based DNN Fingerprinting for Knowledge Distillation Traceability](https://arxiv.org/abs/2602.23587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEAK: Pure Logit Distillation via Multi-Granularity Knowledge Transfer](https://doi.org/10.26599/tst.2026.9010008) | 2026 | Tsinghua Science and Technology | — | — | Metadata verified | metadata_api |
+| [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
+| [Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images](https://doi.org/10.3390/biomedinformatics6060131) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
 | [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perturbing Inputs Improves Pretraining Distillation](https://arxiv.org/abs/2611.11598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [SlimDiffSR: Toward Lightweight and Efficient Remote Sensing Image Super-Resolution via Diffusion Model Distillation](https://arxiv.org/abs/2605.02198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slim Foundation Models for Latency-Critical Recommendation Serving](https://arxiv.org/abs/2611.11013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training](https://arxiv.org/abs/2605.08738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models](https://arxiv.org/abs/2608.03580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smaller Models, Better Rejects: Preference Distillation Scaling](https://arxiv.org/abs/2609.38987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small models, big threats: Characterizing safety challenges from low-compute AI models](https://arxiv.org/abs/2601.21365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SmartGR: Hierarchy and Beam-Aware Knowledge Distillation for Generative Recommendation](https://arxiv.org/abs/2608.02048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SmartRAG: Native Graph-Based RAG for Mobile Device](https://arxiv.org/abs/2607.14661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SMETA-ZSL:Semantic Meta-Alignment for Zero-Shot Threat Classification](https://arxiv.org/abs/2607.09936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SMILE: Bridging Continuous Optimization and Discrete Symbolic Recovery](https://arxiv.org/abs/2609.04639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Social-JEPA: Emergent Geometric Isomorphism](https://arxiv.org/abs/2603.02263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

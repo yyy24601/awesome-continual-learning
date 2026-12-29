@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mining Label Distribution Drift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2006.09565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Moment-Based Domain Adaptation: Learning Bounds and Algorithms](https://arxiv.org/abs/2004.10618) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-level colonoscopy malignant tissue detection with adversarial CAC-UNet](https://arxiv.org/abs/2006.15954) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Miner: Object-Adaptive Region Mining for Weakly-Supervised Semantic Segmentation](https://arxiv.org/abs/2006.07834) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Domain Adaptation for Text Classification via DistanceNet-Bandits](https://arxiv.org/abs/2001.04362) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-source Domain Adaptation for Visual Sentiment Classification](https://arxiv.org/abs/2001.03886) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mutual learning network for multi-source domain adaptation](https://arxiv.org/abs/2003.12944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Deep Clustering for Unsupervised Representation Learning](https://arxiv.org/abs/2006.10645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RL-CycleGAN: Reinforcement Learning Aware Simulation-To-Real](https://arxiv.org/abs/2006.09001) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation](https://arxiv.org/abs/2012.03358) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Self domain adapted network](https://arxiv.org/abs/2007.03162) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [arXiv 29 Aug 2019](https://arxiv.org/abs/1907.13590) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 29 Dec 2018](https://arxiv.org/abs/1812.11369) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 2 Apr 2019](https://arxiv.org/abs/1904.01376) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2 Apr 2019](https://arxiv.org/abs/1904.01308) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2 Dec 2018](https://arxiv.org/abs/1812.00479) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 30 Dec 2018](https://arxiv.org/abs/1812.11478) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 30 Jan 2019](https://arxiv.org/abs/1901.10654) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 30 May 2019](https://arxiv.org/abs/1905.13331) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 30 Nov 2018](https://arxiv.org/abs/1811.12751) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 3 Jun 2019](https://arxiv.org/abs/1906.00684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 4 Jun 2018](https://arxiv.org/abs/1806.01376) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 5 Dec 2024](https://arxiv.org/abs/2412.04073) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

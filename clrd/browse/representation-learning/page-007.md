@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning](https://arxiv.org/abs/2602.19206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry](https://arxiv.org/abs/2612.03749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HAC: Parameter-Efficient Hyperbolic Adaptation of CLIP for Zero-Shot VQA](https://arxiv.org/abs/2604.23665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction](https://arxiv.org/abs/2611.40029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hand-Object Contact Transition Detection in Egocentric Video](https://arxiv.org/abs/2611.13486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment](https://arxiv.org/abs/2612.19173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition](https://arxiv.org/abs/2611.12187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Learning Deep Sufficient Representation with Privacy Guarantee](https://arxiv.org/abs/2612.22609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning dynamics of unsupervised deep learning reveal epoch-specific genetic architectures of brain morphology](https://doi.org/10.1038/s42003-026-11629-3) | 2026 | Communications Biology | — | — | Metadata verified | metadata_api |
 | [Learning ECG Image Representations via Dual Physiological-Aware Alignments](https://arxiv.org/abs/2604.01526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](https://arxiv.org/abs/2612.31108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Ego-Centric BEV Representations from a Perspective-Privileged View: Cross-View Supervision for Online HD Map Construction](https://arxiv.org/abs/2605.12218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Brain Topography: A Hierarchical Local-Global Graph-Transformer Network for EEG Emotion Recognition](https://arxiv.org/abs/2601.10525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation](https://arxiv.org/abs/2605.25012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is ChatGPT-5 Ready for Mammogram VQA?](https://arxiv.org/abs/2508.11628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is the medical image segmentation problem solved? A survey of current developments and future directions](https://arxiv.org/abs/2508.20139) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ixi-GEN: Efficient Industrial sLLMs through Domain Adaptive Continual Pretraining](https://arxiv.org/abs/2507.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IYKYK: Using language models to decode extremist cryptolects](https://arxiv.org/abs/2506.05635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Similarity Item Exploration and Overlapped User Guidance for Multi-Modal Cross-Domain Recommendation](https://arxiv.org/abs/2502.16068) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Source-Environment Adaptation for Deep Learning-Based Underwater Acoustic Source Ranging](https://arxiv.org/abs/2503.23262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning](https://arxiv.org/abs/2504.17264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KGBridge: Knowledge-Guided Prompt Learning for Non-overlapping Cross-Domain Recommendation](https://arxiv.org/abs/2511.02181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Completes the Vision: A Multimodal Entity-aware Retrieval-Augmented Generation Framework for News Image Captioning](https://arxiv.org/abs/2511.21002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation of Domain-adapted LLMs for Question-Answering in Telecom](https://arxiv.org/abs/2504.20000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Guided Large Language Model for Automatic Pediatric Dental Record Understanding and Safe Antibiotic Recommendation](https://arxiv.org/abs/2512.09127) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Konooz: Multi-domain Multi-dialect Corpus for Named Entity Recognition](https://arxiv.org/abs/2506.12615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [pFedSAM: Personalized Federated Learning of Segment Anything Model for Medical Image Segmentation](https://arxiv.org/abs/2509.15638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PHASE: Physiology-Aware Hyperspectral Reconstruction via Object-to-Human Domain Adaptation](https://arxiv.org/abs/2511.13020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phone-purity Guided Discrete Tokens for Dysarthric Speech Recognition](https://arxiv.org/abs/2501.04379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pi-SAGE: Permutation-invariant surface-aware graph encoder for binding affinity prediction](https://arxiv.org/abs/2508.01924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Place Recognition Meet Multiple Modalitie: A Comprehensive Review, Current Challenges and Future Directions](https://arxiv.org/abs/2505.14068) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PlantDeBERTa: An Open Source Language Model for Plant Science](https://arxiv.org/abs/2506.08897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PlantExpertVQA: A Visual Question Answering Dataset for Benchmarking Vision-Language Models in Plant Science](https://arxiv.org/abs/2508.17117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PointSFDA: Source-free Domain Adaptation for Point Cloud Completion](https://arxiv.org/abs/2503.15144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Poststack Seismic Data Preconditioning via Dynamic Guided Learning](https://arxiv.org/abs/2502.00887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Onflow Parameters Using Transfer Learning for Domain and Task Adaptation](https://arxiv.org/abs/2506.14784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predictive Coding-based Deep Neural Network Fine-tuning for Computationally Efficient Domain Adaptation](https://arxiv.org/abs/2509.20269) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pre-trained Models Succeed in Medical Imaging with Representation Similarity Degradation](https://arxiv.org/abs/2503.07958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,13 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Active Class Incremental Learning for Imbalanced Datasets](https://doi.org/10.1007/978-3-030-65414-6_12) | 2020 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Active Tuning](https://arxiv.org/abs/2010.03958) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting to Unseen Environments through Explicit Representation of Context](https://arxiv.org/abs/2002.05640) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Approximate Policy Iteration](https://arxiv.org/abs/2002.03069) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Control of Time-Varying Parameter Systems with Asymptotic Tracking](https://arxiv.org/abs/2007.11801) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Learning of Hybrid Models for Nonlinear Model Predictive Control of Distillation Columns](https://arxiv.org/abs/2011.12798) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive machine learning strategies for network calibration of IoT smart air quality monitoring devices](https://arxiv.org/abs/2003.12011) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adversarial Concept Drift Detection under Poisoning Attacks for Robust Data Stream Mining](https://arxiv.org/abs/2009.09497) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adversarial Incremental Learning](https://arxiv.org/abs/2001.11152) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adversarial Validation Approach to Concept Drift Problem in User Targeting Automation Systems at Uber](https://arxiv.org/abs/2004.03045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -150,6 +143,7 @@
 | [Fast Distributed Bandits for Online Recommendation Systems](https://arxiv.org/abs/2007.08061) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated and continual learning for classification tasks in a society of devices](https://arxiv.org/abs/2006.07129) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Few-Shot Unsupervised Continual Learning through Meta-Examples](https://arxiv.org/abs/2009.08107) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Findings of the First Shared Task on Lifelong Learning Machine Translation](https://doi.org/10.18653/v1/2020.wmt-1.2) | 2020 | Proceedings of the Fifth Conference on Machine Translation | — | — | Metadata verified | metadata_api |
 | [FoCL: Feature-Oriented Continual Learning for Generative Models](https://arxiv.org/abs/2003.03877) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Eye-blinks to State Construction: Diagnostic Benchmarks for Online Representation Learning](https://arxiv.org/abs/2011.04590) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Gated Linear Networks](https://arxiv.org/abs/1910.01526) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -197,10 +191,16 @@
 | [Learn-Prune-Share for Lifelong Learning](https://arxiv.org/abs/2012.06956) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learn to Bind and Grow Neural Structures](https://arxiv.org/abs/2011.10568) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lethean Attack: An Online Data Poisoning Technique](https://arxiv.org/abs/2011.12355) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Lifelong Learning Dialogue Systems: Chatbots that Self-Learn On the Job](https://arxiv.org/abs/2009.10750) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning in Multi-Armed Bandits](https://arxiv.org/abs/2012.14264) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning of Compositional Structures](https://arxiv.org/abs/2007.07732) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning Process: Self-Memory Supervising and Dynamically Growing Networks](https://arxiv.org/abs/2004.12731) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning using Eigentasks: Task Separation, Skill Acquisition, and Selective Transfer](https://arxiv.org/abs/2007.06918) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning Without a Task Oracle](https://arxiv.org/abs/2011.04783) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning with Searchable Extension Units](https://arxiv.org/abs/2003.08559) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Machine Learning with Deep Streaming Linear Discriminant Analysis](https://arxiv.org/abs/1909.01520) | 2020 | CVPR Workshop | — | — | Metadata verified | curated_label |
+| [Lifelong Object Detection](https://arxiv.org/abs/2009.01129) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Light-in-the-loop: using a photonics co-processor for scalable training of neural networks](https://arxiv.org/abs/2006.01475) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LISPR: An Options Framework for Policy Reuse with Reinforcement Learning](https://arxiv.org/abs/2012.14942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Machine Learning in Event-Triggered Control: Recent Advances and Open Issues](https://arxiv.org/abs/2009.12783) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Maximizing BCI Human Feedback using Active Learning](https://arxiv.org/abs/2008.04873) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

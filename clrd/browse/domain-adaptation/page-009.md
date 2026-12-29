@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Autoencoder Domain Adaptation for Cross-System Generalization in ML-Based SOP Monitoring](https://doi.org/10.1364/jocn.598996) | 2026 | Journal of Optical Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VBFDD-Agent for Electric Vehicle Battery Fault Detection and Diagnosis: Descriptive Text Modeling of Battery Digital Signals](https://arxiv.org/abs/2605.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions](https://arxiv.org/abs/2606.19627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation](https://arxiv.org/abs/2612.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViMedCSS: A Vietnamese Medical Code-Switching Speech Dataset &amp; Benchmark](https://doi.org/10.63317/58uwrquo3znb) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications](https://doi.org/10.1016/j.isprsjprs.2026.12.020) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | metadata_api |
+| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.6084/m9.figshare.35251911) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.1080/17538947.2026.2763207) | 2026 | International Journal of Digital Earth | — | — | Conflict | metadata_api |
+| [Vision-language classification of Torsades de Pointes risk from pseudo-coloured ECG images: do T-wave morphology and colour context help or hinder?](https://arxiv.org/abs/2611.01921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language-Guided Pseudo-Labels for Unsupervised Domain Adaptation in Semantic Segmentation for Waste Sorting](https://arxiv.org/abs/2609.00898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Transformer-Conditioned UNet for Domain-Adaptive Semantic Segmentation](https://arxiv.org/abs/2605.16393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Prompting Meets Feature Reconstruction-Based Anomaly Detection with Dual-Teacher Supervision](https://arxiv.org/abs/2606.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [CARE-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson&#x27;s Disease Gait Assessment](https://arxiv.org/abs/2510.04312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Case-based Reasoning Augmented Large Language Model Framework for Decision Making in Realistic Safety-Critical Driving Scenarios](https://arxiv.org/abs/2506.20531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAST: Contrastive Adaptation and Distillation for Semi-Supervised Instance Segmentation](https://arxiv.org/abs/2505.21904) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CataractSurg-80K: Knowledge-Driven Benchmarking for Structured Reasoning in Ophthalmic Surgery Planning](https://arxiv.org/abs/2508.20014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CATCH: A Modular Cross-domain Adaptive Template with Hook](https://arxiv.org/abs/2510.26582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning](https://arxiv.org/abs/2508.07871) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CATS: Mitigating Correlation Shift for Multivariate Time Series Classification](https://arxiv.org/abs/2504.04283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal-Disentangled Graph Neural Networks for Unsupervised Cross-Domain Fault Diagnosis Under Variable Operating Conditions](https://doi.org/10.1109/jsen.2025.3646738) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | metadata_api |
-| [Causal Inference as Distribution Adaptation: Optimizing ATE Risk under Propensity Uncertainty](https://arxiv.org/abs/2512.18083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Inference Isn&#x27;t Special: Why It&#x27;s Just Another Prediction Problem](https://arxiv.org/abs/2504.04320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certainty and Uncertainty Guided Active Domain Adaptation](https://arxiv.org/abs/2505.19421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFD-copilot: leveraging domain-adapted large language model and model context protocol to enhance simulation automation](https://arxiv.org/abs/2512.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FourierMoE: Fourier Mixture-of-Experts Adaptation of Large Language Models](https://arxiv.org/abs/2604.01762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRAME: Learning the Adaptation Domain with a Mixture of Fractional-Fourier Experts](https://arxiv.org/abs/2607.00162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR](https://arxiv.org/abs/2612.41670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FraQ: Efficient Coordinate-Space Recompression for Federated Low-Rank Adaptation](https://arxiv.org/abs/2608.03605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Free the Language Model From the Vision Encoder: Semantic Serialization as a Perception Interface for Small Language Models](https://arxiv.org/abs/2609.29601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Freeze the Decoder, Heal the Encoder: Parameter-Efficient Adaptation for SVD-Based KV-Cache Compression](https://arxiv.org/abs/2610.10552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding](https://arxiv.org/abs/2612.43116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models](https://arxiv.org/abs/2608.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Routing and Identity Conditioning for Thermal-to-Visible Face Translation](https://arxiv.org/abs/2610.17859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +80,7 @@
 | [GT-PCQA: Geometry-Texture Decoupled Point Cloud Quality Assessment with MLLM](https://doi.org/10.1109/icme66108.2026.11791955) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Guardrails in Logit Space: Safety Token Regularization for LLM Alignment](https://arxiv.org/abs/2604.17210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models](https://arxiv.org/abs/2612.36999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings](https://arxiv.org/abs/2612.44630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harm is not Universal: Community-Specific Toxicity Detection is Urgently Needed](https://arxiv.org/abs/2607.24898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HARP-LoRA: Hierarchy-Conditioned Rank Projection for Low-Rank Adaptation in Scientific Table Understanding](https://arxiv.org/abs/2610.34589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hate Speech Classification In Roman Urdu: A Comparative Study On Parameter Efficient Fine-Tuning And Prompt Engineering](https://arxiv.org/abs/2608.21408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Learning Only What Valid Adapters Can Express: Subspace-Constrained Adaptation Against Fine-Tuning Poisoning](https://arxiv.org/abs/2607.05300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Options for Compositional Motor Control with Adapter Banks](https://arxiv.org/abs/2609.17042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning](https://arxiv.org/abs/2602.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Reason in 13 Parameters](https://arxiv.org/abs/2602.04118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning When to Adapt](https://arxiv.org/abs/2605.19028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning](https://arxiv.org/abs/2612.17312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learn the Directions, Normalize the Gains: Post-Training Normalization for LoRA](https://arxiv.org/abs/2610.02067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs](https://arxiv.org/abs/2602.03493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lee-Program:基于 53 类模型与十个专项模型的音乐源分离研究](https://doi.org/10.5281/zenodo.25293429) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://doi.org/10.1145/3767308.3835877) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning](https://arxiv.org/abs/2612.39602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

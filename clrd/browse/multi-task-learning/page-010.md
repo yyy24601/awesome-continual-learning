@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Edge-Efficient Dense Predictions with Synergistic Multi-Task Neural Architecture Search](https://arxiv.org/abs/2210.01384) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Representations: A Uniﬁed Look at Multiple Task and Domain Learning](https://arxiv.org/abs/2204.02744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoMTL: A Programming Framework for Automating Efficient Multi-Task Learning](https://arxiv.org/abs/2110.13076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Conflict-Averse Gradient Descent for Multi-task Learning](https://arxiv.org/abs/2110.14048) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Factors of Influence for Transfer Learning across Diverse Appearance Domains and Task Types](https://arxiv.org/abs/2103.13318) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

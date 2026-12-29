@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Tip-of-the-Tongue Effect: Latent Geometric Structures Resist Catastrophic Forgetting](https://openreview.net/forum?id=6v5uYQIYPz) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Towards Efficient Continual Learning: Task Discrimination via Incremental LDA for VLMs](https://openreview.net/forum?id=ef1Ln52ilO) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Towards Eliminating Catastrophic Forgetting in the Curriculum Learning of Math Reasoning Tasks](https://arxiv.org/abs/2609.33655) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -73,9 +75,6 @@
 | [ExSkill: Continual Learning from Experience and Skills in Multimodal Agents](https://arxiv.org/abs/2603.12056) | 2026 | ICML | A | A&#42; | Conflict | curated_label |
 | [Factor-Wise Homogeneity of Slot-Attention for Continual Object-Centric Learning](https://proceedings.mlr.press/v306/kang26e.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/17e342b35a001993b539a678020e2a3f-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://openaccess.thecvf.com//content/CVPR2026/papers/Chen_Forging_a_Dynamic_Memory_Retrieval-Guided_Continual_Learning_for_Generalist_Medical_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Conflict | curated_label |
-| [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://arxiv.org/abs/2512.09172) | 2026 | CVPR | A | A&#42; | Conflict | curated_label |
-| [From Experts to Bases: Orthogonal Subspace Mixture for Continual Multimodal Instruction Tuning](https://aclanthology.org/2026.acl-long.481/) | 2026 | ACL | A | A&#42; | Candidate | curated_label |
 | [Geometry-driven OOD Detectors Are Class-Incremental Learners](https://openaccess.thecvf.com//content/CVPR2026/papers/Jia_Geometry-driven_OOD_Detectors_Are_Class-Incremental_Learners_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Candidate | curated_label |
 | [GR-LoRA: Gradient-Recycling Low-Rank Adaptation for Class-Incremental Learning](https://proceedings.mlr.press/v306/lin26aj.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Hierarchical Filtering and Refinement Classification for Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=7MXra1JSh8) | 2026 | ICML | A | A&#42; | Candidate | curated_label |
@@ -204,3 +203,4 @@
 | [Continual Personalization for Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/html/Liao_Continual_Personalization_for_Diffusion_Models_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://doi.org/10.1609/aaai.v39i21.34362) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Continuous Subspace Optimization for Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1663fba7b56da1e96bed6e30546a07b0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Contrastive Consolidation of Top-Down Modulations Achieves Sparsely Supervised Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dd1fef536655685898a6602bfbf16857-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

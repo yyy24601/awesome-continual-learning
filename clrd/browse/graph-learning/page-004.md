@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asymmetric Focal Loss Improves Graph Neural Network Prediction of Drug-Drug Interactions](https://arxiv.org/abs/2607.07611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Comparison of Pretrained Graph Neural Networks and Gradient-Boosted Ensembles for ADMET Prediction on TDC and an Industrial Benchmark — code and per-seed results](https://doi.org/10.5281/zenodo.25457052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A systematic review of deep learning based intrusion detection for Internet of Things networks](https://doi.org/10.1007/s43926-026-00523-3) | 2026 | Discover Internet of Things | — | — | Metadata verified | metadata_api |
 | [A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking](https://arxiv.org/abs/2608.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,6 +22,7 @@
 | [Attack by Unlearning: Unlearning-Induced Adversarial Attacks on Graph Neural Networks](https://arxiv.org/abs/2603.18570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attacking Graph Foundation Models Through Their Shared Representation](https://arxiv.org/abs/2607.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AttackPathGNN: Cross-function vulnerability detection in smart contracts using state interference graphs and conjunction pooling](https://arxiv.org/abs/2606.05986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder](https://arxiv.org/abs/2612.44934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention at Absolute Zero](https://arxiv.org/abs/2611.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention-based graph neural networks: a survey](https://doi.org/10.1007/s10462-023-10577-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attribute-Enriched Crystal Graph Learning for Optical-Spectrum Prediction and Photovoltaic Materials Discovery](https://arxiv.org/abs/2611.40041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,6 +47,7 @@
 | [Automated Detection of Match Phases in Football from Spatio-Temporal Tracking Data Using Graph Neural Networks](https://arxiv.org/abs/2610.11571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Knowledge Graph Construction for Job Recommendation](https://doi.org/10.1145/3862322.3863701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Phishing URL Detection using Lexical &amp; Graph Analysis](https://journals.mriindia.com/index.php/ijasret/article/view/4886) | 2026 | International Journal of Advance Scientific Research and Engineering Trends | — | — | Metadata verified | metadata_api |
+| [Automating Coherent-Error Compensation with a Learned Quantum Compiler](https://arxiv.org/abs/2612.41425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automating Reformulation for Parallel ADMM](https://arxiv.org/abs/2603.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automorphism-Induced Non-Canonicity in Top-k Explanations of Graph Neural Networks](https://arxiv.org/abs/2607.26344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoPDR: Circuit-Aware Solver Configuration Prediction for Hardware Model Checking](https://doi.org/10.1109/iseda70083.2026.11751498) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -143,6 +147,7 @@
 | [Can Graph Neural Networks Learn Colorful $k$-Path?](https://arxiv.org/abs/2612.05095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Graphs Help Vision SSMs See Better?](https://arxiv.org/abs/2605.11300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLMs Fool Graph Learning? Exploring Universal Adversarial Attacks on Text-Attributed Graphs](https://doi.org/10.1145/3774904.3792502) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Can location data explain logistics clusters? Spatial feedback, correlated shocks and graph neural networks](https://arxiv.org/abs/2612.43999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Subgraph Explanations Be Weaponized to Steal Graph Neural Networks?](https://arxiv.org/abs/2605.30470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Capture-Calibrate-Coach: A Graph-Based Framework for Knowledge Monitoring Estimation and Adaptive Feedback](https://arxiv.org/abs/2605.25419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,6 +165,7 @@
 | [Causal Neighbourhood Learning for Invariant Graph Representations](https://arxiv.org/abs/2602.17934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal--Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems](https://doi.org/10.1109/smartgridcomm69338.2026.11801330) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization](https://doi.org/10.1145/3862868.3871080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference](https://arxiv.org/abs/2612.41579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCMamba: Topologically-Informed Selective State-Space Networks on Combinatorial Complexes for Higher-Order Graph Learning](https://arxiv.org/abs/2601.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellular-Communication-Level Interpretability for Pathology Foundation Models via Graph Distillation on Microenvironment](https://arxiv.org/abs/2609.26073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Coarse-to-Fine Non-rigid Multi-modal Image Registration for Historical Panel Paintings based on Crack Structures](https://arxiv.org/abs/2601.16348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coden: Efficient Temporal Graph Neural Networks for Continuous Prediction](https://arxiv.org/abs/2602.12613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CO-EVOLVE: Bidirectional Co-Evolution of Graph Structure and Semantics for Heterophilous Learning](https://arxiv.org/abs/2603.19596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoEvoT: Co-Evolving Chain-of-Thought Prompting for Graph-LLM Reasoning](https://arxiv.org/abs/2607.14114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-Folding and Alchemical Models Rank Kinase Resistance Without Clearing Trivial Free Energy Baselines](https://doi.org/10.21203/rs.3.rs-11886420/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views](https://arxiv.org/abs/2612.11455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Colored Graph Signal Diffusion Models](https://arxiv.org/abs/2610.17282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Color Refinement Distinguishes Connected Rooted Outerplanar Graphs](https://arxiv.org/abs/2611.18391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Columnar-Embedder: A Biologically Inspired Cortical Architecture for Binary Sparse Distributed Graph Representations](https://arxiv.org/abs/2608.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

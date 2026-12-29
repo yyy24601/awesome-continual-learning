@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://doi.org/10.1038/s41598-026-77303-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -64,6 +65,7 @@
 | [Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](https://arxiv.org/abs/2607.24056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation](https://arxiv.org/abs/2610.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation](https://doi.org/10.1007/978-3-031-98694-9_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CataOPD: Catalytic On-Policy Distillation for Large Language Model Reasoning](https://arxiv.org/abs/2609.29518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](https://arxiv.org/abs/2612.09833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATeye: Coupled Attribute-Topology Invariance Learning for Voucher Abuse Detection](https://doi.org/10.1145/3799682.3840105) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [EDGER: EDge-Guided with HEatmap Refinement for Generalizable Image Forgery Localization](https://arxiv.org/abs/2605.12002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Robust Speaker Diarization via Structured Pruning of Self-Supervised Models](https://doi.org/10.1109/taslpro.2026.3675801) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient classical training of model-free quantum photonic reservoir](https://arxiv.org/abs/2604.12441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Continuous DEM Reconstruction under Limited Target-Resolution Supervision](https://arxiv.org/abs/2609.29864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Long-Horizon Learning for Learned Optimization](https://arxiv.org/abs/2607.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Phase-Space Inclusive Figure of Merit Based in Optimal Transport for Validating Monte Carlo Reweightings](https://arxiv.org/abs/2609.30418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximating Measures on Function Spaces: Transport and Truncation](https://arxiv.org/abs/2609.17802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximation and computation of the geodesic Sinkhorn distance](https://arxiv.org/abs/2610.02007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +136,7 @@
 | [Bridging Vision and Language Concepts through Optimal Transport Semantic Flow](https://arxiv.org/abs/2606.26891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budgeted-GS: Real-Time Large-Scale Gaussian Splatting via Factoring LOD](https://arxiv.org/abs/2610.03162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building atomistic models of heterointerfaces with optimal transport](https://arxiv.org/abs/2608.19933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review](https://arxiv.org/abs/2612.42595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADEN: An Enhanced Cross-dataset Anatomy-aware Distribution-alignment Ensemble Model for Alzheimer&#x27;s Disease Detection and Staging from MRI](https://doi.org/10.22266/ijies2026.1130.13) | 2026 | International journal of intelligent engineering and systems | — | — | Metadata verified | metadata_api |
 | [Caffarelli&#x27;s Interior W^{2,p} Theory for the Monge–Ampère Equation](https://doi.org/10.5281/zenodo.25156171) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Calibrating Generative Flows through Regional Probability Matching](https://arxiv.org/abs/2610.16780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Coarse-Graining Optimal Transport for Rollout-Free Post-Training of Flow Matching](https://arxiv.org/abs/2610.41269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoFIP values of couplings for conditional flow matching, computed before the test flows were trained](https://doi.org/10.5281/zenodo.25684329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code and Synthetic Benchmarks for: When Should Magnetic and Induced Polarization Images Be Coupled? Screening and Registration by Unbalanced Transport](https://doi.org/10.5281/zenodo.25658677) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CodecMotion-OAD: Efficient Online Action Detection with Compressed-Domain Motion](https://arxiv.org/abs/2610.26915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

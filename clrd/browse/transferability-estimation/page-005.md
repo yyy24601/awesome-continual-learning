@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring Hierarchical Classification Performance for Time Series Data: Dissimilarity Measures and Classifier Comparisons](https://arxiv.org/abs/2402.05275) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedLED: Label-Free Equipment Fault Diagnosis with Vertical Federated Transfer Learning](https://doi.org/10.1109/tim.2024.3352702) | 2024 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feedback-based Modal Mutual Search for Attacking Vision-Language Pre-training Models](https://arxiv.org/abs/2409.06726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-shot Model Extraction Attacks against Sequential Recommender Systems](https://arxiv.org/abs/2411.11677) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinSQL: Model-Agnostic LLMs-based Text-to-SQL Framework for Financial Analysis](https://arxiv.org/abs/2401.10506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HecVL: Hierarchical Video-Language Pretraining for Zero-shot Surgical Phase Recognition](https://arxiv.org/abs/2405.10075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How reliable are remote sensing maps calibrated over large areas? A matter of scale?](https://arxiv.org/abs/2408.03953) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving GPU Multi-Tenancy Through Dynamic Multi-Instance GPU Reconfiguration](https://arxiv.org/abs/2407.13126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Differentially Private Federated Learning for Cancer Prediction](https://arxiv.org/abs/2101.02997) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation without Model Transferring](https://arxiv.org/abs/2107.10174) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of Layer Freezing on Transferring a Speech Recognition System to Under-resourced Languages](https://arxiv.org/abs/2102.04097) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experience-Enhanced Learning: One Size Still does not Fit All in Automatic Database](https://arxiv.org/abs/2111.10813) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factored couplings in multi-marginal optimal transport via difference of convex programming](https://arxiv.org/abs/2110.00629) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://doi.org/10.1117/12.2587348) | 2021 | Thirteenth International Conference on Machine Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Florence: A New Foundation Model for Computer Vision](https://arxiv.org/abs/2111.11432) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Policy on &quot;CartPole&quot; game and its&#x27; expansibility to F1Tenth Autonomous Vehicles](https://arxiv.org/abs/2103.08396) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

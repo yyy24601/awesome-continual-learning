@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Clinical Translation of Deep Learning-Based Intracranial Super-Resolution 4D Flow MRI Using Multi-Cohort Transfer Learning](https://arxiv.org/abs/2610.35396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Generalizable Deep Learning Based Peatland Fire Detection via Walsh Hadamard Transform and Domain Adaptation](https://doi.org/10.1007/s11760-026-05676-w) | 2026 | Signal, Image and Video Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach](https://doi.org/10.1109/smc63593.2026.11788315) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward property prediction of Mg-based alloys via MACETransformer model development](https://doi.org/10.1088/1361-651x/aeccff) | 2026 | Modelling and Simulation in Materials Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Towards Automated Diagnosis of Inherited Arrhythmias: Combined Arrhythmia Classification Using Lead-Aware Spatial Attention Networks](https://arxiv.org/abs/2601.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Data-Efficient Cross-Device Generalization of Grad-Shafranov Equilibria via Transfer Learning Neural Operator](https://arxiv.org/abs/2606.15512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Fair Benchmarking of Quantum Transfer Learning for Visual Classification](https://arxiv.org/abs/2605.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +56,7 @@
 | [Transfer Learning for Meta-analysis Under Covariate Shift](https://doi.org/10.1109/ichi69079.2026.00067) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning for Moderate-Dimensional Ridge-Regularized Robust Linear Regression](https://doi.org/10.3390/e28050543) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning for Named Entity Recognition of Classical Latin through LLM Prompting](https://doi.org/10.63317/5eszd7yy3gfm) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transfer learning for photonic reservoir computing using a semiconductor laser](https://arxiv.org/abs/2612.42886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning for predicting protein binding affinities of ruthenium-based inhibitors: code and trained model weights](https://doi.org/10.5281/zenodo.25162483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Transfer Learning for Rhythm Game Chart Generation from Music Transcription and Across Games](https://arxiv.org/abs/2610.14955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Robust Functional Linear Regression](https://arxiv.org/abs/2612.09977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning](https://arxiv.org/abs/2503.04877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Foundation Models for Few-Shot Medical Image Segmentation: Actively and Sequentially](https://doi.org/10.1109/isbi60581.2025.10981021) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Hoeffding Tree with Transfer Learning for Streaming Synchrophasor Data Sets](https://doi.org/10.1109/bigdata47090.2019.9005720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Image Restoration for Video Surveillance: A Real-Time Approach](https://doi.org/10.63075/2jepm102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Multi-Fidelity Reinforcement Learning for Variance Reduction in Engineering Design Optimization](https://arxiv.org/abs/2503.18229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Physics-informed Neural Networks: A Survey](https://arxiv.org/abs/2503.18181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Target Localization under Uncertainty using Multi-Agent Deep Reinforcement Learning with Knowledge Transfer](https://doi.org/10.1016/j.iot.2024.101447) | 2025 | Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Deep Learning Pipeline for Large Earthquake Analysis using High-Rate Global Navigation Satellite System Data](https://doi.org/10.1007/s12145-025-02023-4) | 2025 | Earth Science Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

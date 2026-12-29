@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integral Online Algorithms for Set Cover and Load Balancing with Convex Objectives](https://arxiv.org/abs/2508.18383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Offline and Online Learning to Solve a Large Class of Scheduling Problems](https://arxiv.org/abs/2501.04253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks](https://arxiv.org/abs/2502.13006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation: When MAB Meets LLM](https://arxiv.org/abs/2506.04594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating the Impact of Personalized AI Tutors on Language Learning Performance](https://arxiv.org/abs/2505.02443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating the Robustness of Knowledge Tracing Models in the Presence of Student Concept Drift](https://arxiv.org/abs/2511.00704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is it Bigger than a Breadbox: Efficient Cardinality Estimation for Real World Workloads](https://arxiv.org/abs/2510.03386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JASDA: Introducing Job-Aware Scheduling in Scheduler-Driven Job Atomization](https://arxiv.org/abs/2510.14599) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [SafeMove-RL: A Certifiable Reinforcement Learning Framework for Dynamic Motion Constraints in Trajectory Planning](https://arxiv.org/abs/2505.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Online Control-Informed Learning](https://arxiv.org/abs/2512.13868) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safety in the Face of Adversity: Achieving Zero Constraint Violation in Online Learning with Slowly Changing Constraints](https://arxiv.org/abs/2505.00398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample-Efficient Online Learning in LM Agents via Hindsight Trajectory Rewriting](https://arxiv.org/abs/2510.10304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale-Invariant Regret Matching and Online Learning with Optimal Convergence: Bridging Theory and Practice in Zero-Sum Games](https://arxiv.org/abs/2510.04407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scheduzz: Constraint-based Fuzz Driver Generation with Dual Scheduling](https://arxiv.org/abs/2507.18289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCOPE: Prompt Evolution for Enhancing Agent Effectiveness](https://arxiv.org/abs/2512.15374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing the Bigger Picture: 3D Latent Mapping for Mobile Manipulation Policy Learning](https://arxiv.org/abs/2510.03885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

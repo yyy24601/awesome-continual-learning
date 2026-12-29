@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TeachUp: Facilitating Early-Stage Teachers to Learn Instructional Strategies from Classroom Videos with Reflective Support](https://doi.org/10.1145/3830398.3830693) | 2026 | Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporal-Aligned Meta-Learning for Risk Management: A Stacking Approach for Multi-Source Credit Scoring](https://arxiv.org/abs/2601.07588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Meta-Adaptation with Self-Synthesis](https://arxiv.org/abs/2603.03524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Adaptive Intelligence Hypothesis: A Cross-Domain Theoretical Framework](https://doi.org/10.21203/rs.3.rs-12204211/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [The DeepXube Software Package for Solving Pathfinding Problems with Learned Heuristic Functions and Search](https://arxiv.org/abs/2603.23873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +117,7 @@
 | [A Hybrid Approach to Malware Detection: Integrating Few-Shot Model-Agnostic Meta-Learning with Autoencoders](https://doi.org/10.1109/cars67163.2025.11337394) | 2025 | Cyber Awareness and Research Symposium (CARS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hybrid Architecture with Efficient Fine Tuning for Abstractive Patent Document Summarization](https://doi.org/10.1109/scse65633.2025.11030964) | 2025 | International Research Conference on Smart Computing and Systems Engineering (SCSE) | — | — | Metadata verified | metadata_api |
 | [A Hybrid Model for Few-Shot Text Classification Using Transfer and Meta-Learning](https://doi.org/10.1109/icaace65325.2025.11020401) | 2025 | 8th International Conference on Advanced Algorithms and Control Engineering (ICAACE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AI-Driven Discovery of High Performance Polymer Electrodes for Next-Generation Batteries](https://doi.org/10.1002/pol.20250198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Driven Discovery of High Performance Polymer Electrodes for Next-Generation Batteries](https://doi.org/10.1002/pol.20250198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Ai-Driven Vulnerability Analysis in Smart Contracts: Trends, Challenges and Future Directions](https://doi.org/10.5121/ijaia.2025.16305) | 2025 | International Journal of Artificial Intelligence &amp;amp; Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI Integration In ERP Evaluation Across Trends and Architectures](https://arxiv.org/abs/2512.11805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alchemist: Unlocking Efficiency in Text-to-Image Model Training via Meta-Gradient Data Selection](https://arxiv.org/abs/2512.16905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [CTRL Your Shift: Clustered Transfer Residual Learning for Many Small Datasets](https://arxiv.org/abs/2508.11144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deciphering Trajectory-Aided LLM Reasoning: An Optimization Perspective](https://arxiv.org/abs/2505.19815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Active Inference Agents for Delayed and Long-Horizon Environments](https://arxiv.org/abs/2505.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepBridge: A Unified and Production-Ready Framework for Multi-Dimensional Machine Learning Validation](https://arxiv.org/abs/2512.19744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Unrolled Meta-Learning for Multi-Coil and Multi-Modality MRI with Adaptive Optimization](https://arxiv.org/abs/2505.11518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

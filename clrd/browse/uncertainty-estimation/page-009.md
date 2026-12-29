@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [probly: Uncertainty-Aware Machine Learning](https://arxiv.org/abs/2611.29762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProbPlug: A Plugin Uncertainty Network for Reliable Confidence in LLM Binary Classification](https://arxiv.org/abs/2609.10122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS](https://arxiv.org/abs/2612.40160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProfileField — spatial profile simulation after a strong context model: covariance-faithful sampling and cross-fitted residual models for GEDI](https://doi.org/10.21203/rs.3.rs-11645636/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Profile Screening and Frequency-Secure Operating Limit Derivation for Data Center Microgrids](https://arxiv.org/abs/2611.23504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +17,7 @@
 | [Protection Levels for Vision-Based Pose Estimation](https://doi.org/10.1109/dasc70579.2026.11787967) | 2026 | AIAA DATC/IEEE 45th Digital Avionics Systems Conference (DASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Provably Guaranteed Polytopic Uncertainty Quantification for SLAM](https://doi.org/10.15607/rss.2026.xxii.053) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions](https://arxiv.org/abs/2611.39398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PTPC: Prototype-Based Test-Time Prediction Calibration for Few-Shot Object Detection](https://arxiv.org/abs/2612.43173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PUC: Posterior Uncertainty Calibration for Training-Free Diffusion Guidance](https://doi.org/10.1145/3862739.3863326) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Puzzle it Out: Local-to-Global World Model for Offline Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.07463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series](https://doi.org/10.5281/zenodo.24555263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -105,6 +108,7 @@
 | [Replication-Free Risk-Averse Bayesian Optimization via Disentangled Uncertainty Learning](https://arxiv.org/abs/2612.20809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replication package for: Context-Aware Uncertainty Estimation and Cost-Sensitive Decision-Making for Lexical Defect Detection in Software Requirements](https://doi.org/10.5281/zenodo.25387307) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Replication package for &quot;The analogue electorate: Digital-by-default government, older citizens&#x27; electoral exit and party silence in Europe&quot;](https://doi.org/10.5281/zenodo.25460694) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Representation and tuning controls for quantum kernels in political veracity classification](https://arxiv.org/abs/2612.42542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reproducibility Package for: Spatially Blocked and Heteroscedasticity-Normalized Conformal Prediction for Aral–Muynak Ecological Stability Forecasting](https://doi.org/10.5281/zenodo.25419501) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Requirements-Augmented Generation for Trustworthy Acceptance Testing of LLM-Based Software](https://doi.org/10.1145/3832783.3834491) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift](https://arxiv.org/abs/2612.18771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,6 +142,7 @@
 | [Robust Conformal CBF and CLF Controllers via Iterative Policy Updates](https://arxiv.org/abs/2606.15366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Conformal Consensus: Multi-Agent LLM-as-a-Judge Interval Evaluation with Conformal Prediction](https://arxiv.org/abs/2609.06367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Conformal Intrusion Detection via Traffic-Aware Calibration and Attack-Orbit Invariance](https://arxiv.org/abs/2609.19241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Empirical Bayes for Subgroup Conformal Prediction](https://arxiv.org/abs/2612.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Fuzzy Multi-view Learning under View Conflict](https://arxiv.org/abs/2605.24475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Instrumental Variables: Sharp Rates and Inference under Adversarial Contamination](https://arxiv.org/abs/2607.29532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness Meets Uncertainty: Evidential Adversarial Training for Robust Selective Classification](https://arxiv.org/abs/2607.03075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [SELAUR: Self Evolving LLM Agent via Uncertainty-aware Rewards](https://arxiv.org/abs/2602.21158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selecting Informative Conformal Prediction Sets with an Optimized FCR-Controlled Approach](https://arxiv.org/abs/2605.22004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selecting Open-Weight Language Models for Zero-Shot Intent Classification: A Systematic Evaluation of 41 Models](https://arxiv.org/abs/2607.27421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Information Borrowing for Region-Specific Treatment Effect Inference under Covariate Mismatch in Multi-Regional Clinical Trials](https://arxiv.org/abs/2602.02703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Verification for Robust Communication in Cooperative Multi-Agent Reinforcement Learning: When Does Correcting Selection Bias Help?](https://doi.org/10.3390/electronics15245815) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Self-Aware Knowledge Probing: Evaluating Language Models&#x27; Relational Knowledge through Confidence Calibration](https://arxiv.org/abs/2601.18901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Certification of High-Risk AI Systems: The Example of AI-based Facial Emotion Recognition](https://arxiv.org/abs/2601.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SELFDOUBT: Uncertainty Quantification for Reasoning LLMs via the Hedge-to-Verify Ratio](https://arxiv.org/abs/2604.06389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

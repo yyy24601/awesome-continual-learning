@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models](https://arxiv.org/abs/2608.03580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smaller Models, Better Rejects: Preference Distillation Scaling](https://arxiv.org/abs/2609.38987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small models, big threats: Characterizing safety challenges from low-compute AI models](https://arxiv.org/abs/2601.21365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SmartGR: Hierarchy and Beam-Aware Knowledge Distillation for Generative Recommendation](https://arxiv.org/abs/2608.02048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SmartRAG: Native Graph-Based RAG for Mobile Device](https://arxiv.org/abs/2607.14661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMETA-ZSL:Semantic Meta-Alignment for Zero-Shot Threat Classification](https://arxiv.org/abs/2607.09936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMILE: Bridging Continuous Optimization and Discrete Symbolic Recovery](https://arxiv.org/abs/2609.04639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Social-JEPA: Emergent Geometric Isomorphism](https://arxiv.org/abs/2603.02263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Mean Expected Calibration Error (SMECE): A Calibration Metric for Probabilistic Labels](https://arxiv.org/abs/2603.14092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Quantization: Model Compression Via Weight Coupling](https://arxiv.org/abs/2601.21219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://arxiv.org/abs/2606.07474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Head Network Personalization for Split Computing via Federated Learning](https://arxiv.org/abs/2610.27952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unveiling the Unknown: Open Vocabulary Object Detection with Scene Graphs](https://arxiv.org/abs/2606.05916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using deep learning for predicting cleansing quality of colon capsule endoscopy images](https://arxiv.org/abs/2601.13412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variable selection with regular vine copulas: Markov blanket recovery by voting over structures](https://arxiv.org/abs/2612.22211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VGGA: Geometry-Grounded Autoencoder for Video Generation](https://arxiv.org/abs/2610.16204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual-Advantage On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2605.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual Disentangled Diffusion Autoencoders: Scalable Counterfactual Generation for Foundation Models](https://arxiv.org/abs/2601.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](https://arxiv.org/abs/2607.00382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViTexSZ: Heterogeneous Vision-Text Knowledge Distillation for EEG Seizure Detection](https://arxiv.org/abs/2608.21445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

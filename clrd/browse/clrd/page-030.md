@@ -202,5 +202,5 @@
 | [Toward Lifelong Learning in Equilibrium Propagation: Sleep-like and Awake Rehearsal for Enhanced Stability](https://arxiv.org/abs/2508.14081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Toward Real-World IoT Security: Concept Drift-Resilient IoT Botnet Detection via Latent Space Representation Learning and Alignment](https://arxiv.org/abs/2512.22488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Automatic Continual Learning: A Self-Adaptive Framework for Continual Instruction Tuning](https://arxiv.org/abs/2503.15924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Continual Visual Anomaly Detection in the Medical Domain](https://arxiv.org/abs/2508.18013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Towards Continual Visual Anomaly Detection in the Medical Domain](https://doi.org/10.1145/3746259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Towards Continuous Intelligence Growth: Self-Training, Continual Learning, and Dual-Scale Memory in SuperIntelliAgent](https://arxiv.org/abs/2511.23436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

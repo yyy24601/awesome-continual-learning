@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convergence of high-index saddle dynamics for degenerate saddle points on critical manifolds](https://doi.org/10.1137/26m1847297) | 2026 | SIAM Journal on Numerical Analysis | — | — | Metadata verified | metadata_api |
 | [Co-Optimizing Renewable Accommodation and PEM Electrolyzer Degradation: A Health-Aware Adaptive Operational Strategy](https://doi.org/10.3390/app162412317) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Coordinated Planning of Medium- and Low-Voltage Flexible Interconnections in AC/DC Distribution Networks Considering Generation and Load Complementarity](https://doi.org/10.3390/pr14244050) | 2026 | Processes | — | — | Metadata verified | metadata_api |
 | [Cost-Aware Uplink MPQUIC Scheduling via Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2607.18444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,10 +96,12 @@
 | [EVTradeMatch: A Mobility-Aware Multi-Objective Matching Framework for EV--EV Energy Trading](https://arxiv.org/abs/2609.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Algebraic Classification, Universal Sign-Reversal, and Dynamical Phase Transitions of Group Reward Normalization in Rubric GRPO](https://doi.org/10.5281/zenodo.25629797) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Exact and Evolutionary Algorithms for Sequential Multi-Objective Transmission Topology Planning](https://arxiv.org/abs/2605.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Multi-Objective Optimization Data Reduction for Hard-Margin Linear Support Vector Machines](https://arxiv.org/abs/2612.43631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exergoeconomic multi-objective optimization of a geothermal steam–organic Rankine cascade hybridized with wind power for combined electricity and hydrogen production via PEM electrolysis](https://doi.org/10.17632/c5gbm2pykp) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Jamming Periodicity for Joint Suppression and Radar Target Recognition](https://arxiv.org/abs/2612.44552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://doi.org/10.1145/3795095.3805129) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Multi-objective Optimization for Single-task Model Learning](https://arxiv.org/abs/2611.37884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,6 +131,7 @@
 | [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexiGrad: Adaptive Gradient Modulation for Hierarchical Fine-Grained Classification](https://arxiv.org/abs/2607.17563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models](https://arxiv.org/abs/2606.11025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery](https://arxiv.org/abs/2612.41922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Straight to Reality: Perceptually Consistent Flow Matching for Efficient Image Restoration](https://arxiv.org/abs/2608.10544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Follow the Gradient: Tracing Safety Degradation Back to Training Data](https://arxiv.org/abs/2610.37481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Food Carbon Intelligence: Moving Beyond Life‐Cycle Assessment Toward Carbon‐Aware Food Design](https://doi.org/10.1002/fft2.70406) | 2026 | Food Frontiers | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting](https://arxiv.org/abs/2610.28807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Surrogate-Based Multi-Objective Optimization of Graded BCC Lattices](https://arxiv.org/abs/2602.17561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hydrodynamic performance evaluation and optimization of counter-current downer reactor technology](https://doi.org/10.25781/kaust-bamwy) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
-| [Hydrogen-Based integrated energy system driven by linear Fresnel reflector solar collectors and integrated with LNG cold Energy: 4E analysis and Multi-Objective optimization](https://doi.org/10.1016/j.seta.2026.105685) | 2026 | Sustainable Energy Technologies and Assessments | — | — | Metadata verified | metadata_api |
-| [Hydrological regime-aware multi-objective reinforcement learning for adaptive operation of inter-basin water transfer systems](https://doi.org/10.5194/egusphere-2026-7068) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Hypervolume-based column-and-constraint generation for bi-objective two-stage robust mixed-integer programs](https://arxiv.org/abs/2611.10892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impact of diversity on bounded archives for multi-objective local search](https://arxiv.org/abs/2602.04745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

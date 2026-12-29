@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging LLM for Stuttering Speech: A Unified Architecture Bridging Recognition and Event Detection](https://arxiv.org/abs/2505.22005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Multi-Task Learning for Multi-Label Power System Security Assessment](https://arxiv.org/abs/2505.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging multi-task learning to improve the detection of SATD and vulnerability](https://doi.org/10.1109/icpc66645.2025.00017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation](https://arxiv.org/abs/2505.15333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Prompt Biasing for Contextualized End-to-End ASR Systems](https://arxiv.org/abs/2506.06252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets](https://arxiv.org/abs/2506.08013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STEMTOX: From Collaborative Tags to Fine-Grained Toxic Meme Detection via Entropy-Guided Multi-Task Learning](https://doi.org/10.1162/tacl.a.801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stepback: Enhanced Disentanglement for Voice Conversion via Multi-Task Learning](https://arxiv.org/abs/2501.15613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stereotype Detection as a Catalyst for Enhanced Bias Detection: A Multi-Task Learning Approach](https://arxiv.org/abs/2507.01715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

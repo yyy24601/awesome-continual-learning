@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixture of Latent Experts Using Tensor Products](https://arxiv.org/abs/2405.16671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture of LoRA Experts](https://arxiv.org/abs/2404.13628) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [MoD: A Distribution-Based Approach for Merging Large Language Models](https://arxiv.org/abs/2411.00406) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Composition for Multimodal Large Language Models](https://arxiv.org/abs/2402.12750) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Extrapolation Expedites Alignment](https://arxiv.org/abs/2404.16792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Model-GLUE: Democratized LLM Scaling for A Large Model Zoo in the Wild](https://arxiv.org/abs/2410.05357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Merging and Safety Alignment: One Bad Model Spoils the Bunch](https://arxiv.org/abs/2406.14563) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Model Tells You Where to Merge: Adaptive KV Cache Merging for LLMs on Long-Context Tasks](https://arxiv.org/abs/2407.08454) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMA: Masked Orthogonal Matrix Alignment for Zero-Additional-Parameter Model Merging](https://arxiv.org/abs/2412.13526) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -197,10 +204,3 @@
 | [Divide, Optimize, Merge: Scalable Fine-Grained Generative Optimization for LLM Agents](https://aclanthology.org/2025.findings-emnlp.1034/) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Dynamic Model Merging with Mixture of Weights](https://ieeexplore.ieee.org/abstract/document/10900479/) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Effective and ParameterEfficient Reusing Fine-Tuned Models](https://openreview.net/pdf?id=13D1zn0mpd) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Efficient Model Editing with Task Vector Bases: A Theoretical Framework and Scalable Approach](https://arxiv.org/abs/2502.01015) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Enhanced Expert Merging for Mixture-of-Experts in Graph Foundation Models](https://openreview.net/pdf?id=fyqqd1lHDb) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Essentially no barriers in neural network energy landscape](https://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |
-| [Exploring the Benefits of Training Expert Language Models over Instruction Tuning](https://openreview.net/pdf?id=VAA1itvsNQ) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Extracting and Combining Abilities For Building Multi-lingual Ability-enhanced Large Language Models](https://aclanthology.org/2025.emnlp-main.887.pdf) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Faster, Smaller, and Smarter: Task-Aware Expert Merging for Online MoE Inference](https://arxiv.org/abs/2509.21966) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedFisher: Leveraging Fisher Information for One-Shot Federated Learning](https://proceedings.mlr.press/v238/jhunjhunwala24a/jhunjhunwala24a.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |

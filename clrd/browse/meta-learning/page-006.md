@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Neural Subspace Reallocation: Continual Learning as Retrieval-Based Subspace Memory Management](https://arxiv.org/abs/2606.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Newton-Based Methods for Bilevel Optimization Beyond Lower-Level Strong Convexity](https://arxiv.org/abs/2610.26839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs](https://arxiv.org/abs/2611.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No-Harm Physics-Informed Inverse Learning with Residual-Calibrated Uncertainty](https://arxiv.org/abs/2606.07153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NoiseRater: Meta-Learned Noise Valuation for Diffusion Model Training](https://arxiv.org/abs/2605.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,6 +64,7 @@
 | [POP: Prior-Fitted First-Order Optimization Policies](https://arxiv.org/abs/2602.15473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Posterior and Likelihood Sensitivity in Bayesian Distributionally Robust Optimization](https://arxiv.org/abs/2605.31306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Individual Decision-Making Via In-Context Learning](https://arxiv.org/abs/2612.44201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreFER: Interactive Robo-Advisor with Scoring Mechanism](https://arxiv.org/abs/2610.03406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preservice Preschool Teachers&#x27; Perceptions of Technological Pedagogical Content Knowledge and Learning-to-Learn Processes](https://doi.org/10.5281/zenodo.25600195) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Pre-Training and Personalized Fine-Tuning via Over-the-Air Federated Meta-Learning: Convergence-Generalization Trade-Offs](https://doi.org/10.1109/tccn.2025.3640114) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Task Parameter Extrapolation via Learning Inverse Tasks from Forward Demonstrations](https://doi.org/10.1109/lra.2026.3732891) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Switching Without Forgetting via Proximal Decoupling](https://arxiv.org/abs/2604.18857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching Machine Learning Fundamentals with LEGO Robotics](https://arxiv.org/abs/2601.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TeachUp: Facilitating Early-Stage Teachers to Learn Instructional Strategies from Classroom Videos with Reflective Support](https://doi.org/10.1145/3830398.3830693) | 2026 | Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Temporal-Aligned Meta-Learning for Risk Management: A Stacking Approach for Multi-Source Credit Scoring](https://arxiv.org/abs/2601.07588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Meta-Adaptation with Self-Synthesis](https://arxiv.org/abs/2603.03524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Where Is the Cost of Third-Party API Routers in Agentic Software Development?](https://arxiv.org/abs/2607.23624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Holonomy Signatures Are Realizable? A Complete Answer for Closed Surfaces](https://arxiv.org/abs/2608.01444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which modelling choices shape your interpolation map? An Optimal Transport sensitivity analysis for groundwater sulfate concentration](https://arxiv.org/abs/2610.06101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents](https://arxiv.org/abs/2612.41014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation](https://arxiv.org/abs/2611.13135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions](https://arxiv.org/abs/2611.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Closing the Modality Gap Hurts Cross-Modal Retrieval](https://arxiv.org/abs/2612.33336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM](https://doi.org/10.3390/app162412599) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps](https://arxiv.org/abs/2609.27033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XPos3R: Cross-Modal Transformer for Intraoperative 2D/3D Registration](https://arxiv.org/abs/2609.10733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Xéoryx II - Fundamental Limits of Classical Information Transfer: Exponential Quantum-Classical Search Separations, Verification Barriers, Sharp Sampling Laws, Compressed Record Reuse, and Communication-Retrieval Tradeoffs](https://doi.org/10.5281/zenodo.25159118) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [YOLO2MLLM: object-centric cross-architecture distillation for spatially aware multimodal large language models](https://doi.org/10.1117/12.3139380) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
 | [Your GFlowNet Secretly Learns an Optimal Transport Plan](https://arxiv.org/abs/2606.06272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Generalizable Graph Anomaly Detection with Mixture of Riemannian Experts](https://arxiv.org/abs/2602.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

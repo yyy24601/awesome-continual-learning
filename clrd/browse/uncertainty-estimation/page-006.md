@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evidential Deep Regression for Universal Density Functional Theory Hamiltonian Models](https://arxiv.org/abs/2611.15786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Fusion Network for Multimodal Survival Prediction under Missing Modalities](https://arxiv.org/abs/2606.20757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Neural Radiance Fields](https://arxiv.org/abs/2602.23574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Perfusion Physics-Informed Neural Networks with Residual Uncertainty Quantification](https://arxiv.org/abs/2603.09359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IADD-TR: Intervention-Aware Dynamics Decoupling with Targeted Regularization for Model-Based Reinforcement Learning](https://arxiv.org/abs/2608.10634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

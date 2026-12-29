@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning of Sparse Attention Patterns in Transformers](https://proceedings.mlr.press/v306/yuksel26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories](https://arxiv.org/abs/2607.02010) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [In-Place Test-Time Training](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Instruction-Tuned Language Models Cannot Sample from Distributions They Can Describe](https://doi.org/10.18653/2026.findings-emnlp.2278) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inter-Domain Intra-Class Knowledge Complement for Long-Tail Domain Incremental Learning](https://openreview.net/forum?id=b0Vo2Y23Ct) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Theory for group-robust continual learning](https://openreview.net/forum?id=YgMYjM8HkK) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2886558a03d11f95d4020a460fe4a390-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Sequential Price of Continual Learning](https://arxiv.org/abs/2609.29674) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Tip-of-the-Tongue Effect: Latent Geometric Structures Resist Catastrophic Forgetting](https://openreview.net/forum?id=6v5uYQIYPz) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |

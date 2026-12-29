@@ -122,6 +122,7 @@
 | [Klasifikasi Multi-Task Penyakit Daun Jagung Menggunakan Hybrid MobileNetV2 dan Vision Transformer (MobileNetV2-ViT)](https://doi.org/10.26760/mindjournal.v11i2.203-218) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
 | [Knowledge-Guided Geospatial Representation Learning](https://doi.org/10.21203/rs.3.rs-11556926/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [LAA-X: Unified Localized Artifact Attention for Quality-Agnostic and Generalizable Face Forgery Detection](https://arxiv.org/abs/2604.04086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers](https://arxiv.org/abs/2612.43551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large language model for unified and accurate description of multidimensional nuclear properties](https://arxiv.org/abs/2605.29408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leakage-Robust Evaluation and Data-Scale Sensitivity of Attention-Enhanced Multi-Task Learning for Joint Fault Diagnosis and Remaining Useful Life Estimation](https://arxiv.org/abs/2607.16493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Latent Reasoning Traces for Scalar Reward Models End-to-End](https://arxiv.org/abs/2607.29185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,6 +147,7 @@
 | [MAGE-Vein: Multi-Instance Age and Gender Estimation from Finger Vein Images](https://doi.org/10.1109/ijcb69177.2026.11800626) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MAJIC: Leveraging Articulatory Motion for Speech-based Emotion Recognition](https://arxiv.org/abs/2606.18228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MDF++: Visuo-Tactile World Action Model with End-to-end Representation Learning](https://arxiv.org/abs/2611.09293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEDAL: Multi-Equation Discovery via Weak-form and Multi-task Learning](https://arxiv.org/abs/2612.42834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFFF: A Novel Hierarchical Feature Fusion Framework Integrating Multi‐Task Learning for Multi‐Sensor Fault Diagnosis Under Small Samples](https://doi.org/10.1002/qre.70536) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Mind the Gap: Bridging Behavioral Silos with LLMs in Multi-Vertical Recommendations](https://arxiv.org/abs/2606.06779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobiFusion-DRM: Multimodal Multi-Task Patient-Level Prediction of Diabetic Retinopathy and Macular Edema on Real-World Portable Handheld Fundus Images and Clinical Metadata](https://doi.org/10.21872/annual2026_16212) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Numerically Consistent Non-Boussinesq Subgrid-scale Stress Model with Enhanced Convergence](https://doi.org/10.1088/1873-7005/ae7c2d) | 2026 | Fluid Dynamics Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Objective-Function Free Multi-Objective Optimization: Rate of Convergence and Performance of an Adagrad-like algorithm](https://doi.org/10.1007/s10589-026-00813-0) | 2026 | Computational Optimization and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OCCAMS: A Multi-Task Learning-Based Investigation of the CMB Power Spectra](https://arxiv.org/abs/2610.40415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OccWAM: Occupancy World-Action Models with Joint Scene-to-Ego Flow Matching](https://arxiv.org/abs/2610.17688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniCamera: A Unified Framework for Multi-task Video Generation with Arbitrary Camera Control](https://arxiv.org/abs/2604.06010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

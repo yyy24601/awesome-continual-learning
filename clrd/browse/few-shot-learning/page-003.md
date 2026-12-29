@@ -143,6 +143,7 @@
 | [Non-negative Subspace Feature Representation for Few-shot Learning in Medical Imaging](https://doi.org/10.1016/j.imavis.2024.105334) | 2024 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P3DC-Shot: Prior-Driven Discrete Data Calibration for Nearest-Neighbor Few-Shot Classification](https://doi.org/10.1016/j.imavis.2023.104736) | 2023 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Learning for Data Scarcity in a Fatigue Damage Prognostic Problem](https://doi.org/10.1016/j.engappai.2023.105837) | 2023 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AI-assisted security bug report prediction](https://doi.org/10.1016/j.simpa.2026.100888) | 2027 | Software Impacts | — | — | Metadata verified | metadata_api |
 | [One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators](https://doi.org/10.1016/j.cma.2026.119332) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABO-Med: Accelerated Bilevel Optimization for Few-Shot Medical Image Classification](https://arxiv.org/abs/2609.33176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abstracts or full text? Evaluating input scope and computational efficiency in biomedical lay summarization](https://arxiv.org/abs/2610.21690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,7 +164,6 @@
 | [A Generative Foundation Model for Multimodal Histopathology](https://arxiv.org/abs/2604.03635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Assisted Colonoscopy: Polyp Detection and Segmentation using Foundation Models](https://doi.org/10.1109/isbi61048.2026.11516070) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI-Assisted Competency Assessment from Egocentric Video in Simulation-Based Nursing Education](https://arxiv.org/abs/2605.20233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AI-assisted security bug report prediction](https://doi.org/10.1016/j.simpa.2026.100888) | 2026 | Software Impacts | — | — | Metadata verified | metadata_api |
 | [AI-Based Culvert-Sewer Inspection](https://arxiv.org/abs/2601.15366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Development of Functional Foods for Alleviating Neurodegenerative Diseases: Machine Learning-Based Screening of Food-Derived Natural Actives](https://doi.org/10.1080/87559129.2026.2776032) | 2026 | Food Reviews International | — | — | Metadata verified | metadata_api |
 | [AI-enabled Satellite Edge Computing: A Single-Pixel Feature based Shallow Classification Model for Hyperspectral Imaging](https://arxiv.org/abs/2601.18560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

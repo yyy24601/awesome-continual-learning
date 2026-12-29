@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedRSClip: Federated Learning for Remote Sensing Scene Classification Using Vision-Language Models](https://arxiv.org/abs/2501.02461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSA: A Unified Representation Learning via Semantic Anchors for Prototype-based Federated Learning](https://doi.org/10.1609/aaai.v39i21.34464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSAF: A Federated Learning Framework for Enhanced Gastric Cancer Detection and Privacy Preservation](https://arxiv.org/abs/2503.15870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSAUC: A Similarity-Aware Update Control for Communication-Efficient Federated Learning in Edge Computing](https://doi.org/10.23919/icmu50196.2021.9638814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSCA: Federated Tuning with Similarity-guided Collaborative Aggregation for Heterogeneous Medical Image Segmentation](https://arxiv.org/abs/2503.15390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSDAF: Leveraging Source Domain Awareness for Enhanced Federated Domain Generalization](https://arxiv.org/abs/2505.02515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSem: A Resource Allocation Scheme for Federated Learning Assisted Semantic Communication](https://arxiv.org/abs/2503.06058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSKC: Federated Learning with Non-IID Data via Structural Knowledge Collaboration](https://arxiv.org/abs/2505.18981) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSKD: Aggregation-free Model-heterogeneous Federated Learning via Multi-dimensional Similarity Knowledge Distillation for Medical Image Classification](https://arxiv.org/abs/2503.18981) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedTDP: A Privacy-Preserving and Unified Framework for Trajectory Data Preparation via Federated Learning](https://arxiv.org/abs/2505.05155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedTilt: Towards Multi-Level Fairness-Preserving and Robust Federated Learning](https://arxiv.org/abs/2503.13537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedVSR: Towards Model-Agnostic Federated Learning in Video Super-Resolution](https://arxiv.org/abs/2503.13745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [ProFed: a Benchmark for Proximity-based non-IID Federated Learning](https://arxiv.org/abs/2503.20618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proof-of-Data: A Consensus Protocol for Collaborative Intelligence](https://arxiv.org/abs/2501.02971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-based Heterogeneous Federated Learning for Blade Icing Detection in Wind Turbines with Class Imbalanced Data](https://arxiv.org/abs/2503.08325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provable Reduction in Communication Rounds for Non-Smooth Convex Federated Learning](https://arxiv.org/abs/2503.21627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QFAL: Quantum Federated Adversarial Learning](https://arxiv.org/abs/2502.21171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QFed: Parameter-Compact Quantum-Classical Federated Learning](https://doi.org/10.1109/mecom67453.2025.11439468) | 2025 | IEEE Middle East Conference on Communications and Networking (MECOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [QualBench: Benchmarking Chinese LLMs with Localized Professional Qualifications for Vertical Domain Evaluation](https://arxiv.org/abs/2505.05225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantized Analog Beamforming Enabled Multi-task Federated Learning Over-the-air](https://arxiv.org/abs/2503.17649) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Evolutionary Neural Networks for Multi-Agent Federated Learning](https://arxiv.org/abs/2505.15836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Inspired Privacy-Preserving Federated Learning Framework for Secure Dementia Classification](https://doi.org/10.1109/ecce64574.2025.11013884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAG-based User Profiling for Precision Planning in Mixed-precision Over-the-Air Federated Learning](https://arxiv.org/abs/2503.15569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random Client Selection on Contrastive Federated Learning for Tabular Data](https://arxiv.org/abs/2505.10759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -49,8 +49,8 @@
 | [DUKAE: DUal-level Knowledge Accumulation and Ensemble for Pre-Trained Model-Based Continual Learning](https://arxiv.org/abs/2504.06521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamical Alignment: A Principle for Adaptive Neural Computation](https://arxiv.org/abs/2508.10064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for FCL](https://arxiv.org/abs/2503.18064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for Federated Continual Learning](https://doi.org/10.1007/978-3-031-96628-6_23) | 2025 | Lecture Notes in Computer Science | — | — | Conflict | metadata_api |
 | [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for Federated Continual Learning](https://arxiv.org/abs/2503.20808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for Federated Continual Learning](https://doi.org/10.1007/978-3-031-96628-6_23) | 2025 | Lecture Notes in Computer Science | — | — | Conflict | metadata_api |
 | [Dynamically evolving segment anything model with continuous learning for medical image segmentation](https://arxiv.org/abs/2503.06236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamical mean-field analysis of adaptive Langevin diffusions: Propagation-of-chaos and convergence of the linear response](https://arxiv.org/abs/2504.15556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamical mean-field analysis of adaptive Langevin diffusions: Replica-symmetric fixed point and empirical Bayes](https://arxiv.org/abs/2504.15558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +203,4 @@
 | [Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models](https://arxiv.org/abs/2509.15076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Forgery Guided Learning Strategy with Dual Perception Network for Deepfake Cross-domain Detection](https://arxiv.org/abs/2508.10741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Forget About It: Mitigating Forgetting Without Replay or Auxiliary Objectives](https://arxiv.org/abs/2501.05559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Forget Less, Retain More: A Lightweight Regularizer for Rehearsal-Based Continual Learning](https://arxiv.org/abs/2512.01818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Forget Less, Learn More: Contrastive-Based Federated Class Incremental Learning with a Low-Dimensional Projection Layer](https://doi.org/10.1109/cvprw67362.2025.00167) | 2025 | CVPR Workshop | — | — | Metadata verified | metadata_api |

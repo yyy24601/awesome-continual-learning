@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Light Entropic Optimal Transport on Riemannian Manifolds](https://arxiv.org/abs/2610.03085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LightVAE: Towards Compact and Efficient Video Autoencoders](https://arxiv.org/abs/2610.14726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight 3D Object Detection via Mamba-Based Knowledge Distillation](https://doi.org/10.1109/lra.2026.3719203) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lightweight Unpaired Smartphone ISP Transfer with Semantic Pseudo-Pairing](https://arxiv.org/abs/2605.07495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Likelihood-Free Inference for Multivariate Generalized Pareto Models](https://arxiv.org/abs/2605.27694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limit Points of Reflow with Minibatch Optimal Transport](https://arxiv.org/abs/2608.07042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limits of Laguerre graph Laplacians and transport derivatives](https://arxiv.org/abs/2612.18578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limit Theorems for Persistent Homology of Multiparameter Complex Processes](https://arxiv.org/abs/2610.12197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linear Independent Component Analysis via Optimal Transport](https://arxiv.org/abs/2607.14081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linear quadratic optimal transport and interpolation inequalities](https://arxiv.org/abs/2605.23608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linked flows - accelerating flow matching using instantaneous transformations](https://arxiv.org/abs/2612.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linking high-mass X-ray binaries to binary compact object mergers in Milky Way-like galaxies](https://arxiv.org/abs/2608.23945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lin-Lu-Yau Curvature by Counting: Closed Formulas at Pairs of Vertices](https://arxiv.org/abs/2612.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [On the Planar Optimal Transport Problem](https://arxiv.org/abs/2611.28490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Regularity and Generalization of One-Step Wasserstein-guided Generative Models for PDE-Induced Measures](https://arxiv.org/abs/2605.21388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of Strain and Vorticity in Numerical Integration Error for Flow Matching](https://arxiv.org/abs/2605.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the structure of optimal free Dirichlet regions in mass transportation problems](https://arxiv.org/abs/2606.30826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the transportation cost norm on finite metric graphs](https://doi.org/10.4171/lem/1107) | 2026 | L’Enseignement Mathématique | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the Wasserstein Gradient Flow Interpretation of Drifting Models](https://arxiv.org/abs/2605.05118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport](https://arxiv.org/abs/2610.12375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open problems from the Length Optimization event at MDS 2026](https://arxiv.org/abs/2611.03403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OptiMAG: Structure-Semantic Alignment via Unbalanced Optimal Transport](https://arxiv.org/abs/2601.22856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Control and Closed-Loop Stability of Droplet Transport in a Microchannel](https://arxiv.org/abs/2609.19320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Control of Chemical Reaction Networks with Thermodynamic Cost](https://arxiv.org/abs/2611.01734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal control theory for measured quantum Schrödinger bridges](https://arxiv.org/abs/2609.03097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Couplings of Levy Processes in the Class of Immersion Couplings](https://arxiv.org/abs/2606.24290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

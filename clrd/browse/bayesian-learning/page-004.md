@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts](https://arxiv.org/abs/2612.31670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem](https://arxiv.org/abs/2611.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stein Variational Uncertainty-Adaptive Model Predictive Control](https://arxiv.org/abs/2604.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepwise Variational Inference with Vine Copulas](https://arxiv.org/abs/2603.22959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Deep learning inference with the Event Horizon Telescope III. Zingularity results from the 2017 observations and predictions for future array expansions](https://doi.org/10.1051/0004-6361/202553786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep learning inference with the Event Horizon Telescope II. The Zingularity framework for Bayesian artificial neural networks](https://doi.org/10.1051/0004-6361/202553785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Operator Networks for Bayesian Parameter Estimation in PDEs](https://arxiv.org/abs/2501.10684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepRV: Accelerating Spatiotemporal Inference with Pre-trained Neural Priors](https://arxiv.org/abs/2503.21473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

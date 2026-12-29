@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FENOMENOLOGI PENGALAMAN MAHASISWA PENDIDIKAN EKONOMI UNESA MENGHADAPI PROBLEMATIKA DALAM PEMBELAJARAN DARING](https://doi.org/10.51878/learning.v7i1.18137) | 2026 | LEARNING: Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran | — | — | Metadata verified | metadata_api |
 | [Find Something You Can&#x27;t Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Time Analysis of Supervisory Switching Control via Graph-Structured Model Evaluation](https://arxiv.org/abs/2611.36397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible Online Representation Learning Based on Similarity Matching](https://arxiv.org/abs/2606.01546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,6 +176,7 @@
 | [Momentum LMS Theory beyond Stationarity: Stability, Tracking, and Regret](https://arxiv.org/abs/2602.11995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monitoring for Shifts at Unknown Times: Parameter-Free Conditional Conformal Martingales](https://arxiv.org/abs/2610.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity](https://arxiv.org/abs/2611.30648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-agent Online Optimization](https://doi.org/10.1561/2400000037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Depth Temporal Fusion for Feedforward, Locally Trained Spiking Neural Networks](https://arxiv.org/abs/2609.37047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning](https://arxiv.org/abs/2611.19634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiparametric continuous-time optimal control via Pontryagin&#x27;s Maximum Principle: explicit solutions and comparisons with discrete-time formulations](https://arxiv.org/abs/2603.16887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,6 +191,7 @@
 | [Nested Convex-Body Chasing for Online Optimization with Evolving Feasible Sets](https://arxiv.org/abs/2608.29074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Barriers: An Online Certifiable Learning-enhanced Adaptive High Order Safety Critical Control](https://arxiv.org/abs/2610.05542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural ODEs Meet Concurrent Learning: Stable Online Learning with Lyapunov Guarantees](https://arxiv.org/abs/2609.32289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris](https://arxiv.org/abs/2612.43238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noncrossing is All You Need: Beyond Identical Delay Functions in Online Matching with Delays on General Metrics](https://arxiv.org/abs/2611.05769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear Thermal Modeling and Predictive Control for Spacecraft Optical Temperature Regulation](https://arxiv.org/abs/2610.07294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Rectangular Average-Reward Robust MDPs: Optimal Policies and Their Transient Values](https://arxiv.org/abs/2603.00945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-Online Reinforcement Learning for Linear Mixture MDPs](https://arxiv.org/abs/2604.11994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-to-Online Learning in Linear Bandits](https://arxiv.org/abs/2606.04305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass](https://arxiv.org/abs/2603.17841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omniprediction for All Mixable Proper Losses and Beyond](https://arxiv.org/abs/2610.41023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

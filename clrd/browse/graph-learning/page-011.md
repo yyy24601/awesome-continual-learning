@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NuGNN: a Graph Neural Network for Nuclear Reaction Network Equations](https://doi.org/10.3847/1538-4365/aeaa46) | 2026 | The Astrophysical Journal Supplement Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Object-Centric World Models Meet Monte Carlo Tree Search](https://doi.org/10.1007/978-3-032-13612-1_42) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observation of single top-quark production in the $s$-channel in proton--proton collisions at $\sqrt{s}=13$ TeV with the ATLAS detector](https://arxiv.org/abs/2610.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [OceanLight: Efficient Global Ocean Forecasting via Geometry-Adaptive Unstructured Mesh Representation](https://arxiv.org/abs/2608.16070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model](https://arxiv.org/abs/2607.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OdorGrapher: long-tail-aware graph learning for multi-label molecular odor prediction](https://doi.org/10.1186/s13321-026-01357-5) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | metadata_api |
+| [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://doi.org/10.1145/3774904.3792537) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes](https://arxiv.org/abs/2607.11896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Counting Graphs for Modal Logic with Counting](https://arxiv.org/abs/2610.26187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Rule to Bring Them All: Investigating Transport Connectivity in Public Transport Route Generation for Equitable Access](https://arxiv.org/abs/2602.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration](https://arxiv.org/abs/2611.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,6 +114,7 @@
 | [Physics Guided Generative Optimization for Trotter Suzuki Decomposition](https://arxiv.org/abs/2605.13268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-guided graph neural networks for significant wave height forecasting in complex coastal regions](https://doi.org/10.1016/j.oceaneng.2026.130222) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Hypernetwork Graph Learning with Residual Correction for Tumbler Index Prediction of Iron-Ore Sinter](https://doi.org/10.3390/pr14244066) | 2026 | Processes | — | — | Metadata verified | metadata_api |
+| [Physics-Informed AI and Stochastic Hybrid Systems for Early Contingency Detection in Data Center-Integrated Power Grids](https://arxiv.org/abs/2612.43933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Digital Twins for Channel Estimation and Traffic Prediction of Non-Terrestrial Networks](https://arxiv.org/abs/2605.23155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Dynamic State Estimation for Current Transformers Using Graph Neural Networks](https://arxiv.org/abs/2607.02679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Graph Learning Acceleration for Large-Scale AC-OPF with Topology Changes](https://arxiv.org/abs/2606.05772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,6 +134,7 @@
 | [PING: physics informed graph neural network for advection-diffusion processes with applications to solar power forecasting](https://doi.org/10.1016/j.ijforecast.2026.10.004) | 2026 | International Journal of Forecasting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Placing Degree Scales After LayerNorm](https://arxiv.org/abs/2606.14022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PLANET v2.0: A comprehensive Protein-Ligand Affinity Prediction Model Based on Mixture Density Network](https://arxiv.org/abs/2601.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Platonic Graph Alignment with Joint-Embedding Predictive Architectures for Cold-Start Inductive Link Prediction](https://doi.org/10.5281/zenodo.25229678) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PLATO: Pointer Learner for Agent and Task Openness](https://arxiv.org/abs/2607.25082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PLGC: Pseudo-Labeled Graph Condensation](https://arxiv.org/abs/2601.10358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +149,7 @@
 | [Policy-guided spatiotemporal graph learning: Direction-aware information fusion for urban mobility resource allocation](https://doi.org/10.1016/j.ipm.2026.105399) | 2026 | Information Processing &amp; Management | — | — | Metadata verified | metadata_api |
 | [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](https://arxiv.org/abs/2612.19022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolyDiscover: an integrated trust-aware platform for multi-objective polymer discovery and simulation validation](https://arxiv.org/abs/2610.38843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters](https://arxiv.org/abs/2612.44376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolyGraphPy: A unified Python framework for atomistic simulation and machine learning-driven polymer design](https://doi.org/10.1016/j.commatsci.2026.114985) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PolyMon: A Unified Framework for Polymer Property Prediction](https://arxiv.org/abs/2603.13303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Positional Attention-based Graph Neural Network for Learning Permutation Non-equivariant Wireless Policies](https://arxiv.org/abs/2607.12744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [PromptGNN-sim: Deep Fusion and Alignment of GNN and LLMs for Text-Attributed Graph Learning](https://arxiv.org/abs/2606.30291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Property-Driven Evaluation of GNN Expressiveness at Scale: Datasets, Framework, and Study](https://arxiv.org/abs/2603.00044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Protein Graph Neural Networks for Heterogeneous Cryo-EM Reconstruction](https://doi.org/10.1109/icip61757.2026.11630492) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Protein Representation Learning with Secondary-Structure and Energy-Filtered Hydrogen-Bond Graphs](https://arxiv.org/abs/2606.19374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoGDA: Target-Conditioned Graph Prototype Distillation for Graph Domain Adaptation](https://arxiv.org/abs/2604.03154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoGuide: Prototype-Driven Guidance for Class-Conditional Graph Generation](https://arxiv.org/abs/2609.15239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoPathway: Biologically Structured Prototype-Pathway Fusion for Multimodal Cancer Survival Prediction](https://arxiv.org/abs/2605.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-Guided Latent Alignment for Data-Efficient Fine-Tuning of Molecular Foundation Models](https://arxiv.org/abs/2605.29969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Communication-Efficient and Privacy-Preserving Federated Graph Neural Networks](https://arxiv.org/abs/2605.26243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pro-ZD: A Transferable Graph Neural Network Approach for Proactive Zero-Day Threats Mitigation](https://arxiv.org/abs/2602.07073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network](https://arxiv.org/abs/2611.40324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pulmonary Embolism Risk Stratification from CTPA and Medical Records: Vascular Graphs Are Not All You Need](https://doi.org/10.1007/978-3-032-38172-9_47) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering](https://doi.org/10.1145/3774904.3792228) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Q-AGNN: Quantum-Enhanced Attentive Graph Neural Network for Intrusion Detection](https://arxiv.org/abs/2603.22365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QAOA-Predictor: Forecasting Success Probabilities and Minimal Depths for Efficient Fixed-Parameter Optimization](https://arxiv.org/abs/2603.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QCap: a physics-corrected graph neural network for the capacitance matrix of any planar superconducting device layout](https://arxiv.org/abs/2611.22057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QT-Net: Rethinking Evaluation of AI Models in Atomic Chemical Space](https://arxiv.org/abs/2605.10458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Explanation Quality in Graph Neural Networks using Out-of-Distribution Generalization](https://arxiv.org/abs/2602.07708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantized SO(3)-Equivariant Graph Neural Networks for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.02213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

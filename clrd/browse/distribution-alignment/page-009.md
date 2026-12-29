@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantitative Stability, Coercivity and Uniqueness of Optimal Transport Plans](https://arxiv.org/abs/2609.35574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantitative Stability of Many-Marginal Schrodinger Bridge](https://arxiv.org/abs/2604.15191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantitative stability of optimal transport via regularization](https://arxiv.org/abs/2610.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantitative Uniqueness of Kantorovich Potentials](https://doi.org/10.1051/cocv/2026075) | 2026 | ESAIM: Control, Optimisation and Calculus of Variations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantum Advantage for Sensing Properties of Classical Fields](https://doi.org/10.1103/6ps1-mw9l) | 2026 | Physical Review X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantum Chaos and Quantum Optimal Transport](https://arxiv.org/abs/2608.27350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Enhanced Similarity Measures for Polarimetric Materials Classification](https://arxiv.org/abs/2606.07766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Monge-Kantorovich optimal transport in spacetime through spatiotemporal Kirkwood-Dirac distributions and spatiotemporal states](https://arxiv.org/abs/2611.23462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Optimal Transport Barycenters: Existence, Duality, and Gaussian Rigidity](https://arxiv.org/abs/2610.01855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Spinor Filtering, Entangled Potential Games, and Observability Recovery Hysteresis on SU(2) ⋉ R3 for LiDAR–Camera Calibration](https://doi.org/10.5281/zenodo.25270142) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Quantum thermodynamics and semidefinite programming: regularization and algorithms](https://arxiv.org/abs/2602.23144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding](https://arxiv.org/abs/2612.02686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quo vadis, stochastic thermodynamics?](https://doi.org/10.1515/jnet-2026-0051/html) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QwenVLConnector: A Fast, Unified Medical VLM Chatbot for Fine-Grained Clinical Perception and Text Generation](https://arxiv.org/abs/2609.23139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$q_x$-Bass Martingales: Optimality, Existence and Convergence](https://arxiv.org/abs/2610.20920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Sharp Sobolev inequalities on minimal immersions via optimal transport](https://arxiv.org/abs/2610.13052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Stability of Brenier Potentials and its Link to Poincaré Inequalities](https://doi.org/10.24350/cirm.v.20550003) | 2026 | Centre International de Rencontres Mathématiques | — | — | Metadata verified | metadata_api |
 | [Sieve Estimation of Optimal Transport Maps from Paired Data in Gaussian Spaces](https://arxiv.org/abs/2609.09089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning](https://arxiv.org/abs/2612.28701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signal Reshaping for GRPO in Weak-Feedback Agentic Code Repair](https://arxiv.org/abs/2605.07276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty](https://arxiv.org/abs/2609.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simultaneous Neural Optimal Transport](https://arxiv.org/abs/2609.37424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn algorithms for entropic vector quantile regression](https://arxiv.org/abs/2603.21554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn Ambiguity Sets for Distributionally Robust Control: Convexity, Weak Compactness, and Tractability](https://arxiv.org/abs/2605.03845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn-Drifting Generative Models](https://arxiv.org/abs/2603.12366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn Hamiltonian Monte Carlo for Entropic Optimal Transport Generalized Bayes](https://arxiv.org/abs/2607.28015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn-Knopp balancing with generalised martingale-type constraints](https://arxiv.org/abs/2606.26739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn Linearization and the Spectral Proxy: Unifying the Statistical and Algorithmic Theory of Feature-Parameterized Inverse Optimal Transport via a Single Spectral Sandwich](https://arxiv.org/abs/2608.13201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

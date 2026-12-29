@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Thermodynamic Bounds from Otto--Villani Functional Inequalities](https://doi.org/10.1103/6zkl-1vnk) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Thermodynamic geometry of friction on graphs: Resistance, commute times, and optimal transport](https://doi.org/10.1103/bhr1-lplt) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Thermodynamic Origin of Degree-Day Scaling in Phase-Change Systems](https://arxiv.org/abs/2602.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Semigeostrophic--Euler Limit via Perturbative Monge--Ampère Estimates](https://arxiv.org/abs/2601.04797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Shape of Forgetting: Modeling Retrained Outputs for Machine Unlearning](https://arxiv.org/abs/2612.34452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The sharp isoperimetric inequality for varifolds in codimension two](https://arxiv.org/abs/2609.22447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Sharp Slicing Conjecture for Symmetric Convex Bodies and Its Entropy Form Stand or Fall Together, Equality Cases Included](https://doi.org/10.5281/zenodo.25664165) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [The Skin-Restricted Reinhard Transform:Uniqueness under a Lightness-Preserving Constraint](https://arxiv.org/abs/2609.28424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Trajectory Is Not the Watermark: A Statistical Theory of Recoverability for Generative Models](https://doi.org/10.13140/rg.2.2.28623.73122) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Wasserstein--Ebin Metric: A Geometric Lift of Unbalanced Optimal Transport to the space of Riemannian metrics](https://arxiv.org/abs/2605.27086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Zhang-Yeung Inequality via Convexity and Optimal Transport](https://arxiv.org/abs/2612.41194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Think Like a World Model, Act Like a VLA: Distilling World-Model Representations into Compact Robot Policies](https://arxiv.org/abs/2609.24682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [When Riemann flows with Wasserstein: Generative Modeling of Probability Distributions on Manifolds](https://arxiv.org/abs/2609.25659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Do Prompt Perturbations Break Generation? A Segment-Level View of Robustness in LoRA-Tuned Language Models](https://arxiv.org/abs/2605.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where is My Mug? Training-Free Framework for Personalized Image Segmentation](https://arxiv.org/abs/2611.15216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where Is the Cost of Third-Party API Routers in Agentic Software Development?](https://arxiv.org/abs/2607.23624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Holonomy Signatures Are Realizable? A Complete Answer for Closed Surfaces](https://arxiv.org/abs/2608.01444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which modelling choices shape your interpolation map? An Optimal Transport sensitivity analysis for groundwater sulfate concentration](https://arxiv.org/abs/2610.06101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents](https://arxiv.org/abs/2612.41014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation](https://arxiv.org/abs/2611.13135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions](https://arxiv.org/abs/2611.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Closing the Modality Gap Hurts Cross-Modal Retrieval](https://arxiv.org/abs/2612.33336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wind Turbine Power Forecasting Based on PMI-ICEEMDAN-HDPSR Multichannel High-Dimensional Phase-Space Matrices and U-Net-LSTM](https://doi.org/10.3390/app162412599) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
-| [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps](https://arxiv.org/abs/2609.27033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [XPos3R: Cross-Modal Transformer for Intraoperative 2D/3D Registration](https://arxiv.org/abs/2609.10733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Xéoryx II - Fundamental Limits of Classical Information Transfer: Exponential Quantum-Classical Search Separations, Verification Barriers, Sharp Sampling Laws, Compressed Record Reuse, and Communication-Retrieval Tradeoffs](https://doi.org/10.5281/zenodo.25159118) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

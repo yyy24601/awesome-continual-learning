@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cost-Driven Representation Learning for Linear Quadratic Gaussian Control: Part II](https://arxiv.org/abs/2603.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2606.01149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CotNetT: A Hybrid Transformer-Based Neural Network Model for Predicting Cotton Growth](https://doi.org/10.1142/s0219877026400158) | 2026 | International Journal of Innovation and Technology Management | — | — | Metadata verified | metadata_api |
 | [COTTI: Contrastive Training and Time-Aware Inference for Robust Industrial Recommendation under Promotional Drift](https://arxiv.org/abs/2611.22597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,6 +93,7 @@
 | [Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim](https://arxiv.org/abs/2611.41212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Did Junhan Sun Solve JEPA? The Bet on an AI That Learns from the World Rather Than from Language](https://doi.org/10.5281/zenodo.25394631) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DiffAux: Spatial–Frequency Response Difference Modeling with Auxiliary Supervision for Medical Image Classification](https://doi.org/10.3390/electronics15245825) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Difference-guided spatiotemporal feature learning for rice blast severity grading using multi-temporal UAV imagery](https://doi.org/10.1016/j.jafr.2026.103538) | 2026 | Journal of Agriculture and Food Research | — | — | Metadata verified | metadata_api |
 | [Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression](https://arxiv.org/abs/2604.10546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Motif-Preserving Multi-modal Hashing](https://arxiv.org/abs/2605.15460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differential Mental Disorder Detection with Psychology-Inspired Multimodal Stimuli](https://doi.org/10.1145/3767308.3836529) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -110,7 +112,7 @@
 | [Discovering Data Manifold Geometry through Geometric Properties](https://arxiv.org/abs/2602.02611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Causal Representation Learning](https://arxiv.org/abs/2603.25017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Causal Representations from Heterogeneous Domains: A Bayesian Approach with Social Survey Applications](https://arxiv.org/abs/2606.06288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Discriminative-Generative Synergy for Occlusion Robust 3D Human Mesh Recovery](https://arxiv.org/abs/2604.21712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Representation Learning for Clinical Prediction](https://arxiv.org/abs/2603.20921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Mode-Specific Representations for Tensor Time Series via Contrastive Learning](https://arxiv.org/abs/2602.23663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,6 +195,7 @@
 | [Efficient Chest X-ray Representation Learning via Semantic-Partitioned Contrastive Learning](https://arxiv.org/abs/2603.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Concept-Level Representation Learning with Cross-Document Context Awareness](https://arxiv.org/abs/2612.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Domain-Adaptive Policy Learning via Kernel Representation with Application to Quadrotor Control under Non-Stationary Disturbances](https://arxiv.org/abs/2606.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction](https://arxiv.org/abs/2612.43776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension](https://arxiv.org/abs/2612.36185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Optimization of Mechanical Metamaterials via Transferable Representation Learning](https://arxiv.org/abs/2611.28362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient RWKV-based Representation Learning for 3D Point Clouds](https://arxiv.org/abs/2606.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos](https://arxiv.org/abs/2611.13685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation](https://arxiv.org/abs/2611.40708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EG-SLAM: an edge-aware geometric representation learning method for monocular dense SLAM](https://doi.org/10.1117/12.3139531) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |
-| [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elastic Spiking Transformers for Efficient Gesture Understanding](https://doi.org/10.1109/fg67764.2026.11556944) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Electrocardiogram Classification with Transformers Using Koopman and Wavelet Features](https://arxiv.org/abs/2603.08339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lost in Aggregation: On a Fundamental Expressivity Limit of Message-Passing Graph Neural Networks](https://arxiv.org/abs/2603.14846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lost in Tokenization: Fundamental Trade-offs in Graph Tokenization for Transformers](https://arxiv.org/abs/2605.22471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Complexity and Consistent Graphon Estimation from Multiple Networks](https://arxiv.org/abs/2603.15578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low Latency GNN Accelerator for Quantum Error Correction](https://arxiv.org/abs/2603.22149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low resource cross-modal alignment using HGNN to enhance speech representation](https://arxiv.org/abs/2609.23191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LSA: A Long-Short-term Aspect Interest Transformer for Aspect-Based Recommendation](https://arxiv.org/abs/2603.21243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LST-KAN: A Liquid Spatiotemporal Kolmogorov–Arnold Network for Multi-Site Wind Power Forecasting](https://doi.org/10.1080/15435075.2026.2775454) | 2026 | International Journal of Green Energy | — | — | Metadata verified | metadata_api |
+| [Lyapunov Stable Graph Neural Flow](https://arxiv.org/abs/2603.12557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M2G-LLM: Enhancing Clinical Prediction via Multimodal Graph Reasoning and LLM Context Injection](https://arxiv.org/abs/2609.21164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning and Deep Learning in Quantum Materials: Symmetry, Topology, and the Rise of Altermagnets](https://arxiv.org/abs/2604.15985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning and high accuracy: Neural preconditioners for computational gravity](https://arxiv.org/abs/2611.16106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning-Enhanced Tabu Search for Tactical Wireless Network Design](https://arxiv.org/abs/2608.28627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning exploration of binding energy distributions of H2O at astrochemically relevant dust grain surfaces](https://arxiv.org/abs/2602.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Event Reconstruction in Imaging Atmospheric Cherenkov Telescopes](https://arxiv.org/abs/2606.11741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks](https://arxiv.org/abs/2611.16634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine-learning-guided simplification of spinor-helicity expressions](https://arxiv.org/abs/2612.37832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Novel Knowledge-Guided Generative Methods for Synthetic Transcriptomic Data](https://arxiv.org/abs/2608.13256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [novian66/ram-tgl-qris-ews: RAM-TGL v1.0.0: Reproducibility Package and De-identified Dataset for QRIS Fraud Early Warning](https://doi.org/10.5281/zenodo.25112955) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise](https://arxiv.org/abs/2612.22169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NuGNN: a Graph Neural Network for Nuclear Reaction Network Equations](https://doi.org/10.3847/1538-4365/aeaa46) | 2026 | The Astrophysical Journal Supplement Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Object-Centric World Models Meet Monte Carlo Tree Search](https://doi.org/10.1007/978-3-032-13612-1_42) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observation of single top-quark production in the $s$-channel in proton--proton collisions at $\sqrt{s}=13$ TeV with the ATLAS detector](https://arxiv.org/abs/2610.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](https://arxiv.org/abs/2612.23586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OceanLight: Efficient Global Ocean Forecasting via Geometry-Adaptive Unstructured Mesh Representation](https://arxiv.org/abs/2608.16070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model](https://arxiv.org/abs/2607.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OdorGrapher: long-tail-aware graph learning for multi-label molecular odor prediction](https://doi.org/10.1186/s13321-026-01357-5) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | metadata_api |
-| [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://doi.org/10.1145/3774904.3792537) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes](https://arxiv.org/abs/2607.11896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

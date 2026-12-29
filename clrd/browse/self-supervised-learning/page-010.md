@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](https://arxiv.org/abs/2612.21787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Personalizing Incremental Video Search with Hybrid Text and ID Embeddings](https://doi.org/10.1145/3773078.3831896) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Phase-Constrained Self-Supervised Reconstruction and Denoising for Ultra-High-Resolution MRI](https://arxiv.org/abs/2611.11121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phenotyping TPF via Self-Supervised Learning: A Label-Agnostic Framework with Expert Validation](https://arxiv.org/abs/2606.17295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phishing Detection in Ethereum via Temporal Graph Contrastive Learning](https://arxiv.org/abs/2605.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phoenix TTS: High-Fidelity Synthesis and Voice Conversion via Flow-Matching-Driven Speech Tokenization](https://arxiv.org/abs/2608.11737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras](https://arxiv.org/abs/2612.04983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physical probes expose and alleviate chemical-environment collapse in molecular representations](https://arxiv.org/abs/2605.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physical Self-Supervised Learning: IMU Sensing without Manual Labels](https://doi.org/10.1145/3745756.3809252) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-Aligned Self-Supervised Learning for Scientific Imaging](https://arxiv.org/abs/2607.28868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Aware Self-Supervised Pretraining on Multi-Domain Raman Spectra](https://arxiv.org/abs/2610.23955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-based self-supervised learning of a deep network for single-shot in-line hologram reconstruction](https://doi.org/10.1109/tci.2026.3694142) | 2026 | IEEE Transactions on Computational Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-consistent self-supervised learning framework with multiple regularization constraints for 3D multi-particle reconstruction in digital holography](https://doi.org/10.1364/ao.620022) | 2026 | Applied Optics | — | — | Metadata verified | metadata_api |
+| [Physics-Driven Zero-Shot MRI Reconstruction with Non-local Image Priors](https://arxiv.org/abs/2606.15110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry](https://doi.org/10.1145/3862868.3871236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Physics-Informed Self-Supervised Learning for Joint Wire Calibration and Interaction Position Reconstruction in Multi-Wire Parallel Plate Avalanche Counters](https://arxiv.org/abs/2609.28604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysSkin++: Generalizable Self-Supervised Neural Skinning for Real-Time Interactive Physics-Based Animation](https://arxiv.org/abs/2610.26067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysSkin: Real-Time and Generalizable Physics-Based Animation via Self-Supervised Neural Skinning](https://arxiv.org/abs/2603.23194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models](https://arxiv.org/abs/2611.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,6 +38,7 @@
 | [PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting](https://arxiv.org/abs/2605.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](https://arxiv.org/abs/2608.16407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters](https://arxiv.org/abs/2612.44376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polyglot: Multilingual Style Preserving Speech-Driven Facial Animation](https://doi.org/10.1109/fg67764.2026.11557042) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Polyp Matching Using Deep Learning](https://arxiv.org/abs/2611.04624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,6 +154,7 @@
 | [Reproducible macroscopic dynamics in a closed-loop human-AI learning system](https://arxiv.org/abs/2608.30946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Repurposing and Evaluating the (In)Feasibility of Dataset Poisoning enabled Watermarking for Contrastive Learning](https://arxiv.org/abs/2605.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on the Approaches to Identifying and Warning College Students&#x27; Abnormal Behaviors Based on Campus Card Behavior Profiling](https://doi.org/10.22158/wjer.v13n5p268) | 2026 | World Journal of Educational Research | — | — | Metadata verified | metadata_api |
+| [Resolution Limit of Contrastive Learning on Thermal Hardware](https://arxiv.org/abs/2612.42037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation](https://arxiv.org/abs/2612.38242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Restoring without Forgetting: Filter-Level Continual Image Restoration via Parameter-Space Integrated Gradients](https://arxiv.org/abs/2609.38591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Asymmetry in Self-Supervised 3D Geometry Learning](https://arxiv.org/abs/2610.42092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [RVLoss: Runoff Vote Loss for Self-Supervised LiDAR Scene Flow Estimation](https://arxiv.org/abs/2608.18864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RxnCLF: Contrastive Transformation-Aware Reaction Foundation Model for Improved Reactivity Prediction](https://arxiv.org/abs/2608.06259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S$^2$COPE: Self-Supervised Concept Discovery via Preference Learning](https://arxiv.org/abs/2606.14586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S2Dialog: Multimodal Dialogue Retrieval with Semantic and Acoustic-Style Modeling](https://arxiv.org/abs/2608.14029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^2$GR: Stepwise Semantic-Guided Reasoning in Latent Space for Generative Recommendation](https://arxiv.org/abs/2601.18664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://arxiv.org/abs/2610.11608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAC-GCL: Structure-Aware Compression for Graph Contrastive Learning](https://arxiv.org/abs/2610.37898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe responses matter: Output-aware safety guardrail mitigate over-refusal in MLLMs](https://arxiv.org/abs/2607.09697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe-Subspace Pseudo-Label Refinement for Source-Free Graph Domain Adaptation](https://arxiv.org/abs/2606.00808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAIL: Scene-aware Adaptive Iterative Learning for Long-Tail Trajectory Prediction in Autonomous Vehicles](https://doi.org/10.1016/j.trc.2026.105757) | 2026 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SALMONN-2: Advancing General-Purpose Hearing Abilities with Self-Supervised Representations](https://arxiv.org/abs/2607.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAR2Agri: Learning SAR Intensity Representations for Agricultural Monitoring](https://arxiv.org/abs/2608.11142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SASA: Semantic-Aware Contrastive Learning Framework with Separated Attention for Triple Classification](https://arxiv.org/abs/2601.13035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Satellite-Free Training for Drone-View Geo-Localization](https://arxiv.org/abs/2604.01581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sat-JEPA-Diff: Bridging Self-Supervised Learning and Generative Diffusion for Remote Sensing](https://arxiv.org/abs/2603.13943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAVe: Self-Supervised Audio-visual Deepfake Detection Exploiting Visual Artifacts and Audio-visual Misalignment](https://arxiv.org/abs/2603.25140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable and Efficient Joint Spiking Embedding Predictive Architecture for Large-Scale Dynamic Graphs](https://arxiv.org/abs/2607.18412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Dexterous Robot Learning with AR-based Remote Human-Robot Interactions](https://doi.org/10.1109/tie.2026.3713549) | 2026 | IEEE Transactions on Industrial Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Scalable dynamic community detection on temporal graphs using graph neural networks](https://arxiv.org/abs/2608.28342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Patch-Level Self-Supervised Learning](https://arxiv.org/abs/2610.10013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Perturbation Learning for Online Self-Supervised Learning in Echo State Networks](https://arxiv.org/abs/2607.06079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

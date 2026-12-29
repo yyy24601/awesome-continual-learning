@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening](https://arxiv.org/abs/2601.02562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle-Consistent and Uncertainty-Aware Neural Surrogates for Tokamak Edge Plasmas](https://arxiv.org/abs/2607.21407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [czxxx1565-stack/island-net-load-forecasting: Island Net Load Forecasting – Reproducibility Package v1.0.0](https://doi.org/10.5281/zenodo.25679977) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [D2LDM: A Dual-Stage Latent Diffusion Framework for Transferable Demand Forecasting](https://doi.org/10.21872/annual2026_17064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [EviATTA: Evidential Active Test-Time Adaptation for Medical Segment Anything Models](https://arxiv.org/abs/2603.14666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Deep Learning for Multi-Modal Anti-UAV Detection](https://arxiv.org/abs/2609.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Deep Learning with conditional entropy for glaucoma detection](https://arxiv.org/abs/2611.13513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidential Deep Regression for Universal Density Functional Theory Hamiltonian Models](https://arxiv.org/abs/2611.15786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

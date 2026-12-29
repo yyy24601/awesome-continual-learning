@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TRACE-CRC: Trajectory-Adaptive Conformal Risk Control for Multi-Step Channel State Information Prediction](https://arxiv.org/abs/2608.27124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRACE: Transport Alignment Conformal Prediction via Diffusion and Flow Matching Models](https://arxiv.org/abs/2605.07100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tracing the Star Formation History of the Universe through Thermal Free-Free Emission with the SKA](https://arxiv.org/abs/2606.25689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TrAC: Trace-Conditioned Answer Consistency for Efficient Uncertainty Quantification in LLMs](https://arxiv.org/abs/2608.00422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tradeoff between long-term and training-conditional coverage in online conformal prediction](https://arxiv.org/abs/2612.42565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trading Confidence: Comprehensive Uncertainty Estimation in Algorithmic Trading](https://arxiv.org/abs/2607.02864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training LLMs with Reinforcement Learning over Digital Twin Representations for Reasoning-Intensive Surgical VideoQA](https://arxiv.org/abs/2606.17279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory-Based Difficulty Scoring for Reliable Learning on Tabular Data](https://arxiv.org/abs/2605.24680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Design and Budgeted Querying for Digital Twin Calibration](https://arxiv.org/abs/2608.08631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory-Level Physics-Informed Uncertainty Quantification](https://arxiv.org/abs/2612.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [VLMaterial: Vision-Language Model-Based Camera-Radar Fusion for Physics-Grounded Material Identification](https://arxiv.org/abs/2604.11671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation](https://arxiv.org/abs/2604.25235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [V-Loop: Visual Logical Loop Verification for Hallucination Detection in Medical Visual Question Answering](https://arxiv.org/abs/2601.18240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VOLTA: The Surprising Ineffectiveness of Auxiliary Losses for Calibrated Deep Learning](https://arxiv.org/abs/2604.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VoxelDiffusionCut: Non-destructive Internal-part Extraction via Iterative Cutting and Structure Estimation](https://arxiv.org/abs/2603.00116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Walking Through Uncertainty: An Empirical Study of Uncertainty Estimation for Audio-Aware Large Language Models](https://arxiv.org/abs/2604.25591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WebCryptoAgent: Agentic Crypto Trading with Web Informatics](https://arxiv.org/abs/2601.04687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [webSME: An online tool to infer stellar parameters and abundances](https://doi.org/10.1051/0004-6361/202556435) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

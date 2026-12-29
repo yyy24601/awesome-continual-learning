@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedLoc: Federated Learning Framework for Data-Driven Cooperative Localization and Location Data Processing](https://arxiv.org/abs/2003.03697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedMAX: Mitigating Activation Divergence for Accurate and Communication-Efficient Federated Learning](https://arxiv.org/abs/2004.03657) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedML: A Research Library and Benchmark for Federated Machine Learning](https://arxiv.org/abs/2007.13518) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedNER: Privacy-preserving Medical Named Entity Recognition with Federated Learning](https://arxiv.org/abs/2003.09288) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedPD: A Federated Learning Framework with Optimal Rates and Adaptivity to Non-IID Data](https://doi.org/10.1109/tsp.2021.3115952) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedSel: Federated SGD under Local Differential Privacy with Top-k Dimension Selection](https://arxiv.org/abs/2003.10637) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedVision: An Online Visual Object Detection Platform Powered by Federated Learning](https://arxiv.org/abs/2001.06202) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLAME: Differentially Private Federated Learning in the Shuffle Model](https://arxiv.org/abs/2009.08063) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLeet: Online Federated Learning via Staleness Awareness and Performance Prediction](https://doi.org/10.1145/3423211.3425685) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FMore: An Incentive Scheme of Multi-dimensional Auction for Federated Learning in MEC](https://doi.org/10.1109/icdcs47774.2020.00094) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FOCUS: Dealing with Label Quality Disparity in Federated Learning](https://arxiv.org/abs/2001.11359) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FPGA-Based Hardware Accelerator of Homomorphic Encryption for Efficient Federated Learning](https://arxiv.org/abs/2007.10560) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Federated Learning for Wireless Communications: Motivation, Opportunities and Challenges](https://arxiv.org/abs/1908.06847) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning in Mobile Edge Networks: A Comprehensive Survey](https://arxiv.org/abs/1909.11875) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Of Out-Of-Vocabulary Words](https://arxiv.org/abs/1903.10635) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning over Wireless Fading Channels](https://arxiv.org/abs/1907.09769) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning over Wireless Networks: Convergence Analysis and Resource Allocation](https://doi.org/10.1109/tnet.2020.3035770) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Additional Mechanisms on Clients to Reduce Communication Costs](https://arxiv.org/abs/1908.05891) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Autotuned Communication-Efficient Secure Aggregation](https://arxiv.org/abs/1912.00131) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Bayesian Differential Privacy](https://doi.org/10.1109/bigdata47090.2019.9005465) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Learning with Cooperating Devices: A Consensus Approach for Massive IoT Networks](https://doi.org/10.1109/jiot.2020.2964162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Learning with Differential Privacy:Algorithms and Performance Analysis](https://arxiv.org/abs/1911.00222) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning with multichannel ALOHA](https://arxiv.org/abs/1912.06273) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Personalization Layers](https://arxiv.org/abs/1912.00818) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Model Editing with Task Vector Bases: A Theoretical Framework and Scalable Approach](https://arxiv.org/abs/2502.01015) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Enhanced Expert Merging for Mixture-of-Experts in Graph Foundation Models](https://openreview.net/pdf?id=fyqqd1lHDb) | 2025 (hint) | Unknown | — | — | Candidate | — |
+| [Essentially no barriers in neural network energy landscape](https://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |
+| [Exploring the Benefits of Training Expert Language Models over Instruction Tuning](https://openreview.net/pdf?id=VAA1itvsNQ) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [Extracting and Combining Abilities For Building Multi-lingual Ability-enhanced Large Language Models](https://aclanthology.org/2025.emnlp-main.887.pdf) | 2025 (hint) | Unknown | — | — | Candidate | — |
+| [Faster, Smaller, and Smarter: Task-Aware Expert Merging for Online MoE Inference](https://arxiv.org/abs/2509.21966) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FedFisher: Leveraging Fisher Information for One-Shot Federated Learning](https://proceedings.mlr.press/v238/jhunjhunwala24a/jhunjhunwala24a.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Fine-tuning Aligned Classifiers for Merging Outputs: Towards a Superior Evaluation Protocol in Model Merging](https://arxiv.org/abs/2412.13526) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Forgetting before Learning: Utilizing Parametric Arithmetic for Knowledge Updating in Large Language Model](https://arxiv.org/abs/2311.08011) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FREE-Merging: Fourier Transform for Model Merging with Lightweight Experts](https://arxiv.org/abs/2411.16815) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

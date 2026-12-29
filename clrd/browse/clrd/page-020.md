@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?](https://arxiv.org/abs/2611.36251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music](https://arxiv.org/abs/2612.16518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://doi.org/10.1109/ton.2026.3745736) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One size does not fit all: income-sensitive thresholds for catastrophic health expenditure](https://doi.org/10.1093/heapol/czag013) | 2026 | Health Policy and Planning | — | — | Metadata verified | metadata_api |
@@ -204,3 +203,4 @@
 | [ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning](https://arxiv.org/abs/2612.06853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regularizing modality contribution drift in multimodal continual learning](https://arxiv.org/abs/2607.27260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ReHARK: Refined Hybrid Adaptive RBF Kernels for Robust One-Shot Vision-Language Adaptation](https://doi.org/10.2139/ssrn.6396531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rehearsal-based continual learning for robust ovarian cancer subtype classification under catastrophic forgetting](https://doi.org/10.1186/s44147-026-00995-8) | 2026 | Journal of Engineering and Applied Science | — | — | Metadata verified | metadata_api |

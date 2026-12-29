@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Learning Driven Lightweight Phase Shift Compression for IRS-Assisted Wireless Systems](https://doi.org/10.1109/globecom59602.2025.11432548) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning Driven Movable-Antenna-assisted Full-Duplex RSMA for Multi-User Communication: Performance and Optimization](https://arxiv.org/abs/2504.03982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning ecological priors from large language models explains human learning and decision making](https://arxiv.org/abs/2509.00116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning enhanced adaptive robot control strategy for automated PCB assembly](https://doi.org/10.1016/j.jmsy.2024.11.009) | 2025 | Journal of Manufacturing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Cold-Start Personalization in Prompt-Tuned LLMs](https://doi.org/10.1109/cbase67452.2025.11335518) | 2025 | 4th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Cross-Task Generalization in Protein Mutation Property Prediction](https://arxiv.org/abs/2510.20943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Towards an AI-Augmented Textbook](https://arxiv.org/abs/2509.13348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards An Efficient and Effective En Route Travel Time Estimation Framework](https://arxiv.org/abs/2504.04086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient and Effective Alignment of Large Language Models](https://arxiv.org/abs/2506.09329) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Foundational Models for Dynamical System Reconstruction: Hierarchical Meta-Learning via Mixture of Experts](https://arxiv.org/abs/2502.05335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2025 | Chemical Engineering Research and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Multimodal Active Learning: Efficient Learning with Limited Paired Data](https://arxiv.org/abs/2510.03247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

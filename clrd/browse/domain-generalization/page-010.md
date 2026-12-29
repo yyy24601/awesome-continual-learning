@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantic-KG: Using Knowledge Graphs to Construct Benchmarks for Measuring Semantic Similarity](https://arxiv.org/abs/2511.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Anomaly Detection in Brain MRI Using a Domain-Agnostic Deep Reinforcement Learning Approach](https://arxiv.org/abs/2508.01137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Set Pivot Learning: Redefining Generalized Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shift-Aware Calibration for Fine-Tuned CLIP: Leveraging Image-Text Alignment](https://arxiv.org/abs/2501.19060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Should Bias be Eliminated? A General Framework to Use Bias for OOD Generalization](https://arxiv.org/abs/2507.17001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple Mechanistic Explanations for Out-Of-Context Reasoning](https://arxiv.org/abs/2507.08218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](https://arxiv.org/abs/2505.07675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

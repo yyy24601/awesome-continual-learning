@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Eliciting Problem Specifications via Large Language Models](https://arxiv.org/abs/2405.12147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embracing Massive Medical Data](https://arxiv.org/abs/2407.04687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EndoPerfect: High-Accuracy Monocular Depth Estimation and 3D Reconstruction for Endoscopic Surgery via NeRF-Stereo Fusion](https://arxiv.org/abs/2410.04041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Aware UAV-Enabled Target Tracking: Online Optimization with Location Constraints](https://arxiv.org/abs/2407.12472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-efficient SNN Architecture using 3nm FinFET Multiport SRAM-based CIM with Online Learning](https://arxiv.org/abs/2410.09130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Students&#x27; Learning Process Through Self-Generated Tests](https://doi.org/10.1007/s10956-013-9447-7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Successor Representations for Task Generalization in Offline-to-Online Reinforcement Learning](https://arxiv.org/abs/2405.07223) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [On the price of exact truthfulness in incentive-compatible online learning with bandit feedback: A regret lower bound for WSU-UX](https://arxiv.org/abs/2404.05155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Regret of Coded Caching with Adversarial Requests](https://arxiv.org/abs/2409.12387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Resurgence of Recurrent Models for Long Sequences -- Survey and Research Opportunities in the Transformer Era](https://arxiv.org/abs/2402.08132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the stability of gradient descent with second order dynamics for time-varying cost functions](https://arxiv.org/abs/2405.13765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open Problem: Tight Bounds for Kernelized Multi-Armed Bandits with Bernoulli Rewards](https://arxiv.org/abs/2407.06321) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Control in Both Steady State and Transient Process with Unknown Disturbances](https://doi.org/10.1109/tac.2025.3596182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Gait Design for a Soft Quadruped Robot via Multi-fidelity Bayesian Optimization](https://arxiv.org/abs/2406.07065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Real-time Bidding Strategy For EV Aggregators in Wholesale Electricity Markets](https://arxiv.org/abs/2404.09460) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

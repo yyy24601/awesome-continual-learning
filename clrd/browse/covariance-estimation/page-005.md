@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The folded concave Laplacian spectral penalty learns block diagonal sparsity patterns with the strong oracle property](https://arxiv.org/abs/2107.03494) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Parameter-Level Performance of Covariance Matrix Conditioning in Cosmic Microwave Background Data Analyses](https://doi.org/10.1093/mnras/stac573) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbiased Statistical Estimation and Valid Confidence Intervals Under Differential Privacy](https://doi.org/10.5705/ss.202022.0276) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wild Bootstrap for Instrumental Variables Regressions with Weak and Few Clusters](https://arxiv.org/abs/2108.13707) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Bayesian Approach to Spherical Factor Analysis for Binary Data](https://arxiv.org/abs/2008.05109) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A functional-data approach to the Argo data](https://arxiv.org/abs/2006.05020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lepskiĭ-type stopping rule for the covariance estimation of multi-dimensional Lévy processes](https://arxiv.org/abs/2011.12697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Riemannian Framework for Low-Rank Structured Elliptical Models](https://arxiv.org/abs/2001.01141) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

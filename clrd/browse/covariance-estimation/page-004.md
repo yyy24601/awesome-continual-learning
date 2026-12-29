@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Structured Matrix Learning under Arbitrary Entrywise Dependence and Estimation of Markov Transition Kernel](https://arxiv.org/abs/2401.02520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Quadratic Optimization Bias Of Large Covariance Matrices](https://arxiv.org/abs/2410.03053) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [With random regressors, least squares inference is robust to correlated errors with unknown correlation structure](https://arxiv.org/abs/2410.05567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Noise Covariance Estimation under Colored Noise using Dynamic Expectation Maximization](https://arxiv.org/abs/2308.07797) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Data Fusion Method for Quantile Treatment Effects](https://arxiv.org/abs/2307.07918) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Almost sharp covariance and Wishart-type matrix estimation](https://arxiv.org/abs/2307.09190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of wall-modelled particle/mesh PDF methods for turbulent parietal flows](https://doi.org/10.1515/mcma-2023-2017) | 2023 | Monte Carlo Methods and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Parameter-Free Two-Bit Covariance Estimator with Improved Operator Norm Error Rate](https://arxiv.org/abs/2308.16059) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Test of Weak Separability for Spatially Stationary Functional Field](https://arxiv.org/abs/2111.03252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Atacama Cosmology Telescope: Detection of the Pairwise Kinematic Sunyaev-Zel&#x27;dovich Effect with SDSS DR15 Galaxies](https://doi.org/10.1103/physrevd.104.043502) | 2021 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Completion of Covariance Kernels](https://arxiv.org/abs/2107.07350) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The folded concave Laplacian spectral penalty learns block diagonal sparsity patterns with the strong oracle property](https://arxiv.org/abs/2107.03494) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Parameter-Level Performance of Covariance Matrix Conditioning in Cosmic Microwave Background Data Analyses](https://doi.org/10.1093/mnras/stac573) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Statistical Estimation and Valid Confidence Intervals Under Differential Privacy](https://doi.org/10.5705/ss.202022.0276) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wild Bootstrap for Instrumental Variables Regressions with Weak and Few Clusters](https://arxiv.org/abs/2108.13707) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Bayesian Approach to Spherical Factor Analysis for Binary Data](https://arxiv.org/abs/2008.05109) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

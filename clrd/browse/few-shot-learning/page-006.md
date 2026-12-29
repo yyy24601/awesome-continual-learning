@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Color as the Impetus: Transforming Few-Shot Learner](https://arxiv.org/abs/2507.22136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLoR-GAN: Continual Few-Shot Learning with Low-Rank Adaptation in Generative Adversarial Networks](https://arxiv.org/abs/2510.13869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complementary Learning Approach for Text Classification using Large Language Models](https://doi.org/10.2139/ssrn.5577090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence-calibrated covariate shift correction for few-shot classification in Vision-Language Models](https://arxiv.org/abs/2502.07847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MiMo-Audio: Audio Language Models are Few-Shot Learners](https://arxiv.org/abs/2512.23808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications](https://arxiv.org/abs/2504.06486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MixPro: Simple yet Effective Data Augmentation for Prompt-based Learning](https://doi.org/10.1007/s13042-025-02548-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

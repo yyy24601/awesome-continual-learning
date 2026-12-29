@@ -33,6 +33,7 @@
 | [GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design](https://arxiv.org/abs/2612.12519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIF: Locally Sound Geometric Information Flow Control for LLMs](https://arxiv.org/abs/2606.23277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global $H^2$ stability of hydrostatic equilibrium for the Boussinesq system on $\mathbb{T}^2$ with horizontal viscosity and vertical thermal diffusion](https://arxiv.org/abs/2612.00915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features](https://arxiv.org/abs/2612.43654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Good Sources or Good Matches: Disentangling Source Quality in Language Model Transfer](https://arxiv.org/abs/2612.21670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPO-V: Jailbreak Diffusion Vision Language Model by Global Probability Optimization](https://arxiv.org/abs/2605.07399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gray-Box Hallucination Detection in LLMs with Token Identities](https://arxiv.org/abs/2610.19996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,6 +112,7 @@
 | [Multi-Source Transfer Weighted Learning with Random Forest for Cross-Project Software Defect Prediction](https://doi.org/10.58482/ijeresm.v5i3.10) | 2026 | International Journal of Emerging Research in Engineering Science and Management | — | — | Metadata verified | metadata_api |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MUUNRiver-Bench: Diagnosing Relation-Dependent Music Retrieval with Multimodal Instructions](https://arxiv.org/abs/2609.16090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Narua-0: An Agentic-Native Model for Embodied Navigation](https://arxiv.org/abs/2612.42510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network geometry and transferability of hybrid geoid corrections for GNSS-derived physical heights: supporting data and analysis code](https://doi.org/10.5281/zenodo.25457264) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Network-Level Vehicle Delay Estimation at Heterogeneous Signalized Intersections](https://doi.org/10.1177/03611981261465426) | 2026 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Leak Away: How Pretrained Model Exposure Amplifies Jailbreak Risks in Finetuned LLMs](https://doi.org/10.1145/3830454.3832745) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -152,6 +154,7 @@
 | [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](https://arxiv.org/abs/2612.14277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Atomic-Resolution Electron Phase Imaging without Probe Calibration via Ptychography-Supervised Learning](https://arxiv.org/abs/2609.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Localisation of Dorsal Anatomical Regions on Dairy Cows in Commercial Rotary Parlours from RGB-D](https://arxiv.org/abs/2610.32174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recovering documented subsystem boundaries from flattened Simulink models: A benchmark of architectural granularity and resolution transfer](https://arxiv.org/abs/2612.36296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation](https://arxiv.org/abs/2612.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving](https://doi.org/10.22105/scfa.v3i4.116) | 2026 | Soft Computing Fusion with Applications | — | — | Metadata verified | metadata_api |
 | [Replication package for DMTO: task similarity and community partitioning for edge task offloading](https://doi.org/10.17632/9d6yvs9g5x) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
@@ -179,6 +182,7 @@
 | [Selective Transfer of RL Updates for Visual Reasoning](https://arxiv.org/abs/2610.08659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Refining Prompt Induction for Streaming Text-to-SQL](https://arxiv.org/abs/2611.00960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Representation Learning: From Spectral Foundation Models to Auroral Emission Spectra](https://arxiv.org/abs/2609.31206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Training with Confidence-Filtered Pseudo-Labels for Domain-Adapted Breast MRI Lesion Segmentation](https://arxiv.org/abs/2612.43027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Transferability of Generative Rate-Distortion-Perception Systems](https://arxiv.org/abs/2610.34697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sentinel-2 for Crop Yield Estimation: A Systematic Review](https://doi.org/10.1016/j.atech.2026.102405) | 2026 | Smart Agricultural Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +197,10 @@
 | [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets](https://arxiv.org/abs/2610.29025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Singleton Higson Coronas and Coarse Ends of Polish Groups](https://arxiv.org/abs/2612.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://arxiv.org/abs/2612.43538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
 | [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smart Agriculture and Food Security: A Narrative Review of AI and Precision Farming](https://doi.org/10.64803/cessmuds.v2.235) | 2026 | Proceedings of The International Conference on Computer Science Engineering Social Science and Multi-Disciplinary Studies | — | — | Metadata verified | metadata_api |
 | [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soil Thermal Conductivity in Permafrost Regions: A Review of Measurement Methods, Controlling Mechanisms, and Model Applications](https://doi.org/10.3390/land15122462) | 2026 | Land | — | — | Metadata verified | metadata_api |
 | [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
-| [SRS: From Detection to Secret Recovery in Image Steganalysis](https://arxiv.org/abs/2612.34498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition](https://arxiv.org/abs/2604.08761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems](https://arxiv.org/abs/2612.00358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

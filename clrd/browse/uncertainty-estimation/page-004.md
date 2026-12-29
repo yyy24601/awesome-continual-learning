@@ -166,6 +166,7 @@
 | [Context Distribution Restoration for Social Surveys: A Recoverability-Adaptive Transport Framework](https://arxiv.org/abs/2607.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-Time Probabilistic Correctors for Uncertainty-Aware Physics-Based Spacecraft Trajectory Forecasting](https://arxiv.org/abs/2606.21021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contraction Theory for Rendezvous and Proximity Operations](https://arxiv.org/abs/2611.39232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contractive Transformers for Three-Body Trajectory Optimization with Conformally Certified Predictions](https://arxiv.org/abs/2612.41818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ContraMap: Contrastive Uncertainty Mapping for Robot Environment Representation](https://arxiv.org/abs/2603.27632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Barrier--Value Functions under Partial Observability: Safety Guarantees via Conformal Prediction](https://arxiv.org/abs/2608.13819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](https://arxiv.org/abs/2609.27955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CUBF: a risk-aware framework for accurate pancreas and tumor segmentation](https://doi.org/10.1186/s12880-026-03185-3) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
-| [CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening](https://arxiv.org/abs/2601.02562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

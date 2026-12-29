@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explaining the Unexplained: Revealing Hidden Correlations for Better Interpretability](https://arxiv.org/abs/2412.01365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring new territory: Calibration-free decoding for c-VEP BCI](https://doi.org/10.3217/978-3-99161-014-4-057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

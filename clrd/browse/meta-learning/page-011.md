@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sequential Decision-Making for Inline Text Autocomplete](https://arxiv.org/abs/2403.15502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequential Recommendation on Temporal Proximities with Contrastive Learning and Self-Attention](https://arxiv.org/abs/2402.09784) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single Neuromorphic Memristor closely Emulates Multiple Synaptic Mechanisms for Energy Efficient Neural Networks](https://doi.org/10.1038/s41467-024-51093-3) | 2024 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SketchAnimator: Animate Sketch via Motion Customization of Text-to-Video Diffusion Models](https://doi.org/10.1109/vcip63160.2024.10849934) | 2024 | IEEE International Conference on Visual Communications and Image Processing (VCIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Solving the Clustering Reasoning Problems by Modeling a Deep-Learning-Based Probabilistic Model](https://arxiv.org/abs/2403.03173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOPHON: Non-Fine-Tunable Learning to Restrain Task Transferability For Pre-trained Models](https://doi.org/10.1109/sp54263.2024.00234) | 2024 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

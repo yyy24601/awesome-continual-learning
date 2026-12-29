@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sequential Reasoning in Ophthalmology using Large Language Models](https://arxiv.org/abs/2612.21321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SERA: Unsupervised domain adaptation via spectral-reference-guided feature recalibration and semantic–spectral target sample selection](https://doi.org/10.1016/j.dsp.2026.106645) | 2026 | Digital Signal Processing | — | — | Metadata verified | metadata_api |
+| [SerpentFlow: Generative Unpaired Domain Alignment via Shared-Structure Decomposition](https://arxiv.org/abs/2601.01979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Severity-Channel Conditioning: An Injection-Level Study for Consumer-Device Deblurring](https://arxiv.org/abs/2610.24599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions](https://arxiv.org/abs/2607.00369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S-GRPO: Unified Post-Training for Large Vision-Language Models](https://arxiv.org/abs/2604.16557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHAPE: Structure-aware Hierarchical Unsupervised Domain Adaptation with Plausibility Evaluation for Medical Image Segmentation](https://arxiv.org/abs/2603.21904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShobdoSetu: A Data-Centric Framework for Bengali Long-Form Speech Recognition and Speaker Diarization](https://arxiv.org/abs/2603.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sigma-Hunter: A Domain-Specific Language Model for Threat Hunting and Detection Engineering](https://doi.org/10.1109/milcom67113.2026.11819921) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sim2Real Diffusion: Leveraging Foundation Vision Language Models for Adaptive Automated Driving](https://doi.org/10.1109/lra.2025.3632723) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -24,6 +31,7 @@
 | [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SolarGPT-QA: A Domain-Adaptive Large Language Model for Educational Question Answering in Space Weather and Heliophysics](https://arxiv.org/abs/2601.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding](https://arxiv.org/abs/2612.04991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Free Adaptive Gaze Estimation by Uncertainty Reduction](https://doi.org/10.1109/cvpr52729.2023.02110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Free Domain Adaptation by Optimizing Batch-Wise Cosine Similarity](https://doi.org/10.5281/zenodo.17767092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation](https://arxiv.org/abs/2601.08375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Source-Free Domain Adaptation for Multi-Label Image Classification: A Framework, Baselines, and Benchmark](https://arxiv.org/abs/2611.21107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +143,7 @@
 | [Training a Student Expert via Semi-Supervised Foundation Model Distillation](https://arxiv.org/abs/2604.03841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Data Selection with Gradient Orthogonality for Efficient Domain Adaptation](https://arxiv.org/abs/2602.06359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Free BioNEL-RAG: Advancing Biomedical Entity Linking through Retrieval-Augmented Generation and Large Language Model](https://arxiv.org/abs/2610.14789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix](https://arxiv.org/abs/2612.41504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Prediction Method for person under WSN with Hierarchical Envelope Adversarial Domain Adaptation](https://arxiv.org/abs/2610.21132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transcriptomic Models for Immunotherapy Response Prediction Show Limited Cross-cohort Generalisability](https://arxiv.org/abs/2604.05478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Evidence Learning for Unsupervised Domain Adaptation in Bearing Fault Diagnosis Across Load and Speed Shifts](https://doi.org/10.3390/s26247977) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [U-TTT: Towards Generalizable PET Image Denoising via Test-Time Training](https://arxiv.org/abs/2606.11032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variance-reduced Domain Adaptation using Paired Sampling](https://arxiv.org/abs/2607.20367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Autoencoder-Based Latent Space Alignment for Weakly Supervised Domain Adaptation in Chest X-Ray Classification](https://doi.org/10.1109/smc63593.2026.11788319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Autoencoder Domain Adaptation for Cross-System Generalization in ML-Based SOP Monitoring](https://doi.org/10.1364/jocn.598996) | 2026 | Journal of Optical Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VBFDD-Agent for Electric Vehicle Battery Fault Detection and Diagnosis: Descriptive Text Modeling of Battery Digital Signals](https://arxiv.org/abs/2605.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions](https://arxiv.org/abs/2606.19627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation](https://arxiv.org/abs/2612.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViMedCSS: A Vietnamese Medical Code-Switching Speech Dataset &amp; Benchmark](https://doi.org/10.63317/58uwrquo3znb) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications](https://doi.org/10.1016/j.isprsjprs.2026.12.020) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | metadata_api |
-| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.6084/m9.figshare.35251911) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.1080/17538947.2026.2763207) | 2026 | International Journal of Digital Earth | — | — | Conflict | metadata_api |
-| [Vision-language classification of Torsades de Pointes risk from pseudo-coloured ECG images: do T-wave morphology and colour context help or hinder?](https://arxiv.org/abs/2611.01921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

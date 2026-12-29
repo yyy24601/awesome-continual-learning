@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-Shot Learning for Double-Shot Latte Art: Adapting Cobot Pouring Skills with Dynamic Movement Primitives](https://arxiv.org/abs/2610.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Learning from Demonstration of Contact-Rich Robotic Manipulation by Identifying Physical Interactions](https://arxiv.org/abs/2608.24741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P3T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models](https://arxiv.org/abs/2604.15703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PartImageNet++ Dataset: Enhancing Visual Models with High-Quality Part Annotations](https://arxiv.org/abs/2601.01454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [CLIP-SVD: Efficient and Interpretable Vision-Language Adaptation via Singular Values](https://arxiv.org/abs/2509.03740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code Refactoring with LLM: A Comprehensive Evaluation With Few-Shot Settings](https://arxiv.org/abs/2511.21788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code Summarization Beyond Function Level](https://arxiv.org/abs/2502.16704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Color as the Impetus: Transforming Few-Shot Learner](https://arxiv.org/abs/2507.22136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

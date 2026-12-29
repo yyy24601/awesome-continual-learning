@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VOLTA: The Surprising Ineffectiveness of Auxiliary Losses for Calibrated Deep Learning](https://arxiv.org/abs/2604.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VoxelDiffusionCut: Non-destructive Internal-part Extraction via Iterative Cutting and Structure Estimation](https://arxiv.org/abs/2603.00116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Walking Through Uncertainty: An Empirical Study of Uncertainty Estimation for Audio-Aware Large Language Models](https://arxiv.org/abs/2604.25591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WebCryptoAgent: Agentic Crypto Trading with Web Informatics](https://arxiv.org/abs/2601.04687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [webSME: An online tool to infer stellar parameters and abundances](https://doi.org/10.1051/0004-6361/202556435) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts](https://arxiv.org/abs/2605.02072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted Bayesian Conformal Prediction](https://arxiv.org/abs/2604.06464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains](https://arxiv.org/abs/2607.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +18,7 @@
 | [What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Aware Benchmark of Uncertainty and Feature-Space Detectors — Experimental Results and Reproducibility Materials](https://doi.org/10.6084/m9.figshare.35364391) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [What governs soil degradation of plant fibre composites? An explainable machine learning answer](https://doi.org/10.1016/j.matdes.2026.117887) | 2026 | Materials &amp; Design | — | — | Metadata verified | metadata_api |
 | [What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models](https://arxiv.org/abs/2605.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection](https://arxiv.org/abs/2612.41728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Can Learned Uncertainty Be Trusted? An Audit of Distributional Reinforcement Learning](https://arxiv.org/abs/2607.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes](https://doi.org/10.5281/zenodo.25652703) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Consensus Beat Voting? A Critical Analysis of Statistical Label Fusion in Medical Image Segmentation](https://arxiv.org/abs/2607.19402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,7 +35,8 @@
 | [When Should an Automated Admissions Classifier Abstain? Distribution-Free Uncertainty Quantification via Split Conformal Prediction](https://doi.org/10.5281/zenodo.25298651) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When should a plant be measured? Phenology-guided adaptive sensing for breeding](https://doi.org/10.3389/fpls.2026.2010862) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
 | [When Should LLMs Be Less Specific? Selective Abstraction for Reliable Long-Form Text Generation](https://arxiv.org/abs/2602.11908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set](https://arxiv.org/abs/2612.34865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set](https://arxiv.org/abs/2612.34865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction](https://arxiv.org/abs/2612.34865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra](https://arxiv.org/abs/2603.10950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering](https://doi.org/10.15607/rss.2026.xxii.142) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When to Answer and When to Defer: A Decision Framework for Reliable Code Predictions](https://doi.org/10.1145/3786582.3786845) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

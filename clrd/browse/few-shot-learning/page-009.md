@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://doi.org/10.1109/mipr62202.2024.00048) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Music auto-tagging in the long tail: A few-shot approach](https://arxiv.org/abs/2409.07730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Language Models are Few-shot Learners for Prognostic Prediction](https://arxiv.org/abs/2302.12692) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning More Discriminative Local Descriptors for Few-shot Learning](https://arxiv.org/abs/2305.08721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to detect an animal sound from five examples](https://doi.org/10.1016/j.ecoinf.2023.102258) | 2023 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

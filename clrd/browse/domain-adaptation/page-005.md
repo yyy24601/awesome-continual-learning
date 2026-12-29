@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation of Large Language Models for Polymer-Composite Additive Manufacturing Using Retrieval-Augmented Generation and Fine-Tuning](https://arxiv.org/abs/2605.12516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation of Mismatched Proximal Denoiser for Plug-and-Play Image Reconstruction](https://arxiv.org/abs/2607.14894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Neural Machine Translation within the Framework of the Integral Description of Speech Genres: Universalization vs Specification](https://doi.org/10.29025/2079-6021-2026-4-29-38) | 2026 | Current Issues in Philology and Pedagogical Linguistics | — | — | Metadata verified | metadata_api |
 | [Domain adaptation of Russian ModernBERT for long legal documents](https://arxiv.org/abs/2610.06715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of SAM 2.1 for Building-Component Segmentation in Image-Based 3D Reconstruction](https://arxiv.org/abs/2610.12786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +104,7 @@
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control](https://arxiv.org/abs/2606.28476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions](https://arxiv.org/abs/2612.42822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Family Dependence of Unlabeled Test-Time Adaptation and Single-Marginal Ceilings in Domain Shattering](https://doi.org/10.5281/zenodo.25631349) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Family Dependence of Unlabeled Test-Time Adaptation and Single-Marginal Ceilings in Domain Shattering](https://doi.org/10.5281/zenodo.25616459) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Fast and Efficient Bin Picking: Occlusion-Aware Vacuum Grasping and Active Learning for Sim-to-Real Domain Adaptation](https://doi.org/10.5445/ir/1000200896) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [HPC-LLM: Practical Domain Adaptation and Retrieval-Augmented Generation for HPC Support](https://arxiv.org/abs/2605.16347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HuatuoGPT-3: RL-Only Domain Adaptation from Base Models](https://arxiv.org/abs/2610.05966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HUKUKBERT: Domain-Specific Language Model for Turkish Law](https://doi.org/10.47852/bonviewjcllt620210346) | 2026 | Journal of Computational Law and Legal Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid quantum learning for imbalanced blood-cell classification: domain adaptation and classifier design](https://arxiv.org/abs/2611.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICM: Intra-class Mixing for Domain Adaptation in Adverse Weather](https://arxiv.org/abs/2609.27533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IDEAL: A Multimodal Domain Adaptation Framework for EEG-Eye Emotion Recognition](https://arxiv.org/abs/2609.39421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

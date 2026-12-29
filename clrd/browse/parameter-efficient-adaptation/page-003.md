@@ -134,6 +134,7 @@
 | [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Construction of Intelligent Assessment Models for English Learning Text Comprehension Powered by Large Language Models](https://doi.org/10.4018/ijdet.431149) | 2026 | International Journal of Distance Education Technologies | — | — | Metadata verified | metadata_api |
 | [Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection](https://arxiv.org/abs/2611.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Person Search with Extended Identity](https://arxiv.org/abs/2612.44197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Humanoid Motion Learning](https://arxiv.org/abs/2610.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual pretraining Prostate MRI ViT Encoder for task alignment](https://doi.org/10.1109/isbi61048.2026.11515320) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Convergent Stochastic Training of Multi-Headed Attention and Understanding LoRA](https://arxiv.org/abs/2605.07959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -165,6 +166,7 @@
 | [CT-CLIP Representations for Multimodal Lung Cancer Survival Prediction](https://arxiv.org/abs/2607.08503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Curriculum-DPO++: Direct Preference Optimization via Data and Model Curricula for Text-to-Image Generation](https://arxiv.org/abs/2602.13055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents](https://arxiv.org/abs/2612.42494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Guided LoRA: Matching Full Fine-Tuning in Function Space](https://arxiv.org/abs/2603.29824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem](https://doi.org/10.1145/3830454.3832588) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Customized Generative AI Agent for Transportation Engineering Practice: A Development and Continued Pre-training Guideline](https://arxiv.org/abs/2606.29014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,6 +177,7 @@
 | [Dante: An Open Source Model Pre-Training and Fine-Tuning Tool for the Dafne Federated Framework for Medical Image Segmentation](https://arxiv.org/abs/2605.03602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARC: Drum accompaniment generation with fine-grained rhythm control](https://arxiv.org/abs/2601.02357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARE: Diffusion Large Language Models Alignment and Reinforcement Executor](https://arxiv.org/abs/2604.04215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer](https://arxiv.org/abs/2612.42244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Free Privacy-Preserving for LLMs via Model Inversion and Selective Unlearning](https://arxiv.org/abs/2601.15595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dataset: Systematic Literature Review on LoRA and QLoRA in Compact Language Models (&lt;10B Parameters)](https://doi.org/10.5281/zenodo.25216907) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Synthesis and Parameter-Efficient Fine-Tuning for Low-Resource NMT: A Case Study on Q&#x27;eqchi&#x27; Mayan](https://doi.org/10.1007/978-3-032-37249-9_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,6 +187,7 @@
 | [DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning](https://arxiv.org/abs/2612.40394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models](https://arxiv.org/abs/2606.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeCoFlow: Structural Decomposition of Normalizing Flows for Continual Anomaly Detection](https://doi.org/10.1007/978-3-032-37092-1_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decompose to Restore: Factor-Specific Adaptation for Image Restoration under Composite Degradations](https://arxiv.org/abs/2612.42059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation](https://doi.org/10.1109/icws72778.2026.00118) | 2026 | IEEE International Conference on Web Services (ICWS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepTable: Structural Attention Biases and Tree Path Encoding for Hierarchical Table Understanding](https://arxiv.org/abs/2609.07707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Detecting Signs of Depression From Naturalistic Conversations With an AI Mental Health Chatbot: Bilingual Evaluation of the Sage-Risk Detection Model in MindForest (Preprint)](https://doi.org/10.2196/preprints.120328) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures](https://arxiv.org/abs/2611.16803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection of Illicit Content on Online Marketplaces using Large Language Models](https://doi.org/10.1109/icnlp69856.2026.11527538) | 2026 | 8th International Conference on Natural Language Processing (ICNLP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Developing an ESG-Oriented Large Language Model through ESG Practices](https://arxiv.org/abs/2603.20480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development and Evaluation of a YOLO–CLIP Hybrid AI Framework for Real-Time Fire and Fall Detection: Implications for Shipyard and Marine Industrial Safety Monitoring](https://doi.org/10.3390/jmse0004673451) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
-| [Development and Preliminary Evaluation of a Domain-Specific Large Language Model for Tuberculosis Care in South Africa](https://arxiv.org/abs/2604.19776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing](https://arxiv.org/abs/2606.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

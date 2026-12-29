@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Multi-Fidelity Learning of Properties for Energetic Materials](https://arxiv.org/abs/2408.14488) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Neural Networks for Pain Intensity Estimation using Electrocardiogram and Demographic Factors](https://doi.org/10.1007/978-3-031-37496-8_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Representation Learning for Mixed Integer Linear Programming](https://arxiv.org/abs/2412.14409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-View Multi-Task Modeling with Speech Foundation Models for Speech Forensic Tasks](https://arxiv.org/abs/2410.12947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nacala-Roof-Material: Drone Imagery for Roof Detection, Classification, and Segmentation to Support Mosquito-borne Disease Risk Assessment](https://arxiv.org/abs/2406.04949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-Task Learning with Multi-Query Transformer for Dense Prediction](https://arxiv.org/abs/2205.14354) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Meta Learning: learn how to adapt to unseen tasks](https://arxiv.org/abs/2210.06989) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillNet-NLU: A Sparsely Activated Model for General-Purpose Natural Language Understanding](https://arxiv.org/abs/2203.03312) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Edge-Efficient Dense Predictions with Synergistic Multi-Task Neural Architecture Search](https://arxiv.org/abs/2210.01384) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Representations: A Uniﬁed Look at Multiple Task and Domain Learning](https://arxiv.org/abs/2204.02744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

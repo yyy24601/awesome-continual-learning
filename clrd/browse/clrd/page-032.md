@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Pretraining-Finetuning Computational Framework for Material Homogenization](https://arxiv.org/abs/2404.07943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AquilaMoE: Efficient Training for MoE Models with Scale-Up and Scale-Out Strategies](https://arxiv.org/abs/2408.06567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Rapid Adapting and Continual Learning Spiking Neural Network Path Planning Algorithm for Mobile Robots](https://arxiv.org/abs/2404.15524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Arcee&#x27;s MergeKit: A Toolkit for Merging Large Language Models](https://arxiv.org/abs/2403.13257) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Arctic-SnowCoder: Demystifying High-Quality Data in Code Pretraining](https://arxiv.org/abs/2409.02326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A safety realignment framework via subspace-oriented model fusion for large language models](https://arxiv.org/abs/2405.09055) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +201,6 @@
 | [Data Augmentation for Continual RL via Adversarial Gradient Episodic Memory](https://arxiv.org/abs/2408.13452) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data-dependent and Oracle Bounds on Forgetting in Continual Learning](https://arxiv.org/abs/2406.09370) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data-Free Federated Class Incremental Learning with Diffusion-Based Generative Memory](https://arxiv.org/abs/2405.17457) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Data-Free Generative Replay for Class-Incremental Learning on Imbalanced Data](https://arxiv.org/abs/2406.09052) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Data-Incremental Continual Offline Reinforcement Learning](https://arxiv.org/abs/2404.12639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Data Stream Sampling with Fuzzy Task Boundaries and Noisy Labels](https://arxiv.org/abs/2404.04871) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

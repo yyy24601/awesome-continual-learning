@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ParamΔ for Direct Weight Mixing: Post-Train Large Language Model at Zero Cost](https://arxiv.org/abs/2504.21023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatientDx: Merging Large Language Models for Protecting Data-Privacy in Healthcare](https://arxiv.org/abs/2504.17360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personality Vector: Modulating Personality of Large Language Models by Model Merging](https://arxiv.org/abs/2509.19727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Language Models via Privacy-Preserving Evolutionary Model Merging](https://arxiv.org/abs/2503.18008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phantom-Insight: Adaptive Multi-cue Fusion for Video Camouflaged Object Detection with Multimodal LLM](https://arxiv.org/abs/2509.06422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PLaMo 2 Technical Report](https://arxiv.org/abs/2509.04897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Position: Pause Recycling LoRAs and Prioritize Mechanisms to Uncover Limits and Effectiveness](https://arxiv.org/abs/2506.13479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Task Performance with Context-aware Scaling Laws](https://arxiv.org/abs/2510.14919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSO-Merging: Merging Models Based on Particle Swarm Optimization](https://arxiv.org/abs/2508.19839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Sparse Expert Merging and Bit-packed inference](https://arxiv.org/abs/2511.04805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Mitigating Social Biases in Language Models through Unlearning](https://arxiv.org/abs/2406.13551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Training Imbalance in LLM Fine-Tuning via Selective Parameter Merging](https://arxiv.org/abs/2410.03743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mix Data or Merge Models? Optimizing for Diverse Multi-Task Learning](https://arxiv.org/abs/2410.10801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture of Latent Experts Using Tensor Products](https://arxiv.org/abs/2405.16671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture of LoRA Experts](https://arxiv.org/abs/2404.13628) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MoD: A Distribution-Based Approach for Merging Large Language Models](https://arxiv.org/abs/2411.00406) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Composition for Multimodal Large Language Models](https://arxiv.org/abs/2402.12750) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Extrapolation Expedites Alignment](https://arxiv.org/abs/2404.16792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Model-GLUE: Democratized LLM Scaling for A Large Model Zoo in the Wild](https://arxiv.org/abs/2410.05357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Merging and Safety Alignment: One Bad Model Spoils the Bunch](https://arxiv.org/abs/2406.14563) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

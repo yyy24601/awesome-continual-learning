@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review](https://arxiv.org/abs/2103.06268) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curse or Redemption? How Data Heterogeneity Affects the Robustness of Federated Learning](https://arxiv.org/abs/2102.00655) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Federated Knowledge Graphs Embedding](https://doi.org/10.1145/3459637.3482252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Dynabench: Rethinking Benchmarking in NLP](https://arxiv.org/abs/2104.14337) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Device Scheduling with Multi-Job Federated Learning](https://arxiv.org/abs/2112.05928) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emerging Trends in Federated Learning: From Model Fusion to Federated X Learning](https://doi.org/10.1007/s13042-024-02119-1) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FairFed: Enabling Group Fairness in Federated Learning](https://arxiv.org/abs/2110.00857) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fed2: Feature-Aligned Federated Learning](https://arxiv.org/abs/2111.14248) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedBABU: Towards Enhanced Representation for Federated Image Classification](https://arxiv.org/abs/2106.06042) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedChain: Chained Algorithms for Near-Optimal Communication Cost in Federated Learning](https://arxiv.org/abs/2108.06869) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Deep AUC Maximization for Heterogeneous Data with a Constant Communication Complexity](https://arxiv.org/abs/2102.04635) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Federated Visual Classification with Real-World Data Distribution](https://arxiv.org/abs/2003.08082) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federating Recommendations Using Differentially Private Prototypes](https://arxiv.org/abs/2003.00602) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedFMC: Sequential Efficient Federated Learning on Non-iid Data](https://arxiv.org/abs/2006.10937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedLoc: Federated Learning Framework for Data-Driven Cooperative Localization and Location Data Processing](https://arxiv.org/abs/2003.03697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedMAX: Mitigating Activation Divergence for Accurate and Communication-Efficient Federated Learning](https://arxiv.org/abs/2004.03657) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedML: A Research Library and Benchmark for Federated Machine Learning](https://arxiv.org/abs/2007.13518) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedNER: Privacy-preserving Medical Named Entity Recognition with Federated Learning](https://arxiv.org/abs/2003.09288) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedPD: A Federated Learning Framework with Optimal Rates and Adaptivity to Non-IID Data](https://doi.org/10.1109/tsp.2021.3115952) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedSel: Federated SGD under Local Differential Privacy with Top-k Dimension Selection](https://arxiv.org/abs/2003.10637) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [FedVision: An Online Visual Object Detection Platform Powered by Federated Learning](https://arxiv.org/abs/2001.06202) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLAME: Differentially Private Federated Learning in the Shuffle Model](https://arxiv.org/abs/2009.08063) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLeet: Online Federated Learning via Staleness Awareness and Performance Prediction](https://doi.org/10.1145/3423211.3425685) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -129,6 +129,7 @@
 | [Distributed online learning with growing dimensions for stochastic large regression](https://arxiv.org/abs/2610.39197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally Robust Listwise Preference Optimization](https://arxiv.org/abs/2607.01715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Sequential Prediction with Abstentions](https://arxiv.org/abs/2602.17918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DM1-Flash: Towards Dexterous Intelligence](https://arxiv.org/abs/2612.44337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference](https://arxiv.org/abs/2611.30825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dora and Dave: Learning to Synthesize Verified Broadcast Algorithms](https://arxiv.org/abs/2611.39410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DR2-MPPI: Distributionally Robust Risk-Aware Model Predictive Path Integral Control](https://arxiv.org/abs/2611.37322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [FBSDiff++: Improved Frequency Band Substitution of Diffusion Features for Efficient and Highly Controllable Text-Driven Image-to-Image Translation](https://arxiv.org/abs/2601.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FENOMENOLOGI PENGALAMAN MAHASISWA PENDIDIKAN EKONOMI UNESA MENGHADAPI PROBLEMATIKA DALAM PEMBELAJARAN DARING](https://doi.org/10.51878/learning.v7i1.18137) | 2026 | LEARNING: Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran | — | — | Metadata verified | metadata_api |

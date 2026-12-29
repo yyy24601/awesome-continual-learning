@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fractional-Order Federated Learning](https://doi.org/10.1109/tai.2026.3666843) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fractional Order Federated Learning for Battery Electric Vehicle Energy Consumption Modeling](https://arxiv.org/abs/2602.12567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FRIEND: Federated Learning for Joint Optimization of multi-RIS Configuration and Eavesdropper Intelligent Detection in B5G Networks](https://doi.org/10.1109/icin69025.2026.11481830) | 2026 | 29th Conference on Innovation in Clouds, Internet and Networks (ICIN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From AI to Federated Learning Intelligent Algorithms, Engineering Applications, and Emerging Trends Intelligent Learning, Resource-Efficient Systems, and Emerging Engineering Applications](https://doi.org/10.13140/rg.2.2.14454.84808) | 2026 | Unknown | — | — | Metadata verified | — |
@@ -183,6 +187,7 @@
 | [Local Layer-wise Differential Privacy in Federated Learning](https://arxiv.org/abs/2601.01737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Updates in Distributed Optimization: Provable Acceleration and Topology Effects](https://doi.org/10.1109/tcns.2026.3727542) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoDAdaC: a unified local training-based decentralized framework with adaptive gradients and compressed communication](https://arxiv.org/abs/2604.09970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Run Covariance in Federated Learning: Quadratic Invariance, Singular Limits, and Higher-Order Nonlinear Corrections](https://arxiv.org/abs/2612.42841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOSCAR-SGD: Local SGD with Communication-Computation Overlap and Delay-Corrected Sparse Model Averaging](https://arxiv.org/abs/2605.20866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss Gap Parity for Fairness in Heterogeneous Federated Learning](https://arxiv.org/abs/2603.29818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss Landscape Poisoning: Targeted Extraction of Unseen Training Data from LLMs](https://doi.org/10.6084/m9.figshare.35324422.v1) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEDfl Getting Started PoC: Federated Learning Dataset for Hospital One-Year Mortality Prediction](https://doi.org/10.5281/zenodo.25659721) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [MedFL-Stress: A Systematic Robustness Evaluation of Federated Brain Tumor Segmentation under Cross-Hospital MRI Appearance Shift](https://arxiv.org/abs/2605.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MedMix: Specialization-Consistent Federated Sparse MoEs under Modality Heterogeneity](https://arxiv.org/abs/2608.13911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Med-MMFL: A Multimodal Federated Learning Benchmark in Healthcare](https://arxiv.org/abs/2602.04416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEMOA: Massive Mixtures of Online Agents via Mean-Field Decentralized Nash Equilibria](https://arxiv.org/abs/2605.05492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation](https://doi.org/10.2139/ssrn.7129255) | 2026 | SSRN Electronic Journal | — | — | Metadata verified | metadata_api |
-| [MineGrad: Gradient Inversion Attacks on LoRA Fine-Tuning](https://arxiv.org/abs/2608.01521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

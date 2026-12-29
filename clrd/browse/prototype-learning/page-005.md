@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparse Prototype Network for Explainable Pedestrian Behavior Prediction](https://doi.org/10.1109/lra.2025.3550728) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SP-Mamba: Spatial-Perception State Space Model for Unsupervised Medical Anomaly Detection](https://doi.org/10.1145/3746027.3755641) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSAM: Self-Supervised Association Modeling for Test-Time Adaption](https://arxiv.org/abs/2506.00513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation](https://arxiv.org/abs/2510.10719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Unicom: Universal and Compact Representation Learning for Image Retrieval](https://arxiv.org/abs/2304.05884) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Prototype Adapter for Vision-Language Models](https://arxiv.org/abs/2308.11507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Learnable Physics for Real-Time Exercise Form Recommendations](https://doi.org/10.1145/3604915.3608816) | 2023 | Proceedings of the 17th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [When can Regression-Adjusted Control Variates Help? Rare Events, Sobolev Embedding and Minimax Optimality](https://arxiv.org/abs/2305.16527) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

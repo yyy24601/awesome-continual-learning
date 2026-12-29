@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Surprising Effectiveness of Masking Updates in Adaptive Optimizers](https://arxiv.org/abs/2602.15322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Structural Non-Preservation of Epistemic Behaviour under Policy Transformation](https://arxiv.org/abs/2602.21424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM](https://doi.org/10.1145/3770743.3804259) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Open-MOPD: Diagnosing and Fixing Capability Imbalance in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2608.19098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Control Suggestion for Congestion on Freeways using Data Assimilation of Distributed Fiber-Optic Sensing](https://arxiv.org/abs/2604.26017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal design and performance analysis of a magnetorheological damper with variable stiffness capability](https://doi.org/10.1080/15397734.2026.2781440) | 2026 | Mechanics Based Design of Structures and Machines | — | — | Metadata verified | metadata_api |
 | [Optimal Design for Generalized Progressive Hybrid Censored Data via Constrained, Unconstrained, Compound, and Minimax Optimization](https://arxiv.org/abs/2607.14926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,6 +150,7 @@
 | [SkillMOO: Multi-Objective Optimization of Agent Skills for Software Engineering](https://doi.org/10.1145/3832783.3834550) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SLAM-AGS: Slide-Label Aware Multi-Task Pretraining Using Adaptive Gradient Surgery in Computational Cytology](https://doi.org/10.1109/isbi61048.2026.11515859) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SliMOO: Interpretable Multi-Objective Evolutionary Search for LLM Depth Pruning](https://arxiv.org/abs/2610.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2601.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMR: Scheduler with Multi-Channel Map-Encoded Reinforcement Learning for Radio Telescopes](https://doi.org/10.3847/1538-3881/ae7c6a) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills](https://arxiv.org/abs/2606.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +203,4 @@
 | [The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery](https://arxiv.org/abs/2604.14176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THE LOJJY THEORY A New Interpretation of Unresolved Particle Physics Phenomena](https://doi.org/10.5281/zenodo.25020427) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization](https://arxiv.org/abs/2602.11126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](https://arxiv.org/abs/2601.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermodynamic and environmental assessment, local-to-global sensitivity analysis, and multi-objective optimization of a green hydrogen steelmaking system based on solid oxide electrolysis cells](https://doi.org/10.1016/j.fuel.2026.139505) | 2026 | Fuel | — | — | Metadata verified | metadata_api |
-| [Thermomechanical performance prediction and multi-task optimization of organic working fluid aerostatic thrust bearings based on deep learning](https://doi.org/10.1016/j.icheatmasstransfer.2026.113162) | 2026 | International Communications in Heat and Mass Transfer | — | — | Metadata verified | metadata_api |
-| [The Road Taken: The Role of Optimizers at the Edge of Stability](https://arxiv.org/abs/2608.18415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Three Axes of Success: A Three-Dimensional Framework for Career Decision-Making](https://arxiv.org/abs/2601.17023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Think When Needed: Adaptive Reasoning-Driven Multimodal Embeddings with a Dual-LoRA Architecture](https://arxiv.org/abs/2605.14448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TIDE: Time-Decoupled Iterative On-Policy Distillation for Aesthetics and Realism in Text-to-Image Generation](https://arxiv.org/abs/2612.06998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Timescale-aware surrogate-assisted multi-objective optimization of battery cell design for energy density, fast charging, and degradation](https://doi.org/10.1016/j.apenergy.2026.129413) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
+| [Theory of Evolutionary Computation: What, Why, and Where To](https://arxiv.org/abs/2612.44453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

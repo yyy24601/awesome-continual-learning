@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CataractSurg-80K: Knowledge-Driven Benchmarking for Structured Reasoning in Ophthalmic Surgery Planning](https://arxiv.org/abs/2508.20014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CATCH: A Modular Cross-domain Adaptive Template with Hook](https://arxiv.org/abs/2510.26582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning](https://arxiv.org/abs/2508.07871) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CATS: Mitigating Correlation Shift for Multivariate Time Series Classification](https://arxiv.org/abs/2504.04283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal-Disentangled Graph Neural Networks for Unsupervised Cross-Domain Fault Diagnosis Under Variable Operating Conditions](https://doi.org/10.1109/jsen.2025.3646738) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | metadata_api |
+| [Causal Inference as Distribution Adaptation: Optimizing ATE Risk under Propensity Uncertainty](https://arxiv.org/abs/2512.18083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Inference Isn&#x27;t Special: Why It&#x27;s Just Another Prediction Problem](https://arxiv.org/abs/2504.04320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certainty and Uncertainty Guided Active Domain Adaptation](https://arxiv.org/abs/2505.19421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CFD-copilot: leveraging domain-adapted large language model and model context protocol to enhance simulation automation](https://arxiv.org/abs/2512.07917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFL: On the Use of Characteristic Function Loss for Domain Alignment in Machine Learning](https://arxiv.org/abs/2511.02148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Challenging DINOv3 Foundation Model under Low Inter-Class Variability: A Case Study on Fetal Brain Ultrasound](https://arxiv.org/abs/2511.01915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Charting the Future of Scholarly Knowledge with AI: A Community Perspective](https://arxiv.org/abs/2509.02581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Dual-Region Augmentation for Reduced Reliance on Large Amounts of Labeled Data](https://doi.org/10.1117/12.3058627) | 2025 | Synthetic Data for Artificial Intelligence and Machine Learning: Tools, Techniques, and Applications III | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Domain Adaptation of Multimodal Embeddings using Constrastive Learning](https://arxiv.org/abs/2502.02048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Domain-adaptive Continual Pretraining for the Process Industry in the German Language](https://arxiv.org/abs/2504.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Domain Generalization in Wireless Networks with Scarce Multi-Modal Data](https://arxiv.org/abs/2510.04359) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Inference under Label Shift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2508.17780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EfficientXpert: Efficient Domain Adaptation for Large Language Models via Propagation-Aware Pruning](https://arxiv.org/abs/2511.19935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EGFormer: Towards Efficient and Generalizable Multimodal Semantic Segmentation](https://arxiv.org/abs/2505.14014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoCross: Benchmarking Multimodal Large Language Models for Cross-Domain Egocentric Video Question Answering](https://arxiv.org/abs/2508.10729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EHR-R1: A Reasoning-Enhanced Foundational Language Model for Electronic Health Record Analysis](https://arxiv.org/abs/2510.25628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ElimPCL: Eliminating Noise Accumulation with Progressive Curriculum Labeling for Source-Free Domain Adaptation](https://arxiv.org/abs/2503.23712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark](https://arxiv.org/abs/2512.01495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

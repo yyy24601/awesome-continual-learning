@@ -66,7 +66,8 @@
 | [Learning to control inexact Benders decomposition via reinforcement learning](https://doi.org/10.1016/j.compchemeng.2025.109461) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Infer: Statistical Inference through Meta Learning](https://arxiv.org/abs/2611.33742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Investigate in the Experiment Age: Student-Led Research and Translator Education](https://doi.org/10.29110/soylemdergi.2051841) | 2026 | SÖYLEM Filoloji Dergisi | — | — | Metadata verified | metadata_api |
+| [Learning to Investigate in the Experiment Age: Student-Led Research and Translator Education](https://doi.org/10.29110/soylemdergi.2051841) | 2026 | SÖYLEM Filoloji Dergisi | — | — | Conflict | metadata_api |
+| [Learning to Investigate in the Experiment Age: Student-Led Research on AI in Translator Education](https://doi.org/10.29110/soylemdergi.2051841) | 2026 | SÖYLEM Filoloji Dergisi | — | — | Conflict | metadata_api |
 | [Learning to Learn a Language](https://arxiv.org/abs/2610.05879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Learn from AI Incidents: The Case for Systematic Incident Learning](https://doi.org/10.5281/zenodo.25416397) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -190,6 +191,7 @@
 | [Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming](https://arxiv.org/abs/2612.07912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Spectrum Sharing](https://arxiv.org/abs/2610.04802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Granular Attention-Driven Reinforcement Learning Framework for Web Intelligent Enhancement Systems](https://doi.org/10.1109/iciics67880.2026.11483386) | 2026 | 3rd International Conference on Integrated Intelligence and Communication Systems (ICIICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal reasoning for broadly neutralizing antibody discovery from label-free human B cell repertoires across virus families](https://arxiv.org/abs/2610.03160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Urban Tree Detection from Satellite and Street-Level Imagery via Annotation-Efficient Deep Learning Strategies](https://arxiv.org/abs/2604.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-stained renal histopathology image segmentation via meta-learning with guided collaborative distillation](https://doi.org/10.1016/j.bspc.2026.112044) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Neural Field Tokenizations with Hierarchy and Spatial Locality Priors](https://arxiv.org/abs/2606.08204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Operator Processes for Probabilistic Operator Learning under Partial Observations](https://arxiv.org/abs/2606.22946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Operators for Multi-Task Control and Adaptation](https://arxiv.org/abs/2604.03449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Subspace Reallocation: Continual Learning as Retrieval-Based Subspace Memory Management](https://arxiv.org/abs/2606.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Newton-Based Methods for Bilevel Optimization Beyond Lower-Level Strong Convexity](https://arxiv.org/abs/2610.26839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

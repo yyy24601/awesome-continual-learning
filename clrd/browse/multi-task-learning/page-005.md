@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Catheter Detection and Segmentation in X-ray Images via Multi-task Learning](https://arxiv.org/abs/2503.02717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal-Inspired Multitask Learning for Video-Based Human Pose Estimation](https://arxiv.org/abs/2501.14356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterization of Transfer Using Multi-task Learning Curves](https://arxiv.org/abs/2512.24866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chunk Knowledge Generation Model for Enhanced Information Retrieval: A Multi-task Learning Approach](https://arxiv.org/abs/2509.15658) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Citation Recommendation based on Argumentative Zoning of User Queries](https://doi.org/10.1016/j.joi.2024.101607) | 2025 | Journal of Informetrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation](https://arxiv.org/abs/2508.05186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning with Preserving for Continual Multitask Learning](https://arxiv.org/abs/2511.11676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Large Language Models for enzymatic reaction prediction and characterization](https://arxiv.org/abs/2505.05616) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging LLM for Stuttering Speech: A Unified Architecture Bridging Recognition and Event Detection](https://arxiv.org/abs/2505.22005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Multi-Task Learning for Multi-Label Power System Security Assessment](https://arxiv.org/abs/2505.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

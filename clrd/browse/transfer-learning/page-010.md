@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Image Restoration for Video Surveillance: A Real-Time Approach](https://doi.org/10.63075/2jepm102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Multi-Fidelity Reinforcement Learning for Variance Reduction in Engineering Design Optimization](https://arxiv.org/abs/2503.18229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Physics-informed Neural Networks: A Survey](https://arxiv.org/abs/2503.18181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Target Localization under Uncertainty using Multi-Agent Deep Reinforcement Learning with Knowledge Transfer](https://doi.org/10.1016/j.iot.2024.101447) | 2025 | Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Deep Learning Pipeline for Large Earthquake Analysis using High-Rate Global Navigation Satellite System Data](https://doi.org/10.1007/s12145-025-02023-4) | 2025 | Earth Science Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Admittance Identification of Grid-Forming Inverters Using Time and Frequency-Domain Techniques](https://doi.org/10.1109/powertech59965.2025.11180468) | 2025 | IEEE Kiel PowerTech | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advanced Clustering Framework for Semiconductor Image Analytics Integrating Deep TDA with Self-Supervised and Transfer Learning Techniques](https://arxiv.org/abs/2505.03848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancements in Medical Image Classification through Fine-Tuning Natural Domain Foundation Models](https://doi.org/10.1109/icip55913.2025.11084641) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Emergence of Transfer Learning towards Specific Identification of Alzheimer&#x27;s Disease A Prospective Approach](https://doi.org/10.1109/ieeeconf64992.2025.10962879) | 2025 | AI-Driven Smart Healthcare for Society 5.0 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Empowering Agricultural Insights: RiceLeafBD -- A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique](https://arxiv.org/abs/2501.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Based Pseudo-Label Refining for Source-free Domain Adaptation](https://doi.org/10.1016/j.patrec.2025.04.004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Based Transfer for Reinforcement Learning](https://arxiv.org/abs/2506.16590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy Consumption Reduction for UAV Trajectory Training : A Transfer Learning Approach](https://arxiv.org/abs/2501.11243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhance Exploration in Safe Reinforcement Learning with Contrastive Representation Learning](https://doi.org/10.1007/978-981-96-5887-9_1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing ALS Progression Tracking with Semi-Supervised ALSFRS-R Scores Estimated from Ambient Home Health Monitoring](https://arxiv.org/abs/2507.09460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

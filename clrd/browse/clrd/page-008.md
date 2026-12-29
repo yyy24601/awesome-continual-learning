@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Probing representation forgetting in supervised and unsupervised continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Davari_Probing_Representation_Forgetting_in_Supervised_and_Unsupervised_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Proving Theorems using Incremental Learning and Hindsight Experience Replay](https://proceedings.mlr.press/v162/aygun22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [R-DFCIL: Relation-Guided Representation Learning for Data-Free Class Incremental Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3118_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Representation Compensation Networks for Continual Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2022/html/Zhang_Representation_Compensation_Networks_for_Continual_Semantic_Segmentation_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -28,8 +27,6 @@
 | [vCLIMB: A Novel Video Class Incremental Learning Benchmark](https://openaccess.thecvf.com/content/CVPR2022/html/Villa_vCLIMB_A_Novel_Video_Class_Incremental_Learning_Benchmark_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Balancing between Forgetting and Acquisition in Incremental Subpopulation Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3551_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual learning via sequential function-space variational inference](https://proceedings.mlr.press/v162/rudner22a.html) | 2022 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Few-Shot Class-Incremental Learning for Named Entity Recognition](https://aclanthology.org/2022.acl-long.43/) | 2022 | ACL | A | A&#42; | Candidate | curated_label |
-| [Few-Shot Incremental Learning for Label-to-Image Translation](https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Few-Shot_Incremental_Learning_for_Label-to-Image_Translation_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Forget-free continual learning with winning subnetworks](https://arxiv.org/abs/2303.14962) | 2022 | ICML | A | A&#42; | Conflict | curated_label |
 | [&#96;FOSTER&#96;: Feature Boosting and Compression for Class-incremental Learning. ECCV 2022](https://arxiv.org/abs/2204.04662) | 2022 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Helpful or harmful: Intertask association in continual learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5666_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -204,3 +201,6 @@
 | [Continual Model-Based Reinforcement Learning with Hypernetworks](https://arxiv.org/abs/2009.11997) | 2020 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://doi.org/10.18653/v1/2020.acl-main.573) | 2020 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Continuous Adaptation for Interactive Object Segmentation by Learning from Corrections](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2599_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continuous Meta-Learning without Tasks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/cc3f5463bc4d26bc38eadc8bcffbc654-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Coresets via bilevel optimization for continual learning and streaming](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aa2a77371374094fe9e0bc1de3f94ed9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dark experience for general continual learning: a strong, simple baseline](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b704ea2c39778f07c617f6b7ce480e9e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

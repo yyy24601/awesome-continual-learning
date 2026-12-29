@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [arXiv 2 Apr 2019](https://arxiv.org/abs/1904.01308) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2 Dec 2018](https://arxiv.org/abs/1812.00479) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 30 Dec 2018](https://arxiv.org/abs/1812.11478) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 30 Jan 2019](https://arxiv.org/abs/1901.10654) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 30 May 2019](https://arxiv.org/abs/1905.13331) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 30 Nov 2018](https://arxiv.org/abs/1811.12751) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 3 Jun 2019](https://arxiv.org/abs/1906.00684) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 4 Jun 2018](https://arxiv.org/abs/1806.01376) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 5 Dec 2024](https://arxiv.org/abs/2412.04073) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 6 Jul 2018](https://arxiv.org/abs/1807.02552) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 8 June 2020](https://arxiv.org/abs/2006.04323) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv on 19 May 2019](https://arxiv.org/abs/1905.07720) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

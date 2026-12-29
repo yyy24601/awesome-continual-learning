@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [In-Context Reinforcement Learning From Suboptimal Historical Data](https://proceedings.mlr.press/v267/dong25d.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Memory-Enhanced Improvement Heuristics for Flexible Job Shop Scheduling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/77629f2df5ef97ad967157c69cd8af7b-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Mixing Expert Knowledge: Bring Human Thoughts Back To the Game of Go](https://proceedings.neurips.cc/paper_files/paper/2025/hash/87e4f12ba93d03011deb2a9d15535045-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Near-Optimal Sample Complexity for Online Constrained MDPs](https://proceedings.neurips.cc/paper_files/paper/2025/hash/445500190fe42e9f58f65199d2bd70d1-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -151,6 +152,7 @@
 | [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A COUNTERFACTUAL MATHEMATICAL FRAMEWORK FOR QUANTIFYING DECISION CONSISTENCY, TASK COORDINATION, AND RELIABILITY IN MULTI-AGENT ARTIFICIAL INTELLIGENCE SYSTEMS](https://doi.org/10.5281/zenodo.25202151) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Acquiring Human-Like Data-Efficient Mechanics Prediction from Deep Reinforcement Learning](https://doi.org/10.1016/j.jmps.2026.106897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone](https://arxiv.org/abs/2612.12016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action-Graph Policies: Learning Action Co-dependencies in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.17009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations](https://arxiv.org/abs/2611.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action Shapley: A Training Data Selection Metric for World Model in Reinforcement Learning](https://arxiv.org/abs/2601.10905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,6 +187,7 @@
 | [Adaptive Reinforcement Learning for Energy-Neutral Sleep Scheduling in Harvesting Sensor Networks](https://doi.org/10.36548/jsws.2026.4.007) | 2026 | IRO Journal on Sustainable Wireless Systems | — | — | Metadata verified | metadata_api |
 | [Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System](https://arxiv.org/abs/2602.07308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Scheduling: A Reinforcement Learning Whittle Index Approach for Wireless Sensor Networks](https://doi.org/10.1109/access.2026.3673220) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods](https://arxiv.org/abs/2612.12362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Uncertainty-Aware Tree Search for Robust Reasoning](https://arxiv.org/abs/2602.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Value Decomposition: Coordinating a Varying Number of Agents in Urban Systems](https://arxiv.org/abs/2602.13309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation](https://arxiv.org/abs/2602.14363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A DQN-based model for intelligent network selection in heterogeneous wireless systems](https://arxiv.org/abs/2601.04978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Manufacturing with Renewable and Bio-based Materials: AI/ML workflows and Process Optimization](https://arxiv.org/abs/2601.10382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey](https://arxiv.org/abs/2601.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advances in GRPO for Generation Models: A Survey](https://arxiv.org/abs/2603.06623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing Medical Imaging and AI: The Siemens Healthineers AI Center and FAU Partnership](https://doi.org/10.1007/978-3-032-43539-2_17) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |

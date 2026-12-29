@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Foundational Models for Dynamical System Reconstruction: Hierarchical Meta-Learning via Mixture of Experts](https://arxiv.org/abs/2502.05335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2025 | Chemical Engineering Research and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Multimodal Active Learning: Efficient Learning with Limited Paired Data](https://arxiv.org/abs/2510.03247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Neurocognitive-Inspired Intelligence: From AI&#x27;s Structural Mimicry to Human-Like Functional Cognition](https://arxiv.org/abs/2510.13826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations](https://arxiv.org/abs/2511.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Secure Federated Learning Approaches to Diagnosing COVID-19](https://arxiv.org/abs/2401.12438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised New Activity Detection in Sensor-based Smart Environments](https://arxiv.org/abs/2401.10288) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-adaptive Synergetic Two-way Pseudoinverse Learning System](https://arxiv.org/abs/2406.18931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Decision-Making for Inline Text Autocomplete](https://arxiv.org/abs/2403.15502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Recommendation on Temporal Proximities with Contrastive Learning and Self-Attention](https://arxiv.org/abs/2402.09784) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single Neuromorphic Memristor closely Emulates Multiple Synaptic Mechanisms for Energy Efficient Neural Networks](https://doi.org/10.1038/s41467-024-51093-3) | 2024 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

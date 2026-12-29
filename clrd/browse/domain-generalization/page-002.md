@@ -158,6 +158,7 @@
 | [A General Bézier Tree Encoding Counterfactual Framework for Retinal-Vessel-Mediated Disease Analysis](https://arxiv.org/abs/2605.13015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AIs Are the Missing Paradigm for Out-of-Distribution Generalization in Foundation Models](https://arxiv.org/abs/2605.06522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Green potential flow for harmonic maps and geodesic bubble trees](https://arxiv.org/abs/2612.45290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgrI Challenge: A Data-Centric AI Competition for Cross-Team Validation in Agricultural Vision](https://arxiv.org/abs/2603.07356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agri-R1: Agricultural Reasoning for Disease Diagnosis via Automated-Synthesis and Reinforcement Learning](https://arxiv.org/abs/2601.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Spatial–Frequency Learning Framework for Medical Deepfake Detection](https://doi.org/10.25258/ijddt.16.79s.55) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [A Self-supervised Temporal Deep Learning Framework with Diffusion-based Rebalancing and Causal Explainability for Student Performance Prediction in Learning Analytics](https://doi.org/10.22266/ijies2026.1130.68) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

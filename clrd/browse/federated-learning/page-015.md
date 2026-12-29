@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Provable Reduction in Communication Rounds for Non-Smooth Convex Federated Learning](https://arxiv.org/abs/2503.21627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QFAL: Quantum Federated Adversarial Learning](https://arxiv.org/abs/2502.21171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QFed: Parameter-Compact Quantum-Classical Federated Learning](https://doi.org/10.1109/mecom67453.2025.11439468) | 2025 | IEEE Middle East Conference on Communications and Networking (MECOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QualBench: Benchmarking Chinese LLMs with Localized Professional Qualifications for Vertical Domain Evaluation](https://arxiv.org/abs/2505.05225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized Analog Beamforming Enabled Multi-task Federated Learning Over-the-air](https://arxiv.org/abs/2503.17649) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Evolutionary Neural Networks for Multi-Agent Federated Learning](https://arxiv.org/abs/2505.15836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Inspired Privacy-Preserving Federated Learning Framework for Secure Dementia Classification](https://doi.org/10.1109/ecce64574.2025.11013884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAG-based User Profiling for Precision Planning in Mixed-precision Over-the-Air Federated Learning](https://arxiv.org/abs/2503.15569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random Client Selection on Contrastive Federated Learning for Tabular Data](https://arxiv.org/abs/2505.10759) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ranking-Based At-Risk Student Prediction Using Federated Learning and Differential Features](https://doi.org/10.5281/zenodo.15870193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rate-My-LoRA: Efficient and Adaptive Federated Model Tuning for Cardiac MRI Segmentation](https://arxiv.org/abs/2501.03223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCC-PFL: Robust Client Clustering under Noisy Labels in Personalized Federated Learning](https://arxiv.org/abs/2503.19886) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [FinBen: A Holistic Financial Benchmark for Large Language Models](https://arxiv.org/abs/2402.12659) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FL-APU: A Software Architecture to Ease Practical Implementation of Cross-Silo Federated Learning](https://doi.org/10.1109/flta63145.2024.10839980) | 2024 | 2nd International Conference on Federated Learning Technologies and Applications (FLTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FPGA-Accelerated Correspondence-free Point Cloud Registration with PointNet Features](https://arxiv.org/abs/2404.01237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FQPDR: Federated Quantum Neural Network for Privacy-preserving Early Detection of Diabetic Retinopathy](https://doi.org/10.1007/s12065-024-00971-2) | 2024 | Evolutionary Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-tuned LLM with Quantization](https://arxiv.org/abs/2411.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous LoRA for Federated Fine-tuning of On-Device Foundation Models](https://arxiv.org/abs/2401.06432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperColorization: Propagating spatially sparse noisy spectral clues for reconstructing hyperspectral images](https://doi.org/10.1364/oe.508017) | 2024 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [$\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens](https://arxiv.org/abs/2402.13718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpreting Millimeter Emission from IMEGIN galaxies NGC 2146 and NGC 2976](https://doi.org/10.1051/0004-6361/202449738) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LawGPT: A Chinese Legal Knowledge-Enhanced Large Language Model](https://arxiv.org/abs/2406.04614) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LegalAgentBench: Evaluating LLM Agents in Legal Domain](https://arxiv.org/abs/2412.17259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

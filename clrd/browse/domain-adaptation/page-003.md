@@ -71,6 +71,7 @@
 | [Advancing Spatial Intelligence in Large Language Models Through Trainable GIS Tool Integration and Agentic Geospatial Reasoning](https://doi.org/10.5281/zenodo.25096353) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Adversarial Discriminative Domain Adaptation Transfer Learning for Bridge Damage Detection](https://doi.org/10.1142/s0219455426503335) | 2026 | International Journal of Structural Stability and Dynamics | — | — | Metadata verified | metadata_api |
 | [Adversarial Domain Adaptation Enables Knowledge Transfer Across Heterogeneous RNA-Seq Datasets](https://arxiv.org/abs/2603.08062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Domain Adaptation for M-Dwarf Stellar Parameter Estimation](https://arxiv.org/abs/2612.43122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEON: Unifying Video and 3D World Models](https://arxiv.org/abs/2610.28631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AeroGround: A Comprehensive Benchmark for Aerial-Ground Collaborative Reasoning](https://arxiv.org/abs/2608.14721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast and Scalable Transformer Pipeline for Binary Black Hole Detection](https://arxiv.org/abs/2609.00339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Bridging Leaf and Canopy Spectra for Mangrove Health Assessment Through Physics-Guided Unsupervised Domain Adaptation](https://doi.org/10.5281/zenodo.23755869) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging the Applicator Gap with Data-Doping:Dual-Domain Learning for Precise Bladder Segmentation in CT-Guided Brachytherapy](https://arxiv.org/abs/2601.20302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Domain Divide: Supervised vs. Zero-Shot Clinical Section Segmentation from MIMIC-III to Obstetrics](https://doi.org/10.63317/4ktoypuohtci) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bridging the Generalization Gap in Adverse Weather Segmentation: A Training Recipe Perspective](https://arxiv.org/abs/2605.27962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

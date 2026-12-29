@@ -88,6 +88,7 @@
 | [An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment](https://arxiv.org/abs/2602.13681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A neuromorphic model of the insect visual system for natural image processing](https://arxiv.org/abs/2602.06405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An explainable hybrid deep learning–fuzzy decision framework for human-centered plant stress severity assessment](https://doi.org/10.1007/s10791-026-10562-7) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
+| [An Explainable Hybrid Dynamic Spherical Residual Self-Convolutional Neural Network with Archaeological Optimization Algorithm Framework for Intelligent Video Summarization in Industrial IoT Surveillance Systems](https://doi.org/10.20944/preprints202612.2842.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [An Explainable Multi-Tier Hybrid Framework for Phishing Website Detection Using Deep Autoencoder Representation, Leakage-Free Meta-Fusion, and Dual-Level Explainable AI](https://doi.org/10.21203/rs.3.rs-12201351/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [An Exploratory Study of Different Spatio-Temporal Dependency Modeling Methods in Traffic Congestion Classification Tasks](https://doi.org/10.54254/2754-1169/2026.40022) | 2026 | Advances in Economics Management and Political Sciences | — | — | Metadata verified | metadata_api |
 | [Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation](https://arxiv.org/abs/2612.34667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Be Wary of Your Time Series Preprocessing](https://arxiv.org/abs/2602.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning](https://arxiv.org/abs/2612.05914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond identifiability: Learning causal representations with few environments and finite samples](https://arxiv.org/abs/2603.25796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Independent Frames: Latent Attention Masked Autoencoders for Multi-View Echocardiography](https://arxiv.org/abs/2604.15096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

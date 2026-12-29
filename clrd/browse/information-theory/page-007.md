@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Compression for Minimizing Classification Error Probability: an Information-Theoretic Approach](https://arxiv.org/abs/2211.02012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto-optimal clustering with the primal deterministic information bottleneck](https://doi.org/10.3390/e24060771) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchGT: Transformer over Non-trainable Clusters for Learning Graph Representations](https://arxiv.org/abs/2211.14425) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

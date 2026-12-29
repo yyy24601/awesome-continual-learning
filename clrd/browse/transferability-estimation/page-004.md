@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
+| [SRS: From Detection to Secret Recovery in Image Steganalysis](https://arxiv.org/abs/2612.34498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition](https://arxiv.org/abs/2604.08761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems](https://arxiv.org/abs/2612.00358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](https://arxiv.org/abs/2612.31054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Style or Content? Evaluating Style Classifiers with Controlled Content Overlap](https://arxiv.org/abs/2606.07103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject-Held-Out Evaluation of Deep Ground Reaction Force Estimators Across Two Laboratories: Leakage and Cross-Laboratory Transfer](https://arxiv.org/abs/2611.15966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Efficient data-driven gap filling of satellite image time series using deep neural networks with partial convolutions](https://doi.org/10.1175/aies-d-22-0055.1) | 2024 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Endowing Pre-trained Graph Models with Provable Fairness](https://doi.org/10.1145/3589334.3645703) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring CausalWorld: Enhancing robotic manipulation via knowledge transfer and curriculum learning](https://doi.org/10.1115/detc2024-143674) | 2024 | Volume 3A: 50th Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring Hierarchical Classification Performance for Time Series Data: Dissimilarity Measures and Classifier Comparisons](https://arxiv.org/abs/2402.05275) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedLED: Label-Free Equipment Fault Diagnosis with Vertical Federated Transfer Learning](https://doi.org/10.1109/tim.2024.3352702) | 2024 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Feedback-based Modal Mutual Search for Attacking Vision-Language Pre-training Models](https://arxiv.org/abs/2409.06726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot Model Extraction Attacks against Sequential Recommender Systems](https://arxiv.org/abs/2411.11677) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinSQL: Model-Agnostic LLMs-based Text-to-SQL Framework for Financial Analysis](https://arxiv.org/abs/2401.10506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

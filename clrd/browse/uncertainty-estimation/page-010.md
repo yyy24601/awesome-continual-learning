@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Selective Information Borrowing for Region-Specific Treatment Effect Inference under Covariate Mismatch in Multi-Regional Clinical Trials](https://arxiv.org/abs/2602.02703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selective Verification for Robust Communication in Cooperative Multi-Agent Reinforcement Learning: When Does Correcting Selection Bias Help?](https://doi.org/10.3390/electronics15245815) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Self-Aware Knowledge Probing: Evaluating Language Models&#x27; Relational Knowledge through Confidence Calibration](https://arxiv.org/abs/2601.18901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Certification of High-Risk AI Systems: The Example of AI-based Facial Emotion Recognition](https://arxiv.org/abs/2601.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SELFDOUBT: Uncertainty Quantification for Reasoning LLMs via the Hedge-to-Verify Ratio](https://arxiv.org/abs/2604.06389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Ensembling Vision-Language Models for Chart Data Extraction](https://arxiv.org/abs/2605.27298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Organized Conformal Prediction: Reducing Regional Coverage Gaps with Unsupervised Group Discovery](https://arxiv.org/abs/2606.29403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Conformal Prediction with Equivariant Bootstrapping for Image Uncertainty Quantification](https://arxiv.org/abs/2605.18655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -69,6 +74,7 @@
 | [Spending Scarce Confirmatory PET Measurements: Target-Aligned Validation in A4/LEARN](https://arxiv.org/abs/2608.22223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spherical Spatial Autoregressive Model for Spherically Embedded Spatial Data](https://arxiv.org/abs/2601.16385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Graph Predictive Coding for Reliable OOD Generalization](https://arxiv.org/abs/2602.19392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets](https://arxiv.org/abs/2612.42104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPIRIT: Perceptive Shared Autonomy for Robust Robotic Manipulation under Deep Learning Uncertainty](https://arxiv.org/abs/2603.05111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Split Conformal Prediction with Label-Shift-Adjusted Bayesian Scores](https://arxiv.org/abs/2609.12386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SQUAD: Scalable Quorum Adaptive Decisions via ensemble of early exit neural networks](https://arxiv.org/abs/2601.22711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Towards World Model-Empowered Integrated Sensing, Communication, and Decision for Complex Unmanned Systems](https://arxiv.org/abs/2606.30568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward transferable correction models for draw-in prediction in deep drawing](https://doi.org/10.1007/s11740-026-01487-7) | 2026 | Production Engineering | — | — | Metadata verified | metadata_api |
 | [TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models](https://arxiv.org/abs/2612.30194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TRACE-CRC: Trajectory-Adaptive Conformal Risk Control for Multi-Step Channel State Information Prediction](https://arxiv.org/abs/2608.27124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRACE: Transport Alignment Conformal Prediction via Diffusion and Flow Matching Models](https://arxiv.org/abs/2605.07100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tracing the Star Formation History of the Universe through Thermal Free-Free Emission with the SKA](https://arxiv.org/abs/2606.25689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TrAC: Trace-Conditioned Answer Consistency for Efficient Uncertainty Quantification in LLMs](https://arxiv.org/abs/2608.00422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trading Confidence: Comprehensive Uncertainty Estimation in Algorithmic Trading](https://arxiv.org/abs/2607.02864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training LLMs with Reinforcement Learning over Digital Twin Representations for Reasoning-Intensive Surgical VideoQA](https://arxiv.org/abs/2606.17279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When can Regression-Adjusted Control Variates Help? Rare Events, Sobolev Embedding and Minimax Optimality](https://arxiv.org/abs/2305.16527) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Object Counting with Language-Vision Models](https://arxiv.org/abs/2309.13097) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Prototypical Networks](https://arxiv.org/abs/2211.12479) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AniWho : A Quick and Accurate Way to Classify Anime Character Faces in Images](https://arxiv.org/abs/2208.11012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

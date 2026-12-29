@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark](https://arxiv.org/abs/2611.34959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling](https://arxiv.org/abs/2606.11110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluctuations of subgraph counts in exponential random graphs](https://arxiv.org/abs/2610.28078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fragility of Minimum-Variance Portfolios](https://arxiv.org/abs/2607.18624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Manipulation to Abstraction: The Impact of Flexible Decomposition on Numerical Competence in Primary School](https://arxiv.org/abs/2604.13190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +72,7 @@
 | [Measuring climate backlash in Twitter and Reddit archives: Lexical definitions, recorded responses and participant turnover](https://arxiv.org/abs/2610.07634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate credibility? Talk, emissions, and corporate debt composition](https://arxiv.org/abs/2611.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Median Radial Function: A Robust, Covariance-Free Framework and Applications](https://arxiv.org/abs/2605.13439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Sample Tradeoffs in High-Dimensional Statistics](https://arxiv.org/abs/2612.42591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mens: Nonlinear shrinkage estimation in nonparanormal models for financial applications](https://arxiv.org/abs/2607.19825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [michelbierlaire/biogeme: Biogeme 3.3.6](https://doi.org/10.5281/zenodo.25601766) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes](https://arxiv.org/abs/2612.35086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -146,6 +149,7 @@
 | [Reference-State Bootstrap Correction and Kernel Characterization of Residual-Based Fit Indices in Structural Equation Models](https://arxiv.org/abs/2610.13968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Refining Covariance Matrix Estimation in Stochastic Gradient Descent Through Bias Reduction](https://arxiv.org/abs/2604.21203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REG3A and SAA1 in acute myocardial infarction: integrated risk versus ventricular dysfunction](https://doi.org/10.1016/j.ijcha.2026.102063) | 2026 | IJC Heart &amp; Vasculature | — | — | Metadata verified | metadata_api |
+| [Regression Discontinuity in Time](https://arxiv.org/abs/2612.42106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized covariance estimation from partially observed interferometric data](https://arxiv.org/abs/2606.19065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Renewable sparse tensor-on-tensor regression with modewise subspace correction](https://arxiv.org/abs/2612.39497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replicable Covariance Estimation under Relative Matrix Losses](https://doi.org/10.5281/zenodo.25617295) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Tensor Covariance Estimation via Kronecker-Structured Sparse Inverse Cholesky](https://arxiv.org/abs/2608.14887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensor decomposed factor loadings for time-varying covariance estimation and counterfactual imputation](https://arxiv.org/abs/2612.16609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Testing the rank of the spot covariance matrix of a multidimensional Itô semi-martingale](https://arxiv.org/abs/2607.15945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [\textit{Euclid} preparation. Baryon acoustic oscillations extraction techniques: comparison and optimisation](https://doi.org/10.1051/0004-6361/202660781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Al-Sunni Constraint Linking the Hubble Ratio to the Radial Acceleration Relation (A Prospective Test with SN Athena and an Independent Galactic Sample)](https://doi.org/10.5281/zenodo.24277077) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Decision Geometry of Covariance Estimation for the Global Minimum-Variance Portfolio under Heavy Tails](https://arxiv.org/abs/2606.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Economics of Diabetes: Economic Development, Urbanization, and Diabetes Prevalence in a Global Panel of Economies, 1990–2022](https://doi.org/10.65166/m57f6992) | 2026 | International Journal of Health &amp; Business Analytics | — | — | Metadata verified | metadata_api |
