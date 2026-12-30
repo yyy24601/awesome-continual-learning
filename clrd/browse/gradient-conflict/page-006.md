@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [THE LOJJY THEORY A New Interpretation of Unresolved Particle Physics Phenomena](https://doi.org/10.5281/zenodo.25020427) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization](https://arxiv.org/abs/2602.11126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Theory of Evolutionary Computation: What, Why, and Where To](https://arxiv.org/abs/2612.44453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](https://arxiv.org/abs/2601.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thermodynamic and environmental assessment, local-to-global sensitivity analysis, and multi-objective optimization of a green hydrogen steelmaking system based on solid oxide electrolysis cells](https://doi.org/10.1016/j.fuel.2026.139505) | 2026 | Fuel | — | — | Metadata verified | metadata_api |
 | [Thermomechanical performance prediction and multi-task optimization of organic working fluid aerostatic thrust bearings based on deep learning](https://doi.org/10.1016/j.icheatmasstransfer.2026.113162) | 2026 | International Communications in Heat and Mass Transfer | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Distributed MPC-based Coordination of Traffic Perimeter and Signal Control: A Lexicographic Optimization Approach](https://arxiv.org/abs/2510.04038) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Nash Equilibrium Seeking in Non-Monotone Games over the Simplex](https://arxiv.org/abs/2507.13244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Multi-objective Black-box Optimization for Diffusion-model Inference-time Multi-Target Generation](https://arxiv.org/abs/2510.26278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DT-MPC: Synthesizing Derivation-Free Model Predictive Control from Power Converter Netlists via Physics-Informed Neural Digital Twins](https://arxiv.org/abs/2512.12026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2505.11117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Trajectory Optimization and Power Control for Hierarchical UAV Swarms in 6G Aerial Access Network](https://arxiv.org/abs/2508.18702) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

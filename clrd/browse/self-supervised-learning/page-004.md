@@ -78,7 +78,7 @@
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AspectCLIP: Optimizing CLIP Representation Space via Aspect-Guided Consistency Regularization](https://arxiv.org/abs/2607.13805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Association Is Not Similarity: Learning Corpus-Specific Associations for Multi-Hop Retrieval](https://doi.org/10.5281/zenodo.18602385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging](https://arxiv.org/abs/2612.45362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging](https://arxiv.org/abs/2612.45362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A SUPERB-Style Benchmark of Self-Supervised Speech Models for Audio Deepfake Detection](https://doi.org/10.1109/asru65441.2025.11434712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASV3D: Adapting Diffusion-Based Single-View 3D Reconstruction with Extra Imagery](https://arxiv.org/abs/2608.08132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

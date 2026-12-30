@@ -152,6 +152,7 @@
 | [Vision Models Capture Complementary Representations in Children That Converge in Adults](https://arxiv.org/abs/2610.16860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weber&#x27;s Law in Transformer Magnitude Representations: Efficient Coding, Representational Geometry, and Psychophysical Laws in Language Models](https://arxiv.org/abs/2603.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis](https://arxiv.org/abs/2612.31683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What makes ternary-weight neural networks tolerate hardware faults? Code, results and trained models](https://doi.org/10.5281/zenodo.25701540) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [What Shapes Brain Alignment of Large Language Models during Dialogue? Insights from Language Production and Comprehension](https://arxiv.org/abs/2610.22961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Visual Generators Need from Teachers: Rethinking Representation Alignment](https://arxiv.org/abs/2609.34732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Adaptation Hurts: Connecting Representational Drift to OOD Failures in MedSAM Fine-Tuning](https://arxiv.org/abs/2608.21300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Circuit Design based on Feature Similarity for Quantum Generative Modeling](https://arxiv.org/abs/2503.11983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Citation Recommendation using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2507.17603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CleverDistiller: Simple and Spatially Consistent Cross-modal Distillation](https://arxiv.org/abs/2503.09878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering Time-Evolving Networks Using the Spatio-Temporal Graph Laplacian](https://doi.org/10.1063/5.0228419) | 2025 | Chaos: An Interdisciplinary Journal of Nonlinear Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

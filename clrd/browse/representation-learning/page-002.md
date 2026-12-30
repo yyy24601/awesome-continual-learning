@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UNIC: Learning Unified Multimodal Extrinsic Contact Estimation](https://doi.org/10.1109/icra57385.2026.11696454) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unifying Value Alignment and Assignment in Cross-Domain Offline Reinforcement Learning with Heterogeneous Datasets](https://proceedings.mlr.press/v306/qiao26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [UniNote: A Unified Embedding Model for Multimodal Representation and Ranking](https://doi.org/10.1145/3770855.3818503) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniRTL: Unifying Code and Graph for Robust RTL Representation Learning](https://proceedings.mlr.press/v306/liu26fw.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -95,6 +96,7 @@
 | [Consistency-Regularized GAN for Few-Shot SAR Target Recognition](https://doi.org/10.1109/tgrs.2026.3657831) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Curriculum reinforcement learning with measurable task representation learning](https://doi.org/10.1016/j.neunet.2026.109019) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Depth-induced bipolar neural collapse for privacy-preserving face verification](https://doi.org/10.1016/j.neunet.2026.109224) | 2026 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [Dual-Guided Debiased Representation Learning Framework for Recommender Systems](https://doi.org/10.1145/3877901) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
 | [Dual-space residual representation learning for physics-enhanced predictive maintenance with agent-in-the-loop reasoning](https://doi.org/10.1016/j.aei.2026.105585) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
 | [DuMeta++: Spatiotemporal Dual Meta-Learning for Generalizable Few-Shot Brain Tissue Segmentation Across Diverse Ages](https://doi.org/10.1109/tmi.2026.3748792) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic High-frequency Convolution for Infrared Small Target Detection](https://doi.org/10.1109/tcsvt.2026.3661285) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -124,6 +126,7 @@
 | [Position-Aware Self-supervised Representation Learning for Cross-mode Radar Signal Recognition](https://doi.org/10.1109/icassp55912.2026.11460827) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Fusion: Disentangled Learning of Shared and Modality-Specific Information for Stance Detection](https://doi.org/10.1109/icassp55912.2026.11460618) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Masking Strategies for Masked Prediction-based Audio Self-supervised Learning](https://doi.org/10.1109/ijcnn69854.2026.11730033) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Retinotopic scaffolding of high-level vision](https://doi.org/10.1371/journal.pcbi.1014986) | 2026 | PLoS Computational Biology | B | — | Metadata verified | metadata_api |
 | [RieSeg: Riemannian Representation Learning for Boosting Medical Image Segmentation](https://doi.org/10.1109/tmi.2026.3762360) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | metadata_api |
 | [Robust Multimodal Representation Learning in Healthcare](https://doi.org/10.1109/icassp55912.2026.11460772) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scale-Aware Self-Supervised Learning for Segmentation of Small and Sparse Structures](https://doi.org/10.1109/icassp55912.2026.11464176) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements](https://arxiv.org/abs/2604.28173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ActiveFlowMark: Assessing Tor Anonymity under Active Bandwidth Watermarking](https://arxiv.org/abs/2605.05887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AdaFCP: Local Neural Functional Representations for Industrial Change Detection](https://arxiv.org/abs/2611.13464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Automotive Aerodynamics Surrogates to New Vehicle Families via Transfer Learning](https://arxiv.org/abs/2605.27968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching](https://doi.org/10.1016/j.isprsjprs.2026.12.007) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | metadata_api |

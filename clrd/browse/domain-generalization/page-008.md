@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DGSSA: Domain generalization with structural and stylistic augmentation for retinal vessel segmentation](https://arxiv.org/abs/2501.03466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diagnostic Performance of Universal-Learning Ultrasound AI Across Multiple Organs and Tasks: the UUSIC25 Challenge](https://arxiv.org/abs/2512.17279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Generalizable Governing Equations for Graph Dynamical Systems with Interpretable Neural Networks](https://arxiv.org/abs/2508.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Hierarchy-Grounded Domains with Adaptive Granularity for Clinical Domain Generalization](https://doi.org/10.1145/3799682.3840625) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distance Transform Guided Mixup for Alzheimer&#x27;s Detection](https://arxiv.org/abs/2505.22434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diverse Teaching and Label Propagation for Generic Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2508.08549) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DivIL: Unveiling and Addressing Over-Invariance for Out-of- Distribution Generalization](https://arxiv.org/abs/2502.12413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Adversarial Anatomical Graph Networks for Cross-User Human Activity Recognition](https://arxiv.org/abs/2505.06301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Agnostic Causal-Aware Audio Transformer for Infant Cry Classification](https://doi.org/10.1109/ic2ie67206.2025.11283358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Agnostic Feature Modulation for Semi-Supervised Domain Generalization](https://arxiv.org/abs/2503.20897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization and Adaptation in Intensive Care with Anchor Regression](https://arxiv.org/abs/2507.21783) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Face Anti-spoofing via Content-aware Composite Prompt Engineering](https://arxiv.org/abs/2504.04470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Improved Human Activity Recognition in Office Space Videos Using Adaptive Pre-processing](https://arxiv.org/abs/2503.12678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Large Language Models Meet Stance Detection: A Survey of Tasks, Methods, Applications, Challenges and Future Directions](https://arxiv.org/abs/2505.08464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Domain Modeling Improves Robustness to Geographic Shifts](https://arxiv.org/abs/2503.02036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Domain Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.00067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Layer Specialization Underlying Compositional Reasoning in Transformers](https://arxiv.org/abs/2510.17469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learned Correction Methods for Ultrasound Computed Tomography Imaging Using Simplified Physics Models](https://arxiv.org/abs/2502.09546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning an Efficient Optimizer via Hybrid-Policy Sub-Trajectory Balance](https://arxiv.org/abs/2511.00543) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Beyond Experience: Generalizing to Unseen State Space with Reservoir Computing](https://doi.org/10.1063/5.0283421) | 2025 | Chaos: An Interdisciplinary Journal of Nonlinear Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning bounds for doubly-robust covariate shift adaptation](https://arxiv.org/abs/2511.11003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Domain-Robust Bioacoustic Representations for Mosquito Species Classification with Contrastive Learning and Distribution Alignment](https://arxiv.org/abs/2510.00346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Fine-grained Domain Generalization via Hyperbolic State Space Hallucination](https://arxiv.org/abs/2504.08020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Model Successors](https://arxiv.org/abs/2502.00197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Semantic Directions for Feature Augmentation in Domain-Generalized Medical Segmentation](https://arxiv.org/abs/2507.23326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Learn Weight Generation via Local Consistency Diffusion](https://arxiv.org/abs/2502.01117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

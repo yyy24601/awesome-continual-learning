@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Model Merging with Mixture of Weights](https://ieeexplore.ieee.org/abstract/document/10900479/) | 2025 (hint) | Unknown | — | — | Candidate | — |
+| [Effective and ParameterEfficient Reusing Fine-Tuned Models](https://openreview.net/pdf?id=13D1zn0mpd) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Efficient Model Editing with Task Vector Bases: A Theoretical Framework and Scalable Approach](https://arxiv.org/abs/2502.01015) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Enhanced Expert Merging for Mixture-of-Experts in Graph Foundation Models](https://openreview.net/pdf?id=fyqqd1lHDb) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Essentially no barriers in neural network energy landscape](https://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |

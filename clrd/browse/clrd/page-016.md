@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decouple before Integration: Test-time Synthesis of SFT and RLVR Task Vectors](https://arxiv.org/abs/2605.00610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes](https://arxiv.org/abs/2607.24516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Decoupling incremental classifier and representation learning based continual learning machinery fault diagnosis framework under long-tailed distribution](https://doi.org/10.1016/j.cjme.2025.100031) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
+| [Decoupling Knowledge and Privacy: Post-Task Self-Distillation Replay for LLM Continual Learning](https://arxiv.org/abs/2609.29711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Decoupling Memory from Context: Structured Memory for Token-Efficient Test-Time Continual Learning](https://arxiv.org/abs/2610.02687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation](https://arxiv.org/abs/2603.00574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Learning Estimation of Sex, Age, Height, and Weight from CT-derived Digitally Reconstructed Radiographs](https://arxiv.org/abs/2607.18638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Explaining f-Divergence-Based Regularization via Local Curvature and Sharpness-Aware Minimization](https://arxiv.org/abs/2609.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Exploiting Input-Space Separation in Kolmogorov–Arnold Networks to Prevent Catastrophic Forgetting in Industrial NIR Systems](https://doi.org/10.69997/sct.117263) | 2026 | Systems and Control Transactions | — | — | Metadata verified | metadata_api |
 | [Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration](https://arxiv.org/abs/2601.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exploring the feasibility of parachute recovery systems for catastrophic failures in passenger aircraft](https://doi.org/10.1016/j.ast.2026.111866) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | metadata_api |
-| [Exploring the Impact of Parameter Update Magnitude on Forgetting and Generalization of Continual Learning](https://arxiv.org/abs/2602.20796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ExpVoyager: Direct Experience Navigation for Dynamic Agent Skill Synthesis](https://arxiv.org/abs/2609.32630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Extreme-RGMT: Continual Learning of Highly Dynamic Skills for Robust Generalist Humanoid Control](https://arxiv.org/abs/2607.20110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Face-D(^2)CL: Multi-Domain Synergistic Representation with Dual Continual Learning for Facial DeepFake Detection](https://arxiv.org/abs/2604.08159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

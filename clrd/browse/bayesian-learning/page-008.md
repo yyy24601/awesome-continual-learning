@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VENI, VINDy, VICI: a generative reduced-order modeling framework with uncertainty quantification](https://arxiv.org/abs/2405.20905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VICatMix: variational Bayesian clustering and variable selection for discrete biomedical data](https://arxiv.org/abs/2406.16227) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video Generation with Learned Action Prior](https://arxiv.org/abs/2406.14436) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VI-OOD: A Unified Representation Learning Framework for Textual Out-of-distribution Detection](https://arxiv.org/abs/2404.06217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIPaint: Image Inpainting with Pre-Trained Diffusion Models via Variational Inference](https://arxiv.org/abs/2411.18929) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VI-PANN: Harnessing Transfer Learning and Uncertainty-Aware Variational Inference for Improved Generalization in Audio Pattern Recognition](https://doi.org/10.1109/access.2024.3372423) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Weak neural variational inference for solving Bayesian inverse problems without forward models: applications in elastography](https://arxiv.org/abs/2407.20697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WISER: multimodal variational inference for full-waveform inversion without dimensionality reduction](https://doi.org/10.1190/geo2024-0483.1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Only Accept Samples Once: Fast, Self-Correcting Stochastic Variational Inference](https://arxiv.org/abs/2406.02838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-inflation in the Multivariate Poisson Lognormal Family](https://arxiv.org/abs/2405.14711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/abs/1506.02142) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

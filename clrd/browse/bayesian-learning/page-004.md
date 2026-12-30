@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spiking Sensory Networks](https://arxiv.org/abs/2611.10359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stability of Finite-Batch Particle Mean-Field Variational Inference Beyond Strong Convexity](https://arxiv.org/abs/2608.11486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stability of Sequential and Parallel Coordinate Ascent Variational Inference](https://arxiv.org/abs/2603.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stage-stratified single-cell transcriptomic analysis of caprine granulosa cells identifies candidate immunometabolic signatures associated with prolificacy](https://doi.org/10.14202/vetworld.2026.5681-5706) | 2026 | Veterinary World | — | — | Metadata verified | metadata_api |
+| [StanBKT: Rethinking Parameter Estimation in Bayesian Knowledge Tracing](https://arxiv.org/abs/2605.23048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State estimations and noise identifications with intermittent corrupted observations via Bayesian variational inference](https://arxiv.org/abs/2604.02738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Geometry of Group Actions: Symmetry, Transport, Estimation](https://arxiv.org/abs/2611.10111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts](https://arxiv.org/abs/2612.31670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem](https://arxiv.org/abs/2611.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stein Variational Uncertainty-Adaptive Model Predictive Control](https://arxiv.org/abs/2604.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,6 +50,7 @@
 | [Uncertainty-aware component criticality analysis using expert-informed Bayesian neural networks: A CNC lathe case study](https://doi.org/10.1016/j.cie.2026.112539) | 2026 | Computers &amp; Industrial Engineering | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Deep Learning for Genomics Applications: Insights from an Empirical Study](https://arxiv.org/abs/2608.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Forecasting of Shield Tunneling Parameters Using Variational Bayesian Neural Networks](https://doi.org/10.1061/ajrua6.rueng-1893) | 2026 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering | — | — | Metadata verified | metadata_api |
+| [Uncertainty-Aware Machine Learning for Environmental Pollution Prediction: A Systematic Review of Methods, Applications, and Future Directions](https://doi.org/10.20428/jst.v31i11.4221) | 2026 | Journal of Science and Technology | — | — | Metadata verified | metadata_api |
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Latent Reasoning Strategies in Language Models](https://arxiv.org/abs/2607.17674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference](https://arxiv.org/abs/2612.05267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Debiasing Reward Models by Representation Learning with Guarantees](https://arxiv.org/abs/2510.23751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Active Learning for Lung Disease Severity Classification from Chest X-rays: Learning with Less Data in the Presence of Class Imbalance](https://arxiv.org/abs/2508.21263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Bayesian segmentation for colon polyps: Well-calibrated predictions in medical imaging](https://doi.org/10.1016/j.bspc.2024.107383) | 2025 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Belief Markov Models for POMDP Inference](https://arxiv.org/abs/2503.13438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Ensembles Secretly Perform Empirical Bayes](https://arxiv.org/abs/2501.17917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep inference of simulated strong lenses in ground-based surveys](https://doi.org/10.1088/1475-7516/2025/05/053) | 2025 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Jump Gaussian Processes for Surrogate Modeling of High-Dimensional Piecewise Continuous Functions](https://doi.org/10.21872/annual2026_16591) | 2025 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
-| [Deep learning inference with the Event Horizon Telescope I. Calibration improvements and a comprehensive synthetic data library](https://doi.org/10.1051/0004-6361/202553784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep learning inference with the Event Horizon Telescope III. Zingularity results from the 2017 observations and predictions for future array expansions](https://doi.org/10.1051/0004-6361/202553786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep learning inference with the Event Horizon Telescope II. The Zingularity framework for Bayesian artificial neural networks](https://doi.org/10.1051/0004-6361/202553785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Operator Networks for Bayesian Parameter Estimation in PDEs](https://arxiv.org/abs/2501.10684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

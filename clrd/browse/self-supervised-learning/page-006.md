@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CURTAIN: Towards a Foundation Model for Neutrino Telescopes](https://arxiv.org/abs/2610.30894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CXR-LT 2026 Challenge: Projection-Aware Multi-Label and Zero-Shot Chest X-Ray Classification](https://doi.org/10.1109/isbi61048.2026.11515904) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DARE-EEG: A Foundation Model for Mining Dual-Aligned Representation of EEG](https://arxiv.org/abs/2605.18298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DASM: Domain-Aware Sharpness Minimization for Multi-Domain Voice Stream Steganalysis](https://arxiv.org/abs/2605.19955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Representation Autoencoders for Text-to-Audio Generation](https://arxiv.org/abs/2610.26881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data](https://arxiv.org/abs/2609.03391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exposure Is Not Commitment: Double-Stratified Evaluation of Latent Monitors for Tool-Using Agents](https://arxiv.org/abs/2610.37679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

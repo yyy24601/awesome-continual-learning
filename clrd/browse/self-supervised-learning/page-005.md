@@ -166,6 +166,7 @@
 | [CoViT: Instance-Correspondence Contrastive Learning for Vision Transformer](https://arxiv.org/abs/2609.01787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crab: Multi Layer Contrastive Supervision to Improve Speech Emotion Recognition Under Both Acted and Natural Speech Condition](https://arxiv.org/abs/2603.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAF: Cross-View Residual-Aware Fusion for Deepfake Speech Detection](https://arxiv.org/abs/2609.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D](https://arxiv.org/abs/2612.45961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG](https://arxiv.org/abs/2602.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CreaTrace: Video Creative Plagiarism Detection and Evidence Tracing](https://arxiv.org/abs/2611.19976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRE-T1 Preview Technical Report: Beyond Contrastive Learning for Reasoning-Intensive Retrieval](https://arxiv.org/abs/2603.17387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [CSI-MAE: A Masked Autoencoder-based Channel Foundation Model](https://arxiv.org/abs/2601.03789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound](https://arxiv.org/abs/2612.42631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curia-2: Scaling Self-Supervised Learning for Radiology Foundation Models](https://arxiv.org/abs/2604.01987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CURTAIN: Towards a Foundation Model for Neutrino Telescopes](https://arxiv.org/abs/2610.30894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

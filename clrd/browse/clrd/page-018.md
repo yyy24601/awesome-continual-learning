@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [I CAN Debias: Uncovering and Enhancing Self-debiasing Mechanisms of Social Bias in LLMs](https://arxiv.org/abs/2605.09647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IdGlow: Dynamic Identity Modulation for Multi-Subject Generation](https://arxiv.org/abs/2603.00607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning](https://arxiv.org/abs/2601.13702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [iGSP:Implicit Gradient Subspace Projection for Efficient Continual Learning of Vision-Language Models](https://arxiv.org/abs/2605.19301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Image Feature Fusion-based Federated Client Unlearning (FCU)](https://arxiv.org/abs/2605.26715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ImageHD: Energy-Efficient On-Device Continual Learning of Visual Representations via Hyperdimensional Computing](https://doi.org/10.1109/fccm68464.2026.00041) | 2026 | IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ImCDN: Distributed Lifelong Learning for Cooperative 360 Video Content Delivery Networks](https://arxiv.org/abs/2612.02135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students&#x27; Cyber Fraud Awareness](https://arxiv.org/abs/2601.06774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [LLMs Can&#x27;t Play Hangman: On the Necessity of a Private Working Memory for Language Agents](https://arxiv.org/abs/2601.06973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LLMs Get Smarter from Targeted Synthetic Multilingual Data](https://arxiv.org/abs/2608.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Load Balancing Neurons: Firing-Rate Control Sustains Plasticity in Continual Learning](https://arxiv.org/abs/2611.32691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Local Intrinsic Dimensionality of Ground Motion for Early Detection of Catastrophic Slope Failure](https://doi.org/10.1007/978-3-032-37682-4_14) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Local Margin Restoration for Test-Time Adaptation of Vision-Language Models](https://doi.org/10.1145/3767308.3835113) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Local Support Learning](https://arxiv.org/abs/2610.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Local Updates, Global Learning (LUGL): Playing Games with non-incremental Learners](https://doi.org/10.1109/tg.2026.3728111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

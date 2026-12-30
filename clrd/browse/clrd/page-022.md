@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Simplified Sparse Attention via Gist Tokens](https://arxiv.org/abs/2604.20920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SINR Estimation under Limited Feedback via Online Convex Optimization](https://arxiv.org/abs/2603.02061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement](https://arxiv.org/abs/2611.27285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SiriusDeliver: Automating Data Warehouse Delivery at Tencent](https://arxiv.org/abs/2608.09185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sketching the Readout of Large Language Models for Scalable Data Attribution and Valuation](https://arxiv.org/abs/2604.16197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SkillComposer: Learning Reusable Skills for Natural-Language Robot Programming](https://arxiv.org/abs/2608.14944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SkillEarth: Teaching General-Purpose Agents to Act on Earth via Skill Evolution](https://arxiv.org/abs/2611.15481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [The Mechanism of Weak-to-Strong Generalization: Feature Elicitation from Latent Knowledge](https://arxiv.org/abs/2605.12908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Neural Division of Labor: Biologically-Inspired Modular Architectures for Robust Neuromorphic Computing](https://arxiv.org/abs/2608.08317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Optimization Landscape of Learning Compacted Context Models](https://arxiv.org/abs/2610.05885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Parts Are Greater Than the Sum: Automated Task Sequencing for Efficient Training of Multi-Policy LLMs](https://arxiv.org/abs/2607.29601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/abs/2607.24720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Projector Forgets Too: Joint Merging for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2604.14016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Propagation Field: A Geometric Substrate Theory of Deep Learning](https://arxiv.org/abs/2605.08529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](https://arxiv.org/abs/2611.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

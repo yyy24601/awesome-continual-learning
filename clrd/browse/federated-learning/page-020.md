@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Review of Privacy Preserving Federated Learning for Private IoT Analytics](https://arxiv.org/abs/2004.11794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing. 2020-06-08](https://arxiv.org/abs/2006.04593) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Asynchronous Online Federated Learning for Edge Devices](https://arxiv.org/abs/1911.02134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Asynchronous Task Allocation for Federated and Parallelized Mobile Edge Learning](https://arxiv.org/abs/1905.01656) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Attack-Resistant Federated Learning with Residual-based Reweighting. 2019-12-23](https://arxiv.org/abs/1912.11464) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [BASGD: Buffered Asynchronous SGD for Byzantine Learning. 2020-03-02](https://arxiv.org/abs/2003.00937) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bayesian Nonparametric Federated Learning of Neural Networks. ICLR 2019](https://arxiv.org/abs/1905.12022) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond Inferring Class Representatives: User-Level Privacy Leakage From Federated Learning. INFOCOM 2019](https://arxiv.org/abs/1812.00535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond privacy regulations: an ethical approach to data usage in transportation. TomTom. 2020-04-01](https://arxiv.org/abs/2004.00491) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Broadband Analog Aggregation for Low-Latency Federated Edge Learning](https://arxiv.org/abs/1812.11494) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Byzantine-Resilient High-Dimensional SGD with Local Iterations on Heterogeneous Data. 2020-06-22](https://arxiv.org/abs/2006.13041) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Byzantine-Robust Federated Machine Learning through Adaptive Model Averaging. 2019-09-11](https://arxiv.org/abs/1909.05125) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Can You Really Backdoor Federated Learning?. NeruIPS 2019. 2019-11-18](https://arxiv.org/abs/1911.07963) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [(Clustering) Federated Clustering via Matrix Factorization Models: From Model Averaging to Gradient Sharing](https://arxiv.org/abs/2002.04930) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

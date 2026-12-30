@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Coresets via bilevel optimization for continual learning and streaming](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aa2a77371374094fe9e0bc1de3f94ed9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dark experience for general continual learning: a strong, simple baseline](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b704ea2c39778f07c617f6b7ce480e9e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dataset Condensation with Gradient Matching](https://arxiv.org/abs/2006.05929) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Deep Reinforcement and InfoMax Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/26588e932c7ccfa1df309280702fe1b5-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | EMNLP | B | A&#42; | Metadata verified | curated_label |
@@ -75,7 +77,6 @@
 | [Class-Incremental Domain Adaptation](https://arxiv.org/abs/2107.11091) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | Compositional Continual Language Learning | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Compositional Language Continual Learning](https://openreview.net/pdf?id=rklnDgHtDS) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
-| [GDumb: A Simple Approach that Questions Our Progress in Continual Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3587_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Learning latent representions across multiple data domains using Lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Long Live the Lottery: The Existence of Winning Tickets in Lifelong Learning](https://openreview.net/forum?id=LXMSvPmsm0g) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Look-ahead meta learning for continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/85b9a5ac91cd629bd3afe396ec07270a-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -115,6 +116,7 @@
 | [Improving Grounded Natural Language Understanding through Human-Robot Dialog](https://doi.org/10.1109/icra.2019.8794287) | 2019 | ICRA | B | A&#42; | Metadata verified | metadata_api |
 | [Incremental Few-Shot Learning with Attention Attractor Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e833e042f509c996b1b25324d56659fb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Learning from Scratch for Task-Oriented Dialogue Systems](https://arxiv.org/abs/1906.04991) | 2019 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Incremental Learning Using Conditional Adversarial Networks](https://doi.org/10.1109/iccv.2019.00672) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Large Scale Incremental Learning](https://arxiv.org/abs/1905.13260) | 2019 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Learning to Remember: A Synaptic Plasticity Driven Framework for Continual Learning](https://arxiv.org/abs/1904.03137) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Learning without memorizing](https://arxiv.org/abs/1811.08051) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
@@ -143,7 +145,6 @@
 | [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
 | [Continual Learning with Bayesian Neural Networks for Non-Stationary Data](https://openreview.net/forum?id=SJlsFpVtDB) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Incremental Learning Using Conditional Adversarial Networks](https://ieeexplore.ieee.org/document/9009031/) | 2019 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Incremental Object Learning From Contiguous Views](https://openaccess.thecvf.com/content_CVPR_2019/html/Stojanov_Incremental_Object_Learning_From_Contiguous_Views_CVPR_2019_paper.html) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
 | Incremental Stochastic Factorization for Online Reinforcement Learning | 2019 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Learning a unified classifier incrementally via rebalancing](http://openaccess.thecvf.com/content_CVPR_2019/papers/Hou_Learning_a_Unified_Classifier_Incrementally_via_Rebalancing_CVPR_2019_paper.pdf) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
@@ -203,4 +204,3 @@
 | [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Net2Net: Accelerating Learning via Knowledge Transfer](https://arxiv.org/abs/1511.05641) | 2016 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Progressive neural networks](https://arxiv.org/abs/1606.04671) | 2016 | ICML | A | A&#42; | Conflict | curated_label |
-| Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |

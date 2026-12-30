@@ -48,6 +48,7 @@
 | [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Methods for Multilingual Knowledge Editing for Large Language Models: An Empirical Odyssey](https://doi.org/10.3390/electronics15122747) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Merging of zonal flows in gyrofluid resistive drift-wave turbulence](https://doi.org/10.1063/5.0316946) | 2026 | Physics of Plasmas | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI](https://arxiv.org/abs/2612.46532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment](https://arxiv.org/abs/2612.03299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,6 +88,7 @@
 | [No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation](https://arxiv.org/abs/2609.39405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking](https://arxiv.org/abs/2612.25108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning](https://arxiv.org/abs/2610.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well](https://arxiv.org/abs/2612.46812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Emergent Capabilities and Model Merging](https://arxiv.org/abs/2609.24504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Model Merging for Multilinguality in Pre-Training](https://arxiv.org/abs/2605.25846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the proposed concept of mechanical phasons in Ni-Mn-Ga modulated martensite](https://doi.org/10.1557/s43578-026-01950-2) | 2026 | Journal of Materials Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Unified Dynamics of Training, Learning, and Inference in Neural Networks](https://arxiv.org/abs/2611.01345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Prediction and Planning via Conflict-Aware Disjoint Parameter Training](https://arxiv.org/abs/2607.19971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniMoMo: Expert Merging-Based MoE Acceleration for Large Recommendation Models](https://arxiv.org/abs/2608.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

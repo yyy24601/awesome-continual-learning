@@ -4,6 +4,47 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Value Circulation and Dissolving Rewards in AI Alignment: A Relational-Economic Perspective](https://doi.org/10.17613/0h7pj-ma362) | 2026 | Knowledge Commons Works (Michigan State University) | — | — | Metadata verified | metadata_api |
+| [Value function based Reward shaping for safety in quadrupeds](https://arxiv.org/abs/2611.30133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining](https://arxiv.org/abs/2612.11626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VAM: Verbalized Action Masking for Controllable Exploration in RL Post-Training -- A Chess Case Study](https://arxiv.org/abs/2602.16833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable-parameter robotic compliant assembly for weakly rigid flexible components under force-deformation coupling](https://doi.org/10.1108/ir-02-2026-0089) | 2026 | Industrial Robot the international journal of robotics research and application | — | — | Metadata verified | metadata_api |
+| [Variance Reduction Based Experience Replay for Policy Optimization](https://doi.org/10.1080/24725854.2026.2775598) | 2026 | IISE Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Variance Reduction for Stochastic Switching in Functionally Constrained Federated Optimization](https://arxiv.org/abs/2601.16897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Approach for Job Shop Scheduling](https://doi.org/10.1016/j.jmsy.2026.08.015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Quantum Circuit-Based Reinforcement Learning for Dynamic Portfolio Optimization](https://arxiv.org/abs/2601.18811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Quantum Q-Learning for Sepsis Treatment: A Synthetic Feasibility Study](https://doi.org/10.21203/rs.3.rs-12032189/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [VariBASed: Variational Bayes-Adaptive Sequential Monte-Carlo Planning for Deep Reinforcement Learning](https://arxiv.org/abs/2602.18857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training](https://arxiv.org/abs/2611.40610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VAR RL Done Right: Tackling Asynchronous Policy Conflicts in Visual Autoregressive Generation](https://arxiv.org/abs/2601.02256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation](https://arxiv.org/abs/2611.32292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vector-Valued Distributional Reinforcement Learning Policy Evaluation: A Hilbert Space Embedding Approach](https://arxiv.org/abs/2601.18952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vehicle Routing with Finite Time Horizon using Deep Reinforcement Learning with Improved Network Embedding](https://arxiv.org/abs/2601.15131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VektorRAN: an open-source vectorized system-level simulator for 5G/6G radio access networks](https://doi.org/10.5281/zenodo.25565599) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies](https://arxiv.org/abs/2611.41235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Verbesserung von abgesichertem Reinforcement Learning für die Regelung von Energiesystemen](https://mediatum.ub.tum.de/1844498) | 2026 | mediaTUM (Technical University of Munich) | — | — | Metadata verified | metadata_api |
+| [Verifiable On-Policy Distillation](https://arxiv.org/abs/2611.30325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VERIFY-RL: Verifiable Recursive Decomposition for Reinforcement Learning in Mathematical Reasoning](https://arxiv.org/abs/2602.07559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning](https://arxiv.org/abs/2611.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VESPO: Variational Sequence-Level Soft Policy Optimization for Stable Off-Policy LLM Training](https://arxiv.org/abs/2602.10693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents](https://arxiv.org/abs/2611.35691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Viability-Constrained Alignment and Shared Autonomy: Lexicographic Control Barrier Functions, Bioenergetic Bounds, and Empowerment](https://doi.org/10.5281/zenodo.25472929) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning](https://arxiv.org/abs/2611.39967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViCARD: Visual Credit Assignment with Reward-Gated Distillation for Multimodal Reasoning](https://arxiv.org/abs/2611.33437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VI-CuRL: Stabilizing Verifier-Independent Reinforcement Learning Reasoning via Confidence-Guided Variance Reduction](https://arxiv.org/abs/2602.12579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video-as-Experience: Learning Computer Use via Audio-Visual Understanding](https://arxiv.org/abs/2611.18747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video Evidence to Reasoning Efficient Video Understanding via Explicit Evidence Grounding](https://arxiv.org/abs/2601.07761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoGym: An Adaptive RL Environment for Long-Video Agents](https://arxiv.org/abs/2611.28102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoPkg: Bringing Code-as-Action to Small Video Agents](https://arxiv.org/abs/2612.06392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoVera: Verifiable Process Reward for Video Reasoning](https://arxiv.org/abs/2611.39100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VidSum-R1: Optimizing Video-to-Video Summarization with GRPO](https://arxiv.org/abs/2611.41138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViewFusion: Structured Spatial Thinking Chains for Multi-View Reasoning](https://arxiv.org/abs/2603.06024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction](https://arxiv.org/abs/2611.35328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-based Goal-Reaching Control for Mobile Robots Using a Hierarchical Learning Framework](https://doi.org/10.1016/j.robot.2026.105710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense](https://arxiv.org/abs/2612.08611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting](https://arxiv.org/abs/2612.09139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VisionCreator-S1: Evolving Visual-Generation Agents via Skill-GRPO Optimization](https://arxiv.org/abs/2612.01112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision Pretraining for Efficient Online Reinforcement Learning](https://arxiv.org/abs/2611.38518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VisRefiner: Learning from Visual Differences for Screenshot-to-Code Generation](https://arxiv.org/abs/2602.05998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling in Multi-Modal Large Reasoning Models](https://arxiv.org/abs/2603.00207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,40 +204,3 @@
 | [An Introduction to Deep Reinforcement Learning](https://doi.org/10.1561/2200000071) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Painterly Harmonization](https://arxiv.org/abs/1804.03189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/abs/1809.11096) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Based Value Estimation for Efficient Model-Free Reinforcement Learning](https://arxiv.org/abs/1803.00101) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement and Imitation Learning for Diverse Visuomotor Skills](https://arxiv.org/abs/1802.09564) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SFV: Reinforcement Learning of Physical Skills from Videos](https://arxiv.org/abs/1810.03599) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Actor-Critic Algorithms and Applications](https://arxiv.org/abs/1812.05905) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAN: Creative Adversarial Networks, Generating &quot;Art&quot; by Learning About Styles and Deviating from Style Norms](https://arxiv.org/abs/1706.07068) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Photo Style Transfer](https://arxiv.org/abs/1703.07511) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Reinforcement Learning with Quantile Regression](https://arxiv.org/abs/1710.10044) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DLPaper2Code: Auto-generation of Code from Deep Learning Research Papers](https://arxiv.org/abs/1711.03543) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/abs/1712.01815) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/abs/1704.04861) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://arxiv.org/abs/1710.10196) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Contrastive Networks: Self-Supervised Learning from Video](https://arxiv.org/abs/1704.06888) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fully Convolutional Instance-aware Semantic Segmentation](https://arxiv.org/abs/1611.07709) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Xception: Deep Learning with Depthwise Separable Convolutions](https://arxiv.org/abs/1610.02357) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous control with deep reinforcement learning](https://arxiv.org/abs/1509.02971) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning with Double Q-learning](https://arxiv.org/abs/1509.06461) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentivizing Exploration In Reinforcement Learning With Deep Predictive Models](https://arxiv.org/abs/1507.00814) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy Distillation](https://arxiv.org/abs/1511.06295) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prioritized Experience Replay](https://arxiv.org/abs/1511.05952) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSD: Single Shot MultiBox Detector](https://doi.org/10.1007/978-3-319-46448-0_2) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust Region Policy Optimization](https://arxiv.org/abs/1502.05477) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](https://arxiv.org/abs/1511.06434) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Adversarial Networks](https://arxiv.org/abs/1406.2661) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Going Deeper with Convolutions](https://arxiv.org/abs/1409.4842) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Very Deep Convolutional Networks for Large-Scale Image Recognition](https://arxiv.org/abs/1409.1556) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Network In Network](https://arxiv.org/abs/1312.4400) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OverFeat: Integrated Recognition, Localization and Detection using Convolutional Networks](https://arxiv.org/abs/1312.6229) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rich feature hierarchies for accurate object detection and semantic segmentation](https://arxiv.org/abs/1311.2524) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visualizing and Understanding Convolutional Networks](https://arxiv.org/abs/1311.2901) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

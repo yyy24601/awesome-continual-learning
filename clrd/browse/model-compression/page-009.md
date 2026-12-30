@@ -4,10 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncovering Latent Pathological Signatures in Pulmonary CT via Cross-Window Knowledge Distillation](https://arxiv.org/abs/2605.12562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnDA: Unpaired Domain Alignment for Cross-Modal Knowledge Transfer in Medical Imaging](https://arxiv.org/abs/2607.21546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Efficient LLM Serving: An Empirical Study of Frameworks, Optimizations Algorithms, and Real-World Adoption](https://arxiv.org/abs/2608.03036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Everyday Communication Patterns, Stress, and Productivity in Hybrid Work through Egocentric Wearable Audio Sensing](https://arxiv.org/abs/2610.37270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Fault Tolerance of Adversarially Robust Pruned Models](https://doi.org/10.1109/naecon70028.2026.11675025) | 2026 | NAECON  - IEEE National Aerospace and Electronics Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Understanding the Impact of Model Pruning on Long-Tail Forgetting and Explanation Reliability in Medical Imaging](https://arxiv.org/abs/2609.07803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Response Geometry for Structured Pruning](https://arxiv.org/abs/2609.18239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Depth and Width Pruning for LLMs via Binary Knapsack Optimization](https://arxiv.org/abs/2608.12953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uni-Light: An Ultra-Lightweight Framework via Uncertainty-Aware Knowledge Distillation for Brain Tumour Segmentation](https://arxiv.org/abs/2609.06729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniPASE: A Generative Model for Universal Speech Enhancement with High Fidelity and Low Hallucinations](https://doi.org/10.1109/taslpro.2026.3717231) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Universal Textual Teaching for LLMs](https://arxiv.org/abs/2610.12114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unknown-Traffic Detection, Calibration and Shortcut Reliance in Distilled Encrypted-Traffic Classifiers over One Year](https://arxiv.org/abs/2609.31141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlearning Noise in PINNs: A Selective Pruning Framework for PDE Inverse Problems](https://arxiv.org/abs/2602.19967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlearning to Protect: A Distilled Reinforcement Learning Framework with Privacy-Preserving Feature Unlearning and XAI for IoT Security](https://arxiv.org/abs/2607.07635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing MLLMs on the Edge: A Unified Framework for Cross-Modal ReID via Adaptive SVD Distillation](https://arxiv.org/abs/2602.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Structured Pruning for Reasoning Language Models via Attention-Preserving MLP Trimming](https://arxiv.org/abs/2610.19121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking the Specialization Capability of PPG Foundation Models for Wearable Signals through Structured Pruning and Adaptive Fine-Tuning](https://arxiv.org/abs/2610.33788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://arxiv.org/abs/2606.07474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Head Network Personalization for Split Computing via Federated Learning](https://arxiv.org/abs/2610.27952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling the Unknown: Open Vocabulary Object Detection with Scene Graphs](https://arxiv.org/abs/2606.05916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using deep learning for predicting cleansing quality of colon capsule endoscopy images](https://arxiv.org/abs/2601.13412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable selection with regular vine copulas: Markov blanket recovery by voting over structures](https://arxiv.org/abs/2612.22211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGGA: Geometry-Grounded Autoencoder for Video Generation](https://arxiv.org/abs/2610.16204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Transformer-Based Edge Image Analytics for Intelligent Traffic Monitoring](https://doi.org/10.58346/jowua.2026.i4.081) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Visual-Advantage On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2605.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Disentangled Diffusion Autoencoders: Scalable Counterfactual Generation for Foundation Models](https://arxiv.org/abs/2601.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](https://arxiv.org/abs/2607.00382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

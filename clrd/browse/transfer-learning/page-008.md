@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resonant Microstructures as Dirac-type Sources for Acoustic Wave Control](https://arxiv.org/abs/2605.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ResoSeg: Resonance Tagger using Transformer and Segment Model](https://arxiv.org/abs/2609.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Restoring Neural Network Plasticity for Faster Transfer Learning](https://doi.org/10.1007/978-3-032-11733-5_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Air-Ground Collaboration: A Progressive Cross-Task Benchmark and Socialized Learning Framework](https://arxiv.org/abs/2606.18841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis](https://doi.org/10.1007/978-3-032-48949-4_27) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
@@ -65,6 +68,7 @@
 | [SenCos-GEM: SENet-Calibrated and Law-of-Cosines-Constrained Geometry-Enhanced Molecular Representation for Property Prediction](https://arxiv.org/abs/2607.20551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SenFlow: Inter-Sentence Flow Modeling for AI-Generated Text Detection in Hybrid Documents](https://arxiv.org/abs/2606.18946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sentence Specificity Scores for Collaborative Technical Documentation: A Domain-Transfer Study](https://arxiv.org/abs/2610.01046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seq 742_ Primary Provenance and Human-in-Command Physical, Codicological, and Epistemological Audit of a Fifteen-Page Preliminary Report on Quantum Imaging, Diamond NV Sensing, and Topological Data Analysis for the Lindisfarne Gospels: Scattering-Loss and Lattice-Strain Boundaries, Planar QTDA Complexity, and Source-Hierarchy Isolation](https://doi.org/10.5281/zenodo.25733622) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sequential kinase-domain adaptation and reward-guided autoregressive molecular generation for MKNK1/MKNK2-oriented design](https://doi.org/10.5281/zenodo.22806346) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sequential Transfer Learning for Plant Disease Recognition Across Perennial Crop Domains Using MobileNetV2-CBAM](https://arxiv.org/abs/2611.00080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sex Estimation from Footwear Outsole Impressions Using CNN Transfer Learning and Interpretable Image Statistics](https://arxiv.org/abs/2609.25386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [TokaMind for Power Grid: Cross-Domain Transfer from Fusion Plasma](https://arxiv.org/abs/2605.11033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation](https://arxiv.org/abs/2612.07968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Token-UNet: A New Case for Transformers Integration in Efficient and Interpretable 3D UNets for Brain Imaging Segmentation](https://doi.org/10.1371/journal.pone.0354511) | 2026 | PLOS One | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Informed Prompt-Conditioned Universal Segmentation of Uterine Structures from Ultrasound and MRI](https://arxiv.org/abs/2610.06494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ToTo: Token Topology Evolution for Unified Multimodal Personalization](https://arxiv.org/abs/2612.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Toward AI-Driven Phytoplankton Event Detection from Image Classification: Temporal Aggregation Under Domain Shift](https://arxiv.org/abs/2610.23932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

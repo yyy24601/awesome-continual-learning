@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Code and Synthetic Benchmarks for: When Should Magnetic and Induced Polarization Images Be Coupled? Screening and Registration by Unbalanced Transport](https://doi.org/10.5281/zenodo.25658677) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodecMotion-OAD: Efficient Online Action Detection with Compressed-Domain Motion](https://arxiv.org/abs/2610.26915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COG: Confidence-aware Optimal Geometric Correspondence for Unsupervised Single-reference Novel Object Pose Estimation](https://arxiv.org/abs/2603.00493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +114,7 @@
 | [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep kernel video approximation for unsupervised action segmentation](https://arxiv.org/abs/2604.21572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Residual Networks Learn the Geodesic Curve in the Wasserstein Space](https://doi.org/10.4208/jml.260626) | 2026 | Journal of Machine Learning | — | — | Metadata verified | metadata_api |
 | [Demographic Parity Tails for Regression](https://arxiv.org/abs/2604.02017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographics of Close-In TESS Exoplanets Orbiting FGK Main-sequence Stars](https://doi.org/10.1093/mnras/stag022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density-Level Backward Error for Low-NFE Generative Flows](https://arxiv.org/abs/2610.29475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,7 +139,7 @@
 | [Dimension-Free Sinkhorn for Optimal Transport: Bypassing Extremal Costs](https://arxiv.org/abs/2604.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DimFlow: Bidirectional Grid-Expert Learning for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2610.34952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Direction, volatility and leverage in Chatterjee&#x27;s rank correlation](https://arxiv.org/abs/2612.44733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direction, volatility and leverage in Chatterjee&#x27;s rank correlation](https://arxiv.org/abs/2612.44733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](https://arxiv.org/abs/2611.31256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discontinuities in optimal transport between nonconvex domains](https://arxiv.org/abs/2611.03950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DISCOVER: A Solver for Distributional Counterfactual Explanations](https://arxiv.org/abs/2603.16436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,6 +147,8 @@
 | [Discovering Sparse Counterfactual Factors via Latent Adjustment for Survey-based Community Intervention](https://arxiv.org/abs/2605.04460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovery of a Barred-Spiral Galaxy at $z_{spec}$ = 3.16 I: Bar Identification and Properties](https://doi.org/10.3847/1538-4357/ae8023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Einstein metrics on unicyclic graphs](https://arxiv.org/abs/2607.14748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discrete Integer Optics and Sparse-Graph 1/r Gravity: Holographic Boundary Shells, Phase Rigidity, and Emergent Transport](https://doi.org/10.5281/zenodo.25764572) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Discrete Integer Optics and Sparse-Graph 1/r Gravity: Holographic Boundary Shells, Phase Rigidity, and Emergent Transport](https://doi.org/10.5281/zenodo.25764450) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disentangle Object and Non-object Infrared Features via Language Guidance](https://arxiv.org/abs/2601.09228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Marginal Capacity from Geometry in Optimal-Transport Label Transfer](https://arxiv.org/abs/2610.14853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Dual-Vocabulary Language Model for Cross-Tokenizer Distillation](https://arxiv.org/abs/2609.33816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoCL: Dual-Path Online Continual Learning](https://arxiv.org/abs/2611.23598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamical Optimal Transport with $\mathfrak{so}(d)$-Invariance: From Theory to Computation](https://arxiv.org/abs/2607.16782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamical Unbalanced Optimal Transport: Duality, Reachability, and Computation](https://arxiv.org/abs/2611.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Delayed Tree Expansion For Improved Multi-Path Speculative Decoding](https://arxiv.org/abs/2602.16994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Generalized Gromov-Wasserstein Optimal Transport](https://arxiv.org/abs/2609.20008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Graph Structure Learning via Resistance Curvature Flow](https://arxiv.org/abs/2601.08149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A statistical measure of trust in generative AI](https://arxiv.org/abs/2611.30286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Step Forward Towards Trustworthy Risk-Aware Facial Retrieval (RA-FR)](https://arxiv.org/abs/2607.16279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymmetric Paired-Annotation Learning for Multi-Structure ULF Pediatric Brain MRI Segmentation](https://arxiv.org/abs/2609.02210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic length of conformal prediction intervals under different tail allocations](https://arxiv.org/abs/2604.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic Risk Calibration for Selective Question Answering](https://arxiv.org/abs/2608.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Evaluation of Black-Box Uncertainty Estimation Methods for Large Language Models](https://arxiv.org/abs/2606.19868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Class-Conditional (Mondrian) vs. Marginal Split Conformal Prediction on Severely Imbalanced OpenML Benchmarks](https://doi.org/10.5281/zenodo.25288884) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Classification-Powered Conformal Inference for Zero-inflated Outcomes](https://arxiv.org/abs/2605.04219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Classifier Calibration at Scale: An Empirical Study of Model-Agnostic Post-Hoc Methods](https://arxiv.org/abs/2601.19944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLDRoute: Conditional Latent Diffusion for Routability Map Generation in Physical Design](https://arxiv.org/abs/2607.16674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Climate-Invariant Conformal Prediction Intervals for Multi-Horizon Solar and Wind Forecasting](https://arxiv.org/abs/2607.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinically Aware Synthetic Image Generation for Concept Coverage in Chest X-ray Models](https://arxiv.org/abs/2603.15525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

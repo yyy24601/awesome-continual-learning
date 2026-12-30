@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MixPro: Simple yet Effective Data Augmentation for Prompt-based Learning](https://doi.org/10.1007/s13042-025-02548-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLSD: A Novel Few-Shot Learning Approach to Enhance Cross-Target and Cross-Domain Stance Detection](https://arxiv.org/abs/2509.03725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Agnostic Meta-Learning for Fault Diagnosis of Induction Motors in Data-Scarce Environments with Varying Operating Conditions and Electric Drive Noise](https://doi.org/10.1109/tec.2025.3556100) | 2025 | IEEE Transactions on Energy Conversion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs](https://arxiv.org/abs/2406.12513) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBR -- Boosting Adaptive Classification By Retrieval of Encrypted Network Traffic with Out-of-distribution](https://arxiv.org/abs/2403.11206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CellularLint: A Systematic Approach to Identify Inconsistent Behavior in Cellular Network Specifications](https://arxiv.org/abs/2407.13742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chain of Stance: Stance Detection with Large Language Models](https://arxiv.org/abs/2408.04649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

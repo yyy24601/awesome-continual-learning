@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs](https://arxiv.org/abs/2609.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems](https://arxiv.org/abs/2603.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Per-Player Local Methods for Multiplayer Federated Learning: Exact Convergence via Increment Sharing](https://arxiv.org/abs/2611.08686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Proximal Federated Learning for Non-Convex Composite Optimization on Heterogeneous Data](https://arxiv.org/abs/2603.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Enhancing Federated Learning Methods with Third-Order Optimization](https://arxiv.org/abs/2611.39291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Federated Quadruplet Learning: Stochastic Client Selection and Embedding Stability Analysis](https://arxiv.org/abs/2605.07888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](https://doi.org/10.1109/codit70676.2026.11630900) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Privacy in Federated Learning via Dual Obfuscation of Gradients and Training Images](https://arxiv.org/abs/2608.19650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

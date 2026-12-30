@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Local Intrinsic Dimensionality of Ground Motion for Early Detection of Catastrophic Slope Failure](https://doi.org/10.1007/978-3-032-37682-4_14) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Local Margin Restoration for Test-Time Adaptation of Vision-Language Models](https://doi.org/10.1145/3767308.3835113) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Local Support Learning](https://arxiv.org/abs/2610.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Local Updates, Global Learning (LUGL): Playing Games with non-incremental Learners](https://doi.org/10.1109/tg.2026.3728111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Locas: Your Models are Principled Initializers of Locally-Supported Parametric Memories](https://arxiv.org/abs/2602.05085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning](https://arxiv.org/abs/2612.14931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [OmniRAS: Standardizing Foundation Model Training and Evaluation in Robot-Assisted Surgery](https://arxiv.org/abs/2608.31048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On Catastrophic Forgetting in Low-Rank Decomposition-Based Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2603.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes](https://arxiv.org/abs/2610.03829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.23865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On-Device Continual Learning with Dual-Stage Buffer and Dynamic Loss for Point-of-Care Pneumonia Diagnosis](https://arxiv.org/abs/2605.19201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One Adapter for All: Towards Unified Representation in Step-Imbalanced Class-Incremental Learning](https://arxiv.org/abs/2603.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual Learning](https://arxiv.org/abs/2608.31096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?](https://arxiv.org/abs/2611.36251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

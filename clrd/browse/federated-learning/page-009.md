@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Making Federated Learning Faster: How to Cut Down Communication Delays in Decentralized IoT Networks](https://doi.org/10.55041/ijcope.ngtdac.043) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
+| [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning](https://arxiv.org/abs/2612.46395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEDfl Getting Started PoC: Federated Learning Dataset for Hospital One-Year Mortality Prediction](https://doi.org/10.5281/zenodo.25659721) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [MedFL-Stress: A Systematic Robustness Evaluation of Federated Brain Tumor Segmentation under Cross-Hospital MRI Appearance Shift](https://arxiv.org/abs/2605.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedMix: Specialization-Consistent Federated Sparse MoEs under Modality Heterogeneity](https://arxiv.org/abs/2608.13911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Med-MMFL: A Multimodal Federated Learning Benchmark in Healthcare](https://arxiv.org/abs/2602.04416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEMOA: Massive Mixtures of Online Agents via Mean-Field Decentralized Nash Equilibria](https://arxiv.org/abs/2605.05492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,6 +44,7 @@
 | [Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime](https://arxiv.org/abs/2611.31880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-center Medical Data Mining with FL-Net - A One-stop Shop for Federated Learning](https://arxiv.org/abs/2609.20650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiMental-IAS: A Multimodal Driver Mental State Analysis Dataset for Context-Aware Non-IID Evaluation](https://arxiv.org/abs/2611.02790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Adaptive Personalized Federated Learning for Jamming Detection in IoT Networks](https://hal.science/hal-05915666v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Multimodal data security and privacy challenges in AR/VR-enabled intelligent immersive systems](https://doi.org/10.1049/pbse031e_ch4) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Multimodal Deep Learning for Breast Cancer: A Systematic Review of Histopathological Imaging and Genomic Data Integration](https://doi.org/10.21203/rs.3.rs-12124768/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Multimodal Federated Learning under Dual-Axis Modality Missingness](https://arxiv.org/abs/2608.09240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,6 +131,7 @@
 | [Personalised federated learning for Riemannian and Euclidean EEG decoding](https://arxiv.org/abs/2609.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized and Adaptive Federated Learning for Canine Cardiomegaly Keypoint Prediction](https://arxiv.org/abs/2611.18789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Personalized Federated Learning as Bilevel Optimization](https://doi.org/10.5281/zenodo.25156666) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Personalized Federated Learning for EEG-Based Emotion Detection](https://doi.org/10.12785/ijcds/1571205723) | 2026 | International Journal of Computing and Digital Systems | — | — | Metadata verified | metadata_api |
 | [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning for Tensor Regression](https://arxiv.org/abs/2608.27191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +142,7 @@
 | [Personalized Multi-Agent Average Reward TD-Learning via Joint Linear Approximation](https://arxiv.org/abs/2603.02426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PFedHASNet: A Personalized Federated Hybrid Analog-Spike Network for Multi-Subject Motor Imagery EEG Decoding](https://arxiv.org/abs/2611.32019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pFedNavi: Structure-Aware Personalized Federated Vision-Language Navigation for Embodied AI](https://doi.org/10.1109/infocom59046.2026.11680067) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PFedQAvg-DP Personalized Quantum Federated Framework for Privacy-Aware Non-IID Breast Cancer Histopathology Classification](https://doi.org/10.58346/jowua.2026.i4.195) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [PFedQFT: Personalized Federated Quantum-Inspired Fine-Tuning for Medical Large Language Models](https://arxiv.org/abs/2610.25712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pFedUL: Layer-Aware Federated Unlearning for Personalized Federated Learning](https://doi.org/10.32604/cmc.2026.085409) | 2026 | Computers, Materials &amp;amp; Continua | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PFL-IDS: Privacy-aware personalized federated learning for IoT intrusion detection (code and results)](https://doi.org/10.5281/zenodo.24155350) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -174,6 +182,7 @@
 | [Privacy-enhanced federated learning via asynchronous aggregation and local differential perturbation](https://doi.org/10.1117/12.3106592) | 2026 | Third International Conference on Big Data, Computational Intelligence, and Applications (BDCIA ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy-Enhanced Zero-Order Federated Learning via xMK-CKKS over Wireless Channels](https://doi.org/10.1109/wimob70978.2026.11777948) | 2026 | 22nd International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence](https://arxiv.org/abs/2609.39787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning](https://arxiv.org/abs/2612.45970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Leakage in Federated Learning: Gradient-Based Client Identity Inference and Defenses for Inertial Sensing in Vehicular Edge Networks](https://doi.org/10.1109/vtc2026-fall68024.2026.11758404) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy Leakage in Federated Learning in Radiology Reports: A Comparative Evaluation of Tokenizer-Driven Privacy Risks](https://arxiv.org/abs/2607.14205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Limits of Quantum Noise in Federated Quantum Learning: Theory and Certified Audits for Intrusion Detection](https://doi.org/10.5281/zenodo.25595005) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Privacy-Preserving Federated Learning: Integrating Zero-Knowledge Proofs in Scalable Distributed Architectures](https://arxiv.org/abs/2605.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-preserving federated learning on heterogeneous biomedical data using flower](https://doi.org/10.3217/9de61-9mb92) | 2026 | TUGraz OPEN Library (Graz University of Technology) | — | — | Metadata verified | metadata_api |
 | [Privacy-Preserving Federated Learning via Differential Privacy and Homomorphic Encryption for Cardiovascular Disease Risk Modeling](https://arxiv.org/abs/2604.27598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Federated Learning with Data-Efficient Vision Transformers for Microscopic Fungal Image Classification](https://doi.org/10.66395/globeis.24) | 2026 | GlobeIS International Journal of Global Information Systems | — | — | Metadata verified | metadata_api |
-| [Privacy-Preserving Federated Learning with Verifiable Fairness Guarantees](https://arxiv.org/abs/2601.12447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Federated Loss Exploration for Vision-Based Perception under Non-IID Data](https://arxiv.org/abs/2610.32626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Federated Radio Map Learning for Wireless Digital Twins via Adaptive Noise Allocation](https://arxiv.org/abs/2605.15560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Generation Fraud Detection for Distributed Photovoltaic Systems: A Solar Irradiance-Fused Federated Learning Framework](https://doi.org/10.1109/tsg.2026.3692585) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Privacy-Preserving Healthcare Analytics Using Federated Learning Architectures](https://doi.org/10.55041/ijcope.ngtdac.090) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [Privacy-Preserving Hierarchical Forecasting](https://arxiv.org/abs/2612.01166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving IoT Network Malware Detection via Federated Learning with LLM-Driven Explainable Threat Intelligence](https://doi.org/10.4108/eetiot.14688) | 2026 | EAI Endorsed Transactions on Internet of Things | — | — | Metadata verified | metadata_api |
-| [Privacy-Preserving Machine Learning for IoT: A Cross-Paradigm Survey and Future Roadmap](https://arxiv.org/abs/2603.13570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

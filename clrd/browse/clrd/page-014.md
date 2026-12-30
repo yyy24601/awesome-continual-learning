@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anytime Training with Schedule-Free Spectral Optimization](https://arxiv.org/abs/2605.23061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Aortic Occlusion for Catastrophic Pelvic Hemorrhage: A 17‐Year Survival Case Report and Surgical Insights](https://doi.org/10.1002/ccr3.71786) | 2026 | Clinical Case Reports | — | — | Metadata verified | metadata_api |
+| [APCoTTA: Continual Test-Time Adaptation for Semantic Segmentation of Airborne LiDAR Point Clouds](https://doi.org/10.1016/j.isprsjprs.2026.04.040) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Apertus 1.5: From Open Text Models to Open Multimodal Reasoners](https://arxiv.org/abs/2610.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Approximate Dynamic Programming for MEDEVAC Dispatch Optimizationunder Catastrophic Flood Conditions: A Case Study of the Gharb Region, Morocco](https://doi.org/10.3329/bjms.v25i2.88733) | 2026 | Bangladesh Journal of Medical Science | — | — | Metadata verified | metadata_api |
+| [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Probabilistic Generative Model for Spectral Speech Enhancement](https://doi.org/10.1109/ojsp.2026.3695788) | 2026 | IEEE Open Journal of Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AQCat25: Unlocking spin-aware, high-fidelity machine learning potentials for heterogeneous catalysis](https://doi.org/10.1038/s41524-026-02099-6) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AQL-Lite: Enabling Efficient Knowledge Acquisition for Arabic LLMs via Data-Centric Continual Pretraining](https://arxiv.org/abs/2610.30344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Chain-of-Experience for Continual LLM Improvement](https://arxiv.org/abs/2608.18027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation](https://arxiv.org/abs/2608.02326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Challenges of Explainability in Continual Learning for Time Series Forecasting](https://arxiv.org/abs/2607.19382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Chameleon: A Multiplier-Free Temporal Convolutional Network Accelerator for End-to-End Few-Shot and Continual Learning from Sequential Data](https://doi.org/10.1109/jssc.2025.3645640) | 2026 | IEEE Journal of Solid-State Circuits | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CHiL(L)Grader: Calibrated Human-in-the-Loop Short-Answer Grading](https://arxiv.org/abs/2603.11957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CI-CBM: Class-Incremental Concept Bottleneck Model for Interpretable Continual Learning](https://arxiv.org/abs/2604.14519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning](https://arxiv.org/abs/2608.21899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CIRSeg: Coarse-to-Fine Intensity-Robust Liver Segmentation with Source-Free Continual Test-Time Adaptation](https://arxiv.org/abs/2610.09784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CL3DOD: Understanding the Stability-Plasticity Dilemma in Outdoor Class-Incremental 3D Object Detection](https://arxiv.org/abs/2611.03229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

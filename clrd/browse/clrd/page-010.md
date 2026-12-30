@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
 | [Lifelong-RL: Lifelong Relaxation Labeling for Separating Entities and Aspects in Opinion Targets.](http://www.ncbi.nlm.nih.gov/pubmed/29756130) | 2016 | EMNLP | B | A&#42; | Candidate | curated_label |
 | Using Task Features for Zero-Shot Knowledge Transfer in Lifelong Learning | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
 | [A PAC-Bayesian Bound for Lifelong Learning](https://arxiv.org/abs/1311.2838) | 2014 | ICML | A | A&#42; | Metadata verified | curated_label |
@@ -27,15 +28,9 @@
 | Efficient Test-Time Model Adaptation without Forgetting | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | [&#96;GEM&#96;: Gradient Episodic Memory for Continual Learning. NIPS2017](https://arxiv.org/abs/1706.08840) | Unknown | NeurIPS | A | A&#42; | Conflict | curated_label |
 | Generalisation in Lifelong Reinforcement Learning through Logical Composition | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
-| Generalising without Forgetting for Lifelong Person Re-Identification | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
-| Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | GFM: Building Geospatial Foundation Models via Continual Pretraining | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Label-Efficient Online Continual Object Detection in Streaming Video | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
@@ -145,10 +140,12 @@
 | [Language-Aware Prompt Tuning for Parameter-Efficient Seamless Language Expansion in Multilingual ASR](https://doi.org/10.21437/interspeech.2025-1875) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Language-Inspired Relation Transfer for Few-shot Class-Incremental Learning](https://doi.org/10.1109/tpami.2024.3492328) | 2025 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Learning without Forgetting for Vision-Language Models](https://doi.org/10.1109/tpami.2025.3540889) | 2025 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Lifelong Morphology Learning for Deformable Embodied Agents](https://openreview.net/forum?id=Yj3nrxLdhE) | 2025 | IROS | C | A | Metadata verified | curated_label |
 | [Listen, Analyze, and Adapt to Learn New Attacks: An Exemplar-Free Class Incremental Learning Method for Audio Deepfake Source Tracing](https://doi.org/10.21437/interspeech.2025-16) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Loci: Federated Continual Learning of Heterogeneous Tasks at Edge](https://doi.org/10.1109/tpds.2025.3531123) | 2025 | IEEE Transactions on Parallel and Distributed Systems | A | — | Metadata verified | metadata_api |
 | [Mixture of LoRA Experts for Low-Resourced Multi-Accent Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2025-775) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [MM-NeRF: Multimodal-Guided 3D Multi-Style Transfer of Neural Radiance Field](https://doi.org/10.1109/tvcg.2024.3476331) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | metadata_api |
+| [Modular Embedding Recomposition for Incremental Learning](https://arxiv.org/abs/2508.16463) | 2025 | BMVC | C | A | Metadata verified | curated_label |
 | [MuseumMaker: Continual Style Customization without Catastrophic Forgetting](https://arxiv.org/abs/2404.16612) | 2025 | TIP | A | — | Metadata verified | curated_label |
 | [Parameter-Efficient Fine-Tuning for Low-Resource Text-to-Speech via Cross-Lingual Continual Learning](https://doi.org/10.21437/interspeech.2025-1344) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [PASS++: A Dual Bias Reduction Framework for Non-Exemplar Class-Incremental Learning](https://arxiv.org/abs/2407.14029) | 2025 | TPAMI | A | — | Metadata verified | curated_label |
@@ -158,9 +155,11 @@
 | [Rehearsal with Auxiliary-Informed Sampling for Audio Deepfake Detection](https://doi.org/10.21437/interspeech.2025-2298) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Simple Lifelong Learning Machines](https://doi.org/10.1109/tpami.2025.3595364) | 2025 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Edge Computing Environments](https://doi.org/10.1109/tsc.2025.3583174) | 2025 | IEEE Transactions on Services Computing | A | — | Metadata verified | metadata_api |
+| [Stimulating Catastrophic Forgetting in Class-Wise Unlearning via UAP](https://openreview.net/forum?id=iy5XJ7Uh4r) | 2025 | ECML PKDD | B | A | Metadata verified | curated_label |
 | [TAR: Teacher-Aligned Representations via Contrastive Learning for Quadrupedal Locomotion](https://doi.org/10.1109/iros60139.2025.11247281) | 2025 | IROS | C | A | Metadata verified | metadata_api |
 | [Unsupervised Video Continual Learning via Non-Parametric Deep Embedded Clustering](https://arxiv.org/abs/2508.21773) | 2025 | BMVC | C | A | Metadata verified | curated_label |
 | [Weight Factorization and Centralization for Continual Learning in Speech Recognition](https://doi.org/10.21437/interspeech.2025-1701) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [When Meta-Learning Meets Online and Continual Learning: A Survey](https://doi.org/10.1109/tpami.2024.3463709) | 2025 | TPAMI | A | — | Metadata verified | metadata_api |
 | [(ECML-PKDD) ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | ECML PKDD | B | A | Conflict | curated_label |
 | [Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction](https://aclanthology.org/2025.naacl-long.205.pdf) | 2025 | NAACL | B | A | Candidate | curated_label |
 | [On the Robustness of Generative Retrieval Models: An Out-of-Distribution Perspective](https://link.springer.com/chapter/10.1007/978-3-031-88711-6_26) | 2025 | ECIR | C | A | Candidate | curated_label |
@@ -204,3 +203,4 @@
 | [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://doi.org/10.1109/iros58592.2024.10801543) | 2024 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards continual egocentric activity recognition: A multi-modal egocentric activity dataset for continual learning](https://doi.org/10.1109/tmm.2023.3295899) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
 | [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |

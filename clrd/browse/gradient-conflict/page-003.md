@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Influence Score for Improving Midtraining on Multimodal Understanding](https://arxiv.org/abs/2612.11048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence of high-index saddle dynamics for degenerate saddle points on critical manifolds](https://doi.org/10.1137/26m1847297) | 2026 | SIAM Journal on Numerical Analysis | — | — | Metadata verified | metadata_api |
 | [Co-Optimizing Renewable Accommodation and PEM Electrolyzer Degradation: A Health-Aware Adaptive Operational Strategy](https://doi.org/10.3390/app162412317) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Coordinated Planning of Medium- and Low-Voltage Flexible Interconnections in AC/DC Distribution Networks Considering Generation and Load Complementarity](https://doi.org/10.3390/pr14244050) | 2026 | Processes | — | — | Metadata verified | metadata_api |
@@ -182,6 +183,7 @@
 | [Gradient Surgery for Physics-Informed Neural Networks](https://arxiv.org/abs/2609.30966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Update Mismatch: Rethinking Conflict-Free Training of Physics-Informed Neural Networks](https://arxiv.org/abs/2609.01558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAIN: Group Aggregation via Min-Norm Objective](https://arxiv.org/abs/2606.22917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAPE: Rethinking the Velocity Field and Integration for Inversion-Free Flow Editing](https://arxiv.org/abs/2612.46980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-dependent pooling: adaptive granularity in hierarchical graph neural networks](https://arxiv.org/abs/2610.33623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRASP: Gradient-Aligned Sequential Parameter Transfer for Memory-Efficient Multi-Source Learning](https://arxiv.org/abs/2606.14900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Greedy-gradient routing algorithms for optimizing data flow distribution in heterogeneous communication networks](https://doi.org/10.31772/2712-8970-2026-27-4-603-621) | 2026 | Siberian Aerospace Journal | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [HiMARS: Hybrid multi-objective algorithms for recommender systems](https://arxiv.org/abs/2604.07572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid multi-objective optimization of low-thrust interplanetary trajectories via Sims-Flanagan transcription and an evolutionary algorithm](https://arxiv.org/abs/2612.37861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting](https://arxiv.org/abs/2610.28807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Surrogate-Based Multi-Objective Optimization of Graded BCC Lattices](https://arxiv.org/abs/2602.17561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hydrodynamic performance evaluation and optimization of counter-current downer reactor technology](https://doi.org/10.25781/kaust-bamwy) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |

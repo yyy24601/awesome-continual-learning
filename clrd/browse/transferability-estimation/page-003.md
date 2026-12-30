@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating the Transferability of Leaf Spectral Absorption Features for Nutrient Estimation Across Crop Species and Sensing Configurations](https://doi.org/10.22541/essoar.15014996/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
+| [FACE-IISER Kolkata](https://doi.org/10.5281/zenodo.25368433) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Federated Learning in Active STARS-Aided Uplink Networks](https://doi.org/10.1109/tvt.2025.3590980) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FEVessel: Mesh-Independent Analysis of 3D Pressure Vessels with the Label-Free Pretrained Finite Element Method](https://arxiv.org/abs/2607.17318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fewer Tokens, More Answers: Verifiable-Reward Tuning of an Ornith-Style VLM for Multi-View Driving QA](https://arxiv.org/abs/2611.00833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fidelis: Exploiting Task Similarity for Low-overhead Distributed Workflow Audit and Replay](https://doi.org/10.5281/zenodo.23992521) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning](https://arxiv.org/abs/2608.18361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Filtered Reasoning Score: Evaluating Reasoning Quality on a Model&#x27;s Most-Confident Traces](https://arxiv.org/abs/2604.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,6 +84,7 @@
 | [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Potential Energy Surfaces of Hydrogen Atom Transfer Reactions in Peptides](https://doi.org/10.1039/d6dd00054a) | 2026 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Stunt Driving for Safe Autonomous Agile Maneuvers](https://arxiv.org/abs/2612.07925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the quantum information geometry of QAOA](https://arxiv.org/abs/2612.45824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LegalRewardBench: Benchmarking Reward Models for Legal Preference Evaluation](https://arxiv.org/abs/2610.18299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let the Carrier Carry the Attack: Preserving the Subject in Adversarial Image Generation](https://arxiv.org/abs/2609.39723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Kernel Symmetry for Joint Compression and Error Mitigation in Edge Model Transfer](https://doi.org/10.1109/widspsu69342.2026.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets](https://arxiv.org/abs/2610.29025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Singleton Higson Coronas and Coarse Ends of Polish Groups](https://arxiv.org/abs/2612.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://arxiv.org/abs/2612.43538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
-| [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Agriculture and Food Security: A Narrative Review of AI and Precision Farming](https://doi.org/10.64803/cessmuds.v2.235) | 2026 | Proceedings of The International Conference on Computer Science Engineering Social Science and Multi-Disciplinary Studies | — | — | Metadata verified | metadata_api |
-| [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soil Thermal Conductivity in Permafrost Regions: A Review of Measurement Methods, Controlling Mechanisms, and Model Applications](https://doi.org/10.3390/land15122462) | 2026 | Land | — | — | Metadata verified | metadata_api |
-| [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

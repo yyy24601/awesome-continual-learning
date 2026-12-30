@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graph for 4D Cooperative Driving Reconstruction](https://arxiv.org/abs/2605.07910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Only Negative Spatial Curvature Unlocks Cosmic Acceleration Without Dark Energy](https://doi.org/10.5281/zenodo.25482472) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [On Surprising Effectiveness of Masking Updates in Adaptive Optimizers](https://arxiv.org/abs/2602.15322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,7 +153,7 @@
 | [SkillMOO: Multi-Objective Optimization of Agent Skills for Software Engineering](https://doi.org/10.1145/3832783.3834550) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SLAM-AGS: Slide-Label Aware Multi-Task Pretraining Using Adaptive Gradient Surgery in Computational Cytology](https://doi.org/10.1109/isbi61048.2026.11515859) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SliMOO: Interpretable Multi-Objective Evolutionary Search for LLM Depth Pruning](https://arxiv.org/abs/2610.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2601.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMR: Scheduler with Multi-Channel Map-Encoded Reinforcement Learning for Radio Telescopes](https://doi.org/10.3847/1538-3881/ae7c6a) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills](https://arxiv.org/abs/2606.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design](https://arxiv.org/abs/2611.33417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\textbf{AGT$^{AO}$}$: Robust and Stabilized LLM Unlearning via Adversarial Gating Training with Adaptive Orthogonality](https://arxiv.org/abs/2602.01703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery](https://arxiv.org/abs/2604.14176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THE LOJJY THEORY A New Interpretation of Unresolved Particle Physics Phenomena](https://doi.org/10.5281/zenodo.25020427) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization](https://arxiv.org/abs/2602.11126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Theory of Evolutionary Computation: What, Why, and Where To](https://arxiv.org/abs/2612.44453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

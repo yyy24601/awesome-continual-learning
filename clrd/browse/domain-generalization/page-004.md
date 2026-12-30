@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Resolution Attention-Gated Deep Learning with Ordinal Regression for Diabetic Retinopathy Grading: A Quantified Assessment of Cross-Domain Generalization](https://arxiv.org/abs/2604.17341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Stream Cross-Anchor Correction Grounding Long-Form Captions and the Domain Limits of Object-Level Anchors](https://arxiv.org/abs/2608.12746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EagleVision: A Multi-Task Benchmark for Cross-Domain Perception in High-Speed Autonomous Racing](https://arxiv.org/abs/2604.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models](https://arxiv.org/abs/2609.22150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EdgeMask-DG&#42;: Learning Domain-Invariant Graph Structures via Adversarial Edge Masking](https://arxiv.org/abs/2602.05571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EDGER: EDge-Guided with HEatmap Refinement for Generalizable Image Forgery Localization](https://arxiv.org/abs/2605.12002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Robust Speaker Diarization via Structured Pruning of Self-Supervised Models](https://doi.org/10.1109/taslpro.2026.3675801) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient classical training of model-free quantum photonic reservoir](https://arxiv.org/abs/2604.12441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Continuous DEM Reconstruction under Limited Target-Resolution Supervision](https://arxiv.org/abs/2609.29864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Long-Horizon Learning for Learned Optimization](https://arxiv.org/abs/2607.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts](https://arxiv.org/abs/2610.06147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Target Priors Before Image Translation: A Decoupled Training Paradigm for Cross-Modal Image Translation in Remote Sensing](https://arxiv.org/abs/2608.28517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Perturb Hidden Representations for Generalizable Deep Learning](https://arxiv.org/abs/2605.29525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Reason and Use Tools through Unsupervised Fine-Tuning in Task-Oriented Dialog Systems](https://arxiv.org/abs/2608.30426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Skills using Goal-Conditioned Bisimulation](https://arxiv.org/abs/2610.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning visual representations for compositional analysis of artworks and photographs](https://arxiv.org/abs/2608.06142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lessons and Open Questions from a Unified Study of Camera-Trap Species Recognition Over Time](https://arxiv.org/abs/2603.20509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let the Heads Talk: Beyond Diagonal Graph Attention](https://arxiv.org/abs/2610.01494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEVIRDet: A Million-Scale 159-Category Dataset and Foundation Model for Universal Remote Sensing Object Detection](https://arxiv.org/abs/2606.25312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://doi.org/10.63317/3bg3jhcbj8in) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://doi.org/10.1109/tensymp61132.2024.10752197) | 2024 | IEEE Region 10 Symposium (TENSYMP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://doi.org/10.1109/mipr62202.2024.00048) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Knowledge-augmented Few-shot Visual Relation Detection](https://arxiv.org/abs/2303.05342) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Models are Few-shot Learners for Prognostic Prediction](https://arxiv.org/abs/2302.12692) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning More Discriminative Local Descriptors for Few-shot Learning](https://arxiv.org/abs/2305.08721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

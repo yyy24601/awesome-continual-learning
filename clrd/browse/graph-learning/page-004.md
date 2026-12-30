@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Astro Generative Network: A Variational Framework for Controlled Node Insertion in Incomplete Complex Networks](https://arxiv.org/abs/2605.09446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws](https://arxiv.org/abs/2604.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks](https://arxiv.org/abs/2611.01473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication](https://arxiv.org/abs/2604.25972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Asymmetric Focal Loss Improves Graph Neural Network Prediction of Drug-Drug Interactions](https://arxiv.org/abs/2607.07611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Comparison of Pretrained Graph Neural Networks and Gradient-Boosted Ensembles for ADMET Prediction on TDC and an Industrial Benchmark — code and per-seed results](https://doi.org/10.5281/zenodo.25457052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -160,6 +165,7 @@
 | [Causal Graph Learning via Distributional Invariance of Cause-Effect Relationship](https://arxiv.org/abs/2602.03353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable Systemic Risk Assessment](https://arxiv.org/abs/2607.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causality-driven graph neural networks for robust classification](https://doi.org/10.26192/10qq38) | 2026 | University of Southern Queensland research data collection | — | — | Metadata verified | metadata_api |
 | [Causally-Constrained Probabilistic Forecasting for Time-Series Anomaly Detection](https://arxiv.org/abs/2604.17998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Mediation Analysis for Network Data with Graph Neural Network](https://arxiv.org/abs/2608.13274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Neighbourhood Learning for Invariant Graph Representations](https://arxiv.org/abs/2602.17934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-Loop Decision-Focused Learning for User-Aware Cloud Orchestration under Uncertainty](https://arxiv.org/abs/2608.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering-Based Collective Anomaly Detection in IoT Systems: A Graph Neural Network Approach](https://doi.org/10.1109/access.2026.3760319) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Clustering Node Attributed Networks with Graph Neural Networks and Self Learning](https://arxiv.org/abs/2606.13444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coarse-to-Fine Non-rigid Multi-modal Image Registration for Historical Panel Paintings based on Crack Structures](https://arxiv.org/abs/2601.16348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coden: Efficient Temporal Graph Neural Networks for Continuous Prediction](https://arxiv.org/abs/2602.12613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CO-EVOLVE: Bidirectional Co-Evolution of Graph Structure and Semantics for Heterophilous Learning](https://arxiv.org/abs/2603.19596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ADA-Net: Attention-Guided Domain Adaptation Network with Contrastive Learning for Standing Dead Tree Segmentation Using Aerial Imagery](https://arxiv.org/abs/2504.04271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning](https://arxiv.org/abs/2503.04877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting Foundation Models for Few-Shot Medical Image Segmentation: Actively and Sequentially](https://doi.org/10.1109/isbi60581.2025.10981021) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Hoeffding Tree with Transfer Learning for Streaming Synchrophasor Data Sets](https://doi.org/10.1109/bigdata47090.2019.9005720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Image Restoration for Video Surveillance: A Real-Time Approach](https://doi.org/10.63075/2jepm102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-Fidelity Reinforcement Learning for Variance Reduction in Engineering Design Optimization](https://arxiv.org/abs/2503.18229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Physics-informed Neural Networks: A Survey](https://arxiv.org/abs/2503.18181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Efficient nanophotonic devices optimization using deep neural network trained with physics-based transfer learning (PBTL) methodology](https://arxiv.org/abs/2506.10418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient PINNs via Multi-Head Unimodular Regularization of the Solutions Space](https://doi.org/10.1038/s42005-025-02248-1) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Elderly Activity Recognition in the Wild: Results from the EAR Challenge](https://arxiv.org/abs/2503.07821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EMD-Fuzzy: An Empirical Mode Decomposition Based Fuzzy Model for Cross-Stimulus Transfer Learning of SSVEP](https://arxiv.org/abs/2501.17475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emergence of Transfer Learning towards Specific Identification of Alzheimer&#x27;s Disease A Prospective Approach](https://doi.org/10.1109/ieeeconf64992.2025.10962879) | 2025 | AI-Driven Smart Healthcare for Society 5.0 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Empowering Agricultural Insights: RiceLeafBD -- A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique](https://arxiv.org/abs/2501.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Based Pseudo-Label Refining for Source-free Domain Adaptation](https://doi.org/10.1016/j.patrec.2025.04.004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

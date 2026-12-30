@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incremental Evaluation and Training in Relational Deep Learning](https://arxiv.org/abs/2608.13023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In defense of the two-stage framework for open-set domain adaptive semantic segmentation](https://arxiv.org/abs/2601.01439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IndicEval: A Bilingual Indian Educational Evaluation Framework for Large Language Models](https://arxiv.org/abs/2602.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Multilingual Detection of Alzheimer&#x27;s Disease from Speech: A Cross-Linguistic Transfer Learning Approach](https://arxiv.org/abs/2606.05545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-lingual Multi-institutional Electronic Health Record based Predictive Model](https://arxiv.org/abs/2604.00027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multilingual TinyStories: A Synthetic Combinatorial Corpus of Indic Children&#x27;s Stories for Training Small Language Models](https://arxiv.org/abs/2603.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation](https://arxiv.org/abs/2611.33628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Fusion of Histopathology Images and Electronic Health Records for Early Breast Cancer Diagnosis](https://arxiv.org/abs/2604.17122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-modal MRI-Based Alzheimer&#x27;s Disease Diagnosis with Transformer-based Image Synthesis and Transfer Learning](https://arxiv.org/abs/2601.11614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

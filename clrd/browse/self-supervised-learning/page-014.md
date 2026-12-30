@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incomplete Data Multi-Source Static Computed Tomography Reconstruction with Diffusion Priors and Implicit Neural Representation](https://arxiv.org/abs/2501.01013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning](https://arxiv.org/abs/2501.03469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Distribution Matching into Semi-Supervised Contrastive Learning for Labeled and Unlabeled Data](https://doi.org/10.1109/itc-cscc66376.2025.11137694) | 2025 | International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Intent-Interest Disentanglement and Item-Aware Intent Contrastive Learning for Sequential Recommendation](https://arxiv.org/abs/2501.07096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IROAM: Improving Roadside Monocular 3D Object Detection Learning from Autonomous Vehicle Data Domain](https://arxiv.org/abs/2501.18162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language Bias in Self-Supervised Learning For Automatic Speech Recognition](https://arxiv.org/abs/2501.19321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language-Inspired Relation Transfer for Few-shot Class-Incremental Learning](https://doi.org/10.1109/tpami.2024.3492328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LargeAD: Large-Scale Cross-Sensor Data Pretraining for Autonomous Driving](https://doi.org/10.1109/tpami.2025.3617126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LD-DETR: Loop Decoder DEtection TRansformer for Video Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2501.10787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEAD: An EEG Foundation Model for Alzheimer&#x27;s Disease Detection](https://arxiv.org/abs/2502.01678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Multimodal Pretraining Unmasked: A Meta-Analysis and a Unified Framework of Vision-and-Language BERTs](https://arxiv.org/abs/2011.15124) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Research in Vision and Language: A Review of Current and Emerging Trends](https://arxiv.org/abs/2010.09522) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task self-supervised learning for Robust Speech Recognition](https://arxiv.org/abs/2001.09239) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Music Gesture for Visual Sound Separation](https://arxiv.org/abs/2004.09476) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Autoregressive Predictive Coding for Learning Speech Representations from Local Dependencies](https://arxiv.org/abs/2011.00406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Mutual Information in Contrastive Learning for Visual Representations](https://arxiv.org/abs/2005.13149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretext-Contrastive Learning: Toward Good Practices in Self-supervised Video Representation Leaning](https://arxiv.org/abs/2010.15464) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretraining with Contrastive Sentence Objectives Improves Discourse Performance of Language Models](https://arxiv.org/abs/2005.10389) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning via Invariant Causal Mechanisms](https://arxiv.org/abs/2010.07922) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

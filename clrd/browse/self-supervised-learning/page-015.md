@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Music Gesture for Visual Sound Separation](https://arxiv.org/abs/2004.09476) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Autoregressive Predictive Coding for Learning Speech Representations from Local Dependencies](https://arxiv.org/abs/2011.00406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Mutual Information in Contrastive Learning for Visual Representations](https://arxiv.org/abs/2005.13149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretext-Contrastive Learning: Toward Good Practices in Self-supervised Video Representation Leaning](https://arxiv.org/abs/2010.15464) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretraining with Contrastive Sentence Objectives Improves Discourse Performance of Language Models](https://arxiv.org/abs/2005.10389) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Learning via Invariant Causal Mechanisms](https://arxiv.org/abs/2010.07922) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSPNet: Relative Speed Perception for Unsupervised Video Representation Learning](https://arxiv.org/abs/2011.07949) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning Across Domains](https://arxiv.org/abs/2007.12368) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Learning for Large-scale Item Recommendations](https://arxiv.org/abs/2007.12865) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

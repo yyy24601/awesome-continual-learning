@@ -4,6 +4,48 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging](https://arxiv.org/abs/2605.05161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Barycenter Convexity Detects Hilbertian Geometry](https://arxiv.org/abs/2606.28213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-Barycenter Parts for Robust Visual Retrieval](https://arxiv.org/abs/2612.37547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-based identification of metastable states in time series data via change point detection and segment clustering](https://arxiv.org/abs/2603.01989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Distance in Cosmological Structure Formation: An Optimal Transport Perspective](https://doi.org/10.1103/3n9q-x4h2) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wasserstein Filtering: A Sample Selection Method for Robust Distribution Learning](https://arxiv.org/abs/2608.13418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics](https://arxiv.org/abs/2611.33923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Formulation of Reinforcement Learning. An Optimal Transport Perspective on Policy Optimization](https://arxiv.org/abs/2604.14765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein geometry of analytic cycle spaces](https://arxiv.org/abs/2611.17496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein geometry of cycle spaces](https://hdl.handle.net/20.500.11767/154870) | 2026 | SDL | — | — | Metadata verified | metadata_api |
+| [Wasserstein geometry of nonnegative measures on finite Markov chains I: Gradient flow](https://doi.org/10.3934/cpaa.2026081) | 2026 | Communications on Pure and Applied Analysis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wasserstein gradient flow for entropic transport with fixed marginals](https://doi.org/10.5281/zenodo.25415112) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Wasserstein Mahalanobis Distances for Recovering Latent Geometry](https://arxiv.org/abs/2608.06560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Parallel Transport for Predicting the Dynamics of Statistical Systems](https://arxiv.org/abs/2603.23736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Proximal Policy Gradient](https://arxiv.org/abs/2603.02576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Radii from Local Transport Costs](https://doi.org/10.5281/zenodo.25751170) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
+| [Wasserstein random variables: Statistical analysis for optimal transport](https://arxiv.org/abs/2605.21365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Residuals: Learning Gradient Flows from Population Dynamics](https://arxiv.org/abs/2607.04738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Space of Quantum Chaos](https://arxiv.org/abs/2605.20995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Stability of the Nerve Map](https://arxiv.org/abs/2611.15938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Target Diagram for Model Evaluation](https://arxiv.org/abs/2611.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wavelet Flow Matching for Multi-Scale Physics Emulation](https://arxiv.org/abs/2605.16573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wavelet-Fusion Diffusion Model for Multimodal Brain MRI Synthesis with Modality and Metadata Conditioning](https://doi.org/10.1162/imag.a.1458) | 2026 | Imaging Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Weighted persistence intensity regression](https://arxiv.org/abs/2609.01387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration](https://arxiv.org/abs/2611.17902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeNLEX: Weakly Supervised Natural Language Explanations for Multilabel Chest X-ray Classification](https://arxiv.org/abs/2603.18752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](https://arxiv.org/abs/2612.31067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does Fréchet Distance Measure? A Directional Decomposition](https://arxiv.org/abs/2610.05518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Is Arithmetic Exchange Geometry? Part III — Infinite Galois Exchange Geometry: Arithmetic Cancellation, Dark-Mode Localization, and Spectral Criticality](https://doi.org/10.5281/zenodo.25116515) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects](https://arxiv.org/abs/2611.30599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the objective identifies: coarse couplings, exponents and geometry in neural renormalization group and machine-learned holography](https://hexagonmath.org/2612.08823) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
+| [When and How Long? The Readout-Mediator Angle in Temporal Reasoning](https://arxiv.org/abs/2605.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Are Two SAE Latents the Same Feature?](https://arxiv.org/abs/2611.05655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport](https://arxiv.org/abs/2612.15340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction](https://arxiv.org/abs/2611.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does LeJEPA Lose Fast Variables? Temporal Alignment in Multi-Timescale and Non-Gaussian Worlds](https://doi.org/10.5281/zenodo.25311262) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When Fine-Tuning Hurts: Cross-Benchmark Generalization of Learned Clone Detectors (Replication Package)](https://doi.org/10.5281/zenodo.25072488) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [When LLMs Analyze Scars: From Images to Clinically-Meaningful Features](https://arxiv.org/abs/2606.18063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization](https://arxiv.org/abs/2612.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Riemann flows with Wasserstein: Generative Modeling of Probability Distributions on Manifolds](https://arxiv.org/abs/2609.25659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Do Prompt Perturbations Break Generation? A Segment-Level View of Robustness in LoRA-Tuned Language Models](https://arxiv.org/abs/2605.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where is My Mug? Training-Free Framework for Personalized Image Segmentation](https://arxiv.org/abs/2611.15216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Is the Cost of Third-Party API Routers in Agentic Software Development?](https://arxiv.org/abs/2607.23624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Holonomy Signatures Are Realizable? A Complete Answer for Closed Surfaces](https://arxiv.org/abs/2608.01444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which modelling choices shape your interpolation map? An Optimal Transport sensitivity analysis for groundwater sulfate concentration](https://arxiv.org/abs/2610.06101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -49,6 +49,7 @@
 | [ColorFM: An Optimization-to-Learning Framework for Color Transfer via Flow Matching](https://arxiv.org/abs/2607.07119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combinatorial Allocation Bandits with Nonlinear Arm Utility](https://arxiv.org/abs/2603.07005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commentary: From online learning to dementia care practice - evidence on digital training for formal caregivers](https://doi.org/10.1177/17449871261499286) | 2026 | Journal of research in nursing | — | — | Metadata verified | metadata_api |
+| [Composite Anti-Disturbance Strategy of Adaptive Extended Kalman Filter and Tube-Based Model Predictive Control for UAV Trajectory Tracking](https://doi.org/10.1142/s273748072650038x) | 2026 | Guidance Navigation and Control | — | — | Metadata verified | metadata_api |
 | [Compositional Online Learning for Multi-Objective System Co-Design](https://arxiv.org/abs/2604.22624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Online Learning for Semantic Data Processing Systems](https://arxiv.org/abs/2608.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COMPREHENSIVE ASSESSMENT OF THE IMPACT OF THE BLENDED LEARNING MODEL ON THE DEVELOPMENT OF LANGUAGE SKILLS IN SECONDARY SCHOOLS](https://doi.org/10.5281/zenodo.25483652) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Fast Weight Attention for Continual Learning](https://arxiv.org/abs/2608.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FBSDiff++: Improved Frequency Band Substitution of Diffusion Features for Efficient and Highly Controllable Text-Driven Image-to-Image Translation](https://arxiv.org/abs/2601.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -7,6 +7,7 @@
 | [4DRaL: Bridging 4D Radar with LiDAR for Place Recognition using Knowledge Distillation](https://doi.org/10.1109/icra57385.2026.11696222) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ACTD: Anchor-Based Cross-Tokenizer Distillation with Residual Regularization](https://doi.org/10.18653/2026.emnlp-main.1192) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AIGP: An LLM-Based Framework for Long-Term Value Alignment in E-Commerce Pricing](https://doi.org/10.1145/3770855.3818316) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A lightweight mobile-driven intelligent framework for counselor-oriented one-stop student affairs management](https://doi.org/10.1117/12.3140382) | 2026 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation](https://doi.org/10.18653/2026.findings-emnlp.902) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Replicability Study of XTR](https://doi.org/10.1145/3805713.3820423) | 2026 | SIGIR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Knowledge Distillation of Vision-Language Models](https://doi.org/10.18653/2026.findings-emnlp.180) | 2026 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Complementary Attention Head Pruning for Efficient Transformers](https://doi.org/10.1109/ijcnn69854.2026.11728979) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distillation-based Layer Dropping (DLD): Effective End-to-end Framework for Dynamic Speech Networks](https://doi.org/10.1109/icassp55912.2026.11462850) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilling Time Series Foundation Models for Efficient Forecasting](https://doi.org/10.1109/icassp55912.2026.11460474) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dual-Space Knowledge Distillation with Key-Query Matching for Large Language Models with Vocabulary Mismatch](https://doi.org/10.1109/icassp55912.2026.11464298) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

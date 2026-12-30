@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BEHAVIOR-REGULARIZED OFFLINE MULTI-AGENT REPRESENTATION LEARNING WITH PROTOCOL-AWARE PREDICTIVE CONTEXT FOR HYDROGEN FUEL CELL–BATTERY HYBRID MULTI-UAV NETWORKS](https://doi.org/10.5281/zenodo.25289054) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Benchmarking Neural Speech Compression from a Rate-Distortion Perspective](https://arxiv.org/abs/2606.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Video Foundation Models for Remote Parkinson&#x27;s Disease Screening](https://arxiv.org/abs/2602.13507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Wireless Representations: High-Dimensional vs. Compressed Embeddings for Efficiency and Robustness](https://arxiv.org/abs/2605.02009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benefit of Structured Representations: When Equivariance Helps in Image Classification](https://arxiv.org/abs/2611.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEVLM: Distilling Semantic Knowledge from LLMs into Bird&#x27;s-Eye View Representations](https://arxiv.org/abs/2603.06576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Be Wary of Your Time Series Preprocessing](https://arxiv.org/abs/2602.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning](https://arxiv.org/abs/2612.05914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond identifiability: Learning causal representations with few environments and finite samples](https://arxiv.org/abs/2603.25796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Independent Frames: Latent Attention Masked Autoencoders for Multi-View Echocardiography](https://arxiv.org/abs/2604.15096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Missing Rates: Rethinking Incomplete Multi-View Clustering with Protocol Divergence](https://arxiv.org/abs/2606.04857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Network Topology: Biological Evidence Integration and Reproducible Benchmarking for Protein Complex Detection](https://arxiv.org/abs/2606.03178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +50,7 @@
 | [BoReact: Bringing Bayesian Optimization to the Chemistry Lab](https://doi.org/10.26434/chemrxiv.15014218/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
 | [BoundAD: Boundary-Aware Negative Generation for Time Series Anomaly Detection](https://arxiv.org/abs/2603.18111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Aware Dynamic Graph Autoencoder for Hyperspectral Lithological Mapping](https://doi.org/10.3390/rs18244289) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
+| [Boundary-aware feature synthesis with trustworthy uncertainty regularization for long-tailed visual recognition](https://doi.org/10.1117/12.3141215) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Boundary-aware Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition](https://arxiv.org/abs/2603.26713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainDINO: A Brain MRI Foundation Model for Generalizable Clinical Representation Learning](https://arxiv.org/abs/2604.27277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainSCL: Subtype-Guided Contrastive Learning for Brain Disorder Diagnosis](https://arxiv.org/abs/2603.19295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,6 +70,7 @@
 | [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://doi.org/10.3389/fmed.2026.1837781) | 2026 | Frontiers in Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Turāth and Transformer Models: Computational Stylometry, Rhetorical Analytics, and Theoretical Paradigms in Arabic Literary Studies](https://doi.org/10.58346/jowua.2026.i4.368) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Bridging visual saliency and large language models for explainable deep learning in medical imaging](https://arxiv.org/abs/2605.06197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BROS: Bias-Corrected Randomized Subspaces for Memory-Efficient Single-Loop Bilevel Optimization](https://arxiv.org/abs/2605.10288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +113,7 @@
 | [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDPM-Align: Multi-Scale Guidance-Aligned Diffusion Pretraining for Robust Few-Shot Anatomical Landmark Detection](https://arxiv.org/abs/2606.04898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ceceli33/Ba-larca: Bağlarca 0.001 — Dibekgoz AVUL 0.001 Adaptive Associative Memory, Compact Sensory Representation and Context-Dependent Learning](https://doi.org/10.5281/zenodo.25770950) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Cell-JEPA: Latent Representation Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2602.02093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Center-Enhanced Dual-View Collaborative Fusion Network for Hyperspectral and LiDAR Data Classification](https://doi.org/10.3390/rs18244393) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
 | [CFD-HAR: User-controllable Privacy through Conditional Feature Disentanglement](https://arxiv.org/abs/2603.11526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Contrastive Learning for Privacy Enhancements in Industrial Internet of Things](https://arxiv.org/abs/2602.00515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors](https://doi.org/10.1103/tsc6-gn3r) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization](https://arxiv.org/abs/2612.23883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
-| [Convergent Evolution: How Different Language Models Learn Similar Number Representations](https://arxiv.org/abs/2604.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning](https://arxiv.org/abs/2603.24847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoralBay: A Self-Supervised CT Foundation Model](https://arxiv.org/abs/2606.03888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe-BT: A Multimodal Radiology-Pathology-Text Benchmark for Robust Brain Tumor Typing](https://arxiv.org/abs/2603.03618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe-ECG: Advancing Self-Supervised Representation Learning for 12-Lead ECG via Contrastive and Reconstructive Synergy](https://arxiv.org/abs/2604.11359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Corner Reflector Array Jamming Discrimination Using Multi-Dimensional Micro-Motion Features with Frequency Agile Radar](https://arxiv.org/abs/2604.16008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CortiNet: A Physics-Perception Hybrid Cortical-Inspired Dual-Stream Network for Gallbladder Disease Diagnosis from Ultrasound](https://arxiv.org/abs/2602.01000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cosine-Normalized Attention for Hyperspectral Image Classification](https://arxiv.org/abs/2604.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

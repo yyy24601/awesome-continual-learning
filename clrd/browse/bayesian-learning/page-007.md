@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating deep learning models for fault diagnosis of a rotating machinery with epistemic and aleatoric uncertainty](https://arxiv.org/abs/2412.18980) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EventSleep: Sleep Activity Recognition with Event Cameras](https://arxiv.org/abs/2404.01801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Diffusion Models&#x27; Corruption Stage in Few-Shot Fine-tuning and Mitigating with Bayesian Neural Networks](https://arxiv.org/abs/2405.19931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extending Mean-Field Variational Inference via Entropic Regularization: Theory and Computation](https://arxiv.org/abs/2404.09113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Automatic Latent Variable Selection in Multi-output Gaussian Processes](https://arxiv.org/abs/2407.16935) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Bayesian Deep Learning: The Application of Statistical Aggregation Methods to Bayesian Models](https://doi.org/10.1109/access.2024.3513253) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-sample Variational Inference of Bayesian Neural Networks with Arbitrary Nonlinearities](https://arxiv.org/abs/2405.02063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FFHFlow: Diverse and Uncertainty-Aware Dexterous Grasp Generation via Flow Variational Inference](https://arxiv.org/abs/2407.15161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First spiral arm detection using dynamical mass measurements of the Milky Way disk](https://doi.org/10.1051/0004-6361/202449199) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Variational Pseudo Marginal Methods for Jet Reconstruction in Particle Physics](https://arxiv.org/abs/2406.03242) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2410.08222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Stochastic Gradient Descent for Deep Neural Networks](https://arxiv.org/abs/2404.06549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VENI, VINDy, VICI: a generative reduced-order modeling framework with uncertainty quantification](https://arxiv.org/abs/2405.20905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VICatMix: variational Bayesian clustering and variable selection for discrete biomedical data](https://arxiv.org/abs/2406.16227) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video Generation with Learned Action Prior](https://arxiv.org/abs/2406.14436) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VI-OOD: A Unified Representation Learning Framework for Textual Out-of-distribution Detection](https://arxiv.org/abs/2404.06217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VIPaint: Image Inpainting with Pre-Trained Diffusion Models via Variational Inference](https://arxiv.org/abs/2411.18929) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VI-PANN: Harnessing Transfer Learning and Uncertainty-Aware Variational Inference for Improved Generalization in Audio Pattern Recognition](https://doi.org/10.1109/access.2024.3372423) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Weak neural variational inference for solving Bayesian inverse problems without forward models: applications in elastography](https://arxiv.org/abs/2407.20697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WISER: multimodal variational inference for full-waveform inversion without dimensionality reduction](https://doi.org/10.1190/geo2024-0483.1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -35,7 +35,6 @@
 | [Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM](https://proceedings.mlr.press/v306/ji26i.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Embodied Navigation Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bbd7d8bd780fcf7143add2317ba04638-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Language-Conditioned Robotic Manipulation Learning](https://doi.org/10.1609/aaai.v40i22.38930) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Lifelong Learning with Behavior Consolidation for Vehicle Routing](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c2c62117283dda155db754e54dbe8d71-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LifeMem: Enabling Lifelong Experience Reuse for LLM Agents](https://doi.org/10.18653/2026.emnlp-main.1024) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning](https://proceedings.mlr.press/v306/mao26g.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lightweight Federated Incremental Learning via Decoupled Replay](https://openreview.net/forum?id=538sn0p2Ek) | 2026 | ICML | A | A&#42; | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [Theory for group-robust continual learning](https://openreview.net/forum?id=YgMYjM8HkK) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2886558a03d11f95d4020a460fe4a390-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Sequential Price of Continual Learning](https://arxiv.org/abs/2609.29674) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

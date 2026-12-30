@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Verification and validation of machine learning for telemetry anomaly detection in small satellites](https://doi.org/10.1117/12.3134404) | 2026 | Small Satellites Systems and Services Symposium (4S) | — | — | Metadata verified | metadata_api |
+| [VIBES -- A Two-Stage Scalable Bayesian Uncertainty Quantification Framework: Application to a Biomass Valorization Process](https://arxiv.org/abs/2607.06743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIDS-Seg: Towards Reliable Uncertainty Quantification in Pediatric Cardiac Ultrasound Segmentation](https://arxiv.org/abs/2608.10903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [View-Structured Conformal Prediction for 3D Gaussian Splatting](https://arxiv.org/abs/2609.10307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIHD: Visual Intervention-based Hallucination Detection for Medical Visual Question Answering](https://arxiv.org/abs/2605.20772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Based Safe Human-Robot Collaboration with Uncertainty Guarantees](https://arxiv.org/abs/2604.15221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Semantic Entropy: Do Vision Language Models Recognize Visual Ambiguity?](https://arxiv.org/abs/2606.31407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLMaterial: Vision-Language Model-Based Camera-Radar Fusion for Physics-Grounded Material Identification](https://arxiv.org/abs/2604.11671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation](https://arxiv.org/abs/2604.25235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [V-Loop: Visual Logical Loop Verification for Hallucination Detection in Medical Visual Question Answering](https://arxiv.org/abs/2601.18240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VOLTA: The Surprising Ineffectiveness of Auxiliary Losses for Calibrated Deep Learning](https://arxiv.org/abs/2604.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VoxelDiffusionCut: Non-destructive Internal-part Extraction via Iterative Cutting and Structure Estimation](https://arxiv.org/abs/2603.00116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

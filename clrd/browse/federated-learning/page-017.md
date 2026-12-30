@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CBLUE: A Chinese Biomedical Language Understanding Evaluation Benchmark](https://arxiv.org/abs/2106.08087) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CDMA: A Practical Cross-Device Federated Learning Algorithm for General Minimax Problems](https://doi.org/10.1609/aaai.v37i9.26246) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cluster-driven Graph Federated Learning over Multiple Domains](https://arxiv.org/abs/2104.14628) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation](https://arxiv.org/abs/2102.04664) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaboration Equilibrium in Federated Learning](https://arxiv.org/abs/2108.07926) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication Efficient Federated Learning with Adaptive Quantization](https://arxiv.org/abs/2104.06023) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Connecting Low-Loss Subspace for Personalized Federated Learning](https://doi.org/10.1145/3534678.3539254) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinating Momenta for Cross-silo Federated Learning](https://arxiv.org/abs/2102.03970) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRFL: Certifiably Robust Federated Learning against Backdoor Attacks](https://arxiv.org/abs/2106.08283) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Critical Learning Periods in Federated Learning](https://arxiv.org/abs/2109.05613) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling](https://arxiv.org/abs/2106.05223) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review](https://arxiv.org/abs/2103.06268) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curse or Redemption? How Data Heterogeneity Affects the Robustness of Federated Learning](https://arxiv.org/abs/2102.00655) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Federated Knowledge Graphs Embedding](https://doi.org/10.1145/3459637.3482252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -193,14 +204,3 @@
 | [Federated Matrix Factorization: Algorithm Design and Application to Data Clustering](https://arxiv.org/abs/2002.04930) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Mutual Learning](https://arxiv.org/abs/2006.16765) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Neural Architecture Search](https://arxiv.org/abs/2002.06352) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Over-Air Subspace Tracking from Incomplete and Corrupted Data](https://doi.org/10.1109/tsp.2022.3186540) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated pretraining and fine tuning of BERT using clinical notes from multiple silos](https://arxiv.org/abs/2002.08562) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Recommendation System via Differential Privacy](https://arxiv.org/abs/2005.06670) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Residual Learning](https://arxiv.org/abs/2003.12880) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Semi-Supervised Learning with Inter-Client Consistency &amp; Disjoint Learning](https://arxiv.org/abs/2006.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Survival Analysis with Discrete-Time Cox Models](https://arxiv.org/abs/2006.08997) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Transfer Learning for EEG Signal Classification](https://doi.org/10.1109/embc44109.2020.9175344) | 2020 | 42nd Annual International Conference of the IEEE Engineering in Medicine &amp;amp; Biology Society (EMBC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Unsupervised Representation Learning](https://arxiv.org/abs/2010.08982) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Visual Classification with Real-World Data Distribution](https://arxiv.org/abs/2003.08082) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federating Recommendations Using Differentially Private Prototypes](https://arxiv.org/abs/2003.00602) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedFMC: Sequential Efficient Federated Learning on Non-iid Data](https://arxiv.org/abs/2006.10937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Space Knowledge Distillation with Key-Query Matching for Large Language Models with Vocabulary Mismatch](https://doi.org/10.1109/icassp55912.2026.11464298) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Stream MLP is All You Need for CTR Prediction](https://doi.org/10.1145/3819238) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EdgeSpot: Efficient and High-Performance Few-Shot Model for Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11460983) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -42,6 +43,7 @@
 | [Adaptive Edge–Cloud Orchestration for Real-Time Intrusion Detection via Dynamic Neural Network Compression](https://doi.org/10.1109/tnsm.2026.3758550) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | metadata_api |
 | [A two-stage framework for diffusion source localization via sensor-guided network pruning and temporal-topological alignment](https://doi.org/10.1016/j.eswa.2026.133098) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DistilCLIP-EEG: Enhancing Epileptic Seizure Detection Through Multi-Modal Learning and Knowledge Distillation](https://doi.org/10.1109/jbhi.2025.3603022) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [DistillVFL: A Knowledge Distillation-enhanced Vertical Federated Learning framework for scalable cross-silo collaboration](https://doi.org/10.1016/j.future.2026.108669) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
 | [Dual-mechanism knowledge distillation for imbalanced class-incremental industrial fault diagnosis](https://doi.org/10.1016/j.eswa.2026.133436) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Entropy-driven adaptive dual-level contrastive knowledge distillation for semi-supervised medical image segmentation](https://doi.org/10.1016/j.eswa.2026.133343) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -155,6 +157,7 @@
 | [A Review of Quantization, Pruning and Knowledge Distillation for Resource-Constrained Edge AI](https://doi.org/10.5281/zenodo.25368303) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation](https://arxiv.org/abs/2606.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial intelligence at the edge for real-time cancer diagnosis: A systematic review](https://doi.org/10.36922/aih026370135) | 2026 | Artificial Intelligence in Health | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven HYCON-RelAQS framework for robust image object detection in complex scenes](https://doi.org/10.1007/s42452-026-09976-1) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial Structure Function Search: Preserving Artificial Functional Connectivity for Structured Pruning](https://arxiv.org/abs/2609.24401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,6 +174,7 @@
 | [A Survey on Model Compression for Transformer-Based Large Language Models](https://doi.org/10.1109/tetci.2026.3663489) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [Asymptotic Optimism for Tensor Regression Models with Applications to Neural Network Compression](https://arxiv.org/abs/2603.26048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AsymTalker: Identity-Consistent Long-Term Talking Head Generation via Asymmetric Distillation](https://arxiv.org/abs/2605.02948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Three-Tier Outlier Allocation and Protection Framework for Low-Bit Weight Quantization in Large Language Models](https://doi.org/10.3390/electronics0004727532) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Attention-Only White-Box Transformer via LeJEPA-Based Self-Supervised Pretraining](https://arxiv.org/abs/2608.04213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing Data Provenance in LLM Fine-tuning via Intrinsic Distributional Fingerprints](https://doi.org/10.1145/3830454.3832639) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://arxiv.org/abs/2612.09163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Beyond Statistical Priors: Architecture-Agnostic Data-Free Knowledge Distillation via Unified Explicit Semantics](https://arxiv.org/abs/2608.09287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0](https://arxiv.org/abs/2604.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](https://arxiv.org/abs/2603.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiFedKD: Bidirectional Federated Knowledge Distillation Framework for Non-IID and Long-Tailed ECG Monitoring](https://arxiv.org/abs/2605.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/abs/2603.29768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Billions of Sketches Reveal Hidden Cultural Variation in Human Concepts](https://arxiv.org/abs/2607.07267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioKD: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition](https://arxiv.org/abs/2608.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

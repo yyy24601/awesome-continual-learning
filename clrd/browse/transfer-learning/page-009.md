@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Informed Prompt-Conditioned Universal Segmentation of Uterine Structures from Ultrasound and MRI](https://arxiv.org/abs/2610.06494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ToTo: Token Topology Evolution for Unified Multimodal Personalization](https://arxiv.org/abs/2612.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Toward AI-Driven Phytoplankton Event Detection from Image Classification: Temporal Aggregation Under Domain Shift](https://arxiv.org/abs/2610.23932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Clinical Translation of Deep Learning-Based Intracranial Super-Resolution 4D Flow MRI Using Multi-Cohort Transfer Learning](https://arxiv.org/abs/2610.35396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Generalizable Deep Learning Based Peatland Fire Detection via Walsh Hadamard Transform and Domain Adaptation](https://doi.org/10.1007/s11760-026-05676-w) | 2026 | Signal, Image and Video Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach](https://doi.org/10.1109/smc63593.2026.11788315) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Action Recognition Using Temporal Shift Module and Ensemble Learning](https://arxiv.org/abs/2501.17550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active and transfer learning with partially Bayesian neural networks for materials and chemicals](https://doi.org/10.1039/d5dd00027k) | 2025 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Learning Methods for Efficient Data Utilization and Model Performance Enhancement](https://arxiv.org/abs/2504.16136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ADA-Net: Attention-Guided Domain Adaptation Network with Contrastive Learning for Standing Dead Tree Segmentation Using Aerial Imagery](https://arxiv.org/abs/2504.04271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning](https://arxiv.org/abs/2503.04877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Foundation Models for Few-Shot Medical Image Segmentation: Actively and Sequentially](https://doi.org/10.1109/isbi60581.2025.10981021) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Hoeffding Tree with Transfer Learning for Streaming Synchrophasor Data Sets](https://doi.org/10.1109/bigdata47090.2019.9005720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

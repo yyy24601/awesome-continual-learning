@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evidence of fractal structures in hadrons](https://doi.org/10.1140/epja/s10050-024-01313-7) | 2024 | The European Physical Journal A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining the Unexplained: Revealing Hidden Correlations for Better Interpretability](https://arxiv.org/abs/2412.01365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

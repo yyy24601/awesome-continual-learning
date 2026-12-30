@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FeDeRA:Efficient Fine-tuning of Language Models in Federated Learning Leveraging Weight Decomposition](https://arxiv.org/abs/2404.18848) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Data-Efficient Instruction Tuning for Large Language Models](https://arxiv.org/abs/2410.10926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated LoRA with Sparse Communication](https://arxiv.org/abs/2406.05233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedHPL: Efficient Heterogeneous Federated Learning with Prompt Tuning and Logit Distillation](https://arxiv.org/abs/2405.17267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedLPPA: Learning Personalized Prompt and Aggregation for Federated Weakly-supervised Medical Image Segmentation](https://arxiv.org/abs/2402.17502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fed-pilot: Optimizing LoRA Allocation for Efficient Federated Fine-Tuning with Heterogeneous Clients](https://arxiv.org/abs/2410.10200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSV: Byzantine-Robust Federated Learning via Shapley Value](https://doi.org/10.1109/icc51166.2024.10622175) | 2024 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedTR: Federated Learning Framework with Transfer Learning for Industrial Visual Inspection](https://doi.org/10.1145/3649476.3658768) | 2024 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FinBen: A Holistic Financial Benchmark for Large Language Models](https://arxiv.org/abs/2402.12659) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FL-APU: A Software Architecture to Ease Practical Implementation of Cross-Silo Federated Learning](https://doi.org/10.1109/flta63145.2024.10839980) | 2024 | 2nd International Conference on Federated Learning Technologies and Applications (FLTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FPGA-Accelerated Correspondence-free Point Cloud Registration with PointNet Features](https://arxiv.org/abs/2404.01237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FQPDR: Federated Quantum Neural Network for Privacy-preserving Early Detection of Diabetic Retinopathy](https://doi.org/10.1007/s12065-024-00971-2) | 2024 | Evolutionary Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-tuned LLM with Quantization](https://arxiv.org/abs/2411.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Bayesian Framework for Gradient Leakage](https://arxiv.org/abs/2111.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bornon: Bengali Image Captioning with Transformer-based Deep learning approach](https://arxiv.org/abs/2109.05218) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging between Cognitive Processing Signals and Linguistic Features via a Unified Attentional Network](https://arxiv.org/abs/2112.08831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CBLUE: A Chinese Biomedical Language Understanding Evaluation Benchmark](https://arxiv.org/abs/2106.08087) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDMA: A Practical Cross-Device Federated Learning Algorithm for General Minimax Problems](https://doi.org/10.1609/aaai.v37i9.26246) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cluster-driven Graph Federated Learning over Multiple Domains](https://arxiv.org/abs/2104.14628) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation](https://arxiv.org/abs/2102.04664) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaboration Equilibrium in Federated Learning](https://arxiv.org/abs/2108.07926) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication Efficient Federated Learning with Adaptive Quantization](https://arxiv.org/abs/2104.06023) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Connecting Low-Loss Subspace for Personalized Federated Learning](https://doi.org/10.1145/3534678.3539254) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinating Momenta for Cross-silo Federated Learning](https://arxiv.org/abs/2102.03970) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRFL: Certifiably Robust Federated Learning against Backdoor Attacks](https://arxiv.org/abs/2106.08283) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Critical Learning Periods in Federated Learning](https://arxiv.org/abs/2109.05613) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling](https://arxiv.org/abs/2106.05223) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

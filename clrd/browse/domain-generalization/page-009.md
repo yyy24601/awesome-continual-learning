@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Layer Specialization Underlying Compositional Reasoning in Transformers](https://arxiv.org/abs/2510.17469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learned Correction Methods for Ultrasound Computed Tomography Imaging Using Simplified Physics Models](https://arxiv.org/abs/2502.09546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning an Efficient Optimizer via Hybrid-Policy Sub-Trajectory Balance](https://arxiv.org/abs/2511.00543) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Beyond Experience: Generalizing to Unseen State Space with Reservoir Computing](https://doi.org/10.1063/5.0283421) | 2025 | Chaos: An Interdisciplinary Journal of Nonlinear Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning bounds for doubly-robust covariate shift adaptation](https://arxiv.org/abs/2511.11003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Domain-Robust Bioacoustic Representations for Mosquito Species Classification with Contrastive Learning and Distribution Alignment](https://arxiv.org/abs/2510.00346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Fine-grained Domain Generalization via Hyperbolic State Space Hallucination](https://arxiv.org/abs/2504.08020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Model Successors](https://arxiv.org/abs/2502.00197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Semantic Directions for Feature Augmentation in Domain-Generalized Medical Segmentation](https://arxiv.org/abs/2507.23326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn Weight Generation via Local Consistency Diffusion](https://arxiv.org/abs/2502.01117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Synthetic Data Shine: Domain Reassembly and Soft-Fusion for Single Domain Generalization](https://arxiv.org/abs/2503.13617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Multilingual Training for Authorship Representation: Enhancing Generalization across Languages and Domains](https://arxiv.org/abs/2509.16531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging the Cross-Domain &amp; Cross-Linguistic Corpus for Low Resource NMT: A Case Study On Bhili-Hindi-English Parallel Corpus](https://arxiv.org/abs/2511.00486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [SCORE: Soft Label Compression-Centric Dataset Condensation via Coding Rate Optimization](https://arxiv.org/abs/2503.13935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCORPION: Addressing Scanner-Induced Variability in Histopathology](https://arxiv.org/abs/2507.20907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation](https://arxiv.org/abs/2509.24980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy](https://arxiv.org/abs/2512.11218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning](https://arxiv.org/abs/2512.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Segment Anything for Video: A Comprehensive Review of Video Object Segmentation and Tracking from Past to Future](https://arxiv.org/abs/2507.22792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seg-Zero: Reasoning-Chain Guided Segmentation via Cognitive Reinforcement](https://arxiv.org/abs/2503.06520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Ensemble Post Learning for Noisy Domain Generalization](https://arxiv.org/abs/2512.10818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self Identity Mapping](https://arxiv.org/abs/2509.18165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Rewarding PPO: Aligning Large Language Models with Demonstrations Only](https://arxiv.org/abs/2510.21090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Visual Prompting for Cross-Domain Road Damage Detection](https://arxiv.org/abs/2511.12410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-aware Random Convolution and Source Matching for Domain Generalization in Medical Image Segmentation](https://doi.org/10.1109/access.2026.3687116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Data Augmentation Enhanced Invariant Risk Minimization for Medical Image Domain Generalization](https://arxiv.org/abs/2502.05593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

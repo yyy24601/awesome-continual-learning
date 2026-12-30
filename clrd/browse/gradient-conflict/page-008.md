@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [New approach for the quantification of uncertainties in reaction modeling via data-driven multi-objective optimization](https://arxiv.org/abs/2507.06370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Next-Generation Event-Driven Architectures: Performance, Scalability, and Intelligent Orchestration Across Messaging Frameworks](https://arxiv.org/abs/2510.04404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [nodeWSNsec: A hybrid metaheuristic approach for reliable security and node deployment in WSNs](https://arxiv.org/abs/2508.16619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-linear Multi-objective Optimization with Probabilistic Branch and Bound](https://arxiv.org/abs/2506.04554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonmonotone Trust-Region Methods for Optimization of Set-Valued Mapping of Finite Cardinality](https://arxiv.org/abs/2509.14426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Autonomous Multi-Objective Optimization Using Large Language Model](https://arxiv.org/abs/2406.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Immediate Revenue and Future Off-Policy Evaluation in Coupon Allocation](https://arxiv.org/abs/2407.11039) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Between Green Hills and Green Bills: Unveiling the Green Shades of Sustainability and Burden Shifting through Multi-Objective Optimization in Swiss Energy System Planning](https://arxiv.org/abs/2402.12973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Diagonal RIS for Multi-Band Multi-Cell MIMO Networks: A Practical Frequency-Dependent Model and Performance Analysis](https://arxiv.org/abs/2401.06475) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Profit: A Multi-Objective Framework for Electric Vehicle Charging Station Operations](https://arxiv.org/abs/2407.01536) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CausalPrism: A Visual Analytics Approach for Subgroup-based Causal Heterogeneity Exploration](https://arxiv.org/abs/2407.01893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

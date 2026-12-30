@@ -184,7 +184,7 @@
 | [Anatomy-guided structured segmentation and continuous geometric modeling of lumbar intervertebral discs in three-dimensional magnetic resonance imaging](https://doi.org/10.3389/fmed.2026.2012599) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [Anatomy-Informed Neural Networks: Encoding Anatomic Priors in Loss and Architecture, with an SE(3) Formulation of Guidewire-Induced Aortoiliac Deformation](https://arxiv.org/abs/2608.21332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Average-Case Talagrand Inequality with Applications to Quantum Speedups](https://arxiv.org/abs/2612.10644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy](https://arxiv.org/abs/2612.45045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport](https://arxiv.org/abs/2612.18458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An econometrician&#x27;s guide to optimal transport](https://arxiv.org/abs/2604.04227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Entropy Flow on Weighted Graphs: Theory and Applications](https://arxiv.org/abs/2604.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

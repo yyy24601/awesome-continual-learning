@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DT-MPC: Synthesizing Derivation-Free Model Predictive Control from Power Converter Netlists via Physics-Informed Neural Digital Twins](https://arxiv.org/abs/2512.12026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2505.11117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Trajectory Optimization and Power Control for Hierarchical UAV Swarms in 6G Aerial Access Network](https://arxiv.org/abs/2508.18702) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Gaussian Management for High-fidelity Scene Reconstruction](https://arxiv.org/abs/2509.12742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effectiveness of Prompt Optimization in NL2SQL Systems](https://doi.org/10.1145/3735079.3735325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Design of Compliant Mechanisms Using Multi-Objective Optimization](https://doi.org/10.7712/150125.13662.205003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Muon-Accelerated Attention Distillation for Real-Time Edge Synthesis via Optimized Latent Diffusion](https://arxiv.org/abs/2504.08451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Music2Palette: Emotion-aligned Color Palette Generation via Cross-Modal Representation Learning](https://arxiv.org/abs/2507.04758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NDAI-NeuroMAP: A Neuroscience-Specific Embedding Model for Domain-Specific Retrieval](https://arxiv.org/abs/2507.03329) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [New approach for the quantification of uncertainties in reaction modeling via data-driven multi-objective optimization](https://arxiv.org/abs/2507.06370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Next-Generation Event-Driven Architectures: Performance, Scalability, and Intelligent Orchestration Across Messaging Frameworks](https://arxiv.org/abs/2510.04404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

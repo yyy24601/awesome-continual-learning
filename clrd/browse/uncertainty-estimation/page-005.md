@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [C-STAR: calibrated spatio-temporal forecasting of heat-related illness linked to risk-averse resource allocation (code and data)](https://doi.org/10.5281/zenodo.25263235) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](https://arxiv.org/abs/2609.27955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CUBF: a risk-aware framework for accurate pancreas and tumor segmentation](https://doi.org/10.1186/s12880-026-03185-3) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
 | [CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening](https://arxiv.org/abs/2601.02562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle-Consistent and Uncertainty-Aware Neural Surrogates for Tokamak Edge Plasmas](https://arxiv.org/abs/2607.21407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [czxxx1565-stack/island-net-load-forecasting: Island Net Load Forecasting – Reproducibility Package v1.0.0](https://doi.org/10.5281/zenodo.25679977) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -109,6 +113,7 @@
 | [Does Compression Preserve Uncertainty? A Unified Benchmark for Quantized and Sparse LLMs via Conformal Prediction](https://arxiv.org/abs/2606.01850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Conformal Prediction Keep Its Promise for Defective Modules? Marginal Versus Class-Conditional Coverage in Software Defect Prediction](https://doi.org/10.54569/aair.2082705) | 2026 | Advances in Artificial Intelligence Research | — | — | Metadata verified | metadata_api |
 | [Does Marginal Coverage Guarantee Class-Conditional Safety for Zero-Shot VLMs Under Shift?](https://arxiv.org/abs/2608.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does predictive uncertainty reduce sepsis false alarms across hospitals? Analysis code and trained models](https://doi.org/10.5281/zenodo.25717911) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Does Robust VIO Need More Learning? Geometry-Verified Visual Measurements under Distribution Shift](https://arxiv.org/abs/2607.17956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do LLM Recommenders Know When They&#x27;re Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness](https://doi.org/10.1145/3799682.3839848) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain Adaptation and Uncertainty-Aware Damage Localization and Severity Estimation of Structures](https://arxiv.org/abs/2612.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Evaluating Epistemic Uncertainty: Beyond OOD Detection and Active Learning](https://arxiv.org/abs/2607.14817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Language-Model Agents for EEG-Based Dementia Diagnosis](https://doi.org/10.21203/rs.3.rs-11996317/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Evaluating Prediction Uncertainty Estimates from BatchEnsemble](https://arxiv.org/abs/2601.21581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluation of FUTURE-AI safeguards against critical under- triage in breast density classification across mammography sites](https://doi.org/10.21203/rs.3.rs-12083425/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [EVD-Bench: A Comprehensive Benchmark for EEG-to-Image Decoding](https://arxiv.org/abs/2611.30061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EviATTA: Evidential Active Test-Time Adaptation for Medical Segment Anything Models](https://arxiv.org/abs/2603.14666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidential Deep Learning for Multi-Modal Anti-UAV Detection](https://arxiv.org/abs/2609.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidential Deep Learning with conditional entropy for glaucoma detection](https://arxiv.org/abs/2611.13513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

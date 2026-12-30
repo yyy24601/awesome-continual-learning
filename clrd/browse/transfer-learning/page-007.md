@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation](https://arxiv.org/abs/2611.33628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Fusion of Histopathology Images and Electronic Health Records for Early Breast Cancer Diagnosis](https://arxiv.org/abs/2604.17122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-modal MRI-Based Alzheimer&#x27;s Disease Diagnosis with Transformer-based Image Synthesis and Transfer Learning](https://arxiv.org/abs/2601.11614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-model approach for autonomous driving: A comprehensive study on traffic sign-, vehicle- and lane detection and behavioral cloning](https://doi.org/10.13052/jmm1550-4646.2253) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
 | [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Research on transformer transfer learning framework and validation for acoustic diagnosis-based constitution identification](https://doi.org/10.1117/12.3142740) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Research progress on quantum neural networks and quantum machine learning](https://arxiv.org/abs/2605.30724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReSGA: A Large Tail Risk Model for Learning Value-at-Risk and Expected Shortfall](https://arxiv.org/abs/2606.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resonant Microstructures as Dirac-type Sources for Acoustic Wave Control](https://arxiv.org/abs/2605.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ResoSeg: Resonance Tagger using Transformer and Segment Model](https://arxiv.org/abs/2609.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

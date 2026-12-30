@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Benefits and Challenges of Conditional Interframe Video Coding in Light of Information Theory](https://arxiv.org/abs/2210.07737) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Information Bottleneck for Gaussian Processes](https://arxiv.org/abs/2208.10136) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Compression for Minimizing Classification Error Probability: an Information-Theoretic Approach](https://arxiv.org/abs/2211.02012) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto-optimal clustering with the primal deterministic information bottleneck](https://doi.org/10.3390/e24060771) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Neural Operator Processes for Probabilistic Operator Learning under Partial Observations](https://arxiv.org/abs/2606.22946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Operators for Multi-Task Control and Adaptation](https://arxiv.org/abs/2604.03449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Subspace Reallocation: Continual Learning as Retrieval-Based Subspace Memory Management](https://arxiv.org/abs/2606.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newton-Based Methods for Bilevel Optimization Beyond Lower-Level Strong Convexity](https://arxiv.org/abs/2610.26839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs](https://arxiv.org/abs/2611.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,6 +102,7 @@
 | [Quantum resources constrain function approximation](https://arxiv.org/abs/2611.30789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry](https://arxiv.org/abs/2612.30001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Race to Recovery: Designing Advanced Safety Systems for Autonomous Driving via Learning Autonomous Racing](https://arxiv.org/abs/2610.20873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random forest derived snow water equivalent and depth for Colorado and California mountains, 2001–2026](https://doi.org/10.1038/s41597-026-08796-7) | 2026 | Scientific Data | — | — | Metadata verified | metadata_api |
 | [R-APS: Compositional Reasoning and In-Context Meta-Learning for Constrained Design via Reflective Adversarial Pareto Search](https://arxiv.org/abs/2606.04823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Readability-Robust Code Summarization via Meta Curriculum Learning](https://arxiv.org/abs/2601.05485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [READY: Reward Discovery for Meta-Black-Box Optimization](https://arxiv.org/abs/2601.21847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,6 +122,7 @@
 | [Rendering-Aware Sparse Sampling for BRDF Acquisition](https://arxiv.org/abs/2604.26740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reservoir property image slices from the Groningen gas field for image translation and segmentation](https://arxiv.org/abs/2605.03942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Auxiliary Modalities in Multimodal Zero-shot Anomaly Detection: From Semantic Fusion to Conditional Modulation](https://arxiv.org/abs/2608.13973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework](https://arxiv.org/abs/2612.45764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Reward Supervision: Rubric-Conditioned Self-Distillation](https://arxiv.org/abs/2606.19327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Good Enough Embedding for Easy Few-Shot Learning](https://arxiv.org/abs/2605.14145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieval-Augmented Interpretable Learning: Towards Task-Specific Zero-Shot Models in Healthcare](https://arxiv.org/abs/2607.17508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,6 +190,7 @@
 | [Stabilizing In-Context Multi-Source Domain Adaptation for Biomedical Images Through Controls](https://doi.org/10.5281/zenodo.24710928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Stable but Wrong: When Learning Stabilizes Away from the Truth](https://arxiv.org/abs/2603.21491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StackFeat RL: Reinforcement Learning over Iterative Dual Criterion Feature Selection for Stable Biomarker Discovery](https://arxiv.org/abs/2604.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STORIES THAT SHAPE HEARTS: SOCIAL-EMOTIONAL LEARNING IN PRIMARY ENGLISH EDUCATION](https://doi.org/10.83380/estreiadial.51006) | 2026 | EstreiaDiálogos | — | — | Metadata verified | metadata_api |
 | [StructRL: Recovering Dynamic Programming Structure from Learning Dynamics in Distributional Reinforcement Learning](https://doi.org/10.15439/2026f6447) | 2026 | Annals of Computer Science and Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Structuring Relations Among Learning Paradigms via Protocol--Objective--Resource Reductions](https://arxiv.org/abs/2609.32766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SUN-DSBO: A Structured Unified Framework for Nonconvex Decentralized Stochastic Bilevel Optimization](https://arxiv.org/abs/2601.22682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning](https://arxiv.org/abs/2610.31415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives](https://doi.org/10.1146/annurev-control-032125-030330) | 2026 | Annual Review of Control, Robotics, and Autonomous Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TADS: Task-Aware Data Selection for Multi-Task Multimodal Pre-Training](https://arxiv.org/abs/2602.05251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tailored Forecasting from Short Time Series via Meta-learning](https://doi.org/10.1126/sciadv.ady7216) | 2026 | Science Advances | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task Parameter Extrapolation via Learning Inverse Tasks from Forward Demonstrations](https://doi.org/10.1109/lra.2026.3732891) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task Switching Without Forgetting via Proximal Decoupling](https://arxiv.org/abs/2604.18857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching Machine Learning Fundamentals with LEGO Robotics](https://arxiv.org/abs/2601.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

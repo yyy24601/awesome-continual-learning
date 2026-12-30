@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal Bearing Fault Classification Under Variable Conditions: A 1D CNN with Transfer Learning](https://arxiv.org/abs/2502.17524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-modal cascade feature transfer for polymer property prediction](https://arxiv.org/abs/2505.03704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Latent Fusion of ECG Leads for Early Assessment of Pulmonary Hypertension](https://arxiv.org/abs/2503.13470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Magic Elevating Depression Detection with a Fusion of Text and Audio Intelligence](https://arxiv.org/abs/2501.16813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-modal Transfer Learning for Dynamic Facial Emotion Recognition in the Wild](https://arxiv.org/abs/2504.21248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Modal Variable-Rate CSI Reconstruction for FDD Massive MIMO Systems](https://arxiv.org/abs/2501.11926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-modal wound classification using wound image and location by Xception and Gaussian Mixture Recurrent Neural Network (GMRNN)](https://arxiv.org/abs/2505.08086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Towards Understanding the Benefit of Multitask Representation Learning in Decision Process](https://arxiv.org/abs/2503.00345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training A Neural Network For Partially Occluded Road Sign Identification In The Context Of Autonomous Vehicles](https://doi.org/10.1109/compsystech65493.2025.11137116) | 2025 | International Conference on Computer Systems and Technologies (CompSysTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TransDOA: Calibrating Array Imperfections via Transformer-based Transfer Learning](https://arxiv.org/abs/2504.13394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferable 3D Convolutional Neural Networks for Elastic Constants Prediction in Nanoporous Metals](https://doi.org/10.1016/j.matdes.2025.114896) | 2025 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Transferable Learning of Reaction Pathways from Geometric Priors](https://arxiv.org/abs/2504.15370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Across Fixed-Income Product Classes](https://arxiv.org/abs/2505.07676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Analysis of Variational Quantum Circuits](https://doi.org/10.1109/icasspw65056.2025.11011037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

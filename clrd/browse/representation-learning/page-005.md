@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization](https://arxiv.org/abs/2612.23883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
+| [Convergent Evolution: How Different Language Models Learn Similar Number Representations](https://arxiv.org/abs/2604.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning](https://arxiv.org/abs/2603.24847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoralBay: A Self-Supervised CT Foundation Model](https://arxiv.org/abs/2606.03888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-BT: A Multimodal Radiology-Pathology-Text Benchmark for Robust Brain Tumor Typing](https://arxiv.org/abs/2603.03618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-ECG: Advancing Self-Supervised Representation Learning for 12-Lead ECG via Contrastive and Reconstructive Synergy](https://arxiv.org/abs/2604.11359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Corner Reflector Array Jamming Discrimination Using Multi-Dimensional Micro-Motion Features with Frequency Agile Radar](https://arxiv.org/abs/2604.16008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CortiNet: A Physics-Perception Hybrid Cortical-Inspired Dual-Stream Network for Gallbladder Disease Diagnosis from Ultrasound](https://arxiv.org/abs/2602.01000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cosine-Normalized Attention for Hyperspectral Image Classification](https://arxiv.org/abs/2604.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Driven Representation Learning for Linear Quadratic Gaussian Control: Part II](https://arxiv.org/abs/2603.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2606.01149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CotNetT: A Hybrid Transformer-Based Neural Network Model for Predicting Cotton Growth](https://doi.org/10.1142/s0219877026400158) | 2026 | International Journal of Innovation and Technology Management | — | — | Metadata verified | metadata_api |
@@ -11,6 +23,7 @@
 | [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Feature Regularization for Expansion-Based Class-Incremental Learning](https://arxiv.org/abs/2603.09145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coverage-aware Semantic Representation Learning for Underrepresented Visual Concepts](https://arxiv.org/abs/2602.16917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D](https://arxiv.org/abs/2612.45961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG](https://arxiv.org/abs/2602.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREDIT: Compositional Reliability Learning for Noisy Composed Image Retrieval](https://arxiv.org/abs/2611.32310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Critical Period Order Shapes Representational Learning in Connected Sensory Pathways](https://arxiv.org/abs/2612.36985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +46,7 @@
 | [CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration](https://arxiv.org/abs/2603.20741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CT-VDETR: Semi-supervised 3D Trauma Detection in Computed Tomography (CT) scans using Dense Vertex Relative Position Encoding](https://arxiv.org/abs/2603.12514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CULPA-Net: An Adaptive Transformer-Based Framework for Cross-Linguistic Pragmatic Alignment of Politeness Strategies, Speech Acts, and Emoji Semiotics in Arabic and English LLM Outputs](https://doi.org/10.58346/jowua.2026.i4.366) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [CULTURALLY CONDITIONED SENTIMENT COLOR PREDICTION: A CRITICAL REVIEW OF COLOR–EMOTION ASSOCIATIONS, MULTIMODAL LEARNING, CROSS-ATTENTION, GRAPH NEURAL NETWORKS, AND COLOR PALETTE GENERATION](https://doi.org/10.29121/shodhkosh.v7.i2.2026.9561) | 2026 | ShodhKosh: Journal of Visual and Performing Arts | — | — | Metadata verified | metadata_api |
 | [CUPID: Reconstructing UV Texture Maps for Interpretable Person-of-Interest Deepfake Detection](https://arxiv.org/abs/2606.20302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Aware PCA with Geodesic Tangent Space Aggregation for Semi-Supervised Learning](https://arxiv.org/abs/2604.18816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,6 +63,7 @@
 | [Data-driven identification of intermittent heating operation in residential air-source heat pump systems: A comparative study of time-series clustering methods](https://doi.org/10.1080/15567036.2026.2782700) | 2026 | Energy Sources, Part A: Recovery, Utilization, and Environmental Effects | — | — | Metadata verified | metadata_api |
 | [Data-Driven Variational Basis Learning Beyond Neural Networks: A Non-Neural Framework for Adaptive Basis Discovery](https://arxiv.org/abs/2605.05221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBCT-Net: a lightweight dual-branch CNN–transformer network for efficient chest X-ray lung disease classification](https://doi.org/10.3389/fmed.2026.2025640) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
+| [DBF ‐Net: A Dual‐Branch Collaborative Learning Framework for Cervical Cell Classification](https://doi.org/10.1002/ima.70497) | 2026 | International Journal of Imaging Systems and Technology | — | — | Metadata verified | metadata_api |
 | [DBGL: Decay-aware Bipartite Graph Learning for Irregular Medical Time Series Classification](https://arxiv.org/abs/2604.11842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DDCL: Deep Dual Competitive Learning: A Differentiable End-to-End Framework for Unsupervised Prototype-Based Representation Learning](https://arxiv.org/abs/2604.01740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Editorial Note: IRN2Vec: A representation learning model for road network intersections by integrating geospatial attributes and travel behaviors](https://doi.org/10.1371/journal.pone.0364476) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [EEGDancer: Dynamic Emotion Latent Space Masked Modeling with Reinforcement Learning for EEG Continuous Emotion Prediction](https://arxiv.org/abs/2606.05855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Biological Representation Learning by Masking Gene Expression](https://arxiv.org/abs/2605.31562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Feature Learning for 3D Medical Registration via Domain-Specialized DINO Pretraining](https://doi.org/10.1109/isbi61048.2026.11515445) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity](https://arxiv.org/abs/2612.02637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and accurate steering of Large Language Models through attention-guided feature learning](https://doi.org/10.1073/pnas.2609978123) | 2026 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Chest X-ray Representation Learning via Semantic-Partitioned Contrastive Learning](https://arxiv.org/abs/2603.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Concept-Level Representation Learning with Cross-Document Context Awareness](https://arxiv.org/abs/2612.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Domain-Adaptive Policy Learning via Kernel Representation with Application to Quadrotor Control under Non-Stationary Disturbances](https://arxiv.org/abs/2606.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction](https://arxiv.org/abs/2612.43776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension](https://arxiv.org/abs/2612.36185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Optimization of Mechanical Metamaterials via Transferable Representation Learning](https://arxiv.org/abs/2611.28362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient RWKV-based Representation Learning for 3D Point Clouds](https://arxiv.org/abs/2606.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient single-view 3D Gaussian reconstruction and novel-view synthesis](https://doi.org/10.5281/zenodo.25005583) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Efficient Unsupervised Environment Design through Hierarchical Policy Representation Learning](https://arxiv.org/abs/2602.09813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos](https://arxiv.org/abs/2611.13685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation](https://arxiv.org/abs/2611.40708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EG-SLAM: an edge-aware geometric representation learning method for monocular dense SLAM](https://doi.org/10.1117/12.3139531) | 2026 | International Conference on Intelligent Computing and System Simulation (ICSS) | — | — | Metadata verified | metadata_api |

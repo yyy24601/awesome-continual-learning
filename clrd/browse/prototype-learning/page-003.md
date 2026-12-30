@@ -60,6 +60,7 @@
 | [Does Source-Free Time-Series Adaptation Really Require Updating the Encoder?](https://arxiv.org/abs/2606.23120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-incremental audio classification using domain-specific experts and prototype classifier](https://arxiv.org/abs/2606.22952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Incremental Continual Learning for Robust and Efficient Keyword Spotting in Resource Constrained Systems](https://arxiv.org/abs/2601.16158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval](https://arxiv.org/abs/2612.46634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drift-adaptive Cobalt Strike encrypted traffic detection based on multi-space feature modeling and fusion](https://doi.org/10.1038/s41598-026-83768-w) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Scale Relational Graph Transformers for Ecosystem-Aware Fraud Detection](https://arxiv.org/abs/2610.04138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProMeta: Few-shot PROTAC-targeted degradation prediction across E3 ligases](https://arxiv.org/abs/2609.09891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoAoA: Few-Shot Angle-of-Arrival Estimation using Prototypical Networks](https://arxiv.org/abs/2604.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

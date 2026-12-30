@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Evaluative Thinking: Meta Policy Optimization with Evolving Reward Models](https://arxiv.org/abs/2504.20157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Adaptive Meta-Gradient Adversarial Examples for Visual Tracking](https://doi.org/10.1109/tr.2025.3569828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards an AI-Augmented Textbook](https://arxiv.org/abs/2509.13348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards An Efficient and Effective En Route Travel Time Estimation Framework](https://arxiv.org/abs/2504.04086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Efficient and Effective Alignment of Large Language Models](https://arxiv.org/abs/2506.09329) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Foundational Models for Dynamical System Reconstruction: Hierarchical Meta-Learning via Mixture of Experts](https://arxiv.org/abs/2502.05335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2025 | Chemical Engineering Research and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Multimodal Active Learning: Efficient Learning with Limited Paired Data](https://arxiv.org/abs/2510.03247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Safe Reinforcement Learning with Learned Non-Markovian Safety Constraints](https://arxiv.org/abs/2405.03005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample Weight Estimation Using Meta-Updates for Online Continual Learning](https://arxiv.org/abs/2401.15973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scarecrow monitoring system:employing mobilenet ssd for enhanced animal supervision](https://arxiv.org/abs/2407.01435) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Search-based Optimisation of LLM Learning Shots for Story Point Estimation](https://doi.org/10.1007/978-3-031-48796-5_9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Secrets of RLHF in Large Language Models Part II: Reward Modeling](https://arxiv.org/abs/2401.06080) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Secure Federated Learning Approaches to Diagnosing COVID-19](https://arxiv.org/abs/2401.12438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised New Activity Detection in Sensor-based Smart Environments](https://arxiv.org/abs/2401.10288) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-adaptive Synergetic Two-way Pseudoinverse Learning System](https://arxiv.org/abs/2406.18931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

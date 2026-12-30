@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy](https://arxiv.org/abs/2512.11218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning](https://arxiv.org/abs/2512.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Segment Anything for Video: A Comprehensive Review of Video Object Segmentation and Tracking from Past to Future](https://arxiv.org/abs/2507.22792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seg-Zero: Reasoning-Chain Guided Segmentation via Cognitive Reinforcement](https://arxiv.org/abs/2503.06520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Ensemble Post Learning for Noisy Domain Generalization](https://arxiv.org/abs/2512.10818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self Identity Mapping](https://arxiv.org/abs/2509.18165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Rewarding PPO: Aligning Large Language Models with Demonstrations Only](https://arxiv.org/abs/2510.21090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Visual Prompting for Cross-Domain Road Damage Detection](https://arxiv.org/abs/2511.12410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic-aware Random Convolution and Source Matching for Domain Generalization in Medical Image Segmentation](https://doi.org/10.1109/access.2026.3687116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Data Augmentation Enhanced Invariant Risk Minimization for Medical Image Domain Generalization](https://arxiv.org/abs/2502.05593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-KG: Using Knowledge Graphs to Construct Benchmarks for Measuring Semantic Similarity](https://arxiv.org/abs/2511.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Anomaly Detection in Brain MRI Using a Domain-Agnostic Deep Reinforcement Learning Approach](https://arxiv.org/abs/2508.01137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Set Pivot Learning: Redefining Generalized Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

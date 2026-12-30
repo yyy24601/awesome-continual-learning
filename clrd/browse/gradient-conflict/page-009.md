@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Diagonal RIS for Multi-Band Multi-Cell MIMO Networks: A Practical Frequency-Dependent Model and Performance Analysis](https://arxiv.org/abs/2401.06475) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Profit: A Multi-Objective Framework for Electric Vehicle Charging Station Operations](https://arxiv.org/abs/2407.01536) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CausalPrism: A Visual Analytics Approach for Subgroup-based Causal Heterogeneity Exploration](https://arxiv.org/abs/2407.01893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [cmaes: A Simple yet Practical Python Library for CMA-ES](https://arxiv.org/abs/2402.01373) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coherent Collections of Rules Describing Exceptional Materials Identified with a Multi-Objective Optimization of Subgroups](https://arxiv.org/abs/2403.18437) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Ground-Space Communications via Evolutionary Multi-objective Deep Reinforcement Learning](https://arxiv.org/abs/2404.07450) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

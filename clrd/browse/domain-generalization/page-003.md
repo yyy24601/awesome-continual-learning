@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://doi.org/10.1145/3822503) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -72,6 +73,12 @@
 | [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2612.30511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Causality as the Statistical Conscience of Artificial Intelligence: From Pearl&#x27;s Ladder to Trustworthy Machines](https://arxiv.org/abs/2605.24076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Representation Learning for Artificial Intelligence Education Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.83842/ajai_artificial_intelligen_50.66289) | 2026 | Unknown | — | — | Conflict | — |
+| [Causal Representation Learning for Artificial Intelligence Education Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.5281/zenodo.25713100) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Causal Representation Learning for Artificial Intelligence Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.5281/zenodo.25713727) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Causal Representation Learning for Artificial Intelligence Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.83842/ajai_artificial_intelligen_64.66311) | 2026 | Unknown | — | — | Conflict | — |
+| [Causal Representation Learning for Artificial Intelligence Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.83842/ajai_artificial_intelligen_59.66310) | 2026 | Unknown | — | — | Conflict | — |
+| [Causal Representation Learning for Artificial Intelligence Systems in South Africa: Out-of-Distribution Benchmarking and Error Analysis](https://doi.org/10.5281/zenodo.25713692) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.23276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CellPath-Bench: A Multidimensional Benchmark for Whole-Slide Cellular Representations in Pathology Foundation Models](https://arxiv.org/abs/2608.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion](https://arxiv.org/abs/2604.16680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +180,7 @@
 | [Domain-Adaptive Dense Retrieval for Brazilian Legal Search](https://arxiv.org/abs/2605.04005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Aware Hierarchical Contrastive Learning for Semi-Supervised Generalization Fault Diagnosis](https://arxiv.org/abs/2604.20928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Aware Pruning: Sparsity and Domain Generalization via Regularized Probabilistic Masking](https://arxiv.org/abs/2608.08624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation](https://doi.org/10.1016/j.isprsjprs.2026.12.011) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning](https://arxiv.org/abs/2606.18472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels](https://arxiv.org/abs/2611.33758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain generalization and synthetic data in object detection: the enabler, the probe, and the gap](https://doi.org/10.1117/12.3119086) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation](https://arxiv.org/abs/2610.17730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-branch Graph Domain Adaptation for Cross-scenario Multi-modal Emotion Recognition](https://arxiv.org/abs/2603.26840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Clock Transformers: Positional Symmetry and Length-Generalizing Causal Carry Representations](https://doi.org/10.5281/zenodo.25470760) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Dual-Resolution Attention-Gated Deep Learning with Ordinal Regression for Diabetic Retinopathy Grading: A Quantified Assessment of Cross-Domain Generalization](https://arxiv.org/abs/2604.17341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Stream Cross-Anchor Correction Grounding Long-Form Captions and the Domain Limits of Object-Level Anchors](https://arxiv.org/abs/2608.12746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EagleVision: A Multi-Task Benchmark for Cross-Domain Perception in High-Speed Autonomous Racing](https://arxiv.org/abs/2604.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models](https://arxiv.org/abs/2609.22150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeMask-DG&#42;: Learning Domain-Invariant Graph Structures via Adversarial Edge Masking](https://arxiv.org/abs/2602.05571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EDGER: EDge-Guided with HEatmap Refinement for Generalizable Image Forgery Localization](https://arxiv.org/abs/2605.12002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and Robust Speaker Diarization via Structured Pruning of Self-Supervised Models](https://doi.org/10.1109/taslpro.2026.3675801) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient classical training of model-free quantum photonic reservoir](https://arxiv.org/abs/2604.12441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

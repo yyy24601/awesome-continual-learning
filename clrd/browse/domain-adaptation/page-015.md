@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Co-Training with Task Decomposition for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Deep Domain Adaptive Object Detection: a Survey](https://arxiv.org/abs/2002.06797) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differential Treatment for Stuff and Things: A Simple Unsupervised Domain Adaptation Method for Semantic Segmentation](https://arxiv.org/abs/2003.08040) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIRL: Domain-Invariant Representation Learning for Sim-to-Real Transfer](https://arxiv.org/abs/2011.07589) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminative Feature Alignment: Improving Transferability of Unsupervised Domain Adaptation by Gaussian-guided Latent Alignment](https://arxiv.org/abs/2006.12770) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation and Image Classification via Deep Conditional Adaptation Network](https://arxiv.org/abs/2006.07776) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation with Morphologic Segmentation](https://arxiv.org/abs/2006.09322) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptive Ensemble Learning](https://doi.org/10.1109/tip.2021.3112012) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Conditioned Adaptation Network](https://arxiv.org/abs/2005.06717) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSDANet: Deep Siamese Domain Adaptation Convolutional Neural Network for Cross-domain Change Detection](https://arxiv.org/abs/2006.09225) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enlarging Discriminative Power by Adding an Extra Class in Unsupervised Domain Adaptation](https://arxiv.org/abs/2002.08041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensemble Model with Batch Spectral Regularization and Data Blending for Cross-Domain Few-Shot Learning with Unlabeled Data](https://arxiv.org/abs/2006.04323) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [ESL: Entropy-guided Self-supervised Learning for Domain Adaptation in Semantic Segmentation](https://arxiv.org/abs/2006.08658) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Alignment and Restoration for Domain Generalization and Adaptation](https://arxiv.org/abs/2006.12009) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Transformation Ensemble Model with Batch Spectral Regularization for Cross-Domain Few-Shot Classification](https://arxiv.org/abs/2005.08463) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FNA++: Fast Network Adaptation via Parameter Remapping and Architecture Search](https://arxiv.org/abs/2006.12986) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient Amplification: An efficient way to train deep neural networks](https://doi.org/10.26599/bdma.2020.9020004) | 2020 | Big Data Mining and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hypothesis Disparity Regularized Mutual Information Maximization](https://arxiv.org/abs/2012.08072) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting the Latent Space of GANs via Correlation Analysis for Controllable Concept Manipulation](https://arxiv.org/abs/2006.10132) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Contrastive Learning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2006.10297) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learn Faster and Forget Slower via Fast and Stable Task Adaptation](https://arxiv.org/abs/2007.01388) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning High-Resolution Domain-Specific Representations with a GAN Generator](https://arxiv.org/abs/2006.10451) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Texture Invariant Representation for Domain Adaptation of Semantic Segmentation](https://arxiv.org/abs/2003.00867) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mining Label Distribution Drift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2006.09565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moment-Based Domain Adaptation: Learning Bounds and Algorithms](https://arxiv.org/abs/2004.10618) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-level colonoscopy malignant tissue detection with adversarial CAC-UNet](https://arxiv.org/abs/2006.15954) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,26 +204,3 @@
 | [arXiv 13 Dec 2018](https://arxiv.org/abs/1812.05313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 13 Sep 2019](https://arxiv.org/abs/1909.05288) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 14 Mar 2020](https://arxiv.org/abs/2003.06650) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 14 Nov 2018](https://arxiv.org/abs/1811.06042) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 15 Nov 2018](https://arxiv.org/abs/1811.06199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 16 Apr 2019](https://arxiv.org/abs/1904.07848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 17 Feb 2019](https://arxiv.org/abs/1902.06328) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 17 Nov 2018](https://arxiv.org/abs/1811.07134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 18 Mar 2020](https://arxiv.org/abs/2003.08264) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 18 May 2020](https://arxiv.org/abs/2005.08463) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 21 May 2018](https://arxiv.org/abs/1805.08019) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 22 Apr 2021](https://arxiv.org/abs/2104.11056) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 22 Jan 2019](https://arxiv.org/abs/1812.00893) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 25 Apr 2018](https://arxiv.org/abs/1804.09578) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 25 May 2019](https://arxiv.org/abs/1905.10529) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 26 Jun](https://arxiv.org/abs/1806.09755) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 26 May 2019](https://arxiv.org/abs/1905.10748) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 26 Nov 2018](https://arxiv.org/abs/1811.10144) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 26 Nov 2018](https://arxiv.org/abs/1811.10551) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 26 Sep 2019](https://arxiv.org/abs/1909.11825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Arxiv 27 May 2021](https://arxiv.org/abs/2105.13502) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 28 Jun 2018](https://arxiv.org/abs/1804.04333) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 28 May 2019](https://arxiv.org/abs/1905.11931) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 29 Aug 2019](https://arxiv.org/abs/1907.13590) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 29 Dec 2018](https://arxiv.org/abs/1812.11369) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2 Apr 2019](https://arxiv.org/abs/1904.01376) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

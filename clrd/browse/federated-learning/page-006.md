@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Privacy in Federated Learning via Dual Obfuscation of Gradients and Training Images](https://arxiv.org/abs/2608.19650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Uncertainty Quantification in Decentralized Prognostics via Federated Conformal Prediction](https://doi.org/10.21872/annual2026_16064) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
 | [Entropy-Guided Tensor Compression for Multimodal Federated Learning on Edge Devices](https://arxiv.org/abs/2607.06651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Regularized Probabilistic Gates for Sparse Model Discovery in Scarce-Data Federated Learning](https://arxiv.org/abs/2607.00275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,6 +93,7 @@
 | [FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning](https://arxiv.org/abs/2612.34186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedDermaSeg: Federated Learning for Dermatological Image Segmentation](https://doi.org/10.1007/978-3-032-48949-4_38) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
 | [FedDis: A Causal Disentanglement Framework for Federated Traffic Prediction](https://arxiv.org/abs/2601.22578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDKP: Dual-Path Knowledge Decoupling with Prototype Calibration for Personalized Federated Learning](https://doi.org/10.3390/electronics0004749374) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://doi.org/10.1109/tvt.2026.3688509) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity](https://arxiv.org/abs/2608.07393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDP-PALD: A Privacy-Preserving Federated Latent Diffusion Framework with Prototype Aggregation for Medical Data Synthesis](https://arxiv.org/abs/2607.16300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Learning of Spiking Neural Networks under Heterogeneous Temporal Resolutions](https://arxiv.org/abs/2605.15355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning on the American Science Cloud using APPFL](https://doi.org/10.1109/escience70237.2026.00095) | 2026 | IEEE International Conference on eScience (eScience) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning over Human-Body Communication for On-Body Edge Intelligence: A Survey, Taxonomy, and BODYFED-HBC Scheduling Vignette](https://arxiv.org/abs/2605.24062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Learning to Preserve Privacy in Web Attacks Classification](https://doi.org/10.2991/978-94-6239-919-8_24) | 2026 | Atlantis Highlights in Computer Sciences | — | — | Metadata verified | metadata_api |

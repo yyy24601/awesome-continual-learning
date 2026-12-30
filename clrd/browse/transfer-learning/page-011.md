@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EMD-Fuzzy: An Empirical Mode Decomposition Based Fuzzy Model for Cross-Stimulus Transfer Learning of SSVEP](https://arxiv.org/abs/2501.17475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergence of Transfer Learning towards Specific Identification of Alzheimer&#x27;s Disease A Prospective Approach](https://doi.org/10.1109/ieeeconf64992.2025.10962879) | 2025 | AI-Driven Smart Healthcare for Society 5.0 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Empowering Agricultural Insights: RiceLeafBD -- A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique](https://arxiv.org/abs/2501.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Based Pseudo-Label Refining for Source-free Domain Adaptation](https://doi.org/10.1016/j.patrec.2025.04.004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Based Transfer for Reinforcement Learning](https://arxiv.org/abs/2506.16590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy Consumption Reduction for UAV Trajectory Training : A Transfer Learning Approach](https://arxiv.org/abs/2501.11243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Multi-level datasets training method in Physics-Informed Neural Networks](https://arxiv.org/abs/2504.21328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiMAE Meets Earth Observation: Pre-training Multi-modal Multi-task Masked Autoencoders for Earth Observation Tasks](https://arxiv.org/abs/2505.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal AI on Wound Images and Clinical Notes for Home Patient Referral](https://arxiv.org/abs/2501.13247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Bearing Fault Classification Under Variable Conditions: A 1D CNN with Transfer Learning](https://arxiv.org/abs/2502.17524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-modal cascade feature transfer for polymer property prediction](https://arxiv.org/abs/2505.03704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Latent Fusion of ECG Leads for Early Assessment of Pulmonary Hypertension](https://arxiv.org/abs/2503.13470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Magic Elevating Depression Detection with a Fusion of Text and Audio Intelligence](https://arxiv.org/abs/2501.16813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

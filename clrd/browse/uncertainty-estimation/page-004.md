@@ -4,12 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CLDRoute: Conditional Latent Diffusion for Routability Map Generation in Physical Design](https://arxiv.org/abs/2607.16674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Climate-Invariant Conformal Prediction Intervals for Multi-Horizon Solar and Wind Forecasting](https://arxiv.org/abs/2607.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinically Aware Synthetic Image Generation for Concept Coverage in Chest X-ray Models](https://arxiv.org/abs/2603.15525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinical Pathways as Safety Specifications for Physical AI in Hospital Wards](https://arxiv.org/abs/2607.19827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClinNet: Evidential Ordinal Regression with Bilateral Asymmetry and Prototype Memory for Knee Osteoarthritis Grading](https://arxiv.org/abs/2601.17315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-form predictive coding via hierarchical Gaussian filters](https://arxiv.org/abs/2605.20293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cloud-Native Evaluation-as-a-Service: A Microservices Architecture for Scalable AI Monitoring with Conformal Guarantees](https://arxiv.org/abs/2607.21623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLUE: Correlated Latent Uncertainty for Single-Pass Deep Uncertainty Estimation](https://arxiv.org/abs/2612.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster Frequency Conformal Prediction for Local Coverage](https://arxiv.org/abs/2605.24872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CNNs, GNNs, Transformers, and Hybrid Models for Uncertainty-Aware Skin Lesion Analysis: A Structured Review](https://doi.org/10.25195/ijci.v52i3.1029) | 2026 | Iraqi Journal for Computers and Informatics | — | — | Metadata verified | metadata_api |
 | [CoCopula: Conformal Calibration and Copula Aggregation for Reliable Renewable Energy Forecasting](https://arxiv.org/abs/2602.02583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code and aggregated results for screening low mathematics performance across Latin American school systems](https://doi.org/10.17632/bnjhznr5mm) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Code and data for &quot;Seasonal and conditional coverage of conformal prediction intervals for gridded daily solar irradiation in five Turkish cities&quot;](https://doi.org/10.5281/zenodo.25463537) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Cross-View Predictive Uncertainty Alignment for Bird&#x27;s-Eye-View Segmentation from Multi-Camera Images](https://arxiv.org/abs/2612.08529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRPS-Optimal Binning for Univariate Conformal Regression](https://arxiv.org/abs/2603.22000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRUISE: Vision-Language Model-Guided Uncertainty-Aware Cross-Modal Sensor Fusion for Robust Autonomous Driving](https://arxiv.org/abs/2608.09202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C-STAR: calibrated spatio-temporal forecasting of heat-related illness linked to risk-averse resource allocation (code and data)](https://doi.org/10.5281/zenodo.25263235) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](https://arxiv.org/abs/2609.27955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CUBF: a risk-aware framework for accurate pancreas and tumor segmentation](https://doi.org/10.1186/s12880-026-03185-3) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Intelligent Multi-Domain Computer Vision Platform with Offline Out-of-Scope Detection for Social Impact](https://doi.org/10.29228/pastech.78) | 2026 | Proceedings of Automotive Science and Technology | — | — | Metadata verified | metadata_api |
+| [An Intelligent Tumor Detection System with Deep Neural Networks](https://doi.org/10.1201/9781042049844-8) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Anisotropic Permeability Tensor Prediction from Porous Media Microstructure via Physics-Informed Progressive Transfer Learning with Hybrid CNN-Transformer](https://arxiv.org/abs/2603.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://doi.org/10.1109/aim65483.2026.11658248) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +200,7 @@
 | [Combining datasets with different ground truths using Low-Rank Adaptation to generalize image-based CNN models for photometric redshift prediction](https://arxiv.org/abs/2601.00146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combining General and Domain-Specific Pretext Tasks for Brain MR Image Segmentation](https://arxiv.org/abs/2609.30708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commissioning-stage data scarcity in HVAC systems: transfer learning for early-stage optimization](https://doi.org/10.1186/s42162-026-00717-7) | 2026 | Energy Informatics | — | — | Metadata verified | metadata_api |
-| [CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video](https://arxiv.org/abs/2612.41988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models](https://arxiv.org/abs/2612.41550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video](https://arxiv.org/abs/2612.41988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models](https://arxiv.org/abs/2612.41550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Comparative Analysis of Custom CNN Architectures versus Pre-trained Models and Transfer Learning: A Study on Five Bangladesh Datasets](https://arxiv.org/abs/2601.04352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Deep Restoration of Film Negatives under Synthetic and Real-World Domain Shift](https://doi.org/10.5281/zenodo.24971446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Comparative Evaluation of Pre-trained Convolutional Neural Networks for Multi-class Skin Lesion Classification: Impact of Fine-Tuning vs. Frozen-Base Transfer Learning](https://doi.org/10.7759/cureus.121167) | 2026 | Cureus | — | — | Metadata verified | metadata_api |

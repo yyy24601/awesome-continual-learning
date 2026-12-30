@@ -103,6 +103,7 @@
 | [Agreement in Representation Space for Open-Ended Self-Consistency](https://arxiv.org/abs/2606.12003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Ground-Truth Framework for Uncertainty Disentanglement with Posterior Risk](https://arxiv.org/abs/2608.05995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hierarchical Statistical Framework for Evaluating Agent Reliability](https://arxiv.org/abs/2611.19614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Artificial Intelligence-Based Framework for Cyberattack Detection and Energy Infrastructure Protection in Smart Grid Systems](https://doi.org/10.70470/khwarizmia/2026/013) | 2026 | KHWARIZMIA | — | — | Metadata verified | metadata_api |
 | [A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics](https://arxiv.org/abs/2611.28467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Intelligent Framework for Uncertainty-Aware Condition Monitoring of Industrial Systems](https://doi.org/10.1109/icphm69567.2026.11585335) | 2026 | IEEE International Conference on Prognostics and Health Management (ICPHM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hybrid PEM-GP Framework for Uncertainty-Aware System Identification of Quadcopters](https://doi.org/10.1007/s12555-026-00123-5) | 2026 | International Journal of Control, Automation, and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -110,7 +111,7 @@
 | [AI-assisted modeling and Bayesian inference of unpolarized quark transverse momentum distributions from Drell-Yan data](https://arxiv.org/abs/2604.14133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Assisted Spectroscopy and Molecular Structure Elucidation: Recent Progress, Challenges, and Future Research Directions](https://doi.org/10.82471/afyv7-fds15) | 2026 | mVedra | — | — | Metadata verified | metadata_api |
 | [AI-Based Snake Species Identification System](https://doi.org/10.5281/zenodo.25012045) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [AI-Derived Contextual Features and Probabilistic Modeling for Enrollment-Rate Prediction in Oncology Clinical Trials](https://doi.org/10.21203/rs.3.rs-11297691/v1) | 2026 | Research Square | — | — | Metadata verified | curated_label |
+| [AI-Derived Contextual Features and Probabilistic Modeling for Enrollment-Rate Prediction in Oncology Clinical Trials](https://doi.org/10.21203/rs.3.rs-11297691/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion](https://doi.org/10.25258/ijddt.16.79s.118) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [AI Hallucinations in Molecular Biomedicine: From Reliability Risks to Trustworthy Biological AI](https://doi.org/10.3390/life0004576138) | 2026 | Life | — | — | Metadata verified | metadata_api |
 | [AI, Metacognition, and the Verification Bottleneck: A Three-Wave Longitudinal Study of Human Problem-Solving](https://doi.org/10.1109/haxd70072.2026.11621047) | 2026 | 2nd International Conference on Human-AI Interaction and Experience Design (HAXD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -154,6 +155,7 @@
 | [An Intelligent Construction Alignment Prediction Method for Curved Composite-Girder Cable-Stayed Bridges Integrating a Bending–Torsion Coupling Prior with Residual Learning](https://doi.org/10.3390/buildings16245030) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
 | [An interpretable and trustworthy AI framework for large-scale longitudinal structure-pain association studies using data from the Osteoarthritis Initiative (OAI)](https://arxiv.org/abs/2606.05357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms](https://arxiv.org/abs/2603.29466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An LLM enhanced by log-determinant information gain for few-shot cross-domain remaining useful life prediction of aero-engines under predictive uncertainty](https://doi.org/10.1016/j.ast.2026.114657) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | metadata_api |
 | [Annealed Langevin Posterior Sampling (ALPS): A Rapid Algorithm for Image Restoration with Multiscale Energy Models](https://arxiv.org/abs/2601.02594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Nonlinear Abstract Domain for Bayesian Neural Networks](https://arxiv.org/abs/2611.19126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Note on the Generalized Cape Cod Reserving Method](https://arxiv.org/abs/2604.27732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,6 +183,7 @@
 | [Approximating an Ideal Experiment with Induced Order Statistics](https://arxiv.org/abs/2603.07255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximating full conformal prediction: distribution free guarantees via the tournament correction](https://arxiv.org/abs/2605.29200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A practical artificial intelligence framework for legal age estimation using clavicle computed tomography scans](https://arxiv.org/abs/2603.17926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Predictive Uncertainty-Guided Continual Learning for Anticipatory Concept Drift Adaptation Under Extreme Verification Latency](https://doi.org/10.58346/jowua.2026.i4.292) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [A Probabilistic Calibration Procedure for the CORSAIR Polarimeter](https://doi.org/10.1007/s11207-026-02630-4) | 2026 | Solar Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A probabilistic operator framework for epistemological control in large language models](https://arxiv.org/abs/2612.03993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AquaGen: Scaling generative models to molecular dynamics precision on thousands of atoms](https://arxiv.org/abs/2607.03513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](https://arxiv.org/abs/2612.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Reliability of Symbol Detection in Concept Bottleneck Models](https://arxiv.org/abs/2606.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Statistical Market-Design Framework for Academic Job Markets](https://arxiv.org/abs/2604.14230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A statistical measure of trust in generative AI](https://arxiv.org/abs/2611.30286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Step Forward Towards Trustworthy Risk-Aware Facial Retrieval (RA-FR)](https://arxiv.org/abs/2607.16279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetric Paired-Annotation Learning for Multi-Structure ULF Pediatric Brain MRI Segmentation](https://arxiv.org/abs/2609.02210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

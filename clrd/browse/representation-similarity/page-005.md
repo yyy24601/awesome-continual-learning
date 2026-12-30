@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Clustering Time-Evolving Networks Using the Spatio-Temporal Graph Laplacian](https://doi.org/10.1063/5.0228419) | 2025 | Chaos: An Interdisciplinary Journal of Nonlinear Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cognitive Neural Architecture Search Reveals Hierarchical Entailment](https://arxiv.org/abs/2502.11141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing and Integrating Different Notions of Representational Correspondence in Neural Systems](https://arxiv.org/abs/2509.21628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing Computational Pathology Foundation Models using Representational Similarity Analysis](https://arxiv.org/abs/2509.15482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Effective Layer Pruning Through Similarity Metric Perspective](https://arxiv.org/abs/2405.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing GANs with Contrastive Learning-Based Multistage Progressive Finetuning SNN and RL-Based External Optimization](https://arxiv.org/abs/2409.20340) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Battery-powered Embedded Systems](https://arxiv.org/abs/2411.17184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidence of fractal structures in hadrons](https://doi.org/10.1140/epja/s10050-024-01313-7) | 2024 | The European Physical Journal A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

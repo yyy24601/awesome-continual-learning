@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-learning-based percussion transcription and $t\bar{a}la$ identification from low-resource audio](https://doi.org/10.1109/taslpro.2025.3581091) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning Based Radio Frequency Fingerprinting for GNSS Spoofing Detection](https://arxiv.org/abs/2511.00491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning based Selective Fixed-filter Active Noise Control System with ResNet Classifier](https://arxiv.org/abs/2504.19173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning characteristics and dynamics of quantum systems](https://arxiv.org/abs/2503.10492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Learning-Driven Iterative Refinement for Robust Anomaly Detection in Industrial Inspection](https://arxiv.org/abs/2503.01569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Driven Lightweight Phase Shift Compression for IRS-Assisted Wireless Systems](https://doi.org/10.1109/globecom59602.2025.11432548) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning Driven Movable-Antenna-assisted Full-Duplex RSMA for Multi-User Communication: Performance and Optimization](https://arxiv.org/abs/2504.03982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning ecological priors from large language models explains human learning and decision making](https://arxiv.org/abs/2509.00116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [ToMCAT: Theory-of-Mind for Cooperative Agents in Teams via Multiagent Diffusion Policies](https://arxiv.org/abs/2502.18438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topological Structure Learning Should Be A Research Priority for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2505.22467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Better Generalization in Few-Shot Learning through the Meta-Component Combination](https://arxiv.org/abs/2511.11632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Evaluative Thinking: Meta Policy Optimization with Evolving Reward Models](https://arxiv.org/abs/2504.20157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Adaptive Meta-Gradient Adversarial Examples for Visual Tracking](https://doi.org/10.1109/tr.2025.3569828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards an AI-Augmented Textbook](https://arxiv.org/abs/2509.13348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards An Efficient and Effective En Route Travel Time Estimation Framework](https://arxiv.org/abs/2504.04086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Efficient and Effective Alignment of Large Language Models](https://arxiv.org/abs/2506.09329) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

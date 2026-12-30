@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification](https://arxiv.org/abs/2612.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IADD-TR: Intervention-Aware Dynamics Decoupling with Targeted Regularization for Model-Based Reinforcement Learning](https://arxiv.org/abs/2608.10634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ideaconsult/qubounds: qubounds 0.1.0](https://doi.org/10.5281/zenodo.25305805) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Identifiability and likelihood estimation for homogeneous angular regression with random coefficients](https://arxiv.org/abs/2607.06790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [MolGate-RT: Protocol and Empirical Audit of Conformal Prediction Under Asymmetric Shift and Class Imbalance in Computational Toxicology](https://doi.org/10.5281/zenodo.25637067) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Moment errors and data-driven balancing in conformal prediction](https://doi.org/10.5281/zenodo.25363315) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo conformal prediction for quantifying uncertainty in radio galaxy classification under ambiguous ground truth](https://doi.org/10.1093/rasti/rzag033) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Monte Carlo Dropout Uncertainty and Entropy-Thresholded Selective Prediction for Architecture-Agnostic Brain Tumor MRI Triage](https://arxiv.org/abs/2607.16317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo Tree Search for Execution-Guided Program Repair with Large Language Models](https://arxiv.org/abs/2602.00129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monthly Climatology of Soil Temperature (0.2 m) across Eurasia with Quantified Predictive Uncertainty](https://doi.org/10.6084/m9.figshare.35251555.v1) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
-| [More with LESS -- Local Scene Representations for Tactile Imaging](https://doi.org/10.15607/rss.2026.xxii.167) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

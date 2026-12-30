@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Inflation of KNN-Shapley Value](https://arxiv.org/abs/2405.17489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Optimal Regret of Locally Private Linear Contextual Bandit](https://arxiv.org/abs/2404.09413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Performance of Empirical Risk Minimization with Smoothed Data](https://arxiv.org/abs/2402.14987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the price of exact truthfulness in incentive-compatible online learning with bandit feedback: A regret lower bound for WSU-UX](https://arxiv.org/abs/2404.05155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Regret of Coded Caching with Adversarial Requests](https://arxiv.org/abs/2409.12387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Resurgence of Recurrent Models for Long Sequences -- Survey and Research Opportunities in the Transformer Era](https://arxiv.org/abs/2402.08132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the stability of gradient descent with second order dynamics for time-varying cost functions](https://arxiv.org/abs/2405.13765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open Problem: Tight Bounds for Kernelized Multi-Armed Bandits with Bernoulli Rewards](https://arxiv.org/abs/2407.06321) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Control in Both Steady State and Transient Process with Unknown Disturbances](https://doi.org/10.1109/tac.2025.3596182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Multivariate Probabilistic CRPS Learning with an Application to Day-Ahead Electricity Prices](https://arxiv.org/abs/2303.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near Optimal Memory-Regret Tradeoff for Online Learning](https://arxiv.org/abs/2303.01673) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural networks: from the perceptron to deep nets](https://arxiv.org/abs/2304.06636) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [New Guarantees for Learning Revenue Maximizing Menus of Lotteries and Two-Part Tariffs](https://arxiv.org/abs/2302.11700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-stationary Projection-free Online Learning with Dynamic and Adaptive Regret Guarantees](https://arxiv.org/abs/2305.11726) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NSLF-OL: Online Learning of Neural Surface Light Fields alongside Real-time Incremental 3D Reconstruction](https://arxiv.org/abs/2305.00282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OLR-WA: Online Weighted Average Linear Regression in Multivariate Data Streams](https://doi.org/10.1109/bigdata59044.2023.10386601) | 2023 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On Computable Online Learning](https://arxiv.org/abs/2302.04357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Algorithms for Hierarchical Inference in Deep Learning applications at the Edge](https://doi.org/10.1109/tmlcn.2024.3366501) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Brexit Means Brexit: Selection Bias, Echo Chambers, and Entrenched Opinion on Reddit](https://arxiv.org/abs/2603.07509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Leaf and Canopy Spectra for Mangrove Health Assessment Through Physics-Guided Unsupervised Domain Adaptation](https://doi.org/10.5281/zenodo.23755869) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Bridging the Applicator Gap with Data-Doping:Dual-Domain Learning for Precise Bladder Segmentation in CT-Guided Brachytherapy](https://arxiv.org/abs/2601.20302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Domain Divide: Supervised vs. Zero-Shot Clinical Section Segmentation from MIMIC-III to Obstetrics](https://doi.org/10.63317/4ktoypuohtci) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the Generalization Gap in Adverse Weather Segmentation: A Training Recipe Perspective](https://arxiv.org/abs/2605.27962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Knowledge-Action Gap by Evaluating LLMs in Dynamic Dental Clinical Scenarios](https://arxiv.org/abs/2601.12974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Reality Gap in Digital Twins with Context-Aware, Physics-Guided Deep Learning](https://doi.org/10.1061/jccee5.cpeng-7024) | 2026 | Journal of Computing in Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -18,6 +23,7 @@
 | [cantnlp@DravidianLangTech 2026: organic domain adaptation improves multi-class hope speech detection in Tulu](https://arxiv.org/abs/2605.09795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Vision-Language Models Understand Construction Workers? An Exploratory Study](https://doi.org/10.1109/access.2026.3661520) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training](https://arxiv.org/abs/2603.06610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CarbonMapper: A Domain-Adaptive Framework for Scalable Soil Carbon Monitoring and Policy Evaluation](https://arxiv.org/abs/2612.45658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation](https://doi.org/10.1007/978-3-031-98694-9_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cataract-LMM Large-Scale Multi-Source Multi-Task Benchmark for Deep Learning in Surgical Video Analysis](https://doi.org/10.1038/s41597-026-07464-0) | 2026 | Scientific Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CataractSAM-2: A Domain-Adapted Model for Anterior Segment Surgery Segmentation and Scalable Ground-Truth Annotation](https://arxiv.org/abs/2603.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +60,7 @@
 | [CoDA: Towards Effective Cross-domain Knowledge Transfer via CoT-guided Domain Adaptation](https://arxiv.org/abs/2604.19488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code and Evaluation Results for: Evaluating Domain Adaptation and Selective Prediction for Bacterial Colony Classification Under Acquisition Shift](https://doi.org/10.5281/zenodo.25116256) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code, configurations and per-image predictions for &quot;Few-Shot Domain Adaptation for Crop Disease Recognition: Evaluating Foundation Models under Laboratory-to-Field Distribution Shift&quot;](https://doi.org/10.5281/zenodo.25567832) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Code for: Lighting Domain Shift Limits Hyperspectral Estimation of Stomatal Conductance and PSII Efficiency in Lettuce across Heterogeneous Controlled-Environment Lighting](https://doi.org/10.5281/zenodo.25703932) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CoFiDA-M: Concept-Aware Feature Modulation for Cross-Domain Adaptation with Image-Only Inference](https://arxiv.org/abs/2605.31591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitively Layered Data Synthesis for Domain Adaptation of LLMs to Space Situational Awareness](https://arxiv.org/abs/2603.09231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Colon3R: Cross-Domain 3D Reconstruction from Monocular Colonoscopic Video](https://arxiv.org/abs/2609.23961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Domain Adaptation and Reasoning Frameworks in Language Models: A Controlled Experiment with Historical Cosmology](https://arxiv.org/abs/2605.30415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation and Uncertainty-Aware Damage Localization and Severity Estimation of Structures](https://arxiv.org/abs/2612.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain Adaptation Based Pipeline for Character Classification and Handwritten Text Recognition](https://doi.org/10.1007/s10032-026-00575-9) | 2026 | International Journal on Document Analysis and Recognition (IJDAR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Domain adaptation for EEG-based emotion recognition: a survey](https://doi.org/10.3389/fnins.2026.1977018) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
-| [Domain adaptation for handwriting trajectory reconstruction from IMU sensors](https://doi.org/10.1007/978-3-031-70645-5_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain adaptation for learned image compression via efficient spatial-channel aware finetuning](https://doi.org/10.1016/j.displa.2026.103635) | 2026 | Displays | — | — | Metadata verified | metadata_api |
-| [Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations](https://arxiv.org/abs/2612.28547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain adaptation of a video Foundation model for Heart Failure Diagnosis from Echocardiography](https://arxiv.org/abs/2611.13297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of Carotid Ultrasound Images using Generative Adversarial Network](https://arxiv.org/abs/2601.01460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of Language Models: Continual Training, Long Structured Sequence Generation, and Time-Constrained Sentiment Analysis](https://doi.org/10.25394/pgs.35319982) | 2026 | Purdue | — | — | Metadata verified | metadata_api |

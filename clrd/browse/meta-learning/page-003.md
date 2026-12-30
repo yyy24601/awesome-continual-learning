@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Offline and Distributional Multi-Agent RL for Risk-Aware Decision-Making](https://doi.org/10.1109/icassp55912.2026.11463052) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-SimGNN: Adaptive and Robust WiFi Localization Across Dynamic Configurations and Diverse Scenarios](https://doi.org/10.1109/tcomm.2025.3637041) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaToolAgent: Towards Generalizable Tool Usage in LLMs through Meta-Learning](https://doi.org/10.1109/icassp55912.2026.11463658) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi Language Models for On-the-Fly Syntax Highlighting](https://doi.org/10.1016/j.jss.2026.112932) | 2026 | Journal of Systems and Software | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing](https://arxiv.org/abs/2603.15541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging meta-learning and nonlinear dynamic inversion for robust control under parametric uncertainties](https://doi.org/10.1016/j.ast.2026.114552) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | metadata_api |
 | [Bridging Neural Tangent Kernel Analysis and Reinforcement Learning for Deep Function Approximation](https://arxiv.org/abs/2611.03435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

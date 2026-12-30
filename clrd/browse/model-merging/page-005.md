@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter Averaging in Link Prediction](https://doi.org/10.1145/3731443.3771365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Checkpoint Merging via Metrics-Weighted Averaging](https://arxiv.org/abs/2504.18580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParamΔ for Direct Weight Mixing: Post-Train Large Language Model at Zero Cost](https://arxiv.org/abs/2504.21023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatientDx: Merging Large Language Models for Protecting Data-Privacy in Healthcare](https://arxiv.org/abs/2504.17360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personality Vector: Modulating Personality of Large Language Models by Model Merging](https://arxiv.org/abs/2509.19727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [MetaGPT: Merging Large Language Models Using Model Exclusive Task Arithmetic](https://arxiv.org/abs/2406.11385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Catastrophic Forgetting in Language Transfer via Model Merging](https://arxiv.org/abs/2407.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Social Biases in Language Models through Unlearning](https://arxiv.org/abs/2406.13551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Training Imbalance in LLM Fine-Tuning via Selective Parameter Merging](https://arxiv.org/abs/2410.03743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mix Data or Merge Models? Optimizing for Diverse Multi-Task Learning](https://arxiv.org/abs/2410.10801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

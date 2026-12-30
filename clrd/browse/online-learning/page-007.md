@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking](https://arxiv.org/abs/2612.08946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Biologically Interpretable Cognitive Architecture for Online Structuring of Episodic Memories into Cognitive Maps](https://arxiv.org/abs/2510.03286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Broader View of Thompson Sampling](https://arxiv.org/abs/2510.07208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action-Increment-Constrained Policy Optimization for Smooth Online Adaptive Critic Flight Control with Actuator Rate Constraints and Low Computational Complexity (extended version with Ultimate Uniform Boundedness analysis)](https://arxiv.org/abs/2507.04346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry &amp; Diverse Cognitive Mechanisms](https://arxiv.org/abs/2501.04832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Curationary Tale: Logarithmic Regret in DeFi Lending via Dynamic Pricing](https://arxiv.org/abs/2503.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdapCsiNet: Environment-Adaptive CSI Feedback via Scene Graph-Aided Deep Learning](https://doi.org/10.1109/globecom59602.2025.11431744) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Approach to Enhance Machine Learning Scheduling Algorithms During Runtime Using Reinforcement Learning in Metascheduling Applications](https://arxiv.org/abs/2509.20520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Budgeted Multi-Armed Bandits for IoT with Dynamic Resource Constraints](https://doi.org/10.1109/globecom59602.2025.11432479) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Implicitly Normalized Online PCA: A Regularized Algorithm with Exact High-Dimensional Dynamics](https://arxiv.org/abs/2512.01231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Impossible Tuning and Lipschitz-Adaptive Universal Online Learning with Gradient Variations](https://arxiv.org/abs/2505.21095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Regret in Stochastic Decision-Theoretic Online Learning under Differential Privacy](https://arxiv.org/abs/2502.10997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Vehicle Maneuver Prediction using Game Theoretic Priors](https://arxiv.org/abs/2509.21873) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Data-Driven Policy Synthesis via Game Abstractions](https://arxiv.org/abs/2511.11545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In Defense of Defensive Forecasting](https://arxiv.org/abs/2506.11848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference Offloading for Cost-Sensitive Binary Classification at the Edge](https://arxiv.org/abs/2509.15674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Influence branching for learning to solve mixed-integer programs online](https://arxiv.org/abs/2510.04273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Optimal Matrix Multiplicative Weight Update and Its Quantum Applications](https://arxiv.org/abs/2509.08911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

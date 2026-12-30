@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](https://arxiv.org/abs/2612.21787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Personalizing Incremental Video Search with Hybrid Text and ID Embeddings](https://doi.org/10.1145/3773078.3831896) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phase-Constrained Self-Supervised Reconstruction and Denoising for Ultra-High-Resolution MRI](https://arxiv.org/abs/2611.11121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +124,7 @@
 | [Reasoning-Aware Relational Representation Learning for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2611.13496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recall to Predict: Grounding Motion Forecasting in Interpretable Motion Bank](https://arxiv.org/abs/2605.01393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCast: Recasting Learning Signals for Reinforcement Learning in Generative Recommendation](https://arxiv.org/abs/2604.22169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in Skeleton-Based Action Recognition: From Graph-Based Modeling to Representation Learning](https://doi.org/10.5573/ieiespc.2026.15.6.812) | 2026 | IEIE Transactions on Smart Processing and Computing | — | — | Metadata verified | metadata_api |
 | [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCoCo: From Patches to Compositions for Visual Representation Learning](https://arxiv.org/abs/2611.24806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recurrent Contrastive Learning for Imbalanced Medical Image Classification](https://arxiv.org/abs/2608.03304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [RumorGuard: An Invariant Rationale Guided Graph Contrastive Learning Approach for Robust Rumor Detection](https://arxiv.org/abs/2611.37126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RuntimeSlicer: Towards Generalizable Unified Runtime State Representation for Failure Management](https://doi.org/10.1145/3803437.3805559) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RVLoss: Runoff Vote Loss for Self-Supervised LiDAR Scene Flow Estimation](https://arxiv.org/abs/2608.18864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RxnCLF: Contrastive Transformation-Aware Reaction Foundation Model for Improved Reactivity Prediction](https://arxiv.org/abs/2608.06259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^2$COPE: Self-Supervised Concept Discovery via Preference Learning](https://arxiv.org/abs/2606.14586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

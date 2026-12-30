@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Tree-Neural Fusion for Fine-Grained Vegetation Community Classification](https://arxiv.org/abs/2607.24160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating Wireless AI via Meta-Learned Context-Dependent Conformal Prediction](https://doi.org/10.1109/tsp.2026.3650912) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CaLLM: Continual Adaptation of LLMs via Non-Parametric Adapter Routing](https://arxiv.org/abs/2610.36994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -52,6 +53,7 @@
 | [Coverage-Preserving Self-Healing in Partially Observable 3D UAV Swarm Networks via an Advection-Diffusion Graph Transformer](https://arxiv.org/abs/2610.22085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Meta-Learning for Few-Shot Detection of Unseen Industrial Control Attacks](https://doi.org/10.5281/zenodo.25607943) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Crossing Historical Boundaries via Meta‐Learning: Low‐Resource Named Entity Recognition for Preserving Ancient Chinese Texts](https://doi.org/10.1002/pra2.70058) | 2026 | Proceedings of the Association for Information Science and Technology | — | — | Metadata verified | metadata_api |
+| [Cross-Layer Deep Reinforcement Learning Based Resource Scheduling Optimization for Adaptive Task Allocation and Operational Efficiency in Mobile Enterprise Workforce Management](https://doi.org/10.58346/jowua.2026.i4.029) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Cross-Market Meta-Learning for Electricity Price Forecasting](https://arxiv.org/abs/2610.17387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Park Meta-Learning and Distributionally Robust Co-Optimization of Energy and Maintenance Services in Heterogeneous Zero-Carbon Parks](https://doi.org/10.3390/en19246006) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [Cross-Platform Learnable Fuzzy Gain-Scheduled Proportional-Integral-Derivative Controller Tuning via Physics-Constrained Meta-Learning and Reinforcement Learning Adaptation](https://doi.org/10.1017/s0263574726103518) | 2026 | Robotica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Human-Inspired Continuous Learning of Internal Reasoning Processes: Learning How to Think for Adaptive AI Systems](https://arxiv.org/abs/2602.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Machine Collaboration on Generative Meta-Learning: Model and Algorithm](https://arxiv.org/abs/2607.00926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Robot Interaction via Meta-Learning Based Mode Recognition and Adaptive Control](https://arxiv.org/abs/2610.28761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid FIM and STAR-BD-RIS-Aided Wireless Communications with Short Packet Length: A Meta-TD3 Approach](https://doi.org/10.1109/lwc.2026.3661640) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hypergradient-based Bilevel Reinforcement Learning with Improved Sample Complexity](https://arxiv.org/abs/2607.28849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

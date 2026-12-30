@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Replay-guided Test-time Adaptation for Fault Diagnosis Under Unseen Operating Conditions](https://arxiv.org/abs/2605.22028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replicating the Signature: Unsupervised Targeted Impersonation Attack on RF Fingerprinting](https://arxiv.org/abs/2607.05549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REPRESENTATION-ACTUAL IMPACT MODULATION THEORY (RAIMT)](https://doi.org/10.5281/zenodo.25020588) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Representation-Aligned Distillation Enables Compact Networks to Match Pathology Foundation Models in Tissue Segmentation](https://arxiv.org/abs/2609.03947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Collapse in Sequential Post-Training of Large Language Models](https://arxiv.org/abs/2605.30524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Research on Deep Learning-Based Detection Method for Abnormal Traffic of the Internet of Thing Devices](https://doi.org/10.13052/jcsm2245-1439.1562) | 2026 | Journal of Cyber Security and Mobility | — | — | Metadata verified | metadata_api |
+| [Residual Cross-Modal Fusion Networks for Audio-Visual Navigation](https://arxiv.org/abs/2601.08868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Cross-View Geo-Localization: A Probabilistic Motivation](https://arxiv.org/abs/2612.02623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift](https://arxiv.org/abs/2612.07281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Feature Perturbation for Single-Source Domain Generalization: A Representation-Space Analysis and Spectral Case Study](https://arxiv.org/abs/2611.00091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,6 +115,7 @@
 | [Supplementary Material for &quot;Structured Symptom Knowledge as Semantic Anchors for Source-Only Domain Generalization in Plant Disease Recognition&quot;](https://doi.org/10.5281/zenodo.25533001) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge](https://arxiv.org/abs/2604.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic and Real Construction-site point clouds (SyRCon) dataset for semantic segmentation](https://doi.org/10.5281/zenodo.25590621) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Synthetic Cardiac MRI Image Generation using Deep Generative Models](https://arxiv.org/abs/2603.24764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset](https://arxiv.org/abs/2611.35303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynWeaver: Website-Prior Task and Trajectory Co-Synthesis for Web Agents](https://arxiv.org/abs/2608.12429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,6 +164,7 @@
 | [Topological Out-of-Domain Generalization in Dynamical Systems Reconstruction](https://arxiv.org/abs/2606.22969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoMamba: A Load-Support Relation-Guided Multi-Directional State-Space Model for Topology Optimization](https://arxiv.org/abs/2609.33688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To Reason or to Fabricate: Reasoning Without Shortcuts via Hint-Anchored Pairwise Aggregation](https://arxiv.org/abs/2606.29481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Intelligent Prognostics of Cutting Tools in Machining: A Review of RUL Prediction Using Digital Twins, Deep Learning, and Transfer Learning, with Emphasis on Turning](https://doi.org/10.3390/machines0004740728) | 2026 | Machines | — | — | Metadata verified | metadata_api |
 | [Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness](https://arxiv.org/abs/2611.08908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Out-of-Distribution Generalization in Neural AC Power Flow](https://arxiv.org/abs/2611.23729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Robust LiDAR Semantic Segmentation for Real-World Deployment: Evaluation under Coarse Labels, Adverse Conditions, and Domain Shifts](https://arxiv.org/abs/2609.02830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [TrustDG-BUS: Reliable Breast Ultrasound Lesion Segmentation with Source-Only Domain Generalization and Selective Deployment](https://doi.org/10.3390/diagnostics16244234) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
 | [TSPFN: A Temporal Tabular Foundation Model for Physiological Time Series Classification](https://arxiv.org/abs/2608.31013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Type-Aware Retrieval-Augmented Generation with Dependency Closure for Solver-Executable Industrial Optimization Modeling](https://arxiv.org/abs/2603.03180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UAM: A Dual-Stream Perspective on Forgetting in VLA Training](https://arxiv.org/abs/2605.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UnderOneFacade: Worldwide Facade Semantic Segmentation Benchmark Dataset](https://arxiv.org/abs/2607.02018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Data Augmentation under Label Noise](https://arxiv.org/abs/2610.27701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding the Out-of-Distribution Generalization of Chain-of-Thought Reasoning in LLMs](https://arxiv.org/abs/2611.06438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.1186/s13321-026-01360-w) | 2026 | Journal of Cheminformatics | — | — | Conflict | metadata_api |
-| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.6084/m9.figshare.c.8923879) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale](https://arxiv.org/abs/2608.24863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniRM: A Universal Large Model for Multiband 3D Radio Map Construction](https://arxiv.org/abs/2612.21531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

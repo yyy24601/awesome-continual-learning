@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Effective Littlestone Dimension](https://arxiv.org/abs/2411.15109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficiently Identifying Watermarked Segments in Mixed-Source Texts](https://arxiv.org/abs/2410.03600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Online Inference and Learning in Partially Known Nonlinear State-Space Models by Learning Expressive Degrees of Freedom Offline](https://arxiv.org/abs/2409.09331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Online Learning for Networks of Two-Compartment Spiking Neurons](https://arxiv.org/abs/2402.15969) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Sampling for Data-Driven Frequency Stability Constraint via Forward-Mode Automatic Differentiation](https://arxiv.org/abs/2407.15045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EgoGaussian: Dynamic Scene Understanding from Egocentric Video with 3D Gaussian Splatting](https://arxiv.org/abs/2406.19811) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eliciting Problem Specifications via Large Language Models](https://arxiv.org/abs/2405.12147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embracing Massive Medical Data](https://arxiv.org/abs/2407.04687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [On the discrete-time origins of the replicator dynamics: From convergence to instability and chaos](https://arxiv.org/abs/2402.09824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Distance from Calibration in Sequential Prediction](https://arxiv.org/abs/2402.07458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Growth of Mistakes in Differentially Private Online Learning: A Lower Bound Perspective](https://arxiv.org/abs/2402.16778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Inflation of KNN-Shapley Value](https://arxiv.org/abs/2405.17489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Optimal Regret of Locally Private Linear Contextual Bandit](https://arxiv.org/abs/2404.09413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Performance of Empirical Risk Minimization with Smoothed Data](https://arxiv.org/abs/2402.14987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the price of exact truthfulness in incentive-compatible online learning with bandit feedback: A regret lower bound for WSU-UX](https://arxiv.org/abs/2404.05155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Regret of Coded Caching with Adversarial Requests](https://arxiv.org/abs/2409.12387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Resurgence of Recurrent Models for Long Sequences -- Survey and Research Opportunities in the Transformer Era](https://arxiv.org/abs/2402.08132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

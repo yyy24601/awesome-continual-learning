@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Offline-Online Reinforcement Learning for Linear Mixture MDPs](https://arxiv.org/abs/2604.11994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Offline-to-Online Learning in Linear Bandits](https://arxiv.org/abs/2606.04305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass](https://arxiv.org/abs/2603.17841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omniprediction for All Mixable Proper Losses and Beyond](https://arxiv.org/abs/2610.41023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,6 +50,7 @@
 | [Online Learning of Kalman Filtering: From Output to State Estimation](https://arxiv.org/abs/2603.27159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online learning of quantum states under structure](https://arxiv.org/abs/2608.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach](https://arxiv.org/abs/2612.46123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Robust Legged Odometry with Minimal Exteroceptive Supervision](https://arxiv.org/abs/2606.21669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Scale Parameters in Score-Driven Filters](https://arxiv.org/abs/2608.09218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of smooth functions on $\mathbb{R}$](https://arxiv.org/abs/2604.03525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Regret Bounds for Competitive Resource Allocation with Endogenous Costs](https://arxiv.org/abs/2603.18999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret-Driven Portfolios: LLM-Guided Smart Clustering for Optimal Allocation](https://arxiv.org/abs/2601.17021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Guarantees for Model-Free Cooperative Filtering under Asynchronous Observations](https://arxiv.org/abs/2603.05661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret Lower Bound for Online Learning of Quantum States with Logarithmic Loss, with Applications to Quantum State Tomography and Confidence Sequences for Matrix Means](https://arxiv.org/abs/2610.21273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret Minimization with Adaptive Opponents in Repeated Games](https://arxiv.org/abs/2606.06486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret-Oracle Complexity Tradeoffs in Agnostic Online Learning](https://arxiv.org/abs/2605.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

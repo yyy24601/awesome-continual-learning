@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Behavior Quotient Learning for Low-Rank Adaptation of LLM Agents](https://arxiv.org/abs/2609.12896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Linguistic Adaptation in Comparable-Sized LLMs: A Study of Llama-3.1-8B, Mistral-7B-v0.1, and Qwen3-8B on Romanized Nepali](https://arxiv.org/abs/2604.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training](https://arxiv.org/abs/2612.02551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking POS Tagging for the Tajik Language: A Comparative Study of Neural Architectures on the TajPersParallel Corpus](https://arxiv.org/abs/2605.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Between Gradient and Natural Gradient: A Continuum of LoRA Initializations](https://arxiv.org/abs/2607.26247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beware of the Batch Size: Hyperparameter Bias in Evaluating LoRA](https://arxiv.org/abs/2602.09492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,11 +78,13 @@
 | [CERSA: Cumulative Energy-Retaining Subspace Adaptation for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2605.08174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certification Frontiers for Gaussian LoRA: Independent Priors, Posterior Risk, and Prediction-Preserving Balancing](https://arxiv.org/abs/2609.32271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFLoRA: Federated Fine-tuning of LLMs with Complementary Factors for Error-free Aggregation](https://arxiv.org/abs/2609.33147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CGSL-4: Hyperstructural Congruence — DoRA/HiRA/Selective-PEFT Adaptation of the Qwen2.5-0.5B-Instruct Transformer, Five-Level Granularity Projections, Exact F7-Nullspace Characterisation of Invariants, CEGIS++ with Structural Factorisation, and Twenty-Three New Machine-Generated Verification Tables (N183–N205) over 1,726,272 Charged Objects](https://doi.org/10.5281/zenodo.25717136) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ChainDoRA: Tensor-Train Factorized Weight-Decomposed Low-Rank Adaptation for Parameter-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2609.25058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel Gains to Captions: Task-Unified Multi-Level RF Sensing with Vision-Language Models](https://doi.org/10.1109/lwc.2026.3737893) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Chart-RL: Policy Optimization Reinforcement Learning for Enhanced Visual Reasoning in Chart Question Answering with Vision Language Models](https://arxiv.org/abs/2604.03157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chatting with the Earth: Seismic Data Processing via Multimodal Time-Series Language Models](https://arxiv.org/abs/2612.08456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CHIMERA-01 (Kimira): A Zero-Backbone Dual-Torus Geometric Architecture with Split-Lobe Reasoning–Memory Coupling, Causal Wormhole Dynamics, and Verified Stage 2–4 Benchmarks](https://doi.org/10.5281/zenodo.25667233) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Chinese Essay Rhetoric Recognition Using LoRA, In-context Learning and Model Ensemble](https://arxiv.org/abs/2604.14167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHIPSMORE: Compute-in-Interconnect and -Memory Chiplets for Multi-Mode Multi-Request LLM Inference Acceleration](https://arxiv.org/abs/2608.30509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Choosing a PEFT Variant for Per-Patient Dysarthric ASR: A Single-Speaker Case Study on Two ASR Bases](https://arxiv.org/abs/2609.02735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,7 +140,7 @@
 | [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Construction of Intelligent Assessment Models for English Learning Text Comprehension Powered by Large Language Models](https://doi.org/10.4018/ijdet.431149) | 2026 | International Journal of Distance Education Technologies | — | — | Metadata verified | metadata_api |
 | [Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection](https://arxiv.org/abs/2611.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextual Person Search with Extended Identity](https://arxiv.org/abs/2612.44197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Person Search with Extended Identity](https://arxiv.org/abs/2612.44197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Humanoid Motion Learning](https://arxiv.org/abs/2610.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual pretraining Prostate MRI ViT Encoder for task alignment](https://doi.org/10.1109/isbi61048.2026.11515320) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Convergent Stochastic Training of Multi-Headed Attention and Understanding LoRA](https://arxiv.org/abs/2605.07959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Depth Completion as Parameter-Efficient Test-Time Adaptation](https://arxiv.org/abs/2602.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DermaFlux: Synthetic Skin Lesion Generation with Rectified Flows for Enhanced Image Classification](https://arxiv.org/abs/2603.16392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing and Deploying an Automated Fine-Tuning-as-a-Service Platform for Domain-Specific LLM Creation](https://doi.org/10.13052/jmm1550-4646.22612) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
-| [Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models](https://arxiv.org/abs/2612.39738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Detecting CSAM Text-to-Image LoRAs From Weights](https://arxiv.org/abs/2607.25750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Signs of Depression From Naturalistic Conversations With an AI Mental Health Chatbot: Bilingual Evaluation of the Sage-Risk Detection Model in MindForest (Preprint)](https://doi.org/10.2196/preprints.120328) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures](https://arxiv.org/abs/2611.16803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detection of Illicit Content on Online Marketplaces using Large Language Models](https://doi.org/10.1109/icnlp69856.2026.11527538) | 2026 | 8th International Conference on Natural Language Processing (ICNLP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -184,6 +184,7 @@
 | [Enhancing Robustness of Federated Learning via Server Learning](https://doi.org/10.1109/ijcnn69854.2026.11729858) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Experience Constrained Hierarchical Federated Reinforcement Learning for Large-scale UAV Teams in Hazardous Environments](https://doi.org/10.1109/ijcnn69854.2026.11728884) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fedcompass: Federated Clustered and Periodic Aggregation Framework for Hybrid Classical-Quantum Models](https://doi.org/10.1109/icassp55912.2026.11460735) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedDARE: dual-phase alignment and robust evaluation for model-heterogeneous personalized federated learning](https://doi.org/10.1016/j.patcog.2026.115722) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [FedDBP: Enhancing Federated Prototype Learning with Dual-Branch Features and Personalized Global Fusion](https://doi.org/10.1109/icassp55912.2026.11464194) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization](https://doi.org/10.1109/ijcnn69854.2026.11729361) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Heterogeneous Language Model Optimization for Hybrid Automatic Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11460729) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities](https://doi.org/10.1145/3801927.3858651) | 2026 | International Middleware Conference | B | — | Metadata verified | metadata_api |
 | [On the Limits of Momentum in Decentralized and Federated Optimization](https://doi.org/10.1007/s10994-026-07204-w) | 2026 | Machine Learning | B | — | Metadata verified | metadata_api |
 | [Personalized Bayesian Federated Learning via Stein Variational Gradient Descent](https://doi.org/10.1109/tnnls.2026.3757218) | 2026 | TNNLS | B | — | Metadata verified | metadata_api |
-| [Personalized Federated Learning by Energy-Efficient UAV Communications](https://doi.org/10.1109/twc.2026.3729355) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

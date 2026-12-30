@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Over-Air Subspace Tracking from Incomplete and Corrupted Data](https://doi.org/10.1109/tsp.2022.3186540) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated pretraining and fine tuning of BERT using clinical notes from multiple silos](https://arxiv.org/abs/2002.08562) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Recommendation System via Differential Privacy](https://arxiv.org/abs/2005.06670) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Residual Learning](https://arxiv.org/abs/2003.12880) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Semi-Supervised Learning with Inter-Client Consistency &amp; Disjoint Learning](https://arxiv.org/abs/2006.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Survival Analysis with Discrete-Time Cox Models](https://arxiv.org/abs/2006.08997) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Transfer Learning for EEG Signal Classification](https://doi.org/10.1109/embc44109.2020.9175344) | 2020 | 42nd Annual International Conference of the IEEE Engineering in Medicine &amp;amp; Biology Society (EMBC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Unsupervised Representation Learning](https://arxiv.org/abs/2010.08982) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Visual Classification with Real-World Data Distribution](https://arxiv.org/abs/2003.08082) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federating Recommendations Using Differentially Private Prototypes](https://arxiv.org/abs/2003.00602) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedFMC: Sequential Efficient Federated Learning on Non-iid Data](https://arxiv.org/abs/2006.10937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FedLoc: Federated Learning Framework for Data-Driven Cooperative Localization and Location Data Processing](https://arxiv.org/abs/2003.03697) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FedMAX: Mitigating Activation Divergence for Accurate and Communication-Efficient Federated Learning](https://arxiv.org/abs/2004.03657) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FedML: A Research Library and Benchmark for Federated Machine Learning](https://arxiv.org/abs/2007.13518) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Federated Evaluation of On-device Personalization](https://arxiv.org/abs/1910.10252) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Forest](https://doi.org/10.1109/tbdata.2020.2992755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Generative Privacy](https://arxiv.org/abs/1910.08385) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Hierarchical Hybrid Networks for Clickbait Detection](https://arxiv.org/abs/1906.00638) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Imitation Learning: A Privacy Considered Imitation Learning Framework for Cloud Robotic Systems with Heterogeneous Sensor Data](https://arxiv.org/abs/1909.00895) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning: Challenges, Methods, and Future Directions](https://doi.org/10.1109/msp.2020.2975749) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Coalition Operations](https://arxiv.org/abs/1910.06799) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Edge Networks: Resource Optimization and Incentive Mechanism](https://arxiv.org/abs/1911.05642) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Emoji Prediction in a Mobile Keyboard](https://arxiv.org/abs/1906.04329) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Healthcare Informatics](https://arxiv.org/abs/1911.06270) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Ranking Browser History Suggestions](https://arxiv.org/abs/1911.11807) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Wireless Communications: Motivation, Opportunities and Challenges](https://arxiv.org/abs/1908.06847) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning in Mobile Edge Networks: A Comprehensive Survey](https://arxiv.org/abs/1909.11875) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Of Out-Of-Vocabulary Words](https://arxiv.org/abs/1903.10635) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

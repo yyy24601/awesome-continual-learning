@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regret Lower Bound for Online Learning of Quantum States with Logarithmic Loss, with Applications to Quantum State Tomography and Confidence Sequences for Matrix Means](https://arxiv.org/abs/2610.21273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regret Minimization with Adaptive Opponents in Repeated Games](https://arxiv.org/abs/2606.06486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regret-Oracle Complexity Tradeoffs in Agnostic Online Learning](https://arxiv.org/abs/2605.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning in the Real World: A Survey of Statistical Challenges and Future Directions](https://arxiv.org/abs/2601.15353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning: Lecture Slides, By-Hand Worksheet and Python Demo on Markov Decision Processes, the Q-Function and Q-Learning (teaching material, LaTeX source, companion to the Dictionary of Applied Machine Learning)](https://doi.org/10.5281/zenodo.25425937) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Relationships Among Social, Cognitive, and Teaching Presence in Online Learning](https://doi.org/10.47772/ijriss.2026.102100269) | 2026 | International Journal of Research and Innovation in Social Science | — | — | Metadata verified | metadata_api |
@@ -122,9 +125,11 @@
 | [The Impact of ELTT Program on the English Teachers Professional Development in Indonesian Islamic School in Kendari](https://doi.org/10.58578/mikailalsys.v4i3.13167) | 2026 | Journal of Multidisciplinary Science: MIKAILALSYS | — | — | Metadata verified | metadata_api |
 | [THE INSTRUCTIONAL BENEFITS OF ONLINE LEARNING PLATFORMS IN PRIMARY EDUCATION](https://doi.org/10.5281/zenodo.25097471) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The mediating role of self-efficacy in the relationship between Big Five personality traits and student engagement in online discussions: a two-wave longitudinal study](https://doi.org/10.3389/fpsyg.2026.2005995) | 2026 | Frontiers in Psychology | — | — | Metadata verified | metadata_api |
+| [The Minimax Price of Discontinuities in Online Optimization](https://doi.org/10.5281/zenodo.25622774) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The One and the Many: Polynomial-Time Shadow Tomography](https://arxiv.org/abs/2612.32995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theoretical Foundations and Effective Algorithms for Policy-Aware Simulator Learning](https://arxiv.org/abs/2605.29032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Power of Menus in Dynamic Pricing: Optimal Regret and Equivalence Results](https://arxiv.org/abs/2604.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Price of Nonconvexity in Smoothed Online Optimization](https://doi.org/10.5281/zenodo.25694299) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Price of Online Resilience in Resource Acquisition](https://arxiv.org/abs/2612.44189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Radiant Dissent of Gradient Descent Methods](https://arxiv.org/abs/2612.12891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Relationship Between E-Learning Readiness, Online Self-Regulation, and Online Learning Motivation Among University Students](https://doi.org/10.35675/befdergi.1858791) | 2026 | Bayburt Eğitim Fakültesi Dergisi | — | — | Metadata verified | metadata_api |
@@ -166,9 +171,10 @@
 | [UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks](https://arxiv.org/abs/2611.14281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning](https://arxiv.org/abs/2607.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UTILIZATION OF ONLINE LEARNING SYSTEM FOR ENHANCEMENT OF STORY HOUR’S PROGRAMME OF PUBLIC LIBRARIES IN SOUTH-EAST, NIGERIA.](https://doi.org/10.61955/qozpqr) | 2026 | Heartbeat Journal of Library and Information Science | — | — | Metadata verified | metadata_api |
-| [VALUE-DFL: Communication-Limited Decentralized Learning for Concrete Crack Detection in Computational Social Systems](https://arxiv.org/abs/2612.44918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VALUE-DFL: Communication-Limited Decentralized Learning for Concrete Crack Detection in Computational Social Systems](https://arxiv.org/abs/2612.44918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards](https://arxiv.org/abs/2612.32883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Would Learning Help? Adaptive CRC-QC-LDPC Selection for Integrity in 5G-NR V2X](https://doi.org/10.1109/menacomm69507.2026.11532867) | 2026 | 6th Middle East and North Africa Communications Conference (MENACOMM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2606.31846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZeroGraph: Compositional Blockwise Training via Materialized Boundary Supervision](https://arxiv.org/abs/2611.02200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking](https://arxiv.org/abs/2612.08946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Biologically Interpretable Cognitive Architecture for Online Structuring of Episodic Memories into Cognitive Maps](https://arxiv.org/abs/2510.03286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Broader View of Thompson Sampling](https://arxiv.org/abs/2510.07208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action-Increment-Constrained Policy Optimization for Smooth Online Adaptive Critic Flight Control with Actuator Rate Constraints and Low Computational Complexity (extended version with Ultimate Uniform Boundedness analysis)](https://arxiv.org/abs/2507.04346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry &amp; Diverse Cognitive Mechanisms](https://arxiv.org/abs/2501.04832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Curationary Tale: Logarithmic Regret in DeFi Lending via Dynamic Pricing](https://arxiv.org/abs/2503.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

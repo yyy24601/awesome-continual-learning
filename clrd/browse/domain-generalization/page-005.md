@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to Reason and Use Tools through Unsupervised Fine-Tuning in Task-Oriented Dialog Systems](https://arxiv.org/abs/2608.30426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Transferable Skills using Goal-Conditioned Bisimulation](https://arxiv.org/abs/2610.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning visual representations for compositional analysis of artworks and photographs](https://arxiv.org/abs/2608.06142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lessons and Open Questions from a Unified Study of Camera-Trap Species Recognition Over Time](https://arxiv.org/abs/2603.20509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Let the Heads Talk: Beyond Diagonal Graph Attention](https://arxiv.org/abs/2610.01494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LEVIRDet: A Million-Scale 159-Category Dataset and Foundation Model for Universal Remote Sensing Object Detection](https://arxiv.org/abs/2606.25312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://doi.org/10.63317/3bg3jhcbj8in) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving](https://arxiv.org/abs/2603.03765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiG-DETR: Local-in-Global Reassembly in Latent Space for Aerial Object Detection](https://arxiv.org/abs/2610.09511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://arxiv.org/abs/2604.07884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReLeaf: Benchmarking Leaf Segmentation across Domains and Species](https://arxiv.org/abs/2605.03784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliability-Aware Checkpoint Selection for Domain Generalization](https://arxiv.org/abs/2609.39934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replay-guided Test-time Adaptation for Fault Diagnosis Under Unseen Operating Conditions](https://arxiv.org/abs/2605.22028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replicating the Signature: Unsupervised Targeted Impersonation Attack on RF Fingerprinting](https://arxiv.org/abs/2607.05549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REPRESENTATION-ACTUAL IMPACT MODULATION THEORY (RAIMT)](https://doi.org/10.5281/zenodo.25020588) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Representation-Aligned Distillation Enables Compact Networks to Match Pathology Foundation Models in Tissue Segmentation](https://arxiv.org/abs/2609.03947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Collapse in Sequential Post-Training of Large Language Models](https://arxiv.org/abs/2605.30524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Research on Deep Learning-Based Detection Method for Abnormal Traffic of the Internet of Thing Devices](https://doi.org/10.13052/jcsm2245-1439.1562) | 2026 | Journal of Cyber Security and Mobility | — | — | Metadata verified | metadata_api |
-| [Residual Cross-Modal Fusion Networks for Audio-Visual Navigation](https://arxiv.org/abs/2601.08868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

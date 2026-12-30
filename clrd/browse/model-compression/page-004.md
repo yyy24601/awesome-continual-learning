@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Discriminative Flow Matching: A Teacher-Guided Feature Regularizer](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Displacement Preserving Relational Distillation for Robust Medical Segmentation](https://arxiv.org/abs/2607.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DISTAL: Distillation and Self-Supervised Pretraining for Structure-Agnostic Materials Property Prediction](https://arxiv.org/abs/2609.00059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiSteal: Evaluating Unauthorised Distillation and Its Defences](https://arxiv.org/abs/2612.08698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distillation of a Normalising Flow into a Compact Symbolic Expression for Real-Time Anomaly Detection at the LHC Level-1 Trigger](https://arxiv.org/abs/2611.30896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distillation of Foundation Models for Time-dependent PDEs](https://arxiv.org/abs/2608.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distillation of Tabular Foundation Models into Efficient Predictors](https://arxiv.org/abs/2610.01435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation](https://arxiv.org/abs/2611.27131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DistilledGemma: Balanced Efficiency-Accuracy for Person-Place Relation Extraction from Multilingual Historical Articles](https://arxiv.org/abs/2606.29130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,6 +86,7 @@
 | [Edge AI and TinyML for Resource-Constrained Agriculture: Hardware Platforms, Model Optimization, and Deployment Strategies](https://arxiv.org/abs/2603.15085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge AI for Automotive Vulnerable Road User Safety: Deployable Detection via Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11788240) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EdgeCompress: Coupling Multidimensional Model Compression and Dynamic Inference for EdgeAI](https://doi.org/10.1109/tcad.2023.3276938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge deployment of deep learning models on resource-constrained AI chips: case studies in satellite remote sensing and power line inspection](https://doi.org/10.1117/12.3141420) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization](https://arxiv.org/abs/2606.14030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient 3D Gaussian Head Avatars for Edge Devices](https://arxiv.org/abs/2610.09821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +176,8 @@
 | [Few-Medoids: An Embarrassingly Simple Coreset Selection Method for Few-Shot Knowledge Distillation](https://doi.org/10.1016/j.procs.2026.10.247) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Finding Sparse Subnetworks in One Training Cycle via Progressive Magnitude-Based Pruning](https://arxiv.org/abs/2606.12278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Strategy, Not Just Data: A Statistically Rigorous Audit of Gender and Stereotypical Bias in Embedding Models for HR Recommendation Systems](https://arxiv.org/abs/2610.14579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FIREFLY: An End-to-End Framework for Benchmarking Real-time Anomaly Detection in Particle Imaging Detectors and Example Application on LArTPC Open Data](https://arxiv.org/abs/2612.45551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixing a Fact in an AI: The Fix Works, Then Slips Back, and We Can Tell Which Ones Will](https://doi.org/10.5281/zenodo.25605645) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FlattenGPT: Depth Compression for Transformer with Layer Flattening](https://arxiv.org/abs/2602.08858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Augmentation and Knowledge Distillation for Lightweight Face Presentation Attack Detection](https://doi.org/10.1109/fg67764.2026.11557065) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation](https://arxiv.org/abs/2612.24351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals](https://arxiv.org/abs/2611.00671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSKD: Monocular Forest Structure Inference via LiDAR-to-RGBI Knowledge Distillation](https://arxiv.org/abs/2604.01766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FTerViT: Fully Ternary Vision Transformer](https://arxiv.org/abs/2605.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FUNCTIONAL-SIMILARITY INDICATOR FOR DUPLICATE NODES IN RETRAINING-FREE NEURAL NETWORK COMPRESSION](https://doi.org/10.5281/zenodo.25144770) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Functional Subspace Watermarking for Large Language Models](https://arxiv.org/abs/2603.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GaitKD: A Universal Decoupled Distillation Framework for Efficient Gait Recognition](https://arxiv.org/abs/2604.26255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GA-SVD: Generation-aware Singular Value Decomposition for LLM Compression](https://arxiv.org/abs/2610.15398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian kinetic representations of rarefied nonequilibrium flows](https://arxiv.org/abs/2607.05753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Process Regression-based Knowledge Distillation Framework for Simultaneous Prediction of Physical and Mechanical Properties of Epoxy Polymers](https://arxiv.org/abs/2603.16925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher](https://arxiv.org/abs/2612.00679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative AI for trustworthy systems - Towards a health check model](https://arxiv.org/abs/2609.10595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven computer-aided diagnosis of respiratory diseases: a systematic review of methods, clinical applications, and digital health perspectives](https://doi.org/10.3389/fpubh.2026.2014731) | 2026 | Frontiers in Public Health | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence-Driven Cyber Threat Intelligence Fusion and Dynamic Risk Assessment for IoT Security: A Systematic Literature Review](https://doi.org/10.33003/fjs-2026-1023-6727) | 2026 | FUDMA Journal of Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven multi-omics and multi-modal integration: a new paradigm for precision diagnosis and treatment of cholangiocarcinoma](https://doi.org/10.1016/j.tranon.2026.103160) | 2026 | Translational Oncology | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs](https://arxiv.org/abs/2609.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

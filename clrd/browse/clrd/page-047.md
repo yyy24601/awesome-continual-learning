@@ -4,6 +4,56 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Subtask Discovery With Non-Negative Matrix Factorization](https://arxiv.org/abs/1708.00463) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ILAPF: Incremental Learning Assisted Particle Filtering](https://arxiv.org/abs/1710.10489) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning for Robot Perception through HRI](https://arxiv.org/abs/1701.04693) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental learning of high-level concepts by imitation](https://arxiv.org/abs/1704.04408) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning Through Deep Adaptation](https://arxiv.org/abs/1705.04228) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Itô Formula for Processes Taking Values in Intersection of Finitely Many Banach Spaces](https://doi.org/10.1007/s40072-017-0093-6) | 2017 | Stochastics and Partial Differential Equations: Analysis and Computations | — | — | Metadata verified | metadata_api |
+| [Learning from Label Proportions in Brain-Computer Interfaces: Online Unsupervised Learning with Guarantees](https://doi.org/10.1371/journal.pone.0175856) | 2017 | PLOS ONE | — | — | Metadata verified | metadata_api |
+| [Learning Graphical Models from a Distributed Stream](https://arxiv.org/abs/1710.02103) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning how to learn: an adaptive dialogue agent for incrementally learning visually grounded word meanings](https://doi.org/10.18653/v1/w17-2802) | 2017 | Proceedings of the First Workshop on Language Grounding for Robotics | — | — | Metadata verified | metadata_api |
+| [Learning without forgetting](https://arxiv.org/abs/1606.09282) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Lifelong Learning CRF for Supervised Aspect Extraction](https://arxiv.org/abs/1705.00251) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Learning in Costly Feature Spaces](https://arxiv.org/abs/1706.10271) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong Metric Learning](https://arxiv.org/abs/1705.01209) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Long Timescale Credit Assignment in NeuralNetworks with External Memory](https://arxiv.org/abs/1701.03866) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Massive Open and Online Courses and Open Education Resources in Singapore](https://arxiv.org/abs/1708.08743) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Modular Continual Learning in a Unified Visual Environment](https://arxiv.org/abs/1711.07425) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-Agent Distributed Lifelong Learning for Collective Knowledge Acquisition](https://arxiv.org/abs/1709.05412) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-sensor authentication to improve smartphone security](https://arxiv.org/abs/1703.03378) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Neural and Synaptic Array Transceiver: A Brain-Inspired Computing Framework for Embedded Learning](https://arxiv.org/abs/1709.10205) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On Quadratic Penalties in Elastic Weight Consolidation](https://doi.org/10.1073/pnas.1717042115) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Overcoming catastrophic forgetting in neural networks](https://doi.org/10.1073/pnas.1611835114) | 2017 | Proceedings of the National Academy of Sciences | — | — | Conflict | metadata_api |
+| [Overcoming Catastrophic Interference by Conceptors](https://arxiv.org/abs/1707.04853) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Performance Limits of Stochastic Sub-Gradient Learning, Part II: Multi-Agent Case](https://arxiv.org/abs/1704.06025) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Pseudorehearsal in actor-critic agents](https://arxiv.org/abs/1704.04912) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Pseudorehearsal in actor-critic agents with neural network function approximation](https://arxiv.org/abs/1712.07686) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Pseudorehearsal in value function approximation](https://arxiv.org/abs/1703.07075) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [R2-D2: ColoR-inspired Convolutional NeuRal Network (CNN)-based AndroiD Malware Detections](https://arxiv.org/abs/1705.04448) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Representation Stability as a Regularizer for Improved Text Analytics Transfer Learning](https://arxiv.org/abs/1704.03617) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scaffolding Networks: Incremental Learning and Teaching Through Questioning](https://arxiv.org/abs/1702.08653) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalable and Incremental Learning of Gaussian Mixture Models](https://arxiv.org/abs/1701.03940) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [StyleBank: An Explicit Representation for Neural Image Style Transfer](https://arxiv.org/abs/1703.09210) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Theory of the superposition principle for randomized connectionist representations in neural networks](https://arxiv.org/abs/1707.01429) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transferring Autonomous Driving Knowledge on Simulated and Real Intersections](https://arxiv.org/abs/1712.01106) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Trial without Error: Towards Safe Reinforcement Learning via Human Intervention](https://arxiv.org/abs/1707.05173) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Incremental Learning of Deep Descriptors From Video Streams](https://arxiv.org/abs/1708.03615) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Multi-Domain Image Translation with Domain-Specific Encoders/Decoders](https://arxiv.org/abs/1712.02050) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Using Task Descriptions in Lifelong Machine Learning for Improved Performance and Zero-Shot Transfer](https://arxiv.org/abs/1710.03850) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Voltage-Driven Domain-Wall Motion based Neuro-Synaptic Devices for Dynamic On-line Learning](https://arxiv.org/abs/1705.06942) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Overcoming catastrophic forgetting in neural networks (EWC)](https://arxiv.org/abs/1612.00796) | 2017 | PNAS | — | — | Conflict | curated_label |
+| [Stable Predictive Representations with General Value Functions for Continual Learning](https://sites.ualberta.ca/) | 2017 | Continual Learning and Deep Networks Workshop at the Neural Information Processing System Conference | — | — | Candidate | curated_label |
+| [A Bio-Inspired Incremental Learning Architecture for Applied Perceptual Problems](https://doi.org/10.1007/s12559-016-9389-5) | 2016 | Cognitive Computation | — | — | Metadata verified | metadata_api |
+| [Access Control in Linked Data Using WebID](https://arxiv.org/abs/1610.04405) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Access Control in Linked Data Using WebID](https://arxiv.org/abs/1611.03019) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [A Comparative Analysis of MOOC - Australia&#x27;s Position in the International Education Market](https://arxiv.org/abs/1606.00885) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Compositional Neuro-Controller for Advanced Motor Control Tasks](https://arxiv.org/abs/1605.05786) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Active and Continuous Exploration with Deep Neural Networks and Expected Model Output Changes](https://arxiv.org/abs/1612.06129) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Active Learning for Online Recognition of Human Activities from Streaming Videos](https://arxiv.org/abs/1604.02855) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Active Long Term Memory Networks](https://arxiv.org/abs/1606.02355) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Growing Long-term Episodic &amp; Semantic Memory](https://arxiv.org/abs/1610.06402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Analysing health professionals&#x27; learning interactions in online social networks: A social network analysis approach](https://arxiv.org/abs/1604.02883) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Progressive Multi-label Classifier for Classincremental Data](https://arxiv.org/abs/1609.07215) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course](https://doi.org/10.1119/1.4955147) | 2016 | American Journal of Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -77,7 +127,7 @@
 | [The Online Coupon-Collector Problem and Its Application to Lifelong Reinforcement Learning](https://arxiv.org/abs/1506.03379) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards an optimal flow: Density-of-states-informed replica-exchange simulations](https://doi.org/10.1103/physrevlett.115.190602) | 2015 | Physical Review Letters | — | — | Metadata verified | metadata_api |
 | [Towards zero-configuration condition monitoring based on dictionary learning](https://doi.org/10.1109/eusipco.2015.7362595) | 2015 | 23rd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | metadata_api |
-| [Unsupervised Incremental Learning and Prediction of Music Signals](https://arxiv.org/abs/1502.00524) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unsupervised Incremental Learning and Prediction of Music Signals](https://doi.org/10.1109/taslp.2016.2530409) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [What National Examinations Reforms should be made and how may technology be leveraged?](https://arxiv.org/abs/1512.04331) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Knowledge Transfer in Deep Block-Modular Neural Networks](http://lpp.psycho.univ-paris5.fr/feel) | 2015 | Conference on Biomimetic and Biohybrid Systems | — | — | Candidate | curated_label |
 | [Learning in Nonstationary Environments: A Survey](http://ieeexplore.ieee.org/document/7296710/) | 2015 | IEEE Computational Intelligence Magazine | — | — | Candidate | curated_label |
@@ -154,53 +204,3 @@
 | [Preventing Catastrophic Interference in  MultipleSequence Learning Using Coupled Reverberating Elman Networks](http://leadserv.u-bourgogne.fr/IMG/pdf/CogSci2002.Rsrn.pdf) | 2002 | Proceedings of the 24th Annual Conference of the Cognitive Science Society | — | — | Candidate | curated_label |
 | [The Organization of Behavior: A Neuropsychological Theory](https://www.amazon.com/Organization-Behavior-Neuropsychological-Theory/dp/0805843000) | 2002 | Lawrence Erlbaum | — | — | Candidate | curated_label |
 | [Storage Capacity of the Tilinglike Learning Algorithm](https://doi.org/10.1063/1.1358157) | 2001 | AIP Conference Proceedings | — | — | Metadata verified | metadata_api |
-| [Negative Transfer Errors in Sequential Cognitive Skills: Strong-but-wrong Sequence Application.](http://doi.apa.org/getdoi.cfm?doi=10.1037/0278-7393.26.3.601) | 2000 | Journal of Experimental Psychology: Learning, Memory, and Cognition | — | — | Candidate | curated_label |
-| [Synaptic Plasticity: Taming the Beast](https://www.nature.com/articles/nn1100_1178) | 2000 | Nature Neuroscience | — | — | Candidate | curated_label |
-| [Catastrophic forgetting in connectionist networks](https://doi.org/10.1016/s1364-6613%2899%2901294-2) | 1999 | Trends in Cognitive Sciences | — | — | Metadata verified | metadata_api |
-| [Using Pseudo-Recurrent Connectionist Networks to Solve the Problem of Sequential Learning](http://leadserv.u-bourgogne.fr/IMG/pdf/psdnet1.pdf) | 1997 | Proceedings of the 19th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
-| [MBT: A Memory-Based Part of Speech Tagger-Generator](https://arxiv.org/abs/cmp-lg/9607012) | 1996 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Explanation-Based Neural Network Learning: A Lifelong Learning Approach](https://www.springer.com/gp/book/9780792397168) | 1996 | Springer | — | — | Candidate | curated_label |
-| [Continual Learning in Reinforcement Environments](https://www.cs.utexas.edu/) | 1994 | University of Texas | — | — | Candidate | curated_label |
-| [Catastrophic Forgetting in Neural Networks: The Role of Rehearsal Mechanisms](https://doi.org/10.1109/annes.1993.323080) | 1993 | Proceedings  The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems | — | — | Metadata verified | metadata_api |
-| [Using Semi-Distributed Representations to Overcome Catastrophic Forgetting in Connectionist Networks](https://www.aaai.org/Papers/Symposia/Spring/1993/SS-93-06/SS93-06-007.pdf) | 1991 | In Proceedings of the 13th Annual Cognitive Science Society Conference | — | — | Candidate | curated_label |
-| [Connectionist Models of Recognition Memory: Constraints Imposed by Learning and Forgetting Functions](https://doi.org/10.1037/0033-295x.97.2.285) | 1990 | Psychological Review | — | — | Metadata verified | metadata_api |
-| [Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem](https://doi.org/10.1016/s0079-7421%2808%2960536-8) | 1989 | Psychology of Learning and Motivation | — | — | Metadata verified | metadata_api |
-| [The ART of Adaptive Pattern Recognition by a Self-Organizing Neural Network](https://ieeexplore.ieee.org/document/33) | 1988 | Computer | — | — | Candidate | curated_label |
-| [How Does a Brain Build a Cognitive Code?](https://psycnet.apa.org/record/1980-06768-001) | 1980 | Psychological Review | — | — | Candidate | curated_label |
-| [&#91;&#42;&#42;ACL&#x27;25 Workshop&#42;&#42;&#93; Temporal information retrieval via time-specifier model merging](https://aclanthology.org/2025.knowllm-1.1) | Unknown | Unknown | — | — | Candidate | — |
-| [Amuro &amp; Char: Analyzing the Relationship between Pre-Training and Fine-Tuning of Large Language Models](https://arxiv.org/abs/2408.06663) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Aurora-M: The First Open Source Multilingual Language Model Red-teamed according to the U.S. Executive Order](https://arxiv.org/abs/2404.00399) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bottom-Up Skill Discovery from Unsegmented Demonstrations for Long-Horizon Robot Manipulation (RAL2022) ⚠️](https://arxiv.org/abs/2109.13779) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [&#96;Coil&#96;: Co-Transport for Class-Incremental Learning. ACM MM2021](https://arxiv.org/abs/2107.12654) | Unknown | ACM MM2021 | — | — | Conflict | curated_label |
-| [Continual Memorization of Factoids in Large Language Models](https://arxiv.org/abs/2411.07175) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Copf: Continual learning human preference through optimal policy fitting](https://arxiv.org/abs/2310.15694) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Decouple knowledge from parameters for plug-and-play language modeling](https://aclanthology.org/2023.findings-acl.901/) | Unknown | Unknown | — | — | Candidate | — |
-| [Demystifying Forgetting in Language Model Fine-Tuning with Statistical Analysis of Example Associations](https://arxiv.org/abs/2406.14026) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [⭐ DesCLIP: Robust Continual Adaptation via General Attribute Descriptions for Pretrained Vision-Language Models](https://arxiv.org/abs/2502.00618) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Dynamic Contrastive Skill Learning with State-Transition Based Skill Clustering and Dynamic Length Adjustment](https://openreview.net/forum?id=8egnwady4b) | Unknown | Unknown | — | — | Candidate | — |
-| [ELLE: Efficient Lifelong Pre-training for Emerging Data (ACL 2022 Findings)](https://arxiv.org/abs/2203.06311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [&#91;&#42;&#42;EMNLP&#x27;25 Findings&#42;&#42;&#93; MRAG: A modular retrieval framework for time-sensitive question answering](https://aclanthology.org/2025.findings-emnlp.167) | Unknown | Unknown | — | — | Candidate | — |
-| [Enhancing Continual Learning with Global Prototypes: Counteracting Negative Representation Drift](https://arxiv.org/abs/2205.12186) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Evaluating Continual Learning on a Home Robot](https://arxiv.org/abs/2205.04020) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [&#96;EWC&#96;: Overcoming catastrophic forgetting in neural networks. PNAS2017](https://arxiv.org/abs/1612.00796) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Exploring Continual Fine-Tuning for Enhancing Language Ability in Large Language Model](https://openreview.net/forum?id=lUl3Iz4k64) | Unknown | Unknown | — | — | Candidate | — |
-| [&#91;&#42;&#42;Foundations and Trends® in IR&#42;&#42;&#93; Temporal Information Retrieval](https://dl.acm.org/doi/abs/10.1561/1500000043) | Unknown | Unknown | — | — | Candidate | — |
-| Handling Label Uncertainty for Camera Incremental Person Re-Identification | Unknown | ACM MM 23 | — | — | Candidate | curated_label |
-| [Han I, Park S, Oh S, et al. &#42;&#42;FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability-Plasticity Tradeoff&#42;&#42; (Oral)&#91;J&#93;. arXiv preprint arXiv:2602.08040, 2026](https://openreview.net/forum?id=CfZLxT3zIZ) | Unknown | Unknown | — | — | Candidate | — |
-| [Implicit Under-Parameterization Inhibits Data-Efficient Deep Reinforcement Learning](https://openreview.net/forum?id=O9bnihsFfXU) | Unknown | Unknown | — | — | Candidate | — |
-| [Large Language Model Can Continue Evolving From Mistakes](https://arxiv.org/abs/2404.08707) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning on the Job: Online Lifelong and Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/7079) | Unknown | Unknown | — | — | Candidate | — |
-| [Learning to Solve NLP Tasks in an Incremental Number of Languages](https://aclanthology.org/2021.acl-short.106/) | Unknown | Unknown | — | — | Candidate | — |
-| [Lee D, Lee D, Kwack T Y, et al. &#42;&#42;Policy Compatible Skill Incremental Learning via Lazy Learning Interface&#42;&#42;(Spotlight)&#91;J&#93;. arXiv preprint arXiv:2509.20612, 2025](https://arxiv.org/abs/2509.20612) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Lifelong and Continual Learning Dialogue System](https://books.google.com.sg/books?hl=en&lr=&id=qvzsEAAAQBAJ&oi=fnd&pg=PR7&dq=Lifelong+and+Continual+Learning+Dialogue+System&ots=124YNrCIxl&sig=Gt0IXvSOQmIXZbcHXsn0Ct7XHDE&redir_esc=y#v=onepage&q=Lifelong%20and%20Continual%20Learning%20Dialogue%20System&f=false) | Unknown | Unknown | — | — | Candidate | — |
-| [Liu Z, Fu G, Du C, et al. &#42;&#42;Continual Bench: Continual Reinforcement Learning by Planning with Online World Models&#42;&#42; (Spotlight)&#91;J&#93;. arXiv preprint arXiv:2507.09177, 2025](https://arxiv.org/abs/2507.09177) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LKGE](https://arxiv.org/abs/2211.15845) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Long Sequence Benchmark](https://arxiv.org/abs/2301.12314) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MeLL: Large-scale Extensible User Intent Classification for Dialogue Systems with Meta Lifelong Learning](https://dl.acm.org/doi/abs/10.1145/3447548.3467107) | Unknown | Unknown | — | — | Candidate | — |
-| Meta Reconciliation Normalization for Lifelong Person Re-Identification | Unknown | ACM MM 22 | — | — | Candidate | curated_label |
-| [Model Developmental Safety: A Safety-Centric Method and Applications in Vision-Language Models](https://arxiv.org/abs/2410.03955) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Model Primitive Hierarchical Lifelong Reinforcement Learning](https://arxiv.org/abs/2209.13670) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [⭐ Nested Learning: The Illusion of Deep Learning Architecture](https://openreview.net/pdf?id=nbMeRvNb7A) | Unknown | Unknown | — | — | Candidate | — |
-| [NeSyC: A Neuro-symbolic Continual Learner For Complex Embodied Tasks In Open Domains](https://openreview.net/forum?id=VoayJihXra) | Unknown | Unknown | — | — | Candidate | — |
-| [Overcoming Catastrophic Forgetting in Massively Multilingual Continual Learning (ACL 2023 Findings)](https://arxiv.org/abs/2305.16252) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| Patch-based Knowledge Distillation for Lifelong Person Re-Identification | Unknown | ACM MM 22 | — | — | Candidate | curated_label |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [About the Influence of Workflow Topology on Task Intensity Prediction through Graph Learning](https://doi.org/10.1109/ccgridw69005.2026.00044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cascaded Graph Neural Network for Joint Root Cause Localization and Analysis in Edge Computing Environments](https://arxiv.org/abs/2603.01447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Causal Perspective for Enhancing Jailbreak Attack and Defense](https://doi.org/10.14722/ndss.2026.240797) | 2026 | Proceedings  Network and Distributed System Security Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning](https://arxiv.org/abs/2612.01854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated descriptor-free path sampling for protein-ligand binding kinetics](https://arxiv.org/abs/2607.15101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,6 +100,7 @@
 | [AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks](https://arxiv.org/abs/2605.14884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AISC deployment in dynamic UAV-assisted MEC network: a reinforcement learning method based on heterogeneous graph attention neural network](https://arxiv.org/abs/2606.05722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Joint Information-Theoretic and Graph Learning Framework for Sensor Placement and Macroscopic Traffic State Reconstruction](https://arxiv.org/abs/2609.13212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Leakage-Free Adaptive Graph Learning Framework for Robust DDoS Detection and Cross-Family Generalization in IoT Networks](https://doi.org/10.14445/23488549/ijece-v13i12p106) | 2026 | International Journal of Electronics and Communication Engineering | — | — | Metadata verified | metadata_api |
 | [Algorithms and Applications of Quota-Benefit $f$-Edge Cover Problem](https://arxiv.org/abs/2612.14137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem](https://arxiv.org/abs/2612.28674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://doi.org/10.1021/acs.jcim.6c01103) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -168,6 +172,7 @@
 | [A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment](https://arxiv.org/abs/2607.16631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Risk-Adaptive Access Control Model Using Behavioral Graph Learning for Tourism Workforce Information Systems](https://doi.org/10.58346/jowua.2026.i4.344) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMARecon: An ARMA Convolutional Filter based Graph Neural Network for Neurodegenerative Dementias Classification](https://doi.org/10.1109/isbi61048.2026.11515798) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A robust graph attention multimodal model for groundnut defect classification in Industry 4.0 digital twin systems](https://doi.org/10.1038/s41598-026-82494-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Association-Aware GNN for Precoder Learning in Cell-Free Systems](https://doi.org/10.1109/tvt.2026.3728271) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Astro Generative Network: A Variational Framework for Controlled Node Insertion in Incomplete Complex Networks](https://arxiv.org/abs/2605.09446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws](https://arxiv.org/abs/2604.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks](https://arxiv.org/abs/2611.01473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication](https://arxiv.org/abs/2604.25972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

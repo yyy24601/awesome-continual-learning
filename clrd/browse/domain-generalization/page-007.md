@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UAM: A Dual-Stream Perspective on Forgetting in VLA Training](https://arxiv.org/abs/2605.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnderOneFacade: Worldwide Facade Semantic Segmentation Benchmark Dataset](https://arxiv.org/abs/2607.02018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Data Augmentation under Label Noise](https://arxiv.org/abs/2610.27701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the Out-of-Distribution Generalization of Chain-of-Thought Reasoning in LLMs](https://arxiv.org/abs/2611.06438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.1186/s13321-026-01360-w) | 2026 | Journal of Cheminformatics | — | — | Conflict | metadata_api |
+| [Unified multimodal prediction of single-drug IC50 and drug synergy with few-shot adaptation](https://doi.org/10.6084/m9.figshare.c.8923879) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale](https://arxiv.org/abs/2608.24863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniRM: A Universal Large Model for Multiband 3D Radio Map Construction](https://arxiv.org/abs/2612.21531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniVAD v2: Unified Visual Anomaly Detection via Support-Conditioned Boundary Construction](https://arxiv.org/abs/2606.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Bounds for Out-of-Distribution Unitary Learning](https://arxiv.org/abs/2610.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation Design Determines Measured Performance: Out-of-Distribution Generalization and the Limits of Clinical Translation in hERG Cardiotoxicity Prediction for Veterinary Drugs](https://doi.org/10.5626/jok.2026.53.12.1529) | 2026 | Journal of KIISE | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGSSA: Domain generalization with structural and stylistic augmentation for retinal vessel segmentation](https://arxiv.org/abs/2501.03466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diagnostic Performance of Universal-Learning Ultrasound AI Across Multiple Organs and Tasks: the UUSIC25 Challenge](https://arxiv.org/abs/2512.17279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering Generalizable Governing Equations for Graph Dynamical Systems with Interpretable Neural Networks](https://arxiv.org/abs/2508.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering Hierarchy-Grounded Domains with Adaptive Granularity for Clinical Domain Generalization](https://doi.org/10.1145/3799682.3840625) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distance Transform Guided Mixup for Alzheimer&#x27;s Detection](https://arxiv.org/abs/2505.22434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diverse Teaching and Label Propagation for Generic Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2508.08549) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DivIL: Unveiling and Addressing Over-Invariance for Out-of- Distribution Generalization](https://arxiv.org/abs/2502.12413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adversarial Anatomical Graph Networks for Cross-User Human Activity Recognition](https://arxiv.org/abs/2505.06301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Agnostic Causal-Aware Audio Transformer for Infant Cry Classification](https://doi.org/10.1109/ic2ie67206.2025.11283358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Agnostic Feature Modulation for Semi-Supervised Domain Generalization](https://arxiv.org/abs/2503.20897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

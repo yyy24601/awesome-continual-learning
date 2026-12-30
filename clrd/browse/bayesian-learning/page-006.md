@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparse Latent Factor Forecaster (SLFF) with Iterative Inference for Transparent Multi-Horizon Commodity Futures Prediction](https://arxiv.org/abs/2505.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speech Audio Generation from dynamic MRI via a Knowledge Enhanced Conditional Variational Autoencoder](https://arxiv.org/abs/2503.06588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spiking Variational Graph Representation Inference for Video Summarization](https://arxiv.org/abs/2508.15389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spintronic Bayesian Hardware Driven by Stochastic Magnetic Domain Wall Dynamics](https://arxiv.org/abs/2507.17193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Split Conformal Prediction in the Function Space with Neural Operators](https://arxiv.org/abs/2509.04623) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Splitting Regularized Wasserstein Proximal Algorithms for Nonsmooth Sampling Problems](https://arxiv.org/abs/2502.16773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stability-based Generalization Bounds for Variational Inference](https://arxiv.org/abs/2502.12353) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stability of Mean-Field Variational Inference](https://arxiv.org/abs/2506.07856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Derivative Free Gaussian Mixture Variational Inference for Bayesian Inverse Problems](https://arxiv.org/abs/2501.04259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical mechanics of extensive-width Bayesian neural networks near interpolation](https://doi.org/10.1103/56sb-pdh6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Stick-Breaking Mixture Normalizing Flows with Component-Wise Tail Adaptation for Variational Inference](https://arxiv.org/abs/2510.07965) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Estimating Uncertainty with Implicit Quantile Network](https://arxiv.org/abs/2408.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EuroPED-NN: Uncertainty aware surrogate model](https://doi.org/10.1088/1361-6587/ad6707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Bayesian deep learning for radio galaxy classification](https://arxiv.org/abs/2405.18351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating deep learning models for fault diagnosis of a rotating machinery with epistemic and aleatoric uncertainty](https://arxiv.org/abs/2412.18980) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EventSleep: Sleep Activity Recognition with Event Cameras](https://arxiv.org/abs/2404.01801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Diffusion Models&#x27; Corruption Stage in Few-Shot Fine-tuning and Mitigating with Bayesian Neural Networks](https://arxiv.org/abs/2405.19931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extending Mean-Field Variational Inference via Entropic Regularization: Theory and Computation](https://arxiv.org/abs/2404.09113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Automatic Latent Variable Selection in Multi-output Gaussian Processes](https://arxiv.org/abs/2407.16935) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Bayesian Deep Learning: The Application of Statistical Aggregation Methods to Bayesian Models](https://doi.org/10.1109/access.2024.3513253) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-sample Variational Inference of Bayesian Neural Networks with Arbitrary Nonlinearities](https://arxiv.org/abs/2405.02063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FFHFlow: Diverse and Uncertainty-Aware Dexterous Grasp Generation via Flow Variational Inference](https://arxiv.org/abs/2407.15161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

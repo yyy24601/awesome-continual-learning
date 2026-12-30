@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://doi.org/10.1038/s41598-026-68118-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Deep Learning untuk Deteksi Penyakit Daun Teh Berbasis Citra Digital](https://doi.org/10.24433/co.3743521.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
@@ -172,6 +174,7 @@
 | [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model](https://doi.org/10.3389/fnhum.2026.1809976) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning](https://arxiv.org/abs/2612.19398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hybrid and Multi-Chemistry Energy Storage for Electric Drives and Propulsion in Road Vehicles and Vessels: Architectures, Drive-Aware Energy Management and Cross-Domain Transfer](https://doi.org/10.3390/machines0004753389) | 2026 | Machines | — | — | Metadata verified | metadata_api |
 | [Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits](https://doi.org/10.32604/cmes.2026.082712) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning](https://doi.org/10.1002/qj.70200) | 2026 | Quarterly Journal of the Royal Meteorological Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid quantum-classical neural network for sentiment analysis](https://arxiv.org/abs/2607.01943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

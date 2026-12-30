@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improved Vehicle Maneuver Prediction using Game Theoretic Priors](https://arxiv.org/abs/2509.21873) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incremental Data-Driven Policy Synthesis via Game Abstractions](https://arxiv.org/abs/2511.11545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In Defense of Defensive Forecasting](https://arxiv.org/abs/2506.11848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inference Offloading for Cost-Sensitive Binary Classification at the Edge](https://arxiv.org/abs/2509.15674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Influence branching for learning to solve mixed-integer programs online](https://arxiv.org/abs/2510.04273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instance-Optimal Matrix Multiplicative Weight Update and Its Quantum Applications](https://arxiv.org/abs/2509.08911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integral Online Algorithms for Set Cover and Load Balancing with Convex Objectives](https://arxiv.org/abs/2508.18383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrated Offline and Online Learning to Solve a Large Class of Scheduling Problems](https://arxiv.org/abs/2501.04253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks](https://arxiv.org/abs/2502.13006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [RL-Guided MPC for Autonomous Greenhouse Control](https://arxiv.org/abs/2506.13278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Segmented Analog Broadcast Design to Accelerate Wireless Federated Learning](https://arxiv.org/abs/2510.02701) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Steady-State-Aware Model Predictive Control for Systems with Limited Computational Resources and External Disturbances](https://arxiv.org/abs/2502.12348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Trajectory Tracking of Autonomous Surface Vehicle via Lie Algebraic Online MPC](https://arxiv.org/abs/2511.18683) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe and Near-Optimal Control with Online Dynamics Learning](https://arxiv.org/abs/2509.16650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Learning Under Irreversible Dynamics via Asking for Help](https://arxiv.org/abs/2502.14043) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeMove-RL: A Certifiable Reinforcement Learning Framework for Dynamic Motion Constraints in Trajectory Planning](https://arxiv.org/abs/2505.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Online Control-Informed Learning](https://arxiv.org/abs/2512.13868) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety in the Face of Adversity: Achieving Zero Constraint Violation in Online Learning with Slowly Changing Constraints](https://arxiv.org/abs/2505.00398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

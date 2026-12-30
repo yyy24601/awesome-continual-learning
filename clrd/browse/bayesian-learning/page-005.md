@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Belief Markov Models for POMDP Inference](https://arxiv.org/abs/2503.13438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Ensembles Secretly Perform Empirical Bayes](https://arxiv.org/abs/2501.17917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep inference of simulated strong lenses in ground-based surveys](https://doi.org/10.1088/1475-7516/2025/05/053) | 2025 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Jump Gaussian Processes for Surrogate Modeling of High-Dimensional Piecewise Continuous Functions](https://doi.org/10.21872/annual2026_16591) | 2025 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Deep learning inference with the Event Horizon Telescope I. Calibration improvements and a comprehensive synthetic data library](https://doi.org/10.1051/0004-6361/202553784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning inference with the Event Horizon Telescope III. Zingularity results from the 2017 observations and predictions for future array expansions](https://doi.org/10.1051/0004-6361/202553786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning inference with the Event Horizon Telescope II. The Zingularity framework for Bayesian artificial neural networks](https://doi.org/10.1051/0004-6361/202553785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Operator Networks for Bayesian Parameter Estimation in PDEs](https://arxiv.org/abs/2501.10684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepRV: Accelerating Spatiotemporal Inference with Pre-trained Neural Priors](https://arxiv.org/abs/2503.21473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demonstration of Plate Analysis, an algorithm for precise relative astrometry](https://doi.org/10.1117/1.jatis.11.2.028001) | 2025 | Journal of Astronomical Telescopes, Instruments, and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Designing an Optimal Sensor Network via Minimizing Information Loss](https://arxiv.org/abs/2512.05940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Simple Yet Effective Selective Imputation for Incomplete Multi-view Clustering](https://arxiv.org/abs/2512.10327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous global and local clustering in multiplex networks with covariate information](https://doi.org/10.1093/comnet/cnaf056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slow Feature Analysis as Variational Inference Objective](https://arxiv.org/abs/2506.00580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Latent Factor Forecaster (SLFF) with Iterative Inference for Transparent Multi-Horizon Commodity Futures Prediction](https://arxiv.org/abs/2505.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speech Audio Generation from dynamic MRI via a Knowledge Enhanced Conditional Variational Autoencoder](https://arxiv.org/abs/2503.06588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiking Variational Graph Representation Inference for Video Summarization](https://arxiv.org/abs/2508.15389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spintronic Bayesian Hardware Driven by Stochastic Magnetic Domain Wall Dynamics](https://arxiv.org/abs/2507.17193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Split Conformal Prediction in the Function Space with Neural Operators](https://arxiv.org/abs/2509.04623) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Splitting Regularized Wasserstein Proximal Algorithms for Nonsmooth Sampling Problems](https://arxiv.org/abs/2502.16773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stability-based Generalization Bounds for Variational Inference](https://arxiv.org/abs/2502.12353) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stability of Mean-Field Variational Inference](https://arxiv.org/abs/2506.07856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

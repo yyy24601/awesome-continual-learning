@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Unpaired Translation using Focal Loss for Patch Classification](https://arxiv.org/abs/2109.12431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-lingual Transferring of Pre-trained Contextualized Language Models](https://arxiv.org/abs/2107.12627) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient Language-Supervised Zero-Shot Learning with Self-Distillation](https://arxiv.org/abs/2104.08945) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration of Panda: A Weakly Supervised Entity Matching System](https://doi.org/10.14778/3476311.3476332) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Federated Learning for Cancer Prediction](https://arxiv.org/abs/2101.02997) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation without Model Transferring](https://arxiv.org/abs/2107.10174) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of Layer Freezing on Transferring a Speech Recognition System to Under-resourced Languages](https://arxiv.org/abs/2102.04097) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experience-Enhanced Learning: One Size Still does not Fit All in Automatic Database](https://arxiv.org/abs/2111.10813) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factored couplings in multi-marginal optimal transport via difference of convex programming](https://arxiv.org/abs/2110.00629) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://doi.org/10.1117/12.2587348) | 2021 | Thirteenth International Conference on Machine Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

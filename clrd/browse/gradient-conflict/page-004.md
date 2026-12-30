@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Surrogate-Based Multi-Objective Optimization of Graded BCC Lattices](https://arxiv.org/abs/2602.17561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hydrodynamic performance evaluation and optimization of counter-current downer reactor technology](https://doi.org/10.25781/kaust-bamwy) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
 | [Hydrogen-Based integrated energy system driven by linear Fresnel reflector solar collectors and integrated with LNG cold Energy: 4E analysis and Multi-Objective optimization](https://doi.org/10.1016/j.seta.2026.105685) | 2026 | Sustainable Energy Technologies and Assessments | — | — | Metadata verified | metadata_api |
 | [Hydrological regime-aware multi-objective reinforcement learning for adaptive operation of inter-basin water transfer systems](https://doi.org/10.5194/egusphere-2026-7068) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Hypervolume-based column-and-constraint generation for bi-objective two-stage robust mixed-integer programs](https://arxiv.org/abs/2611.10892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +56,7 @@
 | [Latent-MoE: Domain-Aware Mixture-of-Experts for PDEs with Multi-Regime Physics](https://arxiv.org/abs/2609.07814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](https://arxiv.org/abs/2611.32590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Pareto Stationary Fronts via Single-Pass Backpropagation](https://arxiv.org/abs/2610.06397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the quantum information geometry of QAOA](https://arxiv.org/abs/2612.45824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Backpropagate via Coupled Direct Feedback Dynamics](https://arxiv.org/abs/2612.16729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Construct Practical Agentic Systems](https://arxiv.org/abs/2606.00189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Where to Steer: Noise-Space Geometry for Efficient Offline Multi-Objective Optimization with Generative Models](https://arxiv.org/abs/2609.38920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [One Model for All: Multi-Objective Controllable Language Models](https://arxiv.org/abs/2604.04497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-parameter Filled Function Method for Non-convex Multi-objective Optimization Problems](https://arxiv.org/abs/2603.29338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Step, One Lead: Mitigating Higher-Order Interference in Multi-Domain Reinforcement Learning via Cross-Step Control](https://arxiv.org/abs/2609.06469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graph for 4D Cooperative Driving Reconstruction](https://arxiv.org/abs/2605.07910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Interpolation Formulas Describing Neural Network Generalization](https://arxiv.org/abs/2603.13872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Only Negative Spatial Curvature Unlocks Cosmic Acceleration Without Dark Energy](https://doi.org/10.5281/zenodo.25482472) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Search-based Optimisation of LLM Learning Shots for Story Point Estimation](https://doi.org/10.1007/978-3-031-48796-5_9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Secrets of RLHF in Large Language Models Part II: Reward Modeling](https://arxiv.org/abs/2401.06080) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Secure Federated Learning Approaches to Diagnosing COVID-19](https://arxiv.org/abs/2401.12438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised New Activity Detection in Sensor-based Smart Environments](https://arxiv.org/abs/2401.10288) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-adaptive Synergetic Two-way Pseudoinverse Learning System](https://arxiv.org/abs/2406.18931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Decision-Making for Inline Text Autocomplete](https://arxiv.org/abs/2403.15502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Recommendation on Temporal Proximities with Contrastive Learning and Self-Attention](https://arxiv.org/abs/2402.09784) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single Neuromorphic Memristor closely Emulates Multiple Synaptic Mechanisms for Energy Efficient Neural Networks](https://doi.org/10.1038/s41467-024-51093-3) | 2024 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

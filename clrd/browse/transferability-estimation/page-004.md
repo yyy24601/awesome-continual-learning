@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://arxiv.org/abs/2612.43538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
+| [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smart Agriculture and Food Security: A Narrative Review of AI and Precision Farming](https://doi.org/10.64803/cessmuds.v2.235) | 2026 | Proceedings of The International Conference on Computer Science Engineering Social Science and Multi-Disciplinary Studies | — | — | Metadata verified | metadata_api |
+| [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soil Thermal Conductivity in Permafrost Regions: A Review of Measurement Methods, Controlling Mechanisms, and Model Applications](https://doi.org/10.3390/land15122462) | 2026 | Land | — | — | Metadata verified | metadata_api |
+| [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
 | [SRS: From Detection to Secret Recovery in Image Steganalysis](https://arxiv.org/abs/2612.34498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [CoLe and LYS at BioASQ MESINESP8 Task: similarity based descriptor assignment in Spanish](https://arxiv.org/abs/2402.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Behavioral Credit Modeling: transferability from private to central data](https://arxiv.org/abs/2401.09778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-lingual Transfer Learning for Javanese Dependency Parsing](https://arxiv.org/abs/2401.12072) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DecoPrompt : Decoding Prompts Reduces Hallucinations when Large Language Models Meet False Premises](https://arxiv.org/abs/2411.07457) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep neural networks for choice analysis: Enhancing behavioral regularity with gradient regularization](https://doi.org/10.1016/j.trc.2024.104767) | 2024 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://doi.org/10.1109/tsp.2024.3361714) | 2024 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DoDo Learning: DOmain-DemOgraphic Transfer in Language Models for Detecting Abuse Targeted at Public Figures](https://doi.org/10.63317/3zq33zqb4agn) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient data-driven gap filling of satellite image time series using deep neural networks with partial convolutions](https://doi.org/10.1175/aies-d-22-0055.1) | 2024 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Endowing Pre-trained Graph Models with Provable Fairness](https://doi.org/10.1145/3589334.3645703) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exploring CausalWorld: Enhancing robotic manipulation via knowledge transfer and curriculum learning](https://doi.org/10.1115/detc2024-143674) | 2024 | Volume 3A: 50th Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

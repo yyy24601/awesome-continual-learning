@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Foundation model-based federated learning for machine fault diagnosis](https://doi.org/10.1016/j.cjme.2026.100233) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
+| [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](https://arxiv.org/abs/2612.37342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,6 +133,7 @@
 | [IntraShuffler: A Privacy Preserving Framework for Heterogeneous DP Federated Learning](https://arxiv.org/abs/2606.02563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction to Federated Learning in Healthcare](https://doi.org/10.1201/9781003766612-1) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Introduction to Predictive Health Intelligence](https://doi.org/10.1201/9781003717324-1) | 2026 | Auerbach Publications eBooks | — | — | Metadata verified | metadata_api |
+| [Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning](https://arxiv.org/abs/2612.46765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IoT and Edge Data in Health Intelligence](https://doi.org/10.1201/9781003717324-12) | 2026 | Auerbach Publications eBooks | — | — | Metadata verified | metadata_api |
 | [ISAC for AI: Sensing Scheduling for Training-Efficient Data Distributions in Federated Learning](https://arxiv.org/abs/2612.07672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is High Local Accuracy Enough? Geometric Consensus with Support-Adaptive Statistical Personalization for Federated Learning](https://arxiv.org/abs/2610.31133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,6 +196,7 @@
 | [Loss Landscape Poisoning: Targeted Extraction of Unseen Training Data from LLMs](https://doi.org/10.6084/m9.figshare.35324422.v1) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Low-Latency Federated Fine-Tuning for Large Language Models Over Wireless Networks](https://doi.org/10.1109/lwc.2026.3672798) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [M$^2$FedAQI: Multimodal Federated Learning for Air Quality Prediction on Heterogeneous Edge Devices](https://arxiv.org/abs/2605.16375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation](https://arxiv.org/abs/2612.45690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data](https://doi.org/10.1080/08839514.2026.2773287) | 2026 | Applied Artificial Intelligence | — | — | Conflict | metadata_api |
 | [Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data](https://doi.org/10.6084/m9.figshare.35450697) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Machine learning for non-terrestrial network-assisted Internet of Things: a bibliometric and thematic analysis of agriculture and cross-domain applications](https://doi.org/10.7717/peerj-cs.4132) | 2026 | PeerJ Computer Science | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Machine Learning Powered Digital Twin Predictive Load Frequency Enhancement Using Federated Deep Neuro Fuzzy Optimisation in Blockchain Secured Electric Vehicle Enabled Renewable Microgrids](https://doi.org/10.1007/s44196-026-01778-y) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | metadata_api |
 | [Magnetic Resonance Imaging as a Molecular Oracle: Radiogenomic Mapping of Isocitrate Dehydrogenase and 1p/19q Status in Gliomas](https://doi.org/10.12809/hkjr2518077) | 2026 | Hong Kong Journal of Radiology | — | — | Metadata verified | metadata_api |
 | [Making Cross-Continental Federated Learning Repeatable with FLIP: a Multi-Application Study](https://arxiv.org/abs/2609.36001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Federated Learning Faster: How to Cut Down Communication Delays in Decentralized IoT Networks](https://doi.org/10.55041/ijcope.ngtdac.043) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEDfl Getting Started PoC: Federated Learning Dataset for Hospital One-Year Mortality Prediction](https://doi.org/10.5281/zenodo.25659721) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [MedFL-Stress: A Systematic Robustness Evaluation of Federated Brain Tumor Segmentation under Cross-Hospital MRI Appearance Shift](https://arxiv.org/abs/2605.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

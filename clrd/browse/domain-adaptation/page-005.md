@@ -4,9 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain adaptation for EEG-based emotion recognition: a survey](https://doi.org/10.3389/fnins.2026.1977018) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | metadata_api |
+| [Domain adaptation for handwriting trajectory reconstruction from IMU sensors](https://doi.org/10.1007/978-3-031-70645-5_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain adaptation for learned image compression via efficient spatial-channel aware finetuning](https://doi.org/10.1016/j.displa.2026.103635) | 2026 | Displays | — | — | Metadata verified | metadata_api |
+| [Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations](https://arxiv.org/abs/2612.28547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain adaptation of a video Foundation model for Heart Failure Diagnosis from Echocardiography](https://arxiv.org/abs/2611.13297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation of Carotid Ultrasound Images using Generative Adversarial Network](https://arxiv.org/abs/2601.01460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation of Language Models: Continual Training, Long Structured Sequence Generation, and Time-Constrained Sentiment Analysis](https://doi.org/10.25394/pgs.35319982) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [Domain Adaptation of Large Language Models for Polymer-Composite Additive Manufacturing Using Retrieval-Augmented Generation and Fine-Tuning](https://arxiv.org/abs/2605.12516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Mismatched Proximal Denoiser for Plug-and-Play Image Reconstruction](https://arxiv.org/abs/2607.14894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Neural Machine Translation within the Framework of the Integral Description of Speech Genres: Universalization vs Specification](https://doi.org/10.29025/2079-6021-2026-4-29-38) | 2026 | Current Issues in Philology and Pedagogical Linguistics | — | — | Metadata verified | metadata_api |
+| [Domain adaptation of OpenAI Whisper architecture for automatic Ukrainian medical speech recognition using LoRA methods](https://doi.org/10.62660/bcstu/4.2026.32) | 2026 | Вісник Черкаського державного технологічного університету | — | — | Metadata verified | metadata_api |
 | [Domain adaptation of Russian ModernBERT for long legal documents](https://arxiv.org/abs/2610.06715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of SAM 2.1 for Building-Component Segmentation in Image-Based 3D Reconstruction](https://arxiv.org/abs/2610.12786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of the Pyannote Diarization Pipeline for Conversational Indonesian Audio](https://arxiv.org/abs/2601.03684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,9 +122,11 @@
 | [Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes](https://arxiv.org/abs/2603.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reasoning Distillation Framework with Model Learnability-Aware Data Allocation](https://arxiv.org/abs/2602.18749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedLLM: A Privacy-Preserving Federated Large Language Model for Explainable Traffic Flow Prediction](https://doi.org/10.1016/j.iswa.2026.200758) | 2026 | Intelligent Systems with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few Seeds Are Not Enough: Prompt Expansion for Speculative Drafter Adaptation](https://arxiv.org/abs/2612.46107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Few-Shot Cross-Dataset Adaptation for Tuberculosis Detection Using DenseNet](https://arxiv.org/abs/2608.21427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Domain Adaptation with Temporal References and Static Priors for Glacier Calving Front Delineation](https://doi.org/10.1109/icip61757.2026.11630261) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Personalized Age Estimation](https://arxiv.org/abs/2604.09125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Financial large model driven intelligent transformation of corporate financial management: implementation pathway and efficiency evaluation](https://doi.org/10.1117/12.3140387) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Fine-Tuning Cycle-GAN for Domain Adaptation of MRI Images](https://arxiv.org/abs/2601.12512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning DialoGPT on Common Diseases in Rural Nepal for Medical Conversations](https://doi.org/10.3126/injet-indev.v2i2.95701) | 2026 | International Journal on Engineering Technology and Infrastructure Development | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fine-Tuning Strategy, Not Just Data: A Statistically Rigorous Audit of Gender and Stereotypical Bias in Embedding Models for HR Recommendation Systems](https://arxiv.org/abs/2610.14579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +177,7 @@
 | [Governed Cross-Tool Learning Data Reuse in Personal English Learning Infrastructure: Semantic Preservation, Authoritative Admission, and Bounded Engineering Evaluation](https://doi.org/10.5281/zenodo.25425741) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph neural networks for image understanding: A systematic review of architectures and emerging trends](https://doi.org/10.1177/00202940261504150) | 2026 | Measurement and Control | — | — | Metadata verified | metadata_api |
 | [Grounded-WaterRS: Mismatched-Task Post-Training for Water Body Segmentation in Remote Sensing Imagery](https://doi.org/10.3390/jmse14242436) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [HistReNeRF: Historic Image Relocalisation within Contemporary Neural Radiance Field Reconstructions](https://arxiv.org/abs/2608.15420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HomoFM: Deep Homography Estimation with Flow Matching](https://arxiv.org/abs/2601.18222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOP-CAT: Higher-Order Profile-Constrained Adaptive Testing for Efficient Multidomain LLM Evaluation](https://arxiv.org/abs/2612.33769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Horizon-LM: A RAM-Centric Architecture for LLM Training](https://arxiv.org/abs/2602.04816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HOT: Harmonic-Constrained Optimal Transport for Remote Photoplethysmography Domain Adaptation](https://arxiv.org/abs/2604.01675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer](https://arxiv.org/abs/2611.27142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Far Can Pretrained LLMs Go in Symbolic Music? Controlled Comparisons of Supervised and Preference-based Adaptation](https://arxiv.org/abs/2601.22764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Far Do Foundation Models Transfer to Infant Signals? A Cross-Dataset Transfer Audit with a Unified Need Ontology](https://arxiv.org/abs/2608.08989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Far from Clinical Deployment? Evaluating the Complete Unsupervised Domain Adaptation Pipeline in Medical Imaging](https://arxiv.org/abs/2608.12035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Reliable Are Predicted MOS for Reproducing Human System-Level Preferences in Speech Enhancement?](https://arxiv.org/abs/2609.39032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HPC-LLM: Practical Domain Adaptation and Retrieval-Augmented Generation for HPC Support](https://arxiv.org/abs/2605.16347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HuatuoGPT-3: RL-Only Domain Adaptation from Base Models](https://arxiv.org/abs/2610.05966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HUKUKBERT: Domain-Specific Language Model for Turkish Law](https://doi.org/10.47852/bonviewjcllt620210346) | 2026 | Journal of Computational Law and Legal Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Comparative Evaluation of Pre-trained Convolutional Neural Networks for Multi-class Skin Lesion Classification: Impact of Fine-Tuning vs. Frozen-Base Transfer Learning](https://doi.org/10.7759/cureus.121167) | 2026 | Cureus | — | — | Metadata verified | metadata_api |
 | [Comparative Study of Word Alignment Algorithms for a Russian-English Pair](https://doi.org/10.25205/1818-7935-2026-24-3-41-52) | 2026 | Vestnik NSU Series Linguistics and Intercultural Communication | — | — | Metadata verified | metadata_api |
 | [Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials](https://doi.org/10.26434/chemrxiv.15014523/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
 | [Comparison of CNN Architectures for the Best Model in Wild Medicinal Plant Classification Based on Mobile](https://doi.org/10.32664/smatika.v16i04.2589) | 2026 | SMATIKA JURNAL | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://doi.org/10.1038/s41598-026-68118-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

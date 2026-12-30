@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Dynamic Routing for Cross-Modal Gesture Understanding in Immersive Interaction](https://doi.org/10.3791/75534) | 2026 | Journal of Visualized Experiments | — | — | Metadata verified | metadata_api |
+| [Adaptive Inverted-Index Routing for Granular Mixtures-of-Experts](https://arxiv.org/abs/2605.04952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Knowledge Retrieval in Retrieval-Augmented Generation: Dynamic Routing Between Vector Search and Knowledge Graphs](https://doi.org/10.51244/ijrsi.2026.1311000131) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
 | [ADAPTIVE MIXTURE-OF-EXPERTS WITH SMOOTH ROUTING BASED ON PINNs FOR GENERALIZED NONLINEAR OSCILLATORS](https://doi.org/10.1142/s0218348x26501811) | 2026 | Fractals | — | — | Metadata verified | metadata_api |
 | [Adaptive Nucleus Truncation for Long-Form Reasoning](https://arxiv.org/abs/2606.13982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -118,6 +120,7 @@
 | [AREX: Towards a Recursively Self-Improving Agent for Deep Research](https://arxiv.org/abs/2607.21461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMOR-MAD: Adaptive Routing for Heterogeneous Multi-Agent Debate in Large Language Model Reasoning](https://arxiv.org/abs/2606.13197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Roofline Analysis of Communication in Distributed LLM Inference](https://arxiv.org/abs/2612.26201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Ar-PlantVQA: An Arabic Mixture of Vision Experts Framework and Benchmark for Crop Disease Diagnosis](https://doi.org/10.3390/electronics0004708724) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [arsshabrov-maker/Backprop-Free-Geometric-Topologies-PyTorch: v1.0.0: Initial Release &amp; Preprint](https://doi.org/10.5281/zenodo.24903985) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [arsshabrov-maker/Multi-Pass-Inner-Dialogue-Dynamic-Routing-PyTorch: v1.0.0: Initial Release &amp; Preprint](https://doi.org/10.5281/zenodo.24904399) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [arsshabrov-maker/Selective8-Transformer-MoE-CNN-Integration-PyTorch: v1.0.0: Initial Release &amp; Preprint](https://doi.org/10.5281/zenodo.25082682) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -155,13 +158,15 @@
 | [AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training](https://arxiv.org/abs/2612.02354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies](https://arxiv.org/abs/2611.11717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Verifier-Guided Explainable Reasoning Framework with Gold-Anchored QLoRA, Task-Aware Mixture-of-Experts, and Group-Relative RLVR](https://arxiv.org/abs/2609.05221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Avian Hybrid: FastKAN Clusters with Independent Routing for Tabular Classification](https://doi.org/10.5281/zenodo.25574635) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Avian Hybrid: FastKAN Clusters with Independent Routing for Tabular Classification](https://doi.org/10.5281/zenodo.25574635) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Avian Hybrid: FastKAN Clusters with Independent Routing for Tabular Classification](https://doi.org/10.20944/preprints202612.3029.v1) | 2026 | Preprints.org | — | — | Conflict | metadata_api |
 | [A Wireless World Model for AI-Native 6G Networks](https://arxiv.org/abs/2603.25216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AW-MoE: All-Weather Mixture of Experts for Robust Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.16261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A.X K1 Technical Report](https://arxiv.org/abs/2601.09200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A.X K2 Technical Report](https://arxiv.org/abs/2608.30181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AxMoE: Characterizing the Impact of Approximate Multipliers on Mixture-of-Experts DNN Architectures](https://arxiv.org/abs/2605.04754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balanced Soft mixture-of-expert model for Glaucoma Detection](https://arxiv.org/abs/2607.25324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BaseQuant: High-Fidelity Quantisation for Local LLM Inference](https://arxiv.org/abs/2612.45785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BaseRT: Advancing Best-in-Class LLM Inference with Apple M5 Neural Accelerators](https://arxiv.org/abs/2607.19438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BaseRT: Best-in-Class LLM Inference on Apple Silicon via Native Metal](https://arxiv.org/abs/2607.00501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Basis Rigidity of the AES S-box and Generic Rigidity of Inversion under Affine Transformations](https://arxiv.org/abs/2609.13644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Beyond the Trace: Coupling an Interpretable Reasoning-State Readout to Native MoE Routing](https://arxiv.org/abs/2608.17638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](https://arxiv.org/abs/2612.37069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Uniform Experts: Cost-Aware Expert Execution for Efficient Multi-Device MoE Inference](https://arxiv.org/abs/2606.29982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Visual Cues: Semantic-Driven Token Filtering and Expert Routing for Anytime Person ReID](https://arxiv.org/abs/2604.15090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bienenelfe-Mini: A Small Open-Weight Mixture-of-Experts Model](https://arxiv.org/abs/2612.24263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiMoE: Brain-Inspired Experts for EEG-Dominant Affective State Recognition](https://doi.org/10.1109/icme66108.2026.11791368) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BioFact-MoE: Biologically Factorized Mixture of Experts for Vision-Language Prognostic Modeling in Hepatocellular Carcinoma](https://arxiv.org/abs/2605.26376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

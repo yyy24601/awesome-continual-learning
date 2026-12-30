@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Open-World Feature Extrapolation: An Inductive Graph Learning Approach](https://proceedings.neurips.cc/paper_files/paper/2021/hash/a1c5aff9679455a233086e26b72b9a06-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Training Graph Neural Networks with 1000 Layers](https://proceedings.mlr.press/v139/li21o.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Transfer Learning of Graph Neural Networks with Ego-graph Information Maximization](https://proceedings.neurips.cc/paper_files/paper/2021/hash/0dd6049f5fa537d41753be6d37859430-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Beyond Homophily in Graph Neural Networks: Current Limitations and Effective Designs](https://proceedings.neurips.cc/paper_files/paper/2020/hash/58ae23d878a47004366189884c2f8440-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -152,6 +153,7 @@
 | [Causal Graph Neural Network Inference Model for Short Video Spread Effect](https://doi.org/10.1142/s1469026826500744) | 2026 | International Journal of Computational Intelligence and Applications | C | — | Metadata verified | metadata_api |
 | [Class-imbalanced graph classification by using federated graph learning](https://doi.org/10.1016/j.knosys.2026.117489) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring](https://doi.org/10.1109/tnsm.2026.3761553) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Consistent and diverse anchor graph tensor learning for incomplete multi-view clustering](https://doi.org/10.1016/j.neucom.2026.136092) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Dataset Recommendation for Heterogeneous and Dynamic Scholarly Graphs via Multimodal Representation Learning](https://doi.org/10.1145/3862642) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy Efficiency Maximization for Integrated Sensing and Communication in IoT C-RAN](https://doi.org/10.1109/jiot.2026.3660286) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FastPFRec: A Fast Personalized Federated Recommendation with Secure Sharing](https://doi.org/10.1016/j.eswa.2026.132135) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -168,6 +170,7 @@
 | [NLGCL+: Naturally Existing Neighbour Layers Graph Contrastive Learning with Adaptive Sample Weighting for Multimodal Recommendation](https://doi.org/10.1145/3806231) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | metadata_api |
 | [PCFEx: Point Cloud Feature Extraction for Graph Neural Networks](https://doi.org/10.1109/jiot.2025.3636395) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [polyDAG: Polynomial Acyclicity Constraints for Efficient Continuous Causal Discovery in Visual Semantic Graphs](https://doi.org/10.1007/s00371-026-04584-x) | 2026 | The Visual Computer | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Propagation-Guided tensor representation with adaptive graph learning for multi-View clustering](https://doi.org/10.1016/j.eswa.2026.135605) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Resilient Integrated Access and Backhaul Network Planning via Graph Neural Network Curriculum Learning](https://doi.org/10.1109/jiot.2026.3754237) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://doi.org/10.1007/s10489-026-07583-6) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable end-to-end multi-view clustering via adaptive bipartite graph learning](https://doi.org/10.1016/j.eswa.2026.135449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [A 25-$μ$s/inf Event-driven Graph Neural Network Processor with Spatiotemporal Caching and Spline Convolution for Ultra-low-latency AI at the Edge](https://doi.org/10.1109/esserc71398.2026.11782148) | 2026 | IEEE European Solid-State Electronics Research Conference (ESSERC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ab initio parametrization of distributed polarizable force fields](https://arxiv.org/abs/2606.09647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Boolean Function-Theoretic Framework for Expressivity in GNNs with Applications to Fair Graph Mining](https://arxiv.org/abs/2601.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [About the Influence of Workflow Topology on Task Intensity Prediction through Graph Learning](https://doi.org/10.1109/ccgridw69005.2026.00044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Cascaded Graph Neural Network for Joint Root Cause Localization and Analysis in Edge Computing Environments](https://arxiv.org/abs/2603.01447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Causal Perspective for Enhancing Jailbreak Attack and Defense](https://doi.org/10.14722/ndss.2026.240797) | 2026 | Proceedings  Network and Distributed System Security Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Personalized Federated Learning by Energy-Efficient UAV Communications](https://doi.org/10.1109/twc.2026.3729355) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pinching Antennas-Assisted Low-Latency Federated Learning Over Multi-User Wireless Networks](https://doi.org/10.1109/tcomm.2026.3726754) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prioritizing Gradient Sign Over Modulus: An Importance-Aware Framework for Wireless Federated Learning](https://doi.org/10.1109/twc.2026.3674124) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Backdoor Threat in Federated Instruction Tuning from a Signal Aggregation Perspective](https://doi.org/10.1109/icassp55912.2026.11462088) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Artificial Intelligence and Data Science: A Comprehensive Review of Emerging Technologies, Applications, Challenges, and Future Directions](https://doi.org/10.70445/gtst.2.6.2026.121-138) | 2026 | Global Trends in Science and Technology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence-Assisted Health-Aware Recommender Systems: A Comparative Analysis of Recent Developments and Business Applications](https://doi.org/10.32628/cseit2612678) | 2026 | International Journal of Scientific Research in Computer Science, Engineering and Information Technology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence-assisted Vehicular Communication](https://doi.org/10.1201/9788743815662-8) | 2026 | River Publishers eBooks | — | — | Metadata verified | metadata_api |
-| [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

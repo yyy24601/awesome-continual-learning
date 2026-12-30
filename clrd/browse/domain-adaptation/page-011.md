@@ -4,6 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DPGLA: Bridging the Gap between Synthetic and Real Data for Unsupervised Domain Adaptation in 3D LiDAR Semantic Segmentation](https://arxiv.org/abs/2510.23525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DriVLM: Domain Adaptation of Vision-Language Models in Autonomous Driving](https://arxiv.org/abs/2501.05081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROID: Dual Representation for Out-of-Scope Intent Detection](https://arxiv.org/abs/2510.14110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [D-SCoRE: Document-Centric Segmentation and CoT Reasoning with Structured Export for QA-CoT Data Generation](https://arxiv.org/abs/2508.01309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-domain Adaptation Networks for Realistic Image Super-resolution](https://arxiv.org/abs/2511.17217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DUDA: Distilled Unsupervised Domain Adaptation for Lightweight Semantic Segmentation](https://arxiv.org/abs/2504.09814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DUDE: deep unsupervised domain adaptation using variable nEighbors for physiological time series analysis](https://doi.org/10.1088/1361-6579/ae2231) | 2025 | Physiological Measurement | — | — | Metadata verified | metadata_api |
+| [DVS-PedX: Synthetic-and-Real Event-Based Pedestrian Dataset](https://arxiv.org/abs/2509.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Domain Adaptation-Driven Physics-Informed Graph Representation Learning for AC-OPF](https://arxiv.org/abs/2506.00478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Expert Specialization: Towards Catastrophic Forgetting-Free Multi-Domain MoE Adaptation](https://arxiv.org/abs/2509.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Prompt Fusion for Multi-Task and Cross-Domain Adaptation in LLMs](https://arxiv.org/abs/2509.18113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization](https://arxiv.org/abs/2504.11505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Detection and Reduction of Memorisation for Domain Adaptation and Instruction Tuning](https://arxiv.org/abs/2510.11372) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Earth-Adapter: Bridge the Geospatial Domain Gaps with Mixture of Frequency Adaptation](https://arxiv.org/abs/2504.06220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECG-LLM -- training and evaluation of domain-specific large language models for electrocardiography](https://arxiv.org/abs/2510.18339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EDAPT: Towards Calibration-Free BCIs with Continual Online Adaptation](https://arxiv.org/abs/2508.10474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EduFlow: Advancing MLLMs&#x27; Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique](https://arxiv.org/abs/2507.09374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEG-based Graph-guided Domain Adaptation for Robust Cross-Session Emotion Recognition](https://arxiv.org/abs/2512.23526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEG-to-Voice Decoding of Spoken and Imagined speech Using Non-Invasive EEG](https://arxiv.org/abs/2512.22146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective Dual-Region Augmentation for Reduced Reliance on Large Amounts of Labeled Data](https://doi.org/10.1117/12.3058627) | 2025 | Synthetic Data for Artificial Intelligence and Machine Learning: Tools, Techniques, and Applications III | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Domain Adaptation of Multimodal Embeddings using Constrastive Learning](https://arxiv.org/abs/2502.02048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Domain-adaptive Continual Pretraining for the Process Industry in the German Language](https://arxiv.org/abs/2504.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Domain Generalization in Wireless Networks with Scarce Multi-Modal Data](https://arxiv.org/abs/2510.04359) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Inference under Label Shift in Unsupervised Domain Adaptation](https://arxiv.org/abs/2508.17780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,26 +204,3 @@
 | [Improving Artifact Robustness for CT Deep Learning Models Without Labeled Artifact Images via Domain Adaptation](https://arxiv.org/abs/2510.06584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Automatic Evaluation of Large Language Models (LLMs) in Biomedical Relation Extraction via LLMs-as-the-Judge](https://arxiv.org/abs/2506.00777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Generalization Ability for 3D Object Detection by Learning Sparsity-invariant Features](https://arxiv.org/abs/2502.02322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Multimodal Distillation for 3D Semantic Segmentation under Domain Shift](https://arxiv.org/abs/2511.17455) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Out-of-Domain Robustness with Targeted Augmentation in Frequency and Pixel Spaces](https://arxiv.org/abs/2505.12317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Robustness of Foundation Models in Domain Adaptation with Soup-Adapters](https://arxiv.org/abs/2507.05807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inclusive Easy-to-Read Generation for Individuals with Cognitive Impairments](https://arxiv.org/abs/2510.00691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Domain African Languages Translation Using LLMs and Multi-armed Bandits](https://arxiv.org/abs/2505.15069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-domain SSL pre-training and streaming ASR](https://arxiv.org/abs/2509.12101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INDOOR-LiDAR: Bridging Simulation and Reality for Robot-Centric 360 degree Indoor LiDAR Perception -- A Robot-Centric Hybrid Dataset](https://arxiv.org/abs/2512.12377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference-Time Scaling of Diffusion Models for Infrared Data Generation](https://arxiv.org/abs/2511.07362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Infusing fine-grained visual knowledge to Vision-Language Models](https://arxiv.org/abs/2508.12137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Aware Pseudo-Labeling and Class-Focused Contrastive Learning for Weakly Supervised Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2510.16450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset](https://arxiv.org/abs/2511.15186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction-Tuning Data Synthesis from Scratch via Web Reconstruction](https://arxiv.org/abs/2504.15573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integration of Old and New Knowledge for Generalized Intent Discovery: A Consistency-driven Prototype-Prompting Framework](https://arxiv.org/abs/2506.08490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interactive Video Generation via Domain Adaptation](https://arxiv.org/abs/2505.24253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intermediate Domain-guided Adaptation for Unsupervised Chorioallantoic Membrane Vessel Segmentation](https://arxiv.org/abs/2503.03546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretability Analysis of Domain Adapted Dense Retrievers](https://arxiv.org/abs/2501.14459) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IntrinsicReal: Adapting IntrinsicAnything from Synthetic to Real Objects](https://arxiv.org/abs/2509.00777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intrusion Detection in Heterogeneous Networks with Domain-Adaptive Multi-Modal Learning](https://arxiv.org/abs/2508.03517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inverse Surrogate Model of a Soft X-Ray Spectrometer using Domain Adaptation](https://doi.org/10.1088/1742-6596/3010/1/012131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Domain Gaps for Indoor 3D Object Detection](https://doi.org/10.1145/3746027.3758275) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IRepair: An Intent-Aware Approach to Repair Data-Driven Errors in Large Language Models](https://arxiv.org/abs/2502.07072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ISAC: From Human to Environmental Sensing](https://arxiv.org/abs/2507.13766) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

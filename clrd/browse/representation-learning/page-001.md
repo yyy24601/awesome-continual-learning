@@ -12,6 +12,7 @@
 | [Aggregating Diverse Cue Experts for AI-Generated Image Detection](https://doi.org/10.1609/aaai.v40i11.37890) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI Engram: In Search of Memory Traces in Artificial Intelligence](https://proceedings.mlr.press/v306/kwon26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Aitchison Embeddings for Learning Compositional Graph Representations](https://proceedings.mlr.press/v306/nakis26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A lightweight mobile-driven intelligent framework for counselor-oriented one-stop student affairs management](https://doi.org/10.1117/12.3140382) | 2026 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Any2Any: Unified Arbitrary Modality Translation for Remote Sensing](https://proceedings.mlr.press/v306/chen26go.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception](https://proceedings.iclr.cc/paper_files/paper/2026/hash/073c8584ef86bee26fe9d639ec648e28-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Refined Generalization Analysis for Extreme Multi-class Supervised Contrastive Representation Learning](https://proceedings.mlr.press/v306/hieu26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning](https://proceedings.mlr.press/v306/fan26i.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Transferable Graph Condensation from the Causal Perspective](https://doi.org/10.1609/aaai.v40i17.38487) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from $k$-Parity](https://proceedings.mlr.press/v306/huang26an.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [UNIC: Learning Unified Multimodal Extrinsic Contact Estimation](https://doi.org/10.1109/icra57385.2026.11696454) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Trajectory Tracking of Autonomous Surface Vehicle via Lie Algebraic Online MPC](https://arxiv.org/abs/2511.18683) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe and Near-Optimal Control with Online Dynamics Learning](https://arxiv.org/abs/2509.16650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Learning Under Irreversible Dynamics via Asking for Help](https://arxiv.org/abs/2502.14043) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SafeMove-RL: A Certifiable Reinforcement Learning Framework for Dynamic Motion Constraints in Trajectory Planning](https://arxiv.org/abs/2505.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Online Control-Informed Learning](https://arxiv.org/abs/2512.13868) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety in the Face of Adversity: Achieving Zero Constraint Violation in Online Learning with Slowly Changing Constraints](https://arxiv.org/abs/2505.00398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Efficient Online Learning in LM Agents via Hindsight Trajectory Rewriting](https://arxiv.org/abs/2510.10304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Invariant Regret Matching and Online Learning with Optimal Convergence: Bridging Theory and Practice in Zero-Sum Games](https://arxiv.org/abs/2510.04407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scheduzz: Constraint-based Fuzz Driver Generation with Dual Scheduling](https://arxiv.org/abs/2507.18289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [EdgeOL: Efficient in-situ Online Learning on Edge Devices](https://arxiv.org/abs/2401.16694) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EduNLP: Towards a Unified and Modularized Library for Educational Resources](https://arxiv.org/abs/2406.01276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective and secure federated online learning to rank](https://doi.org/10.14264/2264705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Littlestone Dimension](https://arxiv.org/abs/2411.15109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficiently Identifying Watermarked Segments in Mixed-Source Texts](https://arxiv.org/abs/2410.03600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Online Inference and Learning in Partially Known Nonlinear State-Space Models by Learning Expressive Degrees of Freedom Offline](https://arxiv.org/abs/2409.09331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Online Learning for Networks of Two-Compartment Spiking Neurons](https://arxiv.org/abs/2402.15969) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Sampling for Data-Driven Frequency Stability Constraint via Forward-Mode Automatic Differentiation](https://arxiv.org/abs/2407.15045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoGaussian: Dynamic Scene Understanding from Egocentric Video with 3D Gaussian Splatting](https://arxiv.org/abs/2406.19811) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

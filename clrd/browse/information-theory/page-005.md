@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scaling Graph-Based Dependency Parsing with Arc Vectorization and Attention-Based Refinement](https://arxiv.org/abs/2501.09451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SDMFFN: a novel specular detection median filtering fusion network for specular reflection removal in endoscopic images](https://doi.org/10.1088/2057-1976/ae291d) | 2025 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [Seeing What You Say: Expressive Image Generation from Speech](https://arxiv.org/abs/2511.03423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective LoRA for Visual Tokens and Attention Heads](https://arxiv.org/abs/2512.19219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Semantic Communication based on Generative AI: A New Approach to Image Compression and Edge Optimization](https://arxiv.org/abs/2502.01675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [The Devil is in the Sources! Knowledge Enhanced Cross-Domain Recommendation in an Information Bottleneck Perspective](https://arxiv.org/abs/2409.19574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tighter Bounds on the Information Bottleneck with Application to Deep Learning](https://arxiv.org/abs/2402.07639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TimeSieve: Extracting Temporal Dynamics through Information Bottlenecks](https://arxiv.org/abs/2406.05036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Tracing Trustworthiness Dynamics: Revisiting Pre-training Period of Large Language Models](https://arxiv.org/abs/2402.19465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Understanding Variants of Invariant Risk Minimization through the Lens of Calibration](https://arxiv.org/abs/2401.17541) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

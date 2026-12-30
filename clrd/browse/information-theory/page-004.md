@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Diverse and Comprehensive Benchmarks for Mutual Information Estimation](https://arxiv.org/abs/2607.03487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards interpretable machine learning models for the physical layer of 6G](http://urn.fi/URN:ISBN:978-952-61-6231-7) | 2026 | UEF eRepo (University of Eastern Finland) | — | — | Metadata verified | metadata_api |
 | [Towards Pretraining Text Encoders for TabPFN](https://arxiv.org/abs/2606.04876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing the Arrow of Time: Diagnosing Temporal Information Flow in Video-LLMs](https://arxiv.org/abs/2605.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation](https://arxiv.org/abs/2609.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Robust Multi-modal Task-oriented Communications with Redundancy-aware Representations](https://arxiv.org/abs/2511.08642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SA$^{2}$GFM: Enhancing Robust Graph Foundation Models with Structure-Aware Semantic Augmentation](https://arxiv.org/abs/2512.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Multi-task Edge Sensing via Task-oriented Joint Information Gathering and Broadcast](https://arxiv.org/abs/2504.11843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Graph-Based Dependency Parsing with Arc Vectorization and Attention-Based Refinement](https://arxiv.org/abs/2501.09451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SDMFFN: a novel specular detection median filtering fusion network for specular reflection removal in endoscopic images](https://doi.org/10.1088/2057-1976/ae291d) | 2025 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |

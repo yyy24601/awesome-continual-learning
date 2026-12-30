@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DecoPrompt : Decoding Prompts Reduces Hallucinations when Large Language Models Meet False Premises](https://arxiv.org/abs/2411.07457) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep neural networks for choice analysis: Enhancing behavioral regularity with gradient regularization](https://doi.org/10.1016/j.trc.2024.104767) | 2024 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://doi.org/10.1109/tsp.2024.3361714) | 2024 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DoDo Learning: DOmain-DemOgraphic Transfer in Language Models for Detecting Abuse Targeted at Public Figures](https://doi.org/10.63317/3zq33zqb4agn) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient data-driven gap filling of satellite image time series using deep neural networks with partial convolutions](https://doi.org/10.1175/aies-d-22-0055.1) | 2024 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Endowing Pre-trained Graph Models with Provable Fairness](https://doi.org/10.1145/3589334.3645703) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring CausalWorld: Enhancing robotic manipulation via knowledge transfer and curriculum learning](https://doi.org/10.1115/detc2024-143674) | 2024 | Volume 3A: 50th Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Hierarchical Classification Performance for Time Series Data: Dissimilarity Measures and Classifier Comparisons](https://arxiv.org/abs/2402.05275) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedLED: Label-Free Equipment Fault Diagnosis with Vertical Federated Transfer Learning](https://doi.org/10.1109/tim.2024.3352702) | 2024 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feedback-based Modal Mutual Search for Attacking Vision-Language Pre-training Models](https://arxiv.org/abs/2409.06726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2021 | Macromolecules | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Collaborative Pure Exploration in Kernel Bandit](https://arxiv.org/abs/2110.15771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing hundreds of machine learning classifiers and discrete choice models in predicting travel behavior: an empirical benchmark](https://doi.org/10.1016/j.trb.2024.103061) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Unpaired Translation using Focal Loss for Patch Classification](https://arxiv.org/abs/2109.12431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-lingual Transferring of Pre-trained Contextualized Language Models](https://arxiv.org/abs/2107.12627) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Efficient Language-Supervised Zero-Shot Learning with Self-Distillation](https://arxiv.org/abs/2104.08945) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demonstration of Panda: A Weakly Supervised Entity Matching System](https://doi.org/10.14778/3476311.3476332) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private Federated Learning for Cancer Prediction](https://arxiv.org/abs/2101.02997) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation without Model Transferring](https://arxiv.org/abs/2107.10174) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effects of Layer Freezing on Transferring a Speech Recognition System to Under-resourced Languages](https://arxiv.org/abs/2102.04097) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

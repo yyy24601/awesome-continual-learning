@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VARG: Value-Aware and Ranking-Aligned Generative Retrieval for Dynamic E-commerce Search](https://arxiv.org/abs/2609.14493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable graph attention temporal dual network for electricity price forecasting and abnormal price-state warning](https://doi.org/10.1016/j.egyr.2026.110005) | 2026 | Energy Reports | — | — | Metadata verified | metadata_api |
+| [Variance Fingerprints: Component-Wise Identification of Content Factors by Augmentation Design](https://arxiv.org/abs/2610.14260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Contrastive Learning for Skeleton-based Action Recognition](https://doi.org/10.1109/cbmi70236.2026.11808333) | 2026 | IEEE International Conference on Content-Based Multimedia Indexing (CBMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Variational views for self-supervised learning in radio astronomy](https://doi.org/10.1093/rasti/rzag037) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Vascular anatomy-aware self-supervised pre-training for X-ray angiogram analysis](https://doi.org/10.1109/tbme.2026.3745895) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VCP-DCN: Beyond Visual Concealed Property via Depth Collaborative Network for Camouflaged Object Detection](https://arxiv.org/abs/2607.27843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VerilogCL: A Contrastive Learning Framework for Robust LLM-Based Verilog Generation](https://arxiv.org/abs/2604.18162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGGT-$Ω$](https://arxiv.org/abs/2605.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Identifying Critical Tokens for Accurate Predictions in Transformer-based Medical Imaging Models](https://doi.org/10.1007/978-3-031-73290-4_17) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Cross-Lingual Phonetic Representation of Low-Resource Languages Through Language Similarity Analysis](https://arxiv.org/abs/2501.06810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving vision-language alignment with graph spiking hybrid Networks](https://arxiv.org/abs/2501.19069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incomplete Data Multi-Source Static Computed Tomography Reconstruction with Diffusion Priors and Implicit Neural Representation](https://arxiv.org/abs/2501.01013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning](https://arxiv.org/abs/2501.03469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Distribution Matching into Semi-Supervised Contrastive Learning for Labeled and Unlabeled Data](https://doi.org/10.1109/itc-cscc66376.2025.11137694) | 2025 | International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Intent-Interest Disentanglement and Item-Aware Intent Contrastive Learning for Sequential Recommendation](https://arxiv.org/abs/2501.07096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IROAM: Improving Roadside Monocular 3D Object Detection Learning from Autonomous Vehicle Data Domain](https://arxiv.org/abs/2501.18162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language Bias in Self-Supervised Learning For Automatic Speech Recognition](https://arxiv.org/abs/2501.19321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language-Inspired Relation Transfer for Few-shot Class-Incremental Learning](https://doi.org/10.1109/tpami.2024.3492328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

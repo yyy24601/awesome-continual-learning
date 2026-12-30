@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a0f8055c838df8e62329a76c7c6403d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Activation Function Design Sustains Plasticity in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9c8df8de46c1a1b39b30b9f74be69c02-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Active Continual Learning with Metaplastic Binary Bayesian Neural Networks](https://proceedings.mlr.press/v306/cottart26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AdaCuRL: Adaptive Curriculum Reinforcement Learning with Invalid Sample Mitigation and Historical Revisiting](https://doi.org/10.1609/aaai.v40i27.39479) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -171,14 +170,15 @@
 | [FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning](https://doi.org/10.18653/v1/2026.acl-long.1144) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Forget Forgetting: Continual Learning in a World of Abundant Memory](https://proceedings.iclr.cc/paper_files/paper/2026/hash/17fc58b1ba92abbb72c5f457e140d851-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Forget Less by Learning from Parents Through Hierarchical Relationships](https://doi.org/10.1609/aaai.v40i7.37481) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://doi.org/10.1109/cvpr54509.2026.03014) | 2026 | CVPR | A | A&#42; | Conflict | metadata_api |
 | [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://arxiv.org/abs/2512.13072) | 2026 | CVPR | A | A&#42; | Conflict | curated_label |
+| [Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models](https://doi.org/10.1109/cvpr54509.2026.03014) | 2026 | CVPR | A | A&#42; | Conflict | metadata_api |
 | [FreezeEmpath: Efficient Training for Empathetic Spoken Chatbots with Frozen LLMs](https://doi.org/10.18653/v1/2026.findings-acl.846) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Experts to Bases: Orthogonal Subspace Mixture for Continual Multimodal Instruction Tuning](https://doi.org/10.18653/v1/2026.acl-long.481) | 2026 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [From Generic to Dedicated: A Novel Optimizer for Online Continual Learning](https://arxiv.org/abs/2610.27835) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity](https://arxiv.org/abs/2604.08617) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms](https://doi.org/10.18653/v1/2026.findings-acl.2069) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FTibSuite: A Comprehensive Resource Suite for Tibetan Vision-Language Modeling](https://doi.org/10.18653/v1/2026.findings-acl.903) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Geometry-driven OOD Detectors Are Class-Incremental Learners](https://doi.org/10.1109/cvpr54509.2026.03231) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [GONE: Structural Knowledge Unlearning via Neighborhood-Expanded Distribution Shaping](https://doi.org/10.18653/2026.findings-emnlp.106) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gram-Calibrated Anchoring for Class-Incremental Learning](https://openreview.net/forum?id=wGCFSJasYK) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [GR-SAP: Generative Replay for Safety Alignment Preservation during Fine-Tuning](https://doi.org/10.18653/2026.emnlp-main.50) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |

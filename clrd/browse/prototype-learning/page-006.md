@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TPMIL: Trainable Prototype Enhanced Multiple Instance Learning for Whole Slide Image Classification](https://arxiv.org/abs/2305.00696) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unicom: Universal and Compact Representation Learning for Image Retrieval](https://arxiv.org/abs/2304.05884) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Prototype Adapter for Vision-Language Models](https://arxiv.org/abs/2308.11507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Learnable Physics for Real-Time Exercise Form Recommendations](https://doi.org/10.1145/3604915.3608816) | 2023 | Proceedings of the 17th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When can Regression-Adjusted Control Variates Help? Rare Events, Sobolev Embedding and Minimax Optimality](https://arxiv.org/abs/2305.16527) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Object Counting with Language-Vision Models](https://arxiv.org/abs/2309.13097) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Prototypical Networks](https://arxiv.org/abs/2211.12479) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

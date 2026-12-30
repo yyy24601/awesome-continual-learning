@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Chain of Stance: Stance Detection with Large Language Models](https://arxiv.org/abs/2408.04649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChatGPT and general-purpose AI count fruits in pictures surprisingly well](https://arxiv.org/abs/2404.08515) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chat-like Asserts Prediction with the Support of Large Language Model](https://arxiv.org/abs/2407.21429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models](https://arxiv.org/abs/2409.13989) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MLIP: Medical Language-Image Pre-training with Masked Local Representation Learning](https://doi.org/10.1109/isbi56570.2024.10635357) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Modularized Networks for Few-shot Hateful Meme Detection](https://doi.org/10.1145/3589334.3648145) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://doi.org/10.1109/tensymp61132.2024.10752197) | 2024 | IEEE Region 10 Symposium (TENSYMP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

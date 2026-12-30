@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FENOMENOLOGI PENGALAMAN MAHASISWA PENDIDIKAN EKONOMI UNESA MENGHADAPI PROBLEMATIKA DALAM PEMBELAJARAN DARING](https://doi.org/10.51878/learning.v7i1.18137) | 2026 | LEARNING: Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran | — | — | Metadata verified | metadata_api |
 | [Find Something You Can&#x27;t Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Time Analysis of Supervisory Switching Control via Graph-Structured Model Evaluation](https://arxiv.org/abs/2611.36397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,6 +25,7 @@
 | [FUNCTION OVER FORM: OPTIMIZING SYSTEM QUALITY VS. VISUAL APPEAL IN MOBILE LEARNING](https://doi.org/10.18038/estubtda.2004531) | 2026 | Eskişehir Technical University Journal of Science and Technology A - Applied Sciences and Engineering | — | — | Metadata verified | metadata_api |
 | [GapSpark: A Goal-Aware Skill-Diagnostics Web Platform using Cosine-Match Path Recommendation and a Gap-Score Readiness Model](https://doi.org/10.29228/pastech.20) | 2026 | Proceedings of Automotive Science and Technology | — | — | Metadata verified | metadata_api |
 | [GaugeQuant: Online Learning of Quantization-Optimal Bases from LLM Symmetries](https://arxiv.org/abs/2607.20757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GauLIV: LiDAR-Inertial Guided Online 3D Gaussian Mapping](https://doi.org/10.3390/automation0004615181) | 2026 | Automation | — | — | Metadata verified | metadata_api |
 | [Gaussian-Width Bounds for Offline-to-Online Linear Bandits](https://arxiv.org/abs/2610.12990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization](https://arxiv.org/abs/2612.36710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalized Pinsker Inequality for Bregman Divergences of Negative Tsallis Entropies](https://arxiv.org/abs/2602.05744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](https://arxiv.org/abs/2612.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2611.01628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline-Online Reinforcement Learning for Linear Mixture MDPs](https://arxiv.org/abs/2604.11994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline-to-Online Learning in Linear Bandits](https://arxiv.org/abs/2606.04305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

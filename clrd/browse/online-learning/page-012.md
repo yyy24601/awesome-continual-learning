@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [New Guarantees for Learning Revenue Maximizing Menus of Lotteries and Two-Part Tariffs](https://arxiv.org/abs/2302.11700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-stationary Projection-free Online Learning with Dynamic and Adaptive Regret Guarantees](https://arxiv.org/abs/2305.11726) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NSLF-OL: Online Learning of Neural Surface Light Fields alongside Real-time Incremental 3D Reconstruction](https://arxiv.org/abs/2305.00282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OLR-WA: Online Weighted Average Linear Regression in Multivariate Data Streams](https://doi.org/10.1109/bigdata59044.2023.10386601) | 2023 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On Computable Online Learning](https://arxiv.org/abs/2302.04357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Algorithms for Hierarchical Inference in Deep Learning applications at the Edge](https://doi.org/10.1109/tmlcn.2024.3366501) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online and Offline Learning of Player Objectives from Partial Observations in Dynamic Games](https://arxiv.org/abs/2302.01999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online estimation methods for irregular autoregressive models](https://arxiv.org/abs/2302.10785) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Hyperparameter Optimization for Class-Incremental Learning](https://doi.org/10.1609/aaai.v37i7.26070) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
