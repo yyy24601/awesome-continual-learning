@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MonoDINO-DETR: Depth-Enhanced Monocular 3D Object Detection Using a Vision Foundation Model](https://arxiv.org/abs/2502.00315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MRI-CORE: A Foundation Model for Magnetic Resonance Imaging](https://arxiv.org/abs/2506.12186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset](https://arxiv.org/abs/2503.13560) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-dataset and Transfer Learning Using Gene Expression Knowledge Graphs](https://arxiv.org/abs/2503.20400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-dataset synergistic in supervised learning to pre-label structural components in point clouds from shell construction scenes](https://arxiv.org/abs/2502.14721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Environment GLAMP: Approximate Message Passing for Transfer Learning with Applications to Lasso-based Estimators](https://arxiv.org/abs/2505.22594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-fidelity emulator for large-scale 21 cm lightcone images: a few-shot transfer learning approach with generative adversarial network](https://arxiv.org/abs/2502.04246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-level datasets training method in Physics-Informed Neural Networks](https://arxiv.org/abs/2504.21328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MultiMAE Meets Earth Observation: Pre-training Multi-modal Multi-task Masked Autoencoders for Earth Observation Tasks](https://arxiv.org/abs/2505.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal AI on Wound Images and Clinical Notes for Home Patient Referral](https://arxiv.org/abs/2501.13247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Bearing Fault Classification Under Variable Conditions: A 1D CNN with Transfer Learning](https://arxiv.org/abs/2502.17524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-modal cascade feature transfer for polymer property prediction](https://arxiv.org/abs/2505.03704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Latent Fusion of ECG Leads for Early Assessment of Pulmonary Hypertension](https://arxiv.org/abs/2503.13470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Towards a Universal Vibration Analysis Dataset: A Framework for Transfer Learning in Predictive Maintenance and Structural Health Monitoring](https://arxiv.org/abs/2504.11581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Cultural Bridge by Bahnaric-Vietnamese Translation Using Transfer Learning of Sequence-To-Sequence Pre-training Language Model](https://arxiv.org/abs/2505.11421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Fair and Privacy-Aware Transfer Learning for Educational Predictive Modeling: A Case Study on Retention Prediction in Community Colleges](https://doi.org/10.1145/3706468.3706567) | 2025 | Proceedings of the 15th International Learning Analytics and Knowledge Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Human-in-the-Loop Onset Detection: A Transfer Learning Approach for Maracatu](https://arxiv.org/abs/2507.04858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards On-Device Learning and Reconfigurable Hardware Implementation for Encoded Single-Photon Signal Processing](https://arxiv.org/abs/2504.09028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust and Generalizable Lensless Imaging with Modular Learned Reconstruction](https://arxiv.org/abs/2502.01102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards species&#x27; classification of the \textit{Anastrepha pseudoparallela} group](https://arxiv.org/abs/2503.08598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Text-free Graph Foundation Models: Rethinking Multi-Domain Graph Contrastive Learning](https://arxiv.org/abs/2506.22510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Time Series Generation Conditioned on Unstructured Natural Language](https://arxiv.org/abs/2506.22927) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Transfer-Efficient Multi-modal Sequential Recommendation with State Space Duality](https://doi.org/10.1145/3767308.3835152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Understanding the Benefit of Multitask Representation Learning in Decision Process](https://arxiv.org/abs/2503.00345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training A Neural Network For Partially Occluded Road Sign Identification In The Context Of Autonomous Vehicles](https://doi.org/10.1109/compsystech65493.2025.11137116) | 2025 | International Conference on Computer Systems and Technologies (CompSysTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TransDOA: Calibrating Array Imperfections via Transformer-based Transfer Learning](https://arxiv.org/abs/2504.13394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

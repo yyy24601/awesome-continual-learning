@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing](https://doi.org/10.21872/annual2026_15962) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://doi.org/10.1145/3767308.3836534) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pseudo-control pairing confounds single-cell perturbation model evaluation](https://doi.org/10.21203/rs.3.rs-12049737/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Pseudo Label NCF for Sparse OHC Recommendation: Dual Representation Learning and the Separability Accuracy Trade off](https://arxiv.org/abs/2603.24750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems](https://arxiv.org/abs/2610.13989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction](https://arxiv.org/abs/2611.24999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PUMA: Probability-Constrained Sequential Interaction for Forensic Localization](https://arxiv.org/abs/2611.13621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [p-Wasserstein distances on networks and 3D to 1D convergence](https://arxiv.org/abs/2601.14457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,6 +40,7 @@
 | [Quantum Advantage for Sensing Properties of Classical Fields](https://doi.org/10.1103/6ps1-mw9l) | 2026 | Physical Review X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum Chaos and Quantum Optimal Transport](https://arxiv.org/abs/2608.27350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Enhanced Similarity Measures for Polarimetric Materials Classification](https://arxiv.org/abs/2606.07766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Grand-Canonical Optimal Transport](https://arxiv.org/abs/2612.48058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Monge-Kantorovich optimal transport in spacetime through spatiotemporal Kirkwood-Dirac distributions and spatiotemporal states](https://arxiv.org/abs/2611.23462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Optimal Transport Barycenters: Existence, Duality, and Gaussian Rigidity](https://arxiv.org/abs/2610.01855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Spinor Filtering, Entangled Potential Games, and Observability Recovery Hysteresis on SU(2) ⋉ R3 for LiDAR–Camera Calibration](https://doi.org/10.5281/zenodo.25270142) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -91,9 +97,11 @@
 | [Renormalized entropy production for optimal transport in jump processes: Make conservative forces optimal again](https://arxiv.org/abs/2605.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Repair-Based Duality for Distributionally Robust Optimization via Conditional-Moment Optimal Transport](https://arxiv.org/abs/2603.20503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replication code for: Rubric-Conditioned Hyper-LoRA with Optimal Transport and Conformal Calibration for Scalable University Formative Feedback](https://doi.org/10.5281/zenodo.25031297) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Replication Package for &quot;Why Cross-Project CI Warning Suppression Fails: Feature Alignment, Conditional Tail Shift, Analytical Feasibility, and a Three-Gate Deployment Protocol&quot;](https://doi.org/10.5281/zenodo.25803536) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation-Aligned Distillation Enables Compact Networks to Match Pathology Foundation Models in Tissue Segmentation](https://arxiv.org/abs/2609.03947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Alignment from a Few Paired Data via Distilled Optimal Transport](https://arxiv.org/abs/2610.12781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Research on intelligent identification methods for reservoir correlation based on multisource seismic data fusion](https://doi.org/10.1117/12.3140675) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP) | — | — | Metadata verified | metadata_api |
 | [Residual Optimal Transport-Based Experts Collaboration Towards Modality-Aware Infrared-Visible Object Detection](https://arxiv.org/abs/2609.03516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resolving superposition in AI for interpretability and cross-modal alignment in patient-neuronal images](https://arxiv.org/abs/2606.31394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource-Adaptive Federated Text Generation with Differential Privacy](https://arxiv.org/abs/2603.07027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [See the Change, Keep the Flow: Unsupervised Action Segmentation via Spectral-Temporal Representation Learning](https://arxiv.org/abs/2608.29611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SegVGGT: Joint 3D Reconstruction and Instance Segmentation from Multi-View Images](https://arxiv.org/abs/2603.19926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2607.17668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Consistent Generative Paths via Admissible Random Variational Transport](https://arxiv.org/abs/2606.08953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Damped Equilibrium VCSRG46-FLR, Exact Integer Optimal-Transport Ollivier-Ricci &amp; Lin-Lu-Yau Curvature (Mirror #18), Pure-Order Intrinsic Bulk Lensing &amp; Three-Field Cooperative Binary-Dipole Steering, We Achieve Zero-Deficit N=8192 on the UV Arm (U2), and Structural Obstruction #16 (Cosmogenesis Paper 17 / C-16 V1)](https://doi.org/10.5281/zenodo.25745830) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Self-Specialized Teachers for Domain Post-Training](https://arxiv.org/abs/2608.28647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models](https://arxiv.org/abs/2608.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-Aware Deformable Feature Alignment for Thyroid Nodule Segmentation in Ultrasound](https://arxiv.org/abs/2610.34244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-Aware Temporal Adaptation for UAV Anti-UAV Tracking](https://arxiv.org/abs/2607.26511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Optimal Transport for Sparse Autoencoder Feature Matching and Circuit Compression](https://arxiv.org/abs/2605.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Prompt and Frozen-Attention Spatio-Temporal LLM for Traffic Prediction](https://doi.org/10.5281/zenodo.24915562) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

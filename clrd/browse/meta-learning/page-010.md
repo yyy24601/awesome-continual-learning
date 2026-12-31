@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TMLC-Net: Transferable Meta Label Correction for Noisy Label Learning](https://arxiv.org/abs/2502.07721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ToMCAT: Theory-of-Mind for Cooperative Agents in Teams via Multiagent Diffusion Policies](https://arxiv.org/abs/2502.18438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topological Structure Learning Should Be A Research Priority for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2505.22467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Better Generalization in Few-Shot Learning through the Meta-Component Combination](https://arxiv.org/abs/2511.11632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Evaluative Thinking: Meta Policy Optimization with Evolving Reward Models](https://arxiv.org/abs/2504.20157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Adaptive Meta-Gradient Adversarial Examples for Visual Tracking](https://doi.org/10.1109/tr.2025.3569828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards an AI-Augmented Textbook](https://arxiv.org/abs/2509.13348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Rethinking Teacher-Student Curriculum Learning through the Cooperative Mechanics of Experience](https://arxiv.org/abs/2404.03084) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Review of Zero-Shot and Few-Shot AI Algorithms in The Medical Domain](https://arxiv.org/abs/2406.16143) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RILe: Reinforced Imitation Learning](https://arxiv.org/abs/2406.08472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S2RC-GCN: A Spatial-Spectral Reliable Contrastive Graph Convolutional Network for Complex Land Cover Classification Using Hyperspectral Images](https://arxiv.org/abs/2404.00964) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Reinforcement Learning with Learned Non-Markovian Safety Constraints](https://arxiv.org/abs/2405.03005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sample Weight Estimation Using Meta-Updates for Online Continual Learning](https://arxiv.org/abs/2401.15973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scarecrow monitoring system:employing mobilenet ssd for enhanced animal supervision](https://arxiv.org/abs/2407.01435) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

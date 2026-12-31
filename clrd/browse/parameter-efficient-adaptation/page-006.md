@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Language-Oriented Semantic Modeling for Target Language Extraction](https://arxiv.org/abs/2611.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Laplacian-LoRA: Delaying Oversmoothing in Deep GCNs via Spectral Low-Rank Adaptation](https://arxiv.org/abs/2602.07278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LARC: Low-Rank Adaptive Residual Connections for Learning in Frozen Models](https://arxiv.org/abs/2609.40063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LARGE: A Locally Adaptive Regularization Approach for Estimating Gaussian Graphical Models](https://arxiv.org/abs/2601.09686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large language model for unified and accurate description of multidimensional nuclear properties](https://arxiv.org/abs/2605.29408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Language Models: A Plain-Language Overview for Engineers](https://arxiv.org/abs/2610.34585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Language Models for Low-Resource Languages: A Conceptual Framework for an Electronic Explanatory Dictionary of the Tajik Language](https://arxiv.org/abs/2608.04186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LatentDuet: Streaming Autoregressive Video with Edge Generation and Cloud Corrections](https://arxiv.org/abs/2612.02544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Residual Reasoning for Ranking in Generative Recommendation](https://doi.org/10.1145/3799682.3841103) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LAtte: Hyperbolic Lorentz Attention for Cross-Subject EEG Classification](https://arxiv.org/abs/2603.10881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LaVPR: Benchmarking Language and Vision for Place Recognition](https://arxiv.org/abs/2602.03253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer-Specific Prompt Fusion Discovery via Differentiable Search in Vision Foundation Models](https://arxiv.org/abs/2606.26379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -30,7 +39,7 @@
 | [Leveraging Generative AI for Enhancing Domain-Driven Software Design](https://doi.org/10.60643/urai.v2024p41) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Image Editing Foundation Models for Data-Efficient CT Metal Artifact Reduction](https://arxiv.org/abs/2604.05934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging LLMs for Multi-File DSL Code Generation: An Industrial Case Study](https://arxiv.org/abs/2604.24678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Representation Learning](https://arxiv.org/abs/2604.10780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIELLA: Private Edge Adaptation with Photonic Weight Streams](https://arxiv.org/abs/2611.29343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifelong Learning in Vision-Language Models: Enhanced EWC with Cross-Modal Knowledge Retention](https://arxiv.org/abs/2605.12789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,7 +107,7 @@
 | [LoST: Localized Sparse Fine-Tuning for Large-Scale Pre-Trained Models](https://arxiv.org/abs/2612.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Cost Post-Training for Faster Pointing in Generalist VLMs](https://arxiv.org/abs/2612.06627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Data Supervised Adaptation Outperforms Prompting for Cloud Segmentation Under Domain Shift](https://arxiv.org/abs/2604.08956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines](https://arxiv.org/abs/2612.45329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines](https://arxiv.org/abs/2612.45329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low Language Transfer Speech-to-Text](https://arxiv.org/abs/2611.16260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Quality Face Recognition using Center Aligned Representations and Local Margin Constraints](https://doi.org/10.1109/ijcb69177.2026.11800386) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Low Rank Adaptation for Adversarial Perturbation](https://arxiv.org/abs/2604.27487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [MSRyzen: An Agentic Platform for Unified Proteomics Analysis and Evidence-Centric Visualization](https://arxiv.org/abs/2611.27246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning](https://arxiv.org/abs/2603.06084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal-Conditioned Latent Diffusion Models for Spatiotemporal Brain MRI Forecasting](https://arxiv.org/abs/2610.25481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Foundation Models Adaptation based on Domain-Aware Relaxed Orthogonal Subspace for Remote Sensing](https://arxiv.org/abs/2609.13654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Graph Retrieval-Augmented Sequential Recommendation via Collaborative Filtering Paths](https://arxiv.org/abs/2610.11228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters](https://arxiv.org/abs/2610.19901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Routing and Region Refinement for Language-Guided Medical Image Segmentation](https://arxiv.org/abs/2609.28860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Voice Activity Projection for Turn-Taking in Social Robots with Voice-Activity-Related Pretrained Encoders](https://doi.org/10.1109/ro-man72286.2026.11714930) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multiple-Debias: A Full-process Debiasing Method for Multilingual Pre-trained Language Models](https://arxiv.org/abs/2604.02772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Source Cybersecurity Logs: An ATT&amp;CK-Labeled Dataset and SLM Evaluation](https://arxiv.org/abs/2606.18190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask Jet Analysis with Vision-Language Models: A Physics-Informed Four-Panel Representation](https://arxiv.org/abs/2609.24334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task LLM with LoRA Fine-Tuning for Automated Cancer Staging and Biomarker Extraction](https://doi.org/10.21872/annual2026_17865) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |

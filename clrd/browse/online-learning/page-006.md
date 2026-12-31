@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regret Bounds for Competitive Resource Allocation with Endogenous Costs](https://arxiv.org/abs/2603.18999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regret-Driven Portfolios: LLM-Guided Smart Clustering for Optimal Allocation](https://arxiv.org/abs/2601.17021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regret Guarantees for Model-Free Cooperative Filtering under Asynchronous Observations](https://arxiv.org/abs/2603.05661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Lower Bound for Online Learning of Quantum States with Logarithmic Loss, with Applications to Quantum State Tomography and Confidence Sequences for Matrix Means](https://arxiv.org/abs/2610.21273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Minimization with Adaptive Opponents in Repeated Games](https://arxiv.org/abs/2606.06486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret-Oracle Complexity Tradeoffs in Agnostic Online Learning](https://arxiv.org/abs/2605.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,6 +134,7 @@
 | [The Power of Menus in Dynamic Pricing: Optimal Regret and Equivalence Results](https://arxiv.org/abs/2604.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Price of Nonconvexity in Smoothed Online Optimization](https://doi.org/10.5281/zenodo.25694299) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Price of Online Resilience in Resource Acquisition](https://arxiv.org/abs/2612.44189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Price of Unknown Scale in Online Optimization with Corrupted Feedback](https://doi.org/10.5281/zenodo.25811734) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Radiant Dissent of Gradient Descent Methods](https://arxiv.org/abs/2612.12891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Relationship Between E-Learning Readiness, Online Self-Regulation, and Online Learning Motivation Among University Students](https://doi.org/10.35675/befdergi.1858791) | 2026 | Bayburt Eğitim Fakültesi Dergisi | — | — | Metadata verified | metadata_api |
 | [The Sample Complexity of Multi-Class Omniprediction](https://arxiv.org/abs/2612.32399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [When Offline Evaluation Misleads: A Diagnostic Protocol for Reward and Policy Selection in Delayed-Feedback Contextual Bandits](https://arxiv.org/abs/2608.11560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Objects Stay? Learning Hierarchical Persistence Beliefs for Lifelong Open-Vocabulary Object Maps](https://arxiv.org/abs/2611.07662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width, Memory, and Delay: A Resource Accounting for the Limits of Flat Multi-Agent Systems](https://arxiv.org/abs/2608.00028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WISERouter: LLM Routing with Workload Budget Constraint](https://arxiv.org/abs/2607.23765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Would Learning Help? Adaptive CRC-QC-LDPC Selection for Integrity in 5G-NR V2X](https://doi.org/10.1109/menacomm69507.2026.11532867) | 2026 | 6th Middle East and North Africa Communications Conference (MENACOMM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2606.31846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZeroGraph: Compositional Blockwise Training via Materialized Boundary Supervision](https://arxiv.org/abs/2611.02200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

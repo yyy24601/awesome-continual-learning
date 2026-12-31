@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Large Language Model Meets Constraint Propagation](https://arxiv.org/abs/2505.24012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Language Models Meet Stance Detection: A Survey of Tasks, Methods, Applications, Challenges and Future Directions](https://arxiv.org/abs/2505.08464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Domain Modeling Improves Robustness to Geographic Shifts](https://arxiv.org/abs/2503.02036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Domain Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.00067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer Specialization Underlying Compositional Reasoning in Transformers](https://arxiv.org/abs/2510.17469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned Correction Methods for Ultrasound Computed Tomography Imaging Using Simplified Physics Models](https://arxiv.org/abs/2502.09546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning an Efficient Optimizer via Hybrid-Policy Sub-Trajectory Balance](https://arxiv.org/abs/2511.00543) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [SCI-Reason: A Dataset with Chain-of-Thought Rationales for Complex Multimodal Reasoning in Academic Areas](https://arxiv.org/abs/2504.06637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SciReasoner: Laying the Scientific Reasoning Ground Across Disciplines](https://arxiv.org/abs/2509.21320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCLARO: A Dataset for Grounded Scenario-Level Scene Understanding and ScenarioCLIP for Benchmarking](https://arxiv.org/abs/2511.20274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCMD: A Kernel-Based Distance for Structural Causal Models to Quantify Transferability Across Environments](https://arxiv.org/abs/2510.20481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCORE: Soft Label Compression-Centric Dataset Condensation via Coding Rate Optimization](https://arxiv.org/abs/2503.13935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCORPION: Addressing Scanner-Induced Variability in Histopathology](https://arxiv.org/abs/2507.20907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation](https://arxiv.org/abs/2509.24980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

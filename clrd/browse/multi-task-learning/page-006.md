@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Joint Graphical Model with Computational Efficiency, Dynamic Regularization, and Adaptation](https://doi.org/10.1109/tsp.2026.3739576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Projection-Aware 360-Degree Image Rectification via Dual-Projection Fusion](https://arxiv.org/abs/2512.00911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Collaborate Over Graphs: A Selective Federated Multi-Task Learning Approach](https://arxiv.org/abs/2506.10102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation](https://arxiv.org/abs/2508.05186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning with Preserving for Continual Multitask Learning](https://arxiv.org/abs/2511.11676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Large Language Models for enzymatic reaction prediction and characterization](https://arxiv.org/abs/2505.05616) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging LLM for Stuttering Speech: A Unified Architecture Bridging Recognition and Event Detection](https://arxiv.org/abs/2505.22005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Multi-Task Learning for Multi-Label Power System Security Assessment](https://arxiv.org/abs/2505.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging multi-task learning to improve the detection of SATD and vulnerability](https://doi.org/10.1109/icpc66645.2025.00017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Spatial Coordinates as a Cell Language: A Multi-Sentence Framework for Imaging Mass Cytometry Analysis](https://arxiv.org/abs/2506.01918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial-ViLT: Enhancing Visual Spatial Reasoning through Multi-Task Learning](https://arxiv.org/abs/2510.03441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker-Distinguishable CTC: Learning Speaker Distinction Using CTC for Multi-Talker Speech Recognition](https://arxiv.org/abs/2506.07515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpeechAccentLLM: A Unified Framework for Foreign Accent Conversion and Text to Speech](https://arxiv.org/abs/2507.01348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speech as a Multimodal Digital Phenotype for Multi-Task LLM-based Mental Health Prediction](https://arxiv.org/abs/2505.23822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speech Intelligibility Assessment with Uncertainty-Aware Whisper Embeddings and sLSTM](https://arxiv.org/abs/2509.03013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets](https://arxiv.org/abs/2506.08013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STEMTOX: From Collaborative Tags to Fine-Grained Toxic Meme Detection via Entropy-Guided Multi-Task Learning](https://doi.org/10.1162/tacl.a.801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pick, Don&#x27;t Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection](https://arxiv.org/abs/2611.36943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PILOT: Calibration-free online SSVEP decoding at unseen frequencies with population stimulus priors](https://doi.org/10.64898/2026.12.07.772147) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Pixenta: AI-Powered Intent-Aware Screenshot Assistant for Transforming Screenshots into Intelligent Actions](https://doi.org/10.22214/ijraset.2026.85686) | 2026 | International Journal for Research in Applied Science and Engineering Technology | — | — | Metadata verified | metadata_api |
 | [PixRestore: Unified Image Restoration via Pixel Diffusion Transformer](https://arxiv.org/abs/2608.16793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +42,7 @@
 | [ReSAGE-PAR: Representational Similarity Assessment for Generative Expansion in Pedestrian Attribute Recognition](https://arxiv.org/abs/2606.06020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Sketch-to-Real Image Translation Using SUNetGAN](https://doi.org/10.3390/electronics15245795) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Rethinking Where to Edit: Task-Aware Localization for Instruction-Based Image Editing](https://doi.org/10.1145/3767308.3835797) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revisiting Visual Representation Enhancement of VLMs via Kernel Canonical Correlation Analysis](https://arxiv.org/abs/2610.02718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revolutionizing cardiovascular health: blockchain-enabled LSTM with self-attention for abnormality detection](https://doi.org/10.1515/jbcpp-2026-0246) | 2026 | Journal of Basic and Clinical Physiology and Pharmacology | — | — | Metadata verified | metadata_api |
 | [Riemannian optimization framework on the generalized quaternionic Stiefel Manifold](https://doi.org/10.1109/lcsys.2026.3706469) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://arxiv.org/abs/2505.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Circuit Design based on Feature Similarity for Quantum Generative Modeling](https://arxiv.org/abs/2503.11983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Citation Recommendation using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2507.17603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CleverDistiller: Simple and Spatially Consistent Cross-modal Distillation](https://arxiv.org/abs/2503.09878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

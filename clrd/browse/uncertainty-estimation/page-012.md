@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features](https://arxiv.org/abs/2607.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VB: Visibility Benchmark for Visibility and Perspective Reasoning in Images](https://arxiv.org/abs/2603.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Verbal Confidence Saturation in 3-9B Open-Weight Instruction-Tuned LLMs: A Pre-Registered Psychometric Validity Screen](https://arxiv.org/abs/2604.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verification and validation of machine learning for telemetry anomaly detection in small satellites](https://doi.org/10.1117/12.3134404) | 2026 | Small Satellites Systems and Services Symposium (4S) | — | — | Metadata verified | metadata_api |
 | [VIBES -- A Two-Stage Scalable Bayesian Uncertainty Quantification Framework: Application to a Biomass Valorization Process](https://arxiv.org/abs/2607.06743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIDS-Seg: Towards Reliable Uncertainty Quantification in Pediatric Cardiac Ultrasound Segmentation](https://arxiv.org/abs/2608.10903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

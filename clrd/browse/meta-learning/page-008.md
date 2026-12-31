@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convergence of regularized agent-state-based Q-learning in POMDPs](https://doi.org/10.1109/cdc57313.2025.11312431) | 2025 | IEEE 64th Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Convolutional Neural Networks Can (Meta-)Learn the Same-Different Relation](https://arxiv.org/abs/2503.23212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinated Control of Deformation and Flight for Morphing Aircraft via Meta-Learning and Coupled State-Dependent Riccati Equations](https://doi.org/10.1109/taes.2025.3598801) | 2025 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Counterfactual Reasoning and Environment Design for Active Preference Learning](https://arxiv.org/abs/2507.05458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-System Categorization of Abnormal Traces in Microservice-Based Systems via Meta-Learning](https://doi.org/10.1145/3715742) | 2025 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CroTad: A Contrastive Reinforcement Learning Framework for Online Trajectory Anomaly Detection](https://arxiv.org/abs/2511.16929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTRL Your Shift: Clustered Transfer Residual Learning for Many Small Datasets](https://arxiv.org/abs/2508.11144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Meta-INR: Efficient Encoding of Volumetric Data via Meta-Learning Implicit Neural Representation](https://doi.org/10.1109/pacificvis64226.2025.00030) | 2025 | IEEE 18th Pacific Visualization Conference (PacificVis) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaLab: Few-Shot Game Changer for Image Recognition](https://arxiv.org/abs/2507.22057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning and Knowledge Discovery based Physics-Informed Neural Network for Remaining Useful Life Prediction](https://arxiv.org/abs/2504.13797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning and Synthetic Data for Automated Pretraining and Finetuning](https://arxiv.org/abs/2506.12161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-learning assisted robust control of universal quantum gates with uncertainties](https://doi.org/10.1038/s41534-025-01034-9) | 2025 | npj Quantum Information | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning](https://arxiv.org/abs/2508.14285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning Based Few-Shot Graph-Level Anomaly Detection](https://arxiv.org/abs/2510.07847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

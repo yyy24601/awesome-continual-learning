@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SymQNet: Amortized Acquisition for Low-Latency Adaptive Hamiltonian Learning](https://arxiv.org/abs/2606.12808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning](https://arxiv.org/abs/2610.31415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives](https://doi.org/10.1146/annurev-control-032125-030330) | 2026 | Annual Review of Control, Robotics, and Autonomous Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TADS: Task-Aware Data Selection for Multi-Task Multimodal Pre-Training](https://arxiv.org/abs/2602.05251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tailored Forecasting from Short Time Series via Meta-learning](https://doi.org/10.1126/sciadv.ady7216) | 2026 | Science Advances | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Parameter Extrapolation via Learning Inverse Tasks from Forward Demonstrations](https://doi.org/10.1109/lra.2026.3732891) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Context Parametrization with Compositional Adapters](https://arxiv.org/abs/2509.22158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Learning with Query-Only Attention](https://arxiv.org/abs/2510.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Resilience in Cyber-Physical Systems of Systems: Extending Architectural Models through Adaptive Coordination and Learning](https://arxiv.org/abs/2511.17017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convergence of regularized agent-state-based Q-learning in POMDPs](https://doi.org/10.1109/cdc57313.2025.11312431) | 2025 | IEEE 64th Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Convolutional Neural Networks Can (Meta-)Learn the Same-Different Relation](https://arxiv.org/abs/2503.23212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinated Control of Deformation and Flight for Morphing Aircraft via Meta-Learning and Coupled State-Dependent Riccati Equations](https://doi.org/10.1109/taes.2025.3598801) | 2025 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Counterfactual Reasoning and Environment Design for Active Preference Learning](https://arxiv.org/abs/2507.05458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hypnos: A Dual-Phase End-to-End Platform for Scalable Continual Learning at the Edge](https://arxiv.org/abs/2611.24637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hypotheses-Guided Self Distillation for Continual Personalization](https://arxiv.org/abs/2609.00251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing](https://arxiv.org/abs/2603.07236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation](https://arxiv.org/abs/2601.03054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [I CAN Debias: Uncovering and Enhancing Self-debiasing Mechanisms of Social Bias in LLMs](https://arxiv.org/abs/2605.09647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IdGlow: Dynamic Identity Modulation for Multi-Subject Generation](https://arxiv.org/abs/2603.00607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning](https://arxiv.org/abs/2601.13702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -46,6 +50,7 @@
 | [In Learning We Trust? Conservative Reliability Assessment of Continually Learning Software](https://arxiv.org/abs/2612.11386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model](https://arxiv.org/abs/2609.39794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InnerLogic-Surg: An Open Surgical Foundation Model via Continual Pretraining](https://arxiv.org/abs/2611.07883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Innovative Specific Emitter Identification With Self-Supervised and Incremental Learning](https://doi.org/10.1109/tccn.2025.3583118) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | metadata_api |
 | [In-Place Indic Tokenizer Expansion and Continual Pretraining of Nemotron-3-Nano-30B-A3B](https://arxiv.org/abs/2610.15373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift](https://arxiv.org/abs/2612.19953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [In Situ Training of Implicit Neural Compressors for Scientific Simulations via Sketch-Based Regularization](https://doi.org/10.1016/j.jcp.2026.115245) | 2026 | Journal of Computational Physics | — | — | Metadata verified | metadata_api |
@@ -61,6 +66,7 @@
 | [Intercepting an Agile Target with Net-Carrying Drones using Competitive Multi-Agent Reinforcement Learning](https://doi.org/10.1109/icuas69441.2026.11598610) | 2026 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Interclass and Intraclass Relationships Incorporated Knowledge Distillation for Continual Learning](https://doi.org/10.1109/tai.2025.3611366) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Interference and Retention in Continual Learning](https://arxiv.org/abs/2607.09202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Interference-Aware Continual Vision–Language Learning via Instance-Level Expert Routing](https://doi.org/10.1007/978-3-032-37450-9_37) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Interleaved Noise Injection Improves Clean, Corrupted, and OOD Performance](https://arxiv.org/abs/2607.14466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Interleaving Scheduling and Motion Planning with Incremental Learning of Symbolic Space-Time Motion Abstractions](https://doi.org/10.1609/icaps.v36i1.42897) | 2026 | Proceedings of the International Conference on Automated Planning and Scheduling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning](https://arxiv.org/abs/2605.17774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [LLaMo: Scaling Pretrained Language Models for Unified Motion Understanding and Generation with Continuous Autoregressive Tokens](https://arxiv.org/abs/2602.12370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LLaVAFlow: Preserving Latent Alignment Flow for Parameter-Efficient Multimodal Fine-Tuning](https://doi.org/10.1145/3767308.3835680) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LLiMba: Sardinian on a Single GPU -- Adapting a 3B Language Model to a Vanishing Romance Language](https://arxiv.org/abs/2605.09015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLM-Based Generative Retrieval for Snapchat Content Recommendation](https://arxiv.org/abs/2607.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts](https://arxiv.org/abs/2611.30667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLMs as High-Dimensional Nonlinear Autoregressive Models with Attention: Training, Alignment and Inference](https://arxiv.org/abs/2602.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLMs Can&#x27;t Play Hangman: On the Necessity of a Private Working Memory for Language Agents](https://arxiv.org/abs/2601.06973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLMs Get Smarter from Targeted Synthetic Multilingual Data](https://arxiv.org/abs/2608.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Load Balancing Neurons: Firing-Rate Control Sustains Plasticity in Continual Learning](https://arxiv.org/abs/2611.32691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

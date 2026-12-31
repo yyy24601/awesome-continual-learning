@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Dependable Retrieval-Augmented Generation Using Factual Confidence Prediction](https://arxiv.org/abs/2605.05244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Generation-Efficient Uncertainty Estimation in Large Language Models](https://arxiv.org/abs/2605.06053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Intrinsically Calibrated Uncertainty Quantification in Industrial Data-Driven Models via Diffusion Sampler](https://doi.org/10.1109/tii.2026.3680957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards new D meson fragmentation functions](https://arxiv.org/abs/2609.10327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Real-World RUL Prediction for Aircraft Compressors Under Variable Conditions with Physics-Guided Domain Adaptation](https://arxiv.org/abs/2607.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Reliable Zero-Shot Crowd Forecasting: Evaluating Time Series Foundation Models for Special Event Pedestrian Forecasting](https://arxiv.org/abs/2607.17758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Variance-Gated Ensembles: An Epistemic-Aware Framework for Uncertainty Estimation](https://arxiv.org/abs/2602.08142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification](https://doi.org/10.1007/s10851-026-01345-2) | 2026 | Journal of Mathematical Imaging and Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features](https://arxiv.org/abs/2607.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VB: Visibility Benchmark for Visibility and Perspective Reasoning in Images](https://arxiv.org/abs/2603.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Verbal Confidence Saturation in 3-9B Open-Weight Instruction-Tuned LLMs: A Pre-Registered Psychometric Validity Screen](https://arxiv.org/abs/2604.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

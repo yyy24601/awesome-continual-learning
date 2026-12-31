@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Artificial Intelligence-assisted Vehicular Communication](https://doi.org/10.1201/9788743815662-8) | 2026 | River Publishers eBooks | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence Desktop Pro (Version 2.0, EL &amp; EN): Scientific Studio for AI, Deep Learning, LLMs, Frontier AI, Computer Vision MLOps, Radio Astronomy &amp; Quantum Computing (Technical Specification &amp; Authorship Proof)](https://doi.org/10.5281/zenodo.25408566) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence-driven computer-aided diagnosis of respiratory diseases: a systematic review of methods, clinical applications, and digital health perspectives](https://doi.org/10.3389/fpubh.2026.2014731) | 2026 | Frontiers in Public Health | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence-Driven Cyber Threat Intelligence Fusion and Dynamic Risk Assessment for IoT Security: A Systematic Literature Review](https://doi.org/10.33003/fjs-2026-1023-6727) | 2026 | FUDMA Journal of Sciences | — | — | Metadata verified | metadata_api |
@@ -178,6 +179,7 @@
 | [CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency](https://arxiv.org/abs/2609.34360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coherence-Aware Over-the-Air Distributed Learning under Heterogeneous Link Impairments](https://doi.org/10.1109/jsait.2026.3672794) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation](https://arxiv.org/abs/2611.40811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Collaborative Graph Learning for Privacy-Preserving Zero-Day Malware Detection in Heterogeneous Enterprise Networks](https://doi.org/10.58346/jowua.2026.i4.242) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Collaborative Synthetic Data for Privacy-Preserving Financial Fraud Detection Across Organizational Silos](https://arxiv.org/abs/2609.33754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Synthetic Data Generation for Knowledge Transfer in Federated Learning](https://arxiv.org/abs/2607.07565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling](https://doi.org/10.1002/qre.70542) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Communication-Efficient Personalized Federated Learning via Layer-Wise Multi-Threshold Random Sketching](https://doi.org/10.1016/j.inffus.2026.105054) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://doi.org/10.1109/ton.2026.3670228) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

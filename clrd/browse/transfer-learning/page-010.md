@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Bayesian Hierarchical Model for Generating Synthetic Unbalanced Power Distribution Grids](https://doi.org/10.1109/powertech59965.2025.11180712) | 2025 | IEEE Kiel PowerTech | — | — | Metadata verified | metadata_api |
+| [A Brief Review for Compression and Transfer Learning Techniques in DeepFake Detection](https://doi.org/10.1109/dsp65409.2025.11074886) | 2025 | 25th International Conference on Digital Signal Processing (DSP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerated VQE: Parameter Recycling for Similar Recurring Problem Instances](https://doi.org/10.1007/978-3-031-94263-1_5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey on Architectural Advances in Deep CNNs: Challenges, Applications, and Emerging Research Directions](https://arxiv.org/abs/2503.16546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A computer vision-based model for occupancy detection using low-resolution thermal images](https://arxiv.org/abs/2505.08336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acquiring and Adapting Priors for Novel Tasks via Neural Meta-Architectures](https://arxiv.org/abs/2507.10446) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A CT Image Classification Network Framework for Lung Tumors Based on Pre-trained MobileNetV2 Model and Transfer learning, And Its Application and Market Analysis in the Medical field](https://doi.org/10.54254/2755-2721/2025.20605) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Action Recognition Using Temporal Shift Module and Ensemble Learning](https://arxiv.org/abs/2501.17550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active and transfer learning with partially Bayesian neural networks for materials and chemicals](https://doi.org/10.1039/d5dd00027k) | 2025 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Active Learning Methods for Efficient Data Utilization and Model Performance Enhancement](https://arxiv.org/abs/2504.16136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ADA-Net: Attention-Guided Domain Adaptation Network with Contrastive Learning for Standing Dead Tree Segmentation Using Aerial Imagery](https://arxiv.org/abs/2504.04271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning](https://arxiv.org/abs/2503.04877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Foundation Models for Few-Shot Medical Image Segmentation: Actively and Sequentially](https://doi.org/10.1109/isbi60581.2025.10981021) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [DS@GT at CheckThat! 2025: Detecting Subjectivity via Transfer-Learning and Corrective Data Augmentation](https://arxiv.org/abs/2507.06189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dually Hierarchical Drift Adaptation for Online Configuration Performance Learning](https://doi.org/10.1145/3744916.3764542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early detection of diabetes through transfer learning-based eye (vision) screening and improvement of machine learning model performance and advanced parameter setting algorithms](https://arxiv.org/abs/2504.03439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Diagnosis and Severity Assessment of Weligama Coconut Leaf Wilt Disease and Coconut Caterpillar Infestation using Deep Learning-based Image Processing Techniques](https://doi.org/10.1109/access.2025.3537664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Prediction of Sepsis: Feature-Aligned Transfer Learning](https://arxiv.org/abs/2505.02889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EDIT: Enhancing Vision Transformers by Mitigating Attention Sink through an Encoder-Decoder Architecture](https://arxiv.org/abs/2504.06738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edit Transfer: Learning Image Editing via Vision In-Context Relations](https://arxiv.org/abs/2503.13327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Adaptation of Deep Neural Networks for Semantic Segmentation in Space Applications](https://arxiv.org/abs/2504.15991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Machine Learning Approach for Yield Prediction in Chemical Reactions](https://arxiv.org/abs/2502.19976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient nanophotonic devices optimization using deep neural network trained with physics-based transfer learning (PBTL) methodology](https://arxiv.org/abs/2506.10418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient PINNs via Multi-Head Unimodular Regularization of the Solutions Space](https://doi.org/10.1038/s42005-025-02248-1) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Elderly Activity Recognition in the Wild: Results from the EAR Challenge](https://arxiv.org/abs/2503.07821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

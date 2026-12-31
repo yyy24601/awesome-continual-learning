@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Early Diagnosis and Severity Assessment of Weligama Coconut Leaf Wilt Disease and Coconut Caterpillar Infestation using Deep Learning-based Image Processing Techniques](https://doi.org/10.1109/access.2025.3537664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Prediction of Sepsis: Feature-Aligned Transfer Learning](https://arxiv.org/abs/2505.02889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EDIT: Enhancing Vision Transformers by Mitigating Attention Sink through an Encoder-Decoder Architecture](https://arxiv.org/abs/2504.06738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edit Transfer: Learning Image Editing via Vision In-Context Relations](https://arxiv.org/abs/2503.13327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective and Efficient Cross-City Traffic Knowledge Transfer: A Privacy-Preserving Perspective](https://arxiv.org/abs/2503.11963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Adaptation of Deep Neural Networks for Semantic Segmentation in Space Applications](https://arxiv.org/abs/2504.15991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Machine Learning Approach for Yield Prediction in Chemical Reactions](https://arxiv.org/abs/2502.19976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient nanophotonic devices optimization using deep neural network trained with physics-based transfer learning (PBTL) methodology](https://arxiv.org/abs/2506.10418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient PINNs via Multi-Head Unimodular Regularization of the Solutions Space](https://doi.org/10.1038/s42005-025-02248-1) | 2025 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Elderly Activity Recognition in the Wild: Results from the EAR Challenge](https://arxiv.org/abs/2503.07821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMD-Fuzzy: An Empirical Mode Decomposition Based Fuzzy Model for Cross-Stimulus Transfer Learning of SSVEP](https://arxiv.org/abs/2501.17475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence of Transfer Learning towards Specific Identification of Alzheimer&#x27;s Disease A Prospective Approach](https://doi.org/10.1109/ieeeconf64992.2025.10962879) | 2025 | AI-Driven Smart Healthcare for Society 5.0 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Empowering Agricultural Insights: RiceLeafBD -- A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique](https://arxiv.org/abs/2501.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [MMRL++: Parameter-Efficient and Interaction-Aware Representation Learning for Vision-Language Models](https://arxiv.org/abs/2505.10088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Compression using Progressive Channel Pruning](https://arxiv.org/abs/2507.04792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular-driven Foundation Model for Oncologic Pathology](https://arxiv.org/abs/2501.16652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MonoDINO-DETR: Depth-Enhanced Monocular 3D Object Detection Using a Vision Foundation Model](https://arxiv.org/abs/2502.00315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MRI-CORE: A Foundation Model for Magnetic Resonance Imaging](https://arxiv.org/abs/2506.12186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset](https://arxiv.org/abs/2503.13560) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-dataset and Transfer Learning Using Gene Expression Knowledge Graphs](https://arxiv.org/abs/2503.20400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-dataset synergistic in supervised learning to pre-label structural components in point clouds from shell construction scenes](https://arxiv.org/abs/2502.14721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Environment GLAMP: Approximate Message Passing for Transfer Learning with Applications to Lasso-based Estimators](https://arxiv.org/abs/2505.22594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-fidelity emulator for large-scale 21 cm lightcone images: a few-shot transfer learning approach with generative adversarial network](https://arxiv.org/abs/2502.04246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-level datasets training method in Physics-Informed Neural Networks](https://arxiv.org/abs/2504.21328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiMAE Meets Earth Observation: Pre-training Multi-modal Multi-task Masked Autoencoders for Earth Observation Tasks](https://arxiv.org/abs/2505.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal AI on Wound Images and Clinical Notes for Home Patient Referral](https://arxiv.org/abs/2501.13247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

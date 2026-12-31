@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Loop Decision-Focused Learning for User-Aware Cloud Orchestration under Uncertainty](https://arxiv.org/abs/2608.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering-Based Collective Anomaly Detection in IoT Systems: A Graph Neural Network Approach](https://doi.org/10.1109/access.2026.3760319) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clustering Node Attributed Networks with Graph Neural Networks and Self Learning](https://arxiv.org/abs/2606.13444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Dissecting flavor tagging with graph neural networks](https://arxiv.org/abs/2610.33757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distance-Aware Joint Spatio-Temporal Graph Contrastive Learning for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2605.24066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distance-Preserving Embeddings in Inhomogeneous Random Graphs](https://arxiv.org/abs/2607.10074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diversity Curves for Graph Representation Learning](https://arxiv.org/abs/2605.06466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DLS: Dual-Logic Graph Neural Networks with Chaos-Fuzzy Residuals for Robust Link Prediction](https://arxiv.org/abs/2611.22607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Better Volatility Forecasts Lead to Better Portfolios? Evidence from Graph Neural Networks](https://arxiv.org/abs/2605.19278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

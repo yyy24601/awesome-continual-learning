@@ -26,6 +26,7 @@
 | [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClustRecNet: A Novel End-to-End Deep Learning Framework for Clustering Algorithm Recommendation](https://doi.org/10.1109/access.2026.3697689) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Co-Evolving Acting and Forecasting for Language Agents](https://arxiv.org/abs/2610.20597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cognitive Difficulties in Elementary Mathematics: Task Analysis and Support in Grades 1–4](https://doi.org/10.4018/979-8-2600-1303-8.ch009) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention](https://arxiv.org/abs/2612.14070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMetaPNS: Continually Meta-learning Personalized Neural Surrogates for Cardiac Electrophysiology Simulations](https://arxiv.org/abs/2606.07488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comment on &quot;Modeling rapid language learning by distilling Bayesian priors into artificial neural networks&quot;](https://arxiv.org/abs/2608.12974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling](https://doi.org/10.1145/3776574.3831226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Inspired Continuous Learning of Internal Reasoning Processes: Learning How to Think for Adaptive AI Systems](https://arxiv.org/abs/2602.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Machine Collaboration on Generative Meta-Learning: Model and Algorithm](https://arxiv.org/abs/2607.00926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Robot Interaction via Meta-Learning Based Mode Recognition and Adaptive Control](https://arxiv.org/abs/2610.28761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

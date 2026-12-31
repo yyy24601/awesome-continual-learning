@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs](https://arxiv.org/abs/2609.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems](https://arxiv.org/abs/2603.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Per-Player Local Methods for Multiplayer Federated Learning: Exact Convergence via Increment Sharing](https://arxiv.org/abs/2611.08686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,7 +48,7 @@
 | [CST-PFL: Context-Adaptive Personalized Federated Learning](https://doi.org/10.1007/978-981-92-8230-2_12) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
 | [CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning](https://arxiv.org/abs/2609.35130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cumulative Utility Parity for Fair Federated Learning under Intermittent Client Participation](https://arxiv.org/abs/2602.13651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents](https://arxiv.org/abs/2612.42494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents](https://arxiv.org/abs/2612.42494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cybersecurity in Edge Computing: A Trust-Aware Federated Hybrid Intrusion Detection Framework](https://arxiv.org/abs/2609.39584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DART-FL: Burst-Aware Multitask Federated Learning under Dynamic Inference Demand at the Edge](https://arxiv.org/abs/2608.27713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARTIC: Decentralized Anonymous Reputation at Scale for Trustworthy Crowdsourcing](https://arxiv.org/abs/2605.18146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Enhanced Detective: A Dual-Stage Proactive Defense Against Internal Poisoning Attacks in Financial Fraud Detection Using Federated Learning](https://arxiv.org/abs/2610.17523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Cross-Problem Vehicle Routing via Federated Learning](https://arxiv.org/abs/2604.10652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Federated Learning Methods with Third-Order Optimization](https://arxiv.org/abs/2611.39291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Federated Quadruplet Learning: Stochastic Client Selection and Embedding Stability Analysis](https://arxiv.org/abs/2605.07888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](https://doi.org/10.1109/codit70676.2026.11630900) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

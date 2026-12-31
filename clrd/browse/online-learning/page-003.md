@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control](https://arxiv.org/abs/2609.23896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Batched NN 4D-Var: a performant hybrid model framework for the Integrated Forecasting System](https://arxiv.org/abs/2610.32582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes-Adaptive MDPs for Rollout Allocation to Enhance GRPO Training](https://arxiv.org/abs/2610.37429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian online learning in the one-pass regime: Frequentist validity and uncertainty quantification](https://arxiv.org/abs/2604.27442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Optimal Stopping: Invincible Prophets and Achievable Philosophers](https://arxiv.org/abs/2611.26829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Fast rates in Bayesian online learning with approximate posteriors](https://arxiv.org/abs/2608.25706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Training of Mixture-of-Experts for Time Series Forecasting via Expert Loss Integration](https://arxiv.org/abs/2605.10330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Weight Attention for Continual Learning](https://arxiv.org/abs/2608.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FBSDiff++: Improved Frequency Band Substitution of Diffusion Features for Efficient and Highly Controllable Text-Driven Image-to-Image Translation](https://arxiv.org/abs/2601.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

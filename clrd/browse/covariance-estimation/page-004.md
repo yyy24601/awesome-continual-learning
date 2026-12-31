@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Attitude Estimation with Quaternion Left-Invariant EKF and Noise Covariance Tuning](https://doi.org/10.1109/iccae64891.2025.10980574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Estimation and Inference with Categorical Data](https://arxiv.org/abs/2403.11954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust estimations from distribution structures: I. Mean](https://arxiv.org/abs/2403.12110) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust functional PCA for relative data](https://arxiv.org/abs/2412.19004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust high-dimensional Gaussian and bootstrap approximations for trimmed sample means](https://arxiv.org/abs/2410.22085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning for Covariance Estimation](https://arxiv.org/abs/2403.08662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shrinkage MMSE estimators of covariances beyond the zero-mean and stationary variance assumptions](https://arxiv.org/abs/2403.07104) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simple robust two-stage estimation and inference for generalized impulse responses and multi-horizon causality](https://arxiv.org/abs/2409.10820) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SoS Certifiability of Subgaussian Distributions and its Algorithmic Applications](https://arxiv.org/abs/2410.21194) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SoS Certificates for Sparse Singular Values and Their Applications: Robust Statistics, Subspace Distortion, and More](https://arxiv.org/abs/2412.21203) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stable Rank and Intrinsic Dimension of Real and Complex Matrices](https://arxiv.org/abs/2407.21594) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Matrix Learning under Arbitrary Entrywise Dependence and Estimation of Markov Transition Kernel](https://arxiv.org/abs/2401.02520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Quadratic Optimization Bias Of Large Covariance Matrices](https://arxiv.org/abs/2410.03053) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [With random regressors, least squares inference is robust to correlated errors with unknown correlation structure](https://arxiv.org/abs/2410.05567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Real-Time RGBD Odometry for Fused-State Navigation Systems](https://doi.org/10.1109/plans.2016.7479744) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter](https://doi.org/10.1109/tgrs.2022.3144658) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized tapered sample covariance matrix](https://arxiv.org/abs/2109.01353) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Functional Principal Component Analysis via Functional Pairwise Spatial Signs](https://arxiv.org/abs/2101.06415) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Kalman filters with unknown covariance of multiplicative noise](https://arxiv.org/abs/2110.08740) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Learning of Fixed-Structure Bayesian Networks in Nearly-Linear Time](https://arxiv.org/abs/2105.05555) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Mean Estimation in High Dimensions: An Outlier Fraction Agnostic and Efficient Algorithm](https://arxiv.org/abs/2102.08573) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale-wise Variance Minimization for Optimal Virtual Signals: An Approach for Redundant Gyroscopes](https://arxiv.org/abs/2106.15997) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiked Covariance Estimation from Modulo-Reduced Measurements](https://arxiv.org/abs/2110.01150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Downscaling to Chaotic Weather Regimes using Spatially Conditioned Gaussian Random Fields with Adaptive Covariance](https://arxiv.org/abs/2105.08188) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Channel Covariance Estimation from Limited Samples for Large Antenna Arrays](https://arxiv.org/abs/2110.03324) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test of Weak Separability for Spatially Stationary Functional Field](https://arxiv.org/abs/2111.03252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Atacama Cosmology Telescope: Detection of the Pairwise Kinematic Sunyaev-Zel&#x27;dovich Effect with SDSS DR15 Galaxies](https://doi.org/10.1103/physrevd.104.043502) | 2021 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [The Completion of Covariance Kernels](https://arxiv.org/abs/2107.07350) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

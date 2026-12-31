@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation](https://arxiv.org/abs/2611.27097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UF-AMA: A unified framework for cross-domain emotion recognition via adaptive multimodal alignment](https://arxiv.org/abs/2606.00170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ultrasound Vision-Language Alignment via Contrastive Learning](https://arxiv.org/abs/2605.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ultra: Unsupervised Cross-Task Optimization for Reliable Restoration Segmentation Collaboration under Adverse Weather](https://arxiv.org/abs/2608.16589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Continual Learning for 2D XRD Interpretation Using Simulated and Experimental Data](https://doi.org/10.5281/zenodo.25021637) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Uncertainty-Aware Multi-Source Retinal Fluid Segmentation in OCT](https://arxiv.org/abs/2607.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware open-set transfer diagnosis of rotating machinery via class-wise adaptive decision boundaries and enhanced target clustering](https://doi.org/10.1088/1361-6501/aec46b) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Understanding the differences in the impact of visual environment on the daytime and nighttime perceived safety: An interpretable machine learning approach based on street view images](https://doi.org/10.1177/23998083261522143) | 2026 | Environment and Planning B: Urban Analytics and City Science | — | — | Metadata verified | metadata_api |
+| [Underwater Source Detection and Classification for Signal-based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://doi.org/10.1109/avss69871.2026.11814749) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniDA3D: A Unified Domain-Adaptive Framework for Multi-View 3D Object Detection](https://arxiv.org/abs/2603.27995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniSync: Towards Generalizable and High-Fidelity Lip Synchronization for Challenging Scenarios](https://arxiv.org/abs/2603.03882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlabeled Cross-Center Automatic Analysis for TAAD: An Integrated Framework from Segmentation to Clinical Features](https://arxiv.org/abs/2603.26019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure](https://arxiv.org/abs/2601.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Adaptation from FDG to PSMA PET/CT for 3D Lesion Detection under Label Shift](https://doi.org/10.1109/isbi61048.2026.11515918) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Adaptation of 3D CT Foundation Models for 3D CBCT Segmentation](https://arxiv.org/abs/2608.27190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Adversarial Domain Adaptation for Uterine layer Segmentation: From Labeled Cine to Unlabeled Dynamic EPI MRI](https://arxiv.org/abs/2608.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Beyond Similarity: A Gradient-based Graph Method for Instruction Tuning Data Selection](https://arxiv.org/abs/2502.11062) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives](https://arxiv.org/abs/2511.08029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-level Unbalanced Optimal Transport for Partial Domain Adaptation](https://arxiv.org/abs/2506.08020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioBridge: Bridging Proteins and Language for Enhanced Biological Reasoning with LLMs](https://doi.org/10.1109/bibm66473.2025.11356714) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP](https://arxiv.org/abs/2506.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models](https://arxiv.org/abs/2505.05189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Black-Box Time-Series Domain Adaptation via Cross-Prompt Foundation Models](https://arxiv.org/abs/2510.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bluetooth Fingerprint Identification Under Domain Shift Through Transient Phase Derivative](https://arxiv.org/abs/2510.09940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boomda: Balanced Multi-objective Optimization for Multimodal Domain Adaptation](https://arxiv.org/abs/2511.08152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Cross-spectral Unsupervised Domain Adaptation for Thermal Semantic Segmentation](https://arxiv.org/abs/2505.06951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Self-Efficacy and Performance of Large Language Models via Verbal Efficacy Stimulations](https://arxiv.org/abs/2502.06669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BotTrans: A Multi-Source Graph Domain Adaptation Approach for Social Bot Detection](https://arxiv.org/abs/2506.13795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Box Pose and Shape Estimation and Domain Adaptation for Large-Scale Warehouse Automation](https://arxiv.org/abs/2507.00984) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain foundation model-guided source-selective domain adaptation for cross-subject EEG decoding](https://arxiv.org/abs/2507.21037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

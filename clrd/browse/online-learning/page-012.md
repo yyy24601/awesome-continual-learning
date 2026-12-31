@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Reinforcement Learning in Continuous Control with Successor Feature-Based Concurrent Composition](https://arxiv.org/abs/2303.13935) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multivariate Probabilistic CRPS Learning with an Application to Day-Ahead Electricity Prices](https://arxiv.org/abs/2303.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Near Optimal Memory-Regret Tradeoff for Online Learning](https://arxiv.org/abs/2303.01673) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural networks: from the perceptron to deep nets](https://arxiv.org/abs/2304.06636) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [New Guarantees for Learning Revenue Maximizing Menus of Lotteries and Two-Part Tariffs](https://arxiv.org/abs/2302.11700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-stationary Projection-free Online Learning with Dynamic and Adaptive Regret Guarantees](https://arxiv.org/abs/2305.11726) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NSLF-OL: Online Learning of Neural Surface Light Fields alongside Real-time Incremental 3D Reconstruction](https://arxiv.org/abs/2305.00282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

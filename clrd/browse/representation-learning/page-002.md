@@ -167,6 +167,7 @@
 | [Learning Robust and Task-Invariant Functional Representation from fMRI through Siamese Self-Supervised Learning](https://doi.org/10.1016/j.media.2026.104221) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MTS-LOF: Medical Time-Series Representation Learning via Occlusion-Invariant Features](https://doi.org/10.1109/jbhi.2024.3373439) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [NLGCL+: Naturally Existing Neighbour Layers Graph Contrastive Learning with Adaptive Sample Weighting for Multimodal Recommendation](https://doi.org/10.1145/3806231) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | metadata_api |
+| [Progressive Diffusion for Single Image Dehazing](https://doi.org/10.1007/s11063-026-11886-7) | 2026 | Neural Processing Letters | C | — | Metadata verified | metadata_api |
 | [Quasi-multimodal-based pathophysiological feature learning for retinal disease diagnosis](https://doi.org/10.1016/j.media.2025.103886) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RIHA: Report-Image Hierarchical Alignment for Radiology Report Generation](https://doi.org/10.1109/jbhi.2026.3670023) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SAFARI: A Self-Supervised Tumor-Agnostic Framework for Radiomics Representation Learning in Oncology Practice](https://doi.org/10.1145/3859479) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [A Cookbook of 3D Vision: Data, Learning Paradigms, and Application](https://arxiv.org/abs/2606.04291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements](https://arxiv.org/abs/2604.28173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ActiveFlowMark: Assessing Tor Anonymity under Active Bandwidth Watermarking](https://arxiv.org/abs/2605.05887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

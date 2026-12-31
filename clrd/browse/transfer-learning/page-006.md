@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Collaboration among Heterogeneous Models through Knowledge Transfer and Multi-Model Inference](https://doi.org/10.25781/kaust-ig2d8) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,7 +83,7 @@
 | [Language Models Can Benefit from Domain-Specific Inductive Biases](https://arxiv.org/abs/2611.03756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language-Pretraining-Induced Bias: A Strong Foundation for General Vision Tasks](https://arxiv.org/abs/2604.01833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LANTERN: LLM-Augmented Neurosymbolic Transfer with Experience-Gated Reasoning Networks](https://arxiv.org/abs/2605.05478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers](https://arxiv.org/abs/2612.43551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers](https://arxiv.org/abs/2612.43551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Large Language Models -- the Future of Fundamental Physics?](https://doi.org/10.21468/scipostphys.20.3.070) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search](https://arxiv.org/abs/2611.34634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent-Space Importance Weighting under Covariate Shift](https://arxiv.org/abs/2610.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,6 +184,7 @@
 | [MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning](https://arxiv.org/abs/2610.01352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-agnostic information transfer and fusion for classification with label noise](https://arxiv.org/abs/2604.25845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Driven GPR Inversion Network With Surrogate Forward Solver](https://doi.org/10.1109/jstars.2026.3738229) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MODERN APPROACHES TO PHYSICAL EDUCATION OF STUDENTS IN TECHNICAL FIELDS](https://doi.org/10.67034/2786-8354.2026.20.4.17) | 2026 | Реабілітаційні та фізкультурно-рекреаційні аспекти розвитку людини (Rehabilitation &amp; recreation) | — | — | Metadata verified | metadata_api |
 | [MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Task-Conditioned Mixture-of-Experts Transformers](https://arxiv.org/abs/2603.15265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MolGraphBench: A Benchmark of GNN Architectures for Molecular Regression Tasks](https://arxiv.org/abs/2602.20573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Multi-cancer detection using a computationally efficient CNN with transfer learning](https://doi.org/10.1080/03610918.2026.2680237) | 2026 | Communications in Statistics - Simulation and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Feature Riemannian Hypergraph for Online Test-Time Adaptation of Motor Imagery Brain-Computer Interface](https://arxiv.org/abs/2608.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Fidelity Gaussian Processes for Translational Modelling of Clinical Outcomes](https://arxiv.org/abs/2609.05007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi‐Fidelity Surrogates for Mechanics of Composites: From Co‐Kriging to Multi‐Fidelity Neural Networks](https://doi.org/10.1002/nme.70513) | 2026 | International Journal for Numerical Methods in Engineering | — | — | Metadata verified | metadata_api |
-| [Multi-Kernel Gated Decoder Adapters for Robust Multi-Task Thyroid Ultrasound under Cross-Center Shift](https://arxiv.org/abs/2603.08906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-label classification for multi-temporal, multi-spatial coral reef condition monitoring using vision foundation model with adapter learning](https://doi.org/10.1016/j.marpolbul.2025.119054) | 2026 | Marine Pollution Bulletin | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multilingual Detection of Alzheimer&#x27;s Disease from Speech: A Cross-Linguistic Transfer Learning Approach](https://arxiv.org/abs/2606.05545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-lingual Multi-institutional Electronic Health Record based Predictive Model](https://arxiv.org/abs/2604.00027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multilingual TinyStories: A Synthetic Combinatorial Corpus of Indic Children&#x27;s Stories for Training Small Language Models](https://arxiv.org/abs/2603.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

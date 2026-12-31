@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AR-WAM: efficient streaming world-action modeling for autonomous driving](https://arxiv.org/abs/2611.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Safe and Efficient Control Strategy for a Weakly Instrumented Wheeled Loader](https://arxiv.org/abs/2611.37602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Safety-Constrained Decision-Support Framework Based on DDQN for Shipboard Fire Damage Control](https://doi.org/10.3390/app162412580) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [A Safety-Constrained Reinforcement Learning Framework for Reliable Wireless Autonomy](https://doi.org/10.1109/wcnc65185.2026.11555209) | 2026 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Scalable Approach to Solving Simulation-Based Network Security Games](https://doi.org/10.32473/flairs.39.1.141465) | 2026 | The International FLAIRS Conference Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](https://arxiv.org/abs/2612.03065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](https://arxiv.org/abs/2601.07160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Self-Play Deep Reinforcement Learning Framework for Negotiation Agents](https://doi.org/10.1007/978-3-032-46902-1_42) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning](https://doi.org/10.1117/12.3097884) | 2026 | Multimodal Image Exploitation and Learning | — | — | Metadata verified | metadata_api |
+| [A Sparse Trigger Is Not a Small Update: What Failure-Gated Supervision Shows About Forgetting in Continual Agent Training, Why Its Bound Counts States Where the Evidence Points to Targets, and the Dose-Matched Controls That Would Credit the Gate](https://doi.org/10.5281/zenodo.25169645) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems](https://doi.org/10.1007/978-3-032-45236-8_34) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assume/Guarantee Contracts for the Compositional Multi-Agent Reinforcement Learning of Heterogeneous Teams](https://arxiv.org/abs/2611.19078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASTERISM: Do Multimodal LLMs Actually Look at All the Images?](https://arxiv.org/abs/2611.32316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASTRA: Automated Synthesis of agentic Trajectories and Reinforcement Arenas](https://arxiv.org/abs/2601.21558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AstRL: Analog and Mixed-Signal Circuit Synthesis with Deep Reinforcement Learning](https://arxiv.org/abs/2602.12402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning](https://arxiv.org/abs/2612.08702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents](https://arxiv.org/abs/2611.39550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +26,7 @@
 | [A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents](https://arxiv.org/abs/2601.12538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](https://arxiv.org/abs/2602.06052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning](https://arxiv.org/abs/2612.11873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of UAV Autonomous Obstacle Avoidance Algorithms](https://seriesofconference.com/index.php/SCJ/article/view/812) | 2026 | CPS Digital Library - Series of Conferences | — | — | Metadata verified | metadata_api |
 | [A Survey on Adaptive Traffic Signal Control: Methods, Simulation Platforms, and Emerging Frontiers](https://doi.org/10.5281/zenodo.25197487) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Survey on RLOps for Large Language Models](https://arxiv.org/abs/2611.23357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic Theory and Sequential Testing for Adaptive Bandits](https://arxiv.org/abs/2602.22768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](https://arxiv.org/abs/2612.06841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CarSimDRL: A high-fidelity deep reinforcement learning framework for four-motor electric vehicle track racing](https://doi.org/10.1177/09544070261513273) | 2026 | Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |
 | [Case-Guided Sequential Assay Planning in Drug Discovery](https://arxiv.org/abs/2601.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CausalGDP: Causality-Guided Diffusion Policies for Reinforcement Learning](https://arxiv.org/abs/2602.09207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality-Guided Interpretable Policy Transfer](https://doi.org/10.17632/xhz4dr2sxw) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
-| [Causally aware reinforcement learning agents for autonomous cyber defence](https://doi.org/10.1016/j.knosys.2024.112521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Reinforcement Learning for Generalizable Radio Resource Management in 6G](https://doi.org/10.1109/mcom.001.2500603) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | metadata_api |
-| [CaveAgent: Transforming LLMs into Stateful Runtime Operators](https://arxiv.org/abs/2601.01569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning](https://arxiv.org/abs/2602.21655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](https://arxiv.org/abs/2612.11346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs](https://arxiv.org/abs/2611.35990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Inverse Feature Attribution](https://arxiv.org/abs/2612.03657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified RGSL-Safe-GNN-PPO: Spectrally Certified Safe Deep Reinforcement Learning for Survivable Traffic Engineering in Programmable Networks](https://doi.org/10.5281/zenodo.25389511) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Certified Robustness for Deep Reinforcement Learning: A Survey](https://arxiv.org/abs/2612.40271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Certifying Hamilton-Jacobi Reachability Learned via Reinforcement Learning](https://arxiv.org/abs/2602.16475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

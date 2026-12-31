@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-Learning and Synthetic Data for Automated Pretraining and Finetuning](https://arxiv.org/abs/2506.12161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning assisted robust control of universal quantum gates with uncertainties](https://doi.org/10.1038/s41534-025-01034-9) | 2025 | npj Quantum Information | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning](https://arxiv.org/abs/2508.14285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning Based Few-Shot Graph-Level Anomaly Detection](https://arxiv.org/abs/2510.07847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning-based percussion transcription and $t\bar{a}la$ identification from low-resource audio](https://doi.org/10.1109/taslpro.2025.3581091) | 2025 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning Based Radio Frequency Fingerprinting for GNSS Spoofing Detection](https://arxiv.org/abs/2511.00491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning based Selective Fixed-filter Active Noise Control System with ResNet Classifier](https://arxiv.org/abs/2504.19173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [The Self-Learning Agent with a Progressive Neural Network Integrated Transformer](https://arxiv.org/abs/2504.02489) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Universal Personalizer: Few-Shot Dysarthric Speech Recognition via Meta-Learning](https://arxiv.org/abs/2509.15516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TLXML: Task-Level Explanation of Meta-Learning via Influence Functions](https://doi.org/10.1007/978-3-032-37664-0_22) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TMLC-Net: Transferable Meta Label Correction for Noisy Label Learning](https://arxiv.org/abs/2502.07721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ToMCAT: Theory-of-Mind for Cooperative Agents in Teams via Multiagent Diffusion Policies](https://arxiv.org/abs/2502.18438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Structure Learning Should Be A Research Priority for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2505.22467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Better Generalization in Few-Shot Learning through the Meta-Component Combination](https://arxiv.org/abs/2511.11632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

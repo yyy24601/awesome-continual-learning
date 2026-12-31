@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Indexing: the Beginning and the End](https://arxiv.org/abs/2607.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://arxiv.org/abs/2612.12325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information-aware structural compression for robust large-model channel prediction under packet loss](https://doi.org/10.3389/frcmn.2026.1980962) | 2026 | Frontiers in Communications and Networks | — | — | Metadata verified | metadata_api |
 | [Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control](https://arxiv.org/abs/2612.08855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -62,6 +63,7 @@
 | [More Interactions Make Communications More Efficient: A Directed Information Bottleneck Approach to Task-Oriented Communication](https://arxiv.org/abs/2610.16328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving Beyond More Views: Redundancy-Aware Ego-Exo Fusion for Proficiency Estimation](https://arxiv.org/abs/2608.25736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MS-AgentNet: A Novel Attention-Based Deep Learning Model and Multi-Source Health Indicator Selection for Efficient State-of-Health Estimation](https://doi.org/10.3390/batteries12120556) | 2026 | Batteries | — | — | Metadata verified | metadata_api |
+| [MS-CoAtFormer: A Hybrid CNN-Transformer with Cross-Spatial Multi-Scale Attention for Gastric Histopathological Image Classification](https://doi.org/10.18466/cbayarfbe.2003918) | 2026 | Celal Bayar Üniversitesi Fen Bilimleri Dergisi | — | — | Metadata verified | metadata_api |
 | [Multimodal Learning for Psychophysiological Insights in Physical Activity and Sports with Applications in Basketball](https://doi.org/10.5281/zenodo.24923347) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Multi-Perspective Feature Merging for Strip Steel Surface Defect Detection](https://doi.org/10.3390/ma19235217) | 2026 | Materials | — | — | Metadata verified | metadata_api |
 | [Multi-view Semantic-aware Resource Allocation for Edge AI](https://arxiv.org/abs/2610.34532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +179,7 @@
 | [Taming Visual Neglect: A Variational Information Bottleneck Framework for Adaptive Attention in Multimodal In-Context Learning](https://arxiv.org/abs/2608.23570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Sufficient Contraction: Source Selection for Machine Information Interfaces](https://arxiv.org/abs/2610.08884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms](https://arxiv.org/abs/2601.20131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal coding expands the bandwidth of GPCR-mediated neuromodulation](https://doi.org/10.1016/j.celrep.2026.118565) | 2026 | Cell Reports | — | — | Metadata verified | metadata_api |
 | [Temporal Rank in Recurrent Neural Networks](https://arxiv.org/abs/2611.24394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TGL-APT: Temporal Graph Learning with Graph Distillation for Efficient APT Investigation](https://arxiv.org/abs/2608.19750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Anatomy of the CTC Oracle Gap: Acoustic Exhaustion and Linguistic Recovery](https://arxiv.org/abs/2606.23306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Time-TK: A Multi-Offset Temporal Interaction Framework Combining Transformer and Kolmogorov-Arnold Networks for Time Series Forecasting](https://arxiv.org/abs/2602.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TOIB: Task-Oriented Orthogonalised Information Bottleneck for Distributed Semantic Communication](https://doi.org/10.1109/pimrc69400.2026.11711927) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ToLL: Topological Layout Learning with Asymmetric Cross-View Structural Distillation for 3D Scene Graph Generation Pretraining](https://arxiv.org/abs/2603.28178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks](https://doi.org/10.1109/icc59461.2026.11587786) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards A Unified Information Bottleneck Framework for Time Series Explanations](https://arxiv.org/abs/2608.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

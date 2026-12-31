@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FISGuard: Defending Against Membership Inference via Fixed Input Subspaces](https://arxiv.org/abs/2608.27836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fisher-Guided Progressive Parameter Selection for Adaptive Fine-Tuning](https://arxiv.org/abs/2606.10196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FishRoPE: Projective Rotary Position Embeddings for Omnidirectional Visual Perception](https://arxiv.org/abs/2604.10391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLeX: Fourier-based Low-rank EXpansion for multilingual transfer](https://arxiv.org/abs/2604.06253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlexMoRE: A Flexible Mixture of Rank-heterogeneous Experts for Efficient Federatedly-trained Large Language Models](https://arxiv.org/abs/2602.08818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowComposer: Composable Flows for Compositional Zero-Shot Learning](https://arxiv.org/abs/2603.16641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](https://arxiv.org/abs/2612.18687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fog Computing and Large Language Models: A vision for mutual beneficiaries](https://doi.org/10.1109/mc.2026.3708686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](https://arxiv.org/abs/2611.38479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,6 +133,7 @@
 | [How Scoring Choices Affect Model Comparisons in Cross-Lingual Legal Document Classification](https://arxiv.org/abs/2612.00615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Small Can You Go? A Controlled Study of LoRA Rank, Target Modules, and Quantization Trade-offs for Text-to-SQL on a 60M-Parameter Model](https://arxiv.org/abs/2607.25583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](https://arxiv.org/abs/2610.40325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human–LLM Collaboration: A Systematic Review of Application Domains, Enabling Technologies, and Future Directions](https://doi.org/10.3390/app0004761754) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding](https://arxiv.org/abs/2612.32047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hybrid Adaptive Tuning for Tiered Memory Systems](https://arxiv.org/abs/2604.12165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Diffusion Model for Breast Ultrasound Image Augmentation](https://doi.org/10.1109/isbi61048.2026.11515745) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LandslideFM: A Foundation Model Towards Unified Landslide Perception and Understanding](https://arxiv.org/abs/2611.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception](https://arxiv.org/abs/2610.39314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language-Oriented Semantic Modeling for Target Language Extraction](https://arxiv.org/abs/2611.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Laplacian-LoRA: Delaying Oversmoothing in Deep GCNs via Spectral Low-Rank Adaptation](https://arxiv.org/abs/2602.07278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LARC: Low-Rank Adaptive Residual Connections for Learning in Frozen Models](https://arxiv.org/abs/2609.40063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LARGE: A Locally Adaptive Regularization Approach for Estimating Gaussian Graphical Models](https://arxiv.org/abs/2601.09686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large language model for unified and accurate description of multidimensional nuclear properties](https://arxiv.org/abs/2605.29408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models: A Plain-Language Overview for Engineers](https://arxiv.org/abs/2610.34585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models for Low-Resource Languages: A Conceptual Framework for an Electronic Explanatory Dictionary of the Tajik Language](https://arxiv.org/abs/2608.04186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LatentDuet: Streaming Autoregressive Video with Edge Generation and Cloud Corrections](https://arxiv.org/abs/2612.02544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Residual Reasoning for Ranking in Generative Recommendation](https://doi.org/10.1145/3799682.3841103) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

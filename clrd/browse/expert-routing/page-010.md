@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum fate of the Choptuik naked singularity](https://doi.org/10.1103/75b7-wjrq) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control](https://arxiv.org/abs/2612.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuantWise v3: Activation Polarity Asymmetry, Non-256 Block Constraints, and Closed-Form Squared-ReLU GPTQ in Standard GGUF](https://doi.org/10.5281/zenodo.25645039) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [QueueRecall: Host-Side Issuance Frontiers for RoCE-Class GPU Fabrics](https://doi.org/10.1109/is71416.2026.11727279) | 2026 | IEEE 13th International Conference on Intelligent Systems (IS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Qwen3.5-Omni Technical Report](https://arxiv.org/abs/2604.15804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Qwen-Audio-3.0-ASR Technical Report](https://arxiv.org/abs/2609.07549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +203,4 @@
 | [Sieve: Dynamic Expert-Aware PIM Acceleration for Evolving Mixture-of-Experts Models](https://arxiv.org/abs/2605.11277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sieve-Gravity and the Regime-Flip Theorem: 40+ Tok/s 397B MoE Inference on Consumer Hardware](https://doi.org/10.83249/ktqw-mm96) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
 | [SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2607.20511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SimReg: Achieving Higher Performance in the Pretraining via Embedding Similarity Regularization](https://arxiv.org/abs/2605.08809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkillMemo: Expert-guided Skill Memory Framework for Compositional Embodied Manipulation](https://arxiv.org/abs/2608.05970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkillMoV: Mixture-of-View Routing with Prototype-Conditioned Gating for Unified Multi-View Proficiency Estimation](https://arxiv.org/abs/2606.17615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills](https://arxiv.org/abs/2607.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal Chemistry as a Proposed Foundational Framework: Chemical Information, Stochastic Kinetics, and Falsifiable Design Principles for Molecular Signalling](https://doi.org/10.26434/chemrxiv.15015174/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |

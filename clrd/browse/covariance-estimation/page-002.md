@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Finite-Sample Distribution Theory and Efficient Large-Scale Inference for Online Quantile Regression](https://arxiv.org/abs/2610.05869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finite-Sample Performance and Cluster-Robust Inference of the Adjusted Minimum Mean Squared Error Fixed-Effects Estimator](https://doi.org/10.51583/ijltemas.2026.151100187) | 2026 | International Journal of Latest Technology in Engineering Management &amp; Applied Science | — | — | Metadata verified | metadata_api |
+| [Finite-Sample Selected Covariance Spectra in Classical Shadows](https://arxiv.org/abs/2606.00527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finite-Smoothing Efficiency and Inference in Single-Index Models](https://arxiv.org/abs/2611.22384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fisher Scoring for Exact Matérn Covariance Estimation through Stable Smoothness Optimization](https://arxiv.org/abs/2601.11437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixed Effects Adaptive Robust Shrinkage Covariance (FE-ARSC): A New Covariance Estimator for Short Panel Data Models](https://doi.org/10.5281/zenodo.22702656) | 2026 | MAS Journal of Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark](https://arxiv.org/abs/2611.34959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling](https://arxiv.org/abs/2606.11110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluctuations of subgraph counts in exponential random graphs](https://arxiv.org/abs/2610.28078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,6 +159,7 @@
 | [Regularized covariance estimation from partially observed interferometric data](https://arxiv.org/abs/2606.19065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Renewable sparse tensor-on-tensor regression with modewise subspace correction](https://arxiv.org/abs/2612.39497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replicable Covariance Estimation under Relative Matrix Losses](https://doi.org/10.5281/zenodo.25617295) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Replication package for Sargent - Williams (2005)](https://doi.org/10.5281/zenodo.25744892) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Research on Improving Markowitz Portfolio Optimization](https://doi.org/10.54254/2754-1169/2026.38036) | 2026 | Advances in Economics Management and Political Sciences | — | — | Metadata verified | metadata_api |
 | [Resting-State EEG and WHOQOL-BREF Quality-of-Life Dataset: De-identified Recordings and Questionnaire Responses from 31 Adults (Version 2.0)](https://doi.org/10.6084/m9.figshare.34266555) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Riemannian Newton Methods with Statistical Inference](https://arxiv.org/abs/2611.00949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,7 +177,9 @@
 | [Sample rates for covariance estimation on the sphere](https://arxiv.org/abs/2612.37746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Scalable composite likelihood inference for directed probit networks](https://arxiv.org/abs/2611.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Statistical Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2608.30845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalar-on-function regression with conditional model specifications under spatial dependence](https://doi.org/10.1080/00949655.2026.2777883) | 2026 | Journal of Statistical Computation and Simulation | — | — | Metadata verified | metadata_api |
 | [Screening-Off Information and Conditional Risk in Portfolio Choice](https://arxiv.org/abs/2607.05320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Normalized Conditional Independence Testing for Time Series with Conditional Generators](https://arxiv.org/abs/2612.49051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Normalizing Denominators in Rational Covariance Estimators](https://arxiv.org/abs/2608.20223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shifting Efficient Frontiers in Contemporary Stock Markets: Evidence on the Time-Varying Mean–Variance Opportunity Set of the Indian Equity Market, 2005–2026](https://restitutionlawreview.co.uk/index.php/rlr/article/view/446) | 2026 | Restitution Law Review | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Statistical Inference on Gradient Flows](https://arxiv.org/abs/2606.01257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Tapers for Correlation-Based Localization in Ensemble Data Assimilation](https://arxiv.org/abs/2605.29922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Trajectory Influence Functions for LQR: Joint Sensitivity Through Dynamics and Noise Covariance](https://arxiv.org/abs/2603.21539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streaming robust covariance estimation and sequential outlier detection](https://arxiv.org/abs/2601.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Exposure and Subsequent Neighborhood Stability in Temporal Networks: Evidence and Limits of Generalizability](https://arxiv.org/abs/2610.40838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Covariate-Informed Empirical Orthogonal Functions for Spatio-Temporal Environmental Fields](https://arxiv.org/abs/2609.13850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Symmetric hybrid transformations for robust mean estimation under stratified systematic sampling](https://doi.org/10.3934/math.20261260) | 2026 | AIMS Mathematics | — | — | Metadata verified | metadata_api |
-| [Symmetry-Aware Convex Shrinkage for High-Dimensional Covariance Estimation](https://arxiv.org/abs/2605.17111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynthSentry: Detecting Synthetic Data Contamination in Language Model Training Data](https://arxiv.org/abs/2609.12353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Tensor Covariance Estimation via Kronecker-Structured Sparse Inverse Cholesky](https://arxiv.org/abs/2608.14887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tensor decomposed factor loadings for time-varying covariance estimation and counterfactual imputation](https://arxiv.org/abs/2612.16609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Testing the rank of the spot covariance matrix of a multidimensional Itô semi-martingale](https://arxiv.org/abs/2607.15945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

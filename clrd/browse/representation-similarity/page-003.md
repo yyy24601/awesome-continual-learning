@@ -43,6 +43,7 @@
 | [Erase at the Core: Representation Unlearning for Machine Unlearning](https://arxiv.org/abs/2602.05375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ES3D: Embedding Semantics into 3D Space for Component-Aware Editing](https://arxiv.org/abs/2608.15749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating the effects of NASA-TLX scale design characteristics on mental workload ratings](https://doi.org/10.1080/00140139.2026.2772599) | 2026 | Ergonomics | — | — | Metadata verified | metadata_api |
+| [Evaluating Transferability and Robustness of Self-Supervised CNN-JEPA Representations for Medical Imaging](https://doi.org/10.64898/2026.12.15.774420) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Evaluation Resolution Confounds Learning-Rule Comparisons in Model-Brain RSA of Early Visual Cortex](https://arxiv.org/abs/2608.12408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event Topology Classifiers at the Large Hadron Collider](https://doi.org/10.1016/j.physrep.2026.04.001) | 2026 | Physics Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Examining the Limits of Word2Vec with Toki Pona](https://doi.org/10.18653/v1/2026.scil-main.4) | 2026 | Proceedings of the Society for Computation in Linguistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Per-View Gaussian Predictions Enable Training-Free Distractor Filtering in Feed-Forward 3DGS](https://arxiv.org/abs/2608.26951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PestWeave: Linking Semantic Modeling and Evidence-Guided Text Modulation through Visual Prototypes for Fine-Grained Pest Learning](https://arxiv.org/abs/2611.30796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Inspired Proactive Channel Sampling for Data Down Scaling in Wireless AI Model Training](https://arxiv.org/abs/2612.08665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Pick, Don&#x27;t Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection](https://arxiv.org/abs/2611.36943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

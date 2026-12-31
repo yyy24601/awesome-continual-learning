@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using Weisfeiler-Leman Features for Algorithm Selection in Constraint Optimisation](https://arxiv.org/abs/2610.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validating Graph Neural Network Feature Attribution Through Local Perturbations: A Study on CoMoFeNiCu Decomposition Enthalpy](https://arxiv.org/abs/2611.18430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validation-Gated Multi-Agent Governance for Online Adaptation of Thermal-Hydraulic Surrogate Models under Operating-Regime Shift](https://arxiv.org/abs/2606.03321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable-aware representation, not relation typing, explains the performance of an event-graph model for ICU mortality prediction: temporal and external validation](https://arxiv.org/abs/2608.02663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable graph attention temporal dual network for electricity price forecasting and abnormal price-state warning](https://doi.org/10.1016/j.egyr.2026.110005) | 2026 | Energy Reports | — | — | Metadata verified | metadata_api |
 | [Variational Graph Neural Networks for Uncertainty Quantification in Inverse Problems](https://doi.org/10.1002/nme.70465) | 2026 | International Journal for Numerical Methods in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational Quantum Attention for Molecular Graph Learning](https://arxiv.org/abs/2610.04588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training](https://doi.org/10.1145/3394486.3403168) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geom-GCN: Geometric Graph Convolutional Networks](https://arxiv.org/abs/2002.05287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Based Neural Network Models with Multiple Self-Supervised Auxiliary Tasks](https://arxiv.org/abs/2011.07267) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Bert: Only Attention is Needed for Learning Graph Representations](https://arxiv.org/abs/2001.05140) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Contrastive Learning with Adaptive Augmentation](https://doi.org/10.1145/3442381.3449802) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

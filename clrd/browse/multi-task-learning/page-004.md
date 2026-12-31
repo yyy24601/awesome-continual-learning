@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Network Knowledge Prior Guided Learning for Data-Efficient Surface Defect Detection](https://arxiv.org/abs/2605.17780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuVolEx: Implicit Neural Features for Volume Exploration](https://arxiv.org/abs/2604.11172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-intrusive Body Composition Assessment from Full-body mmWave Scans](https://arxiv.org/abs/2605.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Numerically Consistent Non-Boussinesq Subgrid-scale Stress Model with Enhanced Convergence](https://doi.org/10.1088/1873-7005/ae7c2d) | 2026 | Fluid Dynamics Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Objective-Function Free Multi-Objective Optimization: Rate of Convergence and Performance of an Adagrad-like algorithm](https://doi.org/10.1007/s10589-026-00813-0) | 2026 | Computational Optimization and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [OCCAMS: A Multi-Task Learning-Based Investigation of the CMB Power Spectra](https://arxiv.org/abs/2610.40415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OccWAM: Occupancy World-Action Models with Joint Scene-to-Ego Flow Matching](https://arxiv.org/abs/2610.17688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniCamera: A Unified Framework for Multi-task Video Generation with Arbitrary Camera Control](https://arxiv.org/abs/2604.06010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [BoundarySeg:Boundary-Aware Multi-Task Learning for Semi-Supervised 3D Medical Image Segmentation with Limited Unlabeled Data](https://arxiv.org/abs/2505.09829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoundMatch: Boundary detection applied to semi-supervised segmentation](https://arxiv.org/abs/2503.23519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain Hematoma Marker Recognition Using Multitask Learning: SwinTransformer and Swin-Unet](https://arxiv.org/abs/2505.06185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Lifelong and Multi-Task Representation Learning via Algorithm and Complexity Measure](https://arxiv.org/abs/2511.01847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the gap in FER: addressing age bias in deep learning](https://arxiv.org/abs/2507.07638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BSL: A Unified and Generalizable Multitask Learning Platform for Virtual Drug Discovery from Design to Synthesis](https://arxiv.org/abs/2508.01195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Tailored Speech Recognizers for Japanese Speaking Assessment](https://arxiv.org/abs/2509.20655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrating Biophysical Models for Grape Phenology Prediction via Multi-Task Learning](https://arxiv.org/abs/2508.03898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Multitask Learning Enhance Model Explainability?](https://arxiv.org/abs/2508.06966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

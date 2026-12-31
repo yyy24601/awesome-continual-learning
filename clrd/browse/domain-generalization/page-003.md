@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,6 +153,7 @@
 | [Data and code for cross-domain generalization and decision reliability of AI-generated image detection in museum lacquerware images](https://doi.org/10.5281/zenodo.25004207) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Scaling Laws in Stereo Matching: From In-domain Fitting to Cross-domain Generalization](https://arxiv.org/abs/2610.38600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Federated Learning over Heterogeneous and Asymmetric Networks: Efficiency, Generalization, and Convergence](https://doi.org/10.25394/pgs.35241367) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
+| [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Decoupling Wavelet Sub-bands for Single Source Domain Generalization in Fundus Image Segmentation](https://arxiv.org/abs/2603.28463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepFense: A Unified, Modular, and Extensible Framework for Robust Deepfake Audio Detection](https://arxiv.org/abs/2604.08450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepInterestGR: Mining Deep Multi-Interest Using Multi-Modal LLMs for Generative Recommendation](https://arxiv.org/abs/2602.18907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DriveVA: Video Action Models are Zero-Shot Drivers](https://arxiv.org/abs/2604.04198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DSP-Reg: Domain-Sensitive Parameter Regularization for Robust Domain Generalization](https://arxiv.org/abs/2601.19394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation](https://arxiv.org/abs/2610.17730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-branch Graph Domain Adaptation for Cross-scenario Multi-modal Emotion Recognition](https://arxiv.org/abs/2603.26840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Clock Transformers: Positional Symmetry and Length-Generalizing Causal Carry Representations](https://doi.org/10.5281/zenodo.25470760) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing GANs with Contrastive Learning-Based Multistage Progressive Finetuning SNN and RL-Based External Optimization](https://arxiv.org/abs/2409.20340) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Battery-powered Embedded Systems](https://arxiv.org/abs/2411.17184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence of fractal structures in hadrons](https://doi.org/10.1140/epja/s10050-024-01313-7) | 2024 | The European Physical Journal A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining the Unexplained: Revealing Hidden Correlations for Better Interpretability](https://arxiv.org/abs/2412.01365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Astro Generative Network: A Variational Framework for Controlled Node Insertion in Incomplete Complex Networks](https://arxiv.org/abs/2605.09446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws](https://arxiv.org/abs/2604.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A study on a model for identifying abnormal behavior among college students based on social network graphs](https://doi.org/10.1117/12.3140803) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP ) | — | — | Metadata verified | metadata_api |
 | [A Surrogate Model for Variation-Aware Clock-Mesh Analysis and Design-Space Exploration using Graph Neural Networks](https://arxiv.org/abs/2611.01473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication](https://arxiv.org/abs/2604.25972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on GNN-based Link Prediction: Techniques, Applications, and Challenges](https://doi.org/10.1002/widm.70093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -201,6 +204,3 @@
 | [CITED: A Decision Boundary-Aware Signature for GNNs Towards Model Extraction Defense](https://arxiv.org/abs/2602.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://doi.org/10.1016/j.compchemeng.2026.109678) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Effective Multi-Domain Rumor Detection in Social Networks Using Domain-Gated Mixture-of-Experts](https://arxiv.org/abs/2602.21214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Optimal Sampling Rate Selection and Unbiased Classification for Precise Animal Activity Recognition](https://arxiv.org/abs/2604.00517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion](https://doi.org/10.15607/rss.2026.xxii.156) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward Resource-Efficient Collaboration of Large AI Models in Mobile Edge Networks](https://doi.org/10.1109/mnet.2025.3650049) | 2026 | IEEE Network | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Adaptive Continual Model Merging via Manifold-Aware Expert Evolution](https://arxiv.org/abs/2604.22464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Matrix Product Ansatz in Two Dimensions](https://doi.org/10.1088/1751-8121/aeb8d9) | 2026 | Journal of Physics A: Mathematical and Theoretical | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards a Statistical Understanding of Mixture-of-Experts](https://arxiv.org/abs/2609.03501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Continual Motion-Language Agents: LoRA Variants for Incremental Motion Understanding and Generation](https://arxiv.org/abs/2606.30266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Deployable Learned Receivers for Non-Terrestrial Networks](https://arxiv.org/abs/2611.37286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +187,7 @@
 | [Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding](https://arxiv.org/abs/2612.16465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ZeRO-Prefill: Zero Redundancy Overheads in MoE Prefill Serving](https://arxiv.org/abs/2605.02960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zeta: Dual Whitening for Matrix Optimization via Coordinate-Adaptive Preconditioning](https://arxiv.org/abs/2606.14187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zeta-zero gaps: under RH, a lower bound with exponent 0.990 for the mean miss, reduced to one open bound for a signed sum](https://doi.org/10.5281/zenodo.25341258) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Zeta-zero gaps: under RH, a lower bound with exponent 0.990 for the mean miss, reduced to one open bound for a signed sum](https://doi.org/10.5281/zenodo.25341258) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [ZIGGURAT: Wide Prefill, Narrow Decode for Long-Context Diffusion Language Models](https://doi.org/10.83249/st6h-g276) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
 | [ZipCCL: Efficient Lossless Data Compression of Communication Collectives for Accelerating LLM Training](https://doi.org/10.1145/3789240.3829204) | 2026 | Proceedings of the ACM SIGCOMM  Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoMa: Efficient Early-Fusion Pre-training with Mixture of Modality-Aware Experts](https://arxiv.org/abs/2407.21770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [OLMoE: Open Mixture-of-Experts Language Models](https://arxiv.org/abs/2409.02060) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Towards Efficient Mixture of Experts: A Holistic Study of Compression Techniques](https://arxiv.org/abs/2406.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Review of Sparse Expert Models in Deep Learning](https://arxiv.org/abs/2209.01667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Build a Robust QA System with Transformer-based Mixture of Experts](https://arxiv.org/abs/2204.09598) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Language Modeling with Sparse all-MLP](https://arxiv.org/abs/2203.06850) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HetuMoE: An Efficient Trillion-scale Mixture-of-Expert Distributed Training System](https://arxiv.org/abs/2203.14685) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

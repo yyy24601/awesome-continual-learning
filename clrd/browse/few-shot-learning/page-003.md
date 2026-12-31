@@ -158,6 +158,7 @@
 | [Adaptive Learning Strategies for AoA-Based Outdoor Localization: A Comprehensive Framework](https://arxiv.org/abs/2605.05055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats](https://doi.org/10.21203/rs.3.rs-11763568/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Adaptive Reservoir Computing for Multi-Scenario Chaotic System Forecasting](https://arxiv.org/abs/2605.28145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](https://arxiv.org/abs/2612.48575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2605.25799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Zero-Shot Open-Set Speech Deepfake Source Tracing](https://doi.org/10.21437/odyssey.2026-27) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets](https://doi.org/10.1109/pesgm58988.2026.11693090) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Beyond the Basics: Leveraging Large Language Model for Fine-Grained Medical Entity Recognition](https://arxiv.org/abs/2604.17214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews](https://doi.org/10.1080/23322039.2026.2778931) | 2026 | Cogent Economics &amp; Finance | — | — | Metadata verified | metadata_api |
 | [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BigCell: Generating Gigapixel Whole-Slide Images](https://arxiv.org/abs/2610.14261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

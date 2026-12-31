@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tri-Info: Generalizable, Interpretable Failure Prediction for VLA Models via Information Theory](https://arxiv.org/abs/2606.19998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TrustDG-BUS: Reliable Breast Ultrasound Lesion Segmentation with Source-Only Domain Generalization and Selective Deployment](https://doi.org/10.3390/diagnostics16244234) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
+| [TSPFN: A Temporal Tabular Foundation Model for Physiological Time Series Classification](https://arxiv.org/abs/2608.31013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Type-Aware Retrieval-Augmented Generation with Dependency Closure for Solver-Executable Industrial Optimization Modeling](https://arxiv.org/abs/2603.03180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UAM: A Dual-Stream Perspective on Forgetting in VLA Training](https://arxiv.org/abs/2605.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnderOneFacade: Worldwide Facade Semantic Segmentation Benchmark Dataset](https://arxiv.org/abs/2607.02018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Data Augmentation under Label Noise](https://arxiv.org/abs/2610.27701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine Condition Monitoring](https://arxiv.org/abs/2506.10097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGAR: A Unified Domain Generalization Framework for RF-Based Human Activity Recognition](https://arxiv.org/abs/2503.17667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DG-DETR: Toward Domain Generalized Detection Transformer](https://doi.org/10.1016/j.patrec.2025.11.023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGFamba: Learning Flow Factorized State Space for Visual Domain Generalization](https://arxiv.org/abs/2504.08019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

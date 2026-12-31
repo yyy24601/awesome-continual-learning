@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multitask Learning in Minimally Invasive Surgical Vision: A Review](https://doi.org/10.1016/j.media.2025.103480) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning of Active Fault-Tolerant Controller for Leg Failures in Quadruped robots](https://arxiv.org/abs/2402.08996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning Using Uncertainty to Weigh Losses for Heterogeneous Face Attribute Estimation](https://arxiv.org/abs/2403.00561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task learning via robust regularized clustering with non-convex group penalties](https://arxiv.org/abs/2404.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with LLMs for Implicit Sentiment Analysis: Data-level and Task-level Automatic Weight Learning](https://arxiv.org/abs/2412.09046) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Multi-Fidelity Learning of Properties for Energetic Materials](https://arxiv.org/abs/2408.14488) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Neural Networks for Pain Intensity Estimation using Electrocardiogram and Demographic Factors](https://doi.org/10.1007/978-3-031-37496-8_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Representation Learning for Mixed Integer Linear Programming](https://arxiv.org/abs/2412.14409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In Defense of the Unitary Scalarization for Deep Multi-Task Learning](https://arxiv.org/abs/2201.04122) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [InvPT: Inverted Pyramid Multi-task Transformer for Dense Scene Understanding](https://arxiv.org/abs/2203.07997) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Medusa: Universal Feature Learning via Attentional Multitasking](https://arxiv.org/abs/2204.05698) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mod-Squad: Designing Mixture of Experts As Modular Multi-Task Learners](https://arxiv.org/abs/2212.08066) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning as a Bargaining Game](https://arxiv.org/abs/2202.01017) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-Task Learning with Multi-Query Transformer for Dense Prediction](https://arxiv.org/abs/2205.14354) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Meta Learning: learn how to adapt to unseen tasks](https://arxiv.org/abs/2210.06989) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkillNet-NLU: A Sparsely Activated Model for General-Purpose Natural Language Understanding](https://arxiv.org/abs/2203.03312) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures](https://arxiv.org/abs/2612.17576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LimeTree: Linear-Memory Graph Neural Networks over Tree-Graphs for Resource-Efficient Language Modeling and Context Extrapolation](https://arxiv.org/abs/2611.30934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limit Analysis of Graph Neural Networks with Wireless Conflict Graphs](https://arxiv.org/abs/2606.03794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians](https://arxiv.org/abs/2609.37058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations](https://arxiv.org/abs/2611.39626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LINK: Lightweight and Inductive Node-to-Node Propagation Rule Learning for Traffic Kriging](https://arxiv.org/abs/2611.20521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Neural Networks With Dense Computational Graphs Are Not Universal Approximators](https://arxiv.org/abs/2602.07618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Posterior Estimation for Spatial Individual-Level Epidemic Models](https://arxiv.org/abs/2605.29180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuraLSP: A Neural Spectral Preconditioner for Accelerating PDE Solvers](https://arxiv.org/abs/2601.20174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Switch Optimization in Power Grids](https://arxiv.org/abs/2612.11860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroGRIP: Retrieval-Augmented Graph Refinement for Knowledge-Grounded EEG Seizure Diagnosis](https://arxiv.org/abs/2607.14314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroMambaLLM: Dynamic Graph Learning of fMRI Functional Connectivity in Autistic Brains Using Mamba and Language Model Reasoning](https://arxiv.org/abs/2602.13770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

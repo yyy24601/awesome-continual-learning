@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Vocabulary Language Model for Cross-Tokenizer Distillation](https://arxiv.org/abs/2609.33816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DuoCL: Dual-Path Online Continual Learning](https://arxiv.org/abs/2611.23598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamical Optimal Transport with $\mathfrak{so}(d)$-Invariance: From Theory to Computation](https://arxiv.org/abs/2607.16782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamical Unbalanced Optimal Transport: Duality, Reachability, and Computation](https://arxiv.org/abs/2611.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Delayed Tree Expansion For Improved Multi-Path Speculative Decoding](https://arxiv.org/abs/2602.16994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Generalized Gromov-Wasserstein Optimal Transport](https://arxiv.org/abs/2609.20008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Generalized Distributional Alignment Games for Unbiased Answer-Level Fine-Tuning](https://arxiv.org/abs/2605.02435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Fine-Tuning of Diffusion Models via Stochastic Control and FBSDEs](https://arxiv.org/abs/2607.22660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Hamiltonian gradient flow of contact type I: regularity of the fundamental solutions](https://arxiv.org/abs/2608.16846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Logarithmic Sobolev Inequality by the JKO Scheme](https://arxiv.org/abs/2601.16620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized specific entropy on Wiener space with application to Martingale Optimal Transport](https://arxiv.org/abs/2605.22445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Couplings via Majorization-Minimization](https://arxiv.org/abs/2612.10032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

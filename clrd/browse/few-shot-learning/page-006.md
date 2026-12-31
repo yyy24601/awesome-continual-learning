@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Can We Simplify Slide-level Fine-tuning of Pathology Foundation Models?](https://arxiv.org/abs/2502.20823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capturing Symmetry and Antisymmetry in Language Models through Symmetry-Aware Training Objectives](https://arxiv.org/abs/2504.16312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CC-Time: Cross-Model and Cross-Modality Time Series Forecasting](https://arxiv.org/abs/2508.12235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CEA-LIST at CheckThat! 2025: Evaluating LLMs as Detectors of Bias and Opinion in Text](https://arxiv.org/abs/2507.07539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CFReID: Continual Few-shot Person Re-Identification](https://arxiv.org/abs/2503.18469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chain-of-Trust: A Progressive Trust Evaluation Framework Enabled by Generative AI](https://doi.org/10.1109/mnet.2025.3582407) | 2025 | IEEE Network | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ClapperText: A Benchmark for Text Recognition in Low-Resource Archival Documents](https://arxiv.org/abs/2510.15557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clip4Retrofit: Enabling Real-Time Image Labeling on Edge Devices via Cross-Architecture CLIP Distillation](https://arxiv.org/abs/2505.18039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-SVD: Efficient and Interpretable Vision-Language Adaptation via Singular Values](https://arxiv.org/abs/2509.03740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code Refactoring with LLM: A Comprehensive Evaluation With Few-Shot Settings](https://arxiv.org/abs/2511.21788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code Summarization Beyond Function Level](https://arxiv.org/abs/2502.16704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Color as the Impetus: Transforming Few-Shot Learner](https://arxiv.org/abs/2507.22136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLoR-GAN: Continual Few-Shot Learning with Low-Rank Adaptation in Generative Adversarial Networks](https://arxiv.org/abs/2510.13869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Mechanistic Fine-tuning for In-context Learning](https://arxiv.org/abs/2505.14233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations](https://arxiv.org/abs/2511.22697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis](https://arxiv.org/abs/2501.13277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Medical Incident Causal Factors and Preventive Measures Generation Using Tag-based Example Selection in Few-shot Learning](https://doi.org/10.1109/bigdata66926.2025.11402504) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&amp;A Forums](https://arxiv.org/abs/2503.16513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MedSAGa: Few-shot Memory Efficient Medical Image Segmentation using Gradient Low-Rank Projection in SAM](https://doi.org/10.1109/isbi60581.2025.10980779) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Membership Inference Attacks fueled by Few-Short Learning to detect privacy leakage tackling data integrity](https://arxiv.org/abs/2503.09365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory Is All You Need: Testing How Model Memory Affects LLM Performance in Annotation Tasks](https://arxiv.org/abs/2503.04874) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory-Modular Classification: Learning to Generalize with Memory Replacement](https://arxiv.org/abs/2504.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaFruit Meets Foundation Models: Leveraging a Comprehensive Multi-Fruit Dataset for Advancing Agricultural Foundation Models](https://doi.org/10.1016/j.compag.2025.109908) | 2025 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning](https://arxiv.org/abs/2508.14285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MiMo-Audio: Audio Language Models are Few-Shot Learners](https://arxiv.org/abs/2512.23808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications](https://arxiv.org/abs/2504.06486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

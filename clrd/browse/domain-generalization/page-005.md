@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the Target Priors Before Image Translation: A Decoupled Training Paradigm for Cross-Modal Image Translation in Remote Sensing](https://arxiv.org/abs/2608.28517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Perturb Hidden Representations for Generalizable Deep Learning](https://arxiv.org/abs/2605.29525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Reason and Use Tools through Unsupervised Fine-Tuning in Task-Oriented Dialog Systems](https://arxiv.org/abs/2608.30426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Skills using Goal-Conditioned Bisimulation](https://arxiv.org/abs/2610.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,6 +30,7 @@
 | [Long-Horizon Manipulation via Trace-Conditioned VLA Planning](https://arxiv.org/abs/2604.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LookAnything: A Foundation Model for Holistic Gaze Following](https://arxiv.org/abs/2611.32351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Look at What Matters: Learning Lesion Prototypes from Severity Labels for Domain-Generalized Diabetic Retinopathy Grading](https://arxiv.org/abs/2611.33671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](https://arxiv.org/abs/2612.48787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRSA: Toward Generalizable Parameter-Efficient Fine-Tuning for Biomedical Downstream Tasks](https://arxiv.org/abs/2608.07749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adaptation of Geospatial Foundation Models for Wildfire Mapping Using Sentinel-2 Data](https://doi.org/10.1109/igarss60577.2026.11730554) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LRD-Net: A Lightweight Real-Centered Detection Network for Cross-Domain Face Forgery Detection](https://doi.org/10.1109/isdfs69419.2026.11458948) | 2026 | 14th International Symposium on Digital Forensics and Security (ISDFS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](https://arxiv.org/abs/2605.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation](https://arxiv.org/abs/2612.19192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [REFORM v1.0.0: trained plug-ins and fused maps](https://doi.org/10.5281/zenodo.25025614) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies](https://arxiv.org/abs/2611.00171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://arxiv.org/abs/2604.07884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReLeaf: Benchmarking Leaf Segmentation across Domains and Species](https://arxiv.org/abs/2605.03784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Aware Checkpoint Selection for Domain Generalization](https://arxiv.org/abs/2609.39934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

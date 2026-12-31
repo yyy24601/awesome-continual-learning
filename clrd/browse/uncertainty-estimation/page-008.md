@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MolGate-RT: Protocol and Empirical Audit of Conformal Prediction Under Asymmetric Shift and Class Imbalance in Computational Toxicology](https://doi.org/10.5281/zenodo.25637067) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Moment errors and data-driven balancing in conformal prediction](https://doi.org/10.5281/zenodo.25363315) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monte Carlo conformal prediction for quantifying uncertainty in radio galaxy classification under ambiguous ground truth](https://doi.org/10.1093/rasti/rzag033) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Monte Carlo Dropout Uncertainty and Entropy-Thresholded Selective Prediction for Architecture-Agnostic Brain Tumor MRI Triage](https://arxiv.org/abs/2607.16317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Probabilistic forecasting via post-processing prediction errors: In- or out-of-sample?](https://arxiv.org/abs/2608.10620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Interpolation of Sagittarius A&#42;&#x27;s Multi-Wavelength Light Curves Using Diffusion Models](https://doi.org/10.3847/1538-4357/ae2d15) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic kilonova prediction from gravitational wave inferred binary neutron star parameters](https://arxiv.org/abs/2608.20262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Low-Voltage Peak Load Forecasting with Time Series Foundation Models Evaluated on Application-Oriented Metrics](https://arxiv.org/abs/2607.01966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Monocular Biomechanical Reconstruction via Guided Flow Matching](https://arxiv.org/abs/2611.33809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Object Detection with Conformal Prediction](https://arxiv.org/abs/2605.07549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

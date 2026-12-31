@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-branch Graph Domain Adaptation for Cross-scenario Multi-modal Emotion Recognition](https://arxiv.org/abs/2603.26840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Clock Transformers: Positional Symmetry and Length-Generalizing Causal Carry Representations](https://doi.org/10.5281/zenodo.25470760) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Dual-Resolution Attention-Gated Deep Learning with Ordinal Regression for Diabetic Retinopathy Grading: A Quantified Assessment of Cross-Domain Generalization](https://arxiv.org/abs/2604.17341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Stream Cross-Anchor Correction Grounding Long-Form Captions and the Domain Limits of Object-Level Anchors](https://arxiv.org/abs/2608.12746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EagleVision: A Multi-Task Benchmark for Cross-Domain Perception in High-Speed Autonomous Racing](https://arxiv.org/abs/2604.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +136,7 @@
 | [Guess the Unified Model: How Much Can We Recover from Generated Images?](https://arxiv.org/abs/2605.25254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting](https://arxiv.org/abs/2604.12626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeartBeatAI: An Interpretable and Robust Deep Learning Framework for Multi-Label ECG Arrhythmia Detection](https://arxiv.org/abs/2605.24588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://arxiv.org/abs/2612.47860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hierarchical Domain Generalization](https://arxiv.org/abs/2607.16528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical learning of device noise from syndrome data](https://arxiv.org/abs/2612.24639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments](https://arxiv.org/abs/2611.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Learning domain-invariant features through channel-level sparsification for Out-Of Distribution Generalization](https://doi.org/10.1109/fasta70174.2026.11548810) | 2026 | 5th Conference on Fully Actuated System Theory and Applications (FASTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning PDE evolution laws from few trajectories with a decoupled neural operator](https://arxiv.org/abs/2612.06754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the Target Priors Before Image Translation: A Decoupled Training Paradigm for Cross-Modal Image Translation in Remote Sensing](https://arxiv.org/abs/2608.28517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Perturb Hidden Representations for Generalizable Deep Learning](https://arxiv.org/abs/2605.29525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

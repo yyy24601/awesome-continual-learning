@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WISERouter: LLM Routing with Workload Budget Constraint](https://arxiv.org/abs/2607.23765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Would Learning Help? Adaptive CRC-QC-LDPC Selection for Integrity in 5G-NR V2X](https://doi.org/10.1109/menacomm69507.2026.11532867) | 2026 | 6th Middle East and North Africa Communications Conference (MENACOMM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2606.31846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZeroGraph: Compositional Blockwise Training via Materialized Boundary Supervision](https://arxiv.org/abs/2611.02200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$Δ$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking](https://arxiv.org/abs/2612.08946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Biologically Interpretable Cognitive Architecture for Online Structuring of Episodic Memories into Cognitive Maps](https://arxiv.org/abs/2510.03286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Broader View of Thompson Sampling](https://arxiv.org/abs/2510.07208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Human-aligned Safe Reinforcement Learning for Highway On-Ramp Merging in Dense Traffic](https://arxiv.org/abs/2503.02624) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm](https://arxiv.org/abs/2511.08377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperdimensional Intelligent Sensing for Efficient Real-Time Audio Processing on Extreme Edge](https://arxiv.org/abs/2502.10718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperSeq: A Hyper-Adaptive Representation for Predictive Sequencing of States](https://arxiv.org/abs/2503.10254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicitly Normalized Online PCA: A Regularized Algorithm with Exact High-Dimensional Dynamics](https://arxiv.org/abs/2512.01231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Impossible Tuning and Lipschitz-Adaptive Universal Online Learning with Gradient Variations](https://arxiv.org/abs/2505.21095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Regret in Stochastic Decision-Theoretic Online Learning under Differential Privacy](https://arxiv.org/abs/2502.10997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

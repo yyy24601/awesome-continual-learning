@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Citation Recommendation using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2507.17603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CleverDistiller: Simple and Spatially Consistent Cross-modal Distillation](https://arxiv.org/abs/2503.09878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering Time-Evolving Networks Using the Spatio-Temporal Graph Laplacian](https://doi.org/10.1063/5.0228419) | 2025 | Chaos: An Interdisciplinary Journal of Nonlinear Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cognitive Neural Architecture Search Reveals Hierarchical Entailment](https://arxiv.org/abs/2502.11141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing and Integrating Different Notions of Representational Correspondence in Neural Systems](https://arxiv.org/abs/2509.21628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Dynamic in Static: Hybrid Visual Correspondence for Self-Supervised Video Object Segmentation](https://arxiv.org/abs/2404.13505) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgePruner: Poisoned Edge Pruning in Graph Contrastive Learning](https://doi.org/10.1109/satml59370.2024.00022) | 2024 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Effective Layer Pruning Through Similarity Metric Perspective](https://arxiv.org/abs/2405.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing GANs with Contrastive Learning-Based Multistage Progressive Finetuning SNN and RL-Based External Optimization](https://arxiv.org/abs/2409.20340) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Battery-powered Embedded Systems](https://arxiv.org/abs/2411.17184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProMeta: Few-shot PROTAC-targeted degradation prediction across E3 ligases](https://arxiv.org/abs/2609.09891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoAoA: Few-Shot Angle-of-Arrival Estimation using Prototypical Networks](https://arxiv.org/abs/2604.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoCAM: Interpretable Few-Shot Mask-Guided Prototypical Learning for Breast Lesion Classification in Ultrasound Imaging](https://arxiv.org/abs/2609.13340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoConNet: Prototypical Augmentation and Alignment for Open-Set Few-Shot Image Classification](https://doi.org/10.1016/j.displa.2026.103364) | 2026 | Displays | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -68,6 +70,7 @@
 | [Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition](https://arxiv.org/abs/2608.06467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TFB-Net: A Texture-Aware Few-Shot Bayesian Framework for Interpretable Malware Classification on MalNet](https://doi.org/10.31253/rubin.v5i1.5087) | 2026 | Rubinstein | — | — | Metadata verified | metadata_api |
 | [The APL Doesn&#x27;t Fall Far From The Tree: Unsupervised Artefact Prototype Learning in Histopathology](https://arxiv.org/abs/2611.08838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Append-Only Token: Forgetting-Free On-Device Class-Incremental Learning on a Frozen One-Byte Edge Codebook — the Reach, the Retention Wall, and the Floors It Cannot Cross](https://doi.org/10.5281/zenodo.25816838) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Blending Ratio Is Not Where the Performance Is: Diagnosing Prototype Blending for Few-Shot Adaptation of Vision-Language Models](https://arxiv.org/abs/2608.23634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Complex Magnetic Anatomy of a White Dwarf Chromosphere](https://doi.org/10.1093/mnras/stag2141) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [PTMs-TSCIL Pre-Trained Models Based Class-Incremental Learning](https://arxiv.org/abs/2503.07153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Query-aware Hub Prototype Learning for Few-Shot 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2512.08253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RefOnce: Distilling References into a Prototype Memory for Referring Camouflaged Object Detection](https://arxiv.org/abs/2511.20989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resistive memory-based zero-shot liquid state machine for multimodal event data learning](https://doi.org/10.1038/s43588-024-00751-z) | 2025 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Incomplete-Modality Alignment for Ophthalmic Disease Grading and Diagnosis via Labeled Optimal Transport](https://arxiv.org/abs/2507.04999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

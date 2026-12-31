@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HyperSeq: A Hyper-Adaptive Representation for Predictive Sequencing of States](https://arxiv.org/abs/2503.10254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicitly Normalized Online PCA: A Regularized Algorithm with Exact High-Dimensional Dynamics](https://arxiv.org/abs/2512.01231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Impossible Tuning and Lipschitz-Adaptive Universal Online Learning with Gradient Variations](https://arxiv.org/abs/2505.21095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Regret in Stochastic Decision-Theoretic Online Learning under Differential Privacy](https://arxiv.org/abs/2502.10997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Vehicle Maneuver Prediction using Game Theoretic Priors](https://arxiv.org/abs/2509.21873) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incremental Data-Driven Policy Synthesis via Game Abstractions](https://arxiv.org/abs/2511.11545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In Defense of Defensive Forecasting](https://arxiv.org/abs/2506.11848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Riccati-ZORO: An efficient algorithm for heuristic online optimization of internal feedback laws in robust and stochastic model predictive control](https://arxiv.org/abs/2511.10473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Manifold Learning for Stackelberg Games with Neural Flow Representations](https://arxiv.org/abs/2502.05498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Online Learning](https://doi.org/10.1561/2400000054) | 2025 | Foundations and Trends® in Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Risk-Averse Learning with Varying Risk Levels](https://arxiv.org/abs/2512.22986) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RL-Guided MPC for Autonomous Greenhouse Control](https://arxiv.org/abs/2506.13278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Segmented Analog Broadcast Design to Accelerate Wireless Federated Learning](https://arxiv.org/abs/2510.02701) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Steady-State-Aware Model Predictive Control for Systems with Limited Computational Resources and External Disturbances](https://arxiv.org/abs/2502.12348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

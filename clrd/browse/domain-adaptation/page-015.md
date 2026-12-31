@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Review of Single-Source Deep Unsupervised Visual Domain Adaptation](https://arxiv.org/abs/2009.00155) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Sample Selection Approach for Universal Domain Adaptation](https://arxiv.org/abs/2001.05071) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto-Encoding for Shared Cross Domain Feature Representation and Image-to-Image Translation](https://arxiv.org/abs/2006.11404) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Batch-level Experience Replay with Review for Continual Learning](https://arxiv.org/abs/2007.05683) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bi-Dimensional Feature Alignment for Cross-Domain Object Detection](https://arxiv.org/abs/2011.07205) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [BoMuDANet: Unsupervised Adaptation for Visual Scene Understanding in Unstructured Driving Environments](https://arxiv.org/abs/2010.03523) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bridging the Theoretical Bound and Deep Algorithms for Open Set Domain Adaptation](https://arxiv.org/abs/2006.13022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Training of Balanced Random Forests for Open Set Domain Adaptation](https://arxiv.org/abs/2002.03642) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Unsupervised Domain Adaptation for Medical Image Diagnosis](https://doi.org/10.1109/tip.2020.3006377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contradictory Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cross-Domain Medical Image Translation by Shared Latent Gaussian Mixture Model](https://arxiv.org/abs/2007.07230) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](https://arxiv.org/abs/2003.08264) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Co-Training with Task Decomposition for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Deep Domain Adaptive Object Detection: a Survey](https://arxiv.org/abs/2002.06797) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differential Treatment for Stuff and Things: A Simple Unsupervised Domain Adaptation Method for Semantic Segmentation](https://arxiv.org/abs/2003.08040) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Adversarial Variational Domain Adaptation](https://arxiv.org/abs/1909.11651) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Applied Intelligence 2022](https://link.springer.com/article/10.1007/s10489-022-03805-9) | Unknown | Unknown | — | — | Candidate | — |
 | [Applied Intelligence 2023](https://link.springer.com/article/10.1007/s10489-023-04731-0) | Unknown | Unknown | — | — | Candidate | — |
-| [A review of single-source unsupervised domain adaptation](https://arxiv.org/abs/1901.05335) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 06 Dec 2020](https://arxiv.org/abs/2012.03358) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 Jun 2019](https://arxiv.org/abs/1906.04053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 May 2019](https://arxiv.org/abs/1905.04094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 Oct 2018](https://arxiv.org/abs/1810.04472) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 Sep 2018](https://arxiv.org/abs/1809.03625) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Arxiv 11 Aug 2023](https://arxiv.org/abs/2308.05988) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 11 Jun 2019](https://arxiv.org/abs/1906.04338) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 12 Jun 2019](https://arxiv.org/abs/1906.05199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 13 Apr 2019](https://arxiv.org/abs/1904.06490) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 13 Dec 2018](https://arxiv.org/abs/1812.05313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 13 Sep 2019](https://arxiv.org/abs/1909.05288) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 14 Mar 2020](https://arxiv.org/abs/2003.06650) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

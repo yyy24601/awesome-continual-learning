@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparse Directed Network Recovery From Multivariate Count Time Series](https://arxiv.org/abs/2610.39236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparsifying Stochasticity, Not Capacity: Partial Stochasticity via Deep Weight Factorization of Prior Scales](https://arxiv.org/abs/2610.09886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Sensory Networks](https://arxiv.org/abs/2611.10359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Finite-Batch Particle Mean-Field Variational Inference Beyond Strong Convexity](https://arxiv.org/abs/2608.11486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Sequential and Parallel Coordinate Ascent Variational Inference](https://arxiv.org/abs/2603.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +100,7 @@
 | [When good fits give misleading forecasts in sequential inverse elasticity](https://arxiv.org/abs/2612.05329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Has a Bayesian Neural Network Sampled Enough? Adaptive Inference Time with Statistical Guarantees](https://arxiv.org/abs/2610.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Is the Truth When AI Agents Disagree? Dependence-Aware Belief Propagation for Unsupervised Truth Discovery (Extended Version)](https://arxiv.org/abs/2611.04805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole-brain modeling of dynamic causal circuits in human cognition using amortized variational inference](https://doi.org/10.1038/s41467-026-79293-z) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [Width Can Connect Posterior Means Without Connecting Bayesian Predictions](https://arxiv.org/abs/2611.40572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width Improves Posterior Sampling in Bayesian Neural Networks](https://arxiv.org/abs/2611.38578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width-Robust Learnability in Mean-Field Bayesian Neural Networks](https://arxiv.org/abs/2607.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Course Project Report: Comparing MCMC and Variational Inference for Bayesian Probabilistic Matrix Factorization on the MovieLens Dataset](https://arxiv.org/abs/2506.09928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ctrl-VI: Controllable Video Synthesis via Variational Inference](https://arxiv.org/abs/2510.07670) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Seasonal Climate Predictions via Variational Inference and Transformers](https://doi.org/10.1038/s41612-026-01320-z) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Debiasing Reward Models by Representation Learning with Guarantees](https://arxiv.org/abs/2510.23751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Active Learning for Lung Disease Severity Classification from Chest X-rays: Learning with Less Data in the Presence of Class Imbalance](https://arxiv.org/abs/2508.21263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Bayesian segmentation for colon polyps: Well-calibrated predictions in medical imaging](https://doi.org/10.1016/j.bspc.2024.107383) | 2025 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

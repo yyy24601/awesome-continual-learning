@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DGFamba: Learning Flow Factorized State Space for Visual Domain Generalization](https://arxiv.org/abs/2504.08019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSSA: Domain generalization with structural and stylistic augmentation for retinal vessel segmentation](https://arxiv.org/abs/2501.03466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnostic Performance of Universal-Learning Ultrasound AI Across Multiple Organs and Tasks: the UUSIC25 Challenge](https://arxiv.org/abs/2512.17279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Generalizable Governing Equations for Graph Dynamical Systems with Interpretable Neural Networks](https://arxiv.org/abs/2508.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Kling-Avatar: Grounding Multimodal Instructions for Cascaded Long-Duration Avatar Animation Synthesis](https://arxiv.org/abs/2509.09595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language-Driven Dual Style Mixing for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2505.07219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Languages Still Left Behind: Toward a Better Multilingual Machine Translation Benchmark](https://arxiv.org/abs/2508.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Model Meets Constraint Propagation](https://arxiv.org/abs/2505.24012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models Meet Stance Detection: A Survey of Tasks, Methods, Applications, Challenges and Future Directions](https://arxiv.org/abs/2505.08464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Domain Modeling Improves Robustness to Geographic Shifts](https://arxiv.org/abs/2503.02036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Domain Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.00067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

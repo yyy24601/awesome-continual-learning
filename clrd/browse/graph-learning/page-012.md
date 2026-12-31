@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Predicting In Vitro Fertilization Implantation via Graph Neural Networks and Child Drawing Development Optimization](https://doi.org/10.14500/aro.12976) | 2026 | ARO-The Scientific Journal of Koya University | — | — | Metadata verified | metadata_api |
+| [Predicting Sparse Observables in Parameterized Unsteady Flows Using Coarse-Mesh Graph Neural Networks](https://arxiv.org/abs/2610.37986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Spatiotemporal Mobile Sensing-Based PM2.5 Concentrations Using Low-Rank Adapted Spatially Attentive Graph Neural Network](https://arxiv.org/abs/2609.04693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting The Cop Number Using Machine Learning](https://arxiv.org/abs/2602.16600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Transmembrane Protein Topology from 3D Structure](https://arxiv.org/abs/2609.30446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive Models for Fraud Detection in Mobile Financial Services: Approaches, Effectiveness, and Implementation Challenges in Emerging Markets](https://doi.org/10.33422/fba.v5i2.1166) | 2026 | Future of Business Administration | — | — | Metadata verified | metadata_api |
@@ -128,6 +131,7 @@
 | [Repurposing Unified Topological Signatures for Graph Representation Learning](https://arxiv.org/abs/2609.17061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research data and reproducibility materials for stoichiometric null-space auxiliary supervision for crystal formation energy prediction](https://doi.org/10.5281/zenodo.25220653) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Research on a technological topic evolution perception framework based on temporal graph representation learning](https://doi.org/10.1016/j.ipm.2026.105355) | 2026 | Information Processing &amp; Management | — | — | Metadata verified | metadata_api |
+| [Research on knowledge graph-based course resource recommendation algorithms](https://doi.org/10.1117/12.3140692) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP) | — | — | Metadata verified | metadata_api |
 | [Reservoir-Based Graph Convolutional Networks](https://doi.org/10.1109/tpami.2026.3670423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Community Prototypes Under-Reject Held-Out Malware Families in FCG-MFD](https://arxiv.org/abs/2609.24980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilience Enhancement of Distribution Grids Through a Three-Stage Framework for Scheduling Mobile Energy Storage Systems](https://arxiv.org/abs/2609.30606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [SBM With Multiple Samples: Improved Spectral Recovery](https://arxiv.org/abs/2606.24141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaffold: Support Graph Theory Based Sparsification for Graph Neural Networks](https://arxiv.org/abs/2609.31466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ScaGNN: a Graph Neural Network for Multiple Scattering Simulations](https://arxiv.org/abs/2609.37509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalability of Graph Neural Network Policies in Wireless Communication Networks](https://arxiv.org/abs/2609.06066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable and Efficient Joint Spiking Embedding Predictive Architecture for Large-Scale Dynamic Graphs](https://arxiv.org/abs/2607.18412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable and Reliable State-Aware Inference of High-Impact N-k Contingencies](https://arxiv.org/abs/2602.09461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Dielectric Tensor Predictions for Inorganic Materials using Equivariant Graph Neural Networks](https://arxiv.org/abs/2601.04755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

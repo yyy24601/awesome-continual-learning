@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DocFinQA: A Long-Context Financial Reasoning Dataset](https://arxiv.org/abs/2401.06915) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do We Need Domain-Specific Embedding Models? An Empirical Investigation](https://arxiv.org/abs/2409.18511) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dólares or Dollars? Unraveling the Bilingual Prowess of Financial LLMs Between Spanish and English](https://arxiv.org/abs/2402.07405) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EconLogicQA: A Question-Answering Benchmark for Evaluating Large Language Models in Economic Sequential Reasoning](https://arxiv.org/abs/2405.07938) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EditWorld: Simulating World Dynamics for Instruction-Following Image Editing](https://arxiv.org/abs/2405.14785) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Minimization for Participatory Federated Learning in IoT Analyzed via Game Theory](https://doi.org/10.1109/icaiic60209.2024.10463513) | 2024 | International Conference on Artificial Intelligence in Information and Communication (ICAIIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FDLoRA: Personalized Federated Learning of Large Language Model via Dual LoRA Tuning](https://arxiv.org/abs/2406.07925) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedBiOT: LLM Local Fine-tuning in Federated Learning without Full Model](https://arxiv.org/abs/2406.17706) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FeDeRA:Efficient Fine-tuning of Language Models in Federated Learning Leveraging Weight Decomposition](https://arxiv.org/abs/2404.18848) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Data-Efficient Instruction Tuning for Large Language Models](https://arxiv.org/abs/2410.10926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated LoRA with Sparse Communication](https://arxiv.org/abs/2406.05233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [A Contract Theory based Incentive Mechanism for Federated Learning](https://arxiv.org/abs/2108.05568) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A distillation-based approach integrating continual learning and federated learning for pervasive services](https://arxiv.org/abs/2109.04197) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Field Guide to Federated Optimization](https://arxiv.org/abs/2107.06917) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Graph Federated Architecture with Privacy Preserving Learning](https://arxiv.org/abs/2104.13215) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A New Look and Convergence Rate of Federated Multi-Task Learning with Laplacian Regularization](https://arxiv.org/abs/2102.07148) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Federated Learning and its Applications for Accelerating Industrial Internet of Things](https://arxiv.org/abs/2104.10501) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AsySQN: Faster Vertical Federated Learning Algorithms with Better Computation Resource Utilization](https://doi.org/10.1145/3447548.3467169) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Vertical Federated Learning Framework for Graph Convolutional Network](https://arxiv.org/abs/2106.11593) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Framework for Gradient Leakage](https://arxiv.org/abs/2111.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bornon: Bengali Image Captioning with Transformer-based Deep learning approach](https://arxiv.org/abs/2109.05218) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging between Cognitive Processing Signals and Linguistic Features via a Unified Attentional Network](https://arxiv.org/abs/2112.08831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discriminability-oriented feature enhancement and structured compression for patterned wafer optical nondestructive inspection](https://doi.org/10.1080/10589759.2026.2775621) | 2026 | Nondestructive Testing And Evaluation | — | — | Metadata verified | metadata_api |
 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularizer](https://arxiv.org/abs/2612.41405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Displacement Preserving Relational Distillation for Robust Medical Segmentation](https://arxiv.org/abs/2607.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation](https://arxiv.org/abs/2610.36445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation](https://arxiv.org/abs/2612.24351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals](https://arxiv.org/abs/2611.00671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FSKD: Monocular Forest Structure Inference via LiDAR-to-RGBI Knowledge Distillation](https://arxiv.org/abs/2604.01766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

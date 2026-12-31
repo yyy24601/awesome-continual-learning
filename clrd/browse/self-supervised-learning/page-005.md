@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Breaking Structural Isolation: Scalable Graph Clustering via Community-Aware Sampling and Structural Entropy](https://doi.org/10.14778/3836663.3836704) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Breaking the Modality Barrier: Multimodal Fusion With Missing Modalities for Cybersickness Prediction](https://arxiv.org/abs/2611.07386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients](https://arxiv.org/abs/2603.03007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs](https://arxiv.org/abs/2611.35067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Catalog-to-Real Gap: Scalable Product Recognition via Multi-Stage Contrastive Learning](https://arxiv.org/abs/2607.09888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the EHR Divide: Asymmetric Contrastive Learning for Cross-National Medical Representation Transfer](https://arxiv.org/abs/2610.04946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building a User Foundation Model for the Open Web](https://doi.org/10.1145/3773078.3831931) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bypassing Direct Reconstruction: Speech Detection from MEG via Large-Scale Audio Retrieval](https://arxiv.org/abs/2605.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CA-GCL: Cross-Anatomy Global-Local Contrastive Learning for Robust 3D Medical Image Understanding](https://arxiv.org/abs/2605.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAKE: Real-time Action Detection via Motion Distillation and Background-aware Contrastive Learning](https://arxiv.org/abs/2603.23988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,6 +121,7 @@
 | [Context-Aware Functional Modeling for Android Third-Party Library Detection](https://arxiv.org/abs/2609.31409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Discrepancy-Aware Contrastive Learning for Robust Medical Time Series Diagnosis in Small-Sample Scenarios](https://arxiv.org/abs/2601.07548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextualizing Biological Language Models across Modalities via Logit-Space Contrastive Alignment](https://arxiv.org/abs/2606.18703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks](https://arxiv.org/abs/2612.48396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ContraFM-S2O: Flow Matching-Based One-step SAR-to-Optical Image Translation Model with Contrastive Learning](https://arxiv.org/abs/2609.31378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ContraLog: Log File Anomaly Detection with Contrastive Learning and Masked Language Modeling](https://arxiv.org/abs/2602.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Adversarial Training for Robust Graph Neural Networks under Label Poisoning](https://arxiv.org/abs/2610.24685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Cross-species representation learning aligns mouse and human neural dynamics and tracks clinical drug efficacy](https://arxiv.org/abs/2610.11222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Subject EEG Emotion Recognition Based on Temporal Asynchronous Alignment Contrastive Learning](https://arxiv.org/abs/2605.22379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Subject Generalization for EEG Decoding: A Survey of Deep Learning Methods](https://doi.org/10.1088/2516-1091/ae65f0) | 2026 | Progress in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Subject Generalization in Decoding Perceived Speech from Non-Invasive Brain Recordings](https://arxiv.org/abs/2608.22420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-subject Muscle Fatigue Detection via Adversarial and Supervised Contrastive Learning with Inception-Attention Network](https://doi.org/10.1109/icarm69740.2026.11774675) | 2026 | International Conference on Advanced Robotics and Mechatronics (ICARM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Temperature Defect Identification in Atomistic Simulations via Multi-Level Domain Alignment](https://arxiv.org/abs/2608.22074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Temporal Attention Fusion (CTAF) for Multimodal Physiological Signals in Self-Supervised Learning](https://arxiv.org/abs/2602.02784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering](https://arxiv.org/abs/2612.32852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping](https://arxiv.org/abs/2603.01576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSG-BERT: A Contrastive Signed Graph Diffusion Network with DNABERT Sequence Embeddings for Predicting Crop Gene-Phenotype Associations](https://arxiv.org/abs/2612.44193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSI-CLIP++: A Scalable Channel Foundation Model for Wireless Communication via CIR-CSI Consistency](https://arxiv.org/abs/2606.25714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSI-MAE: A Masked Autoencoder-based Channel Foundation Model](https://arxiv.org/abs/2601.03789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound](https://arxiv.org/abs/2612.42631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curia-2: Scaling Self-Supervised Learning for Radiology Foundation Models](https://arxiv.org/abs/2604.01987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

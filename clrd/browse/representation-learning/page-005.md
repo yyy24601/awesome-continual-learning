@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](https://arxiv.org/abs/2611.15610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive latent representation learning with denoising score matching](https://arxiv.org/abs/2611.18469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Privacy Enhancements in Industrial Internet of Things](https://arxiv.org/abs/2602.00515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors](https://doi.org/10.1103/tsc6-gn3r) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization](https://arxiv.org/abs/2612.23883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
@@ -102,6 +108,7 @@
 | [Detecting Diffusion-generated Images via Dynamic Assembly Forests](https://arxiv.org/abs/2604.09106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Developing a foundation model for high-resolution remote sensing data of the Netherlands](https://arxiv.org/abs/2605.10184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development of a portable gas sensor array device with BCIFormer for infection severity grading of wheat common bunt](https://doi.org/10.3389/fpls.2026.1973656) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
+| [Diabetic Retinopathy (DR) Detection Using Deep Learning](https://doi.org/10.64388/ire1727509) | 2026 | Iconic Research and Engineering Journals | — | — | Metadata verified | metadata_api |
 | [DiabHGCN-CC: Multimodal Relational Graph Representation Learning and GMM-Based Participant Stratification for Cross-Sectional Classification of HbA1c-Defined Prediabetes](https://doi.org/10.51244/ijrsi.2026.1311000278) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiaResFormer: An Explainable Hybrid TabResNet–FT-Transformer Framework for Type 2 Diabetes Detection Across Diverse Female Populations](https://doi.org/10.3390/diagnostics16244218) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
@@ -181,6 +188,7 @@
 | [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Dual-Prompt CLIP with Hybrid Visual Encoders for Occluded Person Re-Identification](https://arxiv.org/abs/2605.19527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dual stream spatiotemporal feature learning framework for neurological disease severity level classification using fMRI data](https://doi.org/10.1007/s40747-026-02527-6) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](https://arxiv.org/abs/2611.35395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies](https://arxiv.org/abs/2612.35065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics](https://doi.org/10.5281/zenodo.19451890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EchoACE: Action-Centric Embodied Echocardiography Foundation Model](https://arxiv.org/abs/2611.38584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EchoSR: Efficient Context Harnessing for Lightweight Image Super-Resolution](https://doi.org/10.1016/j.inffus.2026.104471) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Edge AI for Real-Time Industrial Defect Detection](https://doi.org/10.48175/ijarsct-41636) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
-| [Edge-Aware Curvature Modeling for Graph Understanding in Large Language Models](https://arxiv.org/abs/2606.06073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation](https://arxiv.org/abs/2603.18739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge-Local and Qubit-Efficient Quantum Graph Learning for the NISQ Era](https://arxiv.org/abs/2602.16018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Editorial Note: IRN2Vec: A representation learning model for road network intersections by integrating geospatial attributes and travel behaviors](https://doi.org/10.1371/journal.pone.0364476) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
-| [EEGDancer: Dynamic Emotion Latent Space Masked Modeling with Reinforcement Learning for EEG Continuous Emotion Prediction](https://arxiv.org/abs/2606.05855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Biological Representation Learning by Masking Gene Expression](https://arxiv.org/abs/2605.31562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

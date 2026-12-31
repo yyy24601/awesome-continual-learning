@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MBTI: A Multi-Branch Efficient Fine-Tuning Framework for Hyperspectral Image Classification with Foundation Models](https://doi.org/10.1109/tgrs.2026.3745409) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P4Q: Learning to Prompt for Quantization in Low-Bit CLIP](https://doi.org/10.1145/3822594) | 2026 | ACM Transactions on Multimedia Computing Communications and Applications | B | — | Metadata verified | metadata_api |
 | [Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders](https://doi.org/10.1109/ijcnn69854.2026.11729932) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -31,6 +32,7 @@
 | [ModernBERTurk: A Long-Context Turkish Language Model for High-Performance Question Answering Without Industrial-Scale Compute](https://doi.org/10.1145/3861337) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | metadata_api |
 | [NCERTQABench: A Large-Scale Bilingual Question Answering Dataset Grounded in Indian School Curriculum with Fine-Tuned Language Model Evaluation](https://doi.org/10.1145/3874842) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | metadata_api |
 | [Normality-Preserving Continual Industrial Anomaly Detection via Orthogonal LoRA Banks](https://doi.org/10.1016/j.neucom.2026.135021) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification](https://doi.org/10.1109/jbhi.2026.3768612) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [PriorNet: Prior-Guided Engagement Estimation from Face Video](https://doi.org/10.1007/s00138-026-01918-6) | 2026 | Machine Vision and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge](https://doi.org/10.1109/jiot.2026.3725593) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Change VQA in Remote Sensing with Structured and Native Multimodal Qwen Models](https://doi.org/10.1109/lgrs.2026.3726756) | 2026 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Bayesian Latent Space Models for Graphs Are Misspecified: Toward Robust Inference via Generalized Posteriors](https://arxiv.org/abs/2605.18927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Low-Rank Posteriors for Scalable Membership Inference](https://arxiv.org/abs/2611.10455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge](https://arxiv.org/abs/2612.28163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Behaviorally Effective LoRA Writes Are Sparse and Structured](https://arxiv.org/abs/2609.01374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behavioral Reprogramming of Open-Weights Models: Cognitive Plasticity and Alignment Bounds](https://arxiv.org/abs/2608.13069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

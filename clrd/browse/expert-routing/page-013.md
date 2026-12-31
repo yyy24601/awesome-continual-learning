@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Efficient Mixture of Experts: A Holistic Study of Compression Techniques](https://arxiv.org/abs/2406.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Review of Sparse Expert Models in Deep Learning](https://arxiv.org/abs/2209.01667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Build a Robust QA System with Transformer-based Mixture of Experts](https://arxiv.org/abs/2204.09598) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Language Modeling with Sparse all-MLP](https://arxiv.org/abs/2203.06850) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HetuMoE: An Efficient Trillion-scale Mixture-of-Expert Distributed Training System](https://arxiv.org/abs/2203.14685) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Mixture of Experts](https://arxiv.org/abs/2206.02107) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [MegaBlocks: Efficient Sparse Training with Mixture-of-Experts](https://arxiv.org/abs/2211.15841) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Experts for Biomedical Question Answering](https://arxiv.org/abs/2204.07469) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

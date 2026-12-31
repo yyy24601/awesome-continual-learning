@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Lifelong and Multi-Task Representation Learning via Algorithm and Complexity Measure](https://arxiv.org/abs/2511.01847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the gap in FER: addressing age bias in deep learning](https://arxiv.org/abs/2507.07638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BSL: A Unified and Generalizable Multitask Learning Platform for Virtual Drug Discovery from Design to Synthesis](https://arxiv.org/abs/2508.01195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Tailored Speech Recognizers for Japanese Speaking Assessment](https://arxiv.org/abs/2509.20655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating Biophysical Models for Grape Phenology Prediction via Multi-Task Learning](https://arxiv.org/abs/2508.03898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Multitask Learning Enhance Model Explainability?](https://arxiv.org/abs/2508.06966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catheter Detection and Segmentation in X-ray Images via Multi-task Learning](https://arxiv.org/abs/2503.02717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal-Inspired Multitask Learning for Video-Based Human Pose Estimation](https://arxiv.org/abs/2501.14356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterization of Transfer Using Multi-task Learning Curves](https://arxiv.org/abs/2512.24866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Learning Beyond Limits: Multitask Learning and Synthetic Data for Low-Resource Canonical Morpheme Segmentation](https://arxiv.org/abs/2505.16800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Composable Chains-of-Thought](https://arxiv.org/abs/2505.22635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Coupled System Dynamics under Incomplete Physical Constraints and Missing Data](https://arxiv.org/abs/2512.23761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Joint Graphical Model with Computational Efficiency, Dynamic Regularization, and Adaptation](https://doi.org/10.1109/tsp.2026.3739576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Projection-Aware 360-Degree Image Rectification via Dual-Projection Fusion](https://arxiv.org/abs/2512.00911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Collaborate Over Graphs: A Selective Federated Multi-Task Learning Approach](https://arxiv.org/abs/2506.10102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation](https://arxiv.org/abs/2508.05186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning with Preserving for Continual Multitask Learning](https://arxiv.org/abs/2511.11676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Large Language Models for enzymatic reaction prediction and characterization](https://arxiv.org/abs/2505.05616) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

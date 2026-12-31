@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Label Learning With Irregularly Present Labels](https://arxiv.org/abs/2410.14380) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Adaptive Optimization for Effective Sentiment Analysis Fine-Tuning on Large Language Models](https://arxiv.org/abs/2408.11856) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic technology impact analysis: A multi-task learning approach to patent citation prediction](https://arxiv.org/abs/2411.09184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECRC: Emotion-Causality Recognition in Korean Conversation for GCN](https://arxiv.org/abs/2403.10764) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEGMamba: Bidirectional State Space Model with Mixture of Experts for EEG Multi-task Classification](https://arxiv.org/abs/2407.20254) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Effective Weight-Ensembling Mixture of Experts for Multi-Task Model Merging](https://arxiv.org/abs/2410.21804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Data Labeling and Optimal Device Scheduling in HWNs Using Clustered Federated Semi-Supervised Learning](https://arxiv.org/abs/2412.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Low-Resolution Face Recognition via Bridge Distillation](https://arxiv.org/abs/2409.11786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-domain Text Recognition Deep Neural Network Parameterization with Residual Adapters](https://arxiv.org/abs/2401.00971) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Multi-task learning for molecular electronic structure approaching coupled-cluster accuracy](https://arxiv.org/abs/2405.12229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning for Real-time Autonomous Driving Leveraging Task-adaptive Attention Generator](https://arxiv.org/abs/2403.03468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for Routing Problem with Cross-Problem Zero-Shot Generalization](https://arxiv.org/abs/2402.16891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask Learning in Minimally Invasive Surgical Vision: A Review](https://doi.org/10.1016/j.media.2025.103480) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning of Active Fault-Tolerant Controller for Leg Failures in Quadruped robots](https://arxiv.org/abs/2402.08996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning Using Uncertainty to Weigh Losses for Heterogeneous Face Attribute Estimation](https://arxiv.org/abs/2403.00561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task learning via robust regularized clustering with non-convex group penalties](https://arxiv.org/abs/2404.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with LLMs for Implicit Sentiment Analysis: Data-level and Task-level Automatic Weight Learning](https://arxiv.org/abs/2412.09046) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

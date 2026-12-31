@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One Stone, Three Birds: Self-adaptive Optimal Transport for Multi-VLM Selection, Adaptation, and Ensembling](https://arxiv.org/abs/2606.08126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-third Hölder stability of optimal transport maps from log-concave sources](https://arxiv.org/abs/2611.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Vector or Many? Clustered Optimal-Transport Steering under Quantization](https://arxiv.org/abs/2610.40055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Foliated Optimal Transport](https://arxiv.org/abs/2610.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Model-Based Clustering With Entropic Optimal Transport](https://arxiv.org/abs/2605.03240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Pairwise Independent and Strongly Correlated Random Variables](https://arxiv.org/abs/2611.20365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Rational Inattention with Arbitrary Choice Sets](https://arxiv.org/abs/2603.15548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +36,7 @@
 | [Optimal couplings from a sample](https://doi.org/10.5281/zenodo.25774023) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Optimal Couplings of Levy Processes in the Class of Immersion Couplings](https://arxiv.org/abs/2606.24290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Cramér-type moderate deviation principles, optimal transport and weak dependence](https://arxiv.org/abs/2612.02925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal fillings and the $Γ$-limit of light structures](https://arxiv.org/abs/2612.48733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimality of the BCC lattice among 3D lattice quantizers](https://arxiv.org/abs/2610.39705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimality of the free quantum evolution: the general case with nodes](https://arxiv.org/abs/2607.09643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimally Bridging Semantics and Data: Generative Semantic Communication via Schrödinger Bridge](https://arxiv.org/abs/2604.17802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size](https://arxiv.org/abs/2609.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proof of a Moser--Trudinger--Onofri inequality for submanifolds using optimal transport](https://arxiv.org/abs/2612.41813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoEEG: Structured Prototype Alignment for EEG Visual Decoding](https://arxiv.org/abs/2610.33065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing](https://doi.org/10.21872/annual2026_15962) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
-| [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://doi.org/10.1145/3767308.3836534) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pseudo-control pairing confounds single-cell perturbation model evaluation](https://doi.org/10.21203/rs.3.rs-12049737/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Pseudo Label NCF for Sparse OHC Recommendation: Dual Representation Learning and the Separability Accuracy Trade off](https://arxiv.org/abs/2603.24750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems](https://arxiv.org/abs/2610.13989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

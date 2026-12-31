@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HMSN: Hyperbolic Self-Supervised Learning by Clustering with Ideal Prototypes](https://arxiv.org/abs/2305.10926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Images in Language Space: Exploring the Suitability of Large Language Models for Vision &amp; Language Tasks](https://arxiv.org/abs/2305.13782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction](https://arxiv.org/abs/2302.02055) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Few-Shot Inductive Learning on Temporal Knowledge Graphs using Confidence-Augmented Reinforcement Learning](https://arxiv.org/abs/2304.00613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Extraction from Documents: Question Answering vs Token Classification in real-world setups](https://arxiv.org/abs/2304.10994) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instance-Conditioned GAN Data Augmentation for Representation Learning](https://arxiv.org/abs/2303.09677) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Graph Learning and Model Fitting in Laplacian Regularized Stratified Models](https://arxiv.org/abs/2305.02573) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge-augmented Few-shot Visual Relation Detection](https://arxiv.org/abs/2303.05342) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language Models are Few-shot Learners for Prognostic Prediction](https://arxiv.org/abs/2302.12692) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning More Discriminative Local Descriptors for Few-shot Learning](https://arxiv.org/abs/2305.08721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to detect an animal sound from five examples](https://doi.org/10.1016/j.ecoinf.2023.102258) | 2023 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Learn with Indispensable Connections](https://arxiv.org/abs/2304.02862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

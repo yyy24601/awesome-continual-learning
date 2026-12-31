@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](https://arxiv.org/abs/2611.22666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VTaMo: Video-Text Alignment Model for Sign Language Translation](https://arxiv.org/abs/2607.09126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VTV-FM: Flow Matching through Variational Terminal-Velocity Closure](https://arxiv.org/abs/2610.00785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs](https://arxiv.org/abs/2612.00534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wall-to-wall heat transport by stochastic velocity fields](https://arxiv.org/abs/2611.41078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving](https://arxiv.org/abs/2609.30436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WarmPrior: Straightening Flow-Matching Policies with Temporal Priors](https://arxiv.org/abs/2605.13959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WASD: Wasserstein-based Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2610.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI-Ultrasound Learning](https://arxiv.org/abs/2610.04601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein-2 gradient flows and the geometry of entropy production in classical and quantum stochastic thermodynamics](https://doi.org/10.1103/t5yf-qr2h) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging](https://arxiv.org/abs/2605.05161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Barycenter Convexity Detects Hilbertian Geometry](https://arxiv.org/abs/2606.28213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein-Barycenter Parts for Robust Visual Retrieval](https://arxiv.org/abs/2612.37547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,6 +37,7 @@
 | [Wasserstein Target Diagram for Model Evaluation](https://arxiv.org/abs/2611.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wavelet Flow Matching for Multi-Scale Physics Emulation](https://arxiv.org/abs/2605.16573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wavelet-Fusion Diffusion Model for Multimodal Brain MRI Synthesis with Modality and Metadata Conditioning](https://doi.org/10.1162/imag.a.1458) | 2026 | Imaging Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Weighted Entropic Optimal Transport: iterative learning algorithm for data quality scoring](https://arxiv.org/abs/2612.47394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted persistence intensity regression](https://arxiv.org/abs/2609.01387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration](https://arxiv.org/abs/2611.17902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeNLEX: Weakly Supervised Natural Language Explanations for Multilabel Chest X-ray Classification](https://arxiv.org/abs/2603.18752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

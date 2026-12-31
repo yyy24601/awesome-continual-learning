@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HyperParallel-MoE: Multi-Core Interleaved Scheduling for Fast MoE Training on Ascend NPUs](https://arxiv.org/abs/2605.23764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperparameter Scaling Laws Across MoE Sparsity](https://arxiv.org/abs/2609.08690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperparameter Transfer with Mixture-of-Expert Layers](https://arxiv.org/abs/2601.20205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Idemcore Proof-of-Training: Bit-Identical LLM Training across GPU Vendors, with Live Cross-Vendor Mid-Training Checkpoint Handoff](https://doi.org/10.5281/zenodo.25773215) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Identification and Estimation under Multiple Versions of Treatment: Mixture-of-Experts Approach](https://arxiv.org/abs/2601.00287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identification of piecewise affine systems via deep mixture of experts](https://doi.org/10.1016/j.apm.2026.117082) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | metadata_api |
 | [Identity-Preserving Text-to-Video Generation via Agentic Enhancement and Semantic Repair](https://doi.org/10.1145/3767308.3837688) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [iLENS: Interpretable LLM-Guided Mixture-of-Experts for Neuroimaging Survival Analysis](https://arxiv.org/abs/2607.08778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Mathematical Analysis of Vision–Language Model Expert Routing and Selective Verification for Autonomous Driving Visual Question Answering](https://doi.org/10.3390/math14234509) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Mathematical Foundations for Peer-to-Peer Lattice Computation](https://arxiv.org/abs/2605.22832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAVEN-T: Reinforced Heterogeneous Distillation for Real-Time Multi-Agent Trajectory Prediction](https://arxiv.org/abs/2604.10169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MawForge: Memory-Bounded Expert Materialization for Local Mixture-of-Experts Inference](https://arxiv.org/abs/2607.09686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MBGR: Multi-Business Prediction for Generative Recommendation at Meituan](https://arxiv.org/abs/2604.02684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://doi.org/10.1145/3774904.3792495) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MD-Face: MoE-Enhanced Label-Free Disentangled Representation for Interactive Facial Attribute Editing](https://arxiv.org/abs/2604.20317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx](https://arxiv.org/abs/2612.44181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

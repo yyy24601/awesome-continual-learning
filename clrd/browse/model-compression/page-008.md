@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sharp Approximation Rates for Neural Networks with Affine Latent Parameterizations](https://arxiv.org/abs/2608.31157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHarP: Saliency-based Pruning of Agent Harnesses](https://arxiv.org/abs/2610.04178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation](https://arxiv.org/abs/2611.28502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Short Data, Long Context: Distilling Positional Knowledge in Transformers](https://arxiv.org/abs/2604.06070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](https://arxiv.org/abs/2612.02368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation](https://arxiv.org/abs/2607.13124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shuffled OPSD: When Semantic Consistency Hurts On-Policy Self-Distillation?](https://arxiv.org/abs/2611.04958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Ultra-Lightweight 3D Medical Image Segmentation via Knowledge Distillation in Label-Scarce Domains](https://arxiv.org/abs/2611.10033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Continual Learning for 2D XRD Interpretation Using Simulated and Experimental Data](https://doi.org/10.5281/zenodo.25021637) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models](https://arxiv.org/abs/2603.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNCERTAINTY AWARE LIGHTWEIGHT NEURAL ARCHITECTURES FOR RELIABLE BIOMEDICAL IMAGE AND MULTIMODAL SIGNAL CLASSIFICATION](https://doi.org/10.30574/ijsra.2026.21.3.2152) | 2026 | International Journal of Science and Research Archive | — | — | Metadata verified | metadata_api |
-| [Uncertainty-Aware Trajectory Forecasting from Imperfect Tracking](https://arxiv.org/abs/2608.30899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Guided Inference-Time Depth Adaptation for Transformer-Based Visual Tracking](https://arxiv.org/abs/2602.16160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncovering a Winning Lottery Ticket with Continuously Relaxed Bernoulli Gates](https://arxiv.org/abs/2603.08914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

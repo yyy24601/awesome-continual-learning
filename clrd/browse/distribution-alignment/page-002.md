@@ -137,6 +137,7 @@
 | [A Geometric Theory of Cosmological Structure via Entropic Curvature in Wasserstein Space](https://arxiv.org/abs/2604.00593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Geometric Theory of Fermion-to-Qubit Encodings](https://arxiv.org/abs/2607.14883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aggregating Visual Information with Optimal Transport for VideoLM Token Compression](https://arxiv.org/abs/2608.20473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A graph neural network-based fault prediction model for on-board PHM systems in trains](https://doi.org/10.1117/12.3140721) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP ) | — | — | Metadata verified | metadata_api |
 | [A hybrid multi-skip CNN–Transformer framework with CORAL-based domain adaptation for cross-domain and multi-source fault diagnosis with industrial validation](https://doi.org/10.1038/s41598-026-77132-1) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [AI-Augmented Density-Driven Optimal Control (D2OC) for Decentralized Environmental Mapping](https://arxiv.org/abs/2601.21126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AirVT-15k: A Query-Diverse UAV Video-Text Dataset and Query-Adaptive Evidence Alignment Network for Retrieval](https://arxiv.org/abs/2611.30339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,6 +195,7 @@
 | [A new Geometric Setting for the Analysis of Partial Differential Equations](https://arxiv.org/abs/2608.18137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An exact and fast solution of the inverse Regularized Optimal Transport problem](https://arxiv.org/abs/2609.01278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An example of an optimal transport map on a sphere](https://arxiv.org/abs/2608.15021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An intelligent geographic feature recognition system based on the fusion of remote sensing images and synthetic data](https://doi.org/10.1117/12.3140413) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP) | — | — | Metadata verified | metadata_api |
 | [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://doi.org/10.1109/aim65483.2026.11658248) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Annealed Sinkhorn with Momentum: Certified Unregularized Optimal Transport in Linear Memory](https://arxiv.org/abs/2609.33814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)](https://arxiv.org/abs/2612.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [A Note on the NP-Hardness on Quadratic Optimization over Doubly Stochastic Matrices and the Gromov-Wasserstein Problem](https://arxiv.org/abs/2611.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Another Look at Log-PCA for Probability Measures: A Dynamical Formulation and Statistical Convergence](https://arxiv.org/abs/2606.17196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Unbalanced Optimal Transport Framework for AI-Based Surgical Planning in Rhinoplasty: Development and Proof-of-Concept Study](https://doi.org/10.2196/107274) | 2026 | JMIR AI | — | — | Metadata verified | metadata_api |
-| [anyakrakusuma: A Python Library for Entropic Schrödinger Bridges on Idealized Geometries](https://arxiv.org/abs/2607.18184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation](https://arxiv.org/abs/2610.42031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

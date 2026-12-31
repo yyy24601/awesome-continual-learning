@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Pseudo Marginal Methods for Jet Reconstruction in Particle Physics](https://arxiv.org/abs/2406.03242) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2410.08222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Stochastic Gradient Descent for Deep Neural Networks](https://arxiv.org/abs/2404.06549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VENI, VINDy, VICI: a generative reduced-order modeling framework with uncertainty quantification](https://arxiv.org/abs/2405.20905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VICatMix: variational Bayesian clustering and variable selection for discrete biomedical data](https://arxiv.org/abs/2406.16227) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video Generation with Learned Action Prior](https://arxiv.org/abs/2406.14436) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

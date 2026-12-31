@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flexible and Scalable Bayesian Modelling of Spatio-Temporal Hawkes Processes](https://arxiv.org/abs/2603.28556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Transformed Implicit Processes for Function-Space Variational Inference](https://arxiv.org/abs/2606.01954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks](https://arxiv.org/abs/2612.32597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Aleatoric to Epistemic: Exploring Uncertainty Quantification Techniques in Artificial Intelligence](https://doi.org/10.63336/eureka.63) | 2026 | Eureka | — | — | Metadata verified | metadata_api |
@@ -171,6 +172,7 @@
 | [RoboLDA: A Probabilistic Generative Model for Uncovering Embodied Hierarchical Structures in Voxel-based Soft Robots](https://arxiv.org/abs/2609.29490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust design optimization for a nonlinear system via Bayesian neural network enhanced polynomial dimensional decomposition](https://doi.org/10.1007/s00158-026-04371-1) | 2026 | Structural and Multidisciplinary Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Importance Sampling for Rare Events via Constrained Gaussian Mixtures](https://arxiv.org/abs/2610.07485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust interpretation of dye-dilution assays for assessing cell proliferation](https://doi.org/10.64898/2026.12.22.773668) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Robust Tracking of Multi-Station Underwater Maneuvering Targets Under Skewed Heavy-Tailed Noise](https://doi.org/10.3390/app162312099) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [ROMS-IMLE: A Minimalist Approach to Competitive Single-Step Generative Modelling](https://arxiv.org/abs/2607.19332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rule-State Inference (RSI): A Bayesian Framework for Compliance Monitoring in Rule-Governed Domains](https://arxiv.org/abs/2603.21610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Soft Bayesian Context Tree Models for Real-Valued Time Series](https://doi.org/10.1109/isit62367.2026.11653977) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sophisticated Policies from Epistemic Priors](https://arxiv.org/abs/2607.19518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Bayesian Neural Networks via Sticky Piecewise Deterministic Markov Processes](https://arxiv.org/abs/2610.32753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Directed Network Recovery From Multivariate Count Time Series](https://arxiv.org/abs/2610.39236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparsifying Stochasticity, Not Capacity: Partial Stochasticity via Deep Weight Factorization of Prior Scales](https://arxiv.org/abs/2610.09886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

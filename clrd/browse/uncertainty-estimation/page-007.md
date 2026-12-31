@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification](https://arxiv.org/abs/2612.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Modular Diffusion Models for Structured Visual Recognition](https://arxiv.org/abs/2606.22702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular Representations for Machine Learning-Based Environmental Pollutant Prediction: Applications and Critical Assessment](https://doi.org/10.3390/toxics14121123) | 2026 | Toxics | — | — | Metadata verified | metadata_api |
 | [Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures](https://arxiv.org/abs/2612.01905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MolGate-RT: Protocol and Empirical Audit of Conformal Prediction Under Asymmetric Shift and Class Imbalance in Computational Toxicology](https://doi.org/10.5281/zenodo.25637067) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Moment errors and data-driven balancing in conformal prediction](https://doi.org/10.5281/zenodo.25363315) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

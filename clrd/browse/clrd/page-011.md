@@ -4,8 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [What Happens in Continued Pre-Training? Analysis of Self-Supervised Speech Models with Continued Pre-Training for Colloquial Finnish ASR](https://doi.org/10.21437/interspeech.2024-476) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [InfoUCL: Learning Informative Representations for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10553275) | 2024 | TMM | A | — | Candidate | curated_label |
 | [Plasticity-Optimized Complementary Networks for Unsupervised Continual](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |
 | [Adapter-Based Extension of Multi-Speaker Text-to-Speech Model for New Speakers](https://doi.org/10.21437/interspeech.2023-2313) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Adapter Incremental Continual Learning of Efficient Audio Spectrogram Transformers](https://doi.org/10.21437/interspeech.2023-1189) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -110,7 +111,6 @@
 | [ATLAS: Adaptive Topology- and Load-Aware Scheduling](https://doi.org/10.1109/tmc.2013.2296040) | 2014 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
 | [A Lifelong Learning Perspective for Mobile Robot Control](http://www.sciencedirect.com/science/article/pii/B9780444822505500153) | 1995 | IROS | C | A | Candidate | curated_label |
 | [Continual Reinforcement Learning deployed in Real-life using Policy Distillation and Sim2Real Transfer](https://arxiv.org/abs/2111.04067) | Unknown | IROS | C | A | Conflict | curated_label |
-| [Learning to Navigate for Mobile Robot with Continual Reinforcement Learning](https://arxiv.org/abs/2110.04991) | Unknown | IROS | C | A | Conflict | curated_label |
 | Modeling the Background for Incremental and Weakly-Supervised Semantic Segmentation | Unknown | TPAMI | A | — | Candidate | curated_label |
 | Variational Data-Free Knowledge Distillation for Continual Learning | Unknown | TPAMI | A | — | Candidate | curated_label |
 | [Adaptive Data Compression and Reconstruction for Memory-Bounded EEG Continual Learning](https://doi.org/10.1016/j.ins.2026.123997) | 2027 | Information Sciences | B | — | Metadata verified | metadata_api |
@@ -155,6 +155,7 @@
 | [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype](https://doi.org/10.1016/j.neunet.2026.108576) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11460741) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [LDEPrompt: Layer-importance guided Dual Expandable Prompt Pool for Pre-trained Model-based Class-Incremental Learning](https://doi.org/10.1109/icassp55912.2026.11463186) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://doi.org/10.1109/tnnls.2025.3626711) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learn by Reasoning: Analogical Weight Generation for Few-Shot Class-Incremental Learning](https://doi.org/10.1109/tcsvt.2025.3637903) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | metadata_api |
@@ -188,8 +189,8 @@
 | [Towards Redundancy-Free Sub-networks in Continual Learning](https://doi.org/10.1016/j.patcog.2025.112020) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [You look from old classes: Towards accurate few shot class-incremental learning](https://doi.org/10.1016/j.patcog.2025.112352) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
-| [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | 2026 | ICASSP | B | — | Candidate | curated_label |
 | [A Clustering-based Sample Selection Method for Improving Replay Buffer Quality in Continual Self-Supervised Learning](https://doi.org/10.1109/ijcnn64981.2025.11227370) | 2025 | IJCNN | C | B | Metadata verified | metadata_api |
+| [Adaptive memory replay for network intrusion detection: Tackling data drift and catastrophic forgetting](https://doi.org/10.1016/j.comnet.2025.111712) | 2025 | Computer Networks | B | — | Metadata verified | metadata_api |
 | [Advancing continual lifelong learning in neural information retrieval: Definition, dataset, framework, and empirical evaluation](https://doi.org/10.1016/j.ins.2024.121368) | 2025 | Information Sciences | B | — | Metadata verified | metadata_api |
 | [Agential AI for Integrated Continual Learning, Deliberative Behavior, and Comprehensible Models](https://doi.org/10.65109/fuap3173) | 2025 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Quantitative Analysis of Catastrophic Forgetting in Quantized Spiking Neural Networks](https://openreview.net/forum?id=4z3AVWhx93) | 2025 | ISCAS | B | C | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continual Learning in the Presence of Repetition](https://doi.org/10.1016/j.neunet.2024.106920) | 2025 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Continual learning of conjugated visual representations through higher-order motion flows](https://arxiv.org/abs/2409.11441) | 2025 | Neural Networks | B | — | Metadata verified | curated_label |
-| [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://arxiv.org/abs/2501.04217) | 2025 | ICASSP | B | — | Metadata verified | curated_label |

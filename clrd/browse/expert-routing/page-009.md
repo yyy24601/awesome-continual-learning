@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-type context-aware conversational recommender systems via mixture-of-experts](https://doi.org/10.1016/j.inffus.2025.103638) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections](https://arxiv.org/abs/2611.39929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Muown Implicitly Performs Angular Step-size Decay](https://arxiv.org/abs/2606.23637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption](https://arxiv.org/abs/2611.37719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuteBench: Modality Unavailability Tolerance Evaluation for Incomplete Multimodal Fusion](https://arxiv.org/abs/2605.15235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](https://doi.org/10.5281/zenodo.25770057) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Narrow Neurons Mediate Broad Misalignment](https://doi.org/10.21203/rs.3.rs-12240813/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [QuaMoE-DRF: Proactive Beam and Rate Adaptation via Multimodal Dynamic Radio Map Forecasting in ISAC Networks](https://arxiv.org/abs/2607.00974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying the Necessity of Chain of Thought through Opaque Serial Depth](https://arxiv.org/abs/2603.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum fate of the Choptuik naked singularity](https://doi.org/10.1103/75b7-wjrq) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control](https://arxiv.org/abs/2612.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuantWise v3: Activation Polarity Asymmetry, Non-256 Block Constraints, and Closed-Form Squared-ReLU GPTQ in Standard GGUF](https://doi.org/10.5281/zenodo.25645039) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [QueueRecall: Host-Side Issuance Frontiers for RoCE-Class GPU Fabrics](https://doi.org/10.1109/is71416.2026.11727279) | 2026 | IEEE 13th International Conference on Intelligent Systems (IS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

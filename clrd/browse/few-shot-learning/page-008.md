@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Boosting keyword spotting through on-device learnable user speech characteristics](https://arxiv.org/abs/2403.07802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainWave: A Brain Signal Foundation Model for Clinical Applications](https://arxiv.org/abs/2402.10251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bringing Masked Autoencoders Explicit Contrastive Properties for Point Cloud Self-Supervised Learning](https://arxiv.org/abs/2407.05862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrated Cache Model for Few-Shot Vision-Language Model Adaptation](https://arxiv.org/abs/2410.08895) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CalliffusionV2: Personalized Natural Calligraphy Generation with Flexible Multi-modal Control](https://arxiv.org/abs/2410.03787) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CANAL -- Cyber Activity News Alerting Language Model: Empirical Approach vs. Expensive LLM](https://doi.org/10.1109/icaic60265.2024.10433839) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs](https://arxiv.org/abs/2406.12513) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CBR -- Boosting Adaptive Classification By Retrieval of Encrypted Network Traffic with Out-of-distribution](https://arxiv.org/abs/2403.11206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CellularLint: A Systematic Approach to Identify Inconsistent Behavior in Cellular Network Specifications](https://arxiv.org/abs/2407.13742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chain of Stance: Stance Detection with Large Language Models](https://arxiv.org/abs/2408.04649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChatGPT and general-purpose AI count fruits in pictures surprisingly well](https://arxiv.org/abs/2404.08515) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chat-like Asserts Prediction with the Support of Large Language Model](https://arxiv.org/abs/2407.21429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Meta-learning approaches for few-shot learning: A survey of recent advances](https://doi.org/10.1145/3659943) | 2024 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning Neural Procedural Biases](https://arxiv.org/abs/2406.07983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Task: A Method-Agnostic Framework for Learning to Regularize in Few-Shot Learning](https://arxiv.org/abs/2402.18599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MFORT-QA: Multi-hop Few-shot Open Rich Table Question Answering](https://doi.org/10.1145/3669754.3669822) | 2024 | Proceedings of the  10th International Conference on Computing and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MICM: Rethinking Unsupervised Pretraining for Enhanced Few-shot Learning](https://doi.org/10.1145/3664647.3680647) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mining Open Semantics from CLIP: A Relation Transition Perspective for Few-Shot Learning](https://arxiv.org/abs/2406.11252) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mining the Explainability and Generalization: Fact Verification Based on Self-Instruction](https://arxiv.org/abs/2405.12579) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MI-VisionShot: Few-shot adaptation of vision-language models for slide-level classification of histopathological images](https://arxiv.org/abs/2410.15881) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture-of-Prompt-Experts for Multi-modal Semantic Understanding](https://doi.org/10.63317/2tyy3fg49j7n) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mixture of Prompt Learning for Vision Language Models](https://arxiv.org/abs/2409.12011) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MLIP: Medical Language-Image Pre-training with Masked Local Representation Learning](https://doi.org/10.1109/isbi56570.2024.10635357) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Modularized Networks for Few-shot Hateful Meme Detection](https://doi.org/10.1145/3589334.3648145) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

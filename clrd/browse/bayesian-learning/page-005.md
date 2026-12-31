@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Debiasing Reward Models by Representation Learning with Guarantees](https://arxiv.org/abs/2510.23751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Active Learning for Lung Disease Severity Classification from Chest X-rays: Learning with Less Data in the Presence of Class Imbalance](https://arxiv.org/abs/2508.21263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Bayesian segmentation for colon polyps: Well-calibrated predictions in medical imaging](https://doi.org/10.1016/j.bspc.2024.107383) | 2025 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Belief Markov Models for POMDP Inference](https://arxiv.org/abs/2503.13438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Ensembles Secretly Perform Empirical Bayes](https://arxiv.org/abs/2501.17917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep inference of simulated strong lenses in ground-based surveys](https://doi.org/10.1088/1475-7516/2025/05/053) | 2025 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Sequential Function-Space Variational Inference via Gaussian Mixture Approximation](https://arxiv.org/abs/2503.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shell quenching in nuclear charge radii based on Monte Carlo dropout Bayesian neural network](https://doi.org/10.1016/j.physletb.2025.139662) | 2025 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMBA: Scalable Image Modeling using a Bayesian Approach, A Consistent Framework for Including Spatial Dependencies in fMRI Studies](https://arxiv.org/abs/2511.12825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple Yet Effective Selective Imputation for Incomplete Multi-view Clustering](https://arxiv.org/abs/2512.10327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simultaneous global and local clustering in multiplex networks with covariate information](https://doi.org/10.1093/comnet/cnaf056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Slow Feature Analysis as Variational Inference Objective](https://arxiv.org/abs/2506.00580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

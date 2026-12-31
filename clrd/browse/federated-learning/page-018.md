@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated learning with hierarchical clustering of local updates to improve training on non-IID data](https://arxiv.org/abs/2004.11791) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Learning with Matched Averaging](https://arxiv.org/abs/2002.06440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning with Only Positive Labels](https://arxiv.org/abs/2004.10342) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Learning With Quantized Global Model Updates](https://arxiv.org/abs/2006.10672) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Machine Learning for Intelligent IoT via Reconfigurable Intelligent Surface](https://arxiv.org/abs/2004.05843) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Matrix Factorization: Algorithm Design and Application to Data Clustering](https://arxiv.org/abs/2002.04930) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Mutual Learning](https://arxiv.org/abs/2006.16765) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Federated Neural Architecture Search](https://arxiv.org/abs/2002.06352) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Over-Air Subspace Tracking from Incomplete and Corrupted Data](https://doi.org/10.1109/tsp.2022.3186540) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated pretraining and fine tuning of BERT using clinical notes from multiple silos](https://arxiv.org/abs/2002.08562) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Recommendation System via Differential Privacy](https://arxiv.org/abs/2005.06670) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Energy-Efficient Radio Resource Allocation for Federated Edge Learning](https://arxiv.org/abs/1907.06040) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing the Privacy of Federated Learning with Sketching](https://arxiv.org/abs/1911.01812) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Fair Resource Allocation in Federated Learning](https://arxiv.org/abs/1905.10497) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Adversarial Domain Adaptation](https://arxiv.org/abs/1911.02054) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated AI lets a team imagine together: Federated Learning of GANs](https://arxiv.org/abs/1906.03595) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated and Differentially Private Learning for Electronic Health Records](https://arxiv.org/abs/1911.05861) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Collaborative Filtering for Privacy-Preserving Personalized Recommendation System](https://arxiv.org/abs/1901.09888) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Deep Reinforcement Learning](https://arxiv.org/abs/1901.08277) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Evaluation of On-device Personalization](https://arxiv.org/abs/1910.10252) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Forest](https://doi.org/10.1109/tbdata.2020.2992755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Generative Privacy](https://arxiv.org/abs/1910.08385) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

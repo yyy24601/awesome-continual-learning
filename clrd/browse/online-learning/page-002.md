@@ -115,6 +115,7 @@
 | [Adaptive Liquidity in Prediction Markets via Online Learning](https://arxiv.org/abs/2605.09599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Matrix Online Learning through Smoothing with Guarantees for Nonsmooth Nonconvex Optimization](https://arxiv.org/abs/2602.08232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Online Learning with LSTM Networks for Energy Price Prediction](https://doi.org/10.1007/s41060-026-01251-1) | 2026 | International Journal of Data Science and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Random Forests from Online Learning and Testing by Betting](https://arxiv.org/abs/2612.48424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Two-Stage Online Learning for Service-Affecting Failure Detection in Mobile Core Networks](https://arxiv.org/abs/2607.18522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Window Selection for Financial Risk Forecasting](https://arxiv.org/abs/2603.01157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptLSTM: Efficient Adaptive Online Learning for Cloud Workload Forecasting under Distribution Drift](https://arxiv.org/abs/2610.12265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -151,6 +152,7 @@
 | [An Enhanced Predictive Sliding-Mode Control Framework for Stable and Energy-Efficient Connected Truck Platooning](https://doi.org/10.26599/jicv.2026.9210114) | 2026 | Journal of Intelligent and Connected Vehicles | — | — | Metadata verified | metadata_api |
 | [An Exponential Deterministic--Randomized Gap in ERM-Oracle Complexity for Thresholds on an Unknown Order](https://arxiv.org/abs/2609.10196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Initial Investigation of Explainable Video-Based Emotion Recognition for Online Learning Using Vision Transformer: Online First: 24/12/2026](https://doi.org/10.54644/jte.2026.2104) | 2026 | Technical Education Science/Giáo dục Kỹ thuật | — | — | Metadata verified | metadata_api |
+| [Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning](https://arxiv.org/abs/2612.49037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Annotation-free Online Adaption for Sensor-based Hand-Signal Recognition in Crane Operations](https://doi.org/10.66408/sasbe.2026.27067) | 2026 | Proceedings of Smart and Sustainable Built Environment Conference Series | — | — | Metadata verified | metadata_api |
 | [Anomaly Detection in Networked Bandits](https://doi.org/10.1109/tsp.2025.3649010) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Learning Approach for Two-Player Zero-Sum Linear Quadratic Games](https://arxiv.org/abs/2604.02619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits](https://arxiv.org/abs/2612.12218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandit Convex Optimization with Gradient Prediction Adaptivity](https://arxiv.org/abs/2605.22191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandit Learning in General Open Multi-agent Systems](https://arxiv.org/abs/2605.06202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control](https://arxiv.org/abs/2609.23896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Batched NN 4D-Var: a performant hybrid model framework for the Integrated Forecasting System](https://arxiv.org/abs/2610.32582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

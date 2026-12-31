@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Subject Generalization in Decoding Perceived Speech from Non-Invasive Brain Recordings](https://arxiv.org/abs/2608.22420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-subject Muscle Fatigue Detection via Adversarial and Supervised Contrastive Learning with Inception-Attention Network](https://doi.org/10.1109/icarm69740.2026.11774675) | 2026 | International Conference on Advanced Robotics and Mechatronics (ICARM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Temperature Defect Identification in Atomistic Simulations via Multi-Level Domain Alignment](https://arxiv.org/abs/2608.22074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Temporal Attention Fusion (CTAF) for Multimodal Physiological Signals in Self-Supervised Learning](https://arxiv.org/abs/2602.02784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering](https://arxiv.org/abs/2612.32852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cryo-Bench: Benchmarking Foundation Models for Cryosphere Mapping](https://arxiv.org/abs/2603.01576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSG-BERT: A Contrastive Signed Graph Diffusion Network with DNABERT Sequence Embeddings for Predicting Crop Gene-Phenotype Associations](https://arxiv.org/abs/2612.44193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSI-CLIP++: A Scalable Channel Foundation Model for Wireless Communication via CIR-CSI Consistency](https://arxiv.org/abs/2606.25714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSI-MAE: A Masked Autoencoder-based Channel Foundation Model](https://arxiv.org/abs/2601.03789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound](https://arxiv.org/abs/2612.42631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curia-2: Scaling Self-Supervised Learning for Radiology Foundation Models](https://arxiv.org/abs/2604.01987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CURTAIN: Towards a Foundation Model for Neutrino Telescopes](https://arxiv.org/abs/2610.30894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CXR-LT 2026 Challenge: Projection-Aware Multi-Label and Zero-Shot Chest X-Ray Classification](https://doi.org/10.1109/isbi61048.2026.11515904) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DARE-EEG: A Foundation Model for Mining Dual-Aligned Representation of EEG](https://arxiv.org/abs/2605.18298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +124,7 @@
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-stream GAN-based hybrid model for accurate car damage detection and depth estimation](https://doi.org/10.1080/02533839.2026.2761281) | 2026 | Journal of the Chinese Institute of Engineers | — | — | Metadata verified | metadata_api |
+| [Dual stream spatiotemporal feature learning framework for neurological disease severity level classification using fMRI data](https://doi.org/10.1007/s40747-026-02527-6) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Dual-view BI-RADS score classification in mammography using deep learning with Monte Carlo-dropout](https://doi.org/10.1186/s12880-026-03168-4) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
 | [DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)](https://arxiv.org/abs/2612.28483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DuTri: Dual-Branch Modeling with Triadic Factorization for Multimodal Multi-Scenario Recommendation](https://arxiv.org/abs/2610.36836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +185,7 @@
 | [Enhancing Multilingual Embeddings via Multi-Way Parallel Text Alignment](https://arxiv.org/abs/2602.21543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Tabular Anomaly Detection via Pseudo-Label-Guided Generation](https://arxiv.org/abs/2604.18266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Text-Image Multimodal Sentiment Analysis with BERT, ViT, Cross-Modal Attention, and Contrastive Learning](https://doi.org/10.62527/joiv.10.6-2.5479) | 2026 | JOIV: International Journal on Informatics Visualization | — | — | Metadata verified | metadata_api |
 | [Enhancing Transformer Representations of Symbolic ODE Expressions](https://arxiv.org/abs/2609.24746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation](https://arxiv.org/abs/2612.21865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Event Fields: Learning Latent Event Structure for Waveform Foundation Models](https://arxiv.org/abs/2605.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://doi.org/10.1109/cec69861.2026.11727188) | 2026 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold](https://arxiv.org/abs/2609.35616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Dexterous Robots from Scratch](https://arxiv.org/abs/2609.33101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experimental Results for CMSCL-Net: A Cascaded Multi-Scale Temporal Network with Supervised Contrastive Learning for EEG-Based Cognitive Workload Assessment in Human–Computer Interaction](https://doi.org/10.5281/zenodo.25650749) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://doi.org/10.1145/3767308.3838608) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring complementarity towards enhanced remote sensing foundation models](https://doi.org/10.1080/15481603.2026.2775164) | 2026 | GIScience &amp; Remote Sensing | — | — | Metadata verified | metadata_api |
-| [Exploring Geometric Pretraining for Unified X-ray Prohibited Item Detection](https://arxiv.org/abs/2612.28437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Exploring Geometric Pretraining for X-ray Prohibited Item Detection](https://arxiv.org/abs/2612.28437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Representation Autoencoders for Text-to-Audio Generation](https://arxiv.org/abs/2610.26881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data](https://arxiv.org/abs/2609.03391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

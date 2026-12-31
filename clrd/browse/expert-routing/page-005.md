@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Defusing the Trigger: Tail-Risk-Informed Attention Rebalancing for LLM Backdoor Mitigation](https://arxiv.org/abs/2604.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deleting the Dictionary at the Flash Boundary: Quantifying the Cross-Lingual BPE NVMe Tax and Co-Designing Tokenizer-Free Byte-Concept Mixture-of-Experts](https://doi.org/10.5281/zenodo.25725496) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [DeltaForge: A Post-hoc Mixture-of-Experts VLA for Multi-Domain Autonomous Driving](https://arxiv.org/abs/2611.11856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Democritus: Decentralized Mixture-of-Experts Inference via Semantic Vector Routing, DAG Task Decomposition, and Proof-of-Inference Verification](https://doi.org/10.5281/zenodo.25125910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Dense2MoE: Pushing the Pareto Frontier of On-Device LLMs via Unified Pruning and Upcycling](https://arxiv.org/abs/2605.26496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dense vs Sparse Pretraining at Tiny Scale: Active-Parameter vs Total-Parameter Matching](https://arxiv.org/abs/2605.13769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Densities of primes plus sparse sequences: a survey of bounds and their computational evidence](https://doi.org/10.5281/zenodo.25238235) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection](https://arxiv.org/abs/2612.12477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity](https://arxiv.org/abs/2603.21276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federation of Experts: Communication Efficient Distributed Inference for Large Language Models](https://arxiv.org/abs/2605.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGuide: Diffusion Prior Alignment and Value Baseline Guidance for Heterogeneous Federated Reinforcement Learning](https://arxiv.org/abs/2609.18964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling](https://arxiv.org/abs/2612.09461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Feedback-Guided DNN-Based Controller Fusion for Robust Fixed-Parameter Active Noise Control](https://arxiv.org/abs/2608.14061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FemWear: A Parameter-Efficient Wearable Foundation Model for Women&#x27;s Health](https://arxiv.org/abs/2608.08244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEPLB: Exploiting Copy Engines for Nearly Free MoE Load Balancing in Distributed Training](https://arxiv.org/abs/2604.19654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading](https://arxiv.org/abs/2612.14885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

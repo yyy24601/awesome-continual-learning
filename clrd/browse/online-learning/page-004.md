@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FBSDiff++: Improved Frequency Band Substitution of Diffusion Features for Efficient and Highly Controllable Text-Driven Image-to-Image Translation](https://arxiv.org/abs/2601.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedSEA: Achieving Benefit of Parallelization in Federated Online Learning](https://arxiv.org/abs/2604.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FENOMENOLOGI PENGALAMAN MAHASISWA PENDIDIKAN EKONOMI UNESA MENGHADAPI PROBLEMATIKA DALAM PEMBELAJARAN DARING](https://doi.org/10.51878/learning.v7i1.18137) | 2026 | LEARNING: Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran | — | — | Metadata verified | metadata_api |
 | [Find Something You Can&#x27;t Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,6 +80,7 @@
 | [Institutional Embedding: The Case of Griffith University’s Institution-Wide English Language Enhancement Strategy](https://doi.org/10.1017/9781009543323.011) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
 | [Institutional Policy Transformation Islamic Education in Andalus Singapore in Response to the Dynamics of Multicultural Society](https://doi.org/10.19109/td.v31i2.38825) | 2026 | Ta dib Jurnal Pendidikan Islam | — | — | Metadata verified | metadata_api |
 | [Instructor-Created Custom GPTs as Pedagogical Partners Fostering Immersion in Online Higher Education: Two Case Studies](https://doi.org/10.56198/s7usij83k) | 2026 | 12th International Conference of the Immersive Learning Research Network (iLRN) Proceedings - Selected Academic Contributions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrated planning and control for trajectory tracking and swing suppression of quadrotor slung-load systems](https://doi.org/10.1108/aeat-07-2026-0306) | 2026 | Aircraft Engineering and Aerospace Technology | — | — | Metadata verified | metadata_api |
 | [Integrating a one-dimensional convolutional neural network with nonlinear model predictive control for slug flow modeling and control](https://arxiv.org/abs/2611.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating digital technologies into English language teaching: opportunities and challenges](https://doi.org/10.5281/zenodo.25166741) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Intelligent Adaptive Modulation for 6G: A Mobility-Aware Fuzzy and Deep-Learning Framework Benchmarking OTFS against OFDM](https://doi.org/10.1088/2631-8695/aed331) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Not All Tokens Are Worth Caching: Learning Semantic-Aware Eviction for LLM Prefix Caches](https://arxiv.org/abs/2605.18825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models](https://arxiv.org/abs/2603.09542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Observing Teachers&#x27; Instrumental Pedagogical Orchestration in Synchronous Online Learning: A Multimodal Grid Based on Videoconferencing Traces](https://doi.org/10.5220/0014974600004021) | 2026 | Proceedings of the 18th International Conference on Computer Supported Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](https://arxiv.org/abs/2612.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2611.01628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

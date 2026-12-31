@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages](https://doi.org/10.18653/v1/2023.acl-long.61) | 2023 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [GradMA: A Gradient-Memory-based Accelerated Federated Learning with Alleviated Catastrophic Forgetting](https://openaccess.thecvf.com/content/CVPR2023/html/Luo_GradMA_A_Gradient-Memory-Based_Accelerated_Federated_Learning_With_Alleviated_Catastrophic_Forgetting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Growing a Brain with Sparsity-Inducing Generation for Continual Learning](https://doi.org/10.1109/iccv51070.2023.01738) | 2023 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Heterogeneous Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Madaan_Heterogeneous_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -12,8 +11,12 @@
 | [HumanSD: A Native Skeleton-Guided Diffusion Model for Human Image Generation](https://openaccess.thecvf.com/content/ICCV2023/html/Ju_HumanSD_A_Native_Skeleton-Guided_Diffusion_Model_for_Human_Image_Generation_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improved Visual Fine-tuning with Natural Language Supervision](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Improved_Visual_Fine-tuning_with_Natural_Language_Supervision_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach](https://doi.org/10.1109/icra48891.2023.10160283) | 2023 | ICRA | B | A&#42; | Metadata verified | metadata_api |
+| [Incrementer: Transformer for Class-Incremental Semantic Segmentation with Knowledge Distillation Focusing on Old Class](https://openaccess.thecvf.com/content/CVPR2023/html/Shang_Incrementer_Transformer_for_Class-Incremental_Semantic_Segmentation_With_Knowledge_Distillation_Focusing_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Is Forgetting Less a Good Inductive Bias for Forward Transfer?](https://arxiv.org/abs/2303.08207) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Knowledge Restore and Transfer for Multi-label Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Dong_Knowledge_Restore_and_Transfer_for_Multi-Label_Class-Incremental_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Label-Efficient Online Continual Object Detection in Streaming Video](https://doi.org/10.1109/iccv51070.2023.01763) | 2023 | ICCV | A | A&#42; | Metadata verified | metadata_api |
+| [Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds](https://doi.org/10.1109/iccv51070.2023.01705) | 2023 | ICCV | A | A&#42; | Metadata verified | metadata_api |
+| [Large-scale Lifelong Learning of In-context Instructions and How to Tackle It](https://doi.org/10.18653/v1/2023.acl-long.703) | 2023 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Learnability and Algorithm for Continual Learning](https://proceedings.mlr.press/v202/kim23x.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Expressive Priors for Generalization and Uncertainty Estimation in Neural Networks](https://proceedings.mlr.press/v202/schnaus23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Federated Visual Prompt in Null Space for MRI Reconstruction](https://openaccess.thecvf.com/content/CVPR2023/html/Feng_Learning_Federated_Visual_Prompt_in_Null_Space_for_MRI_Reconstruction_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -85,8 +88,6 @@
 | Continual Unsupervised Disentangling of Self-Organizing Representations | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [IncDSI: Incrementally Updatable Document Retrieval](https://proceedings.mlr.press/v202/kishore23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Incremental Learning of Structured Memory via Closed-Loop Transcription | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Knowledge Decomposition and Replay: A Novel Cross-modal Image-Text Retrieval Continual Learning Method](https://dl.acm.org/doi/10.1145/3581783.3612207) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
-| [Large-scale Lifelong Learning of In-context Instructions and How to Tackle It](https://aclanthology.org/2023.acl-long.703/) | 2023 | ACL | A | A&#42; | Candidate | curated_label |
 | Learning without Prejudices: Continual Unbiased Learning via Benign and Malignant Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Lightweight Prompt Learning with General Representation for Rehearsal-free Continual Learning | 2023 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [Loss Decoupling for Task-Agnostic Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -178,6 +179,7 @@
 | [Learning curves for continual learning in neural networks: Self-knowledge transfer and forgetting](https://arxiv.org/abs/2112.01653) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning Fast, Learning Slow: A General Continual Learning Method based on Complementary Learning System](https://arxiv.org/abs/2201.12604) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from Students: Online Contrastive Distillation Network for General Continual Learning](https://doi.org/10.24963/ijcai.2022/446) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Learning Multiple Dense Prediction Tasks from Partially Annotated Data](https://openaccess.thecvf.com/content/CVPR2022/html/Li_Learning_Multiple_Dense_Prediction_Tasks_From_Partially_Annotated_Data_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning to Imagine: Diversify Memory for Incremental Learning using Unlabeled Data](https://openaccess.thecvf.com/content/CVPR2022/html/Tang_Learning_To_Imagine_Diversify_Memory_for_Incremental_Learning_Using_Unlabeled_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning with Recoverable Forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/798_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LFPT5: A Unified Framework for Lifelong Few-shot Language Learning Based on Prompt Tuning of T5](https://arxiv.org/abs/2110.07298) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Overcoming Catastrophic Forgetting beyond Continual Learning: Balanced Training for Neural Machine Translation](https://arxiv.org/abs/2203.03910) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Overcoming Catastrophic Forgetting in Incremental Object Detection via Elastic Response Distillation](https://openaccess.thecvf.com/content/CVPR2022/html/Feng_Overcoming_Catastrophic_Forgetting_in_Incremental_Object_Detection_via_Elastic_Response_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OW-DETR: Open-world Detection Transformer](https://openaccess.thecvf.com/content/CVPR2022/html/Gupta_OW-DETR_Open-World_Detection_Transformer_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Preservation of the Global Knowledge by Not-True Distillation in Federated Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/fadec8f2e65f181d777507d1df69b92f-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks](https://doi.org/10.1145/3534678.3539169) | 2022 | KDD | — | A&#42; | Metadata verified | metadata_api |

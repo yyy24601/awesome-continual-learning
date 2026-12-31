@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval](https://arxiv.org/abs/2104.08860) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2021 | Macromolecules | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Collaborative Pure Exploration in Kernel Bandit](https://arxiv.org/abs/2110.15771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparing hundreds of machine learning classifiers and discrete choice models in predicting travel behavior: an empirical benchmark](https://doi.org/10.1016/j.trb.2024.103061) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Unpaired Translation using Focal Loss for Patch Classification](https://arxiv.org/abs/2109.12431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-lingual Transferring of Pre-trained Contextualized Language Models](https://arxiv.org/abs/2107.12627) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Efficient Language-Supervised Zero-Shot Learning with Self-Distillation](https://arxiv.org/abs/2104.08945) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

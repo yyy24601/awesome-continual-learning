@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scalability of Graph Neural Network Policies in Wireless Communication Networks](https://arxiv.org/abs/2609.06066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable and Efficient Joint Spiking Embedding Predictive Architecture for Large-Scale Dynamic Graphs](https://arxiv.org/abs/2607.18412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable and Reliable State-Aware Inference of High-Impact N-k Contingencies](https://arxiv.org/abs/2602.09461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Dielectric Tensor Predictions for Inorganic Materials using Equivariant Graph Neural Networks](https://arxiv.org/abs/2601.04755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable dynamic community detection on temporal graphs using graph neural networks](https://arxiv.org/abs/2608.28342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable GNN-based Knowledge Graph Representation Learning with Efficient Message Passing](https://arxiv.org/abs/2609.34499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids](https://arxiv.org/abs/2605.23194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Supplementary Research Data for Graph Neural Networks and Explainability for Credit Risk Assessment: A Systematic Literature Review of Relational and Alternative Data Approaches](https://doi.org/10.5281/zenodo.25186061) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Suppression of $^{14}\mathrm{C}$ photon hits in large liquid scintillator detectors via spatiotemporal deep learning](https://doi.org/10.1103/6d6b-yfxx) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surprisingly Simple and Effective Multi-Domain Graph Foundation Model through Graph-to-Table Alignment](https://arxiv.org/abs/2607.11374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Swarm-Inspired Generation of Collective Behaviors in Graph Dynamical Systems](https://arxiv.org/abs/2606.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT](https://doi.org/10.1109/tce.2025.3634160) | 2026 | IEEE Transactions on Consumer Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Symmetry-guided and AI-accelerated design of intercalated transition metal dichalcogenides for antiferromagnetic spintronics](https://arxiv.org/abs/2604.07689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

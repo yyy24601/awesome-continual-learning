@@ -4,12 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
+| [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://doi.org/10.1038/s41598-026-68118-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Deep Learning untuk Deteksi Penyakit Daun Teh Berbasis Citra Digital](https://doi.org/10.24433/co.3743521.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
 | [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entity-Aware Hybrid Retrieval and Cross-Encoder Gating for Grounding Large Language Models in Protein Knowledge Bases](https://doi.org/10.47772/ijriss.2026.101200772) | 2026 | International Journal of Research and Innovation in Social Science | — | — | Metadata verified | metadata_api |
 | [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -31,6 +36,7 @@
 | [EVA: Towards a universal model of the immune system](https://arxiv.org/abs/2602.10168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event-Level Emotion Recognition in the Wild Using Deep Facial Expression Analysis](https://doi.org/10.1109/sist61674.2026.11596138) | 2026 | IEEE 6th International Conference on Smart Information Systems and Technologies (SIST) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Every Coin Has Two Sides: On the Dual Nature of Generalization in On-Policy Distillation of Large Language Models](https://arxiv.org/abs/2608.16647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidence-Based Instance Transfer for Complex Equipment Health Assessment: Statistical Compatibility and Health Grade Semantics](https://doi.org/10.54097/6b57d443) | 2026 | International Journal of Advanced Engineering and Technology Research | — | — | Metadata verified | metadata_api |
 | [Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Evolutionary Transfer Learning for Dragonchess](https://doi.org/10.5220/0014305100004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolving CNN Architectures: From Custom Designs to Deep Residual Models for Diverse Image Classification and Detection Tasks](https://arxiv.org/abs/2601.01099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Image Rotation Angle Estimation: Five Circular-Aware Methods Across Sixteen Architectures](https://arxiv.org/abs/2603.25351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Age Specialized Models for Hypoglycemia Classification](https://doi.org/10.1109/cai68641.2026.11536643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Importance inversion transfer identifies shared principles for cross-domain learning](https://arxiv.org/abs/2602.09116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Collaboration among Heterogeneous Models through Knowledge Transfer and Multi-Model Inference](https://doi.org/10.25781/kaust-ig2d8) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
-| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

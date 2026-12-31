@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation](https://arxiv.org/abs/2612.41902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Efficiency Leaks: Privacy Backdoor in Federated Language Model Fine-Tuning](https://arxiv.org/abs/2606.20553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Generative Augmentation Hurts: A Benchmark Study of GAN and Diffusion Models for Bias Correction in AI Classification Systems](https://arxiv.org/abs/2603.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters](https://arxiv.org/abs/2602.21977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Metrics Disagree: Automatic Similarity vs. LLM-as-a-Judge for Clinical Dialogue Evaluation](https://arxiv.org/abs/2603.00314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When More Parameters Hurt: Foundation Model Priors Amplify Worst-Client Disparity Under Extreme Federated Heterogeneity](https://arxiv.org/abs/2605.08992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When One Adapter Speaks for Many: Discovering Low-Rank Redundancy in Continual Fine-Tuning](https://arxiv.org/abs/2606.28117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When PCOS Meets Eating Disorders: An Explainable AI Approach to Detecting the Hidden Triple Burden](https://doi.org/10.1109/ichi69079.2026.00059) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [When pre-training hurts LoRA fine-tuning: a dynamical analysis via single-index models](https://arxiv.org/abs/2602.02855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2608.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Silence Looks Safe: Output Collapse in Safety Screening of Colluding LoRA Adapters](https://doi.org/10.3390/app162412505) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [When the Merge Coefficient Stops Mattering: Proximity Regularized Merging for Continual LoRA Adaptation](https://arxiv.org/abs/2609.32332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When the Next Step Is Not One Step: Distribution-Aware Execution Modeling for Concurrent Go Programs](https://arxiv.org/abs/2606.17508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,6 +23,7 @@
 | [Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks](https://arxiv.org/abs/2612.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding](https://arxiv.org/abs/2612.41870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where evidence is lost in an offline assistant: A paired audit of retrieval, tool use and dialogue after low-rank adaptation](https://doi.org/10.5281/zenodo.25726974) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](https://arxiv.org/abs/2612.48685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Adapt Matters: Layer-Selective Fine-Tuning for Capability Retention](https://arxiv.org/abs/2610.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where You Backpropagate Matters: Token Hypothesis for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2611.40111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Trained This Adapter? Watermark-Free Black-Box Provenance for Stolen PEFT Adapters](https://arxiv.org/abs/2608.05036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Yaohua Zha, Jinpeng Wang, Tao Dai, Bin Chen, Zhi Wang, Shu-Tao Xia](https://arxiv.org/abs/2304.07221) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Yen-Cheng Liu, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira](https://arxiv.org/abs/2210.03265) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2112.06825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2206.06522) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yi-Lun Lee, Yi-Hsuan Tsai, Wei-Chen Chiu, Chen-Yu Lee](https://arxiv.org/abs/2303.03369) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yinghui Xing, Qirui Wu, De Cheng, Shizhou Zhang, Guoqiang Liang, Yanning Zhang](https://arxiv.org/abs/2208.08340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yuanhan Zhang, Kaiyang Zhou, Ziwei Liu](https://arxiv.org/abs/2206.04673) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yuhang Zang, Wei Li, Kaiyang Zhou, Chen Huang, Chen Change Loy](https://arxiv.org/abs/2210.07225) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yuhan Zhu, Guozhen Zhang, Chen Xu, Haocheng Shen, Xiaoxin Chen, Gangshan Wu, Limin Wang](https://link.springer.com/article/10.1007/s11263-026-03019-3) | Unknown | Unknown | — | — | Candidate | — |
-| [Yun-Yun Tsai, Chengzhi Mao, Yow-Kuan Lin, Junfeng Yang](https://arxiv.org/abs/2303.00198) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zaid Khan, Yun Fu](https://arxiv.org/abs/2303.11866) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zeyinzi Jiang, Chaojie Mao, Ziyuan Huang, Yiliang Lv, Deli Zhao, Jingren Zhou](https://arxiv.org/abs/2303.00690) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zhao Song, Ke Yang, Naiyang Guan, Junjie Zhu, Peng Qiao, Qingyong Hu](https://arxiv.org/abs/2304.13639) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zhihe Lu, Jiawang Bai, Xin Li, Zeyu Xiao, Xinchao Wang](https://arxiv.org/abs/2311.17091) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Ziqing Yang, Zeyang Sha, Michael Backes, Yang Zhang](https://arxiv.org/abs/2303.05266) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Zixian Guo, Bowen Dong, Zhilong Ji, Jinfeng Bai, Yiwen Guo, Wangmeng Zuo](https://arxiv.org/abs/2211.12739) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

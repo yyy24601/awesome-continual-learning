@@ -105,6 +105,7 @@
 | [Beyond Static Uncertainty: Modeling Temporal Uncertainty Dynamics for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2603.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Surface Statistics: Robust Conformal Prediction for LLMs via Internal Representations](https://arxiv.org/abs/2604.16217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Current Prediction: Tracking Decoding Trajectories for Object Hallucination Detection in LVLMs](https://arxiv.org/abs/2612.04714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Gaussian: Is There a Universal Probability Distribution? Mathematical Foundations, Flexible Families, and Generative Modeling for Artificial Intelligence](https://doi.org/10.61487/jiste.v4i4.360) | 2026 | Journal of Information System, Technology and Engineering | — | — | Metadata verified | metadata_api |
 | [Beyond the Mean: Distribution-Aware Loss Functions for Bimodal Regression](https://arxiv.org/abs/2603.22328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Performance Illusion: Structure-Aware Stratified Partitioning and Curriculum Distributionally Robust Optimization for Spatially Correlated Domains](https://arxiv.org/abs/2607.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Uncertainty: Generalizable Failure Monitoring for Surgical Segmentation under Acquisition Degradation](https://arxiv.org/abs/2608.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance](https://arxiv.org/abs/2611.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class-Conditional (Mondrian) vs. Marginal Split Conformal Prediction on Severely Imbalanced OpenML Benchmarks](https://doi.org/10.5281/zenodo.25288884) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Classification-Powered Conformal Inference for Zero-inflated Outcomes](https://arxiv.org/abs/2605.04219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Classifier Calibration at Scale: An Empirical Study of Model-Agnostic Post-Hoc Methods](https://arxiv.org/abs/2601.19944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

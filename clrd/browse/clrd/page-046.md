@@ -4,6 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reducing Catastrophic Forgetting in Modular Neural Networks by Dynamic Information Balancing](https://arxiv.org/abs/1912.04508) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reducing Catastrophic Forgetting When Evolving Neural Networks](https://arxiv.org/abs/1904.03178) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reducing the Computational Complexity of Pseudoinverse for the Incremental Broad Learning System on Added Inputs](https://arxiv.org/abs/1910.07755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Regularize, Expand and Compress: Multi-task based Lifelong Learning via NonExpansive AutoML](https://arxiv.org/abs/1903.08362) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reinforcement Learning based Interconnection Routing for Adaptive Traffic Optimization](https://doi.org/10.1145/3313231.335236) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Representative Task Self-selection for Flexible Clustered Lifelong Learning](https://arxiv.org/abs/1903.02173) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Resource-aware Elastic Swap Random Forest for Evolving Data Streams](https://arxiv.org/abs/1905.05881) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rethinking Continual Learning for Autonomous Agents and Robots](https://arxiv.org/abs/1907.01929) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RILOD: Near Real-Time Incremental Learning for Object Detection at the Edge](https://arxiv.org/abs/1904.00781) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RPGAN: GANs Interpretability via Random Routing](https://arxiv.org/abs/1912.10920) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Selfless Sequential Learning](https://arxiv.org/abs/1806.05421) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Learning for Text Classification by Layer Partitioning](https://arxiv.org/abs/1911.11756) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Semi-Unsupervised Lifelong Learning for Sentiment Classification: Less Manual Data Annotation and More Self-Studying](https://arxiv.org/abs/1905.01988) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sentence Embedding Alignment for Lifelong Relation Extraction](https://arxiv.org/abs/1903.02588) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Signal Conditioning for Learning in the Wild](https://doi.org/10.1145/3320288.3320293) | 2019 | Proceedings of the 7th Annual Neuro-inspired Computational Elements Workshop | — | — | Metadata verified | metadata_api |
+| [Similarity Modeling on Heterogeneous Networks via Automatic Path Discovery](https://arxiv.org/abs/1910.01448) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Single-Net Continual Learning with Progressive Segmented Training (PST)](https://arxiv.org/abs/1905.11550) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Stigmergic Independent Reinforcement Learning for Multi-Agent Collaboration](https://arxiv.org/abs/1911.12504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Stochastic Gradient Trees](https://arxiv.org/abs/1901.07777) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Streaming Adaptive Nonparametric Variational Autoencoder](https://arxiv.org/abs/1906.03288) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [S-TRIGGER: Continual State Representation Learning via Self-Triggered Generative Replay](https://arxiv.org/abs/1902.09434) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sub-policy Adaptation for Hierarchical Reinforcement Learning](https://arxiv.org/abs/1906.05862) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Supervised Learning of the Global Risk Network Activation from Media Event Reports](https://doi.org/10.1007/s42979-019-0036-6) | 2019 | SN Computer Science | — | — | Metadata verified | metadata_api |
+| [Task-Adaptive Incremental Learning for Intelligent Edge Devices](https://arxiv.org/abs/1910.03122) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Task Agnostic Continual Learning via Meta Learning](https://arxiv.org/abs/1906.05201) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Implicit Bias of Depth: How Incremental Learning Drives Generalization](https://arxiv.org/abs/1909.12051) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Neural State Pushdown Automata](https://arxiv.org/abs/1909.05233) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards an Integrative Educational Recommender for Lifelong Learners](https://arxiv.org/abs/1912.01592) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -179,28 +204,3 @@
 | [Viscovery: Trend Tracking in Opinion Forums based on Dynamic Topic Models](https://arxiv.org/abs/1805.00457) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Will it Blend? Composing Value Functions in Reinforcement Learning](https://arxiv.org/abs/1807.04439) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Machine Learning, Second Edition](https://www.cs.uic.edu/) | 2018 | Synthesis Lectures on Artificial Intelligence and Machine Learning | — | — | Candidate | curated_label |
-| [New Metrics and Experimental Paradigms for Continual Learning](https://ieeexplore.ieee.org/document/8575441) | 2018 | CVPR Workshop | — | — | Candidate | curated_label |
-| [Overcoming catastrophic forgetting through weight consolidation and long-term memory](https://arxiv.org/abs/1805.07441) | 2018 | Laurent Itti. arXiv | — | — | Conflict | curated_label |
-| [Progress &amp; Compress A scalable continual learning approach](https://arxiv.org/abs/1606.04671) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Subset Replay based Continual Learning for Scalable Improvement of Autonomous Systems](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Brahma_Subset_Replay_Based_CVPR_2018_paper.pdf) | 2018 | Unknown | — | — | Candidate | — |
-| [A First Empirical Study of Emphatic Temporal Difference Learning](https://arxiv.org/abs/1705.04185) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Analyzing Knowledge Transfer in Deep Q-Networks for Autonomously Handling Multiple Intersections](https://arxiv.org/abs/1705.01197) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Strategy for an Uncompromising Incremental Learner](https://arxiv.org/abs/1705.00744) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Avoiding Catastrophic Forgetting](https://doi.org/10.1016/j.tics.2017.04.001) | 2017 | Trends in Cognitive Sciences | — | — | Metadata verified | metadata_api |
-| [Benchmark Environments for Multitask Learning in Continuous Domains](https://arxiv.org/abs/1708.04352) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Block Neural Network Avoids Catastrophic Forgetting When Learning Multiple Task](https://arxiv.org/abs/1711.10204) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Concept Drift Adaptation by Exploiting Historical Knowledge](https://arxiv.org/abs/1702.03500) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual and One-Shot Learning Through Neural Networks with Dynamic External Memory](https://doi.org/10.1007/978-3-319-55849-3_57) | 2017 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Continual Learning in Generative Adversarial Nets](https://arxiv.org/abs/1705.08395) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual One-Shot Learning of Hidden Spike-Patterns with Neural Network Simulation Expansion and STDP Convergence Predictions](https://arxiv.org/abs/1708.09072) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CORe50: a New Dataset and Benchmark for Continuous Object Recognition](https://arxiv.org/abs/1705.03550) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Generative Dual Memory Network for Continual Learning](https://arxiv.org/abs/1710.10368) | 2017 | Yan Liu. arXiv | — | — | Metadata verified | curated_label |
-| [Dendritic error backpropagation in deep cortical microcircuits](https://arxiv.org/abs/1801.00062) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dex: Incremental Learning for Complex Environments in Deep Reinforcement Learning](https://arxiv.org/abs/1706.05749) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Diffusion-Based Neuromodulation Can Eliminate Catastrophic Forgetting in Simple Neural Networks](https://doi.org/10.1371/journal.pone.0187736) | 2017 | PLOS ONE | — | — | Metadata verified | metadata_api |
-| [ExprGAN: Facial Expression Editing with Controllable Expression Intensity](https://arxiv.org/abs/1709.03842) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fast Incremental SVDD Learning Algorithm with the Gaussian Kernel](https://arxiv.org/abs/1709.00139) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fine-Tuning Deep Neural Networks in Continuous Learning Scenarios](https://doi.org/10.1007/978-3-319-54526-4_43) | 2017 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Generative and Discriminative Text Classification with Recurrent Neural Networks](https://arxiv.org/abs/1703.01898) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GPLAC: Generalizing Vision-Based Robotic Skills using Weakly Labeled Images](https://arxiv.org/abs/1708.02313) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Gradual Tuning: a better way of Fine Tuning the parameters of a Deep Neural Network](https://arxiv.org/abs/1711.10177) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

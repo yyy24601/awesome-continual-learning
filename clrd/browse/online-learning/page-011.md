@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Costs and Benefits of Adopting Lifelong Learning for Software Analytics -- Empirical Study on Brown Build and Risk Prediction](https://doi.org/10.1145/3639477.3639717) | 2024 | Proceedings of the 46th International Conference on Software Engineering: Software Engineering in Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On the discrete-time origins of the replicator dynamics: From convergence to instability and chaos](https://arxiv.org/abs/2402.09824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Distance from Calibration in Sequential Prediction](https://arxiv.org/abs/2402.07458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Growth of Mistakes in Differentially Private Online Learning: A Lower Bound Perspective](https://arxiv.org/abs/2402.16778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Inflation of KNN-Shapley Value](https://arxiv.org/abs/2405.17489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Optimal Regret of Locally Private Linear Contextual Bandit](https://arxiv.org/abs/2404.09413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Performance of Empirical Risk Minimization with Smoothed Data](https://arxiv.org/abs/2402.14987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [LMSFC: A Novel Multidimensional Index based on Learned Monotonic Space Filling Curves](https://doi.org/10.14778/3603581.3603598) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimizing Dynamic Regret on Geodesic Metric Spaces](https://arxiv.org/abs/2302.08652) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiclass Online Learning and Uniform Convergence](https://arxiv.org/abs/2303.17716) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Reinforcement Learning in Continuous Control with Successor Feature-Based Concurrent Composition](https://arxiv.org/abs/2303.13935) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multivariate Probabilistic CRPS Learning with an Application to Day-Ahead Electricity Prices](https://arxiv.org/abs/2303.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Near Optimal Memory-Regret Tradeoff for Online Learning](https://arxiv.org/abs/2303.01673) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural networks: from the perceptron to deep nets](https://arxiv.org/abs/2304.06636) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

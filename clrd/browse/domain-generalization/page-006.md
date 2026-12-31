@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reimagining Text-to-SQL: A Survey of Large Language Model Architectures and Strategies](https://arxiv.org/abs/2611.00171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](https://arxiv.org/abs/2604.07884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReLeaf: Benchmarking Leaf Segmentation across Domains and Species](https://arxiv.org/abs/2605.03784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliability-Aware Checkpoint Selection for Domain Generalization](https://arxiv.org/abs/2609.39934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replay-guided Test-time Adaptation for Fault Diagnosis Under Unseen Operating Conditions](https://arxiv.org/abs/2605.22028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replicating the Signature: Unsupervised Targeted Impersonation Attack on RF Fingerprinting](https://arxiv.org/abs/2607.05549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REPRESENTATION-ACTUAL IMPACT MODULATION THEORY (RAIMT)](https://doi.org/10.5281/zenodo.25020588) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [TRAVELFRAUDBENCH: A Configurable Evaluation Framework for GNN Fraud Ring Detection in Travel Networks](https://arxiv.org/abs/2604.21093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TreeAdapter: Hierarchical Taxonomy-Guided Adapter Composition for Fine-Grained Species Image Generation](https://arxiv.org/abs/2607.24215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding](https://arxiv.org/abs/2607.10990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tri-Info: Generalizable, Interpretable Failure Prediction for VLA Models via Information Theory](https://arxiv.org/abs/2606.19998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TrustDG-BUS: Reliable Breast Ultrasound Lesion Segmentation with Source-Only Domain Generalization and Selective Deployment](https://doi.org/10.3390/diagnostics16244234) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
-| [TSPFN: A Temporal Tabular Foundation Model for Physiological Time Series Classification](https://arxiv.org/abs/2608.31013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Type-Aware Retrieval-Augmented Generation with Dependency Closure for Solver-Executable Industrial Optimization Modeling](https://arxiv.org/abs/2603.03180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

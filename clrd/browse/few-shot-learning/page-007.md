@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Medical Incident Causal Factors and Preventive Measures Generation Using Tag-based Example Selection in Few-shot Learning](https://doi.org/10.1109/bigdata66926.2025.11402504) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&amp;A Forums](https://arxiv.org/abs/2503.16513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedSAGa: Few-shot Memory Efficient Medical Image Segmentation using Gradient Low-Rank Projection in SAM](https://doi.org/10.1109/isbi60581.2025.10980779) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Membership Inference Attacks fueled by Few-Short Learning to detect privacy leakage tackling data integrity](https://arxiv.org/abs/2503.09365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory Is All You Need: Testing How Model Memory Affects LLM Performance in Annotation Tasks](https://arxiv.org/abs/2503.04874) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Modular Classification: Learning to Generalize with Memory Replacement](https://arxiv.org/abs/2504.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaFruit Meets Foundation Models: Leveraging a Comprehensive Multi-Fruit Dataset for Advancing Agricultural Foundation Models](https://doi.org/10.1016/j.compag.2025.109908) | 2025 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning](https://arxiv.org/abs/2508.14285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MiMo-Audio: Audio Language Models are Few-Shot Learners](https://arxiv.org/abs/2512.23808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications](https://arxiv.org/abs/2504.06486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MixPro: Simple yet Effective Data Augmentation for Prompt-based Learning](https://doi.org/10.1007/s13042-025-02548-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MLSD: A Novel Few-Shot Learning Approach to Enhance Cross-Target and Cross-Domain Stance Detection](https://arxiv.org/abs/2509.03725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&amp;A](https://arxiv.org/abs/2412.12358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Block Expanded DINORET: Adapting Natural Domain Foundation Models for Retinal Imaging Without Catastrophic Forgetting](https://arxiv.org/abs/2409.17332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification](https://arxiv.org/abs/2403.17530) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting keyword spotting through on-device learnable user speech characteristics](https://arxiv.org/abs/2403.07802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BrainWave: A Brain Signal Foundation Model for Clinical Applications](https://arxiv.org/abs/2402.10251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bringing Masked Autoencoders Explicit Contrastive Properties for Point Cloud Self-Supervised Learning](https://arxiv.org/abs/2407.05862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Cache Model for Few-Shot Vision-Language Model Adaptation](https://arxiv.org/abs/2410.08895) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalliffusionV2: Personalized Natural Calligraphy Generation with Flexible Multi-modal Control](https://arxiv.org/abs/2410.03787) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CANAL -- Cyber Activity News Alerting Language Model: Empirical Approach vs. Expensive LLM](https://doi.org/10.1109/icaic60265.2024.10433839) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs](https://arxiv.org/abs/2406.12513) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CBR -- Boosting Adaptive Classification By Retrieval of Encrypted Network Traffic with Out-of-distribution](https://arxiv.org/abs/2403.11206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CellularLint: A Systematic Approach to Identify Inconsistent Behavior in Cellular Network Specifications](https://arxiv.org/abs/2407.13742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

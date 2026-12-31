@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RefOnce: Distilling References into a Prototype Memory for Referring Camouflaged Object Detection](https://arxiv.org/abs/2511.20989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resistive memory-based zero-shot liquid state machine for multimodal event data learning](https://doi.org/10.1038/s43588-024-00751-z) | 2025 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust Incomplete-Modality Alignment for Ophthalmic Disease Grading and Diagnosis via Labeled Optimal Transport](https://arxiv.org/abs/2507.04999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Noisy Pseudo-label Learning for Semi-supervised Medical Image Segmentation Using Diffusion Model](https://arxiv.org/abs/2507.16429) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes](https://arxiv.org/abs/2512.12982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemiVT-Surge: Semi-Supervised Video Transformer for Surgical Phase Recognition](https://arxiv.org/abs/2506.01471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Sub-action Prototype Learning for Point-level Weakly-supervised Temporal Action Localization](https://arxiv.org/abs/2309.09060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Pulsar Wind Nebulae contribution to gamma-rays](https://doi.org/10.22323/1.417.0021) | 2023 | Proceedings of 7th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy — PoS(Gamma2022) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Automated Detection of Microbleeds with Anatomical Scale Localization: A Complete Clinical Diagnosis Support Using Deep Learning](https://arxiv.org/abs/2306.13020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Open-set Gesture Recognition via Feature Activation Enhancement and Orthogonal Prototype Learning](https://arxiv.org/abs/2312.02535) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards the Imagenets of ML4EDA](https://arxiv.org/abs/2310.10560) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Visual Taxonomy Expansion](https://doi.org/10.1145/3581783.3613845) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

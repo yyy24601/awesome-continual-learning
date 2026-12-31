@@ -182,6 +182,7 @@
 | [ELPAC: Endpoint-Anchored Latent Progression with Stage-Varying Multimodal Coordination](https://arxiv.org/abs/2611.08541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Bayes with sources of uncertainty: from confidence modelling to sparse estimation](https://arxiv.org/abs/2605.03134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ENSO-ENS: An ENSO ensemble forecasting system simultaneously considering initial condition and model uncertainties](https://doi.org/10.1016/j.apor.2026.105401) | 2026 | Applied Ocean Research | — | — | Metadata verified | metadata_api |
+| [EpiPack: A computational framework for reference mapping and out-of-reference detection for single-cell ATAC-seq data with heterogeneous peak features](https://doi.org/10.1038/s41467-026-78924-9) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [Equivariance and Augmentation for Bayesian Neural Networks](https://arxiv.org/abs/2606.26273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Error Entropy-Based Sparse Bayesian Learning for Noisy Underdetermined Brain Decoding](https://doi.org/10.1088/1741-2552/aece3d) | 2026 | Journal of Neural Engineering | — | — | Metadata verified | metadata_api |
 | [Evaluation of U-235 and U-238 Fission Product Yields Using Bayesian Neural Networks: Comparison of Baseline and Physics-Informed Models](https://arxiv.org/abs/2607.04148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Federated Gaussian Process Learning via Pseudo-Representations for Large-Scale Multi-Robot Systems](https://doi.org/10.65109/yqea8075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Martingale Posterior Samping](https://arxiv.org/abs/2605.18554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows](https://arxiv.org/abs/2612.19854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Flexible and Scalable Bayesian Modelling of Spatio-Temporal Hawkes Processes](https://arxiv.org/abs/2603.28556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

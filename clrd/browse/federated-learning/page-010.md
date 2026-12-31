@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Privacy-Preserving Federated Learning for Cyber Threat Detection and Adaptive Business Continuity in Industrial Automation Networks](https://doi.org/10.38124/ijisrt/26oct731) | 2026 | International Journal of Innovative Science and Research Technology (IJISRT) | — | — | Metadata verified | metadata_api |
+| [Privacy-Preserving Federated Learning for Medical Imaging Across Heterogeneous Hospital Networks](https://doi.org/10.5281/zenodo.25577370) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Privacy-Preserving Federated Learning Framework for Distributed Chemical Process Optimization](https://arxiv.org/abs/2604.26073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy-Preserving Federated Learning: Integrating Zero-Knowledge Proofs in Scalable Distributed Architectures](https://arxiv.org/abs/2605.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy-preserving federated learning on heterogeneous biomedical data using flower](https://doi.org/10.3217/9de61-9mb92) | 2026 | TUGraz OPEN Library (Graz University of Technology) | — | — | Metadata verified | metadata_api |
+| [Privacy-Preserving Federated Learning via Differential Privacy and Homomorphic Encryption for Cardiovascular Disease Risk Modeling](https://arxiv.org/abs/2604.27598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-Preserving Federated Learning with Data-Efficient Vision Transformers for Microscopic Fungal Image Classification](https://doi.org/10.66395/globeis.24) | 2026 | GlobeIS International Journal of Global Information Systems | — | — | Metadata verified | metadata_api |
 | [Privacy-Preserving Federated Learning with Verifiable Fairness Guarantees](https://arxiv.org/abs/2601.12447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy-Preserving Federated Loss Exploration for Vision-Based Perception under Non-IID Data](https://arxiv.org/abs/2610.32626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,6 +84,7 @@
 | [Quantum Federated Learning Based on Bures--Uhlmann Geometry for Heterogeneous Noisy Clients](https://arxiv.org/abs/2608.28379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Key Distribution Secured Federated Learning for Channel Estimation and Radar Spectrum Sensing in 6G Networks](https://arxiv.org/abs/2603.15649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [quyetnv1611/pq-secure-aggregation-mixer: v1.0 – JMST](https://doi.org/10.5281/zenodo.25116519) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling](https://arxiv.org/abs/2612.48257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Radiomics in Medical Imaging: Methods, Applications, and Challenges](https://doi.org/10.3390/jimaging12060220) | 2026 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rancangan Konseptual ZTA-Aware Explainable Federated Learning untuk Deteksi Fraud Keuangan: Evaluasi Komponen dan Sensitivitas pada Benchmark Sintetis Cross-Silo](https://doi.org/10.70428/vnbqky74) | 2026 | Journal of Informatics and Electronics Engineering | — | — | Metadata verified | metadata_api |
 | [Random Reshuffling: General Analysis And Improved Rates](https://arxiv.org/abs/2612.42798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Secure, Verifiable, and Scalable Multi-Client Data Sharing via Consensus-Based Privacy-Preserving Data Distribution](https://arxiv.org/abs/2601.00418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Securing the Future of IoMT in the Post-Quantum Era: An Edge-Native Federated Learning Approach](https://doi.org/10.1109/miot.2026.3704922) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Security Challenges and Protection Strategies for Sustainable Medical Cyber-Physical Systems in Connected Healthcare](https://doi.org/10.1201/9781042014118-21) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [SeFoRA: Sketch-Aggregated Federated Low-Rank Adaptation with Heterogeneous Client Ranks](https://arxiv.org/abs/2608.10144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selected-Sequence Simulation](https://arxiv.org/abs/2612.11132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning](https://arxiv.org/abs/2605.07977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Federated Learning under Data Heterogeneity for Label-Scarce Diatom Classification](https://arxiv.org/abs/2603.29633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-Aware Task Clustering for Federated Cooperative Multi-Task Semantic Communication](https://arxiv.org/abs/2601.17419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-aware Token Selection and Resource Optimization for Communication-efficient Split Federated Fine-tuning in Edge Intelligence](https://arxiv.org/abs/2605.26120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Communication-Enhanced Split Federated Learning for Vehicular Networks: Architecture, Challenges, and Case Study](https://doi.org/10.1109/mcom.001.2500369) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

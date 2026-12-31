@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OEMA: Ontology-Enhanced Multi-Agent Collaboration Framework for Zero-Shot Clinical Named Entity Recognition](https://doi.org/10.1093/jamiaopen/ooag049) | 2026 | JAMIA Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning](https://arxiv.org/abs/2610.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Olympus: A Modular Framework for Training Deployment-Ready Reinforcement Learning-Based Congestion Control](https://arxiv.org/abs/2612.14711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [OmniRAS: Standardizing Foundation Model Training and Evaluation in Robot-Assisted Surgery](https://arxiv.org/abs/2608.31048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On Catastrophic Forgetting in Low-Rank Decomposition-Based Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2603.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes](https://arxiv.org/abs/2610.03829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.23865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On-Device Continual Learning with Dual-Stage Buffer and Dynamic Loss for Point-of-Care Pneumonia Diagnosis](https://arxiv.org/abs/2605.19201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Adapter for All: Towards Unified Representation in Step-Imbalanced Class-Incremental Learning](https://arxiv.org/abs/2603.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [REDAR: Reinforcement-Driven Adaptive Regularisation for Class Incremental Learning](https://arxiv.org/abs/2610.31991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RedDarwin: Evolving Jailbreak Skills against Frontier LLMs](https://arxiv.org/abs/2610.23726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [REDDIT: Forgetting-Resistant Correction of Timestamp Drift in ASR via Replay-Based Distribution Editing](https://arxiv.org/abs/2607.05364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ReDIL-GNN: Resynthesis Domain Incremental Learning for Circuit Graph Neural Networks](https://arxiv.org/abs/2609.18595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reducing catastrophic forgetting in CNNs for plant stress classification using continual learning](https://doi.org/10.1038/s41598-026-59501-y) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Reducing Catastrophic Forgetting in Incremental Learning Models for 5G Malicious Traffic Detection](https://doi.org/10.1007/978-3-032-20735-7_10) | 2026 | Information Systems Engineering and Management | — | — | Metadata verified | metadata_api |
-| [RefEvo: Agentic Design with Co-Evolutionary Verification for Agile Reference Model Generation](https://doi.org/10.1109/iseda70083.2026.11751415) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers](https://arxiv.org/abs/2609.32516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reframing Long-Tailed Learning via Loss Landscape Geometry](https://arxiv.org/abs/2603.21217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

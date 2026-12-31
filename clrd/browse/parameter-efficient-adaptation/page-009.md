@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SpectraMind-Q ZChip Fit 3](https://doi.org/10.5281/zenodo.25676707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA](https://arxiv.org/abs/2607.26052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning](https://arxiv.org/abs/2612.26269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Spooftral: Can Voxtral Audio-Language Model Detect Speech Spoofing?](https://arxiv.org/abs/2609.28713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11789205) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SQUARE: Structured Quantum Representation Adapters as Compact Quadratic Feature Maps for Frozen Language Models](https://arxiv.org/abs/2609.37134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SR$^2$-LoRA: Self-Rectifying Inter-layer Relations in Low-Rank Adaptation for Class-Incremental Learning](https://arxiv.org/abs/2605.07420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](https://arxiv.org/abs/2612.12436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSDA: Bridging Spectral and Structural Gaps via Dual Adaptation for Vision-Based Time Series Forecasting](https://arxiv.org/abs/2605.12550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSM Adapters via Hankel Reduced-order Modeling: Injection Site Determines Task Suitability in Long-Context Fine-Tuning](https://arxiv.org/abs/2606.26290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stabilized Fine-Tuning with LoRA in Federated Learning: Mitigating the Side Effect of Client Size and Rank via the Scaling Factor](https://arxiv.org/abs/2603.08058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stabilizing Decentralized Federated Fine-Tuning via Topology-Aware Alternating LoRA](https://arxiv.org/abs/2602.00451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable-Plastic Subspace Construction for Differentially Private Continual LoRA](https://arxiv.org/abs/2610.17904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,6 +103,7 @@
 | [Token Encoding for Semantic Recovery](https://arxiv.org/abs/2604.12931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning](https://arxiv.org/abs/2610.26754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokenized Key-Gated Adapter Routing: A Secure Access Control Mechanism Against Private Data Leakage in LLMs](https://doi.org/10.1109/tai.2026.3739259) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tool Calling and Abstention in Bangla, English, and Banglish: Prompting and Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.47968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ToPA: Block-wise Toeplitz Adaptation for Expressive and Efficient Fine-Tuning](https://arxiv.org/abs/2610.22883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Parameter-Efficient Adaptation for Cross-Dataset Retinal Vessel Segmentation](https://arxiv.org/abs/2609.26189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoLoRA-SAM: Topology-Aware Parameter-Efficient Adaptation of Foundation Segmenters for Thin-Structure and Cross-Domain Binary Semantic Segmentation](https://arxiv.org/abs/2601.02273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +143,7 @@
 | [TwistedMerge: Certified Higher-Order Diagnostics and Abstention for Model Merging](https://arxiv.org/abs/2607.20887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-Stage Bengali Sentiment Classification: Domain Adaptation Through Continual Learning and Parameter-Efficient Fine-Tuning](https://doi.org/10.1109/isai-nlp66160.2025.11320544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-Stage Personalized Gait Phase Estimation in Stroke Survivors During Exoskeleton-Assisted Walking: An Offline Feasibility Study](https://doi.org/10.1109/tnsre.2026.3755732) | 2026 | IEEE Transactions on Neural Systems and Rehabilitation Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [U(128) Spinor-Muon: Fast On-Manifold Orthogonal Adaptation with Single-Buffer Riemannian Optimization](https://doi.org/10.5281/zenodo.25734291) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [UAV-OVO: Out-of-Viewpoint Generalization in UAV Action Recognition](https://arxiv.org/abs/2605.25615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-CAN: Utility-Aware Contrastive Attenuation for Efficient Unlearning in Generative Recommendation](https://arxiv.org/abs/2602.23400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UIPress: Bringing Optical Token Compression to UI-to-Code Generation](https://arxiv.org/abs/2604.09442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [When Does Geometric View Synthesis Help Wine Label Retrieval? A Public One-Shot Benchmark Across Self-Supervised and Vision-Language Backbones](https://arxiv.org/abs/2609.33359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Parameter-Efficient Fine-Tuning Pay Off for Remote Sensing Image Captioning? A LoRA Study on BLIP-base with Reference-Based and Reference-Free Evaluation](https://doi.org/10.21203/rs.3.rs-12150607/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Adaptation for Camouflaged and Marine Animal Segmentation](https://arxiv.org/abs/2607.02708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation](https://arxiv.org/abs/2612.41902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Efficiency Leaks: Privacy Backdoor in Federated Language Model Fine-Tuning](https://arxiv.org/abs/2606.20553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Generative Augmentation Hurts: A Benchmark Study of GAN and Diffusion Models for Bias Correction in AI Classification Systems](https://arxiv.org/abs/2603.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters](https://arxiv.org/abs/2602.21977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Metrics Disagree: Automatic Similarity vs. LLM-as-a-Judge for Clinical Dialogue Evaluation](https://arxiv.org/abs/2603.00314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When More Parameters Hurt: Foundation Model Priors Amplify Worst-Client Disparity Under Extreme Federated Heterogeneity](https://arxiv.org/abs/2605.08992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When One Adapter Speaks for Many: Discovering Low-Rank Redundancy in Continual Fine-Tuning](https://arxiv.org/abs/2606.28117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When PCOS Meets Eating Disorders: An Explainable AI Approach to Detecting the Hidden Triple Burden](https://doi.org/10.1109/ichi69079.2026.00059) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [When pre-training hurts LoRA fine-tuning: a dynamical analysis via single-index models](https://arxiv.org/abs/2602.02855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](https://arxiv.org/abs/2612.00012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2608.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

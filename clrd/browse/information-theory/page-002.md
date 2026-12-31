@@ -124,6 +124,7 @@
 | [Defense Against Prompt Inversion Attacks: An Information-Theoretic Approach for LLM Collaborative Inference](https://arxiv.org/abs/2606.11592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density Matrix RNN (DM-RNN): A Quantum Information Theoretic Framework for Modeling Musical Context and Polyphony](https://arxiv.org/abs/2601.04592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dependency, Compression, and Synergy: A Unified Information-Theoretic View of Multimodal Learning](https://arxiv.org/abs/2609.14421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deployment-Oriented reliability assessment of machine-learning models for PAH adsorption prediction in soils](https://doi.org/10.1016/j.hazadv.2026.101906) | 2026 | Journal of Hazardous Materials Advances | — | — | Metadata verified | metadata_api |
 | [Derivation of the Born Rule and Operational Quantum Formalism in the Accessibility Framework through Boundary Reduction](https://arxiv.org/abs/2604.27125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing lensless imaging systems to maximize information capture](https://doi.org/10.1364/optica.570334) | 2026 | Optica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Hallucination in LLMs: Tracing the Topological Signatures of Impaired Context Sharing](https://arxiv.org/abs/2609.21096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities](https://arxiv.org/abs/2612.18843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving the Robustness/Accuracy Tradeoff Against Adversarial Attacks Using Information Bottleneck Distillation Through Dual Teachers](https://arxiv.org/abs/2607.27737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incompressible quantum information](https://arxiv.org/abs/2611.28361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Indexing: the Beginning and the End](https://arxiv.org/abs/2607.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

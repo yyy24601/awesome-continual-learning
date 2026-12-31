@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Functional Principal Component Analysis via Functional Pairwise Spatial Signs](https://arxiv.org/abs/2101.06415) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Kalman filters with unknown covariance of multiplicative noise](https://arxiv.org/abs/2110.08740) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Learning of Fixed-Structure Bayesian Networks in Nearly-Linear Time](https://arxiv.org/abs/2105.05555) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Mean Estimation in High Dimensions: An Outlier Fraction Agnostic and Efficient Algorithm](https://arxiv.org/abs/2102.08573) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scale-wise Variance Minimization for Optimal Virtual Signals: An Approach for Redundant Gyroscopes](https://arxiv.org/abs/2106.15997) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spiked Covariance Estimation from Modulo-Reduced Measurements](https://arxiv.org/abs/2110.01150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Downscaling to Chaotic Weather Regimes using Spatially Conditioned Gaussian Random Fields with Adaptive Covariance](https://arxiv.org/abs/2105.08188) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Channel Covariance Estimation from Limited Samples for Large Antenna Arrays](https://arxiv.org/abs/2110.03324) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test of Weak Separability for Spatially Stationary Functional Field](https://arxiv.org/abs/2111.03252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Atacama Cosmology Telescope: Detection of the Pairwise Kinematic Sunyaev-Zel&#x27;dovich Effect with SDSS DR15 Galaxies](https://doi.org/10.1103/physrevd.104.043502) | 2021 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Completion of Covariance Kernels](https://arxiv.org/abs/2107.07350) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The folded concave Laplacian spectral penalty learns block diagonal sparsity patterns with the strong oracle property](https://arxiv.org/abs/2107.03494) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Parameter-Level Performance of Covariance Matrix Conditioning in Cosmic Microwave Background Data Analyses](https://doi.org/10.1093/mnras/stac573) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Statistical Estimation and Valid Confidence Intervals Under Differential Privacy](https://doi.org/10.5705/ss.202022.0276) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Intrinsic dimension estimation of data by principal component analysis](https://arxiv.org/abs/1002.2050) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LiquidXML: Adaptive XML Content Redistribution](https://arxiv.org/abs/1008.0557) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Adaptive Learning with Binary Neurons](https://arxiv.org/abs/0904.4587) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Experience-driven formation of parts-based representations in a model of layered visual memory](https://doi.org/10.3389/neuro.10.015.2009) | 2009 | Frontiers in Computational Neuroscience | — | — | Metadata verified | metadata_api |
+| [On the Optimal Convergence Probability of Univariate Estimation of Distribution Algorithms](https://arxiv.org/abs/0901.0597) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The Revolution in Astronomy Education: Data Science for the Masses](https://arxiv.org/abs/0909.3895) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Principles of Lifelong Learning for Predictive User Modeling](http://link.springer.com/10.1007/978-3-540-73078-1_7) | 2009 | User Modeling | — | — | Candidate | curated_label |
+| [How to grow a bubble: A model of myopic adapting agents](https://arxiv.org/abs/0806.2989) | 2008 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Social Recommendations within the Multimedia Sharing Systems](https://doi.org/10.1007/978-3-540-87781-3_40) | 2008 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [An Adaptive Strategy for the Classification of G-Protein Coupled Receptors](https://arxiv.org/abs/0704.3453) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A simple spontaneously active Hebbian learning model: homeostasis of activity and connectivity, and consequences for learning and epileptogenesis](https://doi.org/10.1103/physreve.76.041909) | 2007 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Evolving Classifiers: Methods for Incremental Learning](https://arxiv.org/abs/0709.3965) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning to Bluff](https://arxiv.org/abs/0705.0693) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Line Condition Monitoring using Computational Intelligence](https://arxiv.org/abs/0705.2310) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalability and Optimisation of a Committee of Agents Using Genetic Algorithm](https://arxiv.org/abs/0705.1757) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Arbitrage in Fractal Modulated Markets When the Volatility is Stochastic](https://arxiv.org/abs/cs/0501054) | 2005 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Response Variability Increases Neural Network Robustness to Synaptic Noise](https://arxiv.org/abs/q-bio/0510036) | 2005 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bayesian Treatment of Incomplete Discrete Data applied to Mutual Information and Feature Selection](https://arxiv.org/abs/cs/0306126) | 2003 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [openDaVE - a data visualisation and transformation framework](https://arxiv.org/abs/cond-mat/0210429) | 2002 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Robust Feature Selection by Mutual Information Distributions](https://arxiv.org/abs/cs/0206006) | 2002 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preventing Catastrophic Interference in  MultipleSequence Learning Using Coupled Reverberating Elman Networks](http://leadserv.u-bourgogne.fr/IMG/pdf/CogSci2002.Rsrn.pdf) | 2002 | Proceedings of the 24th Annual Conference of the Cognitive Science Society | — | — | Candidate | curated_label |
+| [The Organization of Behavior: A Neuropsychological Theory](https://www.amazon.com/Organization-Behavior-Neuropsychological-Theory/dp/0805843000) | 2002 | Lawrence Erlbaum | — | — | Candidate | curated_label |
+| [Storage Capacity of the Tilinglike Learning Algorithm](https://doi.org/10.1063/1.1358157) | 2001 | AIP Conference Proceedings | — | — | Metadata verified | metadata_api |
 | [Negative Transfer Errors in Sequential Cognitive Skills: Strong-but-wrong Sequence Application.](http://doi.apa.org/getdoi.cfm?doi=10.1037/0278-7393.26.3.601) | 2000 | Journal of Experimental Psychology: Learning, Memory, and Cognition | — | — | Candidate | curated_label |
 | [Synaptic Plasticity: Taming the Beast](https://www.nature.com/articles/nn1100_1178) | 2000 | Nature Neuroscience | — | — | Candidate | curated_label |
 | [Catastrophic forgetting in connectionist networks](https://doi.org/10.1016/s1364-6613%2899%2901294-2) | 1999 | Trends in Cognitive Sciences | — | — | Metadata verified | metadata_api |
@@ -38,8 +63,6 @@
 | [Han I, Park S, Oh S, et al. &#42;&#42;FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability-Plasticity Tradeoff&#42;&#42; (Oral)&#91;J&#93;. arXiv preprint arXiv:2602.08040, 2026](https://openreview.net/forum?id=CfZLxT3zIZ) | Unknown | Unknown | — | — | Candidate | — |
 | [Implicit Under-Parameterization Inhibits Data-Efficient Deep Reinforcement Learning](https://openreview.net/forum?id=O9bnihsFfXU) | Unknown | Unknown | — | — | Candidate | — |
 | [Large Language Model Can Continue Evolving From Mistakes](https://arxiv.org/abs/2404.08707) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning on the Job: Online Lifelong and Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/7079) | Unknown | Unknown | — | — | Candidate | — |
-| [Learning to Solve NLP Tasks in an Incremental Number of Languages](https://aclanthology.org/2021.acl-short.106/) | Unknown | Unknown | — | — | Candidate | — |
 | [Lee D, Lee D, Kwack T Y, et al. &#42;&#42;Policy Compatible Skill Incremental Learning via Lazy Learning Interface&#42;&#42;(Spotlight)&#91;J&#93;. arXiv preprint arXiv:2509.20612, 2025](https://arxiv.org/abs/2509.20612) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Lifelong and Continual Learning Dialogue System](https://books.google.com.sg/books?hl=en&lr=&id=qvzsEAAAQBAJ&oi=fnd&pg=PR7&dq=Lifelong+and+Continual+Learning+Dialogue+System&ots=124YNrCIxl&sig=Gt0IXvSOQmIXZbcHXsn0Ct7XHDE&redir_esc=y#v=onepage&q=Lifelong%20and%20Continual%20Learning%20Dialogue%20System&f=false) | Unknown | Unknown | — | — | Candidate | — |
 | [Liu Z, Fu G, Du C, et al. &#42;&#42;Continual Bench: Continual Reinforcement Learning by Planning with Online World Models&#42;&#42; (Spotlight)&#91;J&#93;. arXiv preprint arXiv:2507.09177, 2025](https://arxiv.org/abs/2507.09177) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

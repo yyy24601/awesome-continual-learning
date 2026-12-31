@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [(&#42;) A Framework for Evaluating Gradient Leakage Attacks in Federated Learning. 2020-04-22](https://arxiv.org/abs/2004.10397) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A generic framework for privacy preserving deep learning. PPML 2018. 2018-11-09](https://arxiv.org/abs/1811.04017) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Hybrid Approach to Privacy-Preserving Federated Learning. AISec 2019. 2018-12-07](https://arxiv.org/abs/1812.03224) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Analyzing Federated Learning through an Adversarial Lens. ICML 2019](https://arxiv.org/abs/1811.12470) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An End-to-End Encrypted Neural Network for Gradient Updates Transmission in Federated Learning. 2019-08-22](https://arxiv.org/abs/1908.08340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Anonymizing Data for Privacy-Preserving Federated Learning. 2020-02-21](https://arxiv.org/abs/2002.09096) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Anonymizing Data for Privacy-Preserving Federated Learning. ECAI 2020](https://arxiv.org/abs/2002.09096) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Overview of Federated Deep Learning Privacy Attacks and Defensive Strategies. 2020-04-01](https://arxiv.org/abs/2004.04676) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Review of Privacy Preserving Federated Learning for Private IoT Analytics](https://arxiv.org/abs/2004.11794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing. 2020-06-08](https://arxiv.org/abs/2006.04593) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Asynchronous Online Federated Learning for Edge Devices](https://arxiv.org/abs/1911.02134) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

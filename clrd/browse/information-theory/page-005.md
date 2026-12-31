@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Multi-modal Task-oriented Communications with Redundancy-aware Representations](https://arxiv.org/abs/2511.08642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SA$^{2}$GFM: Enhancing Robust Graph Foundation Models with Structure-Aware Semantic Augmentation](https://arxiv.org/abs/2512.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Multi-task Edge Sensing via Task-oriented Joint Information Gathering and Broadcast](https://arxiv.org/abs/2504.11843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Graph-Based Dependency Parsing with Arc Vectorization and Attention-Based Refinement](https://arxiv.org/abs/2501.09451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SDMFFN: a novel specular detection median filtering fusion network for specular reflection removal in endoscopic images](https://doi.org/10.1088/2057-1976/ae291d) | 2025 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [Seeing What You Say: Expressive Image Generation from Speech](https://arxiv.org/abs/2511.03423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Task-Oriented Lossy Compression with Data, Perception, and Classification Constraints](https://arxiv.org/abs/2405.04144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TexShape: Information Theoretic Sentence Embedding for Language Models](https://arxiv.org/abs/2402.05132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Causal Information Bottleneck and Optimal Causal Variable Abstractions](https://arxiv.org/abs/2410.00535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Devil is in the Sources! Knowledge Enhanced Cross-Domain Recommendation in an Information Bottleneck Perspective](https://arxiv.org/abs/2409.19574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tighter Bounds on the Information Bottleneck with Application to Deep Learning](https://arxiv.org/abs/2402.07639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TimeSieve: Extracting Temporal Dynamics through Information Bottlenecks](https://arxiv.org/abs/2406.05036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

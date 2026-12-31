@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Forecasting Energy Availability in Local Energy Communities via LSTM Federated Learning](https://doi.org/10.1007/978-3-031-93598-5_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forensic Readiness for the Internet of Vehicles: A Review of Evidence Sources, Detection Signals, and Investigation Workflows](https://doi.org/10.5281/zenodo.25055957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forget to Generalize: Iterative Adaptation for Generalization in Federated Learning](https://arxiv.org/abs/2602.04536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://doi.org/10.1109/icc59461.2026.11586784) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundation model-based federated learning for machine fault diagnosis](https://doi.org/10.1016/j.cjme.2026.100233) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](https://arxiv.org/abs/2612.37342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation](https://arxiv.org/abs/2612.45690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data](https://doi.org/10.1080/08839514.2026.2773287) | 2026 | Applied Artificial Intelligence | — | — | Conflict | metadata_api |
 | [Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data](https://doi.org/10.6084/m9.figshare.35450697) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Machine learning for non-terrestrial network-assisted Internet of Things: a bibliometric and thematic analysis of agriculture and cross-domain applications](https://doi.org/10.7717/peerj-cs.4132) | 2026 | PeerJ Computer Science | — | — | Metadata verified | metadata_api |
-| [Machine Learning for Specialized QKD Aspects: A Survey of Adaptive Protocols, Free-Space Links, 6G Integration, and Steerability-Aware Security](https://arxiv.org/abs/2608.08280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning Powered Digital Twin Predictive Load Frequency Enhancement Using Federated Deep Neuro Fuzzy Optimisation in Blockchain Secured Electric Vehicle Enabled Renewable Microgrids](https://doi.org/10.1007/s44196-026-01778-y) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | metadata_api |
-| [Magnetic Resonance Imaging as a Molecular Oracle: Radiogenomic Mapping of Isocitrate Dehydrogenase and 1p/19q Status in Gliomas](https://doi.org/10.12809/hkjr2518077) | 2026 | Hong Kong Journal of Radiology | — | — | Metadata verified | metadata_api |
-| [Making Cross-Continental Federated Learning Repeatable with FLIP: a Multi-Application Study](https://arxiv.org/abs/2609.36001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scene-Level Conformal Guarantees for Bird&#x27;s-Eye-View Object Detection with Per-Axis Uncertainty Scales](https://arxiv.org/abs/2612.12332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCORE: Shape-Conforming Regions for Flight in Enclosed, Degraded Environments](https://arxiv.org/abs/2608.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCP-NL2TL: Selective Conformal Prediction with Semantic Verification for Natural Language to Temporal Logic Specifications](https://arxiv.org/abs/2608.05439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [scprism](https://doi.org/10.5281/zenodo.25036162) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction](https://arxiv.org/abs/2612.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEASONAL AND CONDITIONAL COVERAGE OF CONFORMAL PREDICTION INTERVALS FOR GRIDDED DAILY SOLAR IRRADIATION IN FIVE TURKISH CITIES](https://doi.org/10.51477/mejs.2071529) | 2026 | Middle East Journal of Science | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Toward IIT-Inspired Consciousness in LLMs: A Reward-Based Learning Framework](https://arxiv.org/abs/2601.22786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Integrating Adaptive Experience Replay and Online Uncertainty Estimation in Safe Actor-Critic Optimal Control](https://arxiv.org/abs/2608.04732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Calibrating Prompt Tuning of Vision-Language Models](https://arxiv.org/abs/2602.19024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Dependable Retrieval-Augmented Generation Using Factual Confidence Prediction](https://arxiv.org/abs/2605.05244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Generation-Efficient Uncertainty Estimation in Large Language Models](https://arxiv.org/abs/2605.06053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Intrinsically Calibrated Uncertainty Quantification in Industrial Data-Driven Models via Diffusion Sampler](https://doi.org/10.1109/tii.2026.3680957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

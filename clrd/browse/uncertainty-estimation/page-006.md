@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Prediction Uncertainty Estimates from BatchEnsemble](https://arxiv.org/abs/2601.21581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of FUTURE-AI safeguards against critical under- triage in breast density classification across mammography sites](https://doi.org/10.21203/rs.3.rs-12083425/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [EVD-Bench: A Comprehensive Benchmark for EEG-to-Image Decoding](https://arxiv.org/abs/2611.30061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviATTA: Evidential Active Test-Time Adaptation for Medical Segment Anything Models](https://arxiv.org/abs/2603.14666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +48,8 @@
 | [FACE-net: Factual Calibration and Emotion Augmentation for Retrieval-enhanced Emotional Video Captioning](https://arxiv.org/abs/2603.17455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Failure-Time Delayed-Feedback Adaptive Conformal Inference Across Model Families on C-MAPSS Remaining Useful Life Shifts](https://doi.org/10.5281/zenodo.25288894) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fairness under uncertainty in sequential decisions](https://doi.org/10.1145/3805689.3812272) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fair Remaining-Useful-Life Estimation Across Machine Vintages in Kumasi Sawmills: Group Calibration Constraints and Maintenance-Budget Equity](https://doi.org/10.83842/ajai_artificial_intelligen_65.66328) | 2026 | Unknown | — | — | Conflict | — |
+| [Fair Remaining-Useful-Life Estimation Across Machine Vintages in Kumasi Sawmills: Group Calibration Constraints and Maintenance-Budget Equity](https://doi.org/10.5281/zenodo.25714260) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering](https://arxiv.org/abs/2601.00269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAKE NEWS DETECTION USING ARTIFICIAL INTELLIGENCE](https://doi.org/10.5281/zenodo.24917348) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FanCyqlone: A Parallelized Solver for Multi-Horizon Optimal Control](https://arxiv.org/abs/2611.17221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting](https://arxiv.org/abs/2612.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis](https://doi.org/10.5281/zenodo.22232372) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Hybrid Adaptive Kalman Filtering for Data-Efficient Joint Tracking and Classification](https://arxiv.org/abs/2606.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
-| [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

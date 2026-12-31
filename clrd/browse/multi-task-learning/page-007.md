@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SpeechAccentLLM: A Unified Framework for Foreign Accent Conversion and Text to Speech](https://arxiv.org/abs/2507.01348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speech as a Multimodal Digital Phenotype for Multi-Task LLM-based Mental Health Prediction](https://arxiv.org/abs/2505.23822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speech Intelligibility Assessment with Uncertainty-Aware Whisper Embeddings and sLSTM](https://arxiv.org/abs/2509.03013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets](https://arxiv.org/abs/2506.08013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STEMTOX: From Collaborative Tags to Fine-Grained Toxic Meme Detection via Entropy-Guided Multi-Task Learning](https://doi.org/10.1162/tacl.a.801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepback: Enhanced Disentanglement for Voice Conversion via Multi-Task Learning](https://arxiv.org/abs/2501.15613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stereotype Detection as a Catalyst for Enhanced Bias Detection: A Multi-Task Learning Approach](https://arxiv.org/abs/2507.01715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STRelay: A Universal Spatio-Temporal Relaying Framework for Location Prediction over Human Trajectory Data](https://arxiv.org/abs/2508.16620) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [DTN: Deep Multiple Task-specific Feature Interactions Network for Multi-Task Recommendation](https://arxiv.org/abs/2408.11611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Attention Frequency Fusion at Multi-Scale for Joint Segmentation and Deformable Medical Image Registration](https://arxiv.org/abs/2409.19658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Domain Coarse-to-Fine Progressive Estimation Network for Simultaneous Denoising, Limited-View Reconstruction, and Attenuation Correction of Cardiac SPECT](https://arxiv.org/abs/2401.13140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Label Learning With Irregularly Present Labels](https://arxiv.org/abs/2410.14380) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Adaptive Optimization for Effective Sentiment Analysis Fine-Tuning on Large Language Models](https://arxiv.org/abs/2408.11856) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic technology impact analysis: A multi-task learning approach to patent citation prediction](https://arxiv.org/abs/2411.09184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECRC: Emotion-Causality Recognition in Korean Conversation for GCN](https://arxiv.org/abs/2403.10764) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEGMamba: Bidirectional State Space Model with Mixture of Experts for EEG Multi-task Classification](https://arxiv.org/abs/2407.20254) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and Effective Weight-Ensembling Mixture of Experts for Multi-Task Model Merging](https://arxiv.org/abs/2410.21804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

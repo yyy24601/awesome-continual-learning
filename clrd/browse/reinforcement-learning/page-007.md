@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CausalGDP: Causality-Guided Diffusion Policies for Reinforcement Learning](https://arxiv.org/abs/2602.09207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causality-Guided Interpretable Policy Transfer](https://doi.org/10.17632/xhz4dr2sxw) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [Causally aware reinforcement learning agents for autonomous cyber defence](https://doi.org/10.1016/j.knosys.2024.112521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Reinforcement Learning for Generalizable Radio Resource Management in 6G](https://doi.org/10.1109/mcom.001.2500603) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | metadata_api |
+| [Causal reinforcement learning for personalized adaptive interventions in mild cognitive impairment](https://doi.org/10.1038/s41746-026-03287-w) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
+| [CaveAgent: Transforming LLMs into Stateful Runtime Operators](https://arxiv.org/abs/2601.01569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning](https://arxiv.org/abs/2602.21655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](https://arxiv.org/abs/2612.11346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs](https://arxiv.org/abs/2611.35990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certified Inverse Feature Attribution](https://arxiv.org/abs/2612.03657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certified RGSL-Safe-GNN-PPO: Spectrally Certified Safe Deep Reinforcement Learning for Survivable Traffic Engineering in Programmable Networks](https://doi.org/10.5281/zenodo.25389511) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Certified Robustness for Deep Reinforcement Learning: A Survey](https://arxiv.org/abs/2612.40271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Certifying Hamilton-Jacobi Reachability Learned via Reinforcement Learning](https://arxiv.org/abs/2602.16475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations](https://arxiv.org/abs/2612.12468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning](https://arxiv.org/abs/2612.04778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,6 +123,7 @@
 | [Constraint-Guided Graph Reinforcement Learning for Heterogeneous Spatial Coverage Optimization](https://doi.org/10.3390/electronics15245870) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Constraint-Rectified Training for Efficient Chain-of-Thought](https://arxiv.org/abs/2602.12526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraint-Satisfying Floor Plan Generation Based on Domain-Specific Tokens and Reinforcement Learning with Verifiable Rewards](https://doi.org/10.21203/rs.3.rs-11753783/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Construction Method for a Deep Reinforcement Learning-Based Autonomous Decision-Making System for Embodied Intelligent Manipulators in Dynamic Tasks](https://doi.org/10.63367/199115992026123706019) | 2026 | 電腦學刊 | — | — | Metadata verified | metadata_api |
 | [Construct, Merge, Solve &amp; Adapt with Reinforcement Learning for the min-max Multiple Traveling Salesman Problem](https://arxiv.org/abs/2602.23579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction](https://arxiv.org/abs/2612.12429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Content Clipping: Stabilizing Language-Model Training at the Data Source](https://arxiv.org/abs/2612.12169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +153,7 @@
 | [Coordinated dispatch of virtual power plants and shared energy storage in electricity spot markets using safe multi-agent deep reinforcement learning](https://doi.org/10.1038/s41598-026-83864-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Coordinated Offloading: Cooperative Multi-Agent Reinforcement Learning for the Edge-Cloud Continuum](https://arxiv.org/abs/2611.25932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coordinated Optimization of Signal Timing and Eco-Trajectories at Mixed-Traffic Intersections Based on Deep Reinforcement Learning](https://doi.org/10.4271/2026-99-3323) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | metadata_api |
+| [Coordination and Communication Mechanisms for Improving Multi- Agent System Performance: From Classical Multi-Agent Systems to LLM-Based Agents](https://seriesofconference.com/index.php/SCJ/article/view/841) | 2026 | CPS Digital Library - Series of Conferences | — | — | Metadata verified | metadata_api |
 | [CoPlay: Learning When to Speak and What to Say as Game Companions](https://arxiv.org/abs/2611.37162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning](https://arxiv.org/abs/2611.40967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORE: Code-based Inverse Self-Training Framework with Graph Expansion for Virtual Agents](https://arxiv.org/abs/2601.02201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +204,3 @@
 | [Data Centre Networking: A Review of Architectures, Traffic Optimization, Congestion Control, and AI-Based Management](https://doi.org/10.5281/zenodo.25078153) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Centric Interpretability for LLM-based Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.05183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven control of hydraulic impact hammers under strict operational and control constraints](https://arxiv.org/abs/2601.07813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven Linearization of Operational Dynamics of Soft Open Points in Power Distribution Networks](https://arxiv.org/abs/2611.25307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Network LQG Mean Field Games with Heterogeneous Populations via Integral Reinforcement Learning](https://doi.org/10.1016/j.ifacol.2026.09.033) | 2026 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Data-Driven Precision Control of Soft Helicoid Robots](https://arxiv.org/abs/2611.11709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven simulation of the brain&#x27;s response to stimulation: a system identification approach for closed-loop neuromodulation, piloted in adaptive deep brain stimulation](https://arxiv.org/abs/2611.24818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [dataRLsec: Safety, Security, and Reliability With Robust Offline Reinforcement Learning for DPAs](https://doi.org/10.1109/icaic67076.2026.11395867) | 2026 | IEEE 5th International Conference on AI in Cybersecurity (ICAIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dataset of de novo generated small molecules targeting the Mpox virus](https://doi.org/10.1038/s41597-026-09122-x) | 2026 | Scientific Data | — | — | Metadata verified | metadata_api |
-| [Dataset: Reinforcement learning-driven multi-objective optimization framework for the design of hybrid fiber reinforced concrete](https://doi.org/10.5281/zenodo.25480268) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [David vs. Goliath: Verifiable Agent-to-Agent Jailbreaking via Reinforcement Learning](https://arxiv.org/abs/2602.02395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D&#x27;BEAST: Logged Bad Experiences as Explanation for Autonomous Driving Agents](https://arxiv.org/abs/2611.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DCoPilot: Generative AI-Empowered Policy Adaptation for Dynamic Data Center Operations](https://doi.org/10.1109/iccps68698.2026.00025) | 2026 | ACM/IEEE 17th International Conference on Cyber-Physical Systems (ICCPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DDPG-based task computation for edge–cloud computing in hybrid action spaces](https://doi.org/10.1038/s41598-026-81521-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [DeALR: Decoupled Audio-Latent Optimization with Acoustic Backtracking for Test-Time Reasoning](https://arxiv.org/abs/2611.15439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Debugging Tools for Reward Misalignment](https://arxiv.org/abs/2612.11961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration](https://arxiv.org/abs/2611.15521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision-Aligned Reinforcement Learning for Time-Series Foundation Models](https://arxiv.org/abs/2612.03928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision-Focused Reinforcement Learning for LLM Post-Training](https://arxiv.org/abs/2611.25597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DecisionLLM: Large Language Models for Long Sequence Decision Exploration](https://arxiv.org/abs/2601.10148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory](https://arxiv.org/abs/2611.40092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision Support and Optimization in Sustainable Engineering](https://doi.org/10.1201/9781042014118-6) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |

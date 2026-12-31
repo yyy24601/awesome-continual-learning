@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EdgeLoc: A Communication-Adaptive Parallel System for Real-Time Localization in Infrastructure-Assisted Autonomous Driving](https://arxiv.org/abs/2405.12120) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EdgeOL: Efficient in-situ Online Learning on Edge Devices](https://arxiv.org/abs/2401.16694) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EduNLP: Towards a Unified and Modularized Library for Educational Resources](https://arxiv.org/abs/2406.01276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective and secure federated online learning to rank](https://doi.org/10.14264/2264705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Littlestone Dimension](https://arxiv.org/abs/2411.15109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficiently Identifying Watermarked Segments in Mixed-Source Texts](https://arxiv.org/abs/2410.03600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Inference and Learning in Partially Known Nonlinear State-Space Models by Learning Expressive Degrees of Freedom Offline](https://arxiv.org/abs/2409.09331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Online Transfer Learning for RSV Case Detection](https://arxiv.org/abs/2402.01987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On picking operations in e-commerce warehouses: Insights from the complete-information counterpart](https://arxiv.org/abs/2410.14316) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On rough mereology and VC-dimension in treatment of decision prediction for open world decision systems](https://arxiv.org/abs/2406.13329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Costs and Benefits of Adopting Lifelong Learning for Software Analytics -- Empirical Study on Brown Build and Risk Prediction](https://doi.org/10.1145/3639477.3639717) | 2024 | Proceedings of the 46th International Conference on Software Engineering: Software Engineering in Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the discrete-time origins of the replicator dynamics: From convergence to instability and chaos](https://arxiv.org/abs/2402.09824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Distance from Calibration in Sequential Prediction](https://arxiv.org/abs/2402.07458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Growth of Mistakes in Differentially Private Online Learning: A Lower Bound Perspective](https://arxiv.org/abs/2402.16778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

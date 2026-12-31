@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum](https://arxiv.org/abs/2612.05426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnlinkableDFL: A Framework for Network-Layer Unlinkability in Decentralized Federated Learning](https://arxiv.org/abs/2602.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking Multi-Site Clinical Data: A Federated Approach to Privacy-First Child Autism Behavior Analysis](https://arxiv.org/abs/2604.02616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression](https://arxiv.org/abs/2612.20567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Head Network Personalization for Split Computing via Federated Learning](https://arxiv.org/abs/2610.27952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling the Depth-Performance Dilemma in Split-Federated Fine-tuning of LLMs](https://arxiv.org/abs/2608.22188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unveiling the Security Risks of Federated Learning in the Wild: From Research to Practice](https://arxiv.org/abs/2603.20615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Upholding Robustness in Federated Learning: Trends, Emerging Strategies, and Research Opportunities](https://arxiv.org/abs/2609.28722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using a Verified-Null Multi-Region Health Dataset to Isolate the Cost of Non-IID Heterogeneity in Federated Hospital-Demand Models](https://doi.org/10.3390/make8120446) | 2026 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | metadata_api |
 | [USPLIT-VQA: U-Shaped Split Learning for Visual Question Answering with Contribution-Aware Weighted Aggregation](https://doi.org/10.1109/smc63593.2026.11789224) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [V2V Communications Using Blockchain-Enabled 6G Technology and Federated Learning](https://doi.org/10.1109/globecom54140.2023.10437406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Convergence Theory of Flexible ALADIN for Distributed Optimization](https://arxiv.org/abs/2503.20716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative Decentralized Backdoor Attacks on Vertical Federated Learning](https://arxiv.org/abs/2501.09320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Corrected with the Latest Version: Make Robust Asynchronous Federated Learning Possible](https://arxiv.org/abs/2504.04081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correcting Before Adapting: Gradient Correction for Federated Adaptive Optimization](https://arxiv.org/abs/2502.02727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Cloud Data Privacy Protection: Optimizing Collaborative Mechanisms of AI Systems by Integrating Federated Learning and LLMs](https://arxiv.org/abs/2505.13292) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cutting Through Privacy: A Hyperplane-Based Data Reconstruction Attack in Federated Learning](https://arxiv.org/abs/2505.10264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DaringFed: A Dynamic Bayesian Persuasion Pricing for Online Federated Learning under Two-sided Incomplete Information](https://arxiv.org/abs/2505.05842) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Assetization via Resources-decoupled Federated Learning](https://arxiv.org/abs/2501.14588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Breakthroughs and Future Directions in AI Infrastructure: A Comprehensive Review](https://arxiv.org/abs/2505.16771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Laplacian-Constrained Personalized Federated Learning](https://arxiv.org/abs/2505.07575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Free Black-Box Federated Learning via Zeroth-Order Gradient Estimation](https://arxiv.org/abs/2503.06028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

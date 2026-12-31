@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility](https://arxiv.org/abs/2611.22295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets](https://arxiv.org/abs/2610.29025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Singleton Higson Coronas and Coarse Ends of Polish Groups](https://arxiv.org/abs/2612.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://arxiv.org/abs/2612.43538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
 | [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Beyond the Mud: Datasets and Benchmarks for Computer Vision in Off-Road Racing](https://arxiv.org/abs/2402.08025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain MRI detection by Sematic Segmentation models- Transfer Learning approach](https://arxiv.org/abs/2405.14886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge the Modality and Capability Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Class-based Subset Selection for Transfer Learning under Extreme Label Shift](https://arxiv.org/abs/2501.00162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLe and LYS at BioASQ MESINESP8 Task: similarity based descriptor assignment in Spanish](https://arxiv.org/abs/2402.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Behavioral Credit Modeling: transferability from private to central data](https://arxiv.org/abs/2401.09778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-lingual Transfer Learning for Javanese Dependency Parsing](https://arxiv.org/abs/2401.12072) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

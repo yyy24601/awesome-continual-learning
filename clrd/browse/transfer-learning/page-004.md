@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comparative Analysis of Custom CNN Architectures versus Pre-trained Models and Transfer Learning: A Study on Five Bangladesh Datasets](https://arxiv.org/abs/2601.04352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Deep Restoration of Film Negatives under Synthetic and Real-World Domain Shift](https://doi.org/10.5281/zenodo.24971446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Comparative Evaluation of Pre-trained Convolutional Neural Networks for Multi-class Skin Lesion Classification: Impact of Fine-Tuning vs. Frozen-Base Transfer Learning](https://doi.org/10.7759/cureus.121167) | 2026 | Cureus | — | — | Metadata verified | metadata_api |
 | [Comparative Study of Word Alignment Algorithms for a Russian-English Pair](https://doi.org/10.25205/1818-7935-2026-24-3-41-52) | 2026 | Vestnik NSU Series Linguistics and Intercultural Communication | — | — | Metadata verified | metadata_api |
@@ -14,6 +16,7 @@
 | [Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization](https://arxiv.org/abs/2601.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compute‐Aware Remaining Useful Life Prediction via Stage‐Aware Token‐Risk Routing and a Residual Expert](https://doi.org/10.1002/qre.70538) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Computed tomography-based transformer model for non-invasive prediction of portal venous pressure in chronic liver diseases](https://doi.org/10.3748/wjg.121435) | 2026 | World Journal of Gastroenterology | — | — | Metadata verified | metadata_api |
+| [Conditional gains and negative transfer in mixture-of-experts domain generalization for satellite-based well-being mapping](https://doi.org/10.1117/12.3140992) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Confessions of a Masked MDP](https://arxiv.org/abs/2610.28360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access](https://arxiv.org/abs/2611.38874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +138,7 @@
 | [Development of a Deep Reinforcement Learning Approach for Transition State Search in Molecular Systems: A Transferable Model Across Structural and Dimensional Variations](https://arxiv.org/abs/2610.39329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dexterous Robotic Hands in the Foundation-Model Era: A Full-Stack Survey of Hardware, Data, Cross-Embodiment Transfer, Learning, and Evaluation](https://arxiv.org/abs/2611.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning](https://arxiv.org/abs/2612.38838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DHChange: learning under source and supervision heterogeneity for unified remote sensing change detection](https://doi.org/10.1007/s40747-026-02582-z) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Diabetic Retinopathy Prediction Using Machine Learning](https://doi.org/10.5281/zenodo.25654616) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Quantum Architecture Search with Quantum Transfer Learning for Brain Foundation Model](https://arxiv.org/abs/2612.10250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy transfer in poor man’s magnetohydrodynamic simulations](https://doi.org/10.3389/fspas.2026.2008380) | 2026 | Frontiers in Astronomy and Space Sciences | — | — | Metadata verified | metadata_api |
-| [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
-| [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

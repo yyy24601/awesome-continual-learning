@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](https://arxiv.org/abs/2612.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2611.01628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-Online Reinforcement Learning for Linear Mixture MDPs](https://arxiv.org/abs/2604.11994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-to-Online Learning in Linear Bandits](https://arxiv.org/abs/2606.04305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing](https://arxiv.org/abs/2612.16487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RegionFence: Adaptive Concurrency Control for Blockchain Parallel Transaction Execution](https://arxiv.org/abs/2611.02164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Analysis of Sleeping Competing Bandits](https://arxiv.org/abs/2603.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret Bounds for Competitive Resource Allocation with Endogenous Costs](https://arxiv.org/abs/2603.18999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret-Driven Portfolios: LLM-Guided Smart Clustering for Optimal Allocation](https://arxiv.org/abs/2601.17021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret Guarantees for Model-Free Cooperative Filtering under Asynchronous Observations](https://arxiv.org/abs/2603.05661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

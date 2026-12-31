@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A review of single-source unsupervised domain adaptation](https://arxiv.org/abs/1901.05335) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 06 Dec 2020](https://arxiv.org/abs/2012.03358) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 10 Jun 2019](https://arxiv.org/abs/1906.04053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 10 May 2019](https://arxiv.org/abs/1905.04094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 10 Oct 2018](https://arxiv.org/abs/1810.04472) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 10 Sep 2018](https://arxiv.org/abs/1809.03625) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Arxiv 11 Aug 2023](https://arxiv.org/abs/2308.05988) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 11 Jun 2019](https://arxiv.org/abs/1906.04338) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 12 Jun 2019](https://arxiv.org/abs/1906.05199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 13 Apr 2019](https://arxiv.org/abs/1904.06490) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 13 Dec 2018](https://arxiv.org/abs/1812.05313) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 13 Sep 2019](https://arxiv.org/abs/1909.05288) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 14 Mar 2020](https://arxiv.org/abs/2003.06650) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 14 Nov 2018](https://arxiv.org/abs/1811.06042) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 15 Nov 2018](https://arxiv.org/abs/1811.06199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 16 Apr 2019](https://arxiv.org/abs/1904.07848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

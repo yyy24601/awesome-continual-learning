@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MFORT-QA: Multi-hop Few-shot Open Rich Table Question Answering](https://doi.org/10.1145/3669754.3669822) | 2024 | Proceedings of the  10th International Conference on Computing and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MICM: Rethinking Unsupervised Pretraining for Enhanced Few-shot Learning](https://doi.org/10.1145/3664647.3680647) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mining Open Semantics from CLIP: A Relation Transition Perspective for Few-Shot Learning](https://arxiv.org/abs/2406.11252) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mining the Explainability and Generalization: Fact Verification Based on Self-Instruction](https://arxiv.org/abs/2405.12579) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MI-VisionShot: Few-shot adaptation of vision-language models for slide-level classification of histopathological images](https://arxiv.org/abs/2410.15881) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Prompt-Experts for Multi-modal Semantic Understanding](https://doi.org/10.63317/2tyy3fg49j7n) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Prompt Learning for Vision Language Models](https://arxiv.org/abs/2409.12011) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MLIP: Medical Language-Image Pre-training with Masked Local Representation Learning](https://doi.org/10.1109/isbi56570.2024.10635357) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Modularized Networks for Few-shot Hateful Meme Detection](https://doi.org/10.1145/3589334.3648145) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://doi.org/10.1109/tensymp61132.2024.10752197) | 2024 | IEEE Region 10 Symposium (TENSYMP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning](https://arxiv.org/abs/2304.06007) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HazardNet: Road Debris Detection by Augmentation of Synthetic Models](https://arxiv.org/abs/2303.07547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hebbian and Gradient-based Plasticity Enables Robust Memory and Rapid Learning in RNNs](https://arxiv.org/abs/2302.03235) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HMSN: Hyperbolic Self-Supervised Learning by Clustering with Ideal Prototypes](https://arxiv.org/abs/2305.10926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Images in Language Space: Exploring the Suitability of Large Language Models for Vision &amp; Language Tasks](https://arxiv.org/abs/2305.13782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction](https://arxiv.org/abs/2302.02055) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Few-Shot Inductive Learning on Temporal Knowledge Graphs using Confidence-Augmented Reinforcement Learning](https://arxiv.org/abs/2304.00613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Extraction from Documents: Question Answering vs Token Classification in real-world setups](https://arxiv.org/abs/2304.10994) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Conditioned GAN Data Augmentation for Representation Learning](https://arxiv.org/abs/2303.09677) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Graph Learning and Model Fitting in Laplacian Regularized Stratified Models](https://arxiv.org/abs/2305.02573) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-augmented Few-shot Visual Relation Detection](https://arxiv.org/abs/2303.05342) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language Models are Few-shot Learners for Prognostic Prediction](https://arxiv.org/abs/2302.12692) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

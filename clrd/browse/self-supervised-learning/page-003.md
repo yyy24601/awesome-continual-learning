@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Multi-Behavior Multi-Task Recommendation via Behavior-informed Graph Embedding Learning](https://doi.org/10.1145/3818611) | 2026 | ACM Transactions on Information Systems | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Privacy-Preserving ASR: Speaker-Level Machine Unlearning](https://doi.org/10.21437/interspeech.2026-2458) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [USAD 2.0: Scaling Representation Distillation for Universal Audio Understanding](https://doi.org/10.21437/interspeech.2026-1296) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VeRe-Flow: Guiding Flow Matching toward Clean Speech via Velocity Contrastive Regularization and Representation Alignment for Noise-Robust Bandwidth Expansion](https://doi.org/10.21437/interspeech.2026-712) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -123,6 +124,7 @@
 | [Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition](https://doi.org/10.1016/j.media.2026.104435) | 2026 | Medical Image Analysis | C | — | Metadata verified | metadata_api |
 | [Learning Robust and Task-Invariant Functional Representation from fMRI through Siamese Self-Supervised Learning](https://doi.org/10.1016/j.media.2026.104221) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiTHras: Task-specific Hierarchical Semi-supervised Contrastive Masked Autoencoder for Mitotic Figure Analysis](https://doi.org/10.1109/jbhi.2026.3736928) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MMUDA: A Collaborative Multi-Channel Multi-Source Unsupervised Domain Adaptation Framework for Sleep Staging](https://doi.org/10.1109/jbhi.2026.3768892) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Modality Fusion with Triplet Contrastive Learning and Cross-Attention for Multimodal Recommendation](https://doi.org/10.1145/3856983) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | metadata_api |
 | [Muscle Synergy-Constrained Contrastive Learning for Robust Open-Set Myoelectric Pattern Recognition Under Electrode Shift](https://doi.org/10.1142/s0129065727500456) | 2026 | International Journal of Neural Systems | C | — | Metadata verified | metadata_api |
 | [NeuroCLIP: A Multimodal Contrastive Learning Method for rTMS-Treated Methamphetamine Addiction Analysis](https://doi.org/10.1109/jbhi.2026.3663869) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
@@ -131,6 +133,7 @@
 | [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://doi.org/10.1007/s10489-026-07583-6) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SAFARI: A Self-Supervised Tumor-Agnostic Framework for Radiomics Representation Learning in Oncology Practice](https://doi.org/10.1145/3859479) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [Scaling up self-supervised learning for improved surgical foundation models](https://doi.org/10.1016/j.media.2025.103873) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Semantic and Lexical Retrieval-Augmented Large Language Models for Code Summarization](https://doi.org/10.1142/s0218194027500100) | 2026 | International Journal of Software Engineering and Knowledge Engineering | C | — | Metadata verified | metadata_api |
 | [Semi-supervised Virtual IHC Staining via Pseudo-label Guided Contrastive Learning on Inconsistently Paired Training Data](https://doi.org/10.1109/jbhi.2026.3767672) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [SIGNL: A Label-Efficient Audio Deepfake Detection System via Spectral-Temporal Graph Non-Contrastive Learning](https://doi.org/10.1016/j.eswa.2025.131056) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -170,6 +173,7 @@
 | [AdaMuS: Adaptive Multi-view Sparsity Learning for Dimensionally Unbalanced Data](https://arxiv.org/abs/2603.17610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdaptiveEmbed: Sample-Adaptive Multi-Vector Representation for Multimodal Retrieval](https://arxiv.org/abs/2608.25412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive heterogeneous graph neural networks for differentiating pulmonary arterial hypertension from left heart disease](https://doi.org/10.1038/s41746-026-03305-x) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [Adaptive Preference Modeling via Explicit Indirect Relational Learning for Personalized Fashion Matching](https://arxiv.org/abs/2609.21475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive prototype and context reasoning for self-supervised few-shot medical image segmentation](https://doi.org/10.1038/s41598-026-82907-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Adaptive-Scene-Preparation-and-Self-Supervised-Learning-for-Content-Based-Video-Retrieval](https://doi.org/10.6084/m9.figshare.35262862) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection](https://arxiv.org/abs/2611.34426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Human-Inspired Decoupled Architecture for Efficient Audio Representation Learning](https://arxiv.org/abs/2603.26098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Reinforcement and Self-Supervised Learning Aided Benders Decomposition Algorithm](https://arxiv.org/abs/2604.22107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A hybrid temporal graph contrastive learning ensemble framework for intelligent blockchain attack classification](https://doi.org/10.1007/s10791-026-10950-z) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
-| [AI DRIVEN GEO-SPATIAL INTELLIGENCE FRAMEWORK FOR AERIAL THREAT DETECTION USING SELF-SUPERVISED LEARNING](https://doi.org/10.5281/zenodo.24998275) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion](https://doi.org/10.25258/ijddt.16.79s.118) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
-| [A Joint Synthetic Housing-Household Inventory](https://doi.org/10.1016/j.cities.2026.107299) | 2026 | Cities | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification](https://doi.org/10.1109/jbhi.2026.3727978) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SEMNAV: Enhancing Visual Semantic Navigation in Robotics through Semantic Segmentation](https://doi.org/10.1007/s10489-026-07275-1) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://doi.org/10.1016/j.eswa.2026.132421) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -41,6 +43,7 @@
 | [A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1](https://arxiv.org/abs/2612.16920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Comprehensive Benchmark of Source-Free Universal Domain Adaptation on Time Series Representations](https://arxiv.org/abs/2609.39810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comprehensive Survey on Iris Liveness Detection and Multimodal Biometric Authentication: Architectures, Datasets, Security Challenges, and Future Research Directions](https://doi.org/10.1201/9781042049844-33) | 2026 | Global Perspectives on Responsible and Regulated Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [A Contactless Wellness Pipeline with a Controlled Study of Cross-Modal HRV Adaptation for Stress Detection](https://doi.org/10.22214/ijraset.2026.86050) | 2026 | International Journal for Research in Applied Science and Engineering Technology | — | — | Metadata verified | metadata_api |
 | [A Content-Addressed Workflow for Reproducible DANTE Gravitational-Wave Anomaly Analysis](https://arxiv.org/abs/2609.08695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Counterfactual Graph Approach to Oppositional Narrative Analysis](https://arxiv.org/abs/2603.06135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Causal Experimentalist (ACE): Learning Intervention Strategies via Direct Preference Optimization](https://arxiv.org/abs/2602.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Bitcoin&#x27;s Power Law: Weak Structure, Strong Forecasts](https://arxiv.org/abs/2605.21316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIT.UA-AAUBS at ArchEHR-QA 2026: Evaluating Open-Source and Proprietary LLMs via Prompting in Low-Resource QA](https://doi.org/10.63317/4xzogwhepa32) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Boosting Time-Series Domain Adaptation via A Time-Frequency Consensus Framework](https://doi.org/10.1109/tai.2025.3571869) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
-| [BPG: Balancing Plasticity and Generalization for Domain Incremental Learning](https://arxiv.org/abs/2608.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis](https://arxiv.org/abs/2606.29200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain-Token Learning: Microstate-Based Tokenization and Multi-Scale Interaction for Long-Horizon EEG Sequence Modeling](https://arxiv.org/abs/2609.24324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

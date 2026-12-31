@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Geom-GCN: Geometric Graph Convolutional Networks](https://arxiv.org/abs/2002.05287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Neural Network Models with Multiple Self-Supervised Auxiliary Tasks](https://arxiv.org/abs/2011.07267) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Bert: Only Attention is Needed for Learning Graph Representations](https://arxiv.org/abs/2001.05140) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Contrastive Learning with Adaptive Augmentation](https://doi.org/10.1145/3442381.3449802) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph InfoClust: Leveraging cluster-level node information for unsupervised graph representation learning](https://arxiv.org/abs/2009.06946) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Random Neural Network for Semi-Supervised Learning on Graphs](https://arxiv.org/abs/2005.11079) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Representation Learning via Graphical Mutual Information Maximization](https://arxiv.org/abs/2002.01169) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

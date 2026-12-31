@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SCMD: A Kernel-Based Distance for Structural Causal Models to Quantify Transferability Across Environments](https://arxiv.org/abs/2510.20481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCORE: Soft Label Compression-Centric Dataset Condensation via Coding Rate Optimization](https://arxiv.org/abs/2503.13935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCORPION: Addressing Scanner-Induced Variability in Histopathology](https://arxiv.org/abs/2507.20907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation](https://arxiv.org/abs/2509.24980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy](https://arxiv.org/abs/2512.11218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning](https://arxiv.org/abs/2512.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segment Anything for Video: A Comprehensive Review of Video Object Segmentation and Tracking from Past to Future](https://arxiv.org/abs/2507.22792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

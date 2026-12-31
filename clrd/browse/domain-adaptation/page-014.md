@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Style-Adaptive Detection Transformer for Single-Source Domain Generalized Object Detection](https://arxiv.org/abs/2504.20498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stylized Meta-Album: Group-bias injection with style transfer to study robustness against distribution shifts](https://arxiv.org/abs/2512.09773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subset Selection for Fine-Tuning: A Utility-Diversity Balanced Approach for Mathematical Domain Adaptation](https://arxiv.org/abs/2505.01523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey of Specialized Large Language Model](https://arxiv.org/abs/2508.19667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SWAT: Sliding Window Adversarial Training for Gradual Domain Adaptation](https://arxiv.org/abs/2501.19155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SynDoc: A Hybrid Discriminative-Generative Framework for Enhancing Synthetic Domain-Adaptive Document Key Information Extraction](https://arxiv.org/abs/2509.23273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Data for Robust Runway Detection](https://doi.org/10.1007/978-3-032-04968-1_25) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Data Matters: Re-training with Geo-typical Synthetic Labels for Building Detection](https://arxiv.org/abs/2507.16657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods](https://arxiv.org/abs/2511.23241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic-to-Real Camouflaged Object Detection](https://doi.org/10.1145/3746027.3755461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System Report for CCL25-Eval Task 10: Prompt-Driven Large Language Model Merge for Fine-Grained Chinese Hate Speech Detection](https://arxiv.org/abs/2512.09563) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tailoring deep learning for real-time brain-computer interfaces: From offline models to calibration-free online decoding](https://arxiv.org/abs/2507.06779) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Talk2Ref: A Dataset for Reference Prediction from Scientific Talks](https://arxiv.org/abs/2510.24478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TARD: Test-time Domain Adaptation for Robust Fault Detection under Evolving Operating Conditions](https://arxiv.org/abs/2507.16354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation](https://arxiv.org/abs/2506.03521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation](https://arxiv.org/abs/2509.15795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Affinity Space Adaptation for Semantic Segmentation Across Domains](https://doi.org/10.1109/tip.2020.3018221) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Unsupervised Domain Adaptation Scheme for Single-Stage Artwork Recognition in Cultural Sites](https://arxiv.org/abs/2008.01882) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Primer on Domain Adaptation](https://arxiv.org/abs/2001.09994) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Review of Single-Source Deep Unsupervised Visual Domain Adaptation](https://arxiv.org/abs/2009.00155) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sample Selection Approach for Universal Domain Adaptation](https://arxiv.org/abs/2001.05071) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auto-Encoding for Shared Cross Domain Feature Representation and Image-to-Image Translation](https://arxiv.org/abs/2006.11404) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Batch-level Experience Replay with Review for Continual Learning](https://arxiv.org/abs/2007.05683) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-Dimensional Feature Alignment for Cross-Domain Object Detection](https://arxiv.org/abs/2011.07205) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [BoMuDANet: Unsupervised Adaptation for Visual Scene Understanding in Unstructured Driving Environments](https://arxiv.org/abs/2010.03523) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bridging the Theoretical Bound and Deep Algorithms for Open Set Domain Adaptation](https://arxiv.org/abs/2006.13022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Training of Balanced Random Forests for Open Set Domain Adaptation](https://arxiv.org/abs/2002.03642) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Unsupervised Domain Adaptation for Medical Image Diagnosis](https://doi.org/10.1109/tip.2020.3006377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contradictory Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-Domain Medical Image Translation by Shared Latent Gaussian Mixture Model](https://arxiv.org/abs/2007.07230) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](https://arxiv.org/abs/2003.08264) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

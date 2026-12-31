@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [S2RC-GCN: A Spatial-Spectral Reliable Contrastive Graph Convolutional Network for Complex Land Cover Classification Using Hyperspectral Images](https://arxiv.org/abs/2404.00964) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Reinforcement Learning with Learned Non-Markovian Safety Constraints](https://arxiv.org/abs/2405.03005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sample Weight Estimation Using Meta-Updates for Online Continual Learning](https://arxiv.org/abs/2401.15973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scarecrow monitoring system:employing mobilenet ssd for enhanced animal supervision](https://arxiv.org/abs/2407.01435) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Search-based Optimisation of LLM Learning Shots for Story Point Estimation](https://doi.org/10.1007/978-3-031-48796-5_9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secrets of RLHF in Large Language Models Part II: Reward Modeling](https://arxiv.org/abs/2401.06080) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secure Federated Learning Approaches to Diagnosing COVID-19](https://arxiv.org/abs/2401.12438) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

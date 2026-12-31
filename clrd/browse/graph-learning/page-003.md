@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Boolean Function-Theoretic Framework for Expressivity in GNNs with Applications to Fair Graph Mining](https://arxiv.org/abs/2601.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [About the Influence of Workflow Topology on Task Intensity Prediction through Graph Learning](https://doi.org/10.1109/ccgridw69005.2026.00044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cascaded Graph Neural Network for Joint Root Cause Localization and Analysis in Edge Computing Environments](https://arxiv.org/abs/2603.01447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Causal Perspective for Enhancing Jailbreak Attack and Defense](https://doi.org/10.14722/ndss.2026.240797) | 2026 | Proceedings  Network and Distributed System Security Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -132,6 +133,7 @@
 | [Analog quantum approximate optimization algorithm for solving the weighted MaxCut problem on three-dimensional single-atom Rydberg array](https://arxiv.org/abs/2611.13796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog Quantum Asynchronous Event-Based Graph Neural Network](https://arxiv.org/abs/2606.11000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of Federated Graph Neural Networks for Predicting Nuclear Core Properties](https://doi.org/10.1145/3861039.3862797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of NFC-based interactive mechanisms in English collaborative learning groups](https://doi.org/10.1117/12.3140827) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP) | — | — | Metadata verified | metadata_api |
 | [Analytic Drift Resister for Non-Exemplar Continual Graph Learning](https://arxiv.org/abs/2604.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Guided Graph Neural Network Surrogate for Boundary Integral Computation in Physical Field Reconstruction](https://arxiv.org/abs/2610.15590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Assessing the Generalization of Graph Neural Networks for Fault Location Across Increasing Distributed Energy Resource Penetration Levels](https://doi.org/10.1109/smartgridcomm69338.2026.11801350) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs](https://arxiv.org/abs/2610.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Association-Aware GNN for Precoder Learning in Cell-Free Systems](https://doi.org/10.1109/tvt.2026.3728271) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

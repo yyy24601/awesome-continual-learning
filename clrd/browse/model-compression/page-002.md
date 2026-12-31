@@ -122,6 +122,7 @@
 | [A Human-Inspired Decoupled Architecture for Efficient Audio Representation Learning](https://arxiv.org/abs/2603.26098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Knowledge Distillation-Based Deep Learning Approach to Estimate Metasurface Responses](https://doi.org/10.1109/lmwt.2026.3698605) | 2026 | IEEE Microwave and Wireless Technology Letters | — | — | Metadata verified | metadata_api |
 | [Algorithmic Simplification of Neural Networks with Mosaic-of-Motifs](https://arxiv.org/abs/2602.14896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight Deep Learning Framework for Real-Time Cyberattack Detection in Internet of Things Networks](https://doi.org/10.71465/csb226) | 2026 | Computer Science Bulletin | — | — | Metadata verified | metadata_api |
 | [A Lightweight Hybrid Transformer-CRF Architecture for Multi-Type Bangla Medical Entity Recognition](https://arxiv.org/abs/2605.25463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A lightweight on-device fall detection framework for wearable microcontrollers via channel-gated negative knowledge distillation](https://doi.org/10.1007/s11517-026-03727-5) | 2026 | Medical &amp;amp; Biological Engineering &amp;amp; Computing | — | — | Metadata verified | metadata_api |
 | [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://doi.org/10.1021/acs.jcim.6c01103) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference](https://arxiv.org/abs/2612.16326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Statistical Priors: Architecture-Agnostic Data-Free Knowledge Distillation via Unified Explicit Semantics](https://arxiv.org/abs/2608.09287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0](https://arxiv.org/abs/2604.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](https://arxiv.org/abs/2603.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

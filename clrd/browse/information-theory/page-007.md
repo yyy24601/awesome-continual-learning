@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-view Information Bottleneck Without Variational Approximation](https://arxiv.org/abs/2204.10530) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mutual information estimation for graph convolutional neural networks](https://doi.org/10.7557/18.6257) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Topic Modeling with Deep Mutual Information Estimation](https://arxiv.org/abs/2203.06298) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Benefits and Challenges of Conditional Interframe Video Coding in Light of Information Theory](https://arxiv.org/abs/2210.07737) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Information Bottleneck for Gaussian Processes](https://arxiv.org/abs/2208.10136) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Multi-View Information Bottleneck Representation](https://arxiv.org/abs/2202.02684) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

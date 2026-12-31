@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ReDIL-GNN: Resynthesis Domain Incremental Learning for Circuit Graph Neural Networks](https://arxiv.org/abs/2609.18595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reducing catastrophic forgetting in CNNs for plant stress classification using continual learning](https://doi.org/10.1038/s41598-026-59501-y) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [Reducing Catastrophic Forgetting in Incremental Learning Models for 5G Malicious Traffic Detection](https://doi.org/10.1007/978-3-032-20735-7_10) | 2026 | Information Systems Engineering and Management | — | — | Metadata verified | metadata_api |
+| [RefEvo: Agentic Design with Co-Evolutionary Verification for Agile Reference Model Generation](https://doi.org/10.1109/iseda70083.2026.11751415) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers](https://arxiv.org/abs/2609.32516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reframing Long-Tailed Learning via Loss Landscape Geometry](https://arxiv.org/abs/2603.21217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regime-Adaptive Weighted Ensemble Learning for Computing-Driven Dynamic Load Forecasting in AI Data Centers](https://doi.org/10.1109/smartgridcomm69338.2026.11800864) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning](https://arxiv.org/abs/2612.06853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regularizing modality contribution drift in multimodal continual learning](https://arxiv.org/abs/2607.27260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Short-Lived Aeolian Excavation and Catastrophic Flooding in Gale Crater: Implications for Reshaping Mars by Wind- and Water-Driven Perturbations During the Late Noachian Period](https://doi.org/10.3390/min16070692) | 2026 | Minerals | — | — | Metadata verified | metadata_api |
 | [Short Message Service (SMS) Phishing Attacks and Defenses: A Systematic Review](https://arxiv.org/abs/2604.11429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Silent Sabotage During Fine-Tuning: Few-Shot Rationale Poisoning of Compact Medical LLMs](https://arxiv.org/abs/2603.02262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Silicon Photonic Beam Steerer Based on Metalens Focal Plane Array](https://doi.org/10.1002/nap2.70274) | 2026 | Nanophotonics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](https://arxiv.org/abs/2612.02025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning](https://arxiv.org/abs/2612.05488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Simple Flow Gradient: Fine-Tuning Flow Policies with the Direct Q-Gradient](https://arxiv.org/abs/2611.37096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning](https://arxiv.org/abs/2603.11653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

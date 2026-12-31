@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Swarm-Inspired Generation of Collective Behaviors in Graph Dynamical Systems](https://arxiv.org/abs/2606.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT](https://doi.org/10.1109/tce.2025.3634160) | 2026 | IEEE Transactions on Consumer Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Symmetry-guided and AI-accelerated design of intercalated transition metal dichalcogenides for antiferromagnetic spintronics](https://arxiv.org/abs/2604.07689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SymTorch: Symbolic Distillation of Neural Networks](https://arxiv.org/abs/2602.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synchronization-Safe Dynamic Microgrid Formation for DER-Led Distribution System Restoration With Constraint-Aware Graph Learning](https://arxiv.org/abs/2604.16705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynCo: Synthetic Community-Aware Attributed Graph Generator for Graph Neural Network Benchmarking](https://arxiv.org/abs/2609.10742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Using Geometric Deep Learning for the Detection of the Diffuse Supernova Neutrino Background in Water-Cherenkov Detectors](https://arxiv.org/abs/2610.12042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Graph Neural Networks for hadronic clustering and to reduce beam background in the Belle&#126;II electromagnetic calorimeter](https://arxiv.org/abs/2604.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Graph Neural Networks for the segmentation of overlapping objects in high granularity calorimeters](https://arxiv.org/abs/2609.34500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Weisfeiler-Leman Features for Algorithm Selection in Constraint Optimisation](https://arxiv.org/abs/2610.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Validating Graph Neural Network Feature Attribution Through Local Perturbations: A Study on CoMoFeNiCu Decomposition Enthalpy](https://arxiv.org/abs/2611.18430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Validation-Gated Multi-Agent Governance for Online Adaptation of Thermal-Hydraulic Surrogate Models under Operating-Regime Shift](https://arxiv.org/abs/2606.03321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variable-aware representation, not relation typing, explains the performance of an event-graph model for ICU mortality prediction: temporal and external validation](https://arxiv.org/abs/2608.02663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

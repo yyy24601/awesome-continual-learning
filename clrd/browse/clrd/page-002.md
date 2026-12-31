@@ -5,6 +5,7 @@
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
 | [Incremental Learning of Sparse Attention Patterns in Transformers](https://proceedings.mlr.press/v306/yuksel26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation](https://doi.org/10.1109/cvpr54509.2026.03724) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories](https://arxiv.org/abs/2607.02010) | 2026 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [In-Place Test-Time Training](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Instruction-Tuned Language Models Cannot Sample from Distributions They Can Describe](https://doi.org/10.18653/2026.findings-emnlp.2278) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -12,6 +13,7 @@
 | [InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training](https://arxiv.org/abs/2512.19213) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Is Parameter Isolation Better for Prompt-Based Continual Learning?](https://arxiv.org/abs/2601.20894) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Is Prompt Selection Necessary for Task-Free Online Continual Learning?](https://doi.org/10.1109/cvprf71909.2026.00757) | 2026 | CVPR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [It&#x27;s High Time: A Survey of Temporal Question Answering](https://doi.org/10.18653/v1/2026.acl-long.1332) | 2026 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [JANUS-LORA: A Balanced Low-Rank Adaptation for Continual Learning](https://proceedings.mlr.press/v306/chen26fz.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://proceedings.mlr.press/v306/li26cv.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [KeepLoRA: Continual Learning with Residual Gradient Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dc3ca8bcd613e43ce540352b58d55d6d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -25,6 +27,7 @@
 | [LatentMem: Customizing Latent Memory for Multi-Agent Systems](https://doi.org/10.18653/2026.emnlp-main.457) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LCA: Local Classifier Alignment for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cf427ba6643464db0feae58734adb00c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization](https://doi.org/10.18653/v1/2026.acl-long.2088) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning from Itself: Mining Internal Knowledge from Vision Language Models for Continual Learning](https://doi.org/10.1109/cvpr54509.2026.01013) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Learning from Research: Toward Lifelong Agent Harness Evolution](https://openreview.net/forum?id=2OlT5tjxRq) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from Variation for Open-Domain Few-Shot Class-Incremental Learning](https://openreview.net/forum?id=g9vhU6LEl9) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning Task-Invariant Properties via Dreamer: Enabling Efficient Policy Transfer for Quadruped Robots](https://doi.org/10.1109/icra57385.2026.11697167) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [The Grokked Illusion: True Equilibrium Mitigates Catastrophic Forgetting](https://arxiv.org/abs/2607.29503) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b33fed0a79faf6ed6f90293620aa76ed-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Theory for group-robust continual learning](https://openreview.net/forum?id=YgMYjM8HkK) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2886558a03d11f95d4020a460fe4a390-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [The Sequential Price of Continual Learning](https://arxiv.org/abs/2609.29674) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

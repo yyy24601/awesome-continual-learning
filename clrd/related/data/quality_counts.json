@@ -1,35 +1,35 @@
 {
   "CLRD": {
-    "stored_records": 9465,
-    "provider_verified_records": 8890,
-    "identity_conflict_records": 380,
-    "verified_nonconflicting_records": 8656,
-    "verified_nonconflicting_title_groups": 8645,
-    "title_groups_with_arxiv_or_doi": 8506
+    "stored_records": 9488,
+    "provider_verified_records": 8951,
+    "identity_conflict_records": 382,
+    "verified_nonconflicting_records": 8712,
+    "verified_nonconflicting_title_groups": 8698,
+    "title_groups_with_arxiv_or_doi": 8557
   },
   "RRL": {
-    "stored_records": 28242,
-    "provider_verified_records": 27817,
-    "identity_conflict_records": 792,
-    "verified_nonconflicting_records": 27350,
-    "verified_nonconflicting_title_groups": 27350,
-    "title_groups_with_arxiv_or_doi": 27303
+    "stored_records": 28369,
+    "provider_verified_records": 27944,
+    "identity_conflict_records": 795,
+    "verified_nonconflicting_records": 27474,
+    "verified_nonconflicting_title_groups": 27474,
+    "title_groups_with_arxiv_or_doi": 27419
   },
   "Mechanism": {
-    "stored_records": 22932,
-    "provider_verified_records": 22489,
-    "identity_conflict_records": 534,
-    "verified_nonconflicting_records": 22167,
-    "verified_nonconflicting_title_groups": 22167,
-    "title_groups_with_arxiv_or_doi": 22102
+    "stored_records": 23058,
+    "provider_verified_records": 22615,
+    "identity_conflict_records": 541,
+    "verified_nonconflicting_records": 22286,
+    "verified_nonconflicting_title_groups": 22286,
+    "title_groups_with_arxiv_or_doi": 22220
   },
   "ALL": {
-    "stored_records": 58322,
-    "provider_verified_records": 56879,
-    "identity_conflict_records": 1666,
-    "verified_nonconflicting_records": 55896,
-    "verified_nonconflicting_title_groups": 54772,
-    "title_groups_with_arxiv_or_doi": 54525
+    "stored_records": 58591,
+    "provider_verified_records": 57186,
+    "identity_conflict_records": 1678,
+    "verified_nonconflicting_records": 56188,
+    "verified_nonconflicting_title_groups": 55060,
+    "title_groups_with_arxiv_or_doi": 54802
   },
   "method": "ALL counts physical core + related catalog rows once. Per-library memberships overlap. Groups require provider metadata verification, nonempty normalized title, no existing identity flag or incompatible identifiers across both catalogs. Exact-title groups are a conservative proxy, not certified distinct or relevant works. Different titles without shared IDs may still duplicate."
 }

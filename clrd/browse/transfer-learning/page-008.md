@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reported scores and statistical analyses for &quot;Domain discrepancy and transfer gains in viral protein transfer learning with limited target training data&quot;](https://doi.org/10.5281/zenodo.25636361) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [REPORTER: sequence-to-function benchmarks for genomic foundation models](https://doi.org/10.5281/zenodo.25698830) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Representation geometry shapes task performance in vision-language modeling for CT enterography](https://arxiv.org/abs/2604.13021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reproducibility archive for &quot;Zero-Shot Generalisation and the Incremental Value of Transfer Learning in Health Misinformation Detection&quot;](https://doi.org/10.5281/zenodo.25696800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Research on AI-Based Tiered Pronunciation Correction for Vocational German Speaking under Dialect Negative Transfer](https://doi.org/10.70767/ijetr.v3i9.1387) | 2026 | International Journal of Educational Teaching and Research | — | — | Metadata verified | metadata_api |
+| [Research on transformer transfer learning framework and validation for acoustic diagnosis-based constitution identification](https://doi.org/10.1117/12.3142740) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Research progress on quantum neural networks and quantum machine learning](https://arxiv.org/abs/2605.30724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReSGA: A Large Tail Risk Model for Learning Value-at-Risk and Expected Shortfall](https://arxiv.org/abs/2606.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resonant Microstructures as Dirac-type Sources for Acoustic Wave Control](https://arxiv.org/abs/2605.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ResoSeg: Resonance Tagger using Transformer and Segment Model](https://arxiv.org/abs/2609.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [THETA: Heat Diffusion as a Structural Prior for Cross-Domain Transfer in Graph Foundation Models](https://arxiv.org/abs/2611.29210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Terminal Representation in Reinforcement Learning](https://arxiv.org/abs/2605.31289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [&quot;The Whole Is Greater Than the Sum of Its Parts&quot;: A Compatibility-Aware Multi-Teacher CoT Distillation Framework](https://arxiv.org/abs/2601.13992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Threat Modeling and Attack Surface Analysis of IoT-Enabled Controlled Environment Agriculture Systems](https://arxiv.org/abs/2604.13308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three-Dimensional Wake Reconstruction and Cross-Scale Transfer for Floating Offshore Wind Turbines via Physics-Informed Fourier Neural Operators](https://arxiv.org/abs/2611.31789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Warping Recurrent Neural Networks for Transfer Learning](https://arxiv.org/abs/2604.02474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TIRAuxCloud: A Thermal Infrared Dataset for Day and Night Cloud Detection](https://arxiv.org/abs/2602.21905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TLDChoiceNet: Quantitatively Choosing a Transfer Learning Dataset](https://arxiv.org/abs/2608.09091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TL-RL-FusionNet: An Adaptive and Efficient Reinforcement Learning-Driven Transfer Learning Framework for Detecting Evolving Ransomware Threats](https://arxiv.org/abs/2604.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TokaMind for Power Grid: Cross-Domain Transfer from Fusion Plasma](https://arxiv.org/abs/2605.11033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation](https://arxiv.org/abs/2612.07968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Token-UNet: A New Case for Transformers Integration in Efficient and Interpretable 3D UNets for Brain Imaging Segmentation](https://doi.org/10.1371/journal.pone.0354511) | 2026 | PLOS One | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Class-based Subset Selection for Transfer Learning under Extreme Label Shift](https://arxiv.org/abs/2501.00162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoLe and LYS at BioASQ MESINESP8 Task: similarity based descriptor assignment in Spanish](https://arxiv.org/abs/2402.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Behavioral Credit Modeling: transferability from private to central data](https://arxiv.org/abs/2401.09778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-lingual Transfer Learning for Javanese Dependency Parsing](https://arxiv.org/abs/2401.12072) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DecoPrompt : Decoding Prompts Reduces Hallucinations when Large Language Models Meet False Premises](https://arxiv.org/abs/2411.07457) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep neural networks for choice analysis: Enhancing behavioral regularity with gradient regularization](https://doi.org/10.1016/j.trc.2024.104767) | 2024 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://doi.org/10.1109/tsp.2024.3361714) | 2024 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [A Taxonomy of Similarity Metrics for Markov Decision Processes](https://arxiv.org/abs/2103.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Detection of Equine Facial Action Units](https://arxiv.org/abs/2102.08983) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BadPre: Task-agnostic Backdoor Attacks to Pre-trained NLP Foundation Models](https://arxiv.org/abs/2110.02467) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval](https://arxiv.org/abs/2104.08860) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2021 | Macromolecules | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Collaborative Pure Exploration in Kernel Bandit](https://arxiv.org/abs/2110.15771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparing hundreds of machine learning classifiers and discrete choice models in predicting travel behavior: an empirical benchmark](https://doi.org/10.1016/j.trb.2024.103061) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Graph Federated Architecture with Privacy Preserving Learning](https://arxiv.org/abs/2104.13215) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A New Look and Convergence Rate of Federated Multi-Task Learning with Laplacian Regularization](https://arxiv.org/abs/2102.07148) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Federated Learning and its Applications for Accelerating Industrial Internet of Things](https://arxiv.org/abs/2104.10501) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AsySQN: Faster Vertical Federated Learning Algorithms with Better Computation Resource Utilization](https://doi.org/10.1145/3447548.3467169) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Vertical Federated Learning Framework for Graph Convolutional Network](https://arxiv.org/abs/2106.11593) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Framework for Gradient Leakage](https://arxiv.org/abs/2111.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bornon: Bengali Image Captioning with Transformer-based Deep learning approach](https://arxiv.org/abs/2109.05218) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging between Cognitive Processing Signals and Linguistic Features via a Unified Attentional Network](https://arxiv.org/abs/2112.08831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBLUE: A Chinese Biomedical Language Understanding Evaluation Benchmark](https://arxiv.org/abs/2106.08087) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDMA: A Practical Cross-Device Federated Learning Algorithm for General Minimax Problems](https://doi.org/10.1609/aaai.v37i9.26246) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster-driven Graph Federated Learning over Multiple Domains](https://arxiv.org/abs/2104.14628) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Federated Learning via Posterior Averaging: A New Perspective and Practical Algorithms](https://arxiv.org/abs/2010.05273) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning with class imbalance reduction](https://arxiv.org/abs/2011.11266) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Compression: Unified Analysis and Sharp Guarantees](https://arxiv.org/abs/2007.01154) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated learning with hierarchical clustering of local updates to improve training on non-IID data](https://arxiv.org/abs/2004.11791) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Learning with Matched Averaging](https://arxiv.org/abs/2002.06440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning with Only Positive Labels](https://arxiv.org/abs/2004.10342) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Learning With Quantized Global Model Updates](https://arxiv.org/abs/2006.10672) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Machine Learning for Intelligent IoT via Reconfigurable Intelligent Surface](https://arxiv.org/abs/2004.05843) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Matrix Factorization: Algorithm Design and Application to Data Clustering](https://arxiv.org/abs/2002.04930) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Mutual Learning](https://arxiv.org/abs/2006.16765) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Neural Architecture Search](https://arxiv.org/abs/2002.06352) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

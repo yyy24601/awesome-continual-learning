@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Medusa: Universal Feature Learning via Attentional Multitasking](https://arxiv.org/abs/2204.05698) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mod-Squad: Designing Mixture of Experts As Modular Multi-Task Learners](https://arxiv.org/abs/2212.08066) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning as a Bargaining Game](https://arxiv.org/abs/2202.01017) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-Task Learning with Multi-Query Transformer for Dense Prediction](https://arxiv.org/abs/2205.14354) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Meta Learning: learn how to adapt to unseen tasks](https://arxiv.org/abs/2210.06989) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SkillNet-NLU: A Sparsely Activated Model for General-Purpose Natural Language Understanding](https://arxiv.org/abs/2203.03312) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Edge-Efficient Dense Predictions with Synergistic Multi-Task Neural Architecture Search](https://arxiv.org/abs/2210.01384) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Representations: A Uniﬁed Look at Multiple Task and Domain Learning](https://arxiv.org/abs/2204.02744) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoMTL: A Programming Framework for Automating Efficient Multi-Task Learning](https://arxiv.org/abs/2110.13076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

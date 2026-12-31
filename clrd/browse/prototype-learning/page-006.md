@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Open-set Gesture Recognition via Feature Activation Enhancement and Orthogonal Prototype Learning](https://arxiv.org/abs/2312.02535) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards the Imagenets of ML4EDA](https://arxiv.org/abs/2310.10560) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Visual Taxonomy Expansion](https://doi.org/10.1145/3581783.3613845) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TPMIL: Trainable Prototype Enhanced Multiple Instance Learning for Whole Slide Image Classification](https://arxiv.org/abs/2305.00696) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unicom: Universal and Compact Representation Learning for Image Retrieval](https://arxiv.org/abs/2304.05884) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Prototype Adapter for Vision-Language Models](https://arxiv.org/abs/2308.11507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

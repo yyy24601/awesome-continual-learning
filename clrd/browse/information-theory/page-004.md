@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks](https://doi.org/10.1109/icc59461.2026.11587786) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards A Unified Information Bottleneck Framework for Time Series Explanations](https://arxiv.org/abs/2608.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Diverse and Comprehensive Benchmarks for Mutual Information Estimation](https://arxiv.org/abs/2607.03487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards interpretable machine learning models for the physical layer of 6G](http://urn.fi/URN:ISBN:978-952-61-6231-7) | 2026 | UEF eRepo (University of Eastern Finland) | — | — | Metadata verified | metadata_api |
 | [Towards Pretraining Text Encoders for TabPFN](https://arxiv.org/abs/2606.04876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Robust Multidimensional Graph Neural Networks for Signal Processing in Wireless Communications with Edge-Graph Information Bottleneck](https://arxiv.org/abs/2502.10869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multimodal Sentiment Analysis via Double Information Bottleneck](https://arxiv.org/abs/2511.01444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multimodal Survival Prediction with the Latent Differentiation Conditional Variational AutoEncoder](https://arxiv.org/abs/2503.09496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multi-modal Task-oriented Communications with Redundancy-aware Representations](https://arxiv.org/abs/2511.08642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SA$^{2}$GFM: Enhancing Robust Graph Foundation Models with Structure-Aware Semantic Augmentation](https://arxiv.org/abs/2512.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Multi-task Edge Sensing via Task-oriented Joint Information Gathering and Broadcast](https://arxiv.org/abs/2504.11843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

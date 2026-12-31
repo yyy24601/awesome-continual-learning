@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Simple Yet Effective Selective Imputation for Incomplete Multi-view Clustering](https://arxiv.org/abs/2512.10327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simultaneous global and local clustering in multiplex networks with covariate information](https://doi.org/10.1093/comnet/cnaf056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Slow Feature Analysis as Variational Inference Objective](https://arxiv.org/abs/2506.00580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Latent Factor Forecaster (SLFF) with Iterative Inference for Transparent Multi-Horizon Commodity Futures Prediction](https://arxiv.org/abs/2505.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech Audio Generation from dynamic MRI via a Knowledge Enhanced Conditional Variational Autoencoder](https://arxiv.org/abs/2503.06588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Variational Graph Representation Inference for Video Summarization](https://arxiv.org/abs/2508.15389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Photometric Redshifts for Galaxies from the DESI Legacy Imaging Surveys with Bayesian Neural Networks Trained by DESI EDR](https://doi.org/10.1093/mnras/stae2713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Uncertainty with Implicit Quantile Network](https://arxiv.org/abs/2408.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EuroPED-NN: Uncertainty aware surrogate model](https://doi.org/10.1088/1361-6587/ad6707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Bayesian deep learning for radio galaxy classification](https://arxiv.org/abs/2405.18351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Threat Modeling and Attack Surface Analysis of IoT-Enabled Controlled Environment Agriculture Systems](https://arxiv.org/abs/2604.13308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Three-Dimensional Wake Reconstruction and Cross-Scale Transfer for Floating Offshore Wind Turbines via Physics-Informed Fourier Neural Operators](https://arxiv.org/abs/2611.31789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-Warping Recurrent Neural Networks for Transfer Learning](https://arxiv.org/abs/2604.02474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIRAuxCloud: A Thermal Infrared Dataset for Day and Night Cloud Detection](https://arxiv.org/abs/2602.21905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TLDChoiceNet: Quantitatively Choosing a Transfer Learning Dataset](https://arxiv.org/abs/2608.09091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TL-RL-FusionNet: An Adaptive and Efficient Reinforcement Learning-Driven Transfer Learning Framework for Detecting Evolving Ransomware Threats](https://arxiv.org/abs/2604.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TokaMind for Power Grid: Cross-Domain Transfer from Fusion Plasma](https://arxiv.org/abs/2605.11033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation](https://arxiv.org/abs/2612.07968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Token-UNet: A New Case for Transformers Integration in Efficient and Interpretable 3D UNets for Brain Imaging Segmentation](https://doi.org/10.1371/journal.pone.0354511) | 2026 | PLOS One | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Informed Prompt-Conditioned Universal Segmentation of Uterine Structures from Ultrasound and MRI](https://arxiv.org/abs/2610.06494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToTo: Token Topology Evolution for Unified Multimodal Personalization](https://arxiv.org/abs/2612.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -94,6 +103,7 @@
 | [Transfer Learning with EfficientNetV2 for Fracture Detection and Triage on Radiographs: recorded results](https://doi.org/10.5281/zenodo.25639565) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Transfer Learning with Heterogeneous Feature Spaces in Linear Regression](https://arxiv.org/abs/2609.08526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning with Network Embeddings under Structured Missingness](https://arxiv.org/abs/2602.19922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](https://arxiv.org/abs/2612.47920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring Architecture as an Optimization Prior](https://arxiv.org/abs/2611.34816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring local rib responses to new component geometries in sheet forming with a graph-based Transformer](https://arxiv.org/abs/2611.10086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfert learning and adaptive LASSO quantile](https://arxiv.org/abs/2607.00847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [泰国萱素南他皇家大学汉语专业学生汉语感谢语语用倾向和教学建议研究](https://so02.tci-thaijo.org/index.php/clcjn/article/view/289411) | 2026 | Chinese Language and Culture Journal | — | — | Metadata verified | metadata_api |
 | [2-Tier SimCSE: Elevating BERT for Robust Sentence Embeddings](https://arxiv.org/abs/2501.13758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abacus-SQL: A Text-to-SQL System Empowering Cross-Domain and Open-Domain Database Retrieval](https://arxiv.org/abs/2504.09824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Bayesian Hierarchical Model for Generating Synthetic Unbalanced Power Distribution Grids](https://doi.org/10.1109/powertech59965.2025.11180712) | 2025 | IEEE Kiel PowerTech | — | — | Metadata verified | metadata_api |
-| [A Brief Review for Compression and Transfer Learning Techniques in DeepFake Detection](https://doi.org/10.1109/dsp65409.2025.11074886) | 2025 | 25th International Conference on Digital Signal Processing (DSP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Accelerated VQE: Parameter Recycling for Similar Recurring Problem Instances](https://doi.org/10.1007/978-3-031-94263-1_5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comprehensive Survey on Architectural Advances in Deep CNNs: Challenges, Applications, and Emerging Research Directions](https://arxiv.org/abs/2503.16546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A computer vision-based model for occupancy detection using low-resolution thermal images](https://arxiv.org/abs/2505.08336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Acquiring and Adapting Priors for Novel Tasks via Neural Meta-Architectures](https://arxiv.org/abs/2507.10446) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A CT Image Classification Network Framework for Lung Tumors Based on Pre-trained MobileNetV2 Model and Transfer learning, And Its Application and Market Analysis in the Medical field](https://doi.org/10.54254/2755-2721/2025.20605) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Action Recognition Using Temporal Shift Module and Ensemble Learning](https://arxiv.org/abs/2501.17550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active and transfer learning with partially Bayesian neural networks for materials and chemicals](https://doi.org/10.1039/d5dd00027k) | 2025 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Active Learning Methods for Efficient Data Utilization and Model Performance Enhancement](https://arxiv.org/abs/2504.16136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
