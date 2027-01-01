@@ -4,15 +4,15 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 9,488 |
-| metadata verified | 8,951 |
-| identity review | 363 |
+| records | 9,486 |
+| metadata verified | 8,952 |
+| identity review | 362 |
 | venue review | 182 |
 | venue unresolved | 373 |
 | year unknown | 100 |
 | arxiv id | 8,283 |
-| doi | 1,475 |
-| paper url | 9,417 |
+| doi | 1,476 |
+| paper url | 9,415 |
 
 ## Venue labels (provisional)
 
@@ -20,14 +20,14 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 |---|---:|
 | arXiv | 6283 |
 | (unresolved) | 373 |
-| CVPR | 279 |
+| CVPR | 278 |
 | ICLR | 257 |
 | NeurIPS | 244 |
 | ICML | 191 |
 | AAAI | 87 |
 | ICCV | 82 |
-| ACL | 62 |
 | Lecture Notes in Computer Science | 61 |
+| ACL | 61 |
 | ECCV | 52 |
 | TPAMI | 46 |
 | INTERSPEECH | 44 |
@@ -642,6 +642,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | E3S Web of Conferences | 1 |
 | Proceedings of the 7th International Conference on Human-Agent Interaction | 1 |
 | ECAI | 1 |
+| 39th Chinese Control Conference (CCC) | 1 |
 | Astronomy &amp; Astrophysics | 1 |
 | IEEE Transactions on Cybernetics | 1 |
 | Theses | 1 |
@@ -713,7 +714,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | In Proceedings of the 13th Annual Cognitive Science Society Conference | 1 |
 | Psychology of Learning and Motivation | 1 |
 | ACM MM2021 | 1 |
-| 39th Chinese Control Conference (CCC) | 1 |
 
 ## Publication years (provisional)
 
@@ -752,8 +752,8 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2020 | 502 |
 | 2021 | 617 |
 | 2022 | 245 |
-| 2023 | 1114 |
-| 2024 | 1250 |
+| 2023 | 1113 |
+| 2024 | 1249 |
 | 2025 | 2091 |
 | 2026 | 2749 |
 | unknown | 100 |
@@ -763,12 +763,12 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Name | Count |
 |---|---:|
 | arXiv | 8142 |
-| Crossref | 1391 |
+| Crossref | 1392 |
 | xialeiliu/Awesome-Incremental-Learning | 1006 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
 | ContinualAI/continual-learning-papers | 331 |
-| feifeiobama/Awesome-Continual-Learning | 325 |
+| feifeiobama/Awesome-Continual-Learning | 324 |
 | OpenReview | 241 |
 | Wang-ML-Lab/llm-continual-learning-survey | 205 |
 | lucaznguyen/Awesome-Federated-Continual-Learning | 168 |
@@ -795,11 +795,11 @@ No venue is an exclusion criterion. Rank matches, where available, are provision
 
 | Metric | Count |
 |---|---:|
-| with explicit audit | 9075 |
-| explicit exact matches | 8787 |
+| with explicit audit | 9079 |
+| explicit exact matches | 8788 |
 | arxiv pending | 0 |
-| crossref pending | 7818 |
-| ccf rank matches | 1856 |
-| icore rank matches | 1519 |
+| crossref pending | 7811 |
+| ccf rank matches | 1854 |
+| icore rank matches | 1517 |
 
 Rank matches are provisional, derived from the attributed 2026 transcriptions. No ranking-based exclusions.
