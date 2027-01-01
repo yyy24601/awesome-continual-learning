@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Application of Deep Learning for Lymph Node Segmentation: A Systematic Review](https://doi.org/10.1109/access.2025.3575454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Bayesian Approach to Continual Learning: An Overview](https://arxiv.org/abs/2507.08922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Catechol Benchmark: Time-series Solvent Selection Data for Few-shot Machine Learning](https://arxiv.org/abs/2506.07619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Coralscapes Dataset: Semantic Scene Understanding in Coral Reefs](https://arxiv.org/abs/2503.20000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Iterative Chainlet Partitioning Algorithm for the Traveling Salesman Problem with Drone and Neural Acceleration](https://arxiv.org/abs/2504.15147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The language of time: a language model perspective on time-series foundation models](https://arxiv.org/abs/2507.00078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The OCR Quest for Generalization: Learning to recognize low-resource alphabets with model editing](https://arxiv.org/abs/2506.06761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Riemannian Means Field Classifier for EEG-Based BCI Data](https://doi.org/10.3390/s25072305) | 2025 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [These Are Not All the Features You Are Looking For: A Fundamental Bottleneck in Supervised Pretraining](https://arxiv.org/abs/2506.18221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TinyR1-32B-Preview: Boosting Accuracy with Branch-Merge Distillation](https://arxiv.org/abs/2503.04872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TopoCL: Topological Contrastive Learning for Time Series](https://arxiv.org/abs/2502.02924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topological derivative approach for deep neural network architecture adaptation](https://arxiv.org/abs/2502.06885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [To Trust Or Not To Trust Your Vision-Language Model&#x27;s Prediction](https://arxiv.org/abs/2505.23745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Robust Non-Transferable Learning: A Survey and Benchmark](https://arxiv.org/abs/2502.13593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Universal Vibration Analysis Dataset: A Framework for Transfer Learning in Predictive Maintenance and Structural Health Monitoring](https://arxiv.org/abs/2504.11581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Cultural Bridge by Bahnaric-Vietnamese Translation Using Transfer Learning of Sequence-To-Sequence Pre-training Language Model](https://arxiv.org/abs/2505.11421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fair and Privacy-Aware Transfer Learning for Educational Predictive Modeling: A Case Study on Retention Prediction in Community Colleges](https://doi.org/10.1145/3706468.3706567) | 2025 | Proceedings of the 15th International Learning Analytics and Knowledge Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Human-in-the-Loop Onset Detection: A Transfer Learning Approach for Maracatu](https://arxiv.org/abs/2507.04858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards On-Device Learning and Reconfigurable Hardware Implementation for Encoded Single-Photon Signal Processing](https://arxiv.org/abs/2504.09028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust and Generalizable Lensless Imaging with Modular Learned Reconstruction](https://arxiv.org/abs/2502.01102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,11 +204,3 @@
 | [Emerging Disentanglement in Auto-Encoder Based Unsupervised Image Content Transfer](https://openreview.net/pdf?id=BylE1205Fm) | 2019 (hint) | Unknown | — | — | Candidate | — |
 | [Fully Test-time Adaptation by Entropy Minimization](https://arxiv.org/abs/2006.10726) | 2020 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Incremental Unsupervised Domain-Adversarial Training of Neural Networks](https://ieeexplore.ieee.org/document/9216604) | 2020 (hint) | Unknown | — | — | Candidate | — |
-| [Learning Semantic Representations for Unsupervised Domain Adaptation](http://proceedings.mlr.press/v80/xie18c/xie18c.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |
-| [Multi-Adversarial Domain Adaptation](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/viewFile/17067/16644) | 2018 (hint) | Unknown | — | — | Candidate | — |
-| [Multiple Source Domain Adaptation with Adversarial Learning](https://arxiv.org/abs/1705.09684) | 2018 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Regularizing CNN Transfer Learning with Randomised Regression](https://openaccess.thecvf.com/content_CVPR_2020/papers/Zhong_Regularizing_CNN_Transfer_Learning_With_Randomised_Regression_CVPR_2020_paper.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |
-| [Self-ensembling for domain adaptation](https://arxiv.org/abs/1706.05208) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [The Role of Minimal Complexity Functions in Unsupervised Learning of Semantic Mappings](https://openreview.net/pdf?id=H1VjBebR-) | 2018 (hint) | Unknown | — | — | Candidate | — |
-| [Transfer Learning for Reinforcement Learning Domains: A Survey](http://www.jmlr.org/papers/volume10/taylor09a/taylor09a.pdf) | 2009 (hint) | Unknown | — | — | Candidate | — |
-| [Transfer Learning via Learning to Transfer](http://proceedings.mlr.press/v80/wei18a/wei18a.pdf) | 2018 (hint) | Unknown | — | — | Candidate | — |

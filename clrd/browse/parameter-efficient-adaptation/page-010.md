@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models](https://arxiv.org/abs/2611.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does CLIP Learn for Regional Geolocalization? Probing Visual Cues and Scene Configuration After Adaptation](https://arxiv.org/abs/2608.21761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does the Rank Buy? A Spectral and Distributional Analysis of Low-Rank Adaptation](https://arxiv.org/abs/2609.32002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Should Federated LoRA Share? FedSAIL via Input-aware Subspace Alignment](https://arxiv.org/abs/2609.32485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What the Weights Say and What the Model Knows](https://arxiv.org/abs/2612.35664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models](https://arxiv.org/abs/2612.31557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What You Can&#x27;t See Is What You Learn: Slot-Selective Evidence Masking Favors Compositional Generalization in Shared-Genome Language-Model Societies](https://arxiv.org/abs/2608.20054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When and What to Ask: Evidence-Gap-Aware Proactive Questioning in Chinese Medical Dialogue](https://doi.org/10.3390/electronics15245893) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [When Can Prefixes Compile LoRA? Exact Resource-Capped Tests for Frozen Attention](https://arxiv.org/abs/2609.36766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does AI Supervision Help? A Role-Aware Study of Network Fraud Decision Management with Blockchain Auditability](https://arxiv.org/abs/2610.07434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks](https://arxiv.org/abs/2612.05231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Does Geometric View Synthesis Help Wine Label Retrieval? A Public One-Shot Benchmark Across Self-Supervised and Vision-Language Backbones](https://arxiv.org/abs/2609.33359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Parameter-Efficient Fine-Tuning Pay Off for Remote Sensing Image Captioning? A LoRA Study on BLIP-base with Reference-Based and Reference-Free Evaluation](https://doi.org/10.21203/rs.3.rs-12150607/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Adaptation for Camouflaged and Marine Animal Segmentation](https://arxiv.org/abs/2607.02708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation](https://arxiv.org/abs/2612.41902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Efficiency Leaks: Privacy Backdoor in Federated Language Model Fine-Tuning](https://arxiv.org/abs/2606.20553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Generative Augmentation Hurts: A Benchmark Study of GAN and Diffusion Models for Bias Correction in AI Classification Systems](https://arxiv.org/abs/2603.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,7 +38,7 @@
 | [Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks](https://arxiv.org/abs/2612.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding](https://arxiv.org/abs/2612.41870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where evidence is lost in an offline assistant: A paired audit of retrieval, tool use and dialogue after low-rank adaptation](https://doi.org/10.5281/zenodo.25726974) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](https://arxiv.org/abs/2612.48685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning](https://arxiv.org/abs/2612.48685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Where to Adapt Matters: Layer-Selective Fine-Tuning for Capability Retention](https://arxiv.org/abs/2610.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where You Backpropagate Matters: Token Hypothesis for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2611.40111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Trained This Adapter? Watermark-Free Black-Box Provenance for Stolen PEFT Adapters](https://arxiv.org/abs/2608.05036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xiangpeng Yang, Linchao Zhu, Xiaohan Wang, Yi Yang](https://arxiv.org/abs/2401.10588) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xing Nie, Bolin Ni, Jianlong Chang, Gaomeng Meng, Chunlei Huo, Zhaoxiang Zhang, Shiming Xiang, Qi Tian, Chunhong Pan](https://arxiv.org/abs/2207.14381) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xinyang Liu, Dongsheng Wang, Miaoge Li, Zhibin Duan, Yishi Xu, Bo Chen, Mingyuan Zhou](https://arxiv.org/abs/2303.09100) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xin Zhou , Dingkang Liang , Wei Xu, Xingkui Zhu ,Yihan Xu, Zhikang Zou, Xiang Bai](https://arxiv.org/abs/2403.01439) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xiwen Liang, Yangxin Wu, Jianhua Han, Hang Xu, Chunjing Xu, Xiaodan Liang](https://arxiv.org/abs/2209.08953) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xuehai He, Chunyuan Li, Pengchuan Zhang, Jianwei Yang, Xin Eric Wang](https://arxiv.org/abs/2203.16329) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Xuehai He, Diji Yang, Weixi Feng, Tsu-Jui Fu, Arjun Akula, Varun Jampani, Pradyumna Narayana, Sugato Basu, William Yang Wang, Xin Eric Wang](https://arxiv.org/abs/2210.10362) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yan-Bo Lin, Yi-Lin Sung, Jie Lei, Mohit Bansal, Gedas Bertasius](https://arxiv.org/abs/2212.07983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yangsibo Huang, Daogao Liu, Zexuan Zhong, Weijia Shi, Yin Tat Lee](https://arxiv.org/abs/2302.10879) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yaohua Zha, Jinpeng Wang, Tao Dai, Bin Chen, Zhi Wang, Shu-Tao Xia](https://arxiv.org/abs/2304.07221) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yen-Cheng Liu, Chih-Yao Ma, Junjiao Tian, Zijian He, Zsolt Kira](https://arxiv.org/abs/2210.03265) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Yi-Lin Sung, Jaemin Cho, Mohit Bansal](https://arxiv.org/abs/2112.06825) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

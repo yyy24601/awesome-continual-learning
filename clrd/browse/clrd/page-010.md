@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Incremental Boosting Convolutional Neural Network for Facial Action Unit Recognition](https://proceedings.neurips.cc/paper_files/paper/2016/hash/d09bf41544a3365a46c9077ebb5e35c3-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Net2Net: Accelerating Learning via Knowledge Transfer](https://arxiv.org/abs/1511.05641) | 2016 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Progressive neural networks](https://arxiv.org/abs/1606.04671) | 2016 | ICML | A | A&#42; | Conflict | curated_label |
 | Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
@@ -204,3 +202,5 @@
 | [Source-Guided Similarity Preservation for Online Person Re-Identification](https://doi.org/10.1109/wacv57701.2024.00173) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://doi.org/10.1109/iros58592.2024.10801543) | 2024 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards continual egocentric activity recognition: A multi-modal egocentric activity dataset for continual learning](https://doi.org/10.1109/tmm.2023.3295899) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
+| [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |

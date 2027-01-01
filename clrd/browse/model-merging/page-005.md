@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation](https://doi.org/10.18653/2026.findings-aacl.221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Pangu Embedded: An Efficient Dual-system LLM Reasoner with Metacognition](https://arxiv.org/abs/2505.22375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Averaging in Link Prediction](https://doi.org/10.1145/3731443.3771365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Checkpoint Merging via Metrics-Weighted Averaging](https://arxiv.org/abs/2504.18580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParamΔ for Direct Weight Mixing: Post-Train Large Language Model at Zero Cost](https://arxiv.org/abs/2504.21023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Merging in a Bottle: Differentiable Adaptive Merging (DAM) and the Path from Averaging to Automation](https://arxiv.org/abs/2410.08371) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Text Transformer Models from Different Initializations](https://arxiv.org/abs/2403.00986) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaGPT: Merging Large Language Models Using Model Exclusive Task Arithmetic](https://arxiv.org/abs/2406.11385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Catastrophic Forgetting in Language Transfer via Model Merging](https://arxiv.org/abs/2407.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Social Biases in Language Models through Unlearning](https://arxiv.org/abs/2406.13551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

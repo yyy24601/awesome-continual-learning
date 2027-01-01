@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fine-Tuning Models for Automated Code Review Feedback](https://arxiv.org/abs/2605.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training](https://arxiv.org/abs/2606.11854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Pre-trained Transformers For Multilingual(Shona and English) Mental Health Companions In Underrepresented Communities](https://doi.org/10.5281/zenodo.25596200) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner](https://arxiv.org/abs/2602.04337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Segment Anything Model 3 with LoRA for Multi-Label Bridge Damage Segmentation](https://doi.org/10.54569/aair.2084123) | 2026 | Advances in Artificial Intelligence Research | — | — | Metadata verified | metadata_api |
+| [Fine-Tuning Small Language Models for Solution-Oriented Windows Event Log Analysis](https://arxiv.org/abs/2605.06330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](https://arxiv.org/abs/2611.23676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [First-Order LoRA Training with Phone NPUs](https://arxiv.org/abs/2610.24816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FirstPass: Grounding AI Scientific Judgment in Multi-Round Editorial Outcomes](https://arxiv.org/abs/2606.20769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FISGuard: Defending Against Membership Inference via Fixed Input Subspaces](https://arxiv.org/abs/2608.27836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher-Guided Progressive Parameter Selection for Adaptive Fine-Tuning](https://arxiv.org/abs/2606.10196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FishRoPE: Projective Rotary Position Embeddings for Omnidirectional Visual Perception](https://arxiv.org/abs/2604.10391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](https://arxiv.org/abs/2612.26909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Knowledge Distillation from Large Reasoning Models to Compact Student Models: A Case Study on the John O Bryan Mathematics Competition](https://arxiv.org/abs/2606.31048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Diversion: A Novel Paradigm for Pre-training Decomposable Image Generation Models](https://arxiv.org/abs/2610.24664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-Free Correlated Agreement for Incentivizing Federated Learning](https://arxiv.org/abs/2605.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes](https://arxiv.org/abs/2611.35363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning](https://arxiv.org/abs/2612.17077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LAARA: Layer-Aware Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2607.19391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Labadain-MedQA: A Tetun Medical QA Dataset for Fine-Tuning and Evaluating Large Language Models](https://arxiv.org/abs/2611.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LandslideFM: A Foundation Model Towards Unified Landslide Perception and Understanding](https://arxiv.org/abs/2611.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception](https://arxiv.org/abs/2610.39314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

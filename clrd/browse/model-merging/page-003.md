@@ -4,12 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/abs/2611.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging](https://doi.org/10.21203/rs.3.rs-11808478/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Keystroke-Gated Teacher Reinforcement Learning for On-Device Multilingual Neural Input Methods](https://doi.org/10.5281/zenodo.25820052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers](https://arxiv.org/abs/2612.43551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding and Enforcing Weight Disentanglement in Task Arithmetic](https://arxiv.org/abs/2604.17078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Dynamics of Training, Learning, and Inference in Neural Networks](https://arxiv.org/abs/2611.01345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Prediction and Planning via Conflict-Aware Disjoint Parameter Training](https://arxiv.org/abs/2607.19971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

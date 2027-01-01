@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Structural Adapters in Pretrained Language Models for AMR-to-text Generation](https://arxiv.org/abs/2103.09120) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Supervised Contrastive Replay: Revisiting the Nearest Class Mean Classifier in Online Class-Incremental Continual Learning](https://arxiv.org/abs/2103.13885) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Supported lipid membranes with designed geometry](https://arxiv.org/abs/2102.08635) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SURFNet: Super-resolution of Turbulent Flows with Transfer Learning using Small Datasets](https://arxiv.org/abs/2108.07667) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sustainable Artificial Intelligence through Continual Learning](https://arxiv.org/abs/2111.09437) | 2021 | International Conference on AI for People (CAIP) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Enabling Continual Learning with Differentiable Hebbian Plasticity](https://arxiv.org/abs/2006.16558) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Energy-Based Models for Continual Learning](https://arxiv.org/abs/2011.12216) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Engaging Software Engineering Students in Grading: The effects of peer assessment on self-evaluation, motivation, and study time](https://arxiv.org/abs/2012.03521) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evaluating Logical Generalization in Graph Neural Networks](https://arxiv.org/abs/2003.06560) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evaluating Online Continual Learning with CALM](https://arxiv.org/abs/2004.03340) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

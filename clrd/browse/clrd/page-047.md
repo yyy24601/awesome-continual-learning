@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [New Metrics and Experimental Paradigms for Continual Learning](https://ieeexplore.ieee.org/document/8575441) | 2018 | CVPR Workshop | — | — | Candidate | curated_label |
-| [Overcoming catastrophic forgetting through weight consolidation and long-term memory](https://arxiv.org/abs/1805.07441) | 2018 | Laurent Itti. arXiv | — | — | Conflict | curated_label |
 | [Progress &amp; Compress A scalable continual learning approach](https://arxiv.org/abs/1606.04671) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Subset Replay based Continual Learning for Scalable Improvement of Autonomous Systems](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Brahma_Subset_Replay_Based_CVPR_2018_paper.pdf) | 2018 | Unknown | — | — | Candidate | — |
 | [A First Empirical Study of Emphatic Temporal Difference Learning](https://arxiv.org/abs/1705.04185) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Teraflop-scale Incremental Machine Learning](https://arxiv.org/abs/1103.1003) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | The Annals of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A GMM-Based Robust Incremental Adaptation with a Forgetting Factor for Speaker Verification](https://doi.org/10.1007/978-3-642-14932-0_24) | 2010 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

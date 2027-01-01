@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MASCing: Configurable Mixture-of-Experts Behavior via Activation Steering Masks](https://arxiv.org/abs/2604.27818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mastering the Minority: An Uncertainty-guided Multi-Expert Framework for Challenging-tailed Sequence Learning](https://doi.org/10.1109/taslpro.2026.3675772) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](https://arxiv.org/abs/2612.24963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Mathematical Analysis of Vision–Language Model Expert Routing and Selective Verification for Autonomous Driving Visual Question Answering](https://doi.org/10.3390/math14234509) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
+| [Mathematical Foundations for Peer-to-Peer Lattice Computation](https://arxiv.org/abs/2605.22832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematical Monographs, Arithmetic Tensor Geometry &amp; Production Verification Engines (43 Papers + 11 Python Engines, v3.0.0)](https://doi.org/10.5281/zenodo.25745538) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [MAVEN-T: Reinforced Heterogeneous Distillation for Real-Time Multi-Agent Trajectory Prediction](https://arxiv.org/abs/2604.10169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MawForge: Memory-Bounded Expert Materialization for Local Mixture-of-Experts Inference](https://arxiv.org/abs/2607.09686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MBGR: Multi-Business Prediction for Generative Recommendation at Meituan](https://arxiv.org/abs/2604.02684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://doi.org/10.1145/3774904.3792495) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation](https://arxiv.org/abs/2603.12845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal sentiment analysis via dynamic modality routing and cross-modal representation alignment](https://doi.org/10.1186/s13636-026-00485-y) | 2026 | EURASIP Journal on Audio, Speech, and Music Processing | — | — | Metadata verified | metadata_api |
 | [Multi-Modal Spatio-Temporal Graph Neural Network with Mixture of Experts for Soil Organic Carbon Prediction](https://arxiv.org/abs/2606.16580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Time Series Prediction via Mixture of Modulated Experts](https://arxiv.org/abs/2601.21547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Ranking for Live-Streaming: Balancing Fresh and Delayed Signals with Segment-Aware Targeting](https://doi.org/10.1145/3773078.3831867) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Rate Mixture of Experts for Accelerating Liquid Neural Network Training](https://arxiv.org/abs/2606.12240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments](https://arxiv.org/abs/2607.00457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Stage VLM Pipeline for Zero-Shot Traffic Accident Understanding](https://arxiv.org/abs/2605.29325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-State Financial Distress Prediction for Tiered Risk Management: A Global–Local Mixture-of-Experts Framework](https://doi.org/10.3390/systems0004732170) | 2026 | Systems | — | — | Metadata verified | metadata_api |
-| [Multi-Turn Distributed Inference with Mixture of Experts for 6G Edge--Cloud Networks](https://arxiv.org/abs/2607.02522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

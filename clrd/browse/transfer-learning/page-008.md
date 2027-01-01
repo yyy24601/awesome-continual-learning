@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reducing Annotation Burden for Femoral Cartilage Segmentation in Knee MRI via Cross-Sequence Transfer Learning](https://arxiv.org/abs/2605.09067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reducing Calibration Data Requirements for BLE-Based People Counting Using Transfer Learning and Classifier Ensembles](https://doi.org/10.3390/s26248061) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [Reducing Detail Hallucinations in Long-Context Regulatory Understanding via Targeted Preference Optimization](https://arxiv.org/abs/2604.23113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reducing Non-Productive Time and Maintenance Cost in Nigerian Oil and Gas Operations through Hybrid Domain-Adapted Prognostics](https://doi.org/10.5281/zenodo.25434704) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [ReFilter: Improving Robustness of Retrieval-Augmented Generation via Gated Filter](https://arxiv.org/abs/2602.12709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Region-Grounded Vision-Language Learning for Detection-Guided Mammographic Lesion Classification](https://arxiv.org/abs/2607.15615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Registro do chôon (moras prolongadas -長音) na língua japonesa: um estudo preliminar da interlíngua de professores em formação](https://doi.org/10.47456/rctl.v20i45.52704) | 2026 | Revista (Con)Textos Linguísticos | — | — | Metadata verified | metadata_api |
+| [Reinforcement Learning for improving Large Language Models&#x27; Catalan text simplification capabilities](https://arxiv.org/abs/2609.04823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliability-Aware 3D Geometric Injection for Universal Person Re-identification](https://arxiv.org/abs/2607.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliability-Calibrated Edge-IoT Early Fault Warning for Rotating Machinery with a Physics-Guided Tiny-Mamba Transformer](https://arxiv.org/abs/2601.21293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replacement Learning: Training Neural Networks with Fewer Parameters](https://arxiv.org/abs/2605.19533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replay-Based Continual Learning for Physics-Informed Neural Operators](https://arxiv.org/abs/2605.04832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Report-Derived Pseudo-Labels for MRI-Only Knee Abnormality Classification Under Extreme Label Scarcity: An Exploratory Study](https://arxiv.org/abs/2612.12896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reported scores and statistical analyses for &quot;Domain discrepancy and transfer gains in viral protein transfer learning with limited target training data&quot;](https://doi.org/10.5281/zenodo.25636361) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [REPORTER: sequence-to-function benchmarks for genomic foundation models](https://doi.org/10.5281/zenodo.25698830) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation geometry shapes task performance in vision-language modeling for CT enterography](https://arxiv.org/abs/2604.13021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -109,6 +124,7 @@
 | [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smart Diagnosis and Early Intervention in PCOS: A Deep Learning Approach to Women&#x27;s Reproductive Health](https://arxiv.org/abs/2602.04944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMART Fine-tuning Factor Augmented Neural Lasso](https://arxiv.org/abs/2604.12288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMART GRAPE VARIETY CLASSIFICATION THROUGH CANOPY IMAGES AND DEEP LEARNING APPROACH](https://doi.org/10.35633/inmateh-80-05) | 2026 | INMATEH Agricultural Engineering | — | — | Metadata verified | metadata_api |
 | [Smart kisan Assistant using AI](https://doi.org/10.5281/zenodo.25187556) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Soft Posterior Speaker Injection for Multi-Talker Speech Recognition](https://arxiv.org/abs/2609.01287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Sensor for Bottom-Hole Pressure Estimation in Petroleum Wells Using Long Short-Term Memory and Transfer Learning](https://arxiv.org/abs/2602.03737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,6 +164,7 @@
 | [Super-Resolution of Airborne Laser Scanning Point Clouds for Forest Inventory](https://arxiv.org/abs/2605.02201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Dimensionality Reduction Revisited: Why LDA on Frozen CNN Features Deserves a Second Look](https://arxiv.org/abs/2604.03928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supplementary Materials for Animatable-PIFu: Large-scale Latent Diffusion for Animatable Reconstruction of Clothed Humans from a Single Image](https://doi.org/10.6084/m9.figshare.35304955) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models](https://arxiv.org/abs/2612.49730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SurgWorld: Learning Surgical Representations Beyond Observation via Latent Prediction](https://arxiv.org/abs/2611.11140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustainable Transfer Learning for Adaptive Robot Skills](https://doi.org/10.1007/978-3-032-02106-9_43) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symbolic Ensemble Learning Enables Discovery of Fast Accurate Physics-Based Interatomic Potentials](https://doi.org/10.1103/gkpd-gtzp) | 2026 | Physical Review Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,20 +204,3 @@
 | [The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning](https://arxiv.org/abs/2606.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Gait Signature of Frailty: Transfer Learning based Deep Gait Models for Scalable Frailty Assessment](https://arxiv.org/abs/2603.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Hardness of Dominant Strategy Mechanism Design, Revisited](https://arxiv.org/abs/2610.06773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Hidden Ratio in Adam: Stable Structure, Compression, and Sign Dynamics](https://arxiv.org/abs/2609.35392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Impact of Lesion Focus on the Performance of AI-Based Melanoma Classification](https://arxiv.org/abs/2601.00355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Influence of Iconicity in Transfer Learning for Sign Language Recognition](https://doi.org/10.1007/978-3-031-70239-6_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THE INFLUENCE OF UZBEK LANGUAGE TRANSFER ON ENGLISH ARTICLE USAGE AMONG UZBEK EFL LEARNERS](https://doi.org/10.5281/zenodo.25152072) | 2026 | HSR (London) | — | — | Metadata verified | metadata_api |
-| [The Load–Capacity Register: A Falsifiable Cross-Domain Framework for Thresholds, Metastability and Organizational Capacity (Theoretical Core 2.0 &#91;FROZEN&#93;, Anomalous Prediction Register PR-100-X, and MA-100 Audit)](https://doi.org/10.5281/zenodo.24875831) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The PanAf-SBR Dataset: Social Behaviour Recognition for Wild Great Apes](https://arxiv.org/abs/2607.17399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Pre-Training Study of Expanded-SPLADE Models on Web Document Titles](https://arxiv.org/abs/2605.01407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification](https://arxiv.org/abs/2612.05912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The professional&#x27;s opinion: Suggestions for improving the corporate education training process in Software Engineering](https://arxiv.org/abs/2603.13413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Promise and Challenges of Quantum Computing Potential Energy Surfaces](https://doi.org/10.25950/5e99f6d5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermal-GEMs: Generalized Models for Building Thermal Dynamics](https://doi.org/10.1145/3744256.3812565) | 2026 | Proceedings of the 13th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [The Sound of Noise: Leveraging the Inductive Bias of Pre-trained Audio Transformers for Glitch Identification in LIGO](https://arxiv.org/abs/2601.20034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Statistical Cost of Adaptation in Multi-Source Transfer Learning](https://arxiv.org/abs/2605.09471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THETA: Heat Diffusion as a Structural Prior for Cross-Domain Transfer in Graph Foundation Models](https://arxiv.org/abs/2611.29210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Terminal Representation in Reinforcement Learning](https://arxiv.org/abs/2605.31289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [&quot;The Whole Is Greater Than the Sum of Its Parts&quot;: A Compatibility-Aware Multi-Teacher CoT Distillation Framework](https://arxiv.org/abs/2601.13992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

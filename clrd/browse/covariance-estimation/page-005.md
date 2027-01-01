@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regularized tapered sample covariance matrix](https://arxiv.org/abs/2109.01353) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Functional Principal Component Analysis via Functional Pairwise Spatial Signs](https://arxiv.org/abs/2101.06415) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Kalman filters with unknown covariance of multiplicative noise](https://arxiv.org/abs/2110.08740) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Learning of Fixed-Structure Bayesian Networks in Nearly-Linear Time](https://arxiv.org/abs/2105.05555) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

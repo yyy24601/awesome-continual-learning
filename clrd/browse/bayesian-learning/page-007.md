@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Photometric Redshifts for Galaxies from the DESI Legacy Imaging Surveys with Bayesian Neural Networks Trained by DESI EDR](https://doi.org/10.1093/mnras/stae2713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Uncertainty with Implicit Quantile Network](https://arxiv.org/abs/2408.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EuroPED-NN: Uncertainty aware surrogate model](https://doi.org/10.1088/1361-6587/ad6707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Bayesian deep learning for radio galaxy classification](https://arxiv.org/abs/2405.18351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Variational Inference for Uncertainty Quantification: an Analysis of Trade-offs](https://arxiv.org/abs/2403.13748) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference in Location-Scale Families: Exact Recovery of the Mean and Correlation Matrix](https://arxiv.org/abs/2410.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational inference of effective range parameters for ${}^3$He-${}^4$He scattering](https://arxiv.org/abs/2408.13250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Inference of Parameters in Opinion Dynamics Models](https://arxiv.org/abs/2403.05358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Inference on the Boolean Hypercube with the Quantum Entropy](https://arxiv.org/abs/2411.03759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Inference Using Material Point Method](https://arxiv.org/abs/2407.20287) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Inference via Smoothed Particle Hydrodynamics](https://arxiv.org/abs/2407.09186) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

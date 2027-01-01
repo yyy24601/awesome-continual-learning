@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Note on the NP-Hardness on Quadratic Optimization over Doubly Stochastic Matrices and the Gromov-Wasserstein Problem](https://arxiv.org/abs/2611.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Another Look at Log-PCA for Probability Measures: A Dynamical Formulation and Statistical Convergence](https://arxiv.org/abs/2606.17196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Unbalanced Optimal Transport Framework for AI-Based Surgical Planning in Rhinoplasty: Development and Proof-of-Concept Study](https://doi.org/10.2196/107274) | 2026 | JMIR AI | — | — | Metadata verified | metadata_api |
 | [anyakrakusuma: A Python Library for Entropic Schrödinger Bridges on Idealized Geometries](https://arxiv.org/abs/2607.18184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation](https://arxiv.org/abs/2610.42031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Phase-Space Inclusive Figure of Merit Based in Optimal Transport for Validating Monte Carlo Reweightings](https://arxiv.org/abs/2609.30418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Cluster-Aware Matching via Laplacian Optimal Transport](https://arxiv.org/abs/2607.16178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering-Enhanced Domain Adaptation for Cross-Domain Intrusion Detection in Industrial Control Systems](https://arxiv.org/abs/2604.12183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering extremal dependence structures via Wasserstein distances between angular measures](https://arxiv.org/abs/2610.21931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMALA-Net: cross-modal optimal transport for weakly supervised breast cancer subtyping](https://doi.org/10.1186/s12885-026-17489-8) | 2026 | BMC Cancer | — | — | Metadata verified | metadata_api |
-| [CMA-OT: Hierarchical Expert Supervision for Dance-to-Music Generation](https://doi.org/10.1145/3767308.3835937) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CM-GAI: Continuum Mechanistic Generative Artificial Intelligence Theory for Data Dynamics](https://arxiv.org/abs/2601.20462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Large Language Models for Difficulty Estimation of Foreign Language Content with Application to Language Learning](https://arxiv.org/abs/2309.05142) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lawyer LLaMA Technical Report](https://arxiv.org/abs/2305.15062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer-wise Auto-Weighting for Non-Stationary Test-Time Adaptation](https://arxiv.org/abs/2311.05858) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learngene: Inheriting Condensed Knowledge from the Ancestry Model to Descendant Models](https://arxiv.org/abs/2305.02279) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning a Single Policy for Diverse Behaviors on a Quadrupedal Robot using Scalable Motion Imitation](https://arxiv.org/abs/2303.15331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Restricted Orthogonal Gradient Projection for Continual Learning](https://arxiv.org/abs/2301.12131) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Retentive or Forgetful? Diving into the Knowledge Memorizing Mechanism of Language Models](https://arxiv.org/abs/2305.09144) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rethinking Client Drift in Federated Learning: A Logit Perspective](https://arxiv.org/abs/2308.10162) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rethinking Exemplars for Continual Semantic Segmentation in Endoscopy Scenes: Entropy-based Mini-Batch Pseudo-Replay](https://arxiv.org/abs/2308.14100) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Retraining A Graph-based Recommender with Interests Disentanglement](https://arxiv.org/abs/2305.03624) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

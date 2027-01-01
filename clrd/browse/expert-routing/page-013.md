@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Çok Dilli MoE Modellerinde Unutma Riskinin Kullanım Önceliklerine Göre Yönetimi](https://doi.org/10.5281/zenodo.24992485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Большие языковые модели в здравоохранении: технологические аспекты и применение в российской медицине](https://doi.org/10.18720/spbpu/2/id26-478) | 2026 | Electronic Library of Peter the Great Polytechnic University | — | — | Metadata verified | metadata_api |
+| [A Constrained RL Approach for Cost-Efficient Delivery of Latency-Sensitive Applications](https://doi.org/10.1109/ieeeconf67917.2025.11443757) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Alzheimer&#x27;s Disease Diagnosis using a Multimodal Approach with 3D MRI and PET](https://doi.org/10.1109/bibm66473.2025.11357133) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Distilled Large Language Model-Driven Dynamic Sparse Expert Activation Mechanism](https://doi.org/10.1016/j.asoc.2025.114037) | 2025 | Applied Soft Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Diverse Skill Discovery for Quadruped Robots via Unsupervised Learning](https://doi.org/10.1109/aihcir67580.2025.11405350) | 2025 | 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IA-MoE: An Intensity-Aware Mixture of Experts for DNN Inference](https://doi.org/10.1109/icnsc66229.2025.00081) | 2025 | International Conference on Networking, Sensing and Control (ICNSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [One-Shot Price Forecasting with Covariate-Guided Experts under Privacy Constraints](https://doi.org/10.1109/ei268505.2025.11425422) | 2025 | IEEE 9th Conference on Energy Internet and Energy System Integration (EI2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Rise of Sparse Mixture-of-Experts: A Survey from Algorithmic Foundations to Decentralized Architectures and Vertical Domain Applications](https://doi.org/10.54097/bvpfjj49) | 2025 | Journal of Computer Science and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoMa: Efficient Early-Fusion Pre-training with Mixture of Modality-Aware Experts](https://arxiv.org/abs/2407.21770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [OLMoE: Open Mixture-of-Experts Language Models](https://arxiv.org/abs/2409.02060) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Towards Efficient Mixture of Experts: A Holistic Study of Compression Techniques](https://arxiv.org/abs/2406.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

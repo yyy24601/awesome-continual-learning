@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Shaping the Document, Not the Model: Optimized Suffixes for Context Following](https://arxiv.org/abs/2610.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHIFT: Steering Hidden Intermediates in Flow Transformers](https://arxiv.org/abs/2604.09213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift](https://arxiv.org/abs/2610.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility](https://arxiv.org/abs/2611.22295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets](https://arxiv.org/abs/2610.29025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +18,7 @@
 | [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soil Thermal Conductivity in Permafrost Regions: A Review of Measurement Methods, Controlling Mechanisms, and Model Applications](https://doi.org/10.3390/land15122462) | 2026 | Land | — | — | Metadata verified | metadata_api |
 | [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning](https://arxiv.org/abs/2612.49355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
 | [SRS: From Detection to Secret Recovery in Image Steganalysis](https://arxiv.org/abs/2612.34498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Assessing the Role of Lexical Semantics in Cross-lingual Transfer through Controlled Manipulations](https://arxiv.org/abs/2408.07599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmented Intelligence in Smart Intersections: Local Digital Twins-Assisted Hybrid Autonomous Driving](https://doi.org/10.1109/tiv.2024.3485132) | 2024 | IEEE Transactions on Intelligent Vehicles | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Basque and Spanish Counter Narrative Generation: Data Creation and Evaluation](https://doi.org/10.63317/5ij9tnqqnoho) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Knowledge Silos: Task Fingerprinting for Democratization of Medical Imaging AI](https://arxiv.org/abs/2412.08763) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Mud: Datasets and Benchmarks for Computer Vision in Off-Road Racing](https://arxiv.org/abs/2402.08025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain MRI detection by Sematic Segmentation models- Transfer Learning approach](https://arxiv.org/abs/2405.14886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridge the Modality and Capability Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

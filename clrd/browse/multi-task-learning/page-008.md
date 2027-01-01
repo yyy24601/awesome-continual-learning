@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DTN: Deep Multiple Task-specific Feature Interactions Network for Multi-Task Recommendation](https://arxiv.org/abs/2408.11611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Attention Frequency Fusion at Multi-Scale for Joint Segmentation and Deformable Medical Image Registration](https://arxiv.org/abs/2409.19658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Domain Coarse-to-Fine Progressive Estimation Network for Simultaneous Denoising, Limited-View Reconstruction, and Attenuation Correction of Cardiac SPECT](https://arxiv.org/abs/2401.13140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Label Learning With Irregularly Present Labels](https://arxiv.org/abs/2410.14380) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Adaptive Optimization for Effective Sentiment Analysis Fine-Tuning on Large Language Models](https://arxiv.org/abs/2408.11856) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic technology impact analysis: A multi-task learning approach to patent citation prediction](https://arxiv.org/abs/2411.09184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Multi-Task Learning for Integrated Automated Contouring and Voxel-Based Dose Prediction in Radiotherapy](https://arxiv.org/abs/2411.18767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning for Joint Re-identification, Team Affiliation, and Role Classification for Sports Visual Tracking](https://doi.org/10.1145/3606038.3616172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for Lung sound &amp; Lung disease classification](https://arxiv.org/abs/2404.03908) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task learning for molecular electronic structure approaching coupled-cluster accuracy](https://arxiv.org/abs/2405.12229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Learning for Real-time Autonomous Driving Leveraging Task-adaptive Attention Generator](https://arxiv.org/abs/2403.03468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Routing Problem with Cross-Problem Zero-Shot Generalization](https://arxiv.org/abs/2402.16891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Drift-Aware Online Dynamic Learning for Nonstationary Multivariate Time Series: Application to Sintering Quality Prediction](https://arxiv.org/abs/2604.09358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DRIFT: Drift-Resilient Invariant-Feature Transformer for DGA Detection](https://doi.org/10.1109/dsn69566.2026.00077) | 2026 | 56th Annual IEEE International Conference on Dependable Systems and Networks (DSN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DriveVA: Video Action Models are Zero-Shot Drivers](https://arxiv.org/abs/2604.04198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSP-Reg: Domain-Sensitive Parameter Regularization for Robust Domain Generalization](https://arxiv.org/abs/2601.19394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation](https://arxiv.org/abs/2610.17730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-branch Graph Domain Adaptation for Cross-scenario Multi-modal Emotion Recognition](https://arxiv.org/abs/2603.26840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Clock Transformers: Positional Symmetry and Length-Generalizing Causal Carry Representations](https://doi.org/10.5281/zenodo.25470760) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Dual-Resolution Attention-Gated Deep Learning with Ordinal Regression for Diabetic Retinopathy Grading: A Quantified Assessment of Cross-Domain Generalization](https://arxiv.org/abs/2604.17341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,6 +126,7 @@
 | [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Subspace Learning for Domain Generalization](https://arxiv.org/abs/2612.01377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Transfer Beyond a Common Feature Space: Statistical Estimation under Heterogeneous Federated Domain Generalization](https://arxiv.org/abs/2612.49904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Getting to the Point: Pointing Improves LVLMs at Counting](https://arxiv.org/abs/2603.21746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost in the Kernel: In-Context Learning with Efficient Transformers via Domain Generalization](https://arxiv.org/abs/2607.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIFT: Representation Geometry Matters for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2610.35374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Large language model-enabled automated data extraction for concrete materials informatics](https://doi.org/10.1038/s41524-026-02304-6) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | Renewable and Sustainable Energy Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://doi.org/10.1145/3767308.3835016) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Latent Context Compilation: Distilling Long Context into Compact Portable Memory](https://arxiv.org/abs/2602.21221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learned Memory Attenuation in Sage-Husa Kalman Filters for Robust UAV State Estimation](https://arxiv.org/abs/2605.18704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Category-Invariant Disentangled Features for Domain Generalization in Machine Fault Diagnosis](https://doi.org/10.1109/tmech.2026.3666385) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
-| [Learning domain-invariant features through channel-level sparsification for Out-Of Distribution Generalization](https://doi.org/10.1109/fasta70174.2026.11548810) | 2026 | 5th Conference on Fully Actuated System Theory and Applications (FASTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning PDE evolution laws from few trajectories with a decoupled neural operator](https://arxiv.org/abs/2612.06754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

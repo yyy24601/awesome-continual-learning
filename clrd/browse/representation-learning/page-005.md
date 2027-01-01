@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Constructing Generalizable Parallel Algorithm Portfolios for Multi-Objective Binary Optimization via General-Purpose Instance Generation](https://arxiv.org/abs/2605.15729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Context-aware tokenization for Cross-subject Emotion Decoding from EEG](https://arxiv.org/abs/2606.00884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context Patch Fusion With Class Token Enhancement for Weakly Supervised Semantic Segmentation](https://doi.org/10.32604/cmes.2025.074467) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Contextual stochastic optimization using learned feature representations](https://arxiv.org/abs/2611.36592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations](https://doi.org/10.1145/3774904.3792545) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Learning via Activation Modulation](https://arxiv.org/abs/2612.30544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous Limits of Coupled Flows in Representation Learning](https://arxiv.org/abs/2604.16801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](https://arxiv.org/abs/2606.07770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ContrAst: Factorized Representation Learning for Multimodal Astronomical Data](https://arxiv.org/abs/2612.04532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](https://arxiv.org/abs/2611.15610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive latent representation learning with denoising score matching](https://arxiv.org/abs/2611.18469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +50,7 @@
 | [CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data](https://arxiv.org/abs/2611.14124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attention Fusion of Semantic and Texture Features for Fine-Grained Mineral Recognition](https://doi.org/10.3390/electronics15245798) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Cross-attention Guided CNN-Transformer-GNN Architecture for Multi-class Disaster Image Classification](https://doi.org/10.22266/ijies2026.1231.40) | 2026 | International journal of intelligent engineering and systems | — | — | Metadata verified | metadata_api |
 | [Cross-Camera Cow Identification via Disentangled Representation Learning](https://arxiv.org/abs/2602.07566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Dataset Transfer in Open-Set Writer Identification: From Hand-Drawn Circles to Handwritten Pages](https://arxiv.org/abs/2612.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Fusion Distance: A Novel Metric for Measuring Fusion and Separability Between Data Groups in Representation Space](https://arxiv.org/abs/2601.22036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -166,6 +181,7 @@
 | [Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?](https://arxiv.org/abs/2612.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DOLA: Latent Action Representation Learning from Delta Observations](https://arxiv.org/abs/2612.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptive Arrhythmia Classification Using a Hybrid Transformer on Wearable Heart Signals](https://arxiv.org/abs/2605.08199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Adaptive Code Representation Learning for Cross-Project Software Defect Prediction: A Rigorous Empirical Study: A Rigorous Empirical Study](https://doi.org/10.65137/fvpmes14) | 2026 | مجلة العلوم الإنسانية والتطبيقية | — | — | Metadata verified | metadata_api |
 | [Domain-Aware Hierarchical Contrastive Learning for Semi-Supervised Generalization Fault Diagnosis](https://arxiv.org/abs/2604.20928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Specific Data Synthesis for LLMs via Minimal Sufficient Representation Learning](https://arxiv.org/abs/2605.30039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Sparse Autoencoders Capture Concept Manifolds?](https://arxiv.org/abs/2604.28119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Dual-Prompt CLIP with Hybrid Visual Encoders for Occluded Person Re-Identification](https://arxiv.org/abs/2605.19527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dual stream spatiotemporal feature learning framework for neurological disease severity level classification using fMRI data](https://doi.org/10.1007/s40747-026-02527-6) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
-| [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](https://arxiv.org/abs/2611.35395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies](https://arxiv.org/abs/2612.35065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DyMRL: Dynamic Multispace Representation Learning for Multimodal Event Forecasting in Knowledge Graph](https://arxiv.org/abs/2603.24636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DynaHaze-Net: Multi-Scale Attentive Feature Learning for Deep Single-Image Dehazing under Complex Atmospheric Degradations](https://doi.org/10.21203/rs.3.rs-12018711/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models](https://arxiv.org/abs/2611.33799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic graph representation learning-based model for abnormal customer fund-flow monitoring and risk propagation prediction](https://doi.org/10.1117/12.3139697) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
-| [Dynamic Graph Structure Learning via Resistance Curvature Flow](https://arxiv.org/abs/2601.08149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Hypergraph Representation Learning for Multivariate Time Series without Prior Knowledge](https://arxiv.org/abs/2605.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking](https://arxiv.org/abs/2605.06112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EARL: Reliable Entity-Aware Representation Learning for Remote Sensing Image-Text Retrieval](https://doi.org/10.3390/rs18244343) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
-| [EASTAR: Event-Anchored Semantic and Task-Adaptive Region Representation Learning](https://arxiv.org/abs/2611.14990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics](https://doi.org/10.5281/zenodo.19451890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EchoACE: Action-Centric Embodied Echocardiography Foundation Model](https://arxiv.org/abs/2611.38584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

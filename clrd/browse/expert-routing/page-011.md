@@ -4,9 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Share First, Route What Remains: A Unified Framework for Token-Adaptive MoE Computation](https://arxiv.org/abs/2608.10392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models](https://arxiv.org/abs/2612.43735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Shifted asymmetric Laplace mixtures of experts](https://arxiv.org/abs/2605.02012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shift-MoE-Based DJSCC for CSI Feedback in Multi-User Pinching-Antenna Systems](https://arxiv.org/abs/2607.04795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling](https://arxiv.org/abs/2612.29763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts](https://doi.org/10.3390/en19246021) | 2026 | Energies | — | — | Metadata verified | metadata_api |
+| [Shrink Experts, Share the Batch: Training-Free Width Pruning and Weighted Batch Free-Ride Routing for Looped and Standard MoEs](https://doi.org/10.83249/41bm-wd66) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
+| [Sieve: Dynamic Expert-Aware PIM Acceleration for Evolving Mixture-of-Experts Models](https://arxiv.org/abs/2605.11277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sieve-Gravity and the Regime-Flip Theorem: 40+ Tok/s 397B MoE Inference on Consumer Hardware](https://doi.org/10.83249/ktqw-mm96) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
+| [SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2607.20511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signal Chemistry as a Proposed Foundational Framework: Chemical Information, Stochastic Kinetics, and Falsifiable Design Principles for Molecular Signalling](https://doi.org/10.26434/chemrxiv.15015174/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
 | [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimReg: Achieving Higher Performance in the Pretraining via Embedding Similarity Regularization](https://arxiv.org/abs/2605.08809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation trial records and analysis scripts for Mechanically Efficient Bipedal Foot Placement via Torque-Sign-Constrained Expert Routing](https://doi.org/10.5281/zenodo.25719717) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SkillMemo: Expert-guided Skill Memory Framework for Compositional Embodied Manipulation](https://arxiv.org/abs/2608.05970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillMoV: Mixture-of-View Routing with Prototype-Conditioned Gating for Unified Multi-View Proficiency Estimation](https://arxiv.org/abs/2606.17615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills](https://arxiv.org/abs/2607.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Timer-S1: A Billion-Scale Time Series Foundation Model with Serial Scaling](https://arxiv.org/abs/2603.04791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Timestep-Aware SVDQuant-GPTQ for W4A4 Quantization of Wan2.2-I2V](https://arxiv.org/abs/2605.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://arxiv.org/abs/2611.41659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tiny Dreamer: Lightweight World Models for RGB UAV Control](https://arxiv.org/abs/2611.38471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Title: Perfect-Square Reversal Sums in Base b: Uniqueness at Length 4 and an Elliptic Curve at Length 3.(Ver 2)](https://doi.org/10.5281/zenodo.25732183) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [TMP: Tree-structured Mixed-policy Pruning for Large-scale Image Generation and Editing](https://arxiv.org/abs/2606.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To 2:4 Sparsity and Beyond: Neuron-level Activation Function to Accelerate LLM Pre-Training](https://arxiv.org/abs/2602.06183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Together Compiler: Continual Compilation for AI Inference](https://arxiv.org/abs/2611.14681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Token-identical speculative decoding for a hybrid mixture-of-experts model on Apple silicon](https://doi.org/10.5281/zenodo.25417525) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [TopoChunker: Topology-Aware Agentic Document Chunking Framework](https://arxiv.org/abs/2603.18409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoCL: Topological Contrastive Learning for Medical Imaging](https://arxiv.org/abs/2603.14647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoCompress: Topology Aware Token Compression Algorithm for Distributed Edge MoE Inference](https://arxiv.org/abs/2609.26061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Data Movement for Disaggregated GPU Inference](https://arxiv.org/abs/2607.28633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Multiscale Mixture of Experts for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.12637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Constrained Mixture-of-Experts Network for Heterogeneous SAR–Infrared Remote Sensing Image Fusion](https://doi.org/10.3390/rs18244383) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Model Unlearning Objectives Vary for Distinct Language Functions](https://arxiv.org/abs/2605.26454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modular Deep Learning Mechanisms for Auditable Next-Day Wildfire Spread Prediction](https://arxiv.org/abs/2609.17763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modular Discovery of General Game-Playing Algorithms with Large Language Models](https://arxiv.org/abs/2609.33115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Molecular Prior Networks](https://arxiv.org/abs/2611.05103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mollified Value Learning](https://arxiv.org/abs/2602.23280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MotherTree: Meta-learning on synthetic data improves decision tree training](https://arxiv.org/abs/2610.10832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming](https://arxiv.org/abs/2612.07912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent Spectrum Sharing](https://arxiv.org/abs/2610.04802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Granular Attention-Driven Reinforcement Learning Framework for Web Intelligent Enhancement Systems](https://doi.org/10.1109/iciics67880.2026.11483386) | 2026 | 3rd International Conference on Integrated Intelligence and Communication Systems (ICIICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal reasoning for broadly neutralizing antibody discovery from label-free human B cell repertoires across virus families](https://arxiv.org/abs/2610.03160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Urban Tree Detection from Satellite and Street-Level Imagery via Annotation-Efficient Deep Learning Strategies](https://arxiv.org/abs/2604.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-stained renal histopathology image segmentation via meta-learning with guided collaborative distillation](https://doi.org/10.1016/j.bspc.2026.112044) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
+| [Multi-Teacher On-Policy Distillation via Gated Meta-Learning](https://arxiv.org/abs/2612.32062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuPACE: Learning to Pace Muon for LoRA Fine-Tuning](https://arxiv.org/abs/2610.28072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Negative Ontology of True Target for Machine Learning: Towards Recognition, Evaluation and Learning under Democratic Supervision](https://arxiv.org/abs/2604.24824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NetHack+: A Configurable Environment for Long-Horizon Agent Research](https://arxiv.org/abs/2612.06161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Control of Nonlinear Systems with Guaranteed Stability via Direct Parameterization and Lipschitz Bound](https://arxiv.org/abs/2612.26351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Fields Encode Adaptation Geometry](https://arxiv.org/abs/2610.07253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Field Tokenizations with Hierarchy and Spatial Locality Priors](https://arxiv.org/abs/2606.08204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2601.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOLAR: A Self-Optimizing Open-Ended Autonomous Agent for Lifelong Learning and Continual Adaptation](https://arxiv.org/abs/2605.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source Data, Meta-Learning Corpus, and Trained Checkpoints for &quot;Target-region molecular design with meta-learning and complementary counterfactual analysis&quot;](https://doi.org/10.5281/zenodo.25277543) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Source-Directed Trajectory Perturbation at First-Order Cost for Domain Generalization in Speech Deepfake Detection](https://arxiv.org/abs/2610.10094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Priors for Efficient Distribution Learning](https://arxiv.org/abs/2609.20883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila](https://arxiv.org/abs/2611.09930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Split-and-Learn: Decoupled Learning for Reactive Transport in Heterogeneous Marine Sediments](https://arxiv.org/abs/2611.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stabilizing In-Context Multi-Source Domain Adaptation for Biomedical Images Through Controls](https://doi.org/10.5281/zenodo.24710928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Stable but Wrong: When Learning Stabilizes Away from the Truth](https://arxiv.org/abs/2603.21491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StackFeat RL: Reinforcement Learning over Iterative Dual Criterion Feature Selection for Stable Biomarker Discovery](https://arxiv.org/abs/2604.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STORIES THAT SHAPE HEARTS: SOCIAL-EMOTIONAL LEARNING IN PRIMARY ENGLISH EDUCATION](https://doi.org/10.83380/estreiadial.51006) | 2026 | EstreiaDiálogos | — | — | Metadata verified | metadata_api |
-| [StructRL: Recovering Dynamic Programming Structure from Learning Dynamics in Distributional Reinforcement Learning](https://doi.org/10.15439/2026f6447) | 2026 | Annals of Computer Science and Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Structuring Relations Among Learning Paradigms via Protocol--Objective--Resource Reductions](https://arxiv.org/abs/2609.32766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SUN-DSBO: A Structured Unified Framework for Nonconvex Decentralized Stochastic Bilevel Optimization](https://arxiv.org/abs/2601.22682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SurGBSA: Learning Representations From Molecular Dynamics Simulations](https://doi.org/10.1039/d6dd00174b) | 2026 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection](https://arxiv.org/abs/2601.12310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survival Meta-Learning for Time-to-Event Treatment Effect: A Theory-to-Practice Blueprint](https://arxiv.org/abs/2612.19235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SWAP: Stepwise Action Policy Routing for Vision-Language-Action Models](https://arxiv.org/abs/2610.06926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SwiftGS: Episodic Priors for Immediate Satellite Surface Recovery](https://arxiv.org/abs/2603.18634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

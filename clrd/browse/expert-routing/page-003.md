@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Context Matters: Towards Provable Multi-Modality Guidance for Super-Resolution](https://arxiv.org/abs/2605.10470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Dynamic Routing for Cross-Modal Gesture Understanding in Immersive Interaction](https://doi.org/10.3791/75534) | 2026 | Journal of Visualized Experiments | — | — | Metadata verified | metadata_api |
 | [Adaptive Inverted-Index Routing for Granular Mixtures-of-Experts](https://arxiv.org/abs/2605.04952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Knowledge Retrieval in Retrieval-Augmented Generation: Dynamic Routing Between Vector Search and Knowledge Graphs](https://doi.org/10.51244/ijrsi.2026.1311000131) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
@@ -133,7 +134,7 @@
 | [A Spatio-Temporal Expert Prefetching Framework for Efficient MoE-based LLM Inference](https://arxiv.org/abs/2606.15453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aspect-Based Sentiment Analysis for Future Tourism Experiences: A BERT-MoE Framework for Persian User Reviews](https://arxiv.org/abs/2602.12778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Statistical Theory of Gated Attention through the Lens of Hierarchical Mixture of Experts](https://arxiv.org/abs/2602.01468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Efficient Autoregressive Image Generation: Foundations, Methods, and Future Directions](https://doi.org/10.20944/preprints202612.3303.v1) | 2026 | Preprints.org | — | — | Metadata verified | curated_label |
+| [A Survey of Efficient Autoregressive Image Generation: Foundations, Methods, and Future Directions](https://doi.org/10.20944/preprints202612.3303.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
 | [A Swarm Approach to Public Transit Using On-demand Routing in a Slime-Mold-Inspired Framework](https://arxiv.org/abs/2606.06189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](https://arxiv.org/abs/2612.24686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Temporal Planning Framework for Disruption Aware Dynamic Route Optimization in Heterogeneous Railway Systems](https://doi.org/10.1108/rs-06-2026-0047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -203,4 +204,3 @@
 | [Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets](https://arxiv.org/abs/2612.05672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](https://arxiv.org/abs/2612.18209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond the Trace: Coupling an Interpretable Reasoning-State Readout to Native MoE Routing](https://arxiv.org/abs/2608.17638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](https://arxiv.org/abs/2612.37069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

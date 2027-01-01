@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DQ-Data2vec: Decoupling Quantization for Multilingual Speech Recognition](https://arxiv.org/abs/2501.13497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition](https://arxiv.org/abs/2501.19010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EarthView: A Large Scale Remote Sensing Dataset for Self-Supervision](https://arxiv.org/abs/2501.08111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edit as You See: Image-guided Video Editing via Masked Motion Modeling](https://arxiv.org/abs/2501.04325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning](https://arxiv.org/abs/2501.09294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Self-Supervised Grading of Prostate Cancer Pathology](https://arxiv.org/abs/2501.15520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E-Gen: Leveraging E-Graphs to Improve Continuous Representations of Symbolic Expressions](https://arxiv.org/abs/2501.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmoTalkingGaussian: Continuous Emotion-conditioned Talking Head Synthesis](https://arxiv.org/abs/2502.00654) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing and Exploring Mild Cognitive Impairment Detection with W2V-BERT-2.0](https://arxiv.org/abs/2501.16201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Contrastive Learning for Retinal Imaging via Adjusted Augmentation Scales](https://arxiv.org/abs/2501.02451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Multimodal Entity Linking with Jaccard Distance-based Conditional Contrastive Learning and Contextual Visual Augmentation](https://arxiv.org/abs/2501.14166) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing SAR Object Detection with Self-Supervised Pre-training on Masked Auto-Encoders](https://arxiv.org/abs/2501.11249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Image Caption via Cycle-consistent Text-to-Image Generation](https://arxiv.org/abs/2501.03567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating unsupervised contrastive learning framework for MRI sequences classification](https://arxiv.org/abs/2501.06938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Multimodal Depression Recognition in Clinical Interviews via PHQ-Aligned Symptom Summarization](https://arxiv.org/abs/2501.16106) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Self-Supervised Point Cloud Completion via Inpainting](https://arxiv.org/abs/2111.10701) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Pretraining of Visual Features in the Wild](https://arxiv.org/abs/2103.01988) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimVLM: Simple Visual Language Model Pretraining with Weak Supervision](https://arxiv.org/abs/2108.10904) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervision Exists Everywhere: A Data Efficient Contrastive Language-Image Pre-training Paradigm](https://arxiv.org/abs/2110.05208) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Contrastive Graph Learning for Video Action Recognition and Retrieval](https://arxiv.org/abs/2101.00820) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TERA: Self-Supervised Learning of Transformer Encoder Representation for Speech](https://doi.org/10.1109/taslp.2021.3095662) | 2021 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards the Generalization of Contrastive Self-Supervised Learning](https://arxiv.org/abs/2111.00743) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Cognitive Fatigue from fMRI Scans with Self-supervised Learning](https://arxiv.org/abs/2106.15009) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](https://arxiv.org/abs/2105.04906) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoCLIP: Contrastive Pre-training for Zero-shot Video-Text Understanding](https://arxiv.org/abs/2109.14084) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLM: Task-agnostic Video-Language Model Pre-training for Video Understanding](https://arxiv.org/abs/2105.09996) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Worst of Both Worlds: Biases Compound in Pre-trained Vision-and-Language Models](https://arxiv.org/abs/2104.08666) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active Contrastive Learning of Audio-Visual Video Representations](https://arxiv.org/abs/2009.09805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Are all negatives created equal in contrastive instance discrimination?](https://arxiv.org/abs/2010.06682) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Contrastive Self-supervised Learning](https://arxiv.org/abs/2011.00362) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

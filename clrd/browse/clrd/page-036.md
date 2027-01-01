@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [sPhinX: Sample Efficient Multilingual Instruction Fine-Tuning Through N-shot Guided Prompting](https://arxiv.org/abs/2407.09879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SR-CIS: Self-Reflective Incremental System with Decoupled Memory and Reasoning](https://arxiv.org/abs/2408.01970) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SRTFD: Scalable Real-Time Fault Diagnosis through Online Continual Learning](https://arxiv.org/abs/2408.05681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Statistical Context Detection for Deep Lifelong Reinforcement Learning](https://arxiv.org/abs/2405.19047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [STELLA: Continual Audio-Video Pre-training with SpatioTemporal Localized Alignment](https://arxiv.org/abs/2310.08204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Applications of Machine Learning to Optimizing Polyolefin Manufacturing](https://doi.org/10.1002/9783527843831.ch10) | 2023 | Integrated Process Modeling, Advanced Control and Data Analytics for Optimizing Polyolefin Manufacturing | — | — | Metadata verified | metadata_api |
 | [Applications of Sequential Learning for Medical Image Classification](https://arxiv.org/abs/2309.14591) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Approximate Bayesian Class-Conditional Models under Continuous Representation Shift](https://arxiv.org/abs/2305.19076) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Protocol for Continual Explanation of SHAP](https://arxiv.org/abs/2306.07218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Architect, Regularize and Replay (ARR): a Flexible Hybrid Approach for Continual Learning](https://arxiv.org/abs/2301.02464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

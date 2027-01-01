@@ -4,6 +4,35 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions](https://arxiv.org/abs/2102.12122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Segmenting Transparent Object in the Wild with Transformer](https://arxiv.org/abs/2101.08461) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tokens-to-Token ViT: Training Vision Transformers from Scratch on ImageNet](https://arxiv.org/abs/2101.11986) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TrackFormer: Multi-Object Tracking with Transformers](https://arxiv.org/abs/2101.02702) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Vision Transformers for Image Retrieval](https://arxiv.org/abs/2102.05644) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformers in Vision: A Survey](https://doi.org/10.1145/3505244) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransReID: Transformer-based Object Re-Identification](https://arxiv.org/abs/2102.04378) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Visual Transformer](https://doi.org/10.1109/tpami.2022.3152247) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Axial-DeepLab: Stand-Alone Axial-Attention for Panoptic Segmentation](https://arxiv.org/abs/2003.07853) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deformable DETR: Deformable Transformers for End-to-End Object Detection](https://arxiv.org/abs/2010.04159) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DETR for Crowd Pedestrian Detection](https://arxiv.org/abs/2012.06785) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Transformers: A Survey](https://arxiv.org/abs/2009.06732) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-end Lane Shape Prediction with Transformers](https://arxiv.org/abs/2011.04233) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Object Detection with Adaptive Clustering Transformer](https://arxiv.org/abs/2011.09315) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Object Detection with Transformers](https://arxiv.org/abs/2005.12872) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Video Instance Segmentation with Transformers](https://arxiv.org/abs/2011.14503) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Self-attention for Image Recognition](https://arxiv.org/abs/2004.13621) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Pyramid Transformer](https://arxiv.org/abs/2007.09451) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImageBERT: Cross-modal Pre-training with Large-scale Weak-supervised Image-Text Data](https://arxiv.org/abs/2001.07966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MaX-DeepLab: End-to-End Panoptic Segmentation with Mask Transformers](https://arxiv.org/abs/2012.00759) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pixel-BERT: Aligning Image Pixels with Text by Deep Multi-Modal Transformers](https://arxiv.org/abs/2004.00849) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Point Transformer](https://doi.org/10.1109/access.2021.3116304) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pre-Trained Image Processing Transformer](https://arxiv.org/abs/2012.00364) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
+| [Rethinking Semantic Segmentation from a Sequence-to-Sequence Perspective with Transformers](https://arxiv.org/abs/2012.15840) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Stereo Depth Estimation From a Sequence-to-Sequence Perspective with Transformers](https://arxiv.org/abs/2011.02910) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taming Transformers for High-Resolution Image Synthesis](https://arxiv.org/abs/2012.09841) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training data-efficient image transformers &amp; distillation through attention](https://arxiv.org/abs/2012.12877) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransPose: Keypoint Localization via Transformer](https://arxiv.org/abs/2012.14214) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransTrack: Multiple Object Tracking with Transformer](https://arxiv.org/abs/2012.15460) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UP-DETR: Unsupervised Pre-training for Object Detection with Transformers](https://doi.org/10.1109/tpami.2022.3216514) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

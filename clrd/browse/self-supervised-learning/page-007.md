@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Pretrained General-Purpose Audio Representations for Music Genre Classification](https://arxiv.org/abs/2603.13871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating self-supervised echocardiographic representations across downstream extraction strategies for left-ventricular segmentation and ejection fraction estimation](https://arxiv.org/abs/2606.22943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvaNet: Towards More Efficient and Consistent Infrared and Visible Image Fusion Assessment](https://arxiv.org/abs/2604.02896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EventCLR: Contrastive Self-Supervised Learning for Few-Shot Event-Based Vision using Spiking Neural Networks](https://doi.org/10.1088/2634-4386/aebe58) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Event Fields: Learning Latent Event Structure for Waveform Foundation Models](https://arxiv.org/abs/2605.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://doi.org/10.1109/cec69861.2026.11727188) | 2026 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold](https://arxiv.org/abs/2609.35616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Dexterous Robots from Scratch](https://arxiv.org/abs/2609.33101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,6 +99,7 @@
 | [From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG](https://arxiv.org/abs/2605.25883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Representation to Clusters: A Contrastive Learning Approach for Attributed Hypergraph Clustering](https://doi.org/10.1145/3774904.3792432) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement](https://arxiv.org/abs/2607.23802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Scene-Level to Fine-Grained Classification: A Multi-Staged Convolutional Neural Network for Heterogeneous Land-Use and Land-Cover Mapping](https://doi.org/10.51459/jostir.2026.2.3.0222) | 2026 | Journal of Science, Technology and Innovation Research | — | — | Metadata verified | metadata_api |
 | [From Schema to Signal: Retrieval-Augmented Modeling for Relational Data Analytics](https://arxiv.org/abs/2605.14464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Semantics to Pixels: Coarse-to-Fine Masked Autoencoders for Hierarchical Visual Understanding](https://arxiv.org/abs/2603.09955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Volumes to Slices: Computationally Efficient Contrastive Learning for Sequential Abdominal CT Analysis](https://doi.org/10.1109/isbi61048.2026.11515925) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -120,7 +128,7 @@
 | [GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision](https://doi.org/10.1109/avss69871.2026.11815152) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoLEON-CLIP: Graph-Anchored Multimodal Contrastive Learning for Geographic Region Representation](https://doi.org/10.1145/3849726.3856091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Analysis of Self-Supervised Vision Representations for Semantic Image Retrieval](https://doi.org/10.1109/clei71791.2026.11808766) | 2026 | LII Latin American Computer Conference (CLEI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Geometry-Aware Dual-Stage Self-Supervised Learning with a Unified Objective and Cross-Level Filtering](https://arxiv.org/abs/2612.42424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-Aware Dual-Stage Self-Supervised Learning with a Unified Objective and Cross-Level Filtering](https://doi.org/10.1016/j.patcog.2026.115619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry-Driven Opti-Acoustic Co-Registration and View-Invariant Reflectivity Mapping for Side-Scan Sonar](https://arxiv.org/abs/2608.23479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geo-Nexus: Multimodal Domain-Adaptive Pretraining and Few-Shot Satellite Change Detection in Maharashtra](https://doi.org/10.22541/essoar.15015032/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
 | [Geo-VLA: Geometry-Aware Vision-Language-Action Planning via Internalization of Map Semantics](https://arxiv.org/abs/2608.21440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [HyBridge: Bridge-Guided Self-Supervised Hyperbolic Hypergraph Representation Learning](https://arxiv.org/abs/2611.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HYDRA: Proactive Android Malware Drift Adaptation via Hierarchical Graph Contrastive Learning](https://doi.org/10.1145/3830454.3832684) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hydrogel epidermal electrodes enabling high-accuracy surface electromyography-based intelligent prosthetics](https://doi.org/10.1039/d6mh01502f) | 2026 | Materials Horizons | — | — | Metadata verified | metadata_api |
-| [Hyper3-CLIP: Hierarchy-Conditioned Hyperbolic Vision-Language Training](https://arxiv.org/abs/2608.29313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Contrastive Learning with Entailment for Spatial Transcriptomics](https://arxiv.org/abs/2609.16207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HYPERION: Confidence-Aware Denoising and Retrieval-Augmented Reasoning over LLM-Generated Biomedical Knowledge Graphs](https://doi.org/10.5281/zenodo.25238170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [HyperPatch: Sequential Knowledge Editing Under n-ary Structural Drift](https://arxiv.org/abs/2606.03179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hypersolid: Emergent Vision Representations via Short-Range Repulsion](https://arxiv.org/abs/2601.21255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperspectral Imaging for Intelligent Document Analysis](https://doi.org/10.1201/9781003675594-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IConE: Batch Independent Collapse Prevention for Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

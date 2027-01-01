@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Understanding JEPA Whitepaper](https://doi.org/10.5281/zenodo.25423628) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Understanding Large-Scale HPC System Behavior Through Cluster-Based Visual Analytics](https://doi.org/10.23919/isc.2026.11520496) | 2026 | ISC High Performance  Research Paper Proceedings (41st International Conference) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Understanding Perturbed Parameter Ensemble Sensitivities Using A Contrastive Learning Approach](https://arxiv.org/abs/2609.30420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Self-Supervised Representation Learning for Encrypted Traffic](https://arxiv.org/abs/2611.07452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Submodular Information Measure Based Objectives for Representation Learning: A Variance and Separation Perspective](https://arxiv.org/abs/2607.27660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the Transfer Limits of Vision Foundation Models](https://doi.org/10.1109/isbi61048.2026.11515767) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UNICS: Multilingual Code Search via Unified Pseudocode and Contrastive Transfer Learning](https://doi.org/10.1145/3797067) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniCVR: From Alignment to Reranking for Unified Zero-Shot Composed Visual Retrieval](https://arxiv.org/abs/2604.20318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniDA3D: A Unified Domain-Adaptive Framework for Multi-View 3D Object Detection](https://arxiv.org/abs/2603.27995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniFAR: A Unified Facet-Aware Retrieval Framework for Scientific Documents](https://arxiv.org/abs/2602.23766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Contrastive and Generative Objectives for Visual Understanding and Text-to-Image Generation](https://arxiv.org/abs/2603.02667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNIGEOCLIP: Unified Geospatial Contrastive Learning](https://arxiv.org/abs/2604.11668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniGuard: Multi-View Guardrail Learning for Cross-Interface Safety Generalization](https://arxiv.org/abs/2610.30742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniHEAR: Unified Heterogeneous-Source Attentive Retrieval for Knowledge-Based Visual Question Answering](https://doi.org/10.1145/3767308.3836237) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniJEPA: A Unified Joint-Embedding Predictive Architecture for Task-Agnostic Visual World Modeling](https://arxiv.org/abs/2608.07409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Digital Phenotyping for Adolescent Mental Health: A Feasibility Study Employing Machine Learning to Predict Mental Health Risk From Active and Passive Smartphone Data](https://arxiv.org/abs/2501.08851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Representation learning via Attention-Enhanced Contrastive Learning for Short Text Clustering](https://arxiv.org/abs/2501.03584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Modeling of Preferences and Social Influence for Group Recommendation](https://doi.org/10.1609/aaai.v39i12.33424) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DQ-Data2vec: Decoupling Quantization for Multilingual Speech Recognition](https://arxiv.org/abs/2501.13497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition](https://arxiv.org/abs/2501.19010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EarthView: A Large Scale Remote Sensing Dataset for Self-Supervision](https://arxiv.org/abs/2501.08111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edit as You See: Image-guided Video Editing via Masked Motion Modeling](https://arxiv.org/abs/2501.04325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning](https://arxiv.org/abs/2501.09294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Self-Supervised Grading of Prostate Cancer Pathology](https://arxiv.org/abs/2501.15520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-Gen: Leveraging E-Graphs to Improve Continuous Representations of Symbolic Expressions](https://arxiv.org/abs/2501.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmoTalkingGaussian: Continuous Emotion-conditioned Talking Head Synthesis](https://arxiv.org/abs/2502.00654) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing and Exploring Mild Cognitive Impairment Detection with W2V-BERT-2.0](https://arxiv.org/abs/2501.16201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Contrastive Learning for Retinal Imaging via Adjusted Augmentation Scales](https://arxiv.org/abs/2501.02451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Multimodal Entity Linking with Jaccard Distance-based Conditional Contrastive Learning and Contextual Visual Augmentation](https://arxiv.org/abs/2501.14166) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing SAR Object Detection with Self-Supervised Pre-training on Masked Auto-Encoders](https://arxiv.org/abs/2501.11249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/abs/2612.07596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack](https://arxiv.org/abs/2611.30083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSD-BF: Multi-Conditional Semantics-Guided Diffusion for Bearing Fault Sample Generation Under Missing Combinations of Variable Operating Conditions](https://doi.org/10.1088/2631-8695/aecf15) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
+| [MS-OVLM: A Multispectral Vision-Language Model for Rotated Object Detection](https://doi.org/10.1145/3862739.3863315) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [MSR: Multiple Subject Reference for Video Generation](https://arxiv.org/abs/2609.18393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSRyzen: An Agentic Platform for Unified Proteomics Analysis and Evidence-Centric Visualization](https://arxiv.org/abs/2611.27246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning](https://arxiv.org/abs/2603.06084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal-Conditioned Latent Diffusion Models for Spatiotemporal Brain MRI Forecasting](https://arxiv.org/abs/2610.25481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Foundation Models Adaptation based on Domain-Aware Relaxed Orthogonal Subspace for Remote Sensing](https://arxiv.org/abs/2609.13654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Graph Retrieval-Augmented Sequential Recommendation via Collaborative Filtering Paths](https://arxiv.org/abs/2610.11228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters](https://arxiv.org/abs/2610.19901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT](https://arxiv.org/abs/2612.22920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies](https://arxiv.org/abs/2611.28308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Procedural Knowledge Is Not Low-Rank: Why LoRA Fails to Internalize Multi-Step Procedures](https://arxiv.org/abs/2607.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProLand: A New Infeasible Manifold Optimization Method for LoRA Fine-Tuning](https://arxiv.org/abs/2611.00236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling](https://arxiv.org/abs/2611.11318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt2Effect: Training-Free Image-to-Video Model Specialization via LoRA Generation](https://arxiv.org/abs/2606.13971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Promptable Concept Segmentation from Above: Evaluating Zero-Shot Textual and Visual Prompting of SAM 3 in Remote Sensing](https://arxiv.org/abs/2607.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-Free and Efficient SAM2 Adaptation for Biomedical Semantic Segmentation via Dual Adapters](https://doi.org/10.1109/icip61757.2026.11630474) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ProtoAda: Prototype-Guided Adaptive Adapter Expansion and Geometric Consolidation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2606.02576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provable Target Sample Complexity Improvements as Pre-Trained Models Scale](https://arxiv.org/abs/2602.04233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

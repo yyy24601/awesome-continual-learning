@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Query-aware Hub Prototype Learning for Few-Shot 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2512.08253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RefOnce: Distilling References into a Prototype Memory for Referring Camouflaged Object Detection](https://arxiv.org/abs/2511.20989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resistive memory-based zero-shot liquid state machine for multimodal event data learning](https://doi.org/10.1038/s43588-024-00751-z) | 2025 | Nature Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Incomplete-Modality Alignment for Ophthalmic Disease Grading and Diagnosis via Labeled Optimal Transport](https://arxiv.org/abs/2507.04999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Source-Free Domain Adaptation for Medical Image Segmentation via Prototype-Anchored Feature Alignment and Contrastive Learning](https://arxiv.org/abs/2307.09769) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Steering Graph Neural Networks with Pinning Control](https://arxiv.org/abs/2303.01265) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sub-action Prototype Learning for Point-level Weakly-supervised Temporal Action Localization](https://arxiv.org/abs/2309.09060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Pulsar Wind Nebulae contribution to gamma-rays](https://doi.org/10.22323/1.417.0021) | 2023 | Proceedings of 7th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy — PoS(Gamma2022) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Toward Automated Detection of Microbleeds with Anatomical Scale Localization: A Complete Clinical Diagnosis Support Using Deep Learning](https://arxiv.org/abs/2306.13020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

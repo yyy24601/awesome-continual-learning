@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatial Coordinates as a Cell Language: A Multi-Sentence Framework for Imaging Mass Cytometry Analysis](https://arxiv.org/abs/2506.01918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial-ViLT: Enhancing Visual Spatial Reasoning through Multi-Task Learning](https://arxiv.org/abs/2510.03441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speaker-Distinguishable CTC: Learning Speaker Distinction Using CTC for Multi-Talker Speech Recognition](https://arxiv.org/abs/2506.07515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpeechAccentLLM: A Unified Framework for Foreign Accent Conversion and Text to Speech](https://arxiv.org/abs/2507.01348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech as a Multimodal Digital Phenotype for Multi-Task LLM-based Mental Health Prediction](https://arxiv.org/abs/2505.23822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech Intelligibility Assessment with Uncertainty-Aware Whisper Embeddings and sLSTM](https://arxiv.org/abs/2509.03013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Domain Aware Multi-Task Pretraining of 3D Swin Transformer for T1-weighted Brain MRI](https://arxiv.org/abs/2410.00410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for In-Orbit 6D Pose Estimation](https://doi.org/10.2514/1.i011498) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DROP: Decouple Re-Identification and Human Parsing with Task-specific Features for Occluded Person Re-identification](https://arxiv.org/abs/2401.18032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DTN: Deep Multiple Task-specific Feature Interactions Network for Multi-Task Recommendation](https://arxiv.org/abs/2408.11611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Attention Frequency Fusion at Multi-Scale for Joint Segmentation and Deformable Medical Image Registration](https://arxiv.org/abs/2409.19658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Domain Coarse-to-Fine Progressive Estimation Network for Simultaneous Denoising, Limited-View Reconstruction, and Attenuation Correction of Cardiac SPECT](https://arxiv.org/abs/2401.13140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

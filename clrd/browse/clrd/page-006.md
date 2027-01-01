@@ -4,11 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Kalman Filter for Online Classification of Non-Stationary Data](https://proceedings.iclr.cc/paper_files/paper/2024/hash/956834836f36dd07df7064ff42ca69f2-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Label Delay in Online Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d8f5f134febb4bd74d8f79e338de382c-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Larimar: Large language models with episodic memory control](https://proceedings.mlr.press/v235/das24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding](https://doi.org/10.18653/v1/2024.acl-long.681) | 2024 | ACL | A | A&#42; | Metadata verified | metadata_api |
-| [Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification](https://doi.org/10.1109/cvpr52733.2024.01572) | 2024 | CVPR | A | A&#42; | Conflict | metadata_api |
 | [Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification](https://doi.org/10.1109/cvpr52733.2024.01572) | 2024 | CVPR | A | A&#42; | Conflict | metadata_api |
 | [Learning Equi-angular Representations for Online Continual Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Seo_Learning_Equi-angular_Representations_for_Online_Continual_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning from One Continuous Video Stream](https://openaccess.thecvf.com/content/CVPR2024/html/Carreira_Learning_from_One_Continuous_Video_Stream_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +202,5 @@
 | [Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models](https://proceedings.mlr.press/v202/kandpal23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GKEAL: Gaussian Kernel Embedded Analytic Learning for Few-shot Class Incremental Task](https://openaccess.thecvf.com/content/CVPR2023/html/Zhuang_GKEAL_Gaussian_Kernel_Embedded_Analytic_Learning_for_Few-Shot_Class_Incremental_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages](https://doi.org/10.18653/v1/2023.acl-long.61) | 2023 | ACL | A | A&#42; | Metadata verified | metadata_api |
+| [GradMA: A Gradient-Memory-based Accelerated Federated Learning with Alleviated Catastrophic Forgetting](https://openaccess.thecvf.com/content/CVPR2023/html/Luo_GradMA_A_Gradient-Memory-Based_Accelerated_Federated_Learning_With_Alleviated_Catastrophic_Forgetting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Growing a Brain with Sparsity-Inducing Generation for Continual Learning](https://doi.org/10.1109/iccv51070.2023.01738) | 2023 | ICCV | A | A&#42; | Metadata verified | metadata_api |

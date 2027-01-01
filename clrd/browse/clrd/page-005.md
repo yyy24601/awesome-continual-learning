@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_SMoLoRA_Exploring_and_Defying_Dual_Catastrophic_Forgetting_in_Continual_Visual_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SPICED: A Synaptic Homeostasis-Inspired Framework for Unsupervised Continual EEG Decoding](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e09a895d25a6444b6bb4b565465e02f0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Spurious Forgetting in Continual Learning of Language Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a774503daed55eb53c634847ae071ec7-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [STAR: Stability-Inducing Weight Perturbation for Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7a99ad21706dec5b28f9ad715e12197f-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +203,4 @@
 | [Instant 3D Human Avatar Generation using Image Diffusion Models](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11825_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [InstructRetro: Instruction Tuning post Retrieval-Augmented Pretraining](https://proceedings.mlr.press/v235/wang24bd.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Interactive Continual Learning: Fast and Slow Thinking](https://openaccess.thecvf.com/content/CVPR2024/html/Qi_Interactive_Continual_Learning_Fast_and_Slow_Thinking_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Kalman Filter for Online Classification of Non-Stationary Data](https://proceedings.iclr.cc/paper_files/paper/2024/hash/956834836f36dd07df7064ff42ca69f2-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

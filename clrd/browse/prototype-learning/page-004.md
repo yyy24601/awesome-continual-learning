@@ -27,6 +27,7 @@
 | [Quantum Incremental Learning with Mixed State Prototypes](https://arxiv.org/abs/2608.10464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation](https://arxiv.org/abs/2610.06932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RECAP: Local Hebbian Prototype Learning as a Self-Organizing Readout for Reservoir Dynamics](https://arxiv.org/abs/2603.06639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCarve: Exact Unlearning When Shards Are Carved from the Data](https://arxiv.org/abs/2612.50250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses](https://arxiv.org/abs/2603.24692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReHARK: Refined Hybrid Adaptive RBF Kernels for Robust One-Shot Vision-Language Adaptation](https://doi.org/10.2139/ssrn.6396531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Retrieval: Leveraging Known-Novel Interactions for Generalized Category Discovery](https://doi.org/10.1145/3805622.3810732) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -102,6 +103,7 @@
 | [When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2603.25115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://doi.org/10.1109/cicn70047.2026.11594255) | 2026 | IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WildTrust-UAV: uncertainty-aware wildlife detection with privacy-preserving spatial disclosure and verifiable inference provenance](https://doi.org/10.64898/2026.11.12.766079) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
+| [Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts](https://arxiv.org/abs/2612.50315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI and Few-shot-based Hybrid Classification Model for Plant Leaf Disease Prognosis](https://arxiv.org/abs/2603.06676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XL-HD: Extended Learning in Hyperdimensional Computing via Deterministic Projections for In-Memory Accelerators](https://doi.org/10.1145/3816440.3818554) | 2026 | Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [XSPLAIN: XAI-enabling Splat-based Prototype Learning for Attribute-aware INterpretability](https://arxiv.org/abs/2602.10239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Prototype-Guided Diffusion: Visual Conditioning without External Memory](https://arxiv.org/abs/2508.09922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Learning to Create Refined Interpretable Digital Phenotypes from ECGs](https://doi.org/10.1142/9789819824755_0049) | 2025 | Biocomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PTMs-TSCIL Pre-Trained Models Based Class-Incremental Learning](https://arxiv.org/abs/2503.07153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Query-aware Hub Prototype Learning for Few-Shot 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2512.08253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

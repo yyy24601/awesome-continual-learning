@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Soft Bayesian Context Tree Models for Real-Valued Time Series](https://doi.org/10.1109/isit62367.2026.11653977) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sophisticated Policies from Epistemic Priors](https://arxiv.org/abs/2607.19518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Bayesian Neural Networks via Sticky Piecewise Deterministic Markov Processes](https://arxiv.org/abs/2610.32753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Directed Network Recovery From Multivariate Count Time Series](https://arxiv.org/abs/2610.39236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsifying Stochasticity, Not Capacity: Partial Stochasticity via Deep Weight Factorization of Prior Scales](https://arxiv.org/abs/2610.09886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Sensory Networks](https://arxiv.org/abs/2611.10359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +80,7 @@
 | [Variational Inference for Functional Data Clustering via Dirichlet Process Mixtures with Correlated Errors](https://arxiv.org/abs/2609.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational inference for hierarchical models with conditional scale and skewness corrections](https://doi.org/10.1080/10618600.2025.2609645) | 2026 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational Inference for Lévy Process-Driven SDEs via Neural Tilting](https://arxiv.org/abs/2605.10934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational inference for uncertainty quantification of 4D FWI results](https://doi.org/10.1190/image2026-4533503.1) | 2026 | Second International Meeting for Applied Geoscience &amp; Energy | — | — | Metadata verified | metadata_api |
 | [Variational Inference for Variable Selection in Scalar-on-Function Regression](https://arxiv.org/abs/2603.07856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference Using a Differentiable Multigrid Linear Solver](https://arxiv.org/abs/2608.00760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference via Entropic Transport Descent](https://arxiv.org/abs/2606.25265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Continual Human-in-the-Loop Optimization](https://doi.org/10.1145/3706598.3713603) | 2025 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Co-SIVI: A Correlated Semi-Implicit Variational Approach for Spatial Models](https://arxiv.org/abs/2510.19722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Free Personalization via Information-Geometric Projection in Bayesian Federated Learning](https://arxiv.org/abs/2509.10132) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coupled Entropy: A Goldilocks Generalization for Complex Systems](https://arxiv.org/abs/2506.17229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Course Project Report: Comparing MCMC and Variational Inference for Bayesian Probabilistic Matrix Factorization on the MovieLens Dataset](https://arxiv.org/abs/2506.09928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ctrl-VI: Controllable Video Synthesis via Variational Inference](https://arxiv.org/abs/2510.07670) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven Seasonal Climate Predictions via Variational Inference and Transformers](https://doi.org/10.1038/s41612-026-01320-z) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -46,6 +46,7 @@
 | [Information-Bottleneck filter for multi-modal entity alignment](https://doi.org/10.1016/j.knosys.2026.117520) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Information Bottleneck-Guided Heterogeneous Graph Learning for Interpretable Neurodevelopmental Disorder Diagnosis](https://doi.org/10.1016/j.neucom.2026.133721) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Rate-Distortion-Complexity Tradeoff for Semantic Communication](https://doi.org/10.1109/jiot.2026.3689652) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VC-MVIB: View-Consistent Multi-View Information Bottleneck for interpretable brain disorder diagnosis](https://doi.org/10.1016/j.knosys.2026.117589) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Dynamic Diffusion Graph Convolutional Network With Scene-Guided Gating for Trajectory Prediction in IoT-Based Intelligent Transportation Systems](https://doi.org/10.1109/jiot.2025.3647420) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [Flexible Variational Information Bottleneck: Achieving Diverse Compression with a Single Training](https://doi.org/10.1016/j.neucom.2025.130198) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Information Bottleneck for Remote Sensing Segmentation](https://doi.org/10.1016/j.neucom.2025.131662) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -54,6 +55,7 @@
 | [Optimizing Feature Interaction via Information Bottleneck for CTR Prediction](https://doi.org/10.1109/tcss.2025.3635214) | 2025 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
 | [Enhancing Adversarial Transferability via Information Bottleneck Constraints](https://doi.org/10.1109/lsp.2024.3383797) | 2024 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-resolution training-enhanced Kolmogorov-Arnold networks for physics-informed learning of PDEs with multi-scale features](https://doi.org/10.1016/j.apm.2026.117344) | 2027 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-Informed Ensemble Learning for UWB Antenna Efficiency Prediction Using Multi-Stage Feature Engineering](https://doi.org/10.32604/rimni.2026.082411) | 2027 | Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería | — | — | Metadata verified | metadata_api |
 | [3D-IDE: 3D Implicit Depth Emergent](https://arxiv.org/abs/2604.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A BIT-TOKEN Theory of Artificial Intelligence](https://arxiv.org/abs/2612.19100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ablate-to-Validate: Are Vision-Language Models Really Using Continuous Thought Tokens?](https://arxiv.org/abs/2605.21642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck](https://arxiv.org/abs/2601.05870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imagine Before You Draw: Visual Prompt Engineering for Image Generation](https://arxiv.org/abs/2606.04457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities](https://arxiv.org/abs/2612.18843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Improving the Robustness/Accuracy Tradeoff Against Adversarial Attacks Using Information Bottleneck Distillation Through Dual Teachers](https://arxiv.org/abs/2607.27737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incompressible quantum information](https://arxiv.org/abs/2611.28361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

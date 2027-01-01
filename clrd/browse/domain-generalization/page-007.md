@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transferability of Data Augmentation for Single-Domain Generalized Object Detection from Street-View to Remote Sensing Imagery](https://doi.org/10.3390/s26247859) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
+| [Transferable hippocampal map-like knowledge representations between abstract and spatial domains](https://doi.org/10.64898/2026.12.18.775131) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
+| [Transfer Learning for Evolving Domains](https://arxiv.org/abs/2609.13039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning from One Cancer to Another via Deep Learning Domain Adaptation](https://arxiv.org/abs/2601.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transparent by Design, Vulnerable by Disclosure: Rethinking CPS Audit Trail Regulation from EU to Global Practice](https://doi.org/10.5281/zenodo.25295749) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [TRAVELFRAUDBENCH: A Configurable Evaluation Framework for GNN Fraud Ring Detection in Travel Networks](https://arxiv.org/abs/2604.21093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TreeAdapter: Hierarchical Taxonomy-Guided Adapter Composition for Fine-Grained Species Image Generation](https://arxiv.org/abs/2607.24215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding](https://arxiv.org/abs/2607.10990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Info: Generalizable, Interpretable Failure Prediction for VLA Models via Information Theory](https://arxiv.org/abs/2606.19998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrustDG-BUS: Reliable Breast Ultrasound Lesion Segmentation with Source-Only Domain Generalization and Selective Deployment](https://doi.org/10.3390/diagnostics16244234) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
 | [TSPFN: A Temporal Tabular Foundation Model for Physiological Time Series Classification](https://arxiv.org/abs/2608.31013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +30,7 @@
 | [Universal Bounds for Out-of-Distribution Unitary Learning](https://arxiv.org/abs/2610.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation Design Determines Measured Performance: Out-of-Distribution Generalization and the Limits of Clinical Translation in hERG Cardiotoxicity Prediction for Veterinary Drugs](https://doi.org/10.5626/jok.2026.53.12.1529) | 2026 | Journal of KIISE | — | — | Metadata verified | metadata_api |
+| [Validation-guided active learning for scientific machine learning under hidden distribution shift](https://doi.org/10.1007/s40747-026-02584-x) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Value-order Decomposition for Generalist Anomaly Detection](https://arxiv.org/abs/2606.14475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VersusQ: Pairwise Margin Reasoning for Generalizable Video Quality Assessment](https://arxiv.org/abs/2605.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VesselSim: learning 3D blood vessel segmentation without expert annotations](https://arxiv.org/abs/2605.26277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,7 +110,7 @@
 | [Agentic Multi-Persona Framework for Evidence-Aware Fake News Detection](https://arxiv.org/abs/2512.21039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Architecture with Efficient Fine Tuning for Abstractive Patent Document Summarization](https://doi.org/10.1109/scse65633.2025.11030964) | 2025 | International Research Conference on Smart Computing and Systems Engineering (SCSE) | — | — | Metadata verified | metadata_api |
 | [AI-driven ionic liquid discovery with unified chemical intelligence](https://arxiv.org/abs/2511.11257) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report](https://doi.org/10.1109/iccvw69036.2025.00587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report](https://doi.org/10.1109/iccvw69036.2025.00587) | 2025 | ICCV Workshop | — | — | Metadata verified | metadata_api |
 | [A Language Anchor-Guided Method for Robust Noisy Domain Generalization](https://arxiv.org/abs/2503.17211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALDI-ray: Adapting the ALDI Framework for Security X-ray Object Detection](https://arxiv.org/abs/2512.02696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithms for Adversarially Robust Deep Learning](https://arxiv.org/abs/2509.19100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [DaSAThco: Data-Aware SAT Heuristics Combinations Optimization via Large Language Models](https://arxiv.org/abs/2509.12602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Agnostic Augmentations for Unknown Variations: Out-of-Distribution Generalisation in MRI Segmentation](https://arxiv.org/abs/2505.10223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://arxiv.org/abs/2512.16676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DEBATE, TRAIN, EVOLVE: Self Evolution of Language Model Reasoning](https://arxiv.org/abs/2505.15734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Domain Generalization with Style Sharing: Formal Model and Convergence Analysis](https://arxiv.org/abs/2504.06235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deceptive Risk Minimization: Out-of-Distribution Generalization by Deceiving Distribution Shift Detectors](https://arxiv.org/abs/2509.12081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deconfounding Causal Inference through Two-Branch Framework with Early-Forking for Sensor-Based Cross-Domain Activity Recognition](https://doi.org/10.1145/3729495) | 2025 | Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.03367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Depth-Sensitive Soft Suppression with RGB-D Inter-Modal Stylization Flow for Domain Generalization Semantic Segmentation](https://arxiv.org/abs/2505.07050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine Condition Monitoring](https://arxiv.org/abs/2506.10097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGAR: A Unified Domain Generalization Framework for RF-Based Human Activity Recognition](https://arxiv.org/abs/2503.17667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DG-DETR: Toward Domain Generalized Detection Transformer](https://doi.org/10.1016/j.patrec.2025.11.023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

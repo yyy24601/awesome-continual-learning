@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge Diversion: A Novel Paradigm for Pre-training Decomposable Image Generation Models](https://arxiv.org/abs/2610.24664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge-Free Correlated Agreement for Incentivizing Federated Learning](https://arxiv.org/abs/2605.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes](https://arxiv.org/abs/2611.35363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning](https://arxiv.org/abs/2612.17077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LAARA: Layer-Aware Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2607.19391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Labadain-MedQA: A Tetun Medical QA Dataset for Fine-Tuning and Evaluating Large Language Models](https://arxiv.org/abs/2611.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LandslideFM: A Foundation Model Towards Unified Landslide Perception and Understanding](https://arxiv.org/abs/2611.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception](https://arxiv.org/abs/2610.39314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language-Oriented Semantic Modeling for Target Language Extraction](https://arxiv.org/abs/2611.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laplacian-LoRA: Delaying Oversmoothing in Deep GCNs via Spectral Low-Rank Adaptation](https://arxiv.org/abs/2602.07278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LARC: Low-Rank Adaptive Residual Connections for Learning in Frozen Models](https://arxiv.org/abs/2609.40063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More Statistics, Fewer Updates: Statistics-Driven Continual Detection of AI-Generated Images](https://arxiv.org/abs/2612.32673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morphology-Aware Multimodal Representation Learning for Insect Phylogenetic Reconstruction](https://arxiv.org/abs/2606.22077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/abs/2612.07596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack](https://arxiv.org/abs/2611.30083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSD-BF: Multi-Conditional Semantics-Guided Diffusion for Bearing Fault Sample Generation Under Missing Combinations of Variable Operating Conditions](https://doi.org/10.1088/2631-8695/aecf15) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
-| [MS-OVLM: A Multispectral Vision-Language Model for Rotated Object Detection](https://doi.org/10.1145/3862739.3863315) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [MSR: Multiple Subject Reference for Video Generation](https://arxiv.org/abs/2609.18393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSRyzen: An Agentic Platform for Unified Proteomics Analysis and Evidence-Centric Visualization](https://arxiv.org/abs/2611.27246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning](https://arxiv.org/abs/2603.06084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal-Conditioned Latent Diffusion Models for Spatiotemporal Brain MRI Forecasting](https://arxiv.org/abs/2610.25481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

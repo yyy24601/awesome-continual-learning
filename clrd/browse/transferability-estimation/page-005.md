@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Knowledge Silos: Task Fingerprinting for Democratization of Medical Imaging AI](https://arxiv.org/abs/2412.08763) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Mud: Datasets and Benchmarks for Computer Vision in Off-Road Racing](https://arxiv.org/abs/2402.08025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain MRI detection by Sematic Segmentation models- Transfer Learning approach](https://arxiv.org/abs/2405.14886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridge the Modality and Capability Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Class-based Subset Selection for Transfer Learning under Extreme Label Shift](https://arxiv.org/abs/2501.00162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLe and LYS at BioASQ MESINESP8 Task: similarity based descriptor assignment in Spanish](https://arxiv.org/abs/2402.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Behavioral Credit Modeling: transferability from private to central data](https://arxiv.org/abs/2401.09778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [An Attention Transfer Model for Human-Assisted Failure Avoidance in Robot Manipulations](https://doi.org/10.1109/case49439.2021.9551528) | 2021 | IEEE 17th International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Automated Knowledge Mining and Document Classification System with Multi-model Transfer Learning](https://doi.org/10.33168/jsms.2021.0408) | 2021 | Journal of System and Management Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An implementation of the &quot;Guess who?&quot; game using CLIP](https://doi.org/10.1007/978-3-030-91608-4_41) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information-Theoretic Analysis of the Impact of Task Similarity on Meta-Learning](https://doi.org/10.1109/isit45174.2021.9517767) | 2021 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Taxonomy of Similarity Metrics for Markov Decision Processes](https://arxiv.org/abs/2103.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Detection of Equine Facial Action Units](https://arxiv.org/abs/2102.08983) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BadPre: Task-agnostic Backdoor Attacks to Pre-trained NLP Foundation Models](https://arxiv.org/abs/2110.02467) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

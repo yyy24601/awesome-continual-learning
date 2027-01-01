@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mydriasis-induced spatial dynamics of the pupil center relative to the corneal vertex: an SS-OCT and multi-task learning study](https://doi.org/10.1007/s00417-026-07660-z) | 2026 | Graefe s Archive for Clinical and Experimental Ophthalmology | — | — | Metadata verified | metadata_api |
+| [Nash Gradient Aggregation as Risk Budgeting](https://arxiv.org/abs/2611.35897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network Knowledge Prior Guided Learning for Data-Efficient Surface Defect Detection](https://arxiv.org/abs/2605.17780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuVolEx: Implicit Neural Features for Volume Exploration](https://arxiv.org/abs/2604.11172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-intrusive Body Composition Assessment from Full-body mmWave Scans](https://arxiv.org/abs/2605.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -140,6 +142,7 @@
 | [VB-NET: A physics-constrained gray-box deep learning framework for modeling air conditioning systems as virtual batteries](https://arxiv.org/abs/2603.07601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video-Text Temporal Localization via Multi-Scale Convolution and Dynamic Routing](https://arxiv.org/abs/2607.05093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound](https://arxiv.org/abs/2612.28165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Vision language model-guided semantic distillation network for pedestrian crossing intention prediction](https://doi.org/10.26599/commtr.2026.9640061) | 2026 | Communications in Transportation Research | — | — | Metadata verified | metadata_api |
 | [VisNet: Efficient Person Re-Identification via Alpha-Divergence Loss, Feature Fusion and Dynamic Multi-Task Learning](https://arxiv.org/abs/2601.00307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VN-News: A VIETNAMESE NEWS DATASET FOR TEXT SUMMARIZATION AND KEYWORD EXTRACTION](https://doi.org/10.17632/4tgx3wm6m3) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Voxel Deformation-Aware Neural Intersection Function](https://arxiv.org/abs/2604.24666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [BioMedGPT-Mol: Multi-task Learning for Molecular Understanding and Generation](https://arxiv.org/abs/2512.04629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiTAgent: A Task-Aware Modular Framework for Bidirectional Coupling between Multimodal Large Language Models and World Models](https://arxiv.org/abs/2512.04513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting the Accuracy of Stock Market Prediction via Multi-Layer Hybrid MTL Structure](https://arxiv.org/abs/2501.09760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoundarySeg:Boundary-Aware Multi-Task Learning for Semi-Supervised 3D Medical Image Segmentation with Limited Unlabeled Data](https://arxiv.org/abs/2505.09829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoundMatch: Boundary detection applied to semi-supervised segmentation](https://arxiv.org/abs/2503.23519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain Hematoma Marker Recognition Using Multitask Learning: SwinTransformer and Swin-Unet](https://arxiv.org/abs/2505.06185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

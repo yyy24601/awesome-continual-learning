@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Model Editing at Scale leads to Gradual and Catastrophic Forgetting](https://arxiv.org/abs/2401.07453) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Model-Free Unsupervised Anomaly Detection Framework in Multivariate Time-Series of Industrial Dynamical Systems](https://arxiv.org/abs/2405.08349) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ModelGrow: Continual Text-to-Video Pre-training with Model Expansion and Language Understanding Enhancement](https://arxiv.org/abs/2412.18966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MoE-CT: A Novel Approach For Large Language Models Training With Resistance To Catastrophic Forgetting](https://arxiv.org/abs/2407.00875) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Sparse Diffusion Policy: A Sparse, Reusable, and Flexible Policy for Robot Learning](https://arxiv.org/abs/2407.01531) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Spatial Reuse in IEEE 802.11bn Coordinated Multi-AP WLANs: A Throughput Analysis](https://arxiv.org/abs/2407.16390) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SPD-CFL: Stepwise Parameter Dropout for Efficient Continual Federated Learning](https://arxiv.org/abs/2405.09394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [sPhinX: Sample Efficient Multilingual Instruction Fine-Tuning Through N-shot Guided Prompting](https://arxiv.org/abs/2407.09879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SR-CIS: Self-Reflective Incremental System with Decoupled Memory and Reasoning](https://arxiv.org/abs/2408.01970) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

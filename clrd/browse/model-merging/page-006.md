@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mitigating Catastrophic Forgetting in Language Transfer via Model Merging](https://arxiv.org/abs/2407.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Social Biases in Language Models through Unlearning](https://arxiv.org/abs/2406.13551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Training Imbalance in LLM Fine-Tuning via Selective Parameter Merging](https://arxiv.org/abs/2410.03743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mix Data or Merge Models? Optimizing for Diverse Multi-Task Learning](https://arxiv.org/abs/2410.10801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Latent Experts Using Tensor Products](https://arxiv.org/abs/2405.16671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Deep neural network fusion via graph matching with applications to model ensemble and federated learning](https://proceedings.mlr.press/v162/liu22k/liu22k.pdf) | 2022 (hint) | Unknown | — | — | Candidate | — |
 | [Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions](https://www.sciencedirect.com/science/article/pii/S295016012500049X) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Differentiable DARE-TIES for NeurIPS 2024 LLM Merging Competition](https://openreview.net/attachment?id=4jqff9QeUD&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Disentangling Task Interference within Neurons: Model Merging in Alignment with Neuronal Mechanisms](https://arxiv.org/abs/2503.05320) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Divide, Optimize, Merge: Scalable Fine-Grained Generative Optimization for LLM Agents](https://aclanthology.org/2025.findings-emnlp.1034/) | 2025 (hint) | Unknown | — | — | Candidate | — |

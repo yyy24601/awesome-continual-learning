@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In Defense of the Unitary Scalarization for Deep Multi-Task Learning](https://arxiv.org/abs/2201.04122) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [InvPT: Inverted Pyramid Multi-task Transformer for Dense Scene Understanding](https://arxiv.org/abs/2203.07997) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Medusa: Universal Feature Learning via Attentional Multitasking](https://arxiv.org/abs/2204.05698) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mod-Squad: Designing Mixture of Experts As Modular Multi-Task Learners](https://arxiv.org/abs/2212.08066) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning as a Bargaining Game](https://arxiv.org/abs/2202.01017) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

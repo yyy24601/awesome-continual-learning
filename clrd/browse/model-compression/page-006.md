@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment](https://arxiv.org/abs/2608.15693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LatentBurst: A Fast and Efficient Multi Frame Super-Resolution for Hexadeca-Bayer Pattern CIS images](https://arxiv.org/abs/2604.23268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Semantic Manifolds in Large Language Models](https://arxiv.org/abs/2603.22301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LATS: Large Language Model Assisted Teacher-Student Framework for Multi-Agent Reinforcement Learning in Traffic Signal Control](https://arxiv.org/abs/2603.24361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAURA: Knowledge Distillation for Interpretable Ambiguous Clause Identification in Legal Contracts](https://arxiv.org/abs/2609.36707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Layer-Guided UAV Tracking: Enhancing Efficiency and Occlusion Robustness](https://arxiv.org/abs/2602.13636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Layer-Wise Pruning, Automated Hyperparameter Tuning, and Precision-Aware Quantization for Neural Network Compression](https://doi.org/10.7274/35183311) | 2026 | University of Notre Dame | — | — | Metadata verified | metadata_api |
+| [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](https://arxiv.org/abs/2611.32590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Leaking Circuit Secrets: Gradient Leakage Attacks on Graph Neural Networks](https://doi.org/10.1109/coins69995.2026.11715642) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lean 4 formalization of &quot;Data-Efficient Structured Pruning via Submodular Optimization&quot; (arXiv:2203.04940)](https://github.com/google-deepmind/formal-papers-2022/tree/main/arxiv/2203.04940) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;Hierarchical Reinforcement Learning for Neural Network Compression (HiReLC): Pruning and Quantization&quot; (arXiv:2606.26002)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2606.26002) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;SPAP: Structured Pruning via Alternating Optimization and Penalty Methods&quot; (arXiv:2505.03373)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2505.03373) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;Structured Pruning of Feedback Delay Networks&quot; (arXiv:2610.38768)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.38768) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Learning Better Certified Models from Empirically-Robust Teachers](https://arxiv.org/abs/2602.02626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Beyond Full Imitation: Task-Preserving Knowledge Distillation](https://arxiv.org/abs/2609.39338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from imperfect teachers for low-resource acoustic generalization](https://arxiv.org/abs/2610.05256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Functional Subspaces for Neural Network Compression](https://arxiv.org/abs/2609.40127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Speech Attribute Representations via Multi-Teacher Distillation](https://arxiv.org/abs/2610.21941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Structured Sparsity for Large Models: Bridging Model Compressibility and Efficient Inference](https://arxiv.org/abs/2610.31897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Accumulate Knowledge with Mutual Information](https://arxiv.org/abs/2610.10042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +140,7 @@
 | [Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models](https://arxiv.org/abs/2603.16001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs](https://arxiv.org/abs/2611.35548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MS-CoAtFormer: A Hybrid CNN-Transformer with Cross-Spatial Multi-Scale Attention for Gastric Histopathological Image Classification](https://doi.org/10.18466/cbayarfbe.2003918) | 2026 | Celal Bayar Üniversitesi Fen Bilimleri Dergisi | — | — | Metadata verified | metadata_api |
 | [MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2603.25108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-FNO: A Lightweight Multi-Task Fourier Neural Operator for Sparse Field Reconstruction](https://arxiv.org/abs/2605.26718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuCRASP: Multimodal Chain-of-thought Reasoning aware Structured Pruning](https://arxiv.org/abs/2605.25842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,27 +198,9 @@
 | [No Test Cases, No Problem: Distillation-Driven Code Generation for Scientific Workflows](https://arxiv.org/abs/2604.23106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel prediction modeling of flat plate solar collector using Kolmogorov–Arnold Networks (KAN) and Multi-Objective performance optimization via NSGA-II](https://doi.org/10.1016/j.ecmx.2026.102073) | 2026 | Energy Conversion and Management X | — | — | Metadata verified | metadata_api |
 | [OC-Distill: Ontology-aware Contrastive Learning with Cross-Modal Distillation for ICU Risk Prediction](https://arxiv.org/abs/2604.16878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Octopus: source code for cross-species prediction of plant 3D chromatin architecture](https://doi.org/10.5281/zenodo.25797403) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [OD-Gear: Online Decomposition and Group Sampling for Expert-Guided Adversarial Routing in Scalable Capacitated Vehicle Routing](https://arxiv.org/abs/2602.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OFA-Diffusion Compression: Compressing Diffusion Model in One-Shot Manner](https://arxiv.org/abs/2604.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM](https://arxiv.org/abs/2611.39489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline Guidance, Online Reasoning: Reusing LLM Feedback for Small Language Models](https://arxiv.org/abs/2609.39346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [&quot;OK Aura, Be Fair With Me&quot;: Demographics-Agnostic Training for Bias Mitigation in Wake-up Word Detection](https://doi.org/10.63317/3sgj2rai4uv8) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [OneComp: One-Line Revolution for Generative AI Model Compression](https://arxiv.org/abs/2603.28845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneTrans-V2: Unifying Retrieval, Pre-rank, and Fine-rank with One Transformer in Industrial Recommender](https://arxiv.org/abs/2609.28589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Hardware-Aware Design and Optimization of Edge Intelligence](https://doi.org/10.1109/mdat.2023.3307558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Mitigation of Subliminal Learning in Large Language Models](https://arxiv.org/abs/2609.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On numerical issues of divergences between nearly equal distributions](https://arxiv.org/abs/2611.18511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-Policy Context Distillation for Language Models](https://arxiv.org/abs/2602.12275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-Policy Distillation of Language Models for Autonomous Vehicle Motion Planning](https://arxiv.org/abs/2604.07944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On State Reduction in Linear Attention](https://arxiv.org/abs/2602.04852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Applicability of Safety Nets: A Safety-By-Design Solution for Certifying Neural Networks](https://doi.org/10.71945/icas2026_0210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Expressive Power of Weight Quantization in Large Language Models](https://arxiv.org/abs/2606.22249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs](https://arxiv.org/abs/2612.28663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On the Generalization of Knowledge Distillation: An Information-Theoretic View](https://doi.org/10.1109/isit62367.2026.11653612) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the Interaction Between Model Compression and Test-Time Adaptation](https://arxiv.org/abs/2609.03604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the interaction of knowledge distillation and network growth](https://arxiv.org/abs/2612.01595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Limits of Interpretable Machine Learning in Quintic Root Classification](https://arxiv.org/abs/2602.23467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2611.41533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Opt.Gear Technical Report](https://arxiv.org/abs/2608.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

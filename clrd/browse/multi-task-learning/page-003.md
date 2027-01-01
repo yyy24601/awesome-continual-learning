@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data from: Deep multi-task learning via multi-objective optimisation for joint entity recognition and linking of diagnoses in bilingual primary care notes](https://doi.org/10.5281/zenodo.25384361) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data splits, predictions, and evaluation results for MSF-Net on QM9S](https://doi.org/10.5281/zenodo.25155112) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Synthesis and Parameter-Efficient Fine-Tuning for Low-Resource NMT: A Case Study on Q&#x27;eqchi&#x27; Mayan](https://doi.org/10.1007/978-3-032-37249-9_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DDCCNet: Physics-enhanced Multitask Neural Networks for Data-driven Coupled-cluster](https://doi.org/10.1021/acs.jctc.6c00906) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -103,6 +104,7 @@
 | [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs](https://arxiv.org/abs/2611.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperCT: Low-Rank Hypernet for Unified Chest CT Analysis](https://arxiv.org/abs/2604.03224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of multiscale feature fusion and multitask learning on DCNN-based reservoir parameter prediction](https://doi.org/10.1190/image2026-4527574.1) | 2026 | Second International Meeting for Applied Geoscience &amp; Energy | — | — | Metadata verified | metadata_api |
 | [Improving Access to Essential Medicines via Decision-Aware Machine Learning](https://doi.org/10.1038/s41586-026-10433-7) | 2026 | Nature | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning](https://arxiv.org/abs/2604.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Local Detail and Global Context: A Dual-Input Multi-Task Learning Framework for Bone Tumor Diagnosis](https://arxiv.org/abs/2609.28732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-task spatio-temporal learning for unmanned aerial vehicle intrusion detection and power consumption estimation](https://doi.org/10.1016/j.vehcom.2026.101103) | 2026 | Vehicular Communications | — | — | Metadata verified | metadata_api |
 | [Multi-Task Transformers for Semantic and Theological Alignment in Islamic Texts](https://doi.org/10.29207/resti.v10i6.8001) | 2026 | Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi) | — | — | Metadata verified | metadata_api |
 | [MUSE: Unlocking Timestep as Native Task Steering for One-Step Dense Prediction](https://arxiv.org/abs/2606.30370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mydriasis-induced spatial dynamics of the pupil center relative to the corneal vertex: an SS-OCT and multi-task learning study](https://doi.org/10.1007/s00417-026-07660-z) | 2026 | Graefe s Archive for Clinical and Experimental Ophthalmology | — | — | Metadata verified | metadata_api |
-| [Nash Gradient Aggregation as Risk Budgeting](https://arxiv.org/abs/2611.35897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -35,6 +35,7 @@
 | [High-Dimensional Robust Mean Estimation from Doubly Corrupted and Heterogeneous Batches](https://arxiv.org/abs/2602.20698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Higher-Order Equilibrium Tracking for EM-Compressible Online Estimation](https://arxiv.org/abs/2605.08864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Higher-order nonlinear shrinkage estimation of large-dimensional covariance and precision matrices](https://arxiv.org/abs/2612.04254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series](https://arxiv.org/abs/2612.50979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Resolution Dynamic Functional Connectivity Generation with Graph-Variate Flow Matching](https://arxiv.org/abs/2609.37037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOMER: Huber-of-Means for Efficient and Robust Estimation in Hilbert Spaces](https://arxiv.org/abs/2607.27532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid exponential-logarithmic estimators for population mean using robust regression techniques](https://doi.org/10.1080/02331888.2026.2671165) | 2026 | Statistics | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Statistical Inference for Persistence Diagrams via Landmark Embeddings: Minimax Theory and Finite Approximation](https://arxiv.org/abs/2609.07691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Inference on Gradient Flows](https://arxiv.org/abs/2606.01257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Tapers for Correlation-Based Localization in Ensemble Data Assimilation](https://arxiv.org/abs/2605.29922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Trajectory Influence Functions for LQR: Joint Sensitivity Through Dynamics and Noise Covariance](https://arxiv.org/abs/2603.21539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

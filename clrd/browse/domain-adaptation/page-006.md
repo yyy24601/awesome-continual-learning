@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Haiku to Opus in Just 10 bits: LLMs Unlock Large Compression Gains](https://arxiv.org/abs/2604.02343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hallucinations and Truth: A Comprehensive Accuracy Evaluation of RAG, LoRA and DoRA](https://doi.org/10.1109/flics70075.2026.11621926) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HaloFlow II: Robust Galaxy Halo Mass Inference with Domain Adaptation](https://arxiv.org/abs/2603.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Halo Mass Prediction Across Multi-Scale Cosmological Simulations with Domain-Adaptive GNNs](https://arxiv.org/abs/2612.21029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HankelKANet: Lightweight Path Loss Estimation via Physics-Inspired Hankel Convolution](https://arxiv.org/abs/2610.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?](https://arxiv.org/abs/2612.33451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harrison.Rad 1.5 Technical Report: A radiology foundation model that can draft reports from images, priors and clinical context](https://arxiv.org/abs/2607.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HazeSpikeMamba: Coupling Spiking-Inspired and State-Space Features for Self-Supervised Real-World Dehazing](https://arxiv.org/abs/2608.06886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift](https://arxiv.org/abs/2612.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HeRDA: Healthy-Reference Domain Adaptation for Plant Disease Diagnosis](https://arxiv.org/abs/2612.01158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous Model Fusion for Privacy-Aware Multi-Camera Surveillance via Synthetic Domain Adaptation](https://doi.org/10.1016/j.inffus.2026.104413) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions](https://arxiv.org/abs/2603.24322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HieraJEPA: Hierarchical Masked Latent Prediction for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments](https://arxiv.org/abs/2612.26491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [ML-driven advances in Hadronic Tau Lepton Reconstruction and Identification with the CMS experiment](https://doi.org/10.22323/1.544.0838) | 2026 | International Conference on High Energy Physics (ICHEP) | — | — | Metadata verified | metadata_api |
 | [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modalities Should Talk to Each Other: Dual-Stream Multimodal Learning for Long-Horizon Influenza Forecasting](https://arxiv.org/abs/2608.23373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Online Certificate-Driven Calibration for Time Series Forecasting Under Distribution Shift](https://arxiv.org/abs/2609.31960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-agnostic Retrieval-Augmented Extended Forecasting for time series](https://arxiv.org/abs/2608.14054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Models for Map-Guided Curriculum Domain Adaptation and Uncertainty-Aware Evaluation for Semantic Nighttime Image Segmentation](https://doi.org/10.3929/ethz-c-000811116) | 2026 | ETH Zürich Research Collection | — | — | Metadata verified | metadata_api |
-| [MoEGen: Mixture-of-Experts for Instance-Adaptive LoRA Generation](https://arxiv.org/abs/2608.03275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing](https://arxiv.org/abs/2612.19001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval](https://arxiv.org/abs/2601.13525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MosaicIMU: Composing Carrier Experts for Generalizable Neural Inertial Odometry](https://arxiv.org/abs/2606.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOSAIC-Infra: A Multimodal Physics-Informed and Uncertainty-Aware Hybrid Artificial Intelligence Framework for Sustainable Infrastructure Health Assessment and Remaining Useful Life Prediction](https://doi.org/10.58346/jowua.2026.i4.363) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
-| [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MUDA-PAAL: Multi-Source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning](https://arxiv.org/abs/2612.39119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

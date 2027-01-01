@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using Graph Neural Networks for the segmentation of overlapping objects in high granularity calorimeters](https://arxiv.org/abs/2609.34500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Weisfeiler-Leman Features for Algorithm Selection in Constraint Optimisation](https://arxiv.org/abs/2610.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validating Graph Neural Network Feature Attribution Through Local Perturbations: A Study on CoMoFeNiCu Decomposition Enthalpy](https://arxiv.org/abs/2611.18430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation-Gated Multi-Agent Governance for Online Adaptation of Thermal-Hydraulic Surrogate Models under Operating-Regime Shift](https://arxiv.org/abs/2606.03321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Data Augmentation for Graph Neural Networks](https://arxiv.org/abs/2006.06830) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training](https://doi.org/10.1145/3394486.3403168) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

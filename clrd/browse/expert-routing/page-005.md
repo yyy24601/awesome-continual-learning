@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Defer to Plan: Adaptive Multi-Agent Fusion for End-to-End V2X Driving](https://doi.org/10.1109/icme66108.2026.11790702) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Defusing the Trigger: Tail-Risk-Informed Attention Rebalancing for LLM Backdoor Mitigation](https://arxiv.org/abs/2604.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deleting the Dictionary at the Flash Boundary: Quantifying the Cross-Lingual BPE NVMe Tax and Co-Designing Tokenizer-Free Byte-Concept Mixture-of-Experts](https://doi.org/10.5281/zenodo.25725496) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DeltaForge: A Post-hoc Mixture-of-Experts VLA for Multi-Domain Autonomous Driving](https://arxiv.org/abs/2611.11856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +116,7 @@
 | [Efficient Pre-Training with Token Superposition](https://arxiv.org/abs/2605.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Serving of LLM Agents on MoE Models](https://arxiv.org/abs/2612.44757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient, VRAM-Constrained xLM Inference on Clients](https://arxiv.org/abs/2604.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EFM-TR-15: Twelve Kilobytes Moves a 128-Expert Looped MoE: Native Router-Bias RLVR Doubles Zero-System-Prompt Accuracy, Eliminates Phantom Tool Calls, and Exposes the Top-8 Expert Boundary Cliff](https://doi.org/10.5281/zenodo.25817851) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EIDOS: Dual-Frame Lattice Quantization for Mixture-of-Experts at 2.125 Bits](https://doi.org/10.83249/pw5w-wf02) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
 | [Elastic VRAM for Long-Context Mixture-of-Experts Inference on an 8 GB Consumer GPU](https://doi.org/10.5281/zenodo.25074327) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](https://arxiv.org/abs/2608.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,6 +163,7 @@
 | [Evolutionary Router Feature Generation for Zero-Shot Graph Anomaly Detection with Mixture-of-Experts](https://arxiv.org/abs/2602.11622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Conversion of Pretrained Models into the Parallel Plexus Algorithm](https://doi.org/10.5281/zenodo.25074807) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Exact Linear Attention](https://arxiv.org/abs/2605.18848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Robust Capacity for Top-k Expert Routing with lean-moe-routing](https://hexagonmath.org/2612.12390) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [Excitation: Momentum For Experts](https://arxiv.org/abs/2602.21798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExFold: Unified Expert Folding for Training-Free MoE Prefill-Decode Acceleration](https://arxiv.org/abs/2608.24938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding the &quot;I&quot; of Large Language Models: Alignment Through the Boundaries of Self-Reference](https://doi.org/10.5281/zenodo.25249800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-level Interaction Explanations in Multimodal Transformers](https://arxiv.org/abs/2603.13326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCoE: Bridging Generalization and Personalization via Federated Coordinated Dual-level MoEs](https://arxiv.org/abs/2605.21264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Graph AGI for Cross-Border Insider Threat Intelligence in Government Financial Schemes](https://arxiv.org/abs/2602.16109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity](https://arxiv.org/abs/2603.21276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federation of Experts: Communication Efficient Distributed Inference for Large Language Models](https://arxiv.org/abs/2605.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedGuide: Diffusion Prior Alignment and Value Baseline Guidance for Heterogeneous Federated Reinforcement Learning](https://arxiv.org/abs/2609.18964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

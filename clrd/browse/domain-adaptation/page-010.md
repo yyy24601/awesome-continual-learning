@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BD Open LULC Map: High-resolution land use land cover mapping &amp; benchmarking for urban development in Dhaka, Bangladesh](https://doi.org/10.1109/icip55913.2025.11084396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BeetleVerse: A Study on Taxonomic Classification of Ground Beetles](https://arxiv.org/abs/2504.13393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BehaveGPT: A Foundation Model for Large-scale User Behavior Modeling](https://arxiv.org/abs/2505.17631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Akan ASR Models Across Domain-Specific Datasets: A Comparative Evaluation of Performance, Scalability, and Adaptability](https://arxiv.org/abs/2507.02407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Open-Source Large Language Models on Healthcare Text Classification Tasks](https://arxiv.org/abs/2503.15169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Vector, Graph and Hybrid Retrieval Augmented Generation (RAG) Pipelines for Open Radio Access Networks (ORAN)](https://arxiv.org/abs/2507.03608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEST-RQ-Based Self-Supervised Learning for Whisper Domain Adaptation](https://doi.org/10.1109/icassp55912.2026.11462685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEVUDA++: Geometric-aware Unsupervised Domain Adaptation for Multi-View 3D Object Detection](https://arxiv.org/abs/2509.14151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Negation Detection: Comprehensive Assertion Detection Models for Clinical NLP](https://arxiv.org/abs/2503.17425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Ranked Lists: The SARAL Framework for Cross-Lingual Document Set Retrieval](https://arxiv.org/abs/2511.03228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Real Data: Synthetic Data through the Lens of Regularization](https://arxiv.org/abs/2510.08095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision-Language Models](https://arxiv.org/abs/2504.14224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Similarity: A Gradient-based Graph Method for Instruction Tuning Data Selection](https://arxiv.org/abs/2502.11062) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives](https://arxiv.org/abs/2511.08029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-level Unbalanced Optimal Transport for Partial Domain Adaptation](https://arxiv.org/abs/2506.08020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BioBridge: Bridging Proteins and Language for Enhanced Biological Reasoning with LLMs](https://doi.org/10.1109/bibm66473.2025.11356714) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP](https://arxiv.org/abs/2506.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Domain Adaptation of Drag Reduction Policy to Partial Measurements](https://arxiv.org/abs/2507.04309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Foundation LLMs for e-Commerce](https://arxiv.org/abs/2501.09706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain adaptation of large language models for geotechnical applications](https://arxiv.org/abs/2507.05613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of LLMs for Process Data](https://arxiv.org/abs/2509.03161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of VLM for Soccer Video Understanding](https://arxiv.org/abs/2505.13860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation Techniques for Natural and Medical Image Classification](https://doi.org/10.1016/j.ins.2025.122608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation Under MNAR Missingness](https://arxiv.org/abs/2504.00322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation via Feature Refinement](https://arxiv.org/abs/2508.16124) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adapted Granger Causality for Real-Time Cross-Slice Attack Attribution in 6G Networks](https://arxiv.org/abs/2510.05165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adapted Pre-trained Language Models for Implicit Information Extraction in Crash Narratives](https://arxiv.org/abs/2510.09434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Continued Pre-Training of Small Language Models](https://arxiv.org/abs/2504.09687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Diagnosis of Lewy Body Disease with Transferability Aware Transformer](https://arxiv.org/abs/2507.08839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptive Object Detection for Space Applications with Real-Time Constraints](https://arxiv.org/abs/2509.17593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Pre-Training for Arabic Aspect-Based Sentiment Analysis: A Comparative Study of Domain Adaptation and Fine-Tuning Strategies](https://arxiv.org/abs/2509.16788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Pretraining Improves Primate Behavior Recognition](https://arxiv.org/abs/2509.12193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptive Skin Lesion Classification via Conformal Ensemble of Vision Transformers](https://arxiv.org/abs/2505.15997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Small Language Models for Structured Tax Code Prediction](https://arxiv.org/abs/2507.10880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Transformer for Data-Efficient Glioma Segmentation in Sub-Saharan MRI](https://arxiv.org/abs/2511.02928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Prediction and Planning via Conflict-Aware Disjoint Parameter Training](https://arxiv.org/abs/2607.19971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMoMo: Expert Merging-Based MoE Acceleration for Large Recommendation Models](https://arxiv.org/abs/2608.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unmerge: Efficient Machine Unlearning via Task Arithmetic](https://arxiv.org/abs/2609.38895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [OpenMarkX: An Extensible Platform for Watermarking Open-Source Model and Agent Outputs](https://arxiv.org/abs/2510.23891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models](https://arxiv.org/abs/2504.01789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Brain Iterative Merging: Mitigating Interference in LLM Merging](https://arxiv.org/abs/2502.12217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation](https://doi.org/10.18653/2026.findings-aacl.221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Pangu Embedded: An Efficient Dual-system LLM Reasoner with Metacognition](https://arxiv.org/abs/2505.22375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

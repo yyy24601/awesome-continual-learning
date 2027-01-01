@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving the Robustness/Accuracy Tradeoff Against Adversarial Attacks Using Information Bottleneck Distillation Through Dual Teachers](https://arxiv.org/abs/2607.27737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incompressible quantum information](https://arxiv.org/abs/2611.28361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Indexing: the Beginning and the End](https://arxiv.org/abs/2607.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models](https://arxiv.org/abs/2612.12325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Information-aware structural compression for robust large-model channel prediction under packet loss](https://doi.org/10.3389/frcmn.2026.1980962) | 2026 | Frontiers in Communications and Networks | — | — | Metadata verified | metadata_api |
@@ -36,6 +38,7 @@
 | [Lean 4 formalization of &quot;Mutual Information Estimation via Score-to-Fisher Bridge for Nonlinear Gaussian Noise Channels&quot; (arXiv:2510.05496)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2510.05496) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization&quot; (arXiv:2107.01131)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2107.01131) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer](https://arxiv.org/abs/2612.50210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning 1-Bit LiDAR-based Localization with Auxiliary Objective](https://arxiv.org/abs/2606.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference](https://arxiv.org/abs/2607.14938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,6 +135,7 @@
 | [Rethinking the Information Bottleneck: Structured Decomposition under Label-Induced Partitions](https://arxiv.org/abs/2610.01175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieve, Integrate, and Synthesize: Spatial-Semantic Grounded Latent Visual Reasoning](https://arxiv.org/abs/2605.07106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG](https://arxiv.org/abs/2603.07179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RF-Augmented Information-Bottleneck Self-Supervised Learning for Few-Shot Specific Emitter Identification](https://doi.org/10.1109/lwc.2026.3766387) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | metadata_api |
 | [Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies](https://arxiv.org/abs/2611.39508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Representation Learning for Spiking Neural Networks based on Conditional Information Bottleneck](https://arxiv.org/abs/2610.28110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Run-length certificates in quantum learning: sample complexity and noise thresholds](https://doi.org/10.1103/cn9t-dynd) | 2026 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Three Conjectures on Binary Channels for the Doubly Symmetric Binary Source](https://arxiv.org/abs/2609.27991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three Costs of Amortizing Gaussian Process Inference with Neural Processes](https://arxiv.org/abs/2605.21798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIBECG: Temporal Information Bottleneck for Lead-Specific Demographic Privacy in ECG Waveform Release](https://arxiv.org/abs/2611.21694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TIB: Sample-wise Tempered Information Bottleneck for Multimodal Attribution beyond Alignment Assumption](https://arxiv.org/abs/2611.12997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-TK: A Multi-Offset Temporal Interaction Framework Combining Transformer and Kolmogorov-Arnold Networks for Time Series Forecasting](https://arxiv.org/abs/2602.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TOIB: Task-Oriented Orthogonalised Information Bottleneck for Distributed Semantic Communication](https://doi.org/10.1109/pimrc69400.2026.11711927) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ToLL: Topological Layout Learning with Asymmetric Cross-View Structural Distillation for 3D Scene Graph Generation Pretraining](https://arxiv.org/abs/2603.28178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,9 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CMALA-Net: cross-modal optimal transport for weakly supervised breast cancer subtyping](https://doi.org/10.1186/s12885-026-17489-8) | 2026 | BMC Cancer | — | — | Metadata verified | metadata_api |
+| [CMA-OT: Hierarchical Expert Supervision for Dance-to-Music Generation](https://doi.org/10.1145/3767308.3835937) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CM-GAI: Continuum Mechanistic Generative Artificial Intelligence Theory for Data Dynamics](https://arxiv.org/abs/2601.20462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse geometry of metric measure spaces](https://arxiv.org/abs/2609.30700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse-Graining Optimal Transport for Rollout-Free Post-Training of Flow Matching](https://arxiv.org/abs/2610.41269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoFIP values of couplings for conditional flow matching, computed before the test flows were trained](https://doi.org/10.5281/zenodo.25684329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Code and data for: Testing Whether Optimal Transport Costs in Preference Alignment Separate Antonyms from Paraphrases](https://doi.org/10.5281/zenodo.25779262) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code and Synthetic Benchmarks for: When Should Magnetic and Induced Polarization Images Be Coupled? Screening and Registration by Unbalanced Transport](https://doi.org/10.5281/zenodo.25658677) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodecMotion-OAD: Efficient Online Action Detection with Compressed-Domain Motion](https://arxiv.org/abs/2610.26915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Dual Information Projections and Unbounded Semi-Discrete Bregman–Wasserstein Optimal Transport: Boundary Phase Transitions from R_+^d to the SPD Cone S_{++}^m](https://doi.org/10.5281/zenodo.25438046) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Duality for a Martingale Transport Problem with Moment Constraints](https://arxiv.org/abs/2609.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Prototype-Conditioned Diffusion Model for Scalable Multi-Class Unsupervised Anomaly Detection in Large Category Spaces](https://arxiv.org/abs/2605.24402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Scale Anatomical Feature Alignment Network for Detecting Early-Stage Brainstem Abnormalities in MRI Scans](https://doi.org/10.65470/technexa.2026.030) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-StabNet: An Unsupervised Domain Adaptation Network for PET Image Segmentation via Dual Decoders and Stability-Guided Pseudo Labels](https://doi.org/10.1088/2057-1976/aece96) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
-| [Dual-Stage Temporal Filtering for Smooth Multi-DoF Hand Pose Estimation from Surface Electromyography](https://doi.org/10.3390/act0004758117) | 2026 | Actuators | — | — | Metadata verified | metadata_api |

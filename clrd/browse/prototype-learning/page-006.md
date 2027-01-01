@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Pulsar Wind Nebulae contribution to gamma-rays](https://doi.org/10.22323/1.417.0021) | 2023 | Proceedings of 7th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy — PoS(Gamma2022) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward Automated Detection of Microbleeds with Anatomical Scale Localization: A Complete Clinical Diagnosis Support Using Deep Learning](https://arxiv.org/abs/2306.13020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Open-set Gesture Recognition via Feature Activation Enhancement and Orthogonal Prototype Learning](https://arxiv.org/abs/2312.02535) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards the Imagenets of ML4EDA](https://arxiv.org/abs/2310.10560) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Visual Taxonomy Expansion](https://doi.org/10.1145/3581783.3613845) | 2023 | Proceedings of the 31st ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

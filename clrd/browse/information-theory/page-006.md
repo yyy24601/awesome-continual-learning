@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task-Oriented Communication for Graph Data: A Graph Information Bottleneck Approach](https://arxiv.org/abs/2409.02728) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Oriented Lossy Compression with Data, Perception, and Classification Constraints](https://arxiv.org/abs/2405.04144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TexShape: Information Theoretic Sentence Embedding for Language Models](https://arxiv.org/abs/2402.05132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Causal Information Bottleneck and Optimal Causal Variable Abstractions](https://arxiv.org/abs/2410.00535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Devil is in the Sources! Knowledge Enhanced Cross-Domain Recommendation in an Information Bottleneck Perspective](https://arxiv.org/abs/2409.19574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tighter Bounds on the Information Bottleneck with Application to Deep Learning](https://arxiv.org/abs/2402.07639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TimeSieve: Extracting Temporal Dynamics through Information Bottlenecks](https://arxiv.org/abs/2406.05036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Learning disentangled representation for classical models](https://doi.org/10.1103/physrevb.105.245149) | 2022 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Robust Representation through Graph Adversarial Contrastive Learning](https://doi.org/10.1007/978-3-031-00123-9_54) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Reduce Information Bottleneck for Object Detection in Aerial Images](https://doi.org/10.1109/lgrs.2023.3264455) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long Document Re-ranking with Modular Re-ranker](https://doi.org/10.1145/3477495.3531860) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Reconstruction Contrastive Learning with Information Bottleneck Principle](https://arxiv.org/abs/2211.09013) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model2Detector: Widening the Information Bottleneck for Out-of-Distribution Detection using a Handful of Gradient Steps](https://arxiv.org/abs/2202.11226) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Information Bottleneck: Learning Minimal Sufficient Unimodal and Multimodal Representations](https://doi.org/10.1109/tmm.2022.3171679) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

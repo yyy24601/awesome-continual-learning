@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [No Pose Estimation? No Problem: Pose-Agnostic and Instance-Aware Test-Time Adaptation for Monocular Depth Estimation](https://arxiv.org/abs/2511.05055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not All Starting Points Are Equal: Pre-trained Priors and Their Outsized Impact on Person Identification](https://arxiv.org/abs/2507.17640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not Only Consistency: Enhance Test-Time Adaptation with Spatio-temporal Inconsistency for Remote Physiological Measurement](https://arxiv.org/abs/2507.07908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [O_FT@EvalLLM2025 : étude comparative de choix de données et de stratégies d&#x27;apprentissage pour l&#x27;adaptation de modèles de langue à un domaine](https://arxiv.org/abs/2507.04895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniScience: A Domain-Specialized LLM for Scientific Reasoning and Discovery](https://arxiv.org/abs/2503.17604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OMUDA: Omni-level Masking for Unsupervised Domain Adaptation in Semantic Segmentation](https://arxiv.org/abs/2512.12303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On a synergistic learning phenomenon in nonparametric domain adaptation](https://arxiv.org/abs/2511.17009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Correlating Factors for Domain Adaptation Performance](https://arxiv.org/abs/2501.14466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Class Domain Adaptation via Meta-Learning](https://arxiv.org/abs/2501.13052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Flight Over the Gap: A Survey from Perspective to Panoramic Vision](https://arxiv.org/abs/2509.04444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Federated Unsupervised Domain Adaptation with Scaled Entropy Attention and Multi-Source Smoothed Pseudo Labeling](https://arxiv.org/abs/2503.10020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Neural Architecture Search with Network Similarity Directed Initialization for Pathological Image Classification](https://arxiv.org/abs/2506.14176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Hardness of Unsupervised Domain Adaptation: Optimal Learners and Information-Theoretic Perspective](https://arxiv.org/abs/2507.06552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Mechanisms of Adversarial Data Augmentation for Robust and Adaptive Transfer Learning](https://arxiv.org/abs/2505.12681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Transferability and Discriminability of Repersentation Learning in Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.22099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenLens AI: Fully Autonomous Research Agent for Health Infomatics](https://arxiv.org/abs/2509.14778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenMed NER: Open-Source, Domain-Adapted State-of-the-Art Transformers for Biomedical NER Across 12 Public Datasets](https://arxiv.org/abs/2508.01630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Cross-Network Node Classification via Unknown-Excluded Adversarial Graph Domain Alignment](https://arxiv.org/abs/2502.10967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [SPILL: Domain-Adaptive Intent Clustering based on Selection and Pooling with Large Language Models](https://arxiv.org/abs/2503.15351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpinalSAM-R1: A Vision-Language Multimodal Interactive System for Spine CT Segmentation](https://arxiv.org/abs/2511.00095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation](https://arxiv.org/abs/2511.19558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SRPL-SFDA: SAM-Guided Reliable Pseudo-Labels for Source-Free Domain Adaptation in Medical Image Segmentation](https://arxiv.org/abs/2506.09403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSAS: Cross-subject EEG-based Emotion Recognition through Source Selection with Adversarial Strategy](https://doi.org/10.1016/j.eswa.2025.130843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SS-DC: Spatial-Spectral Decoupling and Coupling Across Visible-Infrared Gap for Domain Adaptive Object Detection](https://arxiv.org/abs/2507.12017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSVD: Structured SVD for Parameter-Efficient Fine-Tuning and Benchmarking under Domain Shift in ASR](https://arxiv.org/abs/2509.02830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stable-Drift: A Patient-Aware Latent Drift Replay Method for Stabilizing Representations in Continual Learning](https://arxiv.org/abs/2511.22615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Analysis of Conditional Group Distributionally Robust Optimization with Cross-Entropy Loss](https://arxiv.org/abs/2507.09905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference for Autoencoder-based Anomaly Detection after Representation Learning-based Domain Adaptation](https://arxiv.org/abs/2508.07049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference for Sequential Feature Selection after Domain Adaptation](https://arxiv.org/abs/2501.09933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ST-DAI: Single-shot 2.5D Spatial Transcriptomics with Intra-Sample Domain Adaptive Imputation for Cost-efficient 3D Reconstruction](https://arxiv.org/abs/2507.21516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Steerable Conditional Diffusion for Domain Adaptation in PET Image Reconstruction](https://arxiv.org/abs/2510.13441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stein Discrepancy for Unsupervised Domain Adaptation](https://arxiv.org/abs/2502.03587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STRATA-TS: Selective Knowledge Transfer for Urban Time Series Forecasting with Retrieval-Guided Reasoning](https://arxiv.org/abs/2508.18635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreamLink: Large-Language-Model Driven Distributed Data Engineering System](https://arxiv.org/abs/2505.21575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-Attribute Transformations with Markov Chain Boost Graph Domain Adaptation](https://doi.org/10.1145/3746252.3761141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-Augmented Reasoning Generation](https://arxiv.org/abs/2506.08364) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

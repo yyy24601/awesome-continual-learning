@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEYOND FLOPS: A MEASUREMENT-DRIVEN STUDY OF EFFICIENT DEEP LEARNING ON EDGE HARDWARE](https://doi.org/10.55041/ijsrem69817) | 2026 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | — | — | Metadata verified | metadata_api |
+| [Beyond FLOPs: Energy-Aware Knowledge Distillation for Sustainable LLMs on Code-Related Task](https://arxiv.org/abs/2608.17515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Hard Negatives: The Importance of Score Distribution in Knowledge Distillation for Dense Retrieval](https://arxiv.org/abs/2604.04734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference](https://arxiv.org/abs/2612.16326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Statistical Priors: Architecture-Agnostic Data-Free Knowledge Distillation via Unified Explicit Semantics](https://arxiv.org/abs/2608.09287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0](https://arxiv.org/abs/2604.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](https://arxiv.org/abs/2603.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiFedKD: Bidirectional Federated Knowledge Distillation Framework for Non-IID and Long-Tailed ECG Monitoring](https://arxiv.org/abs/2605.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/abs/2603.29768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +54,7 @@
 | [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CatchAll: Repository-Aware Exception Handling with Knowledge-Guided LLMs](https://arxiv.org/abs/2601.01271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Mechanism Reduction: Mechanism Replacement for Neural Network Pruning and Abstraction](https://arxiv.org/abs/2602.24266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CDFL-IDS: Cluster-Based Distributed Federated Learning for Intrusion Detection in the Cloud–Edge Continuum](https://doi.org/10.3390/s0004744035) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation](https://arxiv.org/abs/2612.10506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chain-based Distillation for Effective Initialization of Variable-Sized Small Language Models](https://arxiv.org/abs/2605.07783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel Attention-Guided Cross-Modal Knowledge Distillation for Referring Image Segmentation](https://arxiv.org/abs/2604.16806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +185,7 @@
 | [Denoised Variance-Based Pruning with Optimal Brain Bias Compensation](https://arxiv.org/abs/2608.17657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoising deterministic networks using iterative Fourier transforms](https://arxiv.org/abs/2602.00790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Denoising-Enhanced Coarse-to-Fine Infrared Small Target Detection with Attention Prior-Guided Knowledge Distillation](https://arxiv.org/abs/2606.21956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Denoising wearable electrocardiograms with noise gating and distillation](https://doi.org/10.20517/jca.2026.115) | 2026 | The Journal of Cardiovascular Aging | — | — | Metadata verified | metadata_api |
 | [Dense Structural Compression of Transformers via Gauge-Correct Channel Removal](https://arxiv.org/abs/2609.07264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepGraph-enhanced voxel R-CNN: Efficient 3D object detection via structural pruning of voxel-based networks](https://doi.org/10.1177/09544070261512284) | 2026 | Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |
 | [Deploying a Hybrid PVFinder Algorithm for Primary Vertex Reconstruction in LHCb&#x27;s GPU-Resident HLT1](https://arxiv.org/abs/2602.19959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [DiffCVE: Diffusion-based Compressed Video Enhancement](https://arxiv.org/abs/2607.07195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difference Feature Map Distillation: Transferring Inter-Sample Relational Knowledge Towards Efficient Transformer-Based Tracking](https://doi.org/10.1109/iv66570.2026.11624050) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search](https://arxiv.org/abs/2603.05105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffKD-DCIS: Predicting Upgrade of Ductal Carcinoma In Situ with Diffusion Augmentation and Knowledge Distillation](https://arxiv.org/abs/2601.01507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diff-KD: Diffusion-based Knowledge Distillation for Collaborative Perception under Corruptions](https://doi.org/10.1109/icme66108.2026.11791455) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Digital Twin-Driven Communication-Efficient Federated Anomaly Detection for Industrial IoT](https://arxiv.org/abs/2601.01701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINO-Mix: Distilling Foundational Knowledge with Cross-Domain CutMix for Semi-supervised Class-imbalanced Medical Image Segmentation](https://arxiv.org/abs/2602.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIPA: Distilled Preconditioned Algorithms for Solving Imaging Inverse Problems](https://arxiv.org/abs/2605.15456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directional Anchored Knowledge Distillation: Decoupling Input Difficulty from Target Reliability](https://arxiv.org/abs/2612.03713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIS2: Disentanglement Meets Distillation with Classwise Attention for Robust Remote Sensing Segmentation under Missing Modalities](https://arxiv.org/abs/2601.13502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisaggKD: Efficient Knowledge Distillation through Teacher-Student Disaggregation and a Fused Loss](https://arxiv.org/abs/2610.17644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering and Preserving Category Correlation Knowledge via Adaptive Reciprocal Knowledge Distillation](https://doi.org/10.1145/3799682.3840624) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

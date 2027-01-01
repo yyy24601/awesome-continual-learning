@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Hallucinations in Domain-Adapted Large Language Models](https://arxiv.org/abs/2606.07521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating LightGBM for badminton-oriented salivary cortisol monitoring and oral microbial reference screening](https://doi.org/10.1117/12.3140281) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Evaluating Mechanical Property Prediction across Material Classes using Molecular Dynamics Simulations with Universal Machine-Learned Interatomic Potentials](https://doi.org/10.1038/s42004-026-02057-9) | 2026 | Communications Chemistry | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Real-World Generalizability of Algorithm Selection Models](https://doi.org/10.1145/3795101.3805348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers](https://arxiv.org/abs/2612.28092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,6 +15,7 @@
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FEVessel: Mesh-Independent Analysis of 3D Pressure Vessels with the Label-Free Pretrained Finite Element Method](https://arxiv.org/abs/2607.17318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fewer Tokens, More Answers: Verifiable-Reward Tuning of an Ornith-Style VLM for Multi-View Driving QA](https://arxiv.org/abs/2611.00833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings](https://arxiv.org/abs/2612.50951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fidelis: Exploiting Task Similarity for Low-overhead Distributed Workflow Audit and Replay](https://doi.org/10.5281/zenodo.23992521) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning](https://arxiv.org/abs/2608.18361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Filtered Reasoning Score: Evaluating Reasoning Quality on a Model&#x27;s Most-Confident Traces](https://arxiv.org/abs/2604.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,7 +90,7 @@
 | [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Potential Energy Surfaces of Hydrogen Atom Transfer Reactions in Peptides](https://doi.org/10.1039/d6dd00054a) | 2026 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Stunt Driving for Safe Autonomous Agile Maneuvers](https://arxiv.org/abs/2612.07925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the quantum information geometry of QAOA](https://arxiv.org/abs/2612.45824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the quantum information geometry of QAOA](https://arxiv.org/abs/2612.45824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LegalRewardBench: Benchmarking Reward Models for Legal Preference Evaluation](https://arxiv.org/abs/2610.18299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let the Carrier Carry the Attack: Preserving the Subject in Adversarial Image Generation](https://arxiv.org/abs/2609.39723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Kernel Symmetry for Joint Compression and Error Mitigation in Edge Model Transfer](https://doi.org/10.1109/widspsu69342.2026.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](https://arxiv.org/abs/2611.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShadowPatch: Taint-Guided Structural Evasion Against Vulnerability Detection Models](https://arxiv.org/abs/2612.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shaping the Document, Not the Model: Optimized Suffixes for Context Following](https://arxiv.org/abs/2610.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHIFT: Steering Hidden Intermediates in Flow Transformers](https://arxiv.org/abs/2604.09213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift](https://arxiv.org/abs/2610.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

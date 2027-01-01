@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Composite Binders with Mixed Hardening Types Based on Sulfate-Containing Secondary Raw Materials: Mechanism of Hardening and the Balance of Sulfate and Carbonate Phases](https://doi.org/10.3390/jcs10120676) | 2026 | Journal of Composites Science | — | — | Metadata verified | metadata_api |
+| [Computational Data and Analytical Models for Multi-Objective Optimization of Road-Corridor Photovoltaic Envelopes: Land Utilization, Collector Productivity, and Seasonal Storage](https://doi.org/10.17632/sbp9gp8m76) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Computational Modeling and Multiobjective Optimization of diets for Protein-rich Eisenia Foetida meal production under population and budget constraints](https://doi.org/10.35429/jcsi.2026.12.27.2.1.11) | 2026 | Journal of Computational Systems and ICTs | — | — | Metadata verified | metadata_api |
 | [Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression](https://arxiv.org/abs/2603.13795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computing the Integral R2 Indicator by Perspective Mapping and Box Decomposition](https://arxiv.org/abs/2606.30530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -122,7 +124,7 @@
 | [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Jamming Periodicity for Joint Suppression and Radar Target Recognition](https://arxiv.org/abs/2612.44552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Jamming Periodicity for Joint Suppression and Radar Target Recognition](https://arxiv.org/abs/2612.44552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://doi.org/10.1145/3795095.3805129) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Multi-objective Optimization for Single-task Model Learning](https://arxiv.org/abs/2611.37884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +133,7 @@
 | [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability](https://arxiv.org/abs/2612.47253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability](https://arxiv.org/abs/2612.47253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedeRICo: Federated Region-Influenced Coupling for Traffic Flow Prediction](https://arxiv.org/abs/2609.20026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Gradient-Aligned Pair Selection for Personalized Preference Optimization](https://arxiv.org/abs/2610.00061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient alignment and response reconstruction for establishing group combinations in multivariable dimensionless correlations](https://arxiv.org/abs/2612.24491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Gradient-Guided Decoupled Adaptation for Geospatial Vision-Language Models](https://arxiv.org/abs/2609.32737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Surgery for Physics-Informed Neural Networks](https://arxiv.org/abs/2609.30966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-Update Mismatch: Rethinking Conflict-Free Training of Physics-Informed Neural Networks](https://arxiv.org/abs/2609.01558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

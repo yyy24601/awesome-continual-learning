@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Wasserstein Proximity: Finding Better Transfer Sources](https://arxiv.org/abs/2610.35314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BIFROST: Bridging Invariant Feature Representation for Observation-space Sim2Real Transfer](https://arxiv.org/abs/2607.01410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language](https://arxiv.org/abs/2608.03855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bitcoin&#x27;s Power Law: Weak Structure, Strong Forecasts](https://arxiv.org/abs/2605.21316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BIT.UA-AAUBS at ArchEHR-QA 2026: Evaluating Open-Source and Proprietary LLMs via Prompting in Low-Resource QA](https://doi.org/10.63317/4xzogwhepa32) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Boosting Time-Series Domain Adaptation via A Time-Frequency Consensus Framework](https://doi.org/10.1109/tai.2025.3571869) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [BPG: Balancing Plasticity and Generalization for Domain Incremental Learning](https://arxiv.org/abs/2608.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis](https://arxiv.org/abs/2606.29200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain-Token Learning: Microstate-Based Tokenization and Multi-Scale Interaction for Long-Horizon EEG Sequence Modeling](https://arxiv.org/abs/2609.24324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,6 +53,7 @@
 | [CityGen: Structure-Guided City-Style Synthesis for Cross-City Autonomous Driving](https://doi.org/10.1109/icme66108.2026.11791411) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Claim Automation using Large Language Model](https://arxiv.org/abs/2602.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clasificación de emociones en textos en español antiguo mediante un modelo de lenguaje adaptado al dominio](https://doi.org/10.55813/gaea/ccri/v7/n2/1808) | 2026 | Código Científico Revista de Investigación | — | — | Metadata verified | metadata_api |
 | [CLASP-R v2: Reproducibility Package for Direction-Dependent Effects of Unsupervised Domain Adaptation in Cross-Dataset Network Intrusion Detection](https://doi.org/10.5281/zenodo.25371757) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CLEAR-Mamba:Towards Accurate, Adaptive and Trustworthy Multi-Sequence Ophthalmic Angiography Classification](https://arxiv.org/abs/2601.20601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIC: Closed-Loop Intent Consistency for Securing LLM-Driven Control in Open RAN](https://arxiv.org/abs/2610.40744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminator-Guided Adaptive Diffusion for Source-Free Test-Time Adaptation under Image Corruptions](https://arxiv.org/abs/2604.23636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition](https://arxiv.org/abs/2610.11317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DKnown-Jev: Fine-Tuning and Evaluation of a JEV-Style Model for Tasks Involving Normative Knowledge](https://arxiv.org/abs/2610.24358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis](https://arxiv.org/abs/2603.01433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Does Source-Free Time-Series Adaptation Really Require Updating the Encoder?](https://arxiv.org/abs/2606.23120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Generalization Claims Match Their Tests? An Audit of Population Shift, Leakage, and Evidence in Machine Learning, with Nonverbal Depression Detection as a Case Study](https://doi.org/10.17605/osf.io/2ve6z) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |

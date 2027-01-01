@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Learning in Language Models and Vision-Language Models](https://arxiv.org/abs/2608.18095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection](https://arxiv.org/abs/2603.21511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balanced Supervoxel Clustering for Large-Scale Urban Meshes](https://doi.org/10.1109/tvcg.2026.3766341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balancing Image Compression and Generation with Bootstrapped Tokenization](https://arxiv.org/abs/2606.05552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates](https://arxiv.org/abs/2603.19718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation](https://arxiv.org/abs/2612.08653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BatMIL: Geometry-Embedding State Space Model for Whole-Slide Image Representation](https://arxiv.org/abs/2605.05164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayes-Sufficient Representations in Supervised Learning](https://arxiv.org/abs/2606.04045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing](https://arxiv.org/abs/2612.23270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BEACON: A Multimodal Dataset for Learning Behavioral Fingerprints from Gameplay Data](https://arxiv.org/abs/2605.10867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beer-Lambert Autoencoder for Unsupervised Stain Representation Learning and Deconvolution in Multi-immunohistochemical Brightfield Histology Images](https://doi.org/10.1109/isbi61048.2026.11515674) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beer-Lambert Guided Representation Learning for Unsupervised Anomaly Detection in Sub-THz Food Inspection Images](https://doi.org/10.23919/iccas71419.2026.11813764) | 2026 | 26th International Conference on Control, Automation and Systems (ICCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments](https://arxiv.org/abs/2612.10315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [ConsisFormer: Compute-Efficient Transformer for Wireless Foundation Models Based on Channel Consistency](https://doi.org/10.1109/jstsp.2026.3753091) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/abs/2612.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraints Matrix Diffusion based Generative Neural Solver for Vehicle Routing Problems](https://arxiv.org/abs/2603.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constructing Generalizable Parallel Algorithm Portfolios for Multi-Objective Binary Optimization via General-Purpose Instance Generation](https://arxiv.org/abs/2605.15729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Context-aware tokenization for Cross-subject Emotion Decoding from EEG](https://arxiv.org/abs/2606.00884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context Patch Fusion With Class Token Enhancement for Weakly Supervised Semantic Segmentation](https://doi.org/10.32604/cmes.2025.074467) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Contextual stochastic optimization using learned feature representations](https://arxiv.org/abs/2611.36592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations](https://doi.org/10.1145/3774904.3792545) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Learning via Activation Modulation](https://arxiv.org/abs/2612.30544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Limits of Coupled Flows in Representation Learning](https://arxiv.org/abs/2604.16801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](https://arxiv.org/abs/2606.07770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContrAst: Factorized Representation Learning for Multimodal Astronomical Data](https://arxiv.org/abs/2612.04532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

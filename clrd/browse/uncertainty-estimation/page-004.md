@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ClaHF: A Human Feedback-inspired Reinforcement Learning Framework for Improving Classification Tasks](https://arxiv.org/abs/2605.17458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLAIM: Leading Open-domain Active Clarification of Large Language Models with Uncertainty Measurement](https://arxiv.org/abs/2608.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models](https://arxiv.org/abs/2608.22483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks](https://arxiv.org/abs/2612.17805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLARE: Classification-based Regression for Electron Temperature Prediction](https://doi.org/10.23919/nrsm68586.2026.11551034) | 2026 | United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Class Adaptive Conformal Training](https://arxiv.org/abs/2601.09522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance](https://arxiv.org/abs/2611.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class-Conditional (Mondrian) vs. Marginal Split Conformal Prediction on Severely Imbalanced OpenML Benchmarks](https://doi.org/10.5281/zenodo.25288884) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Classification-Powered Conformal Inference for Zero-inflated Outcomes](https://arxiv.org/abs/2605.04219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Classifier Calibration at Scale: An Empirical Study of Model-Agnostic Post-Hoc Methods](https://arxiv.org/abs/2601.19944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLDRoute: Conditional Latent Diffusion for Routability Map Generation in Physical Design](https://arxiv.org/abs/2607.16674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-Invariant Conformal Prediction Intervals for Multi-Horizon Solar and Wind Forecasting](https://arxiv.org/abs/2607.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +34,7 @@
 | [Code for: Aggregate calibration does not ensure regional reliability of predictive uncertainty in satellite image reconstruction](https://doi.org/10.5281/zenodo.25550872) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for: Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening](https://doi.org/10.5281/zenodo.25361598) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for: From classification to evidence: calibrated likelihood ratios for sex estimation from intraoral occlusal photographs combining deep learning and arch landmarks](https://doi.org/10.5281/zenodo.25391738) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Code for &quot;On the Accuracy of Epistemic Uncertainty Estimation in Probabilistic Machine Learning: Minimax Rates and Confidence Guarantees&quot;](https://doi.org/10.17632/5dg3bxfcsr) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Code for &quot;Pharmacokinetic-informed neural networks for predicting subsequent vancomycin concentrations in patients with sepsis&quot;](https://doi.org/10.5281/zenodo.25247234) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for ramp-time coverage of conformal wind power intervals and issue-time calibration](https://doi.org/10.5281/zenodo.25404592) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Code for &quot;Rapid deployment of rooftop photovoltaics and its thermal effects across Chinese cities&quot;](https://doi.org/10.5281/zenodo.25096120) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -51,6 +61,7 @@
 | [Compressed Active Subspaces for Scalable Bayesian Inference](https://arxiv.org/abs/2609.19539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Gaussian likelihood for the Planck low-$\ell$ data](https://arxiv.org/abs/2606.05166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing the Validation Bottleneck: An Agentic Self-Driving Lab for Scientific Discovery](https://arxiv.org/abs/2607.04508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computer Vision and Deep Learning for Microstructural Characterization of Agro-Waste-Derived Cellulosic Materials: A Systematic Critical Review](https://doi.org/10.5281/zenodo.25830715) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CoNBONet: Conformalized Neuroscience-inspired Bayesian Operator Network for Reliability Analysis](https://arxiv.org/abs/2603.21678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concise and Logically Consistent Conformal Sets for Neuro-Symbolic Concept-Based Models](https://arxiv.org/abs/2605.18202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concrete Compressive Strength Prediction: Effect of Duplicate Data Cleaning and Age-Based Error Analysis](https://doi.org/10.33365/jatika.v7i4.3117) | 2026 | Jurnal Informatika Dan Rekayasa Perangkat Lunak/Jurnal Informatika dan Rekayasa Perangkat Lunak | — | — | Metadata verified | metadata_api |
@@ -193,14 +204,3 @@
 | [Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](https://arxiv.org/abs/2612.07369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.14913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CP-JDOT: Conformal Risk Minimization for Semi-Supervised Domain Adaptation via Optimal Transport](https://arxiv.org/abs/2608.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Credible long-term degradation prediction for proton exchange membrane fuel cell: A physics-informed neural network with conformal prediction approach](https://doi.org/10.1016/j.ress.2026.112945) | 2026 | Reliability Engineering &amp;amp; System Safety | — | — | Metadata verified | metadata_api |
-| [CREDO: Epistemic-Aware Conformalized Credal Envelopes for Regression](https://arxiv.org/abs/2603.06826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Criminal Justice Risk Assessments with Unreliable Class Assignments](https://arxiv.org/abs/2609.22718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRISP: Skeleton-Aware Conformal Regions for Reliable Human Motion Prediction](https://arxiv.org/abs/2611.41122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Attentive Bayesian Low-Rank Adaptation for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design](https://arxiv.org/abs/2612.41079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-plant transferability and predictive uncertainty of effluent-quality models at unseen wastewater treatment plants: Data and analysis code](https://doi.org/10.5281/zenodo.25621920) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Cross-validated machine learning prediction of local R454B condensation heat transfer in an industrial plate heat exchanger](https://doi.org/10.1038/s41598-026-84669-8) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Cross-View Predictive Uncertainty Alignment for Bird&#x27;s-Eye-View Segmentation from Multi-Camera Images](https://arxiv.org/abs/2612.08529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRPS-Optimal Binning for Univariate Conformal Regression](https://arxiv.org/abs/2603.22000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

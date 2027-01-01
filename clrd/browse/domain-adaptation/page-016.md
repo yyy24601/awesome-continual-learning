@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Recent Advances in Transfer Learning for Cross-Dataset Visual Recognition: A Problem-Oriented Perspective](https://arxiv.org/abs/1705.04396) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Parameter Transfer for Deep Domain Adaptation](https://arxiv.org/abs/1711.07714) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation with Similarity Learning](https://arxiv.org/abs/1711.08995) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Distance Guided Representation Learning for Domain Adaptation](https://arxiv.org/abs/1707.01217) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Deep Reconstruction-Classification Networks for Unsupervised Domain Adaptation](https://arxiv.org/abs/1607.03516) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FCNs in the Wild: Pixel-level Adversarial and Constraint-based Adaptation](https://arxiv.org/abs/1612.02649) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Domain Confusion: Maximizing for Domain Invariance](https://arxiv.org/abs/1412.3474) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Adaptation of Supervised Deep Convolutional Models](https://arxiv.org/abs/1312.6204) | 2013 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [3DV 2021 Oral](https://ieeexplore.ieee.org/abstract/document/9665900) | Unknown | Unknown | — | — | Candidate | — |
+| [Adversarial Pyramid Network for Video Domain Generalization](https://arxiv.org/abs/1912.03716) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adversarial Variational Domain Adaptation](https://arxiv.org/abs/1909.11651) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Applied Intelligence 2022](https://link.springer.com/article/10.1007/s10489-022-03805-9) | Unknown | Unknown | — | — | Candidate | — |
+| [Applied Intelligence 2023](https://link.springer.com/article/10.1007/s10489-023-04731-0) | Unknown | Unknown | — | — | Candidate | — |
 | [A review of single-source unsupervised domain adaptation](https://arxiv.org/abs/1901.05335) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 06 Dec 2020](https://arxiv.org/abs/2012.03358) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 10 Jun 2019](https://arxiv.org/abs/1906.04053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

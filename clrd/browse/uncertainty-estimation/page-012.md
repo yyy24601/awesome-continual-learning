@@ -4,6 +4,32 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Understanding Differential Privacy Guarantees in Split Vertical Federated Learning](https://arxiv.org/abs/2612.34091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UnGAP: Uncertainty-Guided Affine Prompting for Real-Time Crack Segmentation](https://arxiv.org/abs/2605.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNICORN: Uncertainty-Driven Tokenization and Discriminative Denoising for Robust Recognition from Noisy and Sparse Point Clouds](https://doi.org/10.3390/computers15120981) | 2026 | Computers | — | — | Metadata verified | metadata_api |
+| [Unified Approach for Weakly Supervised Multicalibration](https://arxiv.org/abs/2605.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Multimodal Uncertain Inference](https://arxiv.org/abs/2604.08701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNIQ: Conformal Calibration for Adaptive Conservatism in Offline Reinforcement Learning](https://arxiv.org/abs/2606.07592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking accretion rate diagnostics for high-mass protostars using JWST/MIRI HI lines](https://doi.org/10.1051/0004-6361/202558585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unscented KalmanNet: Structure-Preserving Deep Learning with Calibrated Posterior Uncertainty under Incomplete Physics and Unknown Noise](https://arxiv.org/abs/2608.04201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces](https://arxiv.org/abs/2612.14917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [UP-Fuse: Uncertainty-guided LiDAR-Camera Fusion for 3D Panoptic Segmentation](https://doi.org/10.15607/rss.2026.xxii.048) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Upper Entropy for 2-Monotone Lower Probabilities](https://arxiv.org/abs/2603.23558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UQ-Loc: Uncertainty-Aware LiDAR Scene Coordinate Regression](https://arxiv.org/abs/2608.06307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UQMIA: An Open, Hands-On Tutorial on Uncertainty Quantification in Medical Imaging Analysis with Large Language Model-Based Assessment of Educational Content](https://arxiv.org/abs/2609.23241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UQ-RUL: Uncertainty-aware remaining useful life prediction on C-MAPSS](https://doi.org/10.5281/zenodo.25185300) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [UQ-SHRED: uncertainty quantification of shallow recurrent decoder networks for sparse sensing via engression](https://arxiv.org/abs/2604.01305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [URAG: A Benchmark for Uncertainty Quantification in Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2603.19281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Use of synthetic data for training dose estimation neural networks in CT dosimetry](https://arxiv.org/abs/2601.09235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting](https://arxiv.org/abs/2612.01170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Semantic Distance to Estimate Uncertainty in LLM-Based Code Generation](https://arxiv.org/abs/2605.09023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.20910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [vanithaofficial-ship-it/AgroDroneVisionAI: AgroDroneVisionAI v1.0.0 – Initial Release](https://doi.org/10.5281/zenodo.25084507) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Variables in S-PLUS: I. Multiband period-luminosity relations and reddening maps of the Magellanic Clouds using classical Cepheids](https://doi.org/10.1051/0004-6361/202557281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variance-Gated Ensembles: An Epistemic-Aware Framework for Uncertainty Estimation](https://arxiv.org/abs/2602.08142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification](https://doi.org/10.1007/s10851-026-01345-2) | 2026 | Journal of Mathematical Imaging and Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features](https://arxiv.org/abs/2607.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VB: Visibility Benchmark for Visibility and Perspective Reasoning in Images](https://arxiv.org/abs/2603.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verbal Confidence Saturation in 3-9B Open-Weight Instruction-Tuned LLMs: A Pre-Registered Psychometric Validity Screen](https://arxiv.org/abs/2604.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +58,7 @@
 | [What governs soil degradation of plant fibre composites? An explainable machine learning answer](https://doi.org/10.1016/j.matdes.2026.117887) | 2026 | Materials &amp; Design | — | — | Metadata verified | metadata_api |
 | [What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models](https://arxiv.org/abs/2605.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection](https://arxiv.org/abs/2612.41728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When active learning fails, uncalibrated out of distribution uncertainty quantification might be the problem](https://doi.org/10.1038/s41524-026-02368-4) | 2026 | npj Computational Materials | — | — | Metadata verified | metadata_api |
 | [When Can Learned Uncertainty Be Trusted? An Audit of Distributional Reinforcement Learning](https://arxiv.org/abs/2607.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes](https://doi.org/10.5281/zenodo.25652703) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Consensus Beat Voting? A Critical Analysis of Statistical Label Fusion in Medical Image Segmentation](https://arxiv.org/abs/2607.19402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

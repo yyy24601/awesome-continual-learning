@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training](https://doi.org/10.1145/3394486.3403168) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geom-GCN: Geometric Graph Convolutional Networks](https://arxiv.org/abs/2002.05287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Neural Network Models with Multiple Self-Supervised Auxiliary Tasks](https://arxiv.org/abs/2011.07267) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Bert: Only Attention is Needed for Learning Graph Representations](https://arxiv.org/abs/2001.05140) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

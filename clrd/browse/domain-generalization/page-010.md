@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Saving for the future: Enhancing generalization via partial logic regularization](https://arxiv.org/abs/2508.15317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scale-free Characteristics of Multilingual Legal Texts and the Limitations of LLMs](https://doi.org/10.1007/978-3-032-02551-7_10) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics](https://arxiv.org/abs/2511.02996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scale What Counts, Mask What Matters: Evaluating Foundation Models for Zero-Shot Cross-Domain Wi-Fi Sensing](https://arxiv.org/abs/2511.18792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Decentralized Learning with FLock](https://arxiv.org/abs/2507.15349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging](https://arxiv.org/abs/2509.26045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SciAgent: A Unified Multi-Agent System for Generalistic Scientific Reasoning](https://arxiv.org/abs/2511.08151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCI-Reason: A Dataset with Chain-of-Thought Rationales for Complex Multimodal Reasoning in Academic Areas](https://arxiv.org/abs/2504.06637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SciReasoner: Laying the Scientific Reasoning Ground Across Disciplines](https://arxiv.org/abs/2509.21320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCLARO: A Dataset for Grounded Scenario-Level Scene Understanding and ScenarioCLIP for Benchmarking](https://arxiv.org/abs/2511.20274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCMD: A Kernel-Based Distance for Structural Causal Models to Quantify Transferability Across Environments](https://arxiv.org/abs/2510.20481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCORE: Soft Label Compression-Centric Dataset Condensation via Coding Rate Optimization](https://arxiv.org/abs/2503.13935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCORPION: Addressing Scanner-Induced Variability in Histopathology](https://arxiv.org/abs/2507.20907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -37,6 +37,7 @@
 | [Learning When to Attend: Conditional Memory Access for Long-Context LLMs](https://proceedings.mlr.press/v306/choudhary26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM](https://proceedings.mlr.press/v306/ji26i.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Embodied Navigation Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bbd7d8bd780fcf7143add2317ba04638-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment](https://doi.org/10.1109/cvpr54509.2026.00633) | 2026 | CVPR | A | A&#42; | Metadata verified | metadata_api |
 | [Lifelong Language-Conditioned Robotic Manipulation Learning](https://doi.org/10.1609/aaai.v40i22.38930) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LifeMem: Enabling Lifelong Experience Reuse for LLM Agents](https://doi.org/10.18653/2026.emnlp-main.1024) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning](https://proceedings.mlr.press/v306/mao26g.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [The Geometry of Low-Resource Language Representations](https://doi.org/10.18653/2026.emnlp-main.2097) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Grokked Illusion: True Equilibrium Mitigates Catastrophic Forgetting](https://arxiv.org/abs/2607.29503) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b33fed0a79faf6ed6f90293620aa76ed-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Theory for group-robust continual learning](https://openreview.net/forum?id=YgMYjM8HkK) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |

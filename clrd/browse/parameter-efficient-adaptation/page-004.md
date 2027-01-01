@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decompose to Restore: Factor-Specific Adaptation for Image Restoration under Composite Degradations](https://arxiv.org/abs/2612.42059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation](https://doi.org/10.1109/icws72778.2026.00118) | 2026 | IEEE International Conference on Web Services (ICWS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepTable: Structural Attention Biases and Tree Path Encoding for Hierarchical Table Understanding](https://arxiv.org/abs/2609.07707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters](https://arxiv.org/abs/2612.30999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](https://arxiv.org/abs/2612.20225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DELINEATION OF AGRICULTURAL FIELD BOUNDARIES USING MACHINE LEARNING: BASED ON THE CASE OF THE ZHETYSAI DISTRICT, KAZAKHSTAN](https://doi.org/10.30892/gtg.68448-1929) | 2026 | GeoJournal of Tourism and Geosites | — | — | Metadata verified | metadata_api |
+| [Democratizing AI with Small Language Models: Structured Benchmarking and Parameter-Efficient Fine-Tuning for Local Deployment](https://arxiv.org/abs/2607.16202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demonstration of Adapt4Me: An Uncertainty-Aware Authoring Environment for Personalizing Automatic Speech Recognition to Non-normative Speech](https://doi.org/10.1145/3816046.3816317) | 2026 | Proceedings of the 8th ACM Conference on Conversational User Interfaces | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Depth Completion as Parameter-Efficient Test-Time Adaptation](https://arxiv.org/abs/2602.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,6 +54,7 @@
 | [Domain-Adaptation through Synthetic Data: Fine-Tuning Large Language Models for German Law](https://arxiv.org/abs/2601.14160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Without the Compute Burden for Efficient Whole Slide Image Analysis](https://arxiv.org/abs/2603.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Incremental Learning for Generative Speech Enhancement](https://arxiv.org/abs/2609.34901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Specific LoRA Fine-Tuning of Open Multimodal LLMs for Korean Medicine: A Seven-Model Evaluation and Comparison of Two Dataset Versions](https://doi.org/10.5281/zenodo.25782960) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Domain-Specific Quality Estimation for Machine Translation in Low-Resource Scenarios](https://arxiv.org/abs/2603.07372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Motion Representations Actually Capture Motion?](https://arxiv.org/abs/2612.16199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Break the Boundary: Continual Unlearning for OOD Detection Based on Free Energy Repulsion](https://arxiv.org/abs/2602.06331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Finetuning LLMs on a general fact-checking dataset significantly improves their ability to verify climate-change claims](https://doi.org/10.5281/zenodo.25110690) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fine-tuning MLIP foundation models: a systematic study using MACE](https://doi.org/10.1038/s41524-026-02418-x) | 2026 | npj Computational Materials | — | — | Metadata verified | metadata_api |
 | [Fine-tuning MLIP foundation models: strategies for accuracy and transferability](https://arxiv.org/abs/2606.12704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Models for Automated Code Review Feedback](https://arxiv.org/abs/2605.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training](https://arxiv.org/abs/2606.11854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Pre-trained Transformers For Multilingual(Shona and English) Mental Health Companions In Underrepresented Communities](https://doi.org/10.5281/zenodo.25596200) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner](https://arxiv.org/abs/2602.04337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Segment Anything Model 3 with LoRA for Multi-Label Bridge Damage Segmentation](https://doi.org/10.54569/aair.2084123) | 2026 | Advances in Artificial Intelligence Research | — | — | Metadata verified | metadata_api |
-| [Fine-Tuning Small Language Models for Solution-Oriented Windows Event Log Analysis](https://arxiv.org/abs/2605.06330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](https://arxiv.org/abs/2611.23676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [First-Order LoRA Training with Phone NPUs](https://arxiv.org/abs/2610.24816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FirstPass: Grounding AI Scientific Judgment in Multi-Round Editorial Outcomes](https://arxiv.org/abs/2606.20769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

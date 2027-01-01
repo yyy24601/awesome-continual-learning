@@ -67,6 +67,8 @@
 | [Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](https://arxiv.org/abs/2607.24056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation](https://arxiv.org/abs/2610.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cartan-Stabilized SL(2,C) Associative Scans, Projective S^2 KV-Cache Compression, and Real Schur Spectral Audit of Pretrained LLMs](https://doi.org/10.5281/zenodo.25715797) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [Cartan-Stabilized SL(2, C) Associative Scans, Projective S² KV-Cache Compression, and Real Schur Spectral Audit of Pretrained LLMs](https://doi.org/10.83249/czka-h005) | 2026 | alphaXiv | — | — | Conflict | metadata_api |
 | [CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation](https://doi.org/10.1007/978-3-031-98694-9_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CataOPD: Catalytic On-Policy Distillation for Large Language Model Reasoning](https://arxiv.org/abs/2609.29518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](https://arxiv.org/abs/2612.09833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,6 +99,7 @@
 | [CMHL: Contrastive Multi-Head Learning for Emotionally Consistent Text Classification](https://arxiv.org/abs/2603.14078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coalition-Aware Skill Reliability for Self-Evolving Agents](https://arxiv.org/abs/2608.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarsely Proper Actions of Topological Groups](https://arxiv.org/abs/2607.18158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code and data for &quot;Physics-structured sEMG estimation based on muscle viscoelasticity for out-of-distribution generalization in a single-actuator robotic knee orthosis: A simulation study](https://doi.org/10.5281/zenodo.25733550) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents](https://arxiv.org/abs/2609.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative AI agents uncover compact symbolic patterns in human behaviour](https://arxiv.org/abs/2612.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Temporal Feature Generation via Critic-Free Reinforcement Learning for Cross-User Sensor-Based Activity Recognition](https://arxiv.org/abs/2603.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +130,7 @@
 | [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CorteXforge: Scenario-Based RF Dataset Generation on Real Testbeds](https://arxiv.org/abs/2610.26999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions](https://arxiv.org/abs/2602.20232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coupled minima hopping and Monte Carlo active learning for catalytic potential energy surfaces](https://doi.org/10.1038/s41524-026-02393-3) | 2026 | npj Computational Materials | — | — | Metadata verified | metadata_api |
 | [CREDENCE: Claim Reduction for Decomposition &amp; Enhanced Credibility -- Semantic Metrics and Convergence Analysis](https://arxiv.org/abs/2606.19819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Compositional Relations as Invariant Structural Priors for Domain Generalization](https://arxiv.org/abs/2605.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criteria-first, semantics-later: reproducible structure discovery in image-based sciences](https://arxiv.org/abs/2602.15712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,6 +158,7 @@
 | [Data Scaling Laws in Stereo Matching: From In-domain Fitting to Cross-domain Generalization](https://arxiv.org/abs/2610.38600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Federated Learning over Heterogeneous and Asymmetric Networks: Efficiency, Generalization, and Convergence](https://doi.org/10.25394/pgs.35241367) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Decomposed Adaptive Modulation (DAM-Log): Synthesizing First-Order Spectral Anchors via Contextual Multi-Armed Bandits](https://doi.org/10.65405/t6zxt252) | 2026 | Comprehensive Journal of Science | — | — | Metadata verified | metadata_api |
 | [Decoupling Wavelet Sub-bands for Single Source Domain Generalization in Fundus Image Segmentation](https://arxiv.org/abs/2603.28463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepFense: A Unified, Modular, and Extensible Framework for Robust Deepfake Audio Detection](https://arxiv.org/abs/2604.08450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepInterestGR: Mining Deep Multi-Interest Using Multi-Modal LLMs for Generative Recommendation](https://arxiv.org/abs/2602.18907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Domain-Invariant Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2603.28555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRAFE: Domain-Robust Asymmetric Fusion of Heterogeneous Detection Transformers for Cross-City Fine-Grained Traffic Object Detection](https://arxiv.org/abs/2608.16632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning](https://doi.org/10.1145/3799902.3811114) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Drift-Aware Online Dynamic Learning for Nonstationary Multivariate Time Series: Application to Sintering Quality Prediction](https://arxiv.org/abs/2604.09358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRIFT: Drift-Resilient Invariant-Feature Transformer for DGA Detection](https://doi.org/10.1109/dsn69566.2026.00077) | 2026 | 56th Annual IEEE International Conference on Dependable Systems and Networks (DSN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DriveVA: Video Action Models are Zero-Shot Drivers](https://arxiv.org/abs/2604.04198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSP-Reg: Domain-Sensitive Parameter Regularization for Robust Domain Generalization](https://arxiv.org/abs/2601.19394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DT-LoRA: Reaching Beyond the Tangent Space of Low-Rank Adaptation](https://arxiv.org/abs/2610.17730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

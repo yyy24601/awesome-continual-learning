@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Transmission Line Switching Based on NSGA-III Considering the Trade-off between Fault Current and Contingency Overload](https://doi.org/10.5370/kiee.2026.75.12.3299) | 2026 | The Transactions of The Korean Institute of Electrical Engineers | — | — | Metadata verified | metadata_api |
+| [Multi-objective XAS 3D structure fitting incorporating accounting for structural reasonableness](https://doi.org/10.26434/chemrxiv.15013870/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |
 | [Multi-Party Multi-Objective Optimization as Consensus Search: Runtime Analysis of Cross-Party Recombination](https://arxiv.org/abs/2605.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator](https://arxiv.org/abs/2612.22107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-region spiral sampling for large-scale multi-objective optimization](https://doi.org/10.1007/s40747-026-02575-y) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Sparse Phase Ansatzes for Resource-Efficient Qudit State Preparation via the SNAP-Displacement Protocol](https://arxiv.org/abs/2603.12203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Context Sensitivity after RLVR in Small Vision-Language Models](https://arxiv.org/abs/2612.32788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SpatialPC: Deep Computation with Sublinear Local Credit Propagation](https://arxiv.org/abs/2610.36139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Continual Federated Learning for Agentic Multi-UAV Edge Networks: Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2601.21861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Robustness of Temporal Logic Tasks using Multi-Objective Reasoning](https://arxiv.org/abs/2603.29868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

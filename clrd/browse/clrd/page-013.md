@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |
-| [Adaptive federated class-Incremental learning for reducing catastrophic forgetting](https://doi.org/10.1016/j.eswa.2025.128442) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Continual Self-Supervised Learning with Masked Autoencoders in Remote Sensing](https://doi.org/10.1109/lgrs.2025.3579585) | 2025 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | metadata_api |
 | [FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT](https://doi.org/10.1109/jiot.2024.3510553) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [FedART: Enhancing Replay in Federated Incremental Learning](https://openreview.net/forum?id=K0c1bD99gJ) | 2025 | MMAsia | C | C | Metadata verified | curated_label |
@@ -62,7 +60,7 @@
 | [Lifelong Generative Modeling](https://doi.org/10.1016/j.neucom.2020.02.115) | 2020 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [A Text Classification Framework for Simple and Effective Early Depression Detection Over Social Media Streams](https://doi.org/10.1016/j.eswa.2019.05.023) | 2019 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning for Sensor-based Activity Recognition: A Survey](https://doi.org/10.1016/j.patrec.2018.02.010) | 2019 | Pattern Recognition Letters | C | — | Metadata verified | metadata_api |
-| [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/8662768/) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Candidate | curated_label |
+| [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://doi.org/10.1109/lgrs.2019.2897652) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | metadata_api |
 | [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2018 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Multiple Incremental Computation for Kernel Ridge Regression with Bayesian Uncertainty Modeling](https://doi.org/10.1016/j.future.2017.08.053) | 2018 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
 | [Incremental On-Line Learning: A Review and Comparison of State of the Art Algorithms](https://doi.org/10.1016/j.neucom.2017.06.084) | 2018 | Neurocomputing | C | — | Metadata verified | metadata_api |
@@ -204,3 +202,5 @@
 | [An Inclusive and Lightweight Approach to Federated Continual Learning for Cultural Heritage](https://doi.org/10.1109/ieee-ch69852.2026.11780254) | 2026 | IEEE International Conference on Cyber Humanities (IEEE-CH) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Industrial-Scale Insurance LLM Achieving Verifiable Domain Mastery and Hallucination Control without Competence Trade-offs](https://arxiv.org/abs/2603.14463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An innovating approach to teaching applied to database design. Improvement of Action Learning in Lifelong Learning](https://arxiv.org/abs/2601.22175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Noise Optimum in Rehearsal-Free Continual Learning: Isolation, Mechanism, and Scope](https://arxiv.org/abs/2609.20162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Anon: Extrapolating Adaptivity Beyond SGD and Adam](https://arxiv.org/abs/2605.02317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

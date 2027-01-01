@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Reducing Catastrophic Forgetting in Modular Neural Networks by Dynamic Information Balancing](https://arxiv.org/abs/1912.04508) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reducing Catastrophic Forgetting When Evolving Neural Networks](https://arxiv.org/abs/1904.03178) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reducing the Computational Complexity of Pseudoinverse for the Incremental Broad Learning System on Added Inputs](https://arxiv.org/abs/1910.07755) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regularize, Expand and Compress: Multi-task based Lifelong Learning via NonExpansive AutoML](https://arxiv.org/abs/1903.08362) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reinforcement Learning based Interconnection Routing for Adaptive Traffic Optimization](https://doi.org/10.1145/3313231.335236) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Viscovery: Trend Tracking in Opinion Forums based on Dynamic Topic Models](https://arxiv.org/abs/1805.00457) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Will it Blend? Composing Value Functions in Reinforcement Learning](https://arxiv.org/abs/1807.04439) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Machine Learning, Second Edition](https://www.cs.uic.edu/) | 2018 | Synthesis Lectures on Artificial Intelligence and Machine Learning | — | — | Candidate | curated_label |
+| [New Metrics and Experimental Paradigms for Continual Learning](https://ieeexplore.ieee.org/document/8575441) | 2018 | CVPR Workshop | — | — | Candidate | curated_label |
+| [Overcoming catastrophic forgetting through weight consolidation and long-term memory](https://arxiv.org/abs/1805.07441) | 2018 | Laurent Itti. arXiv | — | — | Conflict | curated_label |

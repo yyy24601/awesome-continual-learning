@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Supervision Exists Everywhere: A Data Efficient Contrastive Language-Image Pre-training Paradigm](https://arxiv.org/abs/2110.05208) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Contrastive Graph Learning for Video Action Recognition and Retrieval](https://arxiv.org/abs/2101.00820) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TERA: Self-Supervised Learning of Transformer Encoder Representation for Speech](https://doi.org/10.1109/taslp.2021.3095662) | 2021 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards the Generalization of Contrastive Self-Supervised Learning](https://arxiv.org/abs/2111.00743) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Cognitive Fatigue from fMRI Scans with Self-supervised Learning](https://arxiv.org/abs/2106.15009) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](https://arxiv.org/abs/2105.04906) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoCLIP: Contrastive Pre-training for Zero-shot Video-Text Understanding](https://arxiv.org/abs/2109.14084) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLM: Task-agnostic Video-Language Model Pre-training for Video Understanding](https://arxiv.org/abs/2105.09996) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Worst of Both Worlds: Biases Compound in Pre-trained Vision-and-Language Models](https://arxiv.org/abs/2104.08666) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Contrastive Learning of Audio-Visual Video Representations](https://arxiv.org/abs/2009.09805) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Are all negatives created equal in contrastive instance discrimination?](https://arxiv.org/abs/2010.06682) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Contrastive Self-supervised Learning](https://arxiv.org/abs/2011.00362) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transformer-based Framework for Multivariate Time Series Representation Learning](https://arxiv.org/abs/2010.02803) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmented Skeleton Based Contrastive Action Learning with Momentum LSTM for Unsupervised Action Recognition](https://arxiv.org/abs/2008.00188) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Temporal Information Help with Contrastive Self-Supervised Learning?](https://arxiv.org/abs/2011.13046) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

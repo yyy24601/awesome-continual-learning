@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Why Neural Networks Forget: Catastrophic Forgetting Through the Lens of Sloppiness](https://arxiv.org/abs/2611.38746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Why Zeroth-Order Adaptation May Forget Less: A Randomized Shaping Theory](https://arxiv.org/abs/2605.10658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Width Expansion as a Method for Class Incremental Learning](https://arxiv.org/abs/2609.37702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [X-Edit: Exact, Explicit, and Explainable Null-Space Editing for Medical Vision Transformers](https://arxiv.org/abs/2605.24932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [XEWorld: Can Action-Conditioned World Models Generalize to Unseen Robot Embodiments?](https://arxiv.org/abs/2608.05799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Benchmarking Image Perturbations for Testing Automated Driving Assistance Systems](https://arxiv.org/abs/2501.12269) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Better Semi-supervised Learning for Multi-domain ASR Through Incremental Retraining and Data Filtering](https://openreview.net/forum?id=KP5b8CIbZC) | 2025 | Unknown | — | — | Metadata verified | — |
 | [Beyond catastrophic forgetting in associative networks with self-interactions](https://arxiv.org/abs/2504.04560) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Cosine Decay: On the effectiveness of Infinite Learning Rate Schedule for Continual Pre-training](https://arxiv.org/abs/2503.02844) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hyper3-CLIP: Hierarchy-Conditioned Hyperbolic Vision-Language Training](https://arxiv.org/abs/2608.29313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperbolic Contrastive Learning with Entailment for Spatial Transcriptomics](https://arxiv.org/abs/2609.16207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HYPERION: Confidence-Aware Denoising and Retrieval-Augmented Reasoning over LLM-Generated Biomedical Knowledge Graphs](https://doi.org/10.5281/zenodo.25238170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [HyperPatch: Sequential Knowledge Editing Under n-ary Structural Drift](https://arxiv.org/abs/2606.03179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypersolid: Emergent Vision Representations via Short-Range Repulsion](https://arxiv.org/abs/2601.21255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperspectral Imaging for Intelligent Document Analysis](https://doi.org/10.1201/9781003675594-9) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset](https://arxiv.org/abs/2612.04939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IConE: Batch Independent Collapse Prevention for Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifier-Free Code Embedding Models for Scalable Search](https://arxiv.org/abs/2605.05251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Good and Bad Neurons for Task-Level Controllable LLMs](https://arxiv.org/abs/2601.04548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identify then Realize: Contrastive Learning of Latent Port-Hamiltonian Dynamics from Partial Observations](https://arxiv.org/abs/2605.16682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [M$^3$-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data](https://arxiv.org/abs/2607.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning Methods for Studying Latent Neural Activity Dynamics](https://arxiv.org/abs/2606.10530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection](https://arxiv.org/abs/2611.25194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAE-Based Self-Supervised Pretraining for Data-Efficient Medical Image Segmentation Using nnFormer](https://arxiv.org/abs/2604.22854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAESIL: Masked Autoencoder for Enhanced Self-supervised Medical Image Learning](https://doi.org/10.1109/iceic69189.2026.11386292) | 2026 | International Conference on Electronics, Information, and Communication (ICEIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MAKCL: Memory-Aided Kernel Contrastive Learning for Partially View-Aligned Clustering](https://doi.org/10.1145/3862739.3863311) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [Making Sense of Touch from the Child&#x27;s View for Contrastive Learning](https://doi.org/10.1109/icdl67399.2026.11816910) | 2026 | IEEE International Conference on Development and Learning (ICDL) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MAM-CLIP: Vision-Language Pretraining on Mammography Atlases for BI-RADS Classification](https://arxiv.org/abs/2605.19359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Manekko: Training Small but Foundational 3D Medical Models by Mimicking Natural Vision Model Features](https://arxiv.org/abs/2611.37538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MapGCLR: Geospatial Contrastive Learning of Representations for Online Vectorized HD Map Construction](https://arxiv.org/abs/2603.10688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Margin-Regularized Structured Semantic Alignment for Brain-Language Correspondence](https://arxiv.org/abs/2608.16975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

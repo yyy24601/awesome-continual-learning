@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Queueing-Aware Learning for Multi-Price Dynamic Pricing](https://arxiv.org/abs/2612.02534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QVCache: A Query-Aware Vector Cache](https://arxiv.org/abs/2602.02057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAMP: Hybrid DRL for Online Learning of Numeric Action Models](https://arxiv.org/abs/2604.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rank-Aware Element Grouping for Power-Efficient Multiuser ISAC With an Extremely Large-Scale IRS](https://arxiv.org/abs/2608.16790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling](https://arxiv.org/abs/2608.26800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rate-Optimal Algorithm for Adversarial Linear CMDPs](https://arxiv.org/abs/2610.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Neural Model Predictive Control for Quadrotors via Input-Convex Temporal Convolutional Networks](https://doi.org/10.1142/s2737480726500238) | 2026 | Guidance Navigation and Control | — | — | Metadata verified | metadata_api |
+| [Real-time optimization with online learning for pressure swing adsorption](https://arxiv.org/abs/2611.30828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation](https://arxiv.org/abs/2609.14878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconceptualizing Digital Vulnerability as Pedagogical Experience: Evidence from Teachers Aged 50 and Above](https://doi.org/10.53694/bited.2053480) | 2026 | Bilgi ve İletişim Teknolojileri Dergisi | — | — | Metadata verified | metadata_api |
+| [Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing](https://arxiv.org/abs/2612.16487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RegionFence: Adaptive Concurrency Control for Blockchain Parallel Transaction Execution](https://arxiv.org/abs/2611.02164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regret Analysis of Sleeping Competing Bandits](https://arxiv.org/abs/2603.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Bounds for Competitive Resource Allocation with Endogenous Costs](https://arxiv.org/abs/2603.18999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret-Driven Portfolios: LLM-Guided Smart Clustering for Optimal Allocation](https://arxiv.org/abs/2601.17021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Guarantees for Model-Free Cooperative Filtering under Asynchronous Observations](https://arxiv.org/abs/2603.05661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +91,7 @@
 | [Small Lifters Suffice: Virtual Cameras and Online Learning for Cross-Dataset 3D Human Pose Lifting](https://arxiv.org/abs/2612.08494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMOCS: A Streaming Framework for Simplified Deployment, Monitoring, and Optimization of ML Systems in Production](https://arxiv.org/abs/2607.02731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smoothed Online Learning with Strongly Convex Losses](https://arxiv.org/abs/2612.24094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SOAR: Smooth Online Activation Routing for Stable Neural Learning from Evolving Streams](https://doi.org/10.17613/nzztb-q4520) | 2026 | Unknown | — | — | Metadata verified | — |
 | [SOLAR: A State-Driven Online Learning Rate Scheduler for LLM Pretraining](https://arxiv.org/abs/2609.34681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solver-Free and Cost-Aware Online Scheduling of AI Data Center Tasks](https://arxiv.org/abs/2611.22239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving Sparse SDPs in Sublinear Time: A Classical Algorithm Inspired by the Quantum OR Lemma](https://arxiv.org/abs/2609.40302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -103,6 +118,7 @@
 | [Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics](https://arxiv.org/abs/2610.13142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Dependent Regret and Constraint Violation Bounds for Online Convex Optimization with Time-Varying Constraints](https://arxiv.org/abs/2603.14319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Reinforcement Learning for Bayesian Persuasion : Application to Intelligent Interactive Driving](https://arxiv.org/abs/2607.13576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Student Engagement in Synchronous Online EFL Classes in Indonesia: A Retrospective Cross-Sectional Study](https://doi.org/10.32505/jades.v7i2.14665) | 2026 | JADEs Journal of Academia in English Education | — | — | Metadata verified | metadata_api |
 | [Students’ Perceptions on the Use of Digital Learning Platforms in Developing 21st-Century Skills: A Systematic Literature Review](https://doi.org/10.33687/ijef.003.05.00198) | 2026 | International Journal of Education Foundations | — | — | Metadata verified | metadata_api |
 | [Submodular Policy Learning for Distributed Task Allocation in Open Multi-Agent Systems](https://arxiv.org/abs/2608.14390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Swap Regret Minimization Through Response-Based Approachability](https://arxiv.org/abs/2602.06264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [VLMs are Good Teachers for Video Reasoning via Adaptive Test-Time Optimization](https://arxiv.org/abs/2606.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT](https://arxiv.org/abs/2606.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Distributionally Robust Online Learning](https://arxiv.org/abs/2602.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WaveLander: A Generalizable Hierarchical Control Framework for UAV Landing on Wave-Disturbed Platforms via Reinforcement Learning](https://arxiv.org/abs/2607.01281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Web-Enabled Adaptive AI Systems for Individualized Music Aesthetic Teaching](https://doi.org/10.4018/ijwltt.430435) | 2026 | International Journal of Web-Based Learning and Teaching Technologies | — | — | Metadata verified | metadata_api |
-| [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](https://arxiv.org/abs/2612.24386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Does a Reference Distribution Buy in Smoothed Online Learning?](https://doi.org/10.5281/zenodo.25130867) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [What Does It Take For A Generalist Robot Policy To Adapt Using Minimal Data?](https://arxiv.org/abs/2608.11363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Don&#x27;t You Understand? Using Large Language Models to Identify and Characterize Student Misconceptions About Challenging Topics](https://doi.org/10.1007/s10639-026-13902-8) | 2026 | Education and Information Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [What you reward is what you learn: Comparing rewards for online speech policy optimization in public HRI](https://doi.org/10.1145/3757279.3785589) | 2026 | Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [When AI Agents Meet MEV: Cross-Chain Arbitrage in the Agentic Economy](https://arxiv.org/abs/2609.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Attention Guardrails Become Barriers to Learning: Towards the Tipping Point](https://arxiv.org/abs/2609.39023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Classic Cache Policies Fail: Learning-Augmented Replacement for Semantic Retrieval Buffers](https://arxiv.org/abs/2607.00394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does It Become Cheating? Exploring the Roles of Self-Efficacy and the Impostor Phenomenon in Computing Students&#x27; Perceptions of Academic Dishonesty](https://arxiv.org/abs/2610.05579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning](https://doi.org/10.15607/rss.2026.xxii.153) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [When More Reveals No More: Keeping More Data Does Not Necessarily Answer More Educational Questions](https://arxiv.org/abs/2612.32787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Offline Evaluation Misleads: A Diagnostic Protocol for Reward and Policy Selection in Delayed-Feedback Contextual Bandits](https://arxiv.org/abs/2608.11560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Objects Stay? Learning Hierarchical Persistence Beliefs for Lifelong Open-Vocabulary Object Maps](https://arxiv.org/abs/2611.07662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Width, Memory, and Delay: A Resource Accounting for the Limits of Flat Multi-Agent Systems](https://arxiv.org/abs/2608.00028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

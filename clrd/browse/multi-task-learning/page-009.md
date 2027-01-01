@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-task learning for molecular electronic structure approaching coupled-cluster accuracy](https://arxiv.org/abs/2405.12229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Learning for Real-time Autonomous Driving Leveraging Task-adaptive Attention Generator](https://arxiv.org/abs/2403.03468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Routing Problem with Cross-Problem Zero-Shot Generalization](https://arxiv.org/abs/2402.16891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Learning in Minimally Invasive Surgical Vision: A Review](https://doi.org/10.1016/j.media.2025.103480) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning of Active Fault-Tolerant Controller for Leg Failures in Quadruped robots](https://arxiv.org/abs/2402.08996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning Using Uncertainty to Weigh Losses for Heterogeneous Face Attribute Estimation](https://arxiv.org/abs/2403.00561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective](https://arxiv.org/abs/2211.13723) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Combining Modular Skills in Multitask Learning](https://arxiv.org/abs/2202.13914) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composite Learning for Robust and Effective Dense Predictions](https://arxiv.org/abs/2210.07239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In Defense of the Unitary Scalarization for Deep Multi-Task Learning](https://arxiv.org/abs/2201.04122) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [InvPT: Inverted Pyramid Multi-task Transformer for Dense Scene Understanding](https://arxiv.org/abs/2203.07997) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

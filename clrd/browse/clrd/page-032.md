@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Classifier-Free Incremental Learning Framework for Scalable Medical Image Segmentation](https://arxiv.org/abs/2405.16328) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption](https://doi.org/10.1109/icps59941.2024.10639989) | 2024 | IEEE 7th International Conference on Industrial Cyber-Physical Systems (ICPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Continued Pretrained LLM Approach for Automatic Medical Note Generation](https://arxiv.org/abs/2403.09057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Contrastive Symmetric Forward-Forward Algorithm (SFFA) for Continual Learning Tasks](https://arxiv.org/abs/2409.07387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Acquiring Linguistic Knowledge from Multimodal Input](https://arxiv.org/abs/2402.17936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Continual Deep Reinforcement Learning for Decentralized Satellite Routing](https://arxiv.org/abs/2405.12308) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Dialogue State Tracking via Reason-of-Select Distillation](https://arxiv.org/abs/2408.09846) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Diffusion: Continual Customization of Text-to-Image Diffusion with C-LoRA](https://arxiv.org/abs/2304.06027) | 2024 | TMLR | — | — | Metadata verified | curated_label |
+| [Continual Distillation Learning for Rehearsal-Free Class-Incremental Learning via Decoupled Prompting](https://arxiv.org/abs/2407.13911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Domain Adversarial Adaptation via Double-Head Discriminators](https://arxiv.org/abs/2402.03588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

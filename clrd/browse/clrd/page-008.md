@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Preservation of the Global Knowledge by Not-True Distillation in Federated Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/fadec8f2e65f181d777507d1df69b92f-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks](https://doi.org/10.1145/3534678.3539169) | 2022 | KDD | — | A&#42; | Metadata verified | metadata_api |
 | [Probabilistic Bilevel Coreset Selection](https://proceedings.mlr.press/v162/zhou22h.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Probing representation forgetting in supervised and unsupervised continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Davari_Probing_Representation_Forgetting_in_Supervised_and_Unsupervised_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Proving Theorems using Incremental Learning and Hindsight Experience Replay](https://proceedings.mlr.press/v162/aygun22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +202,5 @@
 | [Continual Learning of Control Primitives: Skill Discovery via Reset-Games](https://proceedings.neurips.cc/paper_files/paper/2020/hash/3472ab80b6dff70c54758fd6dfc800c2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with extended kronecker-factored approximate curvature](https://arxiv.org/abs/2004.07507) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Model-Based Reinforcement Learning with Hypernetworks](https://arxiv.org/abs/2009.11997) | 2020 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://doi.org/10.18653/v1/2020.acl-main.573) | 2020 | ACL | A | A&#42; | Metadata verified | metadata_api |
+| [Continuous Adaptation for Interactive Object Segmentation by Learning from Corrections](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2599_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

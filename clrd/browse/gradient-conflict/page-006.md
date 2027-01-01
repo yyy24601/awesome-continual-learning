@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatiotemporal Continual Federated Learning for Agentic Multi-UAV Edge Networks: Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2601.21861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatiotemporal Robustness of Temporal Logic Tasks using Multi-Objective Reasoning](https://arxiv.org/abs/2603.29868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Gradient Surgery for Domain-Generalizable Dataset Distillation](https://arxiv.org/abs/2605.18836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer](https://arxiv.org/abs/2611.14929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sphere-WM: Curved World Models with Riemannian Latent Planning and Zero-Gradient Surgery for Action-JEPAs](https://doi.org/10.5281/zenodo.25522652) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [CloneShield: A Framework for Universal Perturbation Against Zero-Shot Voice Cloning](https://arxiv.org/abs/2505.19119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoEvo: Co-Evolution of Programs and Test Cases to Enhance Code Generation](https://arxiv.org/abs/2502.10802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Charging Optimization for Wireless Rechargeable Sensor Networks via Heterogeneous Mobile Chargers](https://doi.org/10.1109/jiot.2026.3696627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Expert LLMs Guided Multi-Objective Molecular Optimization](https://arxiv.org/abs/2503.03503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Multi-LoRA Experts with Achievement-based Multi-Tasks Loss for Unified Multimodal Information Extraction](https://arxiv.org/abs/2505.06303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

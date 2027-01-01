@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pruning and Distilling Mixture-of-Experts into Dense Language Models](https://arxiv.org/abs/2605.28207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QERNEL: a Scalable Large Electron Model](https://arxiv.org/abs/2604.26018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QMoP: Query Guided Mixture-of-Projector for Efficient Visual Token Compression](https://arxiv.org/abs/2603.21232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quadruped Agile Locomotion: Sparsely Gated Mixture of Experts with Visual Input](https://arxiv.org/abs/2604.19344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QUADS: Stabilizing NVFP4 Reinforcement Learning for MoE via QUantization-error Alignment across Dual Sides](https://arxiv.org/abs/2607.15810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quality-Constrained Routing over a Fixed Pool of Quantized Mixture-of-Experts Instances](https://arxiv.org/abs/2609.12550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuaMoE-DRF: Proactive Beam and Rate Adaptation via Multimodal Dynamic Radio Map Forecasting in ISAC Networks](https://arxiv.org/abs/2607.00974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying the Necessity of Chain of Thought through Opaque Serial Depth](https://arxiv.org/abs/2603.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum fate of the Choptuik naked singularity](https://doi.org/10.1103/75b7-wjrq) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control](https://arxiv.org/abs/2612.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuantWise v3: Activation Polarity Asymmetry, Non-256 Block Constraints, and Closed-Form Squared-ReLU GPTQ in Standard GGUF](https://doi.org/10.5281/zenodo.25645039) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -29,6 +38,7 @@
 | [RAPTOR: Role-Aware Private Training for Mixture-of-Experts](https://arxiv.org/abs/2609.05770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RARE: Decoupling Representation Steering from Expert Routing in Mixture-of-Experts Language Models](https://arxiv.org/abs/2608.21236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RASP-Tuner: Retrieval-Augmented Soft Prompts for Context-Aware Black-Box Optimization in Non-Stationary Environments](https://arxiv.org/abs/2604.18026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rate Regions of Concurrent Collective Communication on Torus Networks](https://doi.org/10.5281/zenodo.25778938) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [RAVEN: A Regime-Aware Variable-context Expert Network for Financial Time Series Forecasting](https://arxiv.org/abs/2606.24062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RD-ViT: Recurrent-Depth Vision Transformer for Semantic Segmentation with Reduced Data Dependence Extending the Recurrent-Depth Transformer Architecture to Dense Prediction](https://arxiv.org/abs/2605.03999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Read the Trace, Steer the Path: Trajectory-Aware Reinforcement Learning for Diffusion Language Models](https://arxiv.org/abs/2606.04396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,6 +86,7 @@
 | [REVEAL: Reference-Grounded Reasoning for Multimodal Manipulation Detection](https://arxiv.org/abs/2605.28459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reversible Foundations: Training a 120B Sparse MoE through State-Preserving Scaling](https://arxiv.org/abs/2606.07404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Incremental Stochastic Majorization-Minimization Algorithms with Applications to Mixture of Experts](https://arxiv.org/abs/2601.19811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REXTER: Return-guided and multi-expert sequence modeling for offline reinforcement learning](https://doi.org/10.26599/tst.2026.9010117) | 2026 | Tsinghua Science &amp; Technology | — | — | Metadata verified | metadata_api |
 | [RFPrompt: Prompt-Based Expert Adaptation of the Large Wireless Model for Modulation Classification](https://arxiv.org/abs/2605.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RGS–PSU–PRISM–Q6–QLG Unified monograph: laws, theorems, bibliography and open problems](https://doi.org/10.5281/zenodo.24874185) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Risk-Aware Decision-Making for Autonomous Overtaking: A World Model-Based Mixture-of-Experts Framework](https://arxiv.org/abs/2609.00385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](https://arxiv.org/abs/2612.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shape Mutating Expert Compression:LorExperts and BTExperts](https://arxiv.org/abs/2608.07814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models](https://arxiv.org/abs/2612.33897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Share First, Route What Remains: A Unified Framework for Token-Adaptive MoE Computation](https://arxiv.org/abs/2608.10392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models](https://arxiv.org/abs/2612.43735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Shifted asymmetric Laplace mixtures of experts](https://arxiv.org/abs/2605.02012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shift-MoE-Based DJSCC for CSI Feedback in Multi-User Pinching-Antenna Systems](https://arxiv.org/abs/2607.04795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling](https://arxiv.org/abs/2612.29763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts](https://doi.org/10.3390/en19246021) | 2026 | Energies | — | — | Metadata verified | metadata_api |
-| [Shrink Experts, Share the Batch: Training-Free Width Pruning and Weighted Batch Free-Ride Routing for Looped and Standard MoEs](https://doi.org/10.83249/41bm-wd66) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
-| [Sieve: Dynamic Expert-Aware PIM Acceleration for Evolving Mixture-of-Experts Models](https://arxiv.org/abs/2605.11277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sieve-Gravity and the Regime-Flip Theorem: 40+ Tok/s 397B MoE Inference on Consumer Hardware](https://doi.org/10.83249/ktqw-mm96) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
-| [SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2607.20511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signal Chemistry as a Proposed Foundational Framework: Chemical Information, Stochastic Kinetics, and Falsifiable Design Principles for Molecular Signalling](https://doi.org/10.26434/chemrxiv.15015174/v1) | 2026 | ChemRxiv | — | — | Metadata verified | metadata_api |

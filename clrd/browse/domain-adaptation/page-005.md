@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition](https://arxiv.org/abs/2610.11317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DKnown-Jev: Fine-Tuning and Evaluation of a JEV-Style Model for Tasks Involving Normative Knowledge](https://arxiv.org/abs/2610.24358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis](https://arxiv.org/abs/2603.01433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does Source-Free Time-Series Adaptation Really Require Updating the Encoder?](https://arxiv.org/abs/2606.23120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Generalization Claims Match Their Tests? An Audit of Population Shift, Leakage, and Evidence in Machine Learning, with Nonverbal Depression Detection as a Case Study](https://doi.org/10.17605/osf.io/2ve6z) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [DomAgent: Leveraging Knowledge Graphs and Case-Based Reasoning for Domain-Specific Code Generation](https://arxiv.org/abs/2603.21430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptable Reinforcement Learning for Code Generation with Dense Rewards](https://arxiv.org/abs/2605.21180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation against Background Sculpting in Anomaly Detection at the LHC](https://arxiv.org/abs/2609.17659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,6 +109,7 @@
 | [Enhancing Retrieval-Augmented Generation with Entity Linking for Educational Platforms](https://doi.org/10.3390/bdcc10040120) | 2026 | Big Data and Cognitive Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ensemble Detectors with Domain-Adaptive Post-Processing for Sim2Real Roadside LiDAR Object Detection](https://arxiv.org/abs/2612.10497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Projection Alignment: Estimating, Explaining, and Improving Model Performance Under Distribution Shift](https://arxiv.org/abs/2605.31250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Environmental Stress and Plant Disease in Arid Central Asian Agriculture: A Multi-Scale Analysis Using Remote Sensing Indices and Lightweight Convolutional Neural Network Classification](https://doi.org/10.65161/recqcwt2rw52b6zcq) | 2026 | Oxford Journal of Student Scholarship | — | — | Metadata verified | metadata_api |
 | [Environment-Conditioned Diffusion Meta-Learning for Data-Efficient WiFi Localization](https://arxiv.org/abs/2605.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epilepsy domain adapted large language models enhance epileptogenic zone prediction from seizure semiology](https://doi.org/10.1038/s43856-026-01883-1) | 2026 | Communications Medicine | — | — | Metadata verified | metadata_api |
 | [EQ-5D Classification Using Biomedical Entity-Enriched Pre-trained Language Models and Multiple Instance Learning](https://doi.org/10.1109/sami68106.2026.11420295) | 2026 | IEEE 24th World Symposium on Applied Machine Intelligence and Informatics (SAMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -115,6 +124,7 @@
 | [Evidence-Based Text-Conditioned 3D CT Synthesis for Ovarian Cancer](https://arxiv.org/abs/2606.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer](https://arxiv.org/abs/2602.20985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experiment-free disruption prediction for new devices enabled by synthetic diagnostic data augmentation](https://doi.org/10.1088/1361-6587/aea7d3) | 2026 | Plasma Physics and Controlled Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Explainable Artificial Intelligence for Astronomical Data Analysis: Methods, Benchmarks, and Open Challenges](https://doi.org/10.3390/app0004670458) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Explainable Cross-Domain GPS Spoofing Detection in UAVs: A Comparative Study of Transfer Learning and DeepCORAL with Grad-CAM](https://doi.org/10.21203/rs.3.rs-11860497/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Explainable Deep Learning for Automated ECG Screening: Internal and External Validation](https://doi.org/10.63841/iue34647) | 2026 | Academic Journal of International University of Erbil | — | — | Metadata verified | metadata_api |
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,6 +138,7 @@
 | [Fast Generative Grasping via Lie Group-Constrained MeanFlow](https://arxiv.org/abs/2608.26076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Gradient-Based Approximation of Continuous Dynamic Time Warping](https://arxiv.org/abs/2610.13129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes](https://arxiv.org/abs/2603.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Multimodal Learning for Privacy Preserving Collaborative Plant Disease Diagnosis](https://doi.org/10.67512/jcseam.v1.i4.3) | 2026 | Journal of Computer Science, Engineering &amp; Applied Mathematics | — | — | Metadata verified | metadata_api |
 | [Federated Reasoning Distillation Framework with Model Learnability-Aware Data Allocation](https://arxiv.org/abs/2602.18749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedLLM: A Privacy-Preserving Federated Large Language Model for Explainable Traffic Flow Prediction](https://doi.org/10.1016/j.iswa.2026.200758) | 2026 | Intelligent Systems with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few Seeds Are Not Enough: Prompt Expansion for Speculative Drafter Adaptation](https://arxiv.org/abs/2612.46107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -168,11 +179,13 @@
 | [Fréchet-GAP: Extreme Partial Domain Adaptation for Fault Diagnosis with Healthy-Only Target Data](https://doi.org/10.3390/make8120452) | 2026 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | metadata_api |
 | [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening](https://arxiv.org/abs/2608.04766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAIN: Multiplicative Modulation for Domain Adaptation](https://arxiv.org/abs/2604.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gated Loss Evidence Aggregation for Reference-Based Membership Inference](https://doi.org/10.5281/zenodo.25818647) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Generalizable Attentive Deep Learning Framework for Childhood Obesity Prediction in Urbanized Arid Regions](https://journals.sujps.com/index.php/sj/article/view/595) | 2026 | Sumer Journal for Pure Science | — | — | Metadata verified | metadata_api |
 | [Generating Data-Driven Reasoning Rubrics for Domain-Adaptive Reward Modeling](https://arxiv.org/abs/2602.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generation of Heterogeneous PET Images from Uniform Organ Activity Maps Using a Pretrained Domain-Adapted Diffusion Model](https://arxiv.org/abs/2605.20267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence for reliable mechanistic reasoning for corrosion](https://arxiv.org/abs/2609.00099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Augmentation of Imbalanced Flight Records for Flight Diversion Prediction: A Multi-objective Optimisation Framework](https://doi.org/10.1016/j.ast.2026.113224) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Genetic Simulated Annealing Algorithm for Training DFARNet-YOLO for Joint Image Desnowing and Object Detection](https://doi.org/10.21203/rs.3.rs-12242867/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [GenSyn10: A Multi-Generative AI Dataset For Benchmarking Image Classification](https://arxiv.org/abs/2607.16283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Domain Adaptation via Optimal Transport for Linear Regression in R^2](https://arxiv.org/abs/2606.14023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry Beats Estimated Depth: RGB-Only Multi-Camera 3D Tracking under Sim2Real](https://arxiv.org/abs/2608.07579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Grounded-WaterRS: Mismatched-Task Post-Training for Water Body Segmentation in Remote Sensing Imagery](https://doi.org/10.3390/jmse14242436) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Haiku to Opus in Just 10 bits: LLMs Unlock Large Compression Gains](https://arxiv.org/abs/2604.02343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hallucinations and Truth: A Comprehensive Accuracy Evaluation of RAG, LoRA and DoRA](https://doi.org/10.1109/flics70075.2026.11621926) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HaloFlow II: Robust Galaxy Halo Mass Inference with Domain Adaptation](https://arxiv.org/abs/2603.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Halo Mass Prediction Across Multi-Scale Cosmological Simulations with Domain-Adaptive GNNs](https://arxiv.org/abs/2612.21029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HankelKANet: Lightweight Path Loss Estimation via Physics-Inspired Hankel Convolution](https://arxiv.org/abs/2610.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?](https://arxiv.org/abs/2612.33451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harrison.Rad 1.5 Technical Report: A radiology foundation model that can draft reports from images, priors and clinical context](https://arxiv.org/abs/2607.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HazeSpikeMamba: Coupling Spiking-Inspired and State-Space Features for Self-Supervised Real-World Dehazing](https://arxiv.org/abs/2608.06886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift](https://arxiv.org/abs/2612.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HeRDA: Healthy-Reference Domain Adaptation for Plant Disease Diagnosis](https://arxiv.org/abs/2612.01158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Model Fusion for Privacy-Aware Multi-Camera Surveillance via Synthetic Domain Adaptation](https://doi.org/10.1016/j.inffus.2026.104413) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

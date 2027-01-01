@@ -4,8 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Score Filter Enhanced Data Assimilation Framework for Data-Driven Dynamical Systems](https://doi.org/10.1002/num.70138) | 2026 | Numerical Methods for Partial Differential Equations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A shared deep-learning representation towards a general-purpose hydrologic model](https://doi.org/10.22541/essoar.15014143/v1) | 2026 | ESS Open Archive | — | — | Metadata verified | metadata_api |
+| [Ask, Solve, Generate: Self-Evolving Unified Multimodal Understanding and Generation via Self-Consistency Rewards](https://arxiv.org/abs/2606.27376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](https://arxiv.org/abs/2612.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing Reliability of Symbol Detection in Concept Bottleneck Models](https://arxiv.org/abs/2606.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Statistical Market-Design Framework for Academic Job Markets](https://arxiv.org/abs/2604.14230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A statistical measure of trust in generative AI](https://arxiv.org/abs/2611.30286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Step Forward Towards Trustworthy Risk-Aware Facial Retrieval (RA-FR)](https://arxiv.org/abs/2607.16279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Hallucination Detection and Mitigation in Large Language Models](https://seriesofconference.com/index.php/SCJ/article/view/817) | 2026 | CPS Digital Library - Series of Conferences | — | — | Metadata verified | metadata_api |
 | [Asymmetric Paired-Annotation Learning for Multi-Structure ULF Pediatric Brain MRI Segmentation](https://arxiv.org/abs/2609.02210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic length of conformal prediction intervals under different tail allocations](https://arxiv.org/abs/2604.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic Risk Calibration for Selective Question Answering](https://arxiv.org/abs/2608.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,6 +64,7 @@
 | [Bayesian Generalized Network Autoregressive Model with Structured Shrinkage and Persistence Priors](https://arxiv.org/abs/2609.07257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models](https://arxiv.org/abs/2612.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning](https://arxiv.org/abs/2612.18115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Inference Algorithm for Medical Risk Prediction in Healthcare Analytics for Network Security Systems](https://doi.org/10.58346/jowua.2026.i4.118) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions](https://doi.org/10.1016/j.physletb.2026.141168) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian inference for ordinary differential equations models with heteroscedastic measurement error](https://arxiv.org/abs/2603.21549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Interpolating Neural Network (B-INN): a scalable and reliable Bayesian model for large-scale physical systems](https://arxiv.org/abs/2601.22860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +121,7 @@
 | [Bias Detection and Rotation-Robustness Mitigation in Vision-Language Models and Generative Image Models](https://arxiv.org/abs/2601.08860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biased Dreams: Limitations to Epistemic Uncertainty Quantification in Latent Dynamics Models](https://arxiv.org/abs/2604.25416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bibliometric Analysis of Artificial Intelligence Research in Dental Age Estimation](https://doi.org/10.36287/setsci.27.3.012) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Bi Directional Feedback Fusion for Activity Aware Forecasting of Indoor CO2 and PM2.5](https://arxiv.org/abs/2603.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Agreement for Efficient Unsupervised Confidence Calibration of Reasoning LLMs](https://arxiv.org/abs/2604.19444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models](https://arxiv.org/abs/2611.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation](https://arxiv.org/abs/2603.09418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CINDI: Conditional Imputation and Noisy Data Integrity with Flows in Power Grid Data](https://arxiv.org/abs/2603.11745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CiPAL: Scaling Probabilistic Learning Under Algebraic Constraints](https://arxiv.org/abs/2611.37861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ClaHF: A Human Feedback-inspired Reinforcement Learning Framework for Improving Classification Tasks](https://arxiv.org/abs/2605.17458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLAIM: Leading Open-domain Active Clarification of Large Language Models with Uncertainty Measurement](https://arxiv.org/abs/2608.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models](https://arxiv.org/abs/2608.22483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks](https://arxiv.org/abs/2612.17805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLARE: Classification-based Regression for Electron Temperature Prediction](https://doi.org/10.23919/nrsm68586.2026.11551034) | 2026 | United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Class Adaptive Conformal Training](https://arxiv.org/abs/2601.09522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance](https://arxiv.org/abs/2611.25342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Class-Conditional (Mondrian) vs. Marginal Split Conformal Prediction on Severely Imbalanced OpenML Benchmarks](https://doi.org/10.5281/zenodo.25288884) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Classification-Powered Conformal Inference for Zero-inflated Outcomes](https://arxiv.org/abs/2605.04219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

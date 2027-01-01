@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TIB: Sample-wise Tempered Information Bottleneck for Multimodal Attribution beyond Alignment Assumption](https://arxiv.org/abs/2611.12997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-TK: A Multi-Offset Temporal Interaction Framework Combining Transformer and Kolmogorov-Arnold Networks for Time Series Forecasting](https://arxiv.org/abs/2602.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TOIB: Task-Oriented Orthogonalised Information Bottleneck for Distributed Semantic Communication](https://doi.org/10.1109/pimrc69400.2026.11711927) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ToLL: Topological Layout Learning with Asymmetric Cross-View Structural Distillation for 3D Scene Graph Generation Pretraining](https://arxiv.org/abs/2603.28178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks](https://doi.org/10.1109/icc59461.2026.11587786) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards A Unified Information Bottleneck Framework for Time Series Explanations](https://arxiv.org/abs/2608.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,7 +99,7 @@
 | [Dream to Chat: Model-based Reinforcement Learning on Dialogues with User Belief Modeling](https://arxiv.org/abs/2508.16876) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRKF: Decoupled Representations with Knowledge Fusion for Multimodal Emotion Recognition](https://doi.org/10.1145/3746027.3754758) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DSDNet: Raw Domain Demoiréing via Dual Color-Space Synergy](https://arxiv.org/abs/2504.15756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Bandwidth Allocation for Hybrid Event-RGB Transmission](https://arxiv.org/abs/2506.20222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Bandwidth Allocation for Hybrid Event-RGB Transmission](https://doi.org/10.1109/tccn.2026.3766168) | 2025 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | metadata_api |
 | [Efficient Tuning of Large Language Models for Knowledge-Grounded Dialogue Generation](https://doi.org/10.1162/tacl.a.17) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embodied Referring Expression Comprehension in Human-Robot Interaction](https://arxiv.org/abs/2512.06558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Hierarchical Structure in Large Language Models: An Information-Theoretic Framework for Multi-Scale Representation](https://arxiv.org/abs/2505.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Revisiting LLM Reasoning via Information Bottleneck](https://arxiv.org/abs/2507.18391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Multivariate Time Series Forecasting with Missing Values](https://arxiv.org/abs/2509.23494) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robot Data Curation with Mutual Information Estimators](https://arxiv.org/abs/2502.08623) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Event-Triggered Integrated Communication and Control with Graph Information Bottleneck Optimization](https://arxiv.org/abs/2502.09846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multidimensional Graph Neural Networks for Signal Processing in Wireless Communications with Edge-Graph Information Bottleneck](https://arxiv.org/abs/2502.10869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multimodal Sentiment Analysis via Double Information Bottleneck](https://arxiv.org/abs/2511.01444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multimodal Survival Prediction with the Latent Differentiation Conditional Variational AutoEncoder](https://arxiv.org/abs/2503.09496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

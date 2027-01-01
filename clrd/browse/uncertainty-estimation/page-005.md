@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Credible long-term degradation prediction for proton exchange membrane fuel cell: A physics-informed neural network with conformal prediction approach](https://doi.org/10.1016/j.ress.2026.112945) | 2026 | Reliability Engineering &amp;amp; System Safety | — | — | Metadata verified | metadata_api |
+| [CREDO: Epistemic-Aware Conformalized Credal Envelopes for Regression](https://arxiv.org/abs/2603.06826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Criminal Justice Risk Assessments with Unreliable Class Assignments](https://arxiv.org/abs/2609.22718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRISP: Skeleton-Aware Conformal Regions for Reliable Human Motion Prediction](https://arxiv.org/abs/2611.41122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Attentive Bayesian Low-Rank Adaptation for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design](https://arxiv.org/abs/2612.41079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting](https://arxiv.org/abs/2603.08907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-plant transferability and predictive uncertainty of effluent-quality models at unseen wastewater treatment plants: Data and analysis code](https://doi.org/10.5281/zenodo.25621920) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Cross-validated machine learning prediction of local R454B condensation heat transfer in an industrial plate heat exchanger](https://doi.org/10.1038/s41598-026-84669-8) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [Cross-View Predictive Uncertainty Alignment for Bird&#x27;s-Eye-View Segmentation from Multi-Camera Images](https://arxiv.org/abs/2612.08529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRPS-Optimal Binning for Univariate Conformal Regression](https://arxiv.org/abs/2603.22000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRUISE: Vision-Language Model-Guided Uncertainty-Aware Cross-Modal Sensor Fusion for Robust Autonomous Driving](https://arxiv.org/abs/2608.09202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-STAR: calibrated spatio-temporal forecasting of heat-related illness linked to risk-averse resource allocation (code and data)](https://doi.org/10.5281/zenodo.25263235) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,6 +49,7 @@
 | [Decoding Phenotypes: A Framework for Fusing Genomic Language Models and Neuroimaging](https://arxiv.org/abs/2608.08926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding the Micromagnetic Hamiltonian from Magnetic Fingerprints](https://arxiv.org/abs/2607.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposition of predictive uncertainty in a Bayesian convolutional network for out-of-distribution detection](https://doi.org/10.17586/2226-1494-2026-26-6-1207-1215) | 2026 | Scientific and technical journal of information technologies, mechanics and optics | — | — | Metadata verified | metadata_api |
+| [Decoupled data uncertainty: enhancing cross-entropy loss for robust classification on imperfect training data](https://doi.org/10.1007/s40747-026-02593-w) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Deep Evidential Regression for Sparse Forest Height Estimation from Multimodal Satellite Imagery](https://arxiv.org/abs/2608.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning and Conformal Prediction for Uncertainty-Aware Solar Irradiance Forecasting in Rural Microgrids in Limpopo Province](https://arxiv.org/abs/2612.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Based Metamodeling of Nonlinear Stochastic Dynamic Systems under Parametric and Predictive Uncertainty](https://doi.org/10.1016/j.engstruct.2026.123540) | 2026 | Engineering Structures | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -53,6 +65,7 @@
 | [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning](https://arxiv.org/abs/2602.01477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deployment-Oriented Uncertainty Quantification Should be Designed Around the Human-AI-UQ Interaction and its Downstream Consequences](https://arxiv.org/abs/2612.18563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-localized blocking and physics-guided stochastic deep priors for 3D gravity inversion and uncertainty quantification](https://doi.org/10.1190/image2026-4523877.1) | 2026 | Second International Meeting for Applied Geoscience &amp; Energy | — | — | Metadata verified | metadata_api |
 | [Depth-Only Open-Vocabulary 3D Semantic Segmentation For Privacy-Preserving Robotic Applications](https://arxiv.org/abs/2607.00978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Solutions to Geophysical Inverse Problems by Changing Variables](https://arxiv.org/abs/2604.26937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Trustworthy AI-Based Diagnostic Systems for Electrical Machines: A Critical Review from Fault Observability to Maintenance Decisions](https://doi.org/10.3390/designs0004792069) | 2026 | Designs | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [Epidemic Transformations and Default-Response Transformation: Theoretical Framework and Preregistered Experimental Protocol](https://doi.org/10.17605/osf.io/cfqyz) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Epistemic Filtering and Collective Hallucination: A Jury Theorem for Confidence-Calibrated Agents](https://arxiv.org/abs/2602.22413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Reliability of Large Language Models in Decision Intelligence: Conformal Calibration, Retrieval Grounding, Faithful Attribution and Minority-Class Fidelity under Distributional Shift](https://doi.org/10.14293/pr2199.005032.v1) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Epistemic Uncertainty Is Not the Reducible Kind](https://arxiv.org/abs/2606.12646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Error Aware Distribution Prediction for Lightweight Implicit Neural Representations](https://arxiv.org/abs/2607.10068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Battery Reserve Requirements for Delivery Multirotors Using Mission-Wide Conformal Prediction](https://doi.org/10.3390/en0004781435) | 2026 | Energies | — | — | Metadata verified | metadata_api |
-| [Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count](https://arxiv.org/abs/2612.23455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Uncertainty in Galaxy Morphology Classification](https://arxiv.org/abs/2608.08398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating and Calibrating LLM Confidence on Questions with Multiple Correct Answers](https://arxiv.org/abs/2602.07842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Conformal Reliability of Pathway-Level Transcriptomic Signatures Under Cross-Cohort Shift in Sepsis Mortality Prediction](https://arxiv.org/abs/2607.17405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Epistemic Uncertainty: Beyond OOD Detection and Active Learning](https://arxiv.org/abs/2607.14817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Language-Model Agents for EEG-Based Dementia Diagnosis](https://doi.org/10.21203/rs.3.rs-11996317/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

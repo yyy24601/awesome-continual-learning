@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Event-Triggered Integrated Communication and Control with Graph Information Bottleneck Optimization](https://arxiv.org/abs/2502.09846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multidimensional Graph Neural Networks for Signal Processing in Wireless Communications with Edge-Graph Information Bottleneck](https://arxiv.org/abs/2502.10869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multimodal Sentiment Analysis via Double Information Bottleneck](https://arxiv.org/abs/2511.01444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multimodal Survival Prediction with the Latent Differentiation Conditional Variational AutoEncoder](https://arxiv.org/abs/2503.09496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-modal Task-oriented Communications with Redundancy-aware Representations](https://arxiv.org/abs/2511.08642) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SA$^{2}$GFM: Enhancing Robust Graph Foundation Models with Structure-Aware Semantic Augmentation](https://arxiv.org/abs/2512.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Multi-task Edge Sensing via Task-oriented Joint Information Gathering and Broadcast](https://arxiv.org/abs/2504.11843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [SUMI-IFL: An Information-Theoretic Framework for Image Forgery Localization with Sufficiency and Minimality Constraints](https://arxiv.org/abs/2412.09981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Distribution Shifts in Task-Oriented Communication with Information Bottleneck](https://arxiv.org/abs/2405.09514) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Augmented Cross-View Imputation Network for Partial Multi-View Incomplete Multi-Label Classification](https://arxiv.org/abs/2409.07931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Oriented Communication for Graph Data: A Graph Information Bottleneck Approach](https://arxiv.org/abs/2409.02728) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Oriented Lossy Compression with Data, Perception, and Classification Constraints](https://arxiv.org/abs/2405.04144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TexShape: Information Theoretic Sentence Embedding for Language Models](https://arxiv.org/abs/2402.05132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Causal Information Bottleneck and Optimal Causal Variable Abstractions](https://arxiv.org/abs/2410.00535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning](https://arxiv.org/abs/2512.13380) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unnoticeable Community Deception via Multi-objective Optimization](https://arxiv.org/abs/2509.01438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNO: Unlearning via Orthogonalization in Generative models](https://arxiv.org/abs/2506.04712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Single-Channel Audio Separation with Diffusion Source Priors](https://arxiv.org/abs/2512.07226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [User-centric Vehicle-to-Grid Optimization with an Input Convex Neural Network-based Battery Degradation Model](https://arxiv.org/abs/2505.11047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

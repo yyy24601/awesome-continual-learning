@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Structure-Property Relationship Discovery with Multimodal Machine Learning and Self-Driving Microscopy](https://doi.org/10.1021/acsnano.6c04715) | 2026 | ACS Nano | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Acep$K_{\rm a}$: Thermodynamics-Informed p$K_{\rm a}$ Prediction and Protonation-State Generation in PlayMolecule AI](https://arxiv.org/abs/2604.00841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Challenge-Oriented Enhanced Dense-2-Res-U-Net Framework for 3D Prostate Zonal Segmentation with Rician-Aware Denoising, Multi-Scale Feature Learning, and CBAM-Based Attention Refinement](https://doi.org/10.21203/rs.3.rs-11614396/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Achieving Fine-grained Cross-modal Understanding through Brain-inspired Hierarchical Representation Learning](https://arxiv.org/abs/2601.01339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Closer Look at the Application of Causal Inference in Graph Representation Learning](https://arxiv.org/abs/2604.08890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A CNN-BILSTM MULTISCALE FRAMEWORK FOR EEG-BASED EPILEPTIC SEIZURE IDENTIFICATION](https://doi.org/10.66194/gvncijsv1i2-013) | 2026 | International Journal of Scientia | — | — | Metadata verified | metadata_api |
+| [A Compact xDAWN-Guided Spatio-Temporal Network with Filter-Bank Convolution for P300 Detection](https://arxiv.org/abs/2611.17101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Study of Knowledge Graphs: Theory, Methods, and Domain Applications](https://doi.org/10.1201/9781042049844-79) | 2026 | Global Perspectives on Responsible and Regulated Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [A Cookbook of 3D Vision: Data, Learning Paradigms, and Application](https://arxiv.org/abs/2606.04291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements](https://arxiv.org/abs/2604.28173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ActiveFlowMark: Assessing Tor Anonymity under Active Bandwidth Watermarking](https://arxiv.org/abs/2605.05887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaFCP: Local Neural Functional Representations for Industrial Change Detection](https://arxiv.org/abs/2611.13464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Automotive Aerodynamics Surrogates to New Vehicle Families via Transfer Learning](https://arxiv.org/abs/2605.27968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,6 +155,7 @@
 | [Artificial Intelligence for Weed Detection in Precision Agriculture: A Review from Classical Machine Learning to Foundation Models](https://doi.org/10.3390/agriengineering0004730551) | 2026 | AgriEngineering | — | — | Metadata verified | metadata_api |
 | [ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training](https://arxiv.org/abs/2606.00602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://doi.org/10.1109/tnse.2026.3768557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Secure and Multi-Modal Federated Learning Framework with Blockchain-Enabled Provenance for Mental Health Classification](https://doi.org/10.46460/ijiea.2061364) | 2026 | International Journal of Innovative Engineering Applications | — | — | Metadata verified | metadata_api |
 | [A Single Label is All You Need: Density-based Label Propagation on Vision Transformer Embeddings](https://arxiv.org/abs/2612.30763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spatial Transformer Network-based Attention-Guided Framework for Robust Blind Color Image Watermarking for Handling Geometrical Attack](https://doi.org/10.2991/978-94-6239-891-7_14) | 2026 | Atlantis Highlights in Computer Sciences | — | — | Metadata verified | metadata_api |
@@ -190,17 +204,3 @@
 | [Avoiding Pooled Degeneracy and Modality Leakage in Cross Attentive Asymmetric Representation Learning](https://doi.org/10.5281/zenodo.25757977) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AV-Sim: a fully customizable Audio-Visual Simulator](https://arxiv.org/abs/2612.01479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Weakly Localized Anatomy-Guided Cross-Attention Network for Glaucoma Classification](https://doi.org/10.48084/etasr.20507) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | metadata_api |
-| [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Learning in Language Models and Vision-Language Models](https://arxiv.org/abs/2608.18095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection](https://arxiv.org/abs/2603.21511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balanced Supervoxel Clustering for Large-Scale Urban Meshes](https://doi.org/10.1109/tvcg.2026.3766341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Image Compression and Generation with Bootstrapped Tokenization](https://arxiv.org/abs/2606.05552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates](https://arxiv.org/abs/2603.19718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation](https://arxiv.org/abs/2612.08653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BatMIL: Geometry-Embedding State Space Model for Whole-Slide Image Representation](https://arxiv.org/abs/2605.05164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayes-Sufficient Representations in Supervised Learning](https://arxiv.org/abs/2606.04045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing](https://arxiv.org/abs/2612.23270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BEACON: A Multimodal Dataset for Learning Behavioral Fingerprints from Gameplay Data](https://arxiv.org/abs/2605.10867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

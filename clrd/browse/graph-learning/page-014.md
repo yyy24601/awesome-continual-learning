@@ -100,6 +100,7 @@
 | [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology enhanced multipattern residual graph learning for autism classification from resting state functional MRI](https://doi.org/10.3389/fpsyt.2026.1995700) | 2026 | Frontiers in Psychiatry | — | — | Metadata verified | metadata_api |
+| [Topology-guided graph transfer learning for real-time full-field stress reconstruction of offshore jacket platform](https://doi.org/10.1016/j.oceaneng.2026.130392) | 2026 | Ocean Engineering | — | — | Metadata verified | metadata_api |
 | [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology shortcuts and label-induced evaluation pitfalls in debris-flow corridor graph learning: the Gyirong Port event](https://doi.org/10.5194/egusphere-2026-6436) | 2026 | Unknown | — | — | Metadata verified | — |
 | [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Urban Road Network Graph Datasets for Link Recovery in Ho Chi Minh City, Singapore, and Bangkok](https://doi.org/10.17632/vk59njmdt4) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Using Geometric Deep Learning for the Detection of the Diffuse Supernova Neutrino Background in Water-Cherenkov Detectors](https://arxiv.org/abs/2610.12042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Graph Neural Networks for hadronic clustering and to reduce beam background in the Belle&#126;II electromagnetic calorimeter](https://arxiv.org/abs/2604.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Graph Neural Networks for the segmentation of overlapping objects in high granularity calorimeters](https://arxiv.org/abs/2609.34500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

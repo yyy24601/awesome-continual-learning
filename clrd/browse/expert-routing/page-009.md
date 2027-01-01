@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Modal Time Series Prediction via Mixture of Modulated Experts](https://arxiv.org/abs/2601.21547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Ranking for Live-Streaming: Balancing Fresh and Delayed Signals with Segment-Aware Targeting](https://doi.org/10.1145/3773078.3831867) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Rate Mixture of Experts for Accelerating Liquid Neural Network Training](https://arxiv.org/abs/2606.12240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments](https://arxiv.org/abs/2607.00457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Stage VLM Pipeline for Zero-Shot Traffic Accident Understanding](https://arxiv.org/abs/2605.29325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-State Financial Distress Prediction for Tiered Risk Management: A Global–Local Mixture-of-Experts Framework](https://doi.org/10.3390/systems0004732170) | 2026 | Systems | — | — | Metadata verified | metadata_api |
+| [Multi-Turn Distributed Inference with Mixture of Experts for 6G Edge--Cloud Networks](https://arxiv.org/abs/2607.02522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-type context-aware conversational recommender systems via mixture-of-experts](https://doi.org/10.1016/j.inffus.2025.103638) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections](https://arxiv.org/abs/2611.39929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Muown Implicitly Performs Angular Step-size Decay](https://arxiv.org/abs/2606.23637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,6 +123,7 @@
 | [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://doi.org/10.1145/3830454.3832747) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PathMoE: Interpretable Multimodal Interaction Experts for Pediatric Brain Tumor Classification](https://arxiv.org/abs/2603.01547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pattern Selectivity is Not Task-Causal Structure: A Cross-Architecture Mechanistic Study of Composed-Task Circuits in 1B-Class Language Models](https://arxiv.org/abs/2606.05378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning](https://arxiv.org/abs/2612.49350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2603.24047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving](https://arxiv.org/abs/2612.26609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft](https://arxiv.org/abs/2605.27762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [ProtoMoE: Prototype-guided mixture-of-experts for point cloud completion](https://doi.org/10.1016/j.cag.2026.104810) | 2026 | Computers &amp;amp; Graphics | — | — | Metadata verified | metadata_api |
 | [Prototype-guided dynamic mixture-of-experts network for partially labeled multi-organ segmentation](https://doi.org/10.1016/j.inffus.2026.105072) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Prune, Don&#x27;t Merge: Expert Compression of Mixture-of-Experts LLMs on Multilingual Production Tasks](https://doi.org/10.3390/info17121260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pruning and Distilling Mixture-of-Experts into Dense Language Models](https://arxiv.org/abs/2605.28207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QERNEL: a Scalable Large Electron Model](https://arxiv.org/abs/2604.26018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QMoP: Query Guided Mixture-of-Projector for Efficient Visual Token Compression](https://arxiv.org/abs/2603.21232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quadruped Agile Locomotion: Sparsely Gated Mixture of Experts with Visual Input](https://arxiv.org/abs/2604.19344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QUADS: Stabilizing NVFP4 Reinforcement Learning for MoE via QUantization-error Alignment across Dual Sides](https://arxiv.org/abs/2607.15810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quality-Constrained Routing over a Fixed Pool of Quantized Mixture-of-Experts Instances](https://arxiv.org/abs/2609.12550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuaMoE-DRF: Proactive Beam and Rate Adaptation via Multimodal Dynamic Radio Map Forecasting in ISAC Networks](https://arxiv.org/abs/2607.00974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying the Necessity of Chain of Thought through Opaque Serial Depth](https://arxiv.org/abs/2603.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

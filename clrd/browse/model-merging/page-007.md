@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disentangling Task Interference within Neurons: Model Merging in Alignment with Neuronal Mechanisms](https://arxiv.org/abs/2503.05320) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Divide, Optimize, Merge: Scalable Fine-Grained Generative Optimization for LLM Agents](https://aclanthology.org/2025.findings-emnlp.1034/) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Dynamic Model Merging with Mixture of Weights](https://ieeexplore.ieee.org/abstract/document/10900479/) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Effective and ParameterEfficient Reusing Fine-Tuned Models](https://openreview.net/pdf?id=13D1zn0mpd) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Efficient Model Editing with Task Vector Bases: A Theoretical Framework and Scalable Approach](https://arxiv.org/abs/2502.01015) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

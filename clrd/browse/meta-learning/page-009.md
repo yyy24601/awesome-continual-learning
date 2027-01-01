@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Majority or Minority: Data Imbalance Learning Method for Named Entity Recognition](https://doi.org/10.1109/access.2024.3522972) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MC-INR: Efficient Encoding of Multivariate Scientific Simulation Data using Meta-Learning and Clustered Implicit Neural Representations](https://doi.org/10.1109/vis60296.2025.00047) | 2025 | IEEE Visualization and Visual Analytics (VIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MDD-Thinker: Towards Large Reasoning Models for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2509.24217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedFuncta: A Unified Framework for Learning Efficient Medical Neural Fields](https://arxiv.org/abs/2502.14401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeLeMaD: Adaptive Malware Detection via Chunk-wise Feature Selection and Meta-Learning](https://arxiv.org/abs/2512.23987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Modular Classification: Learning to Generalize with Memory Replacement](https://arxiv.org/abs/2504.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memristor-Based Meta-Learning for Fast mmWave Beam Prediction in Non-Stationary Environments](https://doi.org/10.1109/icc52391.2025.11161557) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MetaAgent: Toward Self-Evolving Agent via Tool Meta-Learning](https://arxiv.org/abs/2508.00271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaCaDI: A Meta-Learning Framework for Causal Discovery from Multiple Environments with Unknown Interventions](https://arxiv.org/abs/2510.22298) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaCD: A Meta Learning Framework for Cognitive Diagnosis based on Continual Learning](https://arxiv.org/abs/2512.22904) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaDSE: A Few-shot Meta-learning Framework for Cross-workload CPU Design Space Exploration](https://doi.org/10.1109/dac63849.2025.11132668) | 2025 | 62nd ACM/IEEE Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MetaFAP: Meta-Learning for Frequency Agnostic Prediction of Metasurface Properties](https://arxiv.org/abs/2503.14866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Federated Learning: A Novel Approach for Real-Time Traffic Flow Management](https://arxiv.org/abs/2501.16758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaGMT: Improving Actionable Interpretability of Graph Multilinear Networks via Meta-Learning Filtration](https://arxiv.org/abs/2505.19445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Hierarchical Reinforcement Learning for Scalable Resource Management in O-RAN](https://arxiv.org/abs/2512.13715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-INR: Efficient Encoding of Volumetric Data via Meta-Learning Implicit Neural Representation](https://doi.org/10.1109/pacificvis64226.2025.00030) | 2025 | IEEE 18th Pacific Visualization Conference (PacificVis) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MetaLab: Few-Shot Game Changer for Image Recognition](https://arxiv.org/abs/2507.22057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning and Knowledge Discovery based Physics-Informed Neural Network for Remaining Useful Life Prediction](https://arxiv.org/abs/2504.13797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning and Synthetic Data for Automated Pretraining and Finetuning](https://arxiv.org/abs/2506.12161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning assisted robust control of universal quantum gates with uncertainties](https://doi.org/10.1038/s41534-025-01034-9) | 2025 | npj Quantum Information | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning](https://arxiv.org/abs/2508.14285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [TAB: Unified Benchmarking of Time Series Anomaly Detection Methods](https://doi.org/10.14778/3746405.3746407) | 2025 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TACTIC: Task-Agnostic Contrastive pre-Training for Inter-Agent Communication](https://arxiv.org/abs/2501.02174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tailored Conversations beyond LLMs: A RL-Based Dialogue Manager](https://arxiv.org/abs/2506.19652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TA-KAND: Two-stage Attention Triple Enhancement and U-KAN based Diffusion For Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2512.12182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming OOD Actions for Offline Reinforcement Learning: An Advantage-Based Approach](https://arxiv.org/abs/2505.05126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Level Contrastiveness for Cross-Domain Few-Shot Learning](https://doi.org/10.1109/cvprw67362.2025.00646) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TD3: Tucker Decomposition Based Dataset Distillation Method for Sequential Recommendation](https://doi.org/10.1145/3696410.3714613) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Teasing Apart Architecture and Initial Weights as Sources of Inductive Bias in Neural Networks](https://arxiv.org/abs/2502.20237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Variational Implicit Neural Representations](https://arxiv.org/abs/2506.01544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Athenian Academy: A Seven-Layer Architecture Model for Multi-Agent Systems](https://arxiv.org/abs/2504.12735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Bayesian Approach to Continual Learning: An Overview](https://arxiv.org/abs/2507.08922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The challenge of uncertainty quantification of large language models in medicine](https://arxiv.org/abs/2504.05278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Evolution of Alpha in Finance Harnessing Human Insight and LLM Agents](https://arxiv.org/abs/2505.14727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The future of gravitational wave science unlocking LIGO potential: AI-driven data analysis and exploration](https://doi.org/10.53894/ijirss.v8i3.7514) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Meta-Learning Gap: Combining Hydra and Quant for Large-Scale Time Series Classification](https://arxiv.org/abs/2512.06666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The OCR Quest for Generalization: Learning to recognize low-resource alphabets with model editing](https://arxiv.org/abs/2506.06761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Othello AI Arena: Evaluating Intelligent Systems Through Limited-Time Adaptation to Unseen Boards](https://arxiv.org/abs/2508.09292) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum](https://arxiv.org/abs/2509.04633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Self-Learning Agent with a Progressive Neural Network Integrated Transformer](https://arxiv.org/abs/2504.02489) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Universal Personalizer: Few-Shot Dysarthric Speech Recognition via Meta-Learning](https://arxiv.org/abs/2509.15516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TLXML: Task-Level Explanation of Meta-Learning via Influence Functions](https://doi.org/10.1007/978-3-032-37664-0_22) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

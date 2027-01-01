@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Modular Mechanism Design Optimization in Large-Scale Systems with Manufacturing Cost Considerations](https://arxiv.org/abs/2503.12709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoE-Loco: Mixture of Experts for Multitask Locomotion](https://arxiv.org/abs/2503.08564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOHPER: Multi-objective Hyperparameter Optimization Framework for E-commerce Retrieval System](https://doi.org/10.1145/3746252.3761496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoKD: Multi-Task Optimization for Knowledge Distillation](https://arxiv.org/abs/2505.08170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON: Multi-Objective Optimization-Driven Object-Goal Navigation Using a Variable-Horizon Set-Orienteering Planner](https://arxiv.org/abs/2505.12752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Unifying Mixture of Experts and Multi-Head Latent Attention for Efficient Language Models](https://arxiv.org/abs/2508.01261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Post-hoc Explanations of Knowledge Graph Completions](https://arxiv.org/abs/2507.22951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Search and Recommendation with Dual-View Representation Learning in a Generative Paradigm](https://arxiv.org/abs/2504.06714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning](https://arxiv.org/abs/2512.13380) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unnoticeable Community Deception via Multi-objective Optimization](https://arxiv.org/abs/2509.01438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

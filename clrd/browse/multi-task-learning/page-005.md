@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BoundarySeg:Boundary-Aware Multi-Task Learning for Semi-Supervised 3D Medical Image Segmentation with Limited Unlabeled Data](https://arxiv.org/abs/2505.09829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BoundMatch: Boundary detection applied to semi-supervised segmentation](https://arxiv.org/abs/2503.23519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain Hematoma Marker Recognition Using Multitask Learning: SwinTransformer and Swin-Unet](https://arxiv.org/abs/2505.06185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Lifelong and Multi-Task Representation Learning via Algorithm and Complexity Measure](https://arxiv.org/abs/2511.01847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the gap in FER: addressing age bias in deep learning](https://arxiv.org/abs/2507.07638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BSL: A Unified and Generalizable Multitask Learning Platform for Virtual Drug Discovery from Design to Synthesis](https://arxiv.org/abs/2508.01195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [LDC-MTL: Balancing Multi-Task Learning through Scalable Loss Discrepancy Control](https://arxiv.org/abs/2502.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leader360V: The Large-scale, Real-world 360 Video Dataset for Multi-task Learning in Diverse Environment](https://arxiv.org/abs/2506.14271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning-Based Blockage-Resilient Beam Training in Near-Field Terahertz Communications](https://arxiv.org/abs/2510.25433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Beyond Limits: Multitask Learning and Synthetic Data for Low-Resource Canonical Morpheme Segmentation](https://arxiv.org/abs/2505.16800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Composable Chains-of-Thought](https://arxiv.org/abs/2505.22635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Coupled System Dynamics under Incomplete Physical Constraints and Missing Data](https://arxiv.org/abs/2512.23761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

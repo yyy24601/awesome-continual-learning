@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Long Document Re-ranking with Modular Re-ranker](https://doi.org/10.1145/3477495.3531860) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Reconstruction Contrastive Learning with Information Bottleneck Principle](https://arxiv.org/abs/2211.09013) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model2Detector: Widening the Information Bottleneck for Out-of-Distribution Detection using a Handful of Gradient Steps](https://arxiv.org/abs/2202.11226) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Information Bottleneck: Learning Minimal Sufficient Unimodal and Multimodal Representations](https://doi.org/10.1109/tmm.2022.3171679) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-view Information Bottleneck Without Variational Approximation](https://arxiv.org/abs/2204.10530) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual information estimation for graph convolutional neural networks](https://doi.org/10.7557/18.6257) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Topic Modeling with Deep Mutual Information Estimation](https://arxiv.org/abs/2203.06298) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Video Anomaly Detection from Event Streams: A Baseline and Benchmark Datasets](https://arxiv.org/abs/2603.24991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TraceNAS: Zero-shot LLM Pruning via Gradient Trace Correlation](https://arxiv.org/abs/2602.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trading Parameters for Accuracy in MambaVision for Chest Radiograph Classification](https://arxiv.org/abs/2611.20103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trainable Vector Quantization for Large Language Models](https://doi.org/10.1007/978-3-032-37667-1_15) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training a Student Expert via Semi-Supervised Foundation Model Distillation](https://arxiv.org/abs/2604.03841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Transferring Visual Explanations: How Cross-Architecture Knowledge Distillation Affects Model Interpretability](https://doi.org/10.70251/hyjr2348.46188200) | 2026 | American Journal of Student Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking](https://arxiv.org/abs/2607.11933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TriSP: Tri-Signal Structured Pruning for Large Language Models](https://arxiv.org/abs/2607.22587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TROPICS: Tropical Geometry for Structured Neural Network Compression through Zonotope Approximation](https://arxiv.org/abs/2612.46192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TropiX: Benchmarking Cross-Scale Knowledge Distillation for Tropical Tree Species Classification](https://arxiv.org/abs/2612.40073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust Region On-Policy Distillation](https://arxiv.org/abs/2606.01249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](https://arxiv.org/abs/2612.33368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRUST-Stereo: Teacher-Assisted Robust Uncertainty-Guided Search and Transfer for Fast Stereo Matching](https://arxiv.org/abs/2611.05689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthy Knowledge Distillation in Federated Learning: A Systematic Review of Proxy Strategies](https://arxiv.org/abs/2611.37969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthy Machine Learning through the Lens of Combinatorial Optimization: Survey and Research Perspectives](https://arxiv.org/abs/2607.07762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TT-SEAL: TTD-Aware Selective Encryption for Adversarially-Robust and Low-Latency Edge AI](https://doi.org/10.1145/3770743.3804048) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TuneShift-KD: Knowledge Distillation and Transfer for Fine-tuned Models](https://arxiv.org/abs/2603.24518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two for One: Privileged Learning for Resource-Constrained Screening](https://arxiv.org/abs/2610.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two layers suffice for near and far modalities with binary rational thresholds](https://doi.org/10.5281/zenodo.25741628) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Two mathematical models of knowledge distillation](https://arxiv.org/abs/2611.17230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Cross-Domain Cervical Abnormality Screening with Cytopathological Image Synthesis and Knowledge Distillation](https://arxiv.org/abs/2606.27678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UCBound-Net: Uncertainty-Guided Boundary-Aware Continual Learning for Domain-Incremental Ultrasound Segmentation](https://arxiv.org/abs/2608.01518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UIEv2: Organizational Grammar of Biological Emergence](https://doi.org/10.5281/zenodo.19825122) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Ultra-Lightweight 3D Medical Image Segmentation via Knowledge Distillation in Label-Scarce Domains](https://arxiv.org/abs/2611.10033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Continual Learning for 2D XRD Interpretation Using Simulated and Experimental Data](https://doi.org/10.5281/zenodo.25021637) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models](https://arxiv.org/abs/2603.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNCERTAINTY AWARE LIGHTWEIGHT NEURAL ARCHITECTURES FOR RELIABLE BIOMEDICAL IMAGE AND MULTIMODAL SIGNAL CLASSIFICATION](https://doi.org/10.30574/ijsra.2026.21.3.2152) | 2026 | International Journal of Science and Research Archive | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Trajectory Forecasting from Imperfect Tracking](https://arxiv.org/abs/2608.30899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Guided Inference-Time Depth Adaptation for Transformer-Based Visual Tracking](https://arxiv.org/abs/2602.16160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +59,7 @@
 | [Variable selection with regular vine copulas: Markov blanket recovery by voting over structures](https://arxiv.org/abs/2612.22211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGGA: Geometry-Grounded Autoencoder for Video Generation](https://arxiv.org/abs/2610.16204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language Alignment for Monocular Depth Estimation](https://doi.org/10.62527/joiv.10.6-2.7088) | 2026 | JOIV: International Journal on Informatics Visualization | — | — | Metadata verified | metadata_api |
 | [Vision Transformer-Based Edge Image Analytics for Intelligent Traffic Monitoring](https://doi.org/10.58346/jowua.2026.i4.081) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [Visual-Advantage On-Policy Distillation for Vision-Language Models](https://arxiv.org/abs/2605.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Disentangled Diffusion Autoencoders: Scalable Counterfactual Generation for Foundation Models](https://arxiv.org/abs/2601.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

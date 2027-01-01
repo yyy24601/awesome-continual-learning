@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improved Projection-free Online Continuous Submodular Maximization](https://arxiv.org/abs/2305.18442) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Space Bounds for Learning with Experts](https://arxiv.org/abs/2303.01453) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instant Representation Learning for Recommendation over Large Dynamic Graphs](https://arxiv.org/abs/2305.18622) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IoT-Enabled Low-Cost Fog Computing System with Online Machine Learning for Accurate and Low-Latency Heart Monitoring in Rural Healthcare Settings](https://arxiv.org/abs/2302.14131) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Stochastic Mirror Descent Vulnerable to Adversarial Delay Attacks? A Traffic Assignment Resilience Study](https://arxiv.org/abs/2304.01161) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning and Verification of Task Structure in Instructional Videos](https://arxiv.org/abs/2303.13519) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-based Online Optimization for Autonomous Mobility-on-Demand Fleet Control](https://arxiv.org/abs/2302.03963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-based Rigid Tube Model Predictive Control](https://arxiv.org/abs/2304.05105) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Exploration Strategies to Solve Real-World Marble Runs](https://arxiv.org/abs/2303.04928) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Interaction-aware Motion Prediction Model for Decision-making in Autonomous Driving](https://arxiv.org/abs/2302.03939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Estimate: A Real-Time Online Learning Framework for MIMO-OFDM Channel Estimation](https://arxiv.org/abs/2305.13487) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learn, Unlearn and Relearn: An Online Learning Paradigm for Deep Neural Networks](https://arxiv.org/abs/2303.10455) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Online Learning for Sets of Related Problems in Automated Reasoning](https://arxiv.org/abs/2305.11087) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LMSFC: A Novel Multidimensional Index based on Learned Monotonic Space Filling Curves](https://doi.org/10.14778/3603581.3603598) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimizing Dynamic Regret on Geodesic Metric Spaces](https://arxiv.org/abs/2302.08652) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiclass Online Learning and Uniform Convergence](https://arxiv.org/abs/2303.17716) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Reinforcement Learning in Continuous Control with Successor Feature-Based Concurrent Composition](https://arxiv.org/abs/2303.13935) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multivariate Probabilistic CRPS Learning with an Application to Day-Ahead Electricity Prices](https://arxiv.org/abs/2303.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near Optimal Memory-Regret Tradeoff for Online Learning](https://arxiv.org/abs/2303.01673) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

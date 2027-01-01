@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Motor compound fault diagnosis using an attention-based cross-talk architecture](https://arxiv.org/abs/2610.25893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets](https://arxiv.org/abs/2612.13268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MsFEM-Inspired CNNs with Transfer Learning for Multiscale Model Reduction](https://arxiv.org/abs/2606.01259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuCTaL: a lightweight open-source multi-cancer tumor localization framework for digital pathology](https://doi.org/10.1080/01478885.2026.2747416) | 2026 | Journal of Histotechnology | — | — | Conflict | metadata_api |
+| [MuCTaL: a lightweight open-source multi-cancer tumor localization framework for digital pathology](https://doi.org/10.6084/m9.figshare.35276721) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [MuDD: A Multimodal Deception Detection Dataset and GSR-Guided Progressive Distillation for Non-Contact Deception Detection](https://arxiv.org/abs/2603.26064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent DDDQN Framework for Robust User Association under Backhaul and Mobility Constraints in mmWave IAB Networks](https://arxiv.org/abs/2612.13065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-author style detection with stylistic embeddings](https://doi.org/10.18653/2026.wnut-1.13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-backend Transfer Learning Benchmark for Low-Resource Sylheti Speaker Identification Using ECAPA-TDNN Embeddings](https://doi.org/10.1007/978-3-032-47180-2_25) | 2026 | Communications in computer and information science | — | — | Metadata verified | metadata_api |
+| [Multi-cancer detection using a computationally efficient CNN with transfer learning](https://doi.org/10.1080/03610918.2026.2680237) | 2026 | Communications in Statistics - Simulation and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Feature Riemannian Hypergraph for Online Test-Time Adaptation of Motor Imagery Brain-Computer Interface](https://arxiv.org/abs/2608.16134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Fidelity Gaussian Processes for Translational Modelling of Clinical Outcomes](https://arxiv.org/abs/2609.05007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi‐Fidelity Surrogates for Mechanics of Composites: From Co‐Kriging to Multi‐Fidelity Neural Networks](https://doi.org/10.1002/nme.70513) | 2026 | International Journal for Numerical Methods in Engineering | — | — | Metadata verified | metadata_api |
 | [Multi-Kernel Gated Decoder Adapters for Robust Multi-Task Thyroid Ultrasound under Cross-Center Shift](https://arxiv.org/abs/2603.08906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,6 +81,7 @@
 | [Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2603.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment](https://arxiv.org/abs/2611.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](https://arxiv.org/abs/2612.07818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Optimal model averaging under transfer learning for partial functional linear models](https://arxiv.org/abs/2612.49744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](https://arxiv.org/abs/2612.10590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal transport meets speech: a tutorial review](https://arxiv.org/abs/2609.31787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Car Damage Detection Using CNN and Object Detection Model](https://doi.org/10.1109/iccike58312.2023.10131804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovery, Transfer and Forgetting with On-Policy Distillation](https://arxiv.org/abs/2612.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reducing Annotation Burden for Femoral Cartilage Segmentation in Knee MRI via Cross-Sequence Transfer Learning](https://arxiv.org/abs/2605.09067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reducing Calibration Data Requirements for BLE-Based People Counting Using Transfer Learning and Classifier Ensembles](https://doi.org/10.3390/s26248061) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
-| [Reducing Detail Hallucinations in Long-Context Regulatory Understanding via Targeted Preference Optimization](https://arxiv.org/abs/2604.23113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reducing Non-Productive Time and Maintenance Cost in Nigerian Oil and Gas Operations through Hybrid Domain-Adapted Prognostics](https://doi.org/10.5281/zenodo.25434704) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ReFilter: Improving Robustness of Retrieval-Augmented Generation via Gated Filter](https://arxiv.org/abs/2602.12709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Region-Grounded Vision-Language Learning for Detection-Guided Mammographic Lesion Classification](https://arxiv.org/abs/2607.15615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Registro do chôon (moras prolongadas -長音) na língua japonesa: um estudo preliminar da interlíngua de professores em formação](https://doi.org/10.47456/rctl.v20i45.52704) | 2026 | Revista (Con)Textos Linguísticos | — | — | Metadata verified | metadata_api |
-| [Reinforcement Learning for improving Large Language Models&#x27; Catalan text simplification capabilities](https://arxiv.org/abs/2609.04823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Aware 3D Geometric Injection for Universal Person Re-identification](https://arxiv.org/abs/2607.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Calibrated Edge-IoT Early Fault Warning for Rotating Machinery with a Physics-Guided Tiny-Mamba Transformer](https://arxiv.org/abs/2601.21293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replacement Learning: Training Neural Networks with Fewer Parameters](https://arxiv.org/abs/2605.19533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replay-Based Continual Learning for Physics-Informed Neural Operators](https://arxiv.org/abs/2605.04832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Report-Derived Pseudo-Labels for MRI-Only Knee Abnormality Classification Under Extreme Label Scarcity: An Exploratory Study](https://arxiv.org/abs/2612.12896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Theory for group-robust continual learning](https://openreview.net/forum?id=YgMYjM8HkK) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2886558a03d11f95d4020a460fe4a390-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Sequential Price of Continual Learning](https://arxiv.org/abs/2609.29674) | 2026 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -85,7 +86,6 @@
 | [HypCL: Adapting CLIP in Hyperbolic Space for Continual Learning](https://proceedings.mlr.press/v306/cheng26p.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0916c29bc32d57e2c86a63e8f2df9f2-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Learnability-Driven Knowledge Assimilation for Class-Incremental Semantic Segmentation](https://proceedings.mlr.press/v306/zhang26jo.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment](https://openaccess.thecvf.com//content/CVPR2026/papers/Yu_Lifelong_Imitation_Learning_with_Multimodal_Latent_Replay_and_Incremental_Adjustment_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Candidate | curated_label |
 | LoRA in LoRA: Towards Parameter-Efficient Architecture | 2026 | AAAI | A | A&#42; | Candidate | curated_label |
 | [$M^{3}E$: Continual Vision-and-Language Navigation via Mixture of Macro and Micro Experts](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a92e9165b22d4456fc6d87236e04c266-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Merge to Remember: Sharpness-Aware Isotropic Merging for Continual Learning](https://proceedings.mlr.press/v306/yang26cs.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |

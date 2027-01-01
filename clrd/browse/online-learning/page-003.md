@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous atomistic-continuum coupling through uncertainty-aware active learning](https://doi.org/10.1007/s41939-026-01283-x) | 2026 | Multiscale and Multidisciplinary Modeling, Experiments and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Background and Overview of the Framework](https://doi.org/10.1017/9781009875325.002) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
+| [Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits](https://arxiv.org/abs/2612.12218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bandit Convex Optimization with Gradient Prediction Adaptivity](https://arxiv.org/abs/2605.22191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bandit Learning in General Open Multi-agent Systems](https://arxiv.org/abs/2605.06202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control](https://arxiv.org/abs/2609.23896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Batched NN 4D-Var: a performant hybrid model framework for the Integrated Forecasting System](https://arxiv.org/abs/2610.32582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes-Adaptive MDPs for Rollout Allocation to Enhance GRPO Training](https://arxiv.org/abs/2610.37429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +42,7 @@
 | [Capacity-Constrained Online Convex Optimization with Delayed Feedback](https://arxiv.org/abs/2606.11711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAROL: Context-Aware Online Learning for Fuzzer Scheduling](https://arxiv.org/abs/2609.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Online Learning of Safe Regions in Cloud Radio Access Networks](https://arxiv.org/abs/2602.05280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CHALLENGES OF ONLINE LEARNING AND THEIR INFLUENCE ON STUDENTS’ ACADEMIC PERFORMANCE AMONG UNIVERSITY STUDENTS](https://doi.org/10.68156/8gm80t49) | 2026 | Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences | — | — | Metadata verified | metadata_api |
 | [CHANGING LEARNING STYLES IN THE DIGITAL AGE: TRENDS, PREFERENCES, AND IMPLICATIONS FOR HIGHER EDUCATION](https://doi.org/10.66582/ckw6mp31) | 2026 | ШИХИХУТУГ СЭТГҮҮЛ | — | — | Metadata verified | metadata_api |
 | [Characterizing Online and Private Learnability under Distributional Constraints via Generalized Smoothness](https://arxiv.org/abs/2602.20585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CheckDistill: Adaptive Checklist Distillation for Efficient Distributional Reward Modeling in Image Editing](https://arxiv.org/abs/2610.26740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,6 +72,7 @@
 | [Constrained Gradient Equilibrium: Approachability under Locally Constrained Adversaries](https://arxiv.org/abs/2610.33985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Hyperparameter Optimization for Streaming Data](https://arxiv.org/abs/2608.24712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Online Learning with Noisy Constraint Values](https://arxiv.org/abs/2609.06921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CONTEMPORARY FORMS OF NETWORKING AS A TOOL FOR BUILDING ACADEMIC STAFF–STUDENT PARTNERSHIP](https://doi.org/10.30890/2567-5273.2026-48-02-008) | 2026 | Modern engineering and innovative technologies | — | — | Metadata verified | metadata_api |
 | [Context Channel Capacity: An Information-Theoretic Framework for Understanding Catastrophic Forgetting](https://arxiv.org/abs/2603.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-dependent Runtime Construction of Safe Regions of Attraction from Design-Time Identification for Multi-Candidate Simplex Architectures](https://arxiv.org/abs/2610.35040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Factors Underlying the Growth of Online Learning](https://doi.org/10.4324/9781003623601-13) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
@@ -149,6 +157,7 @@
 | [Education](https://doi.org/10.1079/9781836997047.0010) | 2026 | CABI eBooks | — | — | Metadata verified | metadata_api |
 | [Educational impact of a structured online learning program on ethics-related outcomes in physiotherapy students: A quasi-experimental study](https://doi.org/10.1097/md.0000000000051871) | 2026 | Medicine | — | — | Metadata verified | metadata_api |
 | [Educational Influencers, Brand Trust, and Online Learning Apps Using Intent: The Role of Positive Attitude Mediation](https://doi.org/10.23960/e3j.v9.i1.156-166) | 2026 | Economic Education and Entrepreneurship Journal | — | — | Metadata verified | metadata_api |
+| [Education for Sports, Fitness and Performance Careers in the Digital Age: A Case Study of Tertiary Institutions in Delta State](https://doi.org/10.63750/z9b7db47) | 2026 | Global Journal of Sport and Exercise Science | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Synchronous vs. Asynchronous Communication on Student Outcomes](https://doi.org/10.4018/979-8-3373-9068-0.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Using Blended Learning in Teaching English Language for Students of English Department at Badakhshan University](https://doi.org/10.63810/mg8ggs39) | 2026 | Pamir International Journal of Social Science | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [FACTOR: Counterfactual Training-Free Test-Time Adaptation for Open-Vocabulary Object Detection](https://arxiv.org/abs/2605.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair and Efficient Scheduling for Sensor Networks via Online Whittle Index Policy](https://doi.org/10.1109/access.2026.3705112) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast Neural-Network Approximation of Active Target Search Under Uncertainty](https://arxiv.org/abs/2604.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FastODT: A tree-based framework for efficient continual learning](https://arxiv.org/abs/2603.13276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Online Learning for Magnetic Control](https://arxiv.org/abs/2612.32465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Online Learning with Gaussian Prior-Driven Hierarchical Unimodal Thompson Sampling](https://arxiv.org/abs/2602.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast online polarization optimization for efficient OPA–LCoS beam steering](https://doi.org/10.1364/opticaopen.35214337.v1) | 2026 | Unknown | — | — | Conflict | — |
-| [Fast online polarization optimization for efficient OPA–LCoS beam steering](https://doi.org/10.1364/opticaopen.35214337) | 2026 | Unknown | — | — | Conflict | — |
-| [Fast rates in Bayesian online learning with approximate posteriors](https://arxiv.org/abs/2608.25706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Training of Mixture-of-Experts for Time Series Forecasting via Expert Loss Integration](https://arxiv.org/abs/2605.10330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Weight Attention for Continual Learning](https://arxiv.org/abs/2608.27763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

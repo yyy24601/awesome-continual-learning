@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Collaborative Expert LLMs Guided Multi-Objective Molecular Optimization](https://arxiv.org/abs/2503.03503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Multi-LoRA Experts with Achievement-based Multi-Tasks Loss for Unified Multimodal Information Extraction](https://arxiv.org/abs/2505.06303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COM-BOM: Bayesian Exemplar Search for Efficiently Exploring the Accuracy-Calibration Pareto Frontier](https://arxiv.org/abs/2510.01178) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Explanations: Explanation Guided Decision Making for Human-in-the-Loop Preference Selection](https://arxiv.org/abs/2504.03744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composite Indicator-Guided Infilling Sampling for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2503.22224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [MMM-fair: An Interactive Toolkit for Exploring and Operationalizing Multi-Fairness Trade-offs](https://doi.org/10.1145/3746252.3761476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOA: Multi-Objective Alignment for Role-Playing Agents](https://arxiv.org/abs/2512.09756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging with Functional Dual Anchors](https://arxiv.org/abs/2510.21223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modular Mechanism Design Optimization in Large-Scale Systems with Manufacturing Cost Considerations](https://arxiv.org/abs/2503.12709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-Loco: Mixture of Experts for Multitask Locomotion](https://arxiv.org/abs/2503.08564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

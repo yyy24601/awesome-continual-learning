@@ -158,7 +158,7 @@
 | [Adaptive Learning Strategies for AoA-Based Outdoor Localization: A Comprehensive Framework](https://arxiv.org/abs/2605.05055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats](https://doi.org/10.21203/rs.3.rs-11763568/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Adaptive Reservoir Computing for Multi-Scenario Chaotic System Forecasting](https://arxiv.org/abs/2605.28145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](https://arxiv.org/abs/2612.48575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models](https://arxiv.org/abs/2612.48575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2605.25799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Zero-Shot Open-Set Speech Deepfake Source Tracing](https://doi.org/10.21437/odyssey.2026-27) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets](https://doi.org/10.1109/pesgm58988.2026.11693090) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Inference of Parameters in Opinion Dynamics Models](https://arxiv.org/abs/2403.05358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Inference on the Boolean Hypercube with the Quantum Entropy](https://arxiv.org/abs/2411.03759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Inference Using Material Point Method](https://arxiv.org/abs/2407.20287) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Inference via Smoothed Particle Hydrodynamics](https://arxiv.org/abs/2407.09186) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Pseudo Marginal Methods for Jet Reconstruction in Particle Physics](https://arxiv.org/abs/2406.03242) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2410.08222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Stochastic Gradient Descent for Deep Neural Networks](https://arxiv.org/abs/2404.06549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

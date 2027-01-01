@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Trajectory Influence Functions for LQR: Joint Sensitivity Through Dynamics and Noise Covariance](https://arxiv.org/abs/2603.21539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streaming robust covariance estimation and sequential outlier detection](https://arxiv.org/abs/2601.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Exposure and Subsequent Neighborhood Stability in Temporal Networks: Evidence and Limits of Generalizability](https://arxiv.org/abs/2610.40838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Covariate-Informed Empirical Orthogonal Functions for Spatio-Temporal Environmental Fields](https://arxiv.org/abs/2609.13850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [PEP-GS: Perceptually-Enhanced Precise Structured 3D Gaussians for View-Adaptive Rendering](https://arxiv.org/abs/2411.05731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Portfolio Optimization with Robust Covariance and Conditional Value-at-Risk Constraints](https://arxiv.org/abs/2406.00610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Randomization-based Z-estimation for evaluating average and individual treatment effects](https://arxiv.org/abs/2411.11737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilient-By-Design Framework for MIMO-OFDM Communications under Smart Jamming](https://arxiv.org/abs/2404.10598) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

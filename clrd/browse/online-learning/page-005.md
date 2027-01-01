@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Need We Teach Foundation Models What is a Generative Image? Gradient-Free Generative Artifact Detection via Analytic Spectral Adaptation](https://arxiv.org/abs/2606.07660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nested Convex-Body Chasing for Online Optimization with Evolving Feasible Sets](https://arxiv.org/abs/2608.29074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Barriers: An Online Certifiable Learning-enhanced Adaptive High Order Safety Critical Control](https://arxiv.org/abs/2610.05542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural ODEs Meet Concurrent Learning: Stable Online Learning with Lyapunov Guarantees](https://arxiv.org/abs/2609.32289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris](https://arxiv.org/abs/2612.43238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noncrossing is All You Need: Beyond Identical Delay Functions in Online Matching with Delays on General Metrics](https://arxiv.org/abs/2611.05769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinear Thermal Modeling and Predictive Control for Spacecraft Optical Temperature Regulation](https://arxiv.org/abs/2610.07294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Rectangular Average-Reward Robust MDPs: Optimal Policies and Their Transient Values](https://arxiv.org/abs/2603.00945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No-Regret Mixing of LRU and LFU with Optimal Switching Cost](https://arxiv.org/abs/2609.07566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not All Tokens Are Worth Caching: Learning Semantic-Aware Eviction for LLM Prefix Caches](https://arxiv.org/abs/2605.18825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models](https://arxiv.org/abs/2603.09542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observing Teachers&#x27; Instrumental Pedagogical Orchestration in Synchronous Online Learning: A Multimodal Grid Based on Videoconferencing Traces](https://doi.org/10.5220/0014974600004021) | 2026 | Proceedings of the 18th International Conference on Computer Supported Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](https://arxiv.org/abs/2612.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2611.01628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +84,7 @@
 | [Online Learning with LLM Experts from Limited Feedback](https://arxiv.org/abs/2609.05820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning with noisy side observations](https://arxiv.org/abs/2604.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning with Ordered Experts (via Two-point Feedback)](https://arxiv.org/abs/2611.07629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning with Semiparametric Stochastic Approximation](https://arxiv.org/abs/2612.49820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online LLM Selection via Constrained Bandits with Time-Varying Demand](https://arxiv.org/abs/2606.17489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Market Making and the Value of Observing the Order Book](https://arxiv.org/abs/2605.19584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Quality or Quantity? Error-Informed Selective Online Learning with Gaussian Processes in Multi-Agent Systems: Extended Version](https://arxiv.org/abs/2601.14275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality-preserving Model for Electronics Production Quality Tests Reduction](https://arxiv.org/abs/2604.06451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Enhanced Neural Contextual Bandit Algorithms](https://arxiv.org/abs/2601.02870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Queueing-Aware Learning for Multi-Price Dynamic Pricing](https://arxiv.org/abs/2612.02534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QVCache: A Query-Aware Vector Cache](https://arxiv.org/abs/2602.02057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAMP: Hybrid DRL for Online Learning of Numeric Action Models](https://arxiv.org/abs/2604.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rank-Aware Element Grouping for Power-Efficient Multiuser ISAC With an Extremely Large-Scale IRS](https://arxiv.org/abs/2608.16790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling](https://arxiv.org/abs/2608.26800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rate-Optimal Algorithm for Adversarial Linear CMDPs](https://arxiv.org/abs/2610.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Adaptive Deep WiFi Receiver: Rapid Online Learning on SDRs](https://arxiv.org/abs/2612.26500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Neural Model Predictive Control for Quadrotors via Input-Convex Temporal Convolutional Networks](https://doi.org/10.1142/s2737480726500238) | 2026 | Guidance Navigation and Control | — | — | Metadata verified | metadata_api |
-| [Real-time optimization with online learning for pressure swing adsorption](https://arxiv.org/abs/2611.30828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation](https://arxiv.org/abs/2609.14878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing](https://arxiv.org/abs/2612.16487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RegionFence: Adaptive Concurrency Control for Blockchain Parallel Transaction Execution](https://arxiv.org/abs/2611.02164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regret Analysis of Sleeping Competing Bandits](https://arxiv.org/abs/2603.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

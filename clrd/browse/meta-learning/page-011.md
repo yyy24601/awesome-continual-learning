@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization](https://arxiv.org/abs/2405.18751) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pairwise Difference Learning for Classification](https://doi.org/10.1007/978-3-031-78980-9_18) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PARMESAN: Parameter-Free Memory Search and Transduction for Dense Prediction Tasks](https://doi.org/10.1007/978-3-031-85181-0_1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Federated Learning via Sequential Layer Expansion in Representation Learning](https://arxiv.org/abs/2404.17799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Perturbing the Gradient for Alleviating Meta Overfitting](https://arxiv.org/abs/2405.12299) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pi-fusion: Physics-informed diffusion model for learning fluid dynamics](https://arxiv.org/abs/2406.03711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PLOT-TAL: Prompt Learning with Optimal Transport for Few-Shot Temporal Action Localization](https://arxiv.org/abs/2403.18915) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting Configuration Performance in Multiple Environments with Sequential Meta-learning](https://doi.org/10.1145/3643743) | 2024 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Preparing for Black Swans: The Antifragility Imperative for Machine Learning](https://arxiv.org/abs/2405.11397) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretraining Decision Transformers with Reward Prediction for In-Context Multi-task Structured Bandit Learning](https://arxiv.org/abs/2406.05064) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy Challenges in Meta-Learning: An Investigation on Model-Agnostic Meta-Learning](https://arxiv.org/abs/2406.00249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Conservative Adaptation for Evolving Target Domains](https://arxiv.org/abs/2402.04573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Protein Representation Learning with Sequence Information Embedding: Does it Always Lead to a Better Performance?](https://doi.org/10.1109/bibm62325.2024.10822035) | 2024 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Proto-MPC: An Encoder-Prototype-Decoder Approach for Quadrotor Control in Challenging Winds](https://arxiv.org/abs/2401.15508) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking of Encoder-based Warm-start Methods in Hyperparameter Optimization](https://arxiv.org/abs/2403.04720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Teacher-Student Curriculum Learning through the Cooperative Mechanics of Experience](https://arxiv.org/abs/2404.03084) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Review of Zero-Shot and Few-Shot AI Algorithms in The Medical Domain](https://arxiv.org/abs/2406.16143) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RILe: Reinforced Imitation Learning](https://arxiv.org/abs/2406.08472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S2RC-GCN: A Spatial-Spectral Reliable Contrastive Graph Convolutional Network for Complex Land Cover Classification Using Hyperspectral Images](https://arxiv.org/abs/2404.00964) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Reinforcement Learning with Learned Non-Markovian Safety Constraints](https://arxiv.org/abs/2405.03005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample Weight Estimation Using Meta-Updates for Online Continual Learning](https://arxiv.org/abs/2401.15973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

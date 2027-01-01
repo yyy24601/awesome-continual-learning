@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DEBATE, TRAIN, EVOLVE: Self Evolution of Language Model Reasoning](https://arxiv.org/abs/2505.15734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralized Domain Generalization with Style Sharing: Formal Model and Convergence Analysis](https://arxiv.org/abs/2504.06235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deceptive Risk Minimization: Out-of-Distribution Generalization by Deceiving Distribution Shift Detectors](https://arxiv.org/abs/2509.12081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deconfounding Causal Inference through Two-Branch Framework with Early-Forking for Sensor-Based Cross-Domain Activity Recognition](https://doi.org/10.1145/3729495) | 2025 | Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.03367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth-Sensitive Soft Suppression with RGB-D Inter-Modal Stylization Flow for Domain Generalization Semantic Segmentation](https://arxiv.org/abs/2505.07050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine Condition Monitoring](https://arxiv.org/abs/2506.10097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGAR: A Unified Domain Generalization Framework for RF-Based Human Activity Recognition](https://arxiv.org/abs/2503.17667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-DETR: Toward Domain Generalized Detection Transformer](https://doi.org/10.1016/j.patrec.2025.11.023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGFamba: Learning Flow Factorized State Space for Visual Domain Generalization](https://arxiv.org/abs/2504.08019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Intervening to Learn and Compose Causally Disentangled Representations](https://arxiv.org/abs/2507.04754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Tensor Field Propagation in Large Language Models: A Novel Approach to Contextual Information Flow](https://arxiv.org/abs/2501.18957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Federated Learning for Edge Intelligence: Mitigating Heterogeneity and Asynchrony via Exit Strategy and Invariant Penalty](https://arxiv.org/abs/2503.06158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invariant Graph Transformer for Out-of-Distribution Generalization](https://arxiv.org/abs/2508.00304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invariant Learning with Annotation-free Environments](https://arxiv.org/abs/2504.15686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](https://arxiv.org/abs/2508.14764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IRS: Incremental Relationship-guided Segmentation for Digital Pathology](https://arxiv.org/abs/2505.22855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Speech and Text Training for LLM-Based End-to-End Spoken Dialogue State Tracking](https://arxiv.org/abs/2511.22503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KARL: Knowledge-Aware Reasoning and Reinforcement Learning for Knowledge-Intensive Visual Grounding](https://arxiv.org/abs/2503.12797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KG-DF: A Black-box Defense Framework against Jailbreak Attacks Based on Knowledge Graphs](https://arxiv.org/abs/2511.07480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kling-Avatar: Grounding Multimodal Instructions for Cascaded Long-Duration Avatar Animation Synthesis](https://arxiv.org/abs/2509.09595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language-Driven Dual Style Mixing for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2505.07219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Languages Still Left Behind: Toward a Better Multilingual Machine Translation Benchmark](https://arxiv.org/abs/2508.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

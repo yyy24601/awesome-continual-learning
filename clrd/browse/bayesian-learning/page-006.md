@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sequential Bayesian parameter-state estimation in dynamical systems with noisy and incomplete observations via a variational framework](https://arxiv.org/abs/2512.25056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequential Function-Space Variational Inference via Gaussian Mixture Approximation](https://arxiv.org/abs/2503.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shell quenching in nuclear charge radii based on Monte Carlo dropout Bayesian neural network](https://doi.org/10.1016/j.physletb.2025.139662) | 2025 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SIMBA: Scalable Image Modeling using a Bayesian Approach, A Consistent Framework for Including Spatial Dependencies in fMRI Studies](https://arxiv.org/abs/2511.12825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple Yet Effective Selective Imputation for Incomplete Multi-view Clustering](https://arxiv.org/abs/2512.10327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous global and local clustering in multiplex networks with covariate information](https://doi.org/10.1093/comnet/cnaf056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slow Feature Analysis as Variational Inference Objective](https://arxiv.org/abs/2506.00580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Empowering Bayesian Neural Networks with Functional Priors through Anchored Ensembling for Mechanics Surrogate Modeling Applications](https://doi.org/10.1016/j.cma.2024.117645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Photometric Redshifts for Galaxies from the DESI Legacy Imaging Surveys with Bayesian Neural Networks Trained by DESI EDR](https://doi.org/10.1093/mnras/stae2713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

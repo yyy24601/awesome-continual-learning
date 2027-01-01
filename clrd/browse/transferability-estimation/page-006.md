@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Information-Theoretic Analysis of the Impact of Task Similarity on Meta-Learning](https://doi.org/10.1109/isit45174.2021.9517767) | 2021 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Taxonomy of Similarity Metrics for Markov Decision Processes](https://arxiv.org/abs/2103.04706) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Detection of Equine Facial Action Units](https://arxiv.org/abs/2102.08983) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BadPre: Task-agnostic Backdoor Attacks to Pre-trained NLP Foundation Models](https://arxiv.org/abs/2110.02467) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval](https://arxiv.org/abs/2104.08860) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2021 | Macromolecules | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Collaborative Pure Exploration in Kernel Bandit](https://arxiv.org/abs/2110.15771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

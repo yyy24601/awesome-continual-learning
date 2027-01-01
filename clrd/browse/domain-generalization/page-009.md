@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Invariant Graph Transformer for Out-of-Distribution Generalization](https://arxiv.org/abs/2508.00304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariant Learning with Annotation-free Environments](https://arxiv.org/abs/2504.15686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](https://arxiv.org/abs/2508.14764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IRS: Incremental Relationship-guided Segmentation for Digital Pathology](https://arxiv.org/abs/2505.22855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Speech and Text Training for LLM-Based End-to-End Spoken Dialogue State Tracking](https://arxiv.org/abs/2511.22503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KARL: Knowledge-Aware Reasoning and Reinforcement Learning for Knowledge-Intensive Visual Grounding](https://arxiv.org/abs/2503.12797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KG-DF: A Black-box Defense Framework against Jailbreak Attacks Based on Knowledge Graphs](https://arxiv.org/abs/2511.07480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kling-Avatar: Grounding Multimodal Instructions for Cascaded Long-Duration Avatar Animation Synthesis](https://arxiv.org/abs/2509.09595) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language-Driven Dual Style Mixing for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2505.07219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Languages Still Left Behind: Toward a Better Multilingual Machine Translation Benchmark](https://arxiv.org/abs/2508.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Model Meets Constraint Propagation](https://arxiv.org/abs/2505.24012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Models Meet Stance Detection: A Survey of Tasks, Methods, Applications, Challenges and Future Directions](https://arxiv.org/abs/2505.08464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Domain Modeling Improves Robustness to Geographic Shifts](https://arxiv.org/abs/2503.02036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Rotation-Adaptive Point Cloud Domain Generalization via Intricate Orientation Learning](https://doi.org/10.1109/tpami.2025.3535230) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SABER: Switchable and Balanced Training for Efficient LLM Reasoning](https://arxiv.org/abs/2508.10026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains](https://arxiv.org/abs/2512.02369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Saving for the future: Enhancing generalization via partial logic regularization](https://arxiv.org/abs/2508.15317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale-free Characteristics of Multilingual Legal Texts and the Limitations of LLMs](https://doi.org/10.1007/978-3-032-02551-7_10) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics](https://arxiv.org/abs/2511.02996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale What Counts, Mask What Matters: Evaluating Foundation Models for Zero-Shot Cross-Domain Wi-Fi Sensing](https://arxiv.org/abs/2511.18792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Decentralized Learning with FLock](https://arxiv.org/abs/2507.15349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Up Temporal Domain Generalization via Temporal Experts Averaging](https://arxiv.org/abs/2509.26045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciAgent: A Unified Multi-Agent System for Generalistic Scientific Reasoning](https://arxiv.org/abs/2511.08151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCI-Reason: A Dataset with Chain-of-Thought Rationales for Complex Multimodal Reasoning in Academic Areas](https://arxiv.org/abs/2504.06637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciReasoner: Laying the Scientific Reasoning Ground Across Disciplines](https://arxiv.org/abs/2509.21320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCLARO: A Dataset for Grounded Scenario-Level Scene Understanding and ScenarioCLIP for Benchmarking](https://arxiv.org/abs/2511.20274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

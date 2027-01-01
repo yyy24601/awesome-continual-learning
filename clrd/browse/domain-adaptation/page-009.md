@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tremerity-Fi: Non-Contact Daily-Life Tremor Severity Assessment by Commercial mmWave Radar](https://doi.org/10.1109/iwqos70441.2026.11661194) | 2026 | IEEE/ACM International Symposium on Quality of Service (IWQoS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Trust-Aware Joint Feature-Prediction Discrepancy for Robust Domain Adaptation](https://arxiv.org/abs/2605.25119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthiness Costs of Domain Adaptation in Small Language Models:A Cross-Architecture Empirical Study](https://arxiv.org/abs/2608.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthy deep domain adaptation for wearable photoplethysmography signal analysis with decision-theoretic uncertainty quantification](https://arxiv.org/abs/2604.17480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trustworthy Zero-Shot Cross-Domain State-of-Health Prediction for Lithium-Ion Batteries with a Multi-Scale Kolmogorov–Arnold Network](https://doi.org/10.3390/computation14120342) | 2026 | Computation | — | — | Metadata verified | metadata_api |
+| [T-SAR-JEPA: Self-Supervised Temporal Anomaly Detection in SAR Amplitude Stacks via Latent Prediction](https://doi.org/10.1109/igarss60577.2026.11728278) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TSSDA: An Autonomous Agent for Constructing a Time-Series Text-to-SQL Benchmark](https://arxiv.org/abs/2611.02132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tunable Domain Adaptation Using Unfolding](https://doi.org/10.1109/tai.2026.3679328) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TurnFSM for Full-Duplex Dialogue System: Internalizing State-Machine Logic for Streaming Semantic Voice Activity Detection and Utterance-Level Rejection](https://arxiv.org/abs/2609.04240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tutoring Large Language Models to be Domain-adaptive, Precise, and Safe](https://arxiv.org/abs/2602.13860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Tutoring Large Language Models to be Domain-adaptive, Precise and Safe](https://arxiv.org/abs/2609.23071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Two-Stage Bengali Sentiment Classification: Domain Adaptation Through Continual Learning and Parameter-Efficient Fine-Tuning](https://doi.org/10.1109/isai-nlp66160.2025.11320544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Fine-Tuning for Protein Sequence Generation with Targeted Amino-Acid Composition](https://arxiv.org/abs/2606.27939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UAVFF3D: A Geometry-Aware Benchmark for Feed-Forward UAV 3D Reconstruction](https://arxiv.org/abs/2605.17942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UDAPose: Unsupervised Domain Adaptation for Low-Light Human Pose Estimation](https://arxiv.org/abs/2604.10485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UDA-Restoration: Bridging Unsupervised Domain Adaptation and Multi-Degradation Denoising for Enhanced AV Semantic Segmentation](https://arxiv.org/abs/2611.27097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UF-AMA: A unified framework for cross-domain emotion recognition via adaptive multimodal alignment](https://arxiv.org/abs/2606.00170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultrasound Vision-Language Alignment via Contrastive Learning](https://arxiv.org/abs/2605.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,7 +160,7 @@
 | [A Greek Government Decisions Dataset for Public-Sector Analysis and Insight](https://arxiv.org/abs/2512.05647) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgriGPT: a Large Language Model Ecosystem for Agriculture](https://arxiv.org/abs/2508.08632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI in Agriculture: A Survey of Deep Learning Techniques for Crops, Fisheries and Livestock](https://arxiv.org/abs/2507.22101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report](https://doi.org/10.1109/iccvw69036.2025.00587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report](https://doi.org/10.1109/iccvw69036.2025.00587) | 2025 | ICCV Workshop | — | — | Metadata verified | metadata_api |
 | [AI-Powered Assistant for Long-Term Access to RHIC Knowledge](https://arxiv.org/abs/2509.09688) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIR: Rethinking Image-Text Offset Alignment in Multimodal Contrastive Representation Space](https://arxiv.org/abs/2506.10895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Large Language Model for Chemistry and Retrosynthesis Predictions](https://arxiv.org/abs/2507.01444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Autonomous Source Knowledge Selection in Multi-Domain Adaptation](https://arxiv.org/abs/2512.14710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AyurParam: A State-of-the-Art Bilingual Language Model for Ayurveda](https://arxiv.org/abs/2511.02374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BARD10: A New Benchmark Reveals Significance of Bangla Stop-Words in Authorship Attribution](https://arxiv.org/abs/2511.08085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BD Open LULC Map: High-resolution land use land cover mapping &amp; benchmarking for urban development in Dhaka, Bangladesh](https://doi.org/10.1109/icip55913.2025.11084396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BeetleVerse: A Study on Taxonomic Classification of Ground Beetles](https://arxiv.org/abs/2504.13393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BehaveGPT: A Foundation Model for Large-scale User Behavior Modeling](https://arxiv.org/abs/2505.17631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Akan ASR Models Across Domain-Specific Datasets: A Comparative Evaluation of Performance, Scalability, and Adaptability](https://arxiv.org/abs/2507.02407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Open-Source Large Language Models on Healthcare Text Classification Tasks](https://arxiv.org/abs/2503.15169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Vector, Graph and Hybrid Retrieval Augmented Generation (RAG) Pipelines for Open Radio Access Networks (ORAN)](https://arxiv.org/abs/2507.03608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEST-RQ-Based Self-Supervised Learning for Whisper Domain Adaptation](https://doi.org/10.1109/icassp55912.2026.11462685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEVUDA++: Geometric-aware Unsupervised Domain Adaptation for Multi-View 3D Object Detection](https://arxiv.org/abs/2509.14151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Negation Detection: Comprehensive Assertion Detection Models for Clinical NLP](https://arxiv.org/abs/2503.17425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Ranked Lists: The SARAL Framework for Cross-Lingual Document Set Retrieval](https://arxiv.org/abs/2511.03228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Real Data: Synthetic Data through the Lens of Regularization](https://arxiv.org/abs/2510.08095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision-Language Models](https://arxiv.org/abs/2504.14224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Similarity: A Gradient-based Graph Method for Instruction Tuning Data Selection](https://arxiv.org/abs/2502.11062) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives](https://arxiv.org/abs/2511.08029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
