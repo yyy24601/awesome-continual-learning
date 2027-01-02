@@ -4,15 +4,15 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 9,486 |
-| metadata verified | 8,952 |
+| records | 9,488 |
+| metadata verified | 8,958 |
 | identity review | 362 |
 | venue review | 182 |
 | venue unresolved | 373 |
-| year unknown | 100 |
+| year unknown | 98 |
 | arxiv id | 8,283 |
-| doi | 1,476 |
-| paper url | 9,415 |
+| doi | 1,482 |
+| paper url | 9,419 |
 
 ## Venue labels (provisional)
 
@@ -32,7 +32,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | TPAMI | 46 |
 | INTERSPEECH | 44 |
 | ICASSP | 43 |
-| EMNLP | 40 |
+| EMNLP | 39 |
 | CVPR Workshop | 32 |
 | Pattern Recognition | 27 |
 | IJCNN | 25 |
@@ -201,6 +201,8 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | American Journal of Physics | 2 |
 | Psychological Review | 2 |
 | ACM MM 22 | 2 |
+| International Journal of Data Analysis Techniques and Strategies | 1 |
+| Infrared Physics &amp; Technology | 1 |
 | Radiotherapy and Oncology | 1 |
 | ASAIO Journal | 1 |
 | Circulation | 1 |
@@ -685,6 +687,8 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Continual Learning and Deep Networks Workshop at the Neural Information Processing System Conference | 1 |
 | Proceedings of the Artificial Life Conference | 1 |
 | Stochastics and Partial Differential Equations: Analysis and Computations | 1 |
+| Proceedings of the  Conference on Empirical Methods in Natural
+          Language Processing | 1 |
 | Annual Reliability and Maintainability Symposium (RAMS) | 1 |
 | Physics Procedia | 1 |
 | Jeff Dean. arXiv | 1 |
@@ -750,20 +754,21 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2018 | 194 |
 | 2019 | 327 |
 | 2020 | 502 |
-| 2021 | 617 |
-| 2022 | 245 |
+| 2021 | 618 |
+| 2022 | 246 |
 | 2023 | 1113 |
 | 2024 | 1249 |
 | 2025 | 2091 |
 | 2026 | 2749 |
-| unknown | 100 |
+| 2027 | 2 |
+| unknown | 98 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
 | arXiv | 8142 |
-| Crossref | 1392 |
+| Crossref | 1398 |
 | xialeiliu/Awesome-Incremental-Learning | 1006 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
@@ -795,11 +800,11 @@ No venue is an exclusion criterion. Rank matches, where available, are provision
 
 | Metric | Count |
 |---|---:|
-| with explicit audit | 9079 |
-| explicit exact matches | 8788 |
+| with explicit audit | 9092 |
+| explicit exact matches | 8794 |
 | arxiv pending | 0 |
-| crossref pending | 7811 |
-| ccf rank matches | 1854 |
-| icore rank matches | 1517 |
+| crossref pending | 7797 |
+| ccf rank matches | 1853 |
+| icore rank matches | 1516 |
 
 Rank matches are provisional, derived from the attributed 2026 transcriptions. No ranking-based exclusions.

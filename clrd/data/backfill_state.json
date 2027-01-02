@@ -169,6 +169,16 @@
       "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
       "sources": "arxiv,openalex,crossref,openreview",
       "start": "2026-12-01"
+    },
+    "monthly-2027-01": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2027-01-02",
+      "last_attempt_utc": "2027-01-02T11:39:26.325501+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "arxiv,openalex,crossref,openreview",
+      "start": "2027-01-01"
     }
   }
 }
