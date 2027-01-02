@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixed data-source transfer learning for a turbulence model augmented physics-informed neural network](https://doi.org/10.1017/dce.2026.10054) | 2026 | Data-Centric Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Channel Experts: Static Sparse Supports with Input-Adaptive Mixing for Pointwise Projections](https://arxiv.org/abs/2608.23794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Experts with Token-Level Cross-Attention Fusion for Implicit Emotion Recognition](https://doi.org/10.3390/bdcc10120433) | 2026 | Big Data and Cognitive Computing | — | — | Metadata verified | metadata_api |
+| [MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning](https://arxiv.org/abs/2610.01352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-agnostic information transfer and fusion for classification with label noise](https://arxiv.org/abs/2604.25845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-Driven GPR Inversion Network With Surrogate Forward Solver](https://doi.org/10.1109/jstars.2026.3738229) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MODERN APPROACHES TO PHYSICAL EDUCATION OF STUDENTS IN TECHNICAL FIELDS](https://doi.org/10.67034/2786-8354.2026.20.4.17) | 2026 | Реабілітаційні та фізкультурно-рекреаційні аспекти розвитку людини (Rehabilitation &amp; recreation) | — | — | Metadata verified | metadata_api |
+| [MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Task-Conditioned Mixture-of-Experts Transformers](https://arxiv.org/abs/2603.15265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MolGraphBench: A Benchmark of GNN Architectures for Molecular Regression Tasks](https://arxiv.org/abs/2602.20573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MonkeyGuard: A YOLOv8n-based Real-Time Monkey Detection Framework for Smart Crop Protection](https://doi.org/10.13052/jmm1550-4646.22622) | 2026 | Journal of Mobile Multimedia | — | — | Metadata verified | metadata_api |
+| [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Motor compound fault diagnosis using an attention-based cross-talk architecture](https://arxiv.org/abs/2610.25893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,6 +189,7 @@
 | [QSTAR: Quantum Selective Transfer with Adaptive Routing](https://arxiv.org/abs/2607.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality Detection of Stored Potatoes via Transfer Learning: A CNN and Vision Transformer Approach](https://arxiv.org/abs/2601.00645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification](https://arxiv.org/abs/2604.08502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Global Urban Domain Shifts Using AlphaEarth Embeddings](https://doi.org/10.1109/jstars.2026.3769866) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Quantifying Memorization and Privacy Risks in Genomic Language Models](https://doi.org/10.1145/3807503.3819470) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantifying Prior Dominance in RAG Systems](https://arxiv.org/abs/2606.23695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative Evaluation of the Severity of Posttraumatic Stress Disorder through Transfer Learning from Specific Phobia Data](https://arxiv.org/abs/2605.25933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Quantum-to-Quantum Transfer Learning Exhibits Improved Robustness in Low-Data Regimes](https://arxiv.org/abs/2605.09118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quasi-SVD: Learning a Lie-constrained matrix factorisation for real-time imaging](https://arxiv.org/abs/2607.25967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution](https://arxiv.org/abs/2612.11670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Readable, at the boundary exchangeable, and choosing: short relations and a thin self in a 168-dimensional collision world](https://doi.org/10.5281/zenodo.25367974) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
-| [Real-Time Human Activity Recognition for Mobile Robots](https://doi.org/10.1007/978-3-032-32895-3_28) | 2026 | Springer eBooks | — | — | Metadata verified | metadata_api |
-| [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RECaST-Surv: A Calibrated Borrowing Method for Survival Endpoints in Unequal Randomized Trials](https://arxiv.org/abs/2609.19109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recovery, Transfer and Forgetting with On-Policy Distillation](https://arxiv.org/abs/2612.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

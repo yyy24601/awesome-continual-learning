@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Feature Aggregation for Efficient Continual Learning of Complex Facial Expressions](https://arxiv.org/abs/2512.12277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Feature-based Graph Attention Networks Improve Online Continual Learning](https://arxiv.org/abs/2502.09143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedCCL: Federated Clustered Continual Learning Framework for Privacy-focused Energy Forecasting](https://doi.org/10.1109/icfec65699.2025.00012) | 2025 | IEEE 9th International Conference on Fog and Edge Computing (ICFEC) | — | — | Metadata verified | metadata_api |
 | [FedDAA: Dynamic Client Clustering for Concept Drift Adaptation in Federated Learning](https://arxiv.org/abs/2506.21054) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Investigating Training and Generalization in Faithful Self-Explanations of Large Language Models](https://arxiv.org/abs/2512.07288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Investigation of D-Wave quantum annealing for training Restricted Boltzmann Machines and mitigating catastrophic forgetting](https://doi.org/10.21203/rs.3.rs-7429388/v1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IPSeg: Image Posterior Mitigates Semantic Drift in Class-Incremental Segmentation](https://arxiv.org/abs/2502.04870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IRA: Adaptive Interest-aware Representation and Alignment for Personalized Multi-interest Retrieval](https://arxiv.org/abs/2504.17529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

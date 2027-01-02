@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detecting Student Disengagement in Online Classes Using Deep Learning: A Review](https://arxiv.org/abs/2411.10464) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Developmental Predictive Coding Model for Early Infancy Mono and Bilingual Vocal Continual Learning](https://doi.org/10.1007/978-3-031-72350-6_2) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development of a 3D virtual world tool for sustainable energy education](https://arxiv.org/abs/2410.10586) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Active Learning: Balancing Effective Data Selection and Privacy](https://arxiv.org/abs/2410.00542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Distributed Inference for Multicenter Clinical Studies](https://arxiv.org/abs/2402.08156) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Online Learning of Weakly Coupled MDP Policies for Load Balancing and Auto Scaling](https://arxiv.org/abs/2406.14141) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning under Haphazard Input Conditions: A Comprehensive Review and Analysis](https://arxiv.org/abs/2404.04903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning via Memory: Retrieval-Augmented Detector Adaptation](https://arxiv.org/abs/2409.10716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online MDP with Transition Prototypes: A Robust Adaptive Approach](https://arxiv.org/abs/2412.14075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Omnidirectional Jumping Trajectory Planning for Quadrupedal Robots on Uneven Terrains](https://arxiv.org/abs/2411.04494) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Context-aware Gated Convex Mixtures of LSTM Experts for Nonlinear System Identification](https://arxiv.org/abs/2608.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Controlled Audit of Architectural Complexity in Uncertainty-Aware Multi-Organ Ultrasound Classification](https://arxiv.org/abs/2608.28063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Convex Formulation of the Multi-Commodity Dynamic Traffic Assignment](https://doi.org/10.1109/lcsys.2026.3708573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A coupled prediction-correction Hughes&#x27; model for congested crowd motion](https://arxiv.org/abs/2606.02899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action-Conditioned Sparse Mixture-of-Experts World Model for Predicting Microplate Observations in Robotic Chemistry](https://doi.org/10.26434/chemrxiv.15012244/v1) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference](https://arxiv.org/abs/2611.40668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active road noise control using networked mean-square learning and lightweight conditional compensation experts](https://arxiv.org/abs/2611.32040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A customer-centric framework for dynamic vehicle routing in freight transport with implications for road infrastructure](https://doi.org/10.7409/rabdim.026.020) | 2026 | Roads and Bridges – Drogi i Mosty | — | — | Metadata verified | metadata_api |
+| [AdaHome: An Adaptive Smart Home Assistant using Local Small Language Models](https://doi.org/10.1145/3776574.3831158) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AdapterMoE: A Two-Stage Hard-Routing Mixture-of-Experts Architecture for Multi-Crop Disease Recognition with Calibrated Rejection and Incremental Learning](https://arxiv.org/abs/2608.08808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive and Fine-grained Module-wise Expert Pruning for Efficient LoRA-MoE Fine-Tuning](https://arxiv.org/abs/2604.26340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Context Matters: Towards Provable Multi-Modality Guidance for Super-Resolution](https://arxiv.org/abs/2605.10470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Dynamic Routing for Cross-Modal Gesture Understanding in Immersive Interaction](https://doi.org/10.3791/75534) | 2026 | Journal of Visualized Experiments | — | — | Metadata verified | metadata_api |
 | [Adaptive Inverted-Index Routing for Granular Mixtures-of-Experts](https://arxiv.org/abs/2605.04952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +102,7 @@
 | [A Multi-task Mixture of Experts Framework for Malware Classification, Packing Detection, and Family Attribution](https://arxiv.org/abs/2606.30572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytical Resource Management for Fine-grained MoE Computation-Communication Overlap](https://arxiv.org/abs/2609.07536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Natural Decomposition Method for Essential Boundary Conditions in Noninterpolatory Meshfree Spaces](https://arxiv.org/abs/2606.07281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anchored Correlation Transport (Nagi-ACT): Bitrate-Adaptive OOD Shrinkage, Exact KKT Allocation, and Formal Boundary Laws for Low-Bit 256-Expert MoE Stock-GGUF](https://doi.org/10.5281/zenodo.25834591) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [An Emerging Retail Portfolio Management Application: Personalized, Tax-Aware Reinforcement Learning with Natural Language Goals](https://arxiv.org/abs/2608.05255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization](https://arxiv.org/abs/2612.19705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Empirical Study of Multi-Agent Collaboration for Automated Research](https://arxiv.org/abs/2603.29632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,6 +192,7 @@
 | [Beam Model Technical Report](https://arxiv.org/abs/2611.26358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behavioral Steering in a 35B MoE Language Model via SAE-Decoded Probe Vectors: One Agency Axis, Not Five Traits](https://arxiv.org/abs/2603.16335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](https://doi.org/10.1109/icaicta72237.2026.11811742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking and Model Quantization Evaluation Code for Local LLM Inference on a 128 GB Laptop](https://doi.org/10.5281/zenodo.25818202) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Benchmarking Composable Compression Techniques in Mixture-of-Experts LLMs](https://arxiv.org/abs/2608.21693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking EngGPT2-16B-A3B against Comparable Italian and International Open-source LLMs](https://arxiv.org/abs/2605.07731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking LLM-Guided Control-Plane Policies for Backend Fault Isolation in HAProxy](https://arxiv.org/abs/2608.10532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths](https://arxiv.org/abs/2608.14333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Geometric Complementarity: Coherent Overlap in Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2607.28308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models](https://arxiv.org/abs/2608.04454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Independent Optimization: Compression, MoE Routing, and Quantization Interactions in Multimodal Edge Intelligence](https://arxiv.org/abs/2607.20981) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
-| [Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation](https://arxiv.org/abs/2605.07111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Modality Harmony: Orthogonal Purification and Topology-Guided MoE for Conflict-Aware Multimodal Recommendation](https://doi.org/10.1145/3767308.3836499) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation](https://arxiv.org/abs/2611.35631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Routing: Characterising Expert Tuning and Representation in Vision Mixture-of-Experts](https://arxiv.org/abs/2605.20610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Routing: Decoupling Expert Dispatch and Aggregation in Sparse Mixture-of-Experts](https://arxiv.org/abs/2608.08853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Routing Flips: Asymmetric Silencing, Entropy Divergence, and Bitwise-Exact Diagnosis of MoE Reinforcement Learning](https://arxiv.org/abs/2612.02954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond Routing Flips: How Numerical Mismatch Changes Learning Signals in Mixture-of-Experts Reinforcement Learning](https://arxiv.org/abs/2612.02954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2608.01437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Routing Weights: Faithful Response-Level Interpretation of Mixture-of-Experts Reward Models via Contribution Contrast](https://arxiv.org/abs/2608.06400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL](https://arxiv.org/abs/2604.28123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Task-Agnostic: Task-Aware Grouping for Communication-Efficient Multi-Task MoE Inference](https://arxiv.org/abs/2606.01007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets](https://arxiv.org/abs/2612.05672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](https://arxiv.org/abs/2612.18209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond the Trace: Coupling an Interpretable Reasoning-State Readout to Native MoE Routing](https://arxiv.org/abs/2608.17638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

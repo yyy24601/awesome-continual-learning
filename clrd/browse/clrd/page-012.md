@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Continuously Learning New Words in Automatic Speech Recognition](https://doi.org/10.1109/icassp49660.2025.10889216) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning](https://doi.org/10.1109/tcsvt.2025.3529423) | 2025 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CPT-Boosted Wav2vec2.0: Towards Noise Robust Speech Recognition for Classroom Environments](https://doi.org/10.1109/icassp49660.2025.10890830) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Dark Experience for Incremental Keyword Spotting](https://doi.org/10.1109/icassp49660.2025.10890228) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -204,3 +203,4 @@
 | [WP-FSCIL: A Well-Prepared Few-Shot Class-Incremental Learning Framework for Pill Recognition](https://doi.org/10.1109/jbhi.2025.3548691) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |
 | [Adaptive federated class-Incremental learning for reducing catastrophic forgetting](https://doi.org/10.1016/j.eswa.2025.128442) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Continual Self-Supervised Learning with Masked Autoencoders in Remote Sensing](https://doi.org/10.1109/lgrs.2025.3579585) | 2025 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | metadata_api |

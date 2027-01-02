@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [M-CALLM: Multi-level Context Aware LLM Framework for Group Interaction Prediction](https://arxiv.org/abs/2511.14661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers](https://doi.org/10.1609/aaai.v40i42.40895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanistic Fine-tuning for In-context Learning](https://arxiv.org/abs/2505.14233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations](https://arxiv.org/abs/2511.22697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis](https://arxiv.org/abs/2501.13277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Medical Incident Causal Factors and Preventive Measures Generation Using Tag-based Example Selection in Few-shot Learning](https://doi.org/10.1109/bigdata66926.2025.11402504) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&amp;A Forums](https://arxiv.org/abs/2503.16513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedSAGa: Few-shot Memory Efficient Medical Image Segmentation using Gradient Low-Rank Projection in SAM](https://doi.org/10.1109/isbi60581.2025.10980779) | 2025 | IEEE 22nd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Beyond Data Scarcity: A Frequency-Driven Framework for Zero-Shot Forecasting](https://arxiv.org/abs/2411.15743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Deepfake Images: Detecting AI-Generated Videos](https://arxiv.org/abs/2404.15955) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Few-shot Object Detection: A Detailed Survey](https://arxiv.org/abs/2408.14249) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Scores: A Modular RAG-Based System for Automatic Short Answer Scoring with Feedback](https://doi.org/10.1109/access.2024.3508747) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bilingual Sexism Classification: Fine-Tuned XLM-RoBERTa and GPT-3.5 Few-Shot Learning](https://arxiv.org/abs/2406.07287) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&amp;A](https://arxiv.org/abs/2412.12358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Block Expanded DINORET: Adapting Natural Domain Foundation Models for Retinal Imaging Without Catastrophic Forgetting](https://arxiv.org/abs/2409.17332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification](https://arxiv.org/abs/2403.17530) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

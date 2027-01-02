@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](https://arxiv.org/abs/2612.02025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning](https://arxiv.org/abs/2612.05488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Simple Flow Gradient: Fine-Tuning Flow Policies with the Direct Q-Gradient](https://arxiv.org/abs/2611.37096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation](https://arxiv.org/abs/2604.16830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The importance of Technological Education in the Lifelong Learning of Nurses](https://doi.org/10.24283/hjns.202544) | 2026 | Hellenic Journal of Nursing Science | — | — | Metadata verified | metadata_api |
 | [The Intruder Threshold: A Spectral Law for LoRA Fine-Tuning](https://arxiv.org/abs/2607.23711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The logarithmic strong convergence rate of the Euler--Maruyama scheme for SDEs with discontinuous diffusion is sharp](https://arxiv.org/abs/2612.20184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Templates: Revisiting Zero-Shot Remote Sensing through Meta-Prompting](https://arxiv.org/abs/2606.20702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Text: LLM-Based Dimensional Emotion Evaluation in Multimodal Dialogue](https://arxiv.org/abs/2609.39072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the training data: domain adaptation and generalization in autonomous driving](https://doi.org/10.3217/9ap2b-53w77) | 2026 | TUGraz OPEN Library (Graz University of Technology) | — | — | Metadata verified | metadata_api |
 | [Beyond Wasserstein Proximity: Finding Better Transfer Sources](https://arxiv.org/abs/2610.35314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIFROST: Bridging Invariant Feature Representation for Observation-space Sim2Real Transfer](https://arxiv.org/abs/2607.01410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Directional Routing in Transformers](https://arxiv.org/abs/2603.14923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation](https://arxiv.org/abs/2611.09717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisasterVLG: Vision-Language Grounding and Evidence-Based Reasoning for Disaster Scene Understanding](https://arxiv.org/abs/2611.12144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminator-Guided Adaptive Diffusion for Source-Free Test-Time Adaptation under Image Corruptions](https://arxiv.org/abs/2604.23636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

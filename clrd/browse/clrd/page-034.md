@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FeTrIL++: Feature Translation for Exemplar-Free Class-Incremental Learning with Hill-Climbing](https://arxiv.org/abs/2403.07406) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FeTT: Continual Class Incremental Learning via Feature Transformation Tuning](https://arxiv.org/abs/2405.11822) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Few-Shot Class-Incremental Audio Classification With Adaptive Mitigation of Forgetting and Overfitting](https://doi.org/10.1109/taslp.2024.3385287) | 2024 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | metadata_api |
 | [Few Shot Class Incremental Learning using Vision-Language models](https://arxiv.org/abs/2405.01040) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [MMAL: Multi-Modal Analytic Learning for Exemplar-Free Audio-Visual Class Incremental Tasks](https://doi.org/10.1145/3664647.3681607) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
 | [Modality-Inconsistent Continual Learning of Multimodal Large Language Models](https://arxiv.org/abs/2412.13050) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Model Editing at Scale leads to Gradual and Catastrophic Forgetting](https://arxiv.org/abs/2401.07453) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Model-Free Unsupervised Anomaly Detection Framework in Multivariate Time-Series of Industrial Dynamical Systems](https://arxiv.org/abs/2405.08349) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

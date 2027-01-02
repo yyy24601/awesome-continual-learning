@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MetaGPT: Merging Large Language Models Using Model Exclusive Task Arithmetic](https://arxiv.org/abs/2406.11385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Catastrophic Forgetting in Language Transfer via Model Merging](https://arxiv.org/abs/2407.08699) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Social Biases in Language Models through Unlearning](https://arxiv.org/abs/2406.13551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Training Imbalance in LLM Fine-Tuning via Selective Parameter Merging](https://arxiv.org/abs/2410.03743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Decouple-Then-Merge: Towards Better Training for Diffusion Models](https://arxiv.org/abs/2410.06664) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Deep neural network fusion via graph matching with applications to model ensemble and federated learning](https://proceedings.mlr.press/v162/liu22k/liu22k.pdf) | 2022 (hint) | Unknown | — | — | Candidate | — |
 | [Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions](https://www.sciencedirect.com/science/article/pii/S295016012500049X) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Differentiable DARE-TIES for NeurIPS 2024 LLM Merging Competition](https://openreview.net/attachment?id=4jqff9QeUD&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |

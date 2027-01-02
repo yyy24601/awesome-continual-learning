@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Low-Complexity Acoustic Scene Classification with Device Information in the DCASE 2025 Challenge](https://arxiv.org/abs/2505.01747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-resource Information Extraction with the European Clinical Case Corpus](https://arxiv.org/abs/2503.20568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Resource Neural Machine Translation Using Recurrent Neural Networks and Transfer Learning: A Case Study on English-to-Igbo](https://arxiv.org/abs/2504.17252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Resource Transliteration for Roman-Urdu and Urdu Using Transformer-Based Models](https://arxiv.org/abs/2503.21530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low Tensor-Rank Adaptation of Kolmogorov--Arnold Networks](https://arxiv.org/abs/2502.06153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-ABSA: A Multilingual Dataset for Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2502.11824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning Models for Reinforced Concrete Pipes Condition Prediction: The State-of-the-Art Using Artificial Neural Networks and Multiple Linear Regression in a Wisconsin Case Study](https://arxiv.org/abs/2502.00363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Making deep neural networks work for medical audio: representation, compression and domain adaptation](https://arxiv.org/abs/2506.13970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Many-Body Neural Network Wavefunction for a Non-Hermitian Ising Chain](https://doi.org/10.1103/q8p7-k7ms) | 2025 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis](https://arxiv.org/abs/2505.09358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Autoencoder Self Pre-Training for Defect Detection in Microelectronics](https://arxiv.org/abs/2504.10021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Self-Supervised Pre-Training for Text Recognition Transformers on Large-Scale Datasets](https://arxiv.org/abs/2503.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematics of Digital Twins and Transfer Learning for PDE Models](https://arxiv.org/abs/2501.06400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\mathsf{CSMAE&#126;}$:&#126;Cataract Surgical Masked Autoencoder (MAE) based Pre-training](https://arxiv.org/abs/2502.08822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measure Domain&#x27;s Gap: A Similar Domain Selection Principle for Multi-Domain Recommendation](https://arxiv.org/abs/2505.20227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanics Informatics: A paradigm for efficiently learning constitutive models](https://doi.org/10.1016/j.jmps.2025.106239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model](https://doi.org/10.11591/ijai.v14.i3.pp2367-2378) | 2025 | IAES International Journal of Artificial Intelligence (IJ-AI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -189,18 +204,3 @@
 | [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stiff Transfer Learning for Physics-Informed Neural Networks](https://arxiv.org/abs/2501.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stream Automatic Detection with Convolutional Neural Network (SAD-CNN)](https://arxiv.org/abs/2503.17202) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Streamlining Resilient Kubernetes Autoscaling with Multi-Agent Systems via an Automated Online Design Framework](https://arxiv.org/abs/2505.21559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Alignment in Link Prediction](https://arxiv.org/abs/2505.04939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surrogate-based multiscale analysis of experiments on thermoplastic composites under off-axis loading](https://arxiv.org/abs/2501.10193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey Transfer Learning: Recycling Data with Silicon Responses](https://arxiv.org/abs/2501.06577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sustainable Smart Farm Networks: Enhancing Resilience and Efficiency with Decision Theory-Guided Deep Reinforcement Learning](https://arxiv.org/abs/2505.03721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SVD Based Least Squares for X-Ray Pneumonia Classification Using Deep Features](https://arxiv.org/abs/2504.20970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SWIPTNet: A Unified Deep Learning Framework for SWIPT based on GNN and Transfer Learning](https://arxiv.org/abs/2502.03928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tab2Visual: Overcoming Limited Data in Tabular Data Classification Using Deep Learning with Visual Representations](https://arxiv.org/abs/2502.07181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TabKAN: Advancing Tabular Data Analysis using Kolmogorov-Arnold Network](https://doi.org/10.1007/s44379-025-00042-y) | 2025 | Machine Learning for Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Target Speaker Lipreading by Audio-Visual Self-Distillation Pretraining and Speaker Adaptation](https://arxiv.org/abs/2502.05758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [tCURLoRA: Tensor CUR Decomposition Based Low-Rank Parameter Adaptation and Its Application in Medical Image Segmentation](https://doi.org/10.1007/978-3-032-05325-1_55) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching AI to Handle Exceptions: Supervised Fine-Tuning with Human-Aligned Judgment](https://arxiv.org/abs/2503.02976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEM^3-Learning: Time-Efficient Multimodal Multi-Task Learning for Advanced Assistive Driving](https://arxiv.org/abs/2506.18084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Chunking Enhances Recognition of Implicit Sequential Patterns](https://arxiv.org/abs/2506.00588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Textile Analysis for Recycling Automation using Transfer Learning and Zero-Shot Foundation Models](https://arxiv.org/abs/2506.06569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection](https://arxiv.org/abs/2612.42308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DEX: Digit-Level Early Exit for Energy-Efficient MSDF Neural Network Inference](https://arxiv.org/abs/2610.11748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiariZen Explained: A Tutorial for the Open Source State-of-the-Art Speaker Diarization Pipeline](https://arxiv.org/abs/2604.21507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](https://arxiv.org/abs/2612.17707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diet Your LLM: Dimension-wise Global Pruning of LLMs via Merging Task-specific Importance Score](https://arxiv.org/abs/2603.23985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffCVE: Diffusion-based Compressed Video Enhancement](https://arxiv.org/abs/2607.07195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Difference Feature Map Distillation: Transferring Inter-Sample Relational Knowledge Towards Efficient Transformer-Based Tracking](https://doi.org/10.1109/iv66570.2026.11624050) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search](https://arxiv.org/abs/2603.05105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffKD-DCIS: Predicting Upgrade of Ductal Carcinoma In Situ with Diffusion Augmentation and Knowledge Distillation](https://arxiv.org/abs/2601.01507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diff-KD: Diffusion-based Knowledge Distillation for Collaborative Perception under Corruptions](https://doi.org/10.1109/icme66108.2026.11791455) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Digital Twin-Driven Communication-Efficient Federated Anomaly Detection for Industrial IoT](https://arxiv.org/abs/2601.01701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Flow-Map Distillation on Relation Manifolds for Image Restoration](https://doi.org/10.1145/3767308.3836125) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FMOPF: Latent Flow Matching with Constraint-Aware Interaction Priors for AC Optimal Power Flow](https://arxiv.org/abs/2607.22788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Focus Session: Hardware and Software Techniques for Accelerating Multimodal Foundation Models](https://doi.org/10.23919/date69613.2026.11539480) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Folding Language Models into Themselves](https://arxiv.org/abs/2611.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](https://arxiv.org/abs/2611.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](https://arxiv.org/abs/2612.44716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fracast-0: Fractal Weight Sharing for a Time Series Foundation Model with Only 85K Parameters](https://arxiv.org/abs/2609.32209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Aware Promptable Segmentation of Adenomyosis in Ultrasound Images via Haar-Enhanced MedSAM Knowledge Distillation](https://doi.org/10.1007/s11596-026-00265-x) | 2026 | Current Medical Science | — | — | Metadata verified | metadata_api |
-| [Freshness-Aware Constrained Sensing-Aided Beam Prediction with Knowledge Distillation](https://arxiv.org/abs/2609.01225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents](https://doi.org/10.1145/3797905.3800542) | 2026 | Proceedings of the 40th ACM International Conference on Supercomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation](https://doi.org/10.1109/vts69484.2026.11563378) | 2026 | IEEE 44th VLSI Test Symposium (VTS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAGA: Synthetic Agentic Graph Architecture for Temporal Benchmark Generation](https://doi.org/10.14778/3827998.3828134) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud Detection](https://arxiv.org/abs/2606.08146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction](https://arxiv.org/abs/2607.22271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection](https://arxiv.org/abs/2604.19031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition](https://doi.org/10.1109/smc63593.2026.11788742) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SALT-GNN: Handling Dense Neighborhoods in Anti-Money Laundering Graphs via Statistics-Aware Attention](https://arxiv.org/abs/2607.10131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAPS: The Sparse Array Programming Suite](https://arxiv.org/abs/2612.32920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SatQNet: Satellite-assisted Quantum Network Entanglement Routing Using Directed Line Graph Neural Networks](https://arxiv.org/abs/2604.09306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SBM With Multiple Samples: Improved Spectral Recovery](https://arxiv.org/abs/2606.24141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaffold: Support Graph Theory Based Sparsification for Graph Neural Networks](https://arxiv.org/abs/2609.31466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ScaGNN: a Graph Neural Network for Multiple Scattering Simulations](https://arxiv.org/abs/2609.37509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalability of Graph Neural Network Policies in Wireless Communication Networks](https://arxiv.org/abs/2609.06066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable and Efficient Joint Spiking Embedding Predictive Architecture for Large-Scale Dynamic Graphs](https://arxiv.org/abs/2607.18412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable and Reliable State-Aware Inference of High-Impact N-k Contingencies](https://arxiv.org/abs/2602.09461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Subgraph Concept Networks: Concept Levels in Graph Classification](https://arxiv.org/abs/2604.18868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subgraph Filtering for Fair Graph Neural Networks](https://arxiv.org/abs/2608.26437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject-Independent EEG Classification of Alcoholism: How Much of the Reported Accuracy Is Subject Fingerprinting](https://doi.org/10.69717/jaest.v6.i4.234) | 2026 | Journal of Applied Engineering Science &amp; Technology | — | — | Metadata verified | metadata_api |
-| [Submodular Multi-Agent Reinforcement Learning for Effective Online Distributed Task Allocation](https://arxiv.org/abs/2605.13269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SUCRe: Selective Uncertainty-Aware Contrastive Representation for Graph Transfer Learning](https://arxiv.org/abs/2609.30826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SuperCond-GNN: Scalable Graph Neural Network Surrogate for Superconducting Circuit Simulations](https://arxiv.org/abs/2606.23548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Super-Resolution Initialization of High-Fidelity CFD Simulations for Pebble-Bed Reactors](https://arxiv.org/abs/2609.02656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Super-resolution of turbulent reacting flows on complex meshes using graph neural networks](https://arxiv.org/abs/2603.01080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervised Deep Multimodal Matrix Factorization for Interpretable Brain Network Analysis](https://arxiv.org/abs/2605.13312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supplementary Code, Data, and Results for: Compact Adaptive Graph Neural Networks with Clear-Sky Residuals for Solar Forecasting](https://doi.org/10.5281/zenodo.25555867) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Supplementary Material for Augmented Graph Neural Networks for chemical classification](https://doi.org/10.5281/zenodo.25629940) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
-| [Supplementary Material for Augmented Graph Neural Networks for chemical classification](https://doi.org/10.5281/zenodo.25615851) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
-| [Supplementary material to &quot;Topology shortcuts and label-induced evaluation pitfalls in debris-flow corridor graph learning: the Gyirong Port event&quot;](https://doi.org/10.5194/egusphere-2026-6436-supplement) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Supplementary Research Data for Graph Neural Networks and Explainability for Credit Risk Assessment: A Systematic Literature Review of Relational and Alternative Data Approaches](https://doi.org/10.5281/zenodo.25186061) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Suppression of $^{14}\mathrm{C}$ photon hits in large liquid scintillator detectors via spatiotemporal deep learning](https://doi.org/10.1103/6d6b-yfxx) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surprisingly Simple and Effective Multi-Domain Graph Foundation Model through Graph-to-Table Alignment](https://arxiv.org/abs/2607.11374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

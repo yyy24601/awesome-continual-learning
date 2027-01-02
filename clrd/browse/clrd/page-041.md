@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dualprompt: Complementary prompting for rehearsal-free continual learning](https://arxiv.org/abs/2204.04799) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ELLE: Efficient Lifelong Pre-training for Emerging Data](https://arxiv.org/abs/2203.06311) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Fast Lifelong Adaptive Inverse Reinforcement Learning from Demonstrations](https://arxiv.org/abs/2209.11908) | 2022 | CoRL | — | — | Metadata verified | curated_label |
 | [Federated Continual Learning through distillation in pervasive computing](https://doi.org/10.1109/smartcomp55677.2022.00027) | 2022 | IEEE International Conference on Smart Computing (SMARTCOMP) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Essentials for Class Incremental Learning](https://arxiv.org/abs/2102.09517) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Evaluate On-the-job Learning Dialogue Systems and a Case Study for Natural Language Understanding](https://arxiv.org/abs/2102.13589) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Evaluating Continual Learning Algorithms by Generating 3D Virtual Environments](https://arxiv.org/abs/2109.07855) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Evolutionary Equilibrium Analysis for Decision on Block Size in Blockchain Systems](https://arxiv.org/abs/2110.09765) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

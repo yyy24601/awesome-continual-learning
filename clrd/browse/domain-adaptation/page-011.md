@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation of Drag Reduction Policy to Partial Measurements](https://arxiv.org/abs/2507.04309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation of Foundation LLMs for e-Commerce](https://arxiv.org/abs/2501.09706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain adaptation of large language models for geotechnical applications](https://arxiv.org/abs/2507.05613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of LLMs for Process Data](https://arxiv.org/abs/2509.03161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of VLM for Soccer Video Understanding](https://arxiv.org/abs/2505.13860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Techniques for Natural and Medical Image Classification](https://doi.org/10.1016/j.ins.2025.122608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Health Prognostics in Multi-sensor Systems Based on Multivariate Functional Data Analysis](https://arxiv.org/abs/2503.07854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEDN: A Hard-Easy Dual Network with Source Reliability Assessment for Cross-Subject EEG Emotion Recognition](https://doi.org/10.1109/jbhi.2026.3708734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous-Modal Unsupervised Domain Adaptation via Latent Space Bridging](https://arxiv.org/abs/2506.15971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Bayesian Framework for Multisource Domain Adaptation](https://arxiv.org/abs/2512.18553) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Multi-Positive Contrastive Learning for Patent Image Retrieval](https://arxiv.org/abs/2506.13496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HierDAMap: Towards Universal Domain Adaptive BEV Mapping via Hierarchical Perspective Priors](https://arxiv.org/abs/2503.06821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

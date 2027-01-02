@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Quantum-Classical Algorithm For Robust Optimization via Stochastic-Gradient Online Learning](https://doi.org/10.1007/s42484-026-00363-y) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Dynamic Regret for Online Frank-Wolfe](https://arxiv.org/abs/2302.05620) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Projection-free Online Continuous Submodular Maximization](https://arxiv.org/abs/2305.18442) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Space Bounds for Learning with Experts](https://arxiv.org/abs/2303.01453) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instant Representation Learning for Recommendation over Large Dynamic Graphs](https://arxiv.org/abs/2305.18622) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

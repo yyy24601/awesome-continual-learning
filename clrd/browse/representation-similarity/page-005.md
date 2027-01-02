@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Does Trust Help? A Leakage-Free Evaluation of Representation- and Aggregation-Based Defenses Against Backdoors in Federated Intrusion Detection](https://arxiv.org/abs/2610.14767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Representation Drift Does Not Reflect Functional Contribution: A Regime Analysis of Prompt Tuning](https://doi.org/10.1145/3799682.3840022) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
+| [When Verbalization Is Not Introspection: Causal Tests for Internal-State Reporting](https://arxiv.org/abs/2612.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis](https://arxiv.org/abs/2611.12869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whether untrained networks beat trained ones at V1 depends on a normalisation convention: evidence from two fMRI datasets](https://arxiv.org/abs/2611.15533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole-brain mapping of TMS-induced discomfort with large-scale concurrent TMS-fMRI](https://doi.org/10.1016/j.brs.2026.103271) | 2026 | Brain stimulation | — | — | Metadata verified | metadata_api |
+| [Windows Malware Analysis with Incomplete Evidence: Classifier Transfer Across Binaries, Sandbox Reports and Network Captures](https://arxiv.org/abs/2612.16544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WISE: A Long-Horizon Agent in Minecraft with Why-Which Reasoning](https://arxiv.org/abs/2606.12852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Witness Overlap: Directional Provenance Inside Open-Weight Model Families](https://arxiv.org/abs/2609.31784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WMAttack: Automated Attack Search for Adversarial Evaluation of World-Model Agents](https://arxiv.org/abs/2605.23220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XRISM/Resolve spectroscopy of the black hole X-ray binary GS 1354-645 during its 2026 outburst: Possible Fe K Absorption Features](https://arxiv.org/abs/2612.06933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ภาวะผู้นำแบบเห็นอกเห็นใจกับการทำงานเป็นทีมของครู สังกัดสำนักงานเขตพื้นที่การศึกษาประถมศึกษาเชียงราย เขต 3: : หลักฐานเชิงประจักษ์จากการวิเคราะห์สหสัมพันธ์คาโนนิคอล](https://so02.tci-thaijo.org/index.php/banditvijai/article/view/285921) | 2026 | Journal of Graduate Research | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Unsupervised EEG-based decoding of absolute auditory attention with canonical correlation analysis](https://arxiv.org/abs/2504.17724) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VAMamba: An Efficient Visual Adaptive Mamba for Image Restoration](https://arxiv.org/abs/2509.23601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Quantum Subspace Construction via Symmetry-Preserving Cost Functions](https://doi.org/10.1103/6hpp-zl5h) | 2025 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Variational Representational Similarity Analysis (vRSA) for M/EEG](https://arxiv.org/abs/2511.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLM-Guided Visual Place Recognition for Planet-Scale Geo-Localization](https://arxiv.org/abs/2507.17455) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vocabulary embeddings organize linguistic structure early in language model training](https://arxiv.org/abs/2510.07613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [2D discrete Yang-Mills equations on the torus](https://doi.org/10.3390/sym16070823) | 2024 | Symmetry | — | — | Metadata verified | metadata_api |
-| [Adapting Large Multimodal Models to Distribution Shifts: The Role of In-Context Learning](https://arxiv.org/abs/2405.12217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Discrete Particle Swarm Optimizer for the Design of Cryptographic Boolean Functions](https://arxiv.org/abs/2401.04567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing Academic Knowledge Retrieval via LLM-enhanced Representation Similarity Fusion](https://arxiv.org/abs/2410.10455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing Security in AI Systems: A Novel Approach to Detecting Backdoors in Deep Neural Networks](https://doi.org/10.1109/icc51166.2024.10622312) | 2024 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adversarially Robust Deepfake Detection via Adversarial Feature Similarity Learning](https://doi.org/10.1007/978-3-031-53311-2_37) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

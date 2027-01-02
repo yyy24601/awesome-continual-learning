@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How the Graph Construction Technique Shapes Performance in IoT Botnet Detection](https://arxiv.org/abs/2603.06654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How unconstrained machine-learning models learn physical symmetries](https://doi.org/10.1103/cnsd-p8nc) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HT-GNN: Hyper-Temporal Graph Neural Network for Customer Lifetime Value Prediction in Baidu Ads](https://arxiv.org/abs/2601.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-Centered AI for Safe Shuttle Car Routing in Underground Room-and-Pillar Coal Mines Using Graph Neural Networks](https://arxiv.org/abs/2606.09841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid DeepXAI Fusion Network for Interpretable Big Data Analytics and Secure Cloud Decision-Making Systems](https://doi.org/10.1142/s0218213026400154) | 2026 | International Journal on Artificial Intelligence Tools | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid spatial-temporal graph neural network Powered NDTs:Towards Next-Gen Smart Infrastructure Twins](https://arxiv.org/abs/2608.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HydroGCN: A Graph Neural Network surrogate of a shallow-water model for floodplain water-depth prediction -- application to the Lower Severn floodplain, UK](https://arxiv.org/abs/2612.19099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HydroSTG-Flood: Hydrology-enhanced spatiotemporal graph learning for daily damaging-flood susceptibility](https://doi.org/10.1016/j.jhydrol.2026.137098) | 2026 | Journal of Hydrology | — | — | Metadata verified | metadata_api |
+| [HyGRAIL: Cost-Aware and Evidence-Grounded Scientific Hypothesis Discovery over Knowledge Graphs](https://arxiv.org/abs/2609.02056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperbolic Graph Neural Networks Under the Microscope: The Role of Geometry-Task Alignment](https://arxiv.org/abs/2602.01828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperbolic Graph Representation Learning: Embed in One Metric, Optimize with Another](https://arxiv.org/abs/2610.06745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Graph Representation Learning for Differential Diagnosis on Biomedical Knowledge Graphs](https://arxiv.org/abs/2609.18481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper-Dimensional Fingerprints as Molecular Representations](https://arxiv.org/abs/2604.27810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperparameter Transfer in Graph Neural Networks](https://arxiv.org/abs/2607.05017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Leptomeningeal Collateral Detection on DSA via Vessel-Graph Neural Networks](https://arxiv.org/abs/2606.14828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lethe: Link Inference Attacks For Evaluation of Edge Unlearning Methods](https://arxiv.org/abs/2610.21869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Prompts Bridge Defense Knowledge: Transferable Graph Purification via Vulnerability-Aware GPL](https://doi.org/10.1145/3767308.3836513) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Let Relations Speak: An End-to-End LLM-GNN Soft Prompt Framework for Fraud Detection](https://arxiv.org/abs/2605.28524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let the Heads Talk: Beyond Diagonal Graph Attention](https://arxiv.org/abs/2610.01494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LevelSyn: Physical-Aware Logic Synthesis via Level-Asynchronous Graph Neural Networks](https://doi.org/10.1145/3831252.3833940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging contextual events on structure-aware next activity prediction](https://arxiv.org/abs/2609.08622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Time-Series Foundation Models for Financial Crime Detection](https://doi.org/10.1145/3858063.3858793) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Leveraging Trajectory Graphs for Pre-Execution Error Diagnosis in Agentic LLM Systems](https://arxiv.org/abs/2607.27443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LGASA: Semantic-GNN Adaptive Social Graph Anonymization for Multimodal Privacy-Preserving Data Publishing](https://doi.org/10.3390/informatics13120222) | 2026 | Informatics | — | — | Metadata verified | metadata_api |
-| [LGNNIC: Acceleration of Large-Scale GNN Training using SmartNICs](https://arxiv.org/abs/2608.07733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries](https://doi.org/10.1145/3862624.3874187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiftGCN: Efficient Energy-Preserving Graph Learning via Joukowski Spectral Lifting for Finite Element Stress Prediction](https://arxiv.org/abs/2609.14977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

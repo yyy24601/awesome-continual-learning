@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BASELINE PREDICTION OF ELEVATED HIV VIRAL LOAD AFTER ANTIRETROVIRAL THERAPY INITIATION: A SYNTHETIC-COHORT BENCHMARK OF ADAPTIVE PROTOTYPE AND DYNAMIC STACKING MODELS](https://doi.org/10.5281/zenodo.24866625) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [BayaHAR: Lightweight Bayesian Few-Shot User Adaptation for On-Device Personalized Human Activity Recognition](https://doi.org/10.1145/3830727.3834833) | 2026 | ACM International Symposium on Wearable Computers (ISWC) | — | — | Metadata verified | metadata_api |
+| [BayPrAnoMeta: Bayesian Proto-MAML for Few-Shot Industrial Image Anomaly Detection](https://arxiv.org/abs/2601.19992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Euclidean Prototypes: Spectral Disentanglement and Geodesic Matching for Few-Shot Medical Image Segmentation](https://arxiv.org/abs/2605.17904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Prompt Degradation: Prototype-guided Dual-pool Prompting for Incremental Object Detection](https://arxiv.org/abs/2603.02286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation](https://arxiv.org/abs/2611.37682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +18,7 @@
 | [Bridging the Knowledge Gap in Federated Prompt Learning via Text-Guided Feature Augmentation](https://doi.org/10.1145/3767308.3835171) | 2026 | ACM International Conference on Multimedia (ACM MM) | — | — | Metadata verified | metadata_api |
 | [C2GA: A Class-Controllable Generative Augmentation Framework for Respiratory Sound Classification](https://arxiv.org/abs/2606.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAP: Codebook-Aligned Prediction for Tokenized Robot Policies](https://arxiv.org/abs/2610.09178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPR: A Modular Confidence-Aware Prototype Refinement Framework for Remote-Sensing Semantic Segmentation](https://doi.org/10.1109/jstars.2026.3764030) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [CAPT: Cross-modal Anchored Prompt Tuning for Universal Cross-Domain Retrieval](https://arxiv.org/abs/2612.36840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection](https://arxiv.org/abs/2612.24561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification](https://doi.org/10.1007/s44196-026-01568-6) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -61,7 +65,7 @@
 | [Does Source-Free Time-Series Adaptation Really Require Updating the Encoder?](https://arxiv.org/abs/2606.23120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-incremental audio classification using domain-specific experts and prototype classifier](https://arxiv.org/abs/2606.22952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Incremental Continual Learning for Robust and Efficient Keyword Spotting in Resource Constrained Systems](https://arxiv.org/abs/2601.16158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Don&#x27;t Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval](https://arxiv.org/abs/2612.46634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval](https://arxiv.org/abs/2612.46634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Drift-adaptive Cobalt Strike encrypted traffic detection based on multi-space feature modeling and fusion](https://doi.org/10.1038/s41598-026-83768-w) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Scale Relational Graph Transformers for Ecosystem-Aware Fraud Detection](https://arxiv.org/abs/2610.04138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,6 +78,7 @@
 | [Evaluation of portability and performance of an OpenMP5 offloaded Quantum-Inspired Evolutionary Optimization Across the GPU Ecosystem](https://arxiv.org/abs/2609.30862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable-by-Construction, Rehearsal-Free Continual Fault Diagnosis in a Spiking Network (K-NABD on CWRU bearings)](https://doi.org/10.5281/zenodo.25792701) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition](https://arxiv.org/abs/2612.19012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FCPNet: a frequency-conditioned prototype-correlation network for high-frequency SSVEP decoding with limited calibration trials](https://doi.org/10.1117/12.3143697) | 2026 | International Conference on Biomedical Imaging, Signal Processing (ICBSP) | — | — | Metadata verified | metadata_api |
 | [FD$^2$: A Dedicated Framework for Fine-Grained Dataset Distillation](https://arxiv.org/abs/2603.25144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-Label Modal Alignment for Robust Partial Multi-Label Learning](https://arxiv.org/abs/2604.09064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.21668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -167,6 +172,7 @@
 | [Mitigating Modality Quantity and Quality Imbalance in Multimodal Online Federated Learning](https://doi.org/10.1109/tsp.2026.3712709) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Shortcut Learning: Texture-Penalized Prototype Networks](https://doi.org/10.1109/avss69871.2026.11814889) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mochi: Aligning Pre-training and Inference for Efficient Graph Foundation Models via Meta-Learning](https://arxiv.org/abs/2604.22031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modulation recognition based on hybrid mechanism prototype network in UAV swarm communication](https://doi.org/10.1186/s13638-026-02713-7) | 2026 | Journal on Wireless Communications and Networking | — | — | Metadata verified | metadata_api |
 | [MPOT-Net: a multidomain prototype–optimal-transport network for cross-domain cyber-threat classification under taxonomy mismatch](https://doi.org/10.1038/s41598-026-84817-0) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [MPT: Missing Prototype Tracking via Barycentric Reconstruction in Vehicular Federated Learning](https://arxiv.org/abs/2609.12771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MUDA-PAAL: Multi-Source Unsupervised Domain Adaptation with Prototype Aggregation and Adversarial Learning](https://arxiv.org/abs/2612.39119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -188,6 +194,7 @@
 | [PEER-Net: Target-locked typed feedback for infrared small target detection](https://doi.org/10.1016/j.infrared.2026.107086) | 2026 | Infrared Physics &amp; Technology | — | — | Metadata verified | metadata_api |
 | [Personalization of a Cross-Subject Surface Electromyography Encoder Under a Small Calibration Budget](https://doi.org/10.3390/bioengineering13121569) | 2026 | Bioengineering | — | — | Metadata verified | metadata_api |
 | [PHGNet: Prototype-Guided Hypergraph Construction for Heterogeneous Spatiotemporal Forecasting](https://arxiv.org/abs/2605.25554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-guided cross-token attention prototypical network for cross-domain few-shot bearing fault diagnosis](https://doi.org/10.21595/jve.2026.26665) | 2026 | Journal of Vibroengineering | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Semisupervised Prototype Learning for Few-Shot Class-Incremental SAR Target Recognition](https://doi.org/10.1109/jstars.2026.3748647) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Physics-Informed Structure Anchoring With Capture-Aware Prototype Calibration for Cross-Environment RF Fingerprinting](https://arxiv.org/abs/2607.09760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhytoFactor-HPCTR: A Taxonomy-Aware Prototype-Conditioned Task Routing Framework for Joint Plant Disease Recognition, Lesion Segmentation, and Coverage Estimation](https://doi.org/10.20944/preprints202612.1708.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -197,10 +204,3 @@
 | [PIME: Prototype-based Interpretable MCTS-Enhanced Brain Network Analysis for Disorder Diagnosis](https://arxiv.org/abs/2602.21046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pixel-Level and Feature-Level Joint Adversarial Meta-Learning for Cross-Scene Adaptive Chip Defect Inspection](https://doi.org/10.3390/chips5040049) | 2026 | Chips | — | — | Metadata verified | metadata_api |
 | [Pluggable Subband-Decoupled Fusion and Unlabeled Capture Prototype Calibration: Bridging High-SNR Null-Subcarrier Regrowth and Low-SNR Coherent Preambles for Cross-Domain IoT RF Fingerprinting](https://arxiv.org/abs/2611.22812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PNEC-Mamba: Prototype-Guided Positive-Negative Evidence Calibration for Hyperspectral Image Classification](https://arxiv.org/abs/2608.01910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PPFPL: Cross-silo Privacy-preserving Federated Prototype Learning Against Data Poisoning Attacks](https://doi.org/10.1109/tai.2025.3643391) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](https://arxiv.org/abs/2612.25765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prior‐Enhanced Multi‐Task Uncertainty‐Weighted Prototypical Network for Few‐Shot Gearbox Fault Diagnosis](https://doi.org/10.1002/qre.70571) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
-| [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

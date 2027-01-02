@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ASEHybrid: When Geometry Matters Beyond Homophily in Graph Neural Networks](https://arxiv.org/abs/2601.18912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Separation Principle for Adversarial Attacks and Defense of Graph Neural Networks](https://arxiv.org/abs/2610.38127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics](https://arxiv.org/abs/2612.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?](https://arxiv.org/abs/2611.26847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aspect-Aware MOOC Recommendation in a Heterogeneous Network](https://arxiv.org/abs/2602.05297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A spectral temporal graph neural network-based framework for daily soybean futures price forecasting](https://doi.org/10.1007/s44257-026-00105-1) | 2026 | Discover Analytics | — | — | Metadata verified | metadata_api |
+| [ASPIRE: Make Spectral Graph Collaborative Filtering Great Again via Adaptive Filter Learning](https://arxiv.org/abs/2604.22549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing the Generalization of Graph Neural Networks for Fault Location Across Increasing Distributed Energy Resource Penetration Levels](https://doi.org/10.1109/smartgridcomm69338.2026.11801350) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs](https://arxiv.org/abs/2610.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Association-Aware GNN for Precoder Learning in Cell-Free Systems](https://doi.org/10.1109/tvt.2026.3728271) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](https://arxiv.org/abs/2612.35924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Astro Generative Network: A Variational Framework for Controlled Node Insertion in Incomplete Complex Networks](https://arxiv.org/abs/2605.09446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [ChemFlow:A Hierarchical Neural Network for Multiscale Representation Learning in Chemical Mixtures](https://arxiv.org/abs/2603.02810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules](https://arxiv.org/abs/2612.13310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemRxnKG: Semantic Data Management for Historical and Sparse Chemical Reaction Data](https://arxiv.org/abs/2612.21202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Choosing models for network-wide freeway speed estimation and forecasting from sparse fixed sensors](https://arxiv.org/abs/2610.22630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves](https://arxiv.org/abs/2610.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIExplainer++: Generating Causal and Interpretable Explanations for Graph Neural Networks](https://arxiv.org/abs/2606.20747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation](https://arxiv.org/abs/2603.09418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CITED: A Decision Boundary-Aware Signature for GNNs Towards Model Extraction Defense](https://arxiv.org/abs/2602.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://doi.org/10.1016/j.compchemeng.2026.109678) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

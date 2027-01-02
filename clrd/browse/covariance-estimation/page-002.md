@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Finite-sample-calibrated age-aware innovation trust for resilient multi-agent control under delayed and adversarial communication](https://doi.org/10.21203/rs.3.rs-11986859/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Finite-Sample Distribution Theory and Efficient Large-Scale Inference for Online Quantile Regression](https://arxiv.org/abs/2610.05869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Performance and Cluster-Robust Inference of the Adjusted Minimum Mean Squared Error Fixed-Effects Estimator](https://doi.org/10.51583/ijltemas.2026.151100187) | 2026 | International Journal of Latest Technology in Engineering Management &amp; Applied Science | — | — | Metadata verified | metadata_api |
 | [Finite-Sample Selected Covariance Spectra in Classical Shadows](https://arxiv.org/abs/2606.00527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,9 +80,10 @@
 | [Measuring climate backlash in Twitter and Reddit archives: Lexical definitions, recorded responses and participant turnover](https://arxiv.org/abs/2610.07634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate credibility? Talk, emissions, and corporate debt composition](https://arxiv.org/abs/2611.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Median Radial Function: A Robust, Covariance-Free Framework and Applications](https://arxiv.org/abs/2605.13439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory-Sample Tradeoffs in High-Dimensional Statistics](https://arxiv.org/abs/2612.42591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Sample Tradeoffs in High-Dimensional Statistics](https://arxiv.org/abs/2612.42591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mens: Nonlinear shrinkage estimation in nonparanormal models for financial applications](https://arxiv.org/abs/2607.19825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [michelbierlaire/biogeme: Biogeme 3.3.6](https://doi.org/10.5281/zenodo.25601766) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Minimax Estimation Rates for Causal Functionals Under Huber Contamination and Unknown Propensity Overlap](https://doi.org/10.5281/zenodo.25838618) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes](https://arxiv.org/abs/2612.35086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints](https://arxiv.org/abs/2612.01712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces](https://hal.science/hal-05886156v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Statistical and Computational Limits for Cumulant Tensor Inference: A Regime in Which Efficient Detection Is Harder Than Efficient Estimation](https://arxiv.org/abs/2603.26029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Guarantees for Covariance Estimation with Adversarial Corruption under Constraints](https://arxiv.org/abs/2610.10840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Statistical Inference for Persistence Diagrams via Landmark Embeddings: Minimax Theory and Finite Approximation](https://arxiv.org/abs/2609.07691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference on Gradient Flows](https://arxiv.org/abs/2606.01257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Tapers for Correlation-Based Localization in Ensemble Data Assimilation](https://arxiv.org/abs/2605.29922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-DM: Applications of Diffusion Models on Few-Shot Learning](https://doi.org/10.1109/icip51287.2024.10647300) | 2024 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MetaGAD: Meta Representation Adaptation for Few-Shot Graph Anomaly Detection](https://doi.org/10.1109/dsaa61799.2024.10722838) | 2024 | IEEE 11th International Conference on Data Science and Advanced Analytics (DSAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-learning approaches for few-shot learning: A survey of recent advances](https://doi.org/10.1145/3659943) | 2024 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning Neural Procedural Biases](https://arxiv.org/abs/2406.07983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Task: A Method-Agnostic Framework for Learning to Regularize in Few-Shot Learning](https://arxiv.org/abs/2402.18599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFORT-QA: Multi-hop Few-shot Open Rich Table Question Answering](https://doi.org/10.1145/3669754.3669822) | 2024 | Proceedings of the  10th International Conference on Computing and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MICM: Rethinking Unsupervised Pretraining for Enhanced Few-shot Learning](https://doi.org/10.1145/3664647.3680647) | 2024 | Proceedings of the 32nd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mining Open Semantics from CLIP: A Relation Transition Perspective for Few-Shot Learning](https://arxiv.org/abs/2406.11252) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [FewShotTextGCN: K-hop neighborhood regularization for few-shot learning on graphs](https://arxiv.org/abs/2301.10481) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-order ANIL provably learns representations despite overparametrization](https://arxiv.org/abs/2303.01335) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Ember to Blaze: Swift Interactive Video Adaptation via Meta-Reinforcement Learning](https://doi.org/10.1109/infocom53939.2023.10228909) | 2023 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalizable Denoising of Microscopy Images using Generative Adversarial Networks and Contrastive Learning](https://arxiv.org/abs/2303.15214) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gestalt-Guided Image Understanding for Few-Shot Learning](https://arxiv.org/abs/2302.03922) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning](https://arxiv.org/abs/2304.06007) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HazardNet: Road Debris Detection by Augmentation of Synthetic Models](https://arxiv.org/abs/2303.07547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hebbian and Gradient-based Plasticity Enables Robust Memory and Rapid Learning in RNNs](https://arxiv.org/abs/2302.03235) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

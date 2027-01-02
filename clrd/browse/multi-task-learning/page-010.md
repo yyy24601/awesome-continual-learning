@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scale-specific auxiliary multi-task contrastive learning for deep liver vessel segmentation](https://doi.org/10.1109/isbi53787.2023.10230364) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [tasksource: A Dataset Harmonization Framework for Streamlined NLP Multi-Task Learning and Evaluation](https://arxiv.org/abs/2301.05948) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [WAY: Estimation of Vessel Destination in Worldwide AIS Trajectory](https://doi.org/10.1109/taes.2023.3269729) | 2023 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Generalist Agent](https://arxiv.org/abs/2205.06175) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Evolutionary Approach to Dynamic Introduction of Tasks in Large-scale Multitask Learning Systems](https://arxiv.org/abs/2205.12755) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Tree-Structured Multi-Task Model Recommender](https://arxiv.org/abs/2203.05092) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto-Lambda: Disentangling Dynamic Task Relationships](https://arxiv.org/abs/2202.03091) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective](https://arxiv.org/abs/2211.13723) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Combining Modular Skills in Multitask Learning](https://arxiv.org/abs/2202.13914) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Composite Learning for Robust and Effective Dense Predictions](https://arxiv.org/abs/2210.07239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In Defense of the Unitary Scalarization for Deep Multi-Task Learning](https://arxiv.org/abs/2201.04122) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [InvPT: Inverted Pyramid Multi-task Transformer for Dense Scene Understanding](https://arxiv.org/abs/2203.07997) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

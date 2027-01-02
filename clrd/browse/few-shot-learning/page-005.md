@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal Model for Computational Pathology:Representation Learning and Image Compression](https://arxiv.org/abs/2603.18660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Prototypical Few‐shot Learning For Dementia Detection From Speech Signal](https://doi.org/10.1002/alz71971_013622) | 2026 | Alzheimer&#x27;s &amp; Dementia | — | — | Metadata verified | metadata_api |
+| [Multiscale Lempel-Ziv Complexity and Sparse Prototype Alignment Mechanism for Cross-Condition and Cross-Device Fault Diagnosis](https://doi.org/10.3390/e28121425) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
+| [NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification](https://doi.org/10.1109/ton.2026.3734044) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Noise-aware few-shot learning through bi-directional multi-view prompt alignment](https://arxiv.org/abs/2603.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition](https://arxiv.org/abs/2612.44666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Non-standard memory models with indexed retrieval](https://arxiv.org/abs/2608.27479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,11 +100,12 @@
 | [The Geometry of Saturation: Effective Rank Predicts When Labels Stop Helping in Few-Shot Classification](https://arxiv.org/abs/2606.24903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theoretical frameworks for credit assignment via behavioral timescale synaptic plasticity](https://doi.org/10.1038/s41467-026-79000-y) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results](https://arxiv.org/abs/2604.11998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Whole Blueprint: Memory, Holding, Horizon, and the Gate — One Architecture for AI, Autonomous Systems, and Evolving Complex Systems](https://doi.org/10.5281/zenodo.25689367) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a General Intelligence and Interface for Wearable Health Data](https://arxiv.org/abs/2605.22759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Data Size Sensitivity in Unsupervised Rhyme Recognition](https://arxiv.org/abs/2604.08156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-free Cross-domain Few-shot Segmentation via Robust Semantic Representation and Matching](https://arxiv.org/abs/2606.24297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training-Free One-Shot Learning Across Domains](https://arxiv.org/abs/2612.47854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training-Free One-Shot Learning Across Domains](https://arxiv.org/abs/2612.47854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training-Free Open-Vocabulary 3D Point-Cloud Segmentation on the Generalized Few-Shot Benchmark](https://arxiv.org/abs/2607.15331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Free Spectral Transductive Refinement for Cross-Domain Few-Shot Classification](https://arxiv.org/abs/2609.23758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Only Heterogeneous Image-Patch-Text Graph Supervision for Advancing Few-Shot Learning Adapters](https://arxiv.org/abs/2603.18101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Bridging Generalization and Personalization in Human Activity Recognition via On-Device Few-Shot Learning](https://arxiv.org/abs/2508.15413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Molecular Graphs and Large Language Models](https://arxiv.org/abs/2503.03135) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the LLM Accessibility Divide? Performance, Fairness, and Cost of Closed versus Open LLMs for Automated Essay Scoring](https://arxiv.org/abs/2503.11827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cancer Vaccine Adjuvant Name Recognition from Biomedical Literature using Large Language Models](https://arxiv.org/abs/2502.09659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Foundation Models Really Segment Tumors? A Benchmarking Odyssey in Lung CT Imaging](https://doi.org/10.1109/cbms65348.2025.00083) | 2025 | IEEE 38th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Can GPT tell us why these images are synthesized? Empowering Multimodal Large Language Models for Forensics](https://arxiv.org/abs/2504.11686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can LLMs Assist Annotators in Identifying Morality Frames? -- Case Study on Vaccination Debate on Social Media](https://doi.org/10.1145/3717867.3717902) | 2025 | Proceedings of the 17th ACM Web Science Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Can LLMs subtract numbers?](https://arxiv.org/abs/2511.02795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

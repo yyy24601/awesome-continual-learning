@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Co-SIVI: A Correlated Semi-Implicit Variational Approach for Spatial Models](https://arxiv.org/abs/2510.19722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Free Personalization via Information-Geometric Projection in Bayesian Federated Learning](https://arxiv.org/abs/2509.10132) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Entropy: A Goldilocks Generalization for Complex Systems](https://arxiv.org/abs/2506.17229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Course Project Report: Comparing MCMC and Variational Inference for Bayesian Probabilistic Matrix Factorization on the MovieLens Dataset](https://arxiv.org/abs/2506.09928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ctrl-VI: Controllable Video Synthesis via Variational Inference](https://arxiv.org/abs/2510.07670) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [SANVI: A Fast Spectral-Assisted Network Variational Inference Method with an Extended Surrogate Likelihood Function](https://arxiv.org/abs/2509.00562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable and Interpretable Scientific Discovery via Sparse Variational Gaussian Process Kolmogorov-Arnold Networks (SVGP KAN)](https://arxiv.org/abs/2512.00260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Bayesian Low-Rank Adaptation of Large Language Models via Stochastic Variational Subspace Inference](https://arxiv.org/abs/2506.21408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Variational Inference for Multinomial Probit Models under Large Choice Sets and Sample Sizes](https://doi.org/10.1007/s11222-025-10789-2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Implicit Variational Inference via Kernelized Path Gradient Descent](https://arxiv.org/abs/2506.05088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

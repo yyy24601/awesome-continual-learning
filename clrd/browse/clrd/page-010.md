@@ -4,10 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Boosting Convolutional Neural Network for Facial Action Unit Recognition](https://proceedings.neurips.cc/paper_files/paper/2016/hash/d09bf41544a3365a46c9077ebb5e35c3-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Net2Net: Accelerating Learning via Knowledge Transfer](https://arxiv.org/abs/1511.05641) | 2016 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Progressive neural networks](https://arxiv.org/abs/1606.04671) | 2016 | ICML | A | A&#42; | Conflict | curated_label |
 | Dual-Memory Deep Learning Architectures for Lifelong Learning of Everyday Human Behaviors | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
-| [Lifelong-RL: Lifelong Relaxation Labeling for Separating Entities and Aspects in Opinion Targets.](http://www.ncbi.nlm.nih.gov/pubmed/29756130) | 2016 | EMNLP | B | A&#42; | Candidate | curated_label |
 | Using Task Features for Zero-Shot Knowledge Transfer in Lifelong Learning | 2016 | IJCAI | B | A&#42; | Candidate | curated_label |
 | [A PAC-Bayesian Bound for Lifelong Learning](https://arxiv.org/abs/1311.2838) | 2014 | ICML | A | A&#42; | Metadata verified | curated_label |
 | [Active task selection for lifelong machine learning](https://doi.org/10.1609/aaai.v27i1.8684) | 2013 | AAAI | A | A&#42; | Metadata verified | metadata_api |
@@ -35,8 +36,6 @@
 | [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
 | Lifelong Graph Learning | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| Lifelong Person Re-identification by Pseudo Task Knowledge Preservation | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
-| Lipschitz Lifelong Reinforcement Learning | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
 | [Liu Z, Fu G, Du C, et al. &#42;&#42;Continual Reinforcement Learning by Planning with Online World Models&#42;&#42; (Spotlight)&#91;J&#93;. arXiv preprint arXiv:2507.09177, 2025](https://icml.cc/virtual/2025/poster/44151) | Unknown | ICML | A | A&#42; | Candidate | venue_url_hint |
 | [&#96;LwF&#96;:  Learning without Forgetting. ECCV2016](https://arxiv.org/abs/1606.09282) | Unknown | ECCV | B | A&#42; | Conflict | curated_label |
 | Mining Unseen Classes via Regional Objectness: A Simple Baseline for Incremental Segmentation | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
@@ -204,3 +203,4 @@
 | [Towards continual egocentric activity recognition: A multi-modal egocentric activity dataset for continual learning](https://doi.org/10.1109/tmm.2023.3295899) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
 | [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [What Happens in Continued Pre-Training? Analysis of Self-Supervised Speech Models with Continued Pre-Training for Colloquial Finnish ASR](https://doi.org/10.21437/interspeech.2024-476) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |

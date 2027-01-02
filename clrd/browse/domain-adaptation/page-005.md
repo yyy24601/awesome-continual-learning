@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminator-Guided Adaptive Diffusion for Source-Free Test-Time Adaptation under Image Corruptions](https://arxiv.org/abs/2604.23636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural networks for image understanding: A systematic review of architectures and emerging trends](https://doi.org/10.1177/00202940261504150) | 2026 | Measurement and Control | — | — | Metadata verified | metadata_api |
-| [Grounded-WaterRS: Mismatched-Task Post-Training for Water Body Segmentation in Remote Sensing Imagery](https://doi.org/10.3390/jmse14242436) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
-| [Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

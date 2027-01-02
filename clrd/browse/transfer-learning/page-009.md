@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Telenor Nordics Customer Service self-help corpus](https://doi.org/10.5617/nmi.13262) | 2026 | Nordic Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal-Difference Learning for Dragonchess](https://arxiv.org/abs/2610.01845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Graph Pattern Machine](https://arxiv.org/abs/2601.22454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TERS-ABNet: A Deep Learning Approach for Automated Single-Molecule Structure Reconstruction with Atomic Precision from TERS Mapping](https://arxiv.org/abs/2603.21579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tessellation Localized Transfer learning for nonparametric regression](https://arxiv.org/abs/2601.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Testing Conditional Distribution Equality Using Generative Models](https://arxiv.org/abs/2610.20447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2610.06446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers](https://arxiv.org/abs/2607.25346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The comparison of density estimation for transfer learning in Banach, Hilbert, Euclidean spaces](https://arxiv.org/abs/2611.11382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Coordinate System Problem in Persistent Structural Memory for Neural Architectures](https://arxiv.org/abs/2603.22858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Dark Side of AI Transformers: Sentiment Polarization &amp; the Loss of Business Neutrality by NLP Transformers](https://arxiv.org/abs/2601.15509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning](https://arxiv.org/abs/2606.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Gait Signature of Frailty: Transfer Learning based Deep Gait Models for Scalable Frailty Assessment](https://arxiv.org/abs/2603.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Hardness of Dominant Strategy Mechanism Design, Revisited](https://arxiv.org/abs/2610.06773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Hidden Ratio in Adam: Stable Structure, Compression, and Sign Dynamics](https://arxiv.org/abs/2609.35392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Lesion Focus on the Performance of AI-Based Melanoma Classification](https://arxiv.org/abs/2601.00355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Influence of Iconicity in Transfer Learning for Sign Language Recognition](https://doi.org/10.1007/978-3-031-70239-6_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and Where to Transfer: Learning Transferable Historical Contexts for Short-History Multivariate Time Series Forecasting](https://arxiv.org/abs/2611.28567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Fine-Tuning Changes the Evidence: Architecture-Dependent Semantic Drift in Chest X-Ray Explanations](https://arxiv.org/abs/2604.08513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Forgetting Looks Like Improvement: Metric Masking in Streaming Diarizer Adaptation and the Price of Rehearsal](https://arxiv.org/abs/2610.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Fusion Helps and When It Breaks: View-Aligned Robustness in Same-Source Financial Imaging](https://arxiv.org/abs/2602.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training](https://arxiv.org/abs/2606.14629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [When Less Is More: A Controlled Benchmark of Lightweight CNNs for Satellite Land-Cover Segmentation on DeepGlobe](https://arxiv.org/abs/2607.23024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Online Adaptation Hurts: Parameter-Frozen Test-Time Ensembling for Continual Medical Image Segmentation](https://arxiv.org/abs/2609.21412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When output replaces development: Rewarding the learning process in higher education assessment](https://doi.org/10.59197/38tqz494) | 2026 | Advancing Scholarship and Research in Higher Education | — | — | Metadata verified | metadata_api |
-| [When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer](https://arxiv.org/abs/2605.29190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies](https://arxiv.org/abs/2604.10996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2612.05319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which neural network layers have stable representations?](https://arxiv.org/abs/2612.24650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling](https://arxiv.org/abs/2612.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WiLoc: Massive Measured Dataset of Wi-Fi Channel State Information with Application to Machine-Learning Based Localization](https://doi.org/10.1109/infocom59046.2026.11571288) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

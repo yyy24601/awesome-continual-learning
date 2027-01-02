@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RISE: Roadside Infrastructure Sequence Understanding across 3D Tracking and Structured Vision-Language Reasoning](https://arxiv.org/abs/2608.16480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robotic Policy Adaptation via Weight-Space Meta-Learning](https://arxiv.org/abs/2606.07217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Building Damage Detection in Cross-Disaster Settings Using Domain Adaptation](https://doi.org/10.1109/ichms69701.2026.11602370) | 2026 | IEEE International Conference on Human-Machine Systems (ICHMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Cross-Domain Speech-Based Alzheimer&#x27;s Disease Detection via Iterative Adversarial Self-Training](https://arxiv.org/abs/2609.14139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Marathi Sentiment Analysis using Domain-Adaptive Pre-training and Data Augmentation Approaches](https://arxiv.org/abs/2610.15761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Transfer learning for predicting protein binding affinities of ruthenium-based inhibitors: code and trained model weights](https://doi.org/10.5281/zenodo.25162483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Transfer Learning from One Cancer to Another via Deep Learning Domain Adaptation](https://arxiv.org/abs/2601.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy](https://arxiv.org/abs/2612.17593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Translate-R1: Cost-Aware Translation Tool Use via Reinforcement Learning](https://arxiv.org/abs/2606.06835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Translating Under Pressure: Domain-Aware LLMs for Crisis Communication](https://arxiv.org/abs/2604.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows](https://arxiv.org/abs/2605.31452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Near-Real-Time Resource Slicing for QoS Optimization in 5G O-RAN using Deep Reinforcement Learning](https://doi.org/10.1109/ton.2025.3628209) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Need We Teach Foundation Models What is a Generative Image? Gradient-Free Generative Artifact Detection via Analytic Spectral Adaptation](https://arxiv.org/abs/2606.07660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nested Convex-Body Chasing for Online Optimization with Evolving Feasible Sets](https://arxiv.org/abs/2608.29074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Barriers: An Online Certifiable Learning-enhanced Adaptive High Order Safety Critical Control](https://arxiv.org/abs/2610.05542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Pure Tail Constraints for Online Problems](https://arxiv.org/abs/2609.35337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality or Quantity? Error-Informed Selective Online Learning with Gaussian Processes in Multi-Agent Systems: Extended Version](https://arxiv.org/abs/2601.14275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality-preserving Model for Electronics Production Quality Tests Reduction](https://arxiv.org/abs/2604.06451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Enhanced Neural Contextual Bandit Algorithms](https://arxiv.org/abs/2601.02870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

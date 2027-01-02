@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Continual Self-Supervised Learning with Masked Autoencoders in Remote Sensing](https://doi.org/10.1109/lgrs.2025.3579585) | 2025 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | metadata_api |
 | [FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT](https://doi.org/10.1109/jiot.2024.3510553) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [FedART: Enhancing Replay in Federated Incremental Learning](https://openreview.net/forum?id=K0c1bD99gJ) | 2025 | MMAsia | C | C | Metadata verified | curated_label |
 | [Federated Class-Incremental Learning via Weighted Aggregation and Distillation](https://doi.org/10.1109/jiot.2025.3553901) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
@@ -69,6 +68,8 @@
 | [Catastrophic Forgetting, Rehearsal and Pseudorehearsal](https://doi.org/10.1080/09540099550039318) | 1995 | Connection Science | C | — | Metadata verified | metadata_api |
 | [Catastrophic Forgetting; Catastrophic Interference; Stability; Plasticity; Rehearsal.](http://www.tandfonline.com/doi/abs/10.1080/09540099550039318) | 1995 | Connection Science | C | — | Candidate | curated_label |
 | [Anchor-Aided Multi-User Semantic Communication with Adaptive Decoders](https://doi.org/10.1109/tnse.2026.3750303) | 2027 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Behavioral Entropy in Daily Life: An Integrated Machine Learning Strategy for Time Allocation Analysis](https://doi.org/10.1504/ijdats.2027.10077639) | 2027 | International Journal of Data Analysis Techniques and Strategies | — | — | Metadata verified | metadata_api |
+| [MRA-SAM: Multiscale rectangle adapter based on SAM for few-shot catastrophic optical damage detection in infrared images of DFB laser chip](https://doi.org/10.1016/j.infrared.2026.106960) | 2027 | Infrared Physics &amp;amp; Technology | — | — | Metadata verified | metadata_api |
 | [Network Reciprocity Shapes Evolutionary Cybersecurity Dynamics](https://doi.org/10.1016/j.amc.2026.130374) | 2027 | Applied Mathematics and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STRADAViT: Self-Supervised Domain Adaptation of Vision Transformer Backbones for Radio Astronomy](https://doi.org/10.1016/j.ascom.2026.101213) | 2027 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [An Industrial-Scale Insurance LLM Achieving Verifiable Domain Mastery and Hallucination Control without Competence Trade-offs](https://arxiv.org/abs/2603.14463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An innovating approach to teaching applied to database design. Improvement of Action Learning in Lifelong Learning](https://arxiv.org/abs/2601.22175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Noise Optimum in Rehearsal-Free Continual Learning: Isolation, Mechanism, and Scope](https://arxiv.org/abs/2609.20162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Anon: Extrapolating Adaptivity Beyond SGD and Adam](https://arxiv.org/abs/2605.02317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

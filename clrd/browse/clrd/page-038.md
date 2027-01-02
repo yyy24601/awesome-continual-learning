@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Aware Augmentations for Unsupervised Online General Continual Learning](https://arxiv.org/abs/2309.06896) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain Expansion for End-to-End Speech Recognition: Applications for Accent/Dialect Speech](https://doi.org/10.1109/taslp.2022.3233238) | 2023 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | metadata_api |
 | [Domain Incremental Lifelong Learning in an Open World](https://arxiv.org/abs/2305.06555) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain-specific Continued Pretraining of Language Models for Capturing Long Context in Mental Health](https://arxiv.org/abs/2304.10447) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [L3 Ensembles: Lifelong Learning Approach for Ensemble of Foundational Language Models](https://arxiv.org/abs/2311.06493) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Language-Informed Transfer Learning for Embodied Household Activities](https://arxiv.org/abs/2301.05318) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Large Language Models for Difficulty Estimation of Foreign Language Content with Application to Language Learning](https://arxiv.org/abs/2309.05142) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lawyer LLaMA Technical Report](https://arxiv.org/abs/2305.15062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

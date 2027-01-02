@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Covert Trait Propagation Is Representation Alignment: Mechanistic Evidence from Hidden-Channel Distillation](https://arxiv.org/abs/2607.04432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning](https://arxiv.org/abs/2605.20247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning](https://arxiv.org/abs/2605.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Branch Conflict as a Shield: Safeguarding Facial Identities in Unified Multimodal Image Editing](https://arxiv.org/abs/2607.16898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross‐continental Associations Between ABO and Rh Blood Group Phenotypes and Dementia‐spectrum Diseases](https://doi.org/10.1002/alz71970_006905) | 2026 | Alzheimer&#x27;s &amp; Dementia | — | — | Metadata verified | metadata_api |
 | [Cross-modal Steering Vectors Exist Across Both Image and Text Generation](https://arxiv.org/abs/2610.36269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-scale sparse canonical alignment of MRI habitat and deep features for grading and exploratory association with overall survival in intrahepatic mass-forming cholangiocarcinoma](https://doi.org/10.1016/j.tranon.2026.103176) | 2026 | Translational Oncology | — | — | Metadata verified | metadata_api |
 | [Cross-View Yaw Estimation in Location Uncertainty with Line-Aligning Yaw Scoring](https://arxiv.org/abs/2606.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,7 +81,7 @@
 | [FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation](https://arxiv.org/abs/2603.04890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCKA: Representation-Guided Layer Personalization for Federated 3D Perception Across Driving Domains](https://arxiv.org/abs/2610.01510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feedforward Video Foundation Models Bind Objects but Do Not Maintain Them Under Occlusion](https://arxiv.org/abs/2612.43294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feedforward Video Foundation Models Bind Objects but Do Not Maintain Them Under Occlusion](https://arxiv.org/abs/2612.43294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think](https://arxiv.org/abs/2606.20246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fingerprinting Concepts in Data Streams with Supervised and Unsupervised Meta-Information](https://arxiv.org/abs/2603.11094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://doi.org/10.1109/icme66108.2026.11791691) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Multivariate associations between structural brain networks, genetics, environments, and cognitive-psychopathological traits in children](https://doi.org/10.1162/imag.a.1459) | 2026 | Imaging Neuroscience | — | — | Metadata verified | metadata_api |
 | [Multi-view dynamic graph deep learning for surface defect identification from 3D point clouds](https://doi.org/10.1080/24725854.2026.2771792) | 2026 | IISE Transactions | — | — | Metadata verified | metadata_api |
 | [Musical Training, but not Mere Exposure to Music, Drives the Emergence of Chroma Equivalence in Artificial Neural Networks](https://arxiv.org/abs/2602.18635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Natural Language Controlled AI Image Editing: Evaluating Instruction Following, Identity Preservation, and Background Consistency](https://doi.org/10.5281/zenodo.25304854) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Navigating the Artificial Intelligence – Driven Classroom: Transforming Pedagogy, Assessment and Student Engagement](https://doi.org/10.65339/ijggsd.v1.i1.148) | 2026 | International Journal of Global Goals and Sustainable Development | — | — | Metadata verified | metadata_api |
-| [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Representation of Minimal Surfaces](https://arxiv.org/abs/2607.23437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neurodegeneration Contributes More to Cognitive Impairment Than Microvascular Injury in Middle‐aged Patients with Type 2 Diabetes](https://doi.org/10.1002/alz71966_001569) | 2026 | Alzheimer s &amp; Dementia | — | — | Conflict | metadata_api |
-| [Neurodegeneration Contributes More To Cognitive Impairment Than Microvascular Injury In Middle‐aged Patients With Type 2 Diabetes](https://doi.org/10.1002/alz71972_012115) | 2026 | Alzheimer&#x27;s &amp; Dementia | — | — | Conflict | metadata_api |
-| [Neuroscience-Inspired Analyses of Visual Interestingness in Multimodal Transformers](https://arxiv.org/abs/2605.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

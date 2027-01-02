@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Choosing models for network-wide freeway speed estimation and forecasting from sparse fixed sensors](https://arxiv.org/abs/2610.22630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves](https://arxiv.org/abs/2610.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIExplainer++: Generating Causal and Interpretable Explanations for Graph Neural Networks](https://arxiv.org/abs/2606.20747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation](https://arxiv.org/abs/2603.09418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CITED: A Decision Boundary-Aware Signature for GNNs Towards Model Extraction Defense](https://arxiv.org/abs/2602.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://doi.org/10.1016/j.compchemeng.2026.109678) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Digital Twin-enabled Intelligent Network Slicing for 6G: A Comprehensive Survey and Comparative Analysis of AI-driven Resource Orchestration Methods](https://doi.org/10.1201/9788743815662-9) | 2026 | River Publishers eBooks | — | — | Metadata verified | metadata_api |
 | [DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors](https://arxiv.org/abs/2612.10898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Discovery of Novel Small-Molecule Inhibitors Against Underexplored Targets in SARS-CoV-2 and Chikungunya Virus](https://doi.org/10.1021/acs.jmedchem.6c02960) | 2026 | Journal of Medicinal Chemistry | — | — | Metadata verified | metadata_api |
-| [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Disentangled Dual-Branch Graph Learning for Conversational Emotion Recognition](https://arxiv.org/abs/2604.14204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Homophily and Rarity: Explaining Failure in Graph Neural Networks](https://arxiv.org/abs/2608.14823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dissecting flavor tagging with graph neural networks](https://arxiv.org/abs/2610.33757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distance-Aware Joint Spatio-Temporal Graph Contrastive Learning for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2605.24066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distance-Preserving Embeddings in Inhomogeneous Random Graphs](https://arxiv.org/abs/2607.10074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

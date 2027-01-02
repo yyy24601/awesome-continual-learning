@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | Renewable and Sustainable Energy Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://doi.org/10.1145/3767308.3835016) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Context Compilation: Distilling Long Context into Compact Portable Memory](https://arxiv.org/abs/2602.21221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned Memory Attenuation in Sage-Husa Kalman Filters for Robust UAV State Estimation](https://arxiv.org/abs/2605.18704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Category-Invariant Disentangled Features for Domain Generalization in Machine Fault Diagnosis](https://doi.org/10.1109/tmech.2026.3666385) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Randomized Scores and Diverse Timbres: Augmenting Automatic Music Transcription with Online-Generated Data](https://arxiv.org/abs/2610.11197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization](https://arxiv.org/abs/2611.25834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RASR: Retrieval-Augmented Semantic Reasoning for Fake News Video Detection](https://arxiv.org/abs/2604.06687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCDN: Real-Centered Detection Network for Robust Face Forgery Identification](https://doi.org/10.1145/3803291.3803320) | 2026 | Proceedings of the  9th International Conference on Information and Computer Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ReaComp: Compiling LLM Reasoning into Symbolic Solvers for Efficient Program Synthesis](https://arxiv.org/abs/2605.05485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

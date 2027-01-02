@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Domain Adversarial Adaptation via Double-Head Discriminators](https://arxiv.org/abs/2402.03588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Domain Incremental Learning for Privacy-aware Digital Pathology](https://arxiv.org/abs/2409.06455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Federated Learning for Dynamic Data Environments](https://doi.org/10.1109/pacrim61180.2024.10690192) | 2024 | IEEE Pacific Rim Conference on Communications, Computers and Signal Processing (PACRIM) | — | — | Metadata verified | metadata_api |
 | [Continual Gated Adapter for Bilingual Codec Text-to-Speech](https://doi.org/10.1109/o-cocosda64382.2024.10800072) | 2024 | 27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA) | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer](https://doi.org/10.1109/cvprw63382.2024.00424) | 2024 | CVPR Workshop | — | — | Metadata verified | metadata_api |
 | [FedRewind: Rewinding Continual Model Exchange for Decentralized Federated Learning](https://arxiv.org/abs/2411.09842) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedSKF: Selective Knowledge Fusion via Optimal Transport in Federated Class Incremental Learning](https://doi.org/10.3390/electronics13091772) | 2024 | Electronics | — | — | Metadata verified | metadata_api |
-| [FeTrIL++: Feature Translation for Exemplar-Free Class-Incremental Learning with Hill-Climbing](https://arxiv.org/abs/2403.07406) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

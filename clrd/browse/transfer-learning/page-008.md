@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Readable, at the boundary exchangeable, and choosing: short relations and a thin self in a 168-dimensional collision world](https://doi.org/10.5281/zenodo.25367974) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
+| [Real-Time Human Activity Recognition for Mobile Robots](https://doi.org/10.1007/978-3-032-32895-3_28) | 2026 | Springer eBooks | — | — | Metadata verified | metadata_api |
+| [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RECaST-Surv: A Calibrated Borrowing Method for Survival Endpoints in Unequal Randomized Trials](https://arxiv.org/abs/2609.19109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recovery, Transfer and Forgetting with On-Policy Distillation](https://arxiv.org/abs/2612.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reducing Annotation Burden for Femoral Cartilage Segmentation in Knee MRI via Cross-Sequence Transfer Learning](https://arxiv.org/abs/2605.09067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,6 +39,7 @@
 | [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on AI-Based Tiered Pronunciation Correction for Vocational German Speaking under Dialect Negative Transfer](https://doi.org/10.70767/ijetr.v3i9.1387) | 2026 | International Journal of Educational Teaching and Research | — | — | Metadata verified | metadata_api |
 | [Research on transformer transfer learning framework and validation for acoustic diagnosis-based constitution identification](https://doi.org/10.1117/12.3142740) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Research Progress on Artificial Intelligence in Natural Product Drug Discovery](https://doi.org/10.54097/fmrakd66) | 2026 | Highlights in Science, Engineering and Technology | — | — | Metadata verified | metadata_api |
 | [Research progress on quantum neural networks and quantum machine learning](https://arxiv.org/abs/2605.30724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReSGA: A Large Tail Risk Model for Learning Value-at-Risk and Expected Shortfall](https://arxiv.org/abs/2606.04576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual-Guided Adaptive Tucker Rank Allocation for Parameter-Efficient MCI Conversion Prediction](https://arxiv.org/abs/2610.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +116,7 @@
 | [ShriNep@EEUCA 2026: RAKSHAK - Multi-Task DeBERTa with Rationale Distillation and Jigsaw-Augmented Training for Toxic Intent Classification](https://arxiv.org/abs/2607.20450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiGMa-Net II: Distinguishing Binary Black Holes from Glitches](https://arxiv.org/abs/2601.17882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signal from Space: Detecting Schools and Towers to Bridge the Digital Divide](https://arxiv.org/abs/2607.02724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SignalRupture as an Architected Diagnostic Metatheory: Field federation, structural grammar, and cross-domain transfer in comparison with established integrative frameworks](https://doi.org/10.5281/zenodo.25849367) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Signera: An AI-Based Bidirectional Communication and Learning Platform for Deaf and Hard-Of-Hearing Students](https://doi.org/10.5281/zenodo.25083560) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [TAVO: Target-Aware Source Curation for Budgeted Cross-Center Tumor Segmentation](https://arxiv.org/abs/2611.36876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-guided multi-task learning for integrated plasma monitoring on EAST](https://arxiv.org/abs/2610.41134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tea Leaf Disease Classification](https://doi.org/10.24433/co.8628331.v1) | 2026 | Code Ocean | — | — | Metadata verified | metadata_api |
-| [Telenor Nordics Customer Service self-help corpus](https://doi.org/10.5617/nmi.13262) | 2026 | Nordic Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal-Difference Learning for Dragonchess](https://arxiv.org/abs/2610.01845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Graph Pattern Machine](https://arxiv.org/abs/2601.22454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TERS-ABNet: A Deep Learning Approach for Automated Single-Molecule Structure Reconstruction with Atomic Precision from TERS Mapping](https://arxiv.org/abs/2603.21579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tessellation Localized Transfer learning for nonparametric regression](https://arxiv.org/abs/2601.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Testing Conditional Distribution Equality Using Generative Models](https://arxiv.org/abs/2610.20447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2610.06446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers](https://arxiv.org/abs/2607.25346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The comparison of density estimation for transfer learning in Banach, Hilbert, Euclidean spaces](https://arxiv.org/abs/2611.11382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Coordinate System Problem in Persistent Structural Memory for Neural Architectures](https://arxiv.org/abs/2603.22858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Dark Side of AI Transformers: Sentiment Polarization &amp; the Loss of Business Neutrality by NLP Transformers](https://arxiv.org/abs/2601.15509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning](https://arxiv.org/abs/2606.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Gait Signature of Frailty: Transfer Learning based Deep Gait Models for Scalable Frailty Assessment](https://arxiv.org/abs/2603.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Hardness of Dominant Strategy Mechanism Design, Revisited](https://arxiv.org/abs/2610.06773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

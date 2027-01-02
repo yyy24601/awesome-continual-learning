@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Portfolio Optimization with Robust Covariance and Conditional Value-at-Risk Constraints](https://arxiv.org/abs/2406.00610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Randomization-based Z-estimation for evaluating average and individual treatment effects](https://arxiv.org/abs/2411.11737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient-By-Design Framework for MIMO-OFDM Communications under Smart Jamming](https://arxiv.org/abs/2404.10598) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Attitude Estimation with Quaternion Left-Invariant EKF and Noise Covariance Tuning](https://doi.org/10.1109/iccae64891.2025.10980574) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Estimation and Inference with Categorical Data](https://arxiv.org/abs/2403.11954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Pathfinder: Parallel quasi-Newton variational inference](https://arxiv.org/abs/2108.03782) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private Robust Estimation by Stabilizing Convex Relaxations](https://arxiv.org/abs/2112.03548) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Radar Aided mmWave Vehicle-to-InfrastructureLink Configuration Using Deep Learning](https://arxiv.org/abs/2111.08527) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time RGBD Odometry for Fused-State Navigation Systems](https://doi.org/10.1109/plans.2016.7479744) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter](https://doi.org/10.1109/tgrs.2022.3144658) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

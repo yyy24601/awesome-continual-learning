@@ -163,6 +163,7 @@
 | [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks](https://proceedings.mlr.press/v70/finn17a.html) | 2017 | ICML | A | A&#42; | Conflict | official_paper_page |
 | [Prototypical Networks for Few-shot Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/cb8da6767461f2812ae4290eac7cbc42-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
 | [Matching Networks for One Shot Learning](https://proceedings.neurips.cc/paper/2016/hash/90e1357833654983612fb05e3ec9148c-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
+| [Causal Cascade Disentangled Representations for Few-Shot Learning](https://doi.org/10.1109/tmm.2026.3770053) | 2027 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
 | [3D-VirtFusion: Synthetic 3D Data Augmentation through Generative Diffusion Models and Controllable Editing](https://doi.org/10.1109/tmm.2026.3730957) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Acoustic Prompting via Stage-wise Modulation for Few-Shot Learning in Audio Language Models](https://doi.org/10.21437/interspeech.2026-885) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A cross-modal pre-training framework with video data for improving performance and generalization of distributed acoustic sensing](https://doi.org/10.1007/s11432-025-4792-6) | 2026 | Science China Information Sciences | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Flatness Improves Backbone Generalisation in Few-shot Classification](https://doi.org/10.1109/wacv61041.2025.00113) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Free Lunch to Meet the Gap: Intermediate Domain Reconstruction for Cross-Domain Few-Shot Learning](https://doi.org/10.1007/s11263-025-02419-1) | 2025 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Audio Classification by Transitioning from Zero- to Few-Shot](https://doi.org/10.21437/interspeech.2025-771) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Search Effective Example Sequences for In-Context Learning](https://doi.org/10.18653/v1/2025.findings-naacl.342) | 2025 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |

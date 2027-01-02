@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradual Domain Adaptation via Self-Training of Auxiliary Models](https://arxiv.org/abs/2106.09890) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Invariant Representation with Consistency and Diversity for Semi-supervised Source Hypothesis Transfer](https://arxiv.org/abs/2107.03008) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLVIP: A Visible-infrared Paired Dataset for Low-light Vision](https://arxiv.org/abs/2108.10831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark](https://arxiv.org/abs/2108.10840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Probabilistic Contrastive Learning for Domain Adaptation](https://arxiv.org/abs/2111.06021) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantics-aware Multi-modal Domain Translation:From LiDAR Point Clouds to Panoramic Color Images](https://arxiv.org/abs/2106.13974) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Ensemble Adversarial Training: Attacks and Defenses](https://arxiv.org/abs/1705.07204) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generate To Adapt: Aligning Domains using Generative Adversarial Networks](https://arxiv.org/abs/1704.01705) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Image Domain Adaptation with Preserved Self-Similarity and Domain-Dissimilarity for Person Re-identification](https://arxiv.org/abs/1711.07027) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Image to Image Translation for Domain Adaptation](https://arxiv.org/abs/1712.00479) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Adversarial Domain Adaptation for Continually Changing Environments](https://arxiv.org/abs/1712.07436) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Person Transfer GAN to Bridge Domain Gap for Person Re-Identification](https://arxiv.org/abs/1711.08565) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

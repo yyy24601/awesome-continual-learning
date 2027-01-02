@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NMS: Efficient Edge DNN Training via Near-Memory Sampling on Manifolds](https://arxiv.org/abs/2508.02313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise May Contain Transferable Knowledge: Understanding Semi-supervised Heterogeneous Domain Adaptation from an Empirical Perspective](https://arxiv.org/abs/2502.13573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Pose Estimation? No Problem: Pose-Agnostic and Instance-Aware Test-Time Adaptation for Monocular Depth Estimation](https://arxiv.org/abs/2511.05055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Starting Points Are Equal: Pre-trained Priors and Their Outsized Impact on Person Identification](https://arxiv.org/abs/2507.17640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Only Consistency: Enhance Test-Time Adaptation with Spatio-temporal Inconsistency for Remote Physiological Measurement](https://arxiv.org/abs/2507.07908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Spatial Distillation based Distribution Alignment (SDDA) for Cross-Headset EEG Classification](https://doi.org/10.1109/tbme.2025.3631604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://arxiv.org/abs/2501.11695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPEAR-MM: Selective Parameter Evaluation and Restoration via Model Merging for Efficient Financial LLM Adaptation](https://doi.org/10.1109/bigdata66926.2025.11402347) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SPILL: Domain-Adaptive Intent Clustering based on Selection and Pooling with Large Language Models](https://arxiv.org/abs/2503.15351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpinalSAM-R1: A Vision-Language Multimodal Interactive System for Spine CT Segmentation](https://arxiv.org/abs/2511.00095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation](https://arxiv.org/abs/2511.19558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

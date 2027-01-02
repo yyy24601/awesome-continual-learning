@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [3D Fourier-based Global Feature Extraction for Hyperspectral Image Classification](https://arxiv.org/abs/2603.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3DLAND: 3D Lesion Abdominal Anomaly Localization Dataset](https://arxiv.org/abs/2602.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D-LENS: A 3D Lifting-based Elevated Novel-view Synthesis method for Single-View Aerial-Ground Re-Identification](https://doi.org/10.1007/978-3-032-36846-1_12) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection](https://arxiv.org/abs/2602.23652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A 1000-hour EEG-EMG-audio dataset of Japanese speech production](https://arxiv.org/abs/2606.01264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration](https://arxiv.org/abs/2611.29279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Basin-Selection Perspective on Grokking via Singular Learning Theory](https://arxiv.org/abs/2603.01192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AbdoNet: Integrating 3D Organ Segmentation and 2.5D CNN-RNN Modeling for CT-Based Abdominal Trauma Detection](https://arxiv.org/abs/2612.27672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Biased Nonnegative Block Term Tensor Decomposition Model for Dynamic QoS Prediction](https://doi.org/10.1109/iccea69962.2026.11743575) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerated Full Waveform Inversion by Deep Compressed Learning](https://doi.org/10.3390/s26061832) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Structure-Property Relationship Discovery with Multimodal Machine Learning and Self-Driving Microscopy](https://doi.org/10.1021/acsnano.6c04715) | 2026 | ACS Nano | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Acep$K_{\rm a}$: Thermodynamics-Informed p$K_{\rm a}$ Prediction and Protonation-State Generation in PlayMolecule AI](https://arxiv.org/abs/2604.00841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,6 +127,7 @@
 | [An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations](https://arxiv.org/abs/2604.08271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks](https://arxiv.org/abs/2606.05776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An inception-residual Sentinel-2 single-image super-resolution model for enhancing ecological analysis in Taiwan](https://doi.org/10.1080/10106049.2026.2765067) | 2026 | Geocarto International | — | — | Metadata verified | metadata_api |
+| [An Intelligent Convolutional Neural Network-Based Framework for Predictive Resource Management in Cloud Computing](https://doi.org/10.5281/zenodo.25833815) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [An Intelligent Ophthalmic Computing Framework for Automated Refractive Surgery Optimization and Postoperative Assessment](https://doi.org/10.58346/jowua.2026.i4.315) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [An Intelligent Recognition and Analysis Method for Patterns in Cultural Heritage Protection](https://doi.org/10.1142/s0219467828500775) | 2026 | International Journal of Image and Graphics | — | — | Metadata verified | metadata_api |
 | [An Intelligent Tumor Detection System with Deep Neural Networks](https://doi.org/10.1201/9781042049844-8) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -148,6 +160,7 @@
 | [A review on foundation models for polymer informatics](https://doi.org/10.1557/s43577-026-01235-3) | 2026 | MRS Bulletin | — | — | Metadata verified | metadata_api |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Robust Approach for WBC Cancer Classification From Bone Marrow Microscopic Images Using E-VGG Model](https://doi.org/10.1177/03601293261515442) | 2026 | Acupuncture &amp;amp; Electro-Therapeutics Research: International Journal of Integrated Medicine | — | — | Metadata verified | metadata_api |
+| [A robust three-phase deep learning framework for sign language recognition in complex background environments](https://doi.org/10.35784/acs_9889) | 2026 | Applied Computer Science | — | — | Conflict | metadata_api |
 | [ArrowFlow: Hierarchical Machine Learning in the Space of Permutations](https://arxiv.org/abs/2604.04087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Articulation in Prime: Primitive-Based Articulated Object Understanding from a Single Casual Video](https://arxiv.org/abs/2605.18645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence across gene editing: models, methods and applications](https://doi.org/10.1186/s13040-026-00632-3) | 2026 | BioData Mining | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [AURORA: Contextual Orthogonalization for Geometric Representation Learning in Healthcare Foundation Models](https://arxiv.org/abs/2605.17765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AuthentiCity: Benchmarks, Code, and Documentation](https://doi.org/10.5281/zenodo.25390297) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Auto-Augmentation Contrastive Learning for Wearable-based Human Activity Recognition](https://arxiv.org/abs/2602.02542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL](https://arxiv.org/abs/2612.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds](https://arxiv.org/abs/2612.14268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning](https://doi.org/10.1109/iscc70364.2026.11740038) | 2026 | IEEE Symposium on Computers and Communications (ISCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Automated Segmentation and Tracking of Group Housed Pigs Using Foundation Models](https://arxiv.org/abs/2604.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Vulnerability Detection in Source Code Using Deep Representation Learning](https://doi.org/10.1109/ccwc60891.2024.10427574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic feature extraction from unlabeled data via self-supervised learning](https://doi.org/10.1117/12.3139601) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
-| [Automatic feature identification in least-squares policy iteration using the Koopman operator framework](https://arxiv.org/abs/2603.26464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic Modulation Classification via Green Machine Learning](https://arxiv.org/abs/2604.10317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous End-to-End SOH Prediction Services for Battery Systems via Temporal-Contrastive Representation Learning](https://arxiv.org/abs/2606.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoViVQA: A Large-Scale Automatically Constructed Dataset for Vietnamese Visual Question Answering](https://arxiv.org/abs/2603.09689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Avoiding Pooled Degeneracy and Modality Leakage in Cross Attentive Asymmetric Representation Learning](https://doi.org/10.5281/zenodo.25757977) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [AV-Sim: a fully customizable Audio-Visual Simulator](https://arxiv.org/abs/2612.01479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Weakly Localized Anatomy-Guided Cross-Attention Network for Glaucoma Classification](https://doi.org/10.48084/etasr.20507) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NEMORA: Neural Equivariant Multipole Operators for Long-Range Atomistic Learning](https://arxiv.org/abs/2610.10776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network-Based Multi-Layer Model Using Machine Learning for Optimal Vaccine Prioritization in Heterogeneous Populations](https://arxiv.org/abs/2606.12456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network Information Enhances Unreliable News Domain Detection](https://arxiv.org/abs/2608.02399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network Medicine Approaches to Long COVID: Integrating Multi-Omic Data to Redefine Disease Taxonomy](https://doi.org/10.25163/biomedical.10210969) | 2026 | Integrative Biomedical Research | — | — | Metadata verified | metadata_api |
+| [Neural Algorithmic Reasoning for Approximate $k$-Coloring with Recursive Warm Starts](https://arxiv.org/abs/2601.05137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Algorithmic Reasoning for Graph Saddle Point Problems](https://arxiv.org/abs/2610.07255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural networks as fuzzy logic formulas](https://arxiv.org/abs/2605.03064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Networks With Dense Computational Graphs Are Not Universal Approximators](https://arxiv.org/abs/2602.07618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Posterior Estimation for Spatial Individual-Level Epidemic Models](https://arxiv.org/abs/2605.29180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuraLSP: A Neural Spectral Preconditioner for Accelerating PDE Solvers](https://arxiv.org/abs/2601.20174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Switch Optimization in Power Grids](https://arxiv.org/abs/2612.11860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroGRIP: Retrieval-Augmented Graph Refinement for Knowledge-Grounded EEG Seizure Diagnosis](https://arxiv.org/abs/2607.14314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroMambaLLM: Dynamic Graph Learning of fMRI Functional Connectivity in Autistic Brains Using Mamba and Language Model Reasoning](https://arxiv.org/abs/2602.13770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Position: Spectral GNNs Are Neither Spectral Nor Superior for Node Classification](https://arxiv.org/abs/2603.19091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POST: Prior-Observation Adversarial Learning of Spatio-Temporal Associations for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2605.18128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Potential Games for Self-Neighborhood Channel Mixing in Graph Neural Networks](https://arxiv.org/abs/2611.30829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Power Flow Feasibility Assessment Using Variational Graph Autoencoders](https://arxiv.org/abs/2607.09122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PowerModelsGAT-AI: Physics-Informed Graph Attention for Multi-System Power Flow with Continual Learning](https://doi.org/10.1109/access.2026.3704935) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PPI-Net connects molecular protein interactions to functional processes in disease](https://arxiv.org/abs/2605.07838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PPO-STGNN: A Proximal Policy Optimization Approach with Spatio-Temporal Graph Neural Networks for DAG Task Scheduling in Cloud-Edge-End Computing](https://arxiv.org/abs/2609.03503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRecG: Legal Precedent Retrieval with Graph Neural Networks and Rhetorical Role Segmentation](https://arxiv.org/abs/2607.09094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Alzheimer&#x27;s disease progression using rs-fMRI and a history-aware graph neural network](https://doi.org/10.1117/12.3088066) | 2026 | Medical Imaging : Computer-Aided Diagnosis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Predicting Channel Closures in the Lightning Network with Machine Learning](https://arxiv.org/abs/2605.12759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Cognitive Profiles from Structural MRI using Spatial Graph Representation Learning](https://arxiv.org/abs/2611.00113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting directional flexibility in proteins](https://arxiv.org/abs/2609.08474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Dynamics of Ultra-Large Complex Systems by Inferring Governing Equations](https://arxiv.org/abs/2604.00599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Groundwater Arsenic Concentrations Using Graph Neural Networks](https://arxiv.org/abs/2607.19392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Healthcare System Visitation Flow by Integrating Hospital Attributes and Population Socioeconomics with Human Mobility Data](https://arxiv.org/abs/2601.15977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

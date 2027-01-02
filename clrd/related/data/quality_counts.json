@@ -1,35 +1,35 @@
 {
   "CLRD": {
-    "stored_records": 9486,
-    "provider_verified_records": 8952,
+    "stored_records": 9488,
+    "provider_verified_records": 8958,
     "identity_conflict_records": 381,
-    "verified_nonconflicting_records": 8714,
-    "verified_nonconflicting_title_groups": 8701,
-    "title_groups_with_arxiv_or_doi": 8560
+    "verified_nonconflicting_records": 8719,
+    "verified_nonconflicting_title_groups": 8706,
+    "title_groups_with_arxiv_or_doi": 8565
   },
   "RRL": {
-    "stored_records": 28516,
-    "provider_verified_records": 28091,
+    "stored_records": 28588,
+    "provider_verified_records": 28163,
     "identity_conflict_records": 798,
-    "verified_nonconflicting_records": 27618,
-    "verified_nonconflicting_title_groups": 27618,
-    "title_groups_with_arxiv_or_doi": 27554
+    "verified_nonconflicting_records": 27690,
+    "verified_nonconflicting_title_groups": 27690,
+    "title_groups_with_arxiv_or_doi": 27624
   },
   "Mechanism": {
-    "stored_records": 23247,
-    "provider_verified_records": 22804,
-    "identity_conflict_records": 551,
-    "verified_nonconflicting_records": 22465,
-    "verified_nonconflicting_title_groups": 22465,
-    "title_groups_with_arxiv_or_doi": 22392
+    "stored_records": 23352,
+    "provider_verified_records": 22909,
+    "identity_conflict_records": 555,
+    "verified_nonconflicting_records": 22566,
+    "verified_nonconflicting_title_groups": 22566,
+    "title_groups_with_arxiv_or_doi": 22492
   },
   "ALL": {
-    "stored_records": 58910,
-    "provider_verified_records": 57508,
-    "identity_conflict_records": 1689,
-    "verified_nonconflicting_records": 56499,
-    "verified_nonconflicting_title_groups": 55372,
-    "title_groups_with_arxiv_or_doi": 55100
+    "stored_records": 59078,
+    "provider_verified_records": 57680,
+    "identity_conflict_records": 1693,
+    "verified_nonconflicting_records": 56666,
+    "verified_nonconflicting_title_groups": 55539,
+    "title_groups_with_arxiv_or_doi": 55264
   },
   "method": "ALL counts physical core + related catalog rows once. Per-library memberships overlap. Groups require provider metadata verification, nonempty normalized title, no existing identity flag or incompatible identifiers across both catalogs. Exact-title groups are a conservative proxy, not certified distinct or relevant works. Different titles without shared IDs may still duplicate."
 }

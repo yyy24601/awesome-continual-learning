@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overcoming catastrophic forgetting through weight consolidation and long-term memory](https://arxiv.org/abs/1805.07441) | 2018 | Laurent Itti. arXiv | — | — | Conflict | curated_label |
 | [Progress &amp; Compress A scalable continual learning approach](https://arxiv.org/abs/1606.04671) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Subset Replay based Continual Learning for Scalable Improvement of Autonomous Systems](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Brahma_Subset_Replay_Based_CVPR_2018_paper.pdf) | 2018 | Unknown | — | — | Candidate | — |
 | [A First Empirical Study of Emphatic Temporal Difference Learning](https://arxiv.org/abs/1705.04185) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -101,6 +102,7 @@
 | [Learning Representations by Stochastic Meta-Gradient Descent in Neural Networks](https://arxiv.org/abs/1612.02879) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to learn with backpropagation of Hebbian plasticity](https://arxiv.org/abs/1609.02228) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Less-forgetting learning in deep neural networks](https://arxiv.org/abs/1607.00122) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lifelong-RL: Lifelong Relaxation Labeling for Separating Entities and Aspects in Opinion Targets.](https://doi.org/10.18653/v1/d16-1022) | 2016 | Proceedings of the  Conference on Empirical Methods in Natural           Language Processing | — | — | Metadata verified | metadata_api |
 | [Morphological Inflection Generation with Hard Monotonic Attention](https://arxiv.org/abs/1611.01487) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-task and Lifelong Learning of Kernels](https://arxiv.org/abs/1602.06531) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Observation of Collective Coulomb Blockade in a Gate-controlled Linear Quantum-dot Array](https://doi.org/10.1103/physrevb.95.155445) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
@@ -202,5 +204,3 @@
 | [Teraflop-scale Incremental Machine Learning](https://arxiv.org/abs/1103.1003) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | The Annals of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A GMM-Based Robust Incremental Adaptation with a Forgetting Factor for Speaker Verification](https://doi.org/10.1007/978-3-642-14932-0_24) | 2010 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

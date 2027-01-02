@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Online Continual Learning with CALM](https://arxiv.org/abs/2004.03340) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EventMapper: Detecting Real-World Physical Events Using Corroborative and Probabilistic Sources](https://arxiv.org/abs/2001.08700) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Evolving Neural Networks through a Reverse Encoding Tree](https://doi.org/10.1109/cec48606.2020.9185648) | 2020 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | metadata_api |
 | [Evolving to learn: discovering interpretable plasticity rules for spiking networks](https://arxiv.org/abs/2005.14149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Few-Shot Class-Incremental Learning via Feature Space Composition](https://arxiv.org/abs/2006.15524) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Generalized Class Incremental Learning](https://ieeexplore.ieee.org/document/9150844/) | 2020 | CVPR Workshop | — | — | Candidate | curated_label |
 | [Meta-world: A benchmark and evaluation for multi-task and meta reinforcement learning](http://proceedings.mlr.press/v100/yu20a) | 2020 | Unknown | — | — | Candidate | — |
-| [Noise-Based Selection of Robust Inherited Model for Accurate Continual Learning](https://ieeexplore.ieee.org/abstract/document/9150982) | 2020 | CVPR Workshop | — | — | Candidate | curated_label |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BASC : Behavior-Aligned Quantization and Pruning for Low-Bit Spiking Neural Networks](https://arxiv.org/abs/2608.19239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation](https://arxiv.org/abs/2610.39553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BeFit: Shifting Complexity from Weights to Bernstein Activations for Resource-Constrained Sensing](https://arxiv.org/abs/2611.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Distilled Language Models: Performance and Efficiency in Resource-Constrained Settings](https://arxiv.org/abs/2602.20164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Federated Learning and Knowledge Distillation for Point Cloud Classification](https://doi.org/10.1007/978-3-032-36987-1_34) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Model Compression Techniques Across Heterogeneous Edge Platforms: A Predictive Maintenance Use Case for Rotating Machinery](https://arxiv.org/abs/2610.30228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bern2Edge: A Neurosymbolic Compiler for Edge Deployment via Bernstein Polynomial Networks](https://arxiv.org/abs/2608.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEYOND FLOPS: A MEASUREMENT-DRIVEN STUDY OF EFFICIENT DEEP LEARNING ON EDGE HARDWARE](https://doi.org/10.55041/ijsrem69817) | 2026 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | — | — | Metadata verified | metadata_api |
 | [Beyond FLOPs: Energy-Aware Knowledge Distillation for Sustainable LLMs on Code-Related Task](https://arxiv.org/abs/2608.17515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,6 +132,7 @@
 | [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](https://arxiv.org/abs/2612.38488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Knowledge Distillation for Anomaly Detection in Multi-Illumination/Focus Display Images](https://doi.org/10.23919/mva57639.2023.10215808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Theory of Knowledge Distillation in Asynchronous P2P Gossip Learning Network](https://arxiv.org/abs/2609.01952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convolutional Neural Networks in Image Recognition and Information Processing: A Review of Domestic Research Progress, Shortcomings, and Improvements](https://doi.org/10.66069/ojspub.26821201) | 2026 | WORLD JOURNAL OF INNOVATION AND MODERN TECHNOLOGY | — | — | Metadata verified | metadata_api |
 | [CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling](https://arxiv.org/abs/2611.37501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORP: Closed-Form One-shot Representation-Preserving Structured Pruning](https://arxiv.org/abs/2602.05243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation-Aware Reconstruction for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2610.15250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [DerMAE: Improving skin lesion classification through conditioned latent diffusion and MAE distillation](https://doi.org/10.1109/isbi61048.2026.11515400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detail–Context Adaptive Structured Pruning Under Spatial Dependence for Multitemporal Landslide Segmentation](https://doi.org/10.3390/math14234304) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning](https://doi.org/10.1145/3774904.3792568) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection](https://arxiv.org/abs/2612.42308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DEX: Digit-Level Early Exit for Energy-Efficient MSDF Neural Network Inference](https://arxiv.org/abs/2610.11748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiariZen Explained: A Tutorial for the Open Source State-of-the-Art Speaker Diarization Pipeline](https://arxiv.org/abs/2604.21507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](https://arxiv.org/abs/2612.17707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diet Your LLM: Dimension-wise Global Pruning of LLMs via Merging Task-specific Importance Score](https://arxiv.org/abs/2603.23985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffCVE: Diffusion-based Compressed Video Enhancement](https://arxiv.org/abs/2607.07195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Difference Feature Map Distillation: Transferring Inter-Sample Relational Knowledge Towards Efficient Transformer-Based Tracking](https://doi.org/10.1109/iv66570.2026.11624050) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search](https://arxiv.org/abs/2603.05105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

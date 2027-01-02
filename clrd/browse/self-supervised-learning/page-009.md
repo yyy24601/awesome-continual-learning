@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Looking Farther with Confidence: Uncertainty-Guided Future Learning for Sequential Recommendation](https://arxiv.org/abs/2605.28493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoRA Enhanced Contrastive Learning with SAS Vision Transformers](https://arxiv.org/abs/2609.21061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoRe-MIM: Lost-or-Replaced Masked Image Modeling for Self-Supervised Representation Learning in Whole-Body PET/CT](https://arxiv.org/abs/2610.40284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lorentz symmetry in self-supervised representation learning](https://arxiv.org/abs/2611.31011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Resource Sentiment Analysis Through Cross-Lingual Sentiment Alignment and Adversarial Contrastive Learning](https://doi.org/10.3390/electronics15245882) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [LUMIR: Decoupled Multimodal Representation Learning from Heterogeneous Data for Next-POI Recommendation](https://arxiv.org/abs/2611.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-CDE: A Representation Space for Wireless Data Reasoning and Transferability](https://arxiv.org/abs/2605.24077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-Spectro: A Foundation Model for Wireless Baseband Signal Spectrograms](https://doi.org/10.1109/icc59461.2026.11587404) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lyman Break Galaxy selection and redshift measurement with supervised contrastive learning](https://arxiv.org/abs/2608.10080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M3GCLR: Multi-View Mini-Max Infinite Skeleton-Data Game Contrastive Learning For Skeleton-Based Action Recognition](https://arxiv.org/abs/2603.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M$^3$-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data](https://arxiv.org/abs/2607.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning and Deep Learning: Foundations, Recent Advances and Applications in Bioinformatics and Life Sciences](https://doi.org/10.26479/2026.1206.03) | 2026 | Research Journal of Life Sciences, Bioinformatics, Pharmaceutical and Chemical Sciences | — | — | Metadata verified | metadata_api |
+| [Machine Learning Methods for Studying Latent Neural Activity Dynamics](https://arxiv.org/abs/2606.10530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection](https://arxiv.org/abs/2611.25194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAE-Based Self-Supervised Pretraining for Data-Efficient Medical Image Segmentation Using nnFormer](https://arxiv.org/abs/2604.22854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAESIL: Masked Autoencoder for Enhanced Self-supervised Medical Image Learning](https://doi.org/10.1109/iceic69189.2026.11386292) | 2026 | International Conference on Electronics, Information, and Communication (ICEIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MAKCL: Memory-Aided Kernel Contrastive Learning for Partially View-Aligned Clustering](https://doi.org/10.1145/3862739.3863311) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
@@ -190,17 +204,3 @@
 | [OpenVision 3: A Family of Unified Visual Encoder for Both Understanding and Generation](https://arxiv.org/abs/2601.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open World Knowledge Aided Single-Cell Foundation Model with Robust Cross-Modal Cell-Language Pre-training](https://arxiv.org/abs/2601.05648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operator-Mismatch Contrastive Learning for World-Relative Trajectory Coherence](https://arxiv.org/abs/2610.25360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Opportunities of Self Supervised Learning for GNSS: Evaluation of a Deep Learning-Enhanced PVT Algorithm](https://arxiv.org/abs/2608.25674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Representations for Generalized Contrastive Learning with Imbalanced Datasets](https://arxiv.org/abs/2605.11291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport-based Semantic Alignment for LLM-based Audio-Visual Speech Recognition](https://arxiv.org/abs/2607.09001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal-Transport Contrastive Learning for Centrality Determination in Heavy-Ion Collisions](https://arxiv.org/abs/2611.07465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal VC Dimension of Contrastive Learning with Margin](https://arxiv.org/abs/2609.38834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Multi-Contrast Self-Supervised MRI Reconstruction using Learned k-space Partitioning](https://doi.org/10.1109/tbme.2026.3713846) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://doi.org/10.1109/ichi69079.2026.00035) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Optimizing Multi-Modal Models for Image-Based Shape Retrieval: The Role of Pre-Alignment and Hard Contrastive Learning](https://arxiv.org/abs/2603.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORACLE: Orchestrate NPC Daily Activities using Contrastive Learning with Transformer-CVAE](https://arxiv.org/abs/2603.23933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orthogonalized Multimodal Contrastive Learning with Asymmetric Masking for Structured Representations](https://arxiv.org/abs/2602.14983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OSCS-SupCon: Orthogonal Sigmoid-based Common and Style Supervised Contrastive Learning for Robust Feature Disentanglement](https://arxiv.org/abs/2606.11233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification](https://arxiv.org/abs/2612.30227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Outcome-Guided Contrastive Learning for Survival Prediction from Histopathology Images](https://arxiv.org/abs/2612.08446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OVA-IB: One vs All Information Bottleneck for Multi-Modal Alignment](https://arxiv.org/abs/2605.29900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

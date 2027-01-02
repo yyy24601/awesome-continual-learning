@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Architect, Regularize and Replay (ARR): a Flexible Hybrid Approach for Continual Learning](https://arxiv.org/abs/2301.02464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Are Labels Needed for Incremental Instance Learning?](https://arxiv.org/abs/2301.11417) | 2023 | CVPR Workshop | — | — | Metadata verified | curated_label |
 | [Are Large Language Models Robust Coreference Resolvers?](https://arxiv.org/abs/2305.14489) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Artificial Neuronal Ensembles with Learned Context Dependent Gating](https://arxiv.org/abs/2301.07187) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering](https://arxiv.org/abs/2308.10959) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DOCTOR: A Multi-Disease Detection Continual Learning Framework Based on Wearable Medical Sensors](https://arxiv.org/abs/2305.05738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain-Agnostic Neural Architecture for Class Incremental Continual Learning in Document Processing Platform](https://arxiv.org/abs/2307.05399) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Domain-Aware Augmentations for Unsupervised Online General Continual Learning](https://arxiv.org/abs/2309.06896) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

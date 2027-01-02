@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GaitPart++: Refining Part-Based Feature Learning for Gait Recognition](https://doi.org/10.1145/3862739.3863350) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [GaussFly: Contrastive Reinforcement Learning for Visuomotor Policies in 3D Gaussian Fields](https://arxiv.org/abs/2604.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian Joint Embeddings For Self-Supervised Representation Learning](https://arxiv.org/abs/2603.26799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation](https://arxiv.org/abs/2601.09031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Generalized multi-object classification and tracking with sparse feature resonator networks](https://doi.org/10.1109/nice69539.2026.11567517) | 2026 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generalized Radon Space: Unified Projection Representation Across CT Geometries](https://arxiv.org/abs/2612.12735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution](https://arxiv.org/abs/2612.33448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generate in Reconstruction Space, Match in Semantic Space: Transport Geometry for One-Step Generation](https://arxiv.org/abs/2606.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision](https://doi.org/10.1109/avss69871.2026.11815152) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GEODE: Angle-Adaptive OOD Detection with Universal Scorer Compatibility](https://arxiv.org/abs/2605.01063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoGR: Enabling Spatio-Temporal Aware Industrial-scale Generative POI Recommendations](https://arxiv.org/abs/2602.10411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoLink: A 3D-aware Framework to Improve Generalization for Cross-view Geo-localization](https://doi.org/10.1145/3767308.3835330) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoMamba: A Geometry-driven MambaVision Framework and Dataset for Fine-grained Optical-SAR Object Retrieval](https://arxiv.org/abs/2605.19734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoMeld: Toward Semantically Grounded Foundation Models for Remote Sensing](https://arxiv.org/abs/2604.10591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Isolating Nonlinear Independent Sources in fMRI with $β$-TCVAE Models](https://arxiv.org/abs/2605.16708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is She Even Relevant? When BERT Ignores Explicit Gender Cues](https://arxiv.org/abs/2605.07622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is the reconstruction loss culprit? An attempt to outperform JEPA](https://arxiv.org/abs/2603.14131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [It Just Takes Two: Scaling Amortized Inference to Large Sets](https://arxiv.org/abs/2605.07972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining](https://arxiv.org/abs/2603.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JAEGER-Train and JAEGER-Bench: Human-Verified Datasets for Low-Oblique UAV Vision–Language Understanding](https://doi.org/10.21227/6m9z-0z92) | 2026 | IEEE DataPort | — | — | Metadata verified | metadata_api |
-| [JAISP: A Joint Rubin-Euclid Foundation Model for Cross-Instrument Source Detection and Astrometry](https://arxiv.org/abs/2611.31204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEPA-MSAC: A Joint-Embedding Predictive Architecture for Multimodal Sensing-Assisted Communications](https://arxiv.org/abs/2603.29796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JetParticle-JEPA: An Efficient Self-Supervised Representation Learning method for Jet Tagging in High-Energy Physics](https://arxiv.org/abs/2606.14813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JFAA: Technical Report for the EPIC-KITCHENS-100 Action Anticipation Challenge at EgoVis 2026](https://arxiv.org/abs/2605.20904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JI-ADF: Joint-Individual Learning with Adaptive Decision Fusion for Multimodal Skin Lesion Classification](https://arxiv.org/abs/2604.27343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Behavior-guided and Modality-coherence Conditional Graph Diffusion Denoising for Multi Modal Recommendation](https://arxiv.org/abs/2604.03654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Imaging-ROI Representation Learning via Cross-View Contrastive Alignment for Brain Disorder Classification](https://arxiv.org/abs/2603.10253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Representation Learning and Clustering via Gradient-Based Manifold Optimization](https://arxiv.org/abs/2604.13484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Semantic Coding and Routing for Multi-Hop Semantic Transmission in LEO Satellite Networks](https://arxiv.org/abs/2604.13361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Autodeleveraging as Online Learning](https://arxiv.org/abs/2602.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous atomistic-continuum coupling through uncertainty-aware active learning](https://doi.org/10.1007/s41939-026-01283-x) | 2026 | Multiscale and Multidisciplinary Modeling, Experiments and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Background and Overview of the Framework](https://doi.org/10.1017/9781009875325.002) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Exploring the factors influencing continuous use intention of extracurricular e-learning among university students: An empirical study using the UTAUT framework](https://doi.org/10.1080/14703297.2026.2775024) | 2026 | Innovations in Education and Teaching International | — | — | Metadata verified | metadata_api |
 | [FACTOR: Counterfactual Training-Free Test-Time Adaptation for Open-Vocabulary Object Detection](https://arxiv.org/abs/2605.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair and Efficient Scheduling for Sensor Networks via Online Whittle Index Policy](https://doi.org/10.1109/access.2026.3705112) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

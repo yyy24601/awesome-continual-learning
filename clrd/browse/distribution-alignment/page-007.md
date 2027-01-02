@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning hidden-state dynamics from unpaired snapshots with lift-project SDEs](https://arxiv.org/abs/2611.00742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Image-Text Matching with Optimal Partial Transport](https://arxiv.org/abs/2603.14349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Individual Dynamics from Sparse Cross-Sectional Snapshots](https://arxiv.org/abs/2605.23470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Monge maps with constrained drifting models](https://arxiv.org/abs/2603.25182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Multimodal One-step Flow Policy via Value-weighted Optimal Transport](https://arxiv.org/abs/2609.15883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning near-identity transport from unlabelled particle snapshots](https://arxiv.org/abs/2612.34155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Optimal Transport Plans Via Autoregressive Token Regression](https://arxiv.org/abs/2611.22218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Probabilistic Embeddings for Unsupervised Action Segmentation](https://arxiv.org/abs/2607.05263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation](https://arxiv.org/abs/2612.30465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning Structurally Consistent Representations for Multi-View Radar Semantic Segmentation](https://arxiv.org/abs/2606.31609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning sufficient low-dimensional structures through conditional optimal transport](https://arxiv.org/abs/2607.18861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Energy Landscapes of Dynamical Systems via Energetic Variational Optimal Transport under Data Quantity--Quality Trade-offs](https://arxiv.org/abs/2607.07919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Geometry of Collider Events with Metric-Aware Deep Sets](https://arxiv.org/abs/2609.12024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Oblique boundary value problems for n-1type augmented Hessian equations](https://arxiv.org/abs/2610.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODE-free Neural Flow Matching for One-Step Generative Modeling](https://arxiv.org/abs/2604.06413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODSS-Net: Orthogonally Decoupled Shared-Specific Representations for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2610.22922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier--Ricci Curvature, Dirichlet Effective Conductance, Betti-Number Ceilings, and Curvature-Amplified MCMC Estimation](https://hexagonmath.org/2612.11070) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
-| [Ollivier-Ricci curvature for causal sets](https://arxiv.org/abs/2606.04910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier-Ricci curvature in cycle overlap mode](https://arxiv.org/abs/2606.03317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](https://arxiv.org/abs/2610.02986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniColor: A Unified Framework for Multi-modal Lineart Colorization](https://arxiv.org/abs/2603.27531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.33861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OMRF-Rehab: Ordinal Minimal Repair Fields for Multimodal Rehabilitation Assessment](https://doi.org/10.1145/3862739.3863279) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |

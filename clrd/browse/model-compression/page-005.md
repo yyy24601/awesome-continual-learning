@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Folding Language Models into Themselves](https://arxiv.org/abs/2611.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](https://arxiv.org/abs/2611.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces](https://arxiv.org/abs/2612.44716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fracast-0: Fractal Weight Sharing for a Time Series Foundation Model with Only 85K Parameters](https://arxiv.org/abs/2609.32209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Aware Promptable Segmentation of Adenomyosis in Ultrasound Images via Haar-Enhanced MedSAM Knowledge Distillation](https://doi.org/10.1007/s11596-026-00265-x) | 2026 | Current Medical Science | — | — | Metadata verified | metadata_api |
+| [Freshness-Aware Constrained Sensing-Aided Beam Prediction with Knowledge Distillation](https://arxiv.org/abs/2609.01225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Foundation ECG Models to NISQ Learners: Distilling ECGFounder into a VQC Student](https://arxiv.org/abs/2603.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From General Actions to Domain-Specific Monitoring: Prior-Adaptive Transfer for Skeleton-Based Action Recognition](https://arxiv.org/abs/2607.03327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [KVAE: Family of Tokenizers for Multimodal Generative Models](https://arxiv.org/abs/2608.05798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KVE-KD: Key Visual Evidence-Guided Knowledge Distillation for Vision-Language Models](https://arxiv.org/abs/2610.03842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Guided Knowledge Distillation for 3D-CNNs in Action Recognition](https://arxiv.org/abs/2609.13024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Labeling Training Data for Entity Matching Using Large Language Models](https://arxiv.org/abs/2606.28823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Labels matter: Incorporating label knowledge into dual branch knowledge distillation framework for long-tailed ICD code assignment](https://doi.org/10.1016/j.ipm.2026.104902) | 2026 | Information Processing &amp;amp; Management | — | — | Metadata verified | metadata_api |
-| [Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation](https://arxiv.org/abs/2611.01065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LACO: Adaptive Latent Communication for Collaborative Driving](https://arxiv.org/abs/2605.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ladders of Thought: A Self-Evolving Curriculum of Progressively Simplified Reasoning Traces](https://arxiv.org/abs/2609.25643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LAGNN-CFO: Localized Artifact Graph Neural Network with Candle Flame Optimization for Automated Brain Tumor Segmentation and Classification from MRI Images (Preprint)](https://doi.org/10.2196/preprints.119010) | 2026 | Unknown | — | — | Metadata verified | — |
-| [LaGuadia: Language-Guided Adaptive Distillation from Pathology Foundation Models](https://arxiv.org/abs/2607.11257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language models compress human preference geometry while political structure remains prompt-sensitive](https://arxiv.org/abs/2611.28383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

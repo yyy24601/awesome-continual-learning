@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Droplet Morphology on Textured Substrates using Unsupervised Representation Learning](https://arxiv.org/abs/2612.37809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSBA: Dynamic Stealthy Backdoor Attack with Collaborative Optimization in Self-Supervised Learning](https://arxiv.org/abs/2603.02849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSXFormer: Dual-Pooling Spectral Squeeze-Expansion and Dynamic Context Attention Transformer for Hyperspectral Image Classification](https://arxiv.org/abs/2602.01906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DT-BEHRT: Disease Trajectory-aware Transformer for Interpretable Patient Representation Learning](https://arxiv.org/abs/2603.10180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Channel Grounded World Modeling (DCGWM): Structural Prevention of Objective Interference Collapse via Heterogeneous External Grounding with Inward-Only Gradient Flow](https://arxiv.org/abs/2606.18688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-domain feature learning and attention fusion for low-light image enhancement](https://doi.org/10.1016/j.optlastec.2026.117467) | 2026 | Optics &amp; Laser Technology | — | — | Metadata verified | metadata_api |
+| [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Head Embedded Neural Network for Automated Galactic Substructure Classification](https://doi.org/10.3390/universe12120390) | 2026 | Universe | — | — | Metadata verified | metadata_api |
+| [DualMark: A Dual-Stage Watermarking Framework for Robust Invisible Watermarking Against Diffusion-Based Image Editing](https://doi.org/10.1145/3862739.3863300) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training](https://arxiv.org/abs/2612.06730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://doi.org/10.1109/icme66108.2026.11791900) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Dual-Prompt CLIP with Hybrid Visual Encoders for Occluded Person Re-Identification](https://arxiv.org/abs/2605.19527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Query Graph Memory Learning (Technical Report)](https://arxiv.org/abs/2612.20080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual stream spatiotemporal feature learning framework for neurological disease severity level classification using fMRI data](https://doi.org/10.1007/s40747-026-02527-6) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](https://arxiv.org/abs/2611.35395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures](https://arxiv.org/abs/2612.26624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusID: Modality-Fused Semantic IDs for Generative Music Recommendation](https://arxiv.org/abs/2601.08764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusionBERT: Multi-View Image--3D Retrieval via Attentive Visual Fusion and Normal-Aware 3D Encoder](https://arxiv.org/abs/2604.02583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GaitPart++: Refining Part-Based Feature Learning for Gait Recognition](https://doi.org/10.1145/3862739.3863350) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [GaussFly: Contrastive Reinforcement Learning for Visuomotor Policies in 3D Gaussian Fields](https://arxiv.org/abs/2604.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Joint Embeddings For Self-Supervised Representation Learning](https://arxiv.org/abs/2603.26799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation](https://arxiv.org/abs/2601.09031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generalized multi-object classification and tracking with sparse feature resonator networks](https://doi.org/10.1109/nice69539.2026.11567517) | 2026 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalized Radon Space: Unified Projection Representation Across CT Geometries](https://arxiv.org/abs/2612.12735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution](https://arxiv.org/abs/2612.33448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generate in Reconstruction Space, Match in Semantic Space: Transport Geometry for One-Step Generation](https://arxiv.org/abs/2606.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision](https://doi.org/10.1109/avss69871.2026.11815152) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GEODE: Angle-Adaptive OOD Detection with Universal Scorer Compatibility](https://arxiv.org/abs/2605.01063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoGR: Enabling Spatio-Temporal Aware Industrial-scale Generative POI Recommendations](https://arxiv.org/abs/2602.10411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

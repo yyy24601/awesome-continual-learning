@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Single-loop Projection-free and Projected Gradient-based Algorithms for Nonconvex-concave Saddle Point Problems with Bilevel Structure](https://doi.org/10.1007/s10915-025-02864-7) | 2025 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Small Models, Smarter Learning: The Power of Joint Task Training](https://arxiv.org/abs/2505.18369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMILE: A Super-resolution Guided Multi-task Learning Method for Hyperspectral Unmixing](https://arxiv.org/abs/2509.11093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smooth-Distill: A Self-distillation Framework for Multitask Learning with Wearable Sensor Data](https://arxiv.org/abs/2507.00061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMTT: Novel Structured Multi-task Tracking with Graph-Regularized Sparse Representation for Robust Thermal Infrared Target Tracking](https://arxiv.org/abs/2504.14566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SOFARI-R: High-Dimensional Manifold-Based Inference for Latent Responses](https://arxiv.org/abs/2504.17874) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SOI Matters: Analyzing Multi-Setting Training Dynamics in Pretrained Language Models via Subsets of Interest](https://arxiv.org/abs/2507.15236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Solar Energetic Particle Forecasting with Multi-Task Deep Learning: SEPNET](https://doi.org/10.1029/2026jh001247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SonicVerse: Multi-Task Learning for Music Feature-Informed Captioning](https://arxiv.org/abs/2506.15154) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse2Dense: A Keypoint-driven Generative Framework for Human Video Compression and Vertex Prediction](https://arxiv.org/abs/2509.23169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Coordinates as a Cell Language: A Multi-Sentence Framework for Imaging Mass Cytometry Analysis](https://arxiv.org/abs/2506.01918) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial-ViLT: Enhancing Visual Spatial Reasoning through Multi-Task Learning](https://arxiv.org/abs/2510.03441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker-Distinguishable CTC: Learning Speaker Distinction Using CTC for Multi-Talker Speech Recognition](https://arxiv.org/abs/2506.07515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [DGRC: An Effective Fine-tuning Framework for Distractor Generation in Chinese Multi-choice Reading Comprehension](https://arxiv.org/abs/2405.19139) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diabetic retinopathy image classification method based on GreenBen data augmentation](https://arxiv.org/abs/2410.09444) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-based Visual Anagram as Multi-task Learning](https://arxiv.org/abs/2412.02693) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Dialect from Social Bias via Multitask Learning to Improve Fairness](https://arxiv.org/abs/2406.09977) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Multi-Task Learning for Stochastic Bandits with Context Distribution and Stage-wise Constraints](https://arxiv.org/abs/2401.11563) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Networked Multi-task Learning](https://arxiv.org/abs/2410.03403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distribution Matching for Multi-Task Learning of Classification Tasks: a Large-Scale Study on Faces &amp; Beyond](https://arxiv.org/abs/2401.01219) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Divide and Conquer: Grounding a Bleeding Areas in Gastrointestinal Image with Two-Stage Model](https://arxiv.org/abs/2412.16723) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DKE-Research at SemEval-2024 Task 2: Incorporating Data Augmentation with Generative Models and Biomedical Knowledge to Enhance Inference Robustness](https://arxiv.org/abs/2404.09206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DLM-VMTL:A Double Layer Mapper for heterogeneous data video Multi-task prompt learning](https://arxiv.org/abs/2408.16195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Aware Multi-Task Pretraining of 3D Swin Transformer for T1-weighted Brain MRI](https://arxiv.org/abs/2410.00410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization for In-Orbit 6D Pose Estimation](https://doi.org/10.2514/1.i011498) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DROP: Decouple Re-Identification and Human Parsing with Task-specific Features for Occluded Person Re-identification](https://arxiv.org/abs/2401.18032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

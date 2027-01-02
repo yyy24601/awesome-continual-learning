@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised domain adaptation for cross-institutional chromosome segmentation: A unified framework integrating generative style transfer, feature alignment, and entropy-weighted self-training](https://doi.org/10.1016/j.bbe.2026.12.001) | 2026 | Journal of Applied Biomedicine | — | — | Metadata verified | metadata_api |
+| [Unsupervised domain adaptation for radioisotope identification in gamma spectroscopy](https://doi.org/10.1016/j.nima.2026.171643) | 2026 | Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Domain Adaptation for Subject-Specific sEMG-Based Knee Joint Moment Estimation Under Muscle Fatigue](https://doi.org/10.3390/bios16120726) | 2026 | Biosensors | — | — | Metadata verified | metadata_api |
+| [Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment](https://arxiv.org/abs/2608.29635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Neuronal Matching with Spontaneous Neuronal Activity](https://doi.org/10.64898/2026.12.07.771768) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
+| [UOT-Gap: A Variational Principle for the Modality Gap in Vision-Language Models via Unbalanced Optimal Transport](https://arxiv.org/abs/2609.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UOT-IR: Structured Routing of High-Polyphony Symbolic Music into Fixed-Budget Representations](https://arxiv.org/abs/2608.00576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UPDA: Unsupervised Progressive Domain Adaptation for No-Reference Point Cloud Quality Assessment](https://doi.org/10.1109/tbc.2026.3666667) | 2026 | IEEE Transactions on Broadcasting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [URMF: Uncertainty-aware Robust Multimodal Fusion for Multimodal Sarcasm Detection](https://arxiv.org/abs/2604.06728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning](https://arxiv.org/abs/2612.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts](https://arxiv.org/abs/2612.26341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Variational Inference via Entropic Transport Descent](https://arxiv.org/abs/2606.25265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VCompactor: Learning Compact Vision Tokens for Frozen VLMs](https://arxiv.org/abs/2612.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [ICLR 2024&#93; Transport meets Variational Inference: Controlled Monte Carlo Diffusions&#91;&#91;pdf](https://openreview.net/pdf?id=PP1rudnxiW) | Unknown | Unknown | — | — | Candidate | — |
 | [ICLR 2024&#93; Unbalancedness in Neural Monge Maps Improves Unpaired Domain Translation&#91;&#91;pdf](https://openreview.net/pdf?id=2UnCj3jeao) | Unknown | Unknown | — | — | Candidate | — |
 | [ICML 2016&#93; Gromov-wasserstein averaging of kernel and distance matrices &#91;&#91;pdf](http://proceedings.mlr.press/v48/peyre16.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2020&#93; Graph optimal transport for cross-domain alignment&#91;&#91;pdf](https://proceedings.mlr.press/v119/chen20e/chen20e.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2021&#93; Sinkhorn label allocation: Semi-supervised classification via annealed self-training&#91;&#91;pdf](https://proceedings.mlr.press/v139/tai21a/tai21a.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [ICML 2021&#93; Unbalanced minibatch Optimal Transport; applications to Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/2103.03606) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICML 2022&#93; Improving minibatch optimal transport via partial transportation &#91;&#91;pdf](https://arxiv.org/abs/2108.09645) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [ICML 2022&#93; Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering &#91;&#91;pdf](https://arxiv.org/abs/2205.11506) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [IJCAI 2018&#93; Semi-Supervised Optimal Transport for Heterogeneous Domain Adaptation&#91;&#91;pdf](https://www.ijcai.org/Proceedings/2018/0412.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2020&#93; Evaluating Natural Language Generation via Unbalanced Optimal Transport&#91;&#91;pdf](https://www.ijcai.org/proceedings/2020/0516.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2021&#93; Bipartite Matching for Crowd Counting with Point Supervision &#91;&#91;pdf](https://www.ijcai.org/proceedings/2021/0119.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCAI 2022&#93; Posistive-Unlabeled Learning via Optimal Transport and Margin Distribution&#91;&#91;pdf](https://www.ijcai.org/proceedings/2022/0393.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [IJCV 2023&#93; An Optimal Transport View of Class-Imbalanced Visual Recognition&#91;&#91;pdf](https://link.springer.com/article/10.1007/s11263-023-01831-9) | Unknown | Unknown | — | — | Candidate | — |
-| [KDD 2021&#93; Open Set Domain Adaptation using Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2010.01045) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion](https://arxiv.org/abs/2104.08419) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Graph Contrastive Learning](https://arxiv.org/abs/2102.13085) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Alleviating the Inconsistency Problem of Applying Graph Neural Network to Fraud Detection](https://doi.org/10.1145/3397271.3401253) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AM-GCN: Adaptive Multi-channel Graph Convolutional Networks](https://doi.org/10.1145/3394486.3403177) | 2020 | Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | metadata_api |
+| [CAGNN: Cluster-Aware Graph Neural Networks for Unsupervised Graph Representation Learning](https://arxiv.org/abs/2009.01674) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Connecting the Dots: Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2005.11650) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Generative Graph Convolutional Networks for Graph-based Semi-Supervised Learning](https://arxiv.org/abs/2009.07111) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Self-supervised Learning for Graph Classification](https://arxiv.org/abs/2009.05923) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CopulaGNN: Towards Integrating Representational and Correlational Roles of Graphs in Graph Neural Networks](https://arxiv.org/abs/2010.02089) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Augmentation for Graph Neural Networks](https://arxiv.org/abs/2006.06830) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangle-based Continual Graph Representation Learning](https://arxiv.org/abs/2010.02565) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GCC: Graph Contrastive Coding for Graph Neural Network Pre-Training](https://doi.org/10.1145/3394486.3403168) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geom-GCN: Geometric Graph Convolutional Networks](https://arxiv.org/abs/2002.05287) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Neural Network Models with Multiple Self-Supervised Auxiliary Tasks](https://arxiv.org/abs/2011.07267) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PNEC-Mamba: Prototype-Guided Positive-Negative Evidence Calibration for Hyperspectral Image Classification](https://arxiv.org/abs/2608.01910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition](https://arxiv.org/abs/2611.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PPFPL: Cross-silo Privacy-preserving Federated Prototype Learning Against Data Poisoning Attacks](https://doi.org/10.1109/tai.2025.3643391) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](https://arxiv.org/abs/2612.25765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prior‐Enhanced Multi‐Task Uncertainty‐Weighted Prototypical Network for Few‐Shot Gearbox Fault Diagnosis](https://doi.org/10.1002/qre.70571) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
+| [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProGeo-RC: Prototype-guided Semantic Reliability and Geometric Error Calibration for Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2611.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Subset Selection and Cascaded Consistency for Unsupervised Vision-Language Model Adaptation](https://arxiv.org/abs/2610.27515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProMeta: Few-shot PROTAC-targeted degradation prediction across E3 ligases](https://arxiv.org/abs/2609.09891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoAoA: Few-Shot Angle-of-Arrival Estimation using Prototypical Networks](https://arxiv.org/abs/2604.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,6 +24,7 @@
 | [ProtoSSL: Self-Supervised Pretraining and Downstream Transfer for Projection-Based Prototype Models](https://arxiv.org/abs/2605.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Adaptation for Zero-Shot sEMG Movement Classification](https://arxiv.org/abs/2607.25826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-Augmented Edge-Labeling Graph Neural Network for Cross-Condition Few-Shot Bearing Fault Diagnosis](https://doi.org/10.3390/vibration9040093) | 2026 | Vibration | — | — | Metadata verified | metadata_api |
+| [Prototype Consistency for Partial-Support Reconstruction in Cross-Corpus Few-Shot Speech Emotion Recognition](https://doi.org/10.3390/math0004699453) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Prototype-driven fusion of pathology and spatial transcriptomics for interpretable survival prediction](https://arxiv.org/abs/2602.12441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-Enhanced Graph Prompt Learning for Few-Shot Node Classification](https://doi.org/10.1109/cnml68938.2026.11453189) | 2026 | International Conference on Communication Networks and Machine Learning (CNML) | — | — | Metadata verified | metadata_api |
 | [Prototype-Guided Cross-Modal Contextualization for Few-Shot Class-Incremental Learning &#42;](https://doi.org/10.1109/smc63593.2026.11789268) | 2026 | Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics | — | — | Metadata verified | metadata_api |
@@ -27,7 +35,7 @@
 | [Quantum Incremental Learning with Mixed State Prototypes](https://arxiv.org/abs/2608.10464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation](https://arxiv.org/abs/2610.06932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RECAP: Local Hebbian Prototype Learning as a Self-Organizing Readout for Reservoir Dynamics](https://arxiv.org/abs/2603.06639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCarve: Exact Unlearning When Shards Are Carved from the Data](https://arxiv.org/abs/2612.50250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCarve: Exact Unlearning When Shards Are Carved from the Data](https://arxiv.org/abs/2612.50250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses](https://arxiv.org/abs/2603.24692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReHARK: Refined Hybrid Adaptive RBF Kernels for Robust One-Shot Vision-Language Adaptation](https://doi.org/10.2139/ssrn.6396531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Retrieval: Leveraging Known-Novel Interactions for Generalized Category Discovery](https://doi.org/10.1145/3805622.3810732) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Proto-FG3D: Prototype-based Interpretable Fine-Grained 3D Shape Classification](https://arxiv.org/abs/2505.17666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoGS: Efficient and High-Quality Rendering with 3D Gaussian Prototypes](https://arxiv.org/abs/2503.17486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoMask: Segmentation-Guided Prototype Learning](https://doi.org/10.1109/ictai66417.2025.00128) | 2025 | IEEE 37th International Conference on Tools with Artificial Intelligence (ICTAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ProtoMedX: Towards Explainable Multi-Modal Prototype Learning for Bone Health Classification](https://arxiv.org/abs/2509.14830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoSolo: Interpretable Image Classification via Single-Prototype Activation](https://arxiv.org/abs/2506.19808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoTopic: Prototypical Network for Few-Shot Medical Topic Modeling](https://arxiv.org/abs/2510.13542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-based Cross-Modal Object Tracking](https://doi.org/10.1016/j.inffus.2025.102941) | 2025 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Prototype-based Heterogeneous Federated Learning for Blade Icing Detection in Wind Turbines with Class Imbalanced Data](https://arxiv.org/abs/2503.08325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-Guided Diffusion: Visual Conditioning without External Memory](https://arxiv.org/abs/2508.09922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Learning to Create Refined Interpretable Digital Phenotypes from ECGs](https://doi.org/10.1142/9789819824755_0049) | 2025 | Biocomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PTMs-TSCIL Pre-Trained Models Based Class-Incremental Learning](https://arxiv.org/abs/2503.07153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

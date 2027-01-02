@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online MDP with Transition Prototypes: A Robust Adaptive Approach](https://arxiv.org/abs/2412.14075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Omnidirectional Jumping Trajectory Planning for Quadrupedal Robots on Uneven Terrains](https://arxiv.org/abs/2411.04494) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimisation of Machine Learning Collision Models to Accelerate Direct Molecular Simulation of Rarefied Gas Flows](https://arxiv.org/abs/2411.13423) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization Algorithms in Repeated Price Competition: Equilibrium Learning and Algorithmic Collusion](https://arxiv.org/abs/2412.15707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization for Learning to Communicate over Time-Correlated Channels](https://arxiv.org/abs/2409.00575) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Hierarchical Partitioning Forecaster](https://arxiv.org/abs/2305.13063) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Training of Deep Neural Networks Using Early Exiting](https://doi.org/10.1109/tnnls.2024.3396628) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Cognition for Target Tracking in Cognitive Radar Networks](https://arxiv.org/abs/2301.12185) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Quantum-Classical Algorithm For Robust Optimization via Stochastic-Gradient Online Learning](https://doi.org/10.1007/s42484-026-00363-y) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Dynamic Regret for Online Frank-Wolfe](https://arxiv.org/abs/2302.05620) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

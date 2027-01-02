@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast Neural-Network Approximation of Active Target Search Under Uncertainty](https://arxiv.org/abs/2604.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastODT: A tree-based framework for efficient continual learning](https://arxiv.org/abs/2603.13276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Online Learning for Magnetic Control](https://arxiv.org/abs/2612.32465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits](https://arxiv.org/abs/2611.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Optimal Consistency-Robustness Bounds for Non-Clairvoyant Scheduling](https://arxiv.org/abs/2610.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Optimal $\sqrt{K}$-Regret for Online Learning in Uninformed Markov Games](https://arxiv.org/abs/2611.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Near-Real-Time Resource Slicing for QoS Optimization in 5G O-RAN using Deep Reinforcement Learning](https://doi.org/10.1109/ton.2025.3628209) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

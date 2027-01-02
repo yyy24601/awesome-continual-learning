@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CurLL: A Developmental Framework to Evaluate Continual Learning in Language Models](https://arxiv.org/abs/2510.13008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cybersecurity skills in new graduates: a Philippine perspective](https://doi.org/10.11591/ijaas.v14.i4.pp1217-1228) | 2025 | International Journal of Advances in Applied Sciences | — | — | Metadata verified | metadata_api |
 | [CyberSentinel: An Emergent Threat Detection System for AI Security](https://arxiv.org/abs/2502.14966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cyber Shadows: Neutralizing Security Threats with AI and Targeted Policy Measures](https://doi.org/10.1109/tai.2025.3527398) | 2025 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering](https://arxiv.org/abs/2504.14492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Family Matters: A Systematic Study of Spatial vs. Frequency Masking for Continual Test-Time Adaptation](https://arxiv.org/abs/2512.08048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FCL-IWQMS: Federated Continual Learning and IoT-Based Water Quality Monitoring System for Adaptive Real-Time Insights](https://doi.org/10.1109/icc52391.2025.11161014) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | metadata_api |
-| [Feature Aggregation for Efficient Continual Learning of Complex Facial Expressions](https://arxiv.org/abs/2512.12277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

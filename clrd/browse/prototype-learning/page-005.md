@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ProtoMedX: Towards Explainable Multi-Modal Prototype Learning for Bone Health Classification](https://arxiv.org/abs/2509.14830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoSolo: Interpretable Image Classification via Single-Prototype Activation](https://arxiv.org/abs/2506.19808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoTopic: Prototypical Network for Few-Shot Medical Topic Modeling](https://arxiv.org/abs/2510.13542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-based Cross-Modal Object Tracking](https://doi.org/10.1016/j.inffus.2025.102941) | 2025 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Prototype-based Heterogeneous Federated Learning for Blade Icing Detection in Wind Turbines with Class Imbalanced Data](https://arxiv.org/abs/2503.08325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-Guided Diffusion: Visual Conditioning without External Memory](https://arxiv.org/abs/2508.09922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype Learning to Create Refined Interpretable Digital Phenotypes from ECGs](https://doi.org/10.1142/9789819824755_0049) | 2025 | Biocomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PTMs-TSCIL Pre-Trained Models Based Class-Incremental Learning](https://arxiv.org/abs/2503.07153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Query-aware Hub Prototype Learning for Few-Shot 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2512.08253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RefOnce: Distilling References into a Prototype Memory for Referring Camouflaged Object Detection](https://arxiv.org/abs/2511.20989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [ProtoVAE: Prototypical Networks for Unsupervised Disentanglement](https://arxiv.org/abs/2305.09092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSP: Pre-Training and Structure Prompt Tuning for Graph Neural Networks](https://arxiv.org/abs/2310.17394) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Client Drift in Federated Learning: A Logit Perspective](https://arxiv.org/abs/2308.10162) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Person Re-identification from a Projection-on-Prototypes Perspective](https://arxiv.org/abs/2308.10717) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Transductive Few-shot Learning via Joint Message Passing and Prototype-based Soft-label Propagation](https://arxiv.org/abs/2311.17096) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAMN: A Sample Attention Memory Network Combining SVM and NN in One Architecture](https://arxiv.org/abs/2309.13930) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-aware and Cross-sample Prototypical Learning for Semi-supervised Medical Image Segmentation](https://arxiv.org/abs/2305.16214) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Distillation Prototypes Network: Learning Robust Speaker Representations without Supervision](https://arxiv.org/abs/2308.02774) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Source-Free Domain Adaptation for Medical Image Segmentation via Prototype-Anchored Feature Alignment and Contrastive Learning](https://arxiv.org/abs/2307.09769) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Steering Graph Neural Networks with Pinning Control](https://arxiv.org/abs/2303.01265) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sub-action Prototype Learning for Point-level Weakly-supervised Temporal Action Localization](https://arxiv.org/abs/2309.09060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

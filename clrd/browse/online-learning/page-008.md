@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradient Methods with Online Scaling Part I. Theoretical Foundations](https://arxiv.org/abs/2505.23081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Driven Cross-Industry Real-Time Monitoring Framework for Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain Networks](https://doi.org/10.1145/3800000.3800132) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Green Deep Reinforcement Learning for IoT Edge Intrusion Detection](https://arxiv.org/abs/2511.18240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Handling Students Dropouts in an LLM-driven Interactive Online Course Using Language Models](https://arxiv.org/abs/2508.17310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Haphazard Inputs as Images in Online Learning](https://arxiv.org/abs/2504.02912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [RALLY: Role-Adaptive LLM-Driven Yoked Navigation for Agentic UAV Swarms](https://arxiv.org/abs/2507.01378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAMBO: RL-Augmented Model-Based Whole-Body Control for Loco-Manipulation](https://arxiv.org/abs/2504.06662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAMCT: Novel Region-adaptive Multi-channel Tracker with Iterative Tikhonov Regularization for Thermal Infrared Tracking](https://arxiv.org/abs/2504.14278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ready, Bid, Go! On-Demand Delivery Using Fleets of Drones with Unknown, Heterogeneous Energy Storage Constraints](https://arxiv.org/abs/2504.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Realizing Hardware-Optimized General Tree-Based Data Structures for Heterogeneous System Classes](https://arxiv.org/abs/2501.17434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

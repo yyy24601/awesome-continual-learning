@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Let Relations Speak: An End-to-End LLM-GNN Soft Prompt Framework for Fraud Detection](https://arxiv.org/abs/2605.28524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Let the Heads Talk: Beyond Diagonal Graph Attention](https://arxiv.org/abs/2610.01494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LevelSyn: Physical-Aware Logic Synthesis via Level-Asynchronous Graph Neural Networks](https://doi.org/10.1145/3831252.3833940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging contextual events on structure-aware next activity prediction](https://arxiv.org/abs/2609.08622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Time-Series Foundation Models for Financial Crime Detection](https://doi.org/10.1145/3858063.3858793) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Leveraging Trajectory Graphs for Pre-Execution Error Diagnosis in Agentic LLM Systems](https://arxiv.org/abs/2607.27443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LGASA: Semantic-GNN Adaptive Social Graph Anonymization for Multimodal Privacy-Preserving Data Publishing](https://doi.org/10.3390/informatics13120222) | 2026 | Informatics | — | — | Metadata verified | metadata_api |
+| [LGNNIC: Acceleration of Large-Scale GNN Training using SmartNICs](https://arxiv.org/abs/2608.07733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries](https://doi.org/10.1145/3862624.3874187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiftGCN: Efficient Energy-Preserving Graph Learning via Joukowski Spectral Lifting for Finite Element Stress Prediction](https://arxiv.org/abs/2609.14977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures](https://arxiv.org/abs/2612.17576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LimeTree: Linear-Memory Graph Neural Networks over Tree-Graphs for Resource-Efficient Language Modeling and Context Extrapolation](https://arxiv.org/abs/2611.30934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limit Analysis of Graph Neural Networks with Wireless Conflict Graphs](https://arxiv.org/abs/2606.03794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [NeiGAD: Augmenting Graph Anomaly Detection via Spectral Neighbor Information](https://doi.org/10.1109/iwcmc69287.2026.11580022) | 2026 | International Wireless Communications and Mobile Computing (IWCMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neighbor-embedded Graph Neural Network-based Crowd Delivery Traffic Management in Smart City](https://doi.org/10.1109/tetci.2026.3670691) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neighbourhood Transformer: Switchable Attention for Monophily-Aware Graph Learning](https://arxiv.org/abs/2604.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NEMORA: Neural Equivariant Multipole Operators for Long-Range Atomistic Learning](https://arxiv.org/abs/2610.10776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Network-Based Multi-Layer Model Using Machine Learning for Optimal Vaccine Prioritization in Heterogeneous Populations](https://arxiv.org/abs/2606.12456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Network Information Enhances Unreliable News Domain Detection](https://arxiv.org/abs/2608.02399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Network Medicine Approaches to Long COVID: Integrating Multi-Omic Data to Redefine Disease Taxonomy](https://doi.org/10.25163/biomedical.10210969) | 2026 | Integrative Biomedical Research | — | — | Metadata verified | metadata_api |
-| [Neural Algorithmic Reasoning for Approximate $k$-Coloring with Recursive Warm Starts](https://arxiv.org/abs/2601.05137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Algorithmic Reasoning for Graph Saddle Point Problems](https://arxiv.org/abs/2610.07255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural networks as fuzzy logic formulas](https://arxiv.org/abs/2605.03064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Networks With Dense Computational Graphs Are Not Universal Approximators](https://arxiv.org/abs/2602.07618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Posterior Estimation for Spatial Individual-Level Epidemic Models](https://arxiv.org/abs/2605.29180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuraLSP: A Neural Spectral Preconditioner for Accelerating PDE Solvers](https://arxiv.org/abs/2601.20174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

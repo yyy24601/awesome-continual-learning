@@ -194,6 +194,7 @@
 | [WAND: Windowed Attention and Knowledge Distillation for Efficient Autoregressive Text-to-Speech Models](https://doi.org/10.21437/interspeech.2026-943) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Prediction of Dense Visual Embeddings via Distillation and RGB-D Transformers](https://doi.org/10.1109/iros60139.2025.11245809) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Classifiers as Error-Correcting Codes](https://doi.org/10.1016/j.ins.2026.124394) | 2027 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TriDistill-RS: Tri-Branch Training and Knowledge Distillation for Remote Sensing Image-Text Retrieval](https://doi.org/10.1109/tgrs.2026.3769893) | 2027 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | metadata_api |
 | [AFFormer: Adaptive Feature Fusion Transformer for V2X Cooperative Perception under Channel Impairments](https://doi.org/10.1109/tits.2026.3727711) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A novel FNFBC-ResBlock for replay audio detection via hints knowledge distillation](https://doi.org/10.1016/j.patcog.2026.114254) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design](https://doi.org/10.1145/3839367) | 2026 | ACM Transactions on Reconfigurable Technology and Systems | B | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [BicKD: Bilateral Contrastive Knowledge Distillation](https://doi.org/10.1109/ijcnn69854.2026.11729705) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Complementary Attention Head Pruning for Efficient Transformers](https://doi.org/10.1109/ijcnn69854.2026.11728979) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distillation-based Layer Dropping (DLD): Effective End-to-end Framework for Dynamic Speech Networks](https://doi.org/10.1109/icassp55912.2026.11462850) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Distilling Time Series Foundation Models for Efficient Forecasting](https://doi.org/10.1109/icassp55912.2026.11460474) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

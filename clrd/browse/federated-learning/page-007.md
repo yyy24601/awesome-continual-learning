@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning and LLM-Driven Threat Intelligence for Zero Trust IoT Architecture](https://doi.org/10.1109/milcom67113.2026.11820218) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Learning and Privacy-Preserving AI for Smart Infrastructure and Environmental Systems](https://doi.org/10.1201/9781042014118-10) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [Federated Learning and Privacy-Preserving Digital Twins: Distributed Intelligence and Secure Computing](https://egnitronscientificpress.com/index.php/IJDTSC/article/view/57) | 2026 | International Journal of Digital Twin Systems and Computing | — | — | Metadata verified | metadata_api |
+| [Federated Learning and Unlearning for Recommendation with Personalized Data Sharing](https://arxiv.org/abs/2603.11610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning Applications in Healthcare: Empowering Wellness](https://doi.org/10.1201/9781003766612) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [Federated Learning Architecture: Data Privacy and System Security Approaches](https://arxiv.org/abs/2607.09391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning-Assisted Optimization of Mobile Transmission with Digital Twins](https://arxiv.org/abs/2602.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning at the Edge Reducing Data Transfer to Central Data Centers](https://doi.org/10.5281/zenodo.25255190) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Federated Learning at the Forefront of Fairness: A Multifaceted Perspective](https://arxiv.org/abs/2602.00718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated learning backdoor attack detection with persistence diagram](https://doi.org/10.1016/j.cose.2023.103557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning-Based IoT Glucose Monitoring](https://doi.org/10.1201/9781003717324-14) | 2026 | Auerbach Publications eBooks | — | — | Metadata verified | metadata_api |
 | [Federated Learning Benchmark](https://doi.org/10.5281/zenodo.25447851) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](https://arxiv.org/abs/2612.26614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning by Utility-Constrained Stochastic Aggregation for Improving Rational Participation](https://arxiv.org/abs/2605.18020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [FedSPDnet: Geometry-Aware Federated Deep Learning with SPDnet](https://arxiv.org/abs/2604.22494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSPM: Routing-Enabled Federated Learning under Dual Heterogeneity via Semiparametric Mixture](https://arxiv.org/abs/2607.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSpy-LLM: Towards Scalable and Generalizable Data Reconstruction Attacks from Gradients on LLMs](https://doi.org/10.1109/satml68715.2026.00070) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedSQ: Optimized Weight Averaging via Fixed Gating](https://doi.org/10.1109/flics70075.2026.11621960) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSTD: Federated Learning with Spatio-Temporal Decoupling for Cross-Modal Transport Prediction](https://doi.org/10.48620/101233) | 2026 | Open Access CRIS of the University of Bern | — | — | Metadata verified | metadata_api |
-| [FedSteer: Taming Extreme Gradient Staleness in Federated Learning with Corrective Projections and Caching](https://arxiv.org/abs/2606.10124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSwitch: Federated Region Classification From Wireless Channel Measurements](https://arxiv.org/abs/2610.03523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSym: A Symbolic Framework for Communication-Efficient Federated Learning](https://eprints.whiterose.ac.uk/id/eprint/248004/) | 2026 | White Rose Research Online (University of Leeds, The University of Sheffield, University of York) | — | — | Metadata verified | metadata_api |
-| [FedTaste: Topology-Aware Structural Transfer for Multimodal Federated Learning with Missing Modalities](https://doi.org/10.1145/3767308.3836035) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedTopo: Relation-Level Topology Sharing for Model-Heterogeneous Federated Learning](https://arxiv.org/abs/2607.26801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedTrident: Resilient Road Condition Classification Against Poisoning Attacks in Federated Learning](https://arxiv.org/abs/2603.19101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

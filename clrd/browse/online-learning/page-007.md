@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT](https://arxiv.org/abs/2606.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Distributionally Robust Online Learning](https://arxiv.org/abs/2602.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveLander: A Generalizable Hierarchical Control Framework for UAV Landing on Wave-Disturbed Platforms via Reinforcement Learning](https://arxiv.org/abs/2607.01281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Web-Enabled Adaptive AI Systems for Individualized Music Aesthetic Teaching](https://doi.org/10.4018/ijwltt.430435) | 2026 | International Journal of Web-Based Learning and Teaching Technologies | — | — | Metadata verified | metadata_api |
 | [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](https://arxiv.org/abs/2612.24386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Generalising E-prop to Deep Networks](https://arxiv.org/abs/2512.24506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Assignment and Knapsack Problems in the Random-Order Model](https://arxiv.org/abs/2504.01486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Equilibrium in Online Learning: Theory and Applications](https://arxiv.org/abs/2501.08330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Methods with Online Scaling Part I. Theoretical Foundations](https://arxiv.org/abs/2505.23081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Driven Cross-Industry Real-Time Monitoring Framework for Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain Networks](https://doi.org/10.1145/3800000.3800132) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

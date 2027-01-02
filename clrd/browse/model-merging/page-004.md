@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Dynamics of Training, Learning, and Inference in Neural Networks](https://arxiv.org/abs/2611.01345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Prediction and Planning via Conflict-Aware Disjoint Parameter Training](https://arxiv.org/abs/2607.19971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMergeTrack: Hierarchical Model Merging for General RGB-X Visual Object Tracking](https://arxiv.org/abs/2610.13053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMoMo: Expert Merging-Based MoE Acceleration for Large Recommendation Models](https://arxiv.org/abs/2608.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [On The Surprising Effectiveness of a Single Global Merging in Decentralized Learning](https://arxiv.org/abs/2507.06542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [OpenMarkX: An Extensible Platform for Watermarking Open-Source Model and Agent Outputs](https://arxiv.org/abs/2510.23891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models](https://arxiv.org/abs/2504.01789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Brain Iterative Merging: Mitigating Interference in LLM Merging](https://arxiv.org/abs/2502.12217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

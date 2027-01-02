@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SPILL: Domain-Adaptive Intent Clustering based on Selection and Pooling with Large Language Models](https://arxiv.org/abs/2503.15351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpinalSAM-R1: A Vision-Language Multimodal Interactive System for Spine CT Segmentation](https://arxiv.org/abs/2511.00095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation](https://arxiv.org/abs/2511.19558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SRPL-SFDA: SAM-Guided Reliable Pseudo-Labels for Source-Free Domain Adaptation in Medical Image Segmentation](https://arxiv.org/abs/2506.09403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSAS: Cross-subject EEG-based Emotion Recognition through Source Selection with Adversarial Strategy](https://doi.org/10.1016/j.eswa.2025.130843) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SS-DC: Spatial-Spectral Decoupling and Coupling Across Visible-Infrared Gap for Domain Adaptive Object Detection](https://arxiv.org/abs/2507.12017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Domain Generalization via Inference-time Label-Preserving Target Projections](https://arxiv.org/abs/2103.01134) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Both Domain-specific and Invariant Knowledge via a Win-win Transformer for Unsupervised Domain Adaptation](https://arxiv.org/abs/2111.12941) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2103.12294) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradual Domain Adaptation via Self-Training of Auxiliary Models](https://arxiv.org/abs/2106.09890) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Invariant Representation with Consistency and Diversity for Semi-supervised Source Hypothesis Transfer](https://arxiv.org/abs/2107.03008) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLVIP: A Visible-infrared Paired Dataset for Low-light Vision](https://arxiv.org/abs/2108.10831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

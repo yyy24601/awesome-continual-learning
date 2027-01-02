@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An intelligent geographic feature recognition system based on the fusion of remote sensing images and synthetic data](https://doi.org/10.1117/12.3140413) | 2026 | International Conference on Advanced Algorithms and Image Processing Technologies (IC-AAIP) | — | — | Metadata verified | metadata_api |
+| [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://doi.org/10.1109/aim65483.2026.11658248) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Annealed Sinkhorn with Momentum: Certified Unregularized Optimal Transport in Linear Memory](https://arxiv.org/abs/2609.33814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)](https://arxiv.org/abs/2612.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Optimal Transportation Approach for Improved Confidence Intervals](https://arxiv.org/abs/2606.22008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An optimal transport foundation for a class of dynamically consistent risk measures](https://arxiv.org/abs/2605.21759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Note on the NP-Hardness on Quadratic Optimization over Doubly Stochastic Matrices and the Gromov-Wasserstein Problem](https://arxiv.org/abs/2611.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Another Look at Log-PCA for Probability Measures: A Dynamical Formulation and Statistical Convergence](https://arxiv.org/abs/2606.17196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Unbalanced Optimal Transport Framework for AI-Based Surgical Planning in Rhinoplasty: Development and Proof-of-Concept Study](https://doi.org/10.2196/107274) | 2026 | JMIR AI | — | — | Metadata verified | metadata_api |
@@ -15,6 +21,7 @@
 | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://arxiv.org/abs/2610.27692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Privacy-Preserving Federated Analytics Framework for Secure Information Exchange Across Distributed Digital Platforms](https://doi.org/10.58346/jowua.2026.i4.386) | 2026 | Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [A Provably Convergent and Practical Algorithm for Gromov--Wasserstein Optimal Transport](https://arxiv.org/abs/2605.04175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Quantitative Robustness Evaluation Framework for AES Implementations Based on the Rank-Information Gap](https://doi.org/10.54097/6mnxmx23) | 2026 | Frontiers in Computing and Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Arbitrage-Free Multi-Maturity Risk-Neutral Marginals](https://arxiv.org/abs/2607.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architettura Topologico-Categoriale per un Sistema Parallelo Universale di Centralizzazione del Sapere Planetario - Unificazione Epistemica tramite Ipergrafi, Complessi Simpliciali, Teoria delle Categorie Applicata, Teoria dei Fasci e Trasporto Ottimale](https://doi.org/10.5281/zenodo.25017784) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport](https://arxiv.org/abs/2602.07235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [CleanRM: Reward Modeling from Noisy Feedback with a Few Clean Feedback for RLHF](https://arxiv.org/abs/2610.21138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEAR: Color-Texture Latent Alignment for Single Image Reflection Removal](https://arxiv.org/abs/2611.05969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLFA-Net: Cross-level feature alignment network for pavement crack segmentation](https://doi.org/10.1016/j.dibe.2026.101158) | 2026 | Developments in the Built Environment | — | — | Metadata verified | metadata_api |
-| [ClinicalAligner26AM: A Cross-Lingual Aligner for Dataset Translation; Evidences from the MultiClinCorpus Shared Task](https://arxiv.org/abs/2606.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation](https://arxiv.org/abs/2602.20409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CloneOT: predicting clone-specific perturbation responses with lineage-supervised neural inverse optimal transport](https://arxiv.org/abs/2610.16093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed Forms for Gaussian Kullback--Leibler Unbalanced Optimal Transport without Coupling Entropy](https://arxiv.org/abs/2605.02497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cluster-Aware Matching via Laplacian Optimal Transport](https://arxiv.org/abs/2607.16178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering-Enhanced Domain Adaptation for Cross-Domain Intrusion Detection in Industrial Control Systems](https://arxiv.org/abs/2604.12183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering extremal dependence structures via Wasserstein distances between angular measures](https://arxiv.org/abs/2610.21931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

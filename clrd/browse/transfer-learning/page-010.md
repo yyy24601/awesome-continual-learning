@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Fine-Tuning Changes the Evidence: Architecture-Dependent Semantic Drift in Chest X-Ray Explanations](https://arxiv.org/abs/2604.08513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Forgetting Looks Like Improvement: Metric Masking in Streaming Diarizer Adaptation and the Price of Rehearsal](https://arxiv.org/abs/2610.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Fusion Helps and When It Breaks: View-Aligned Robustness in Same-Source Financial Imaging](https://arxiv.org/abs/2602.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training](https://arxiv.org/abs/2606.14629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO](https://arxiv.org/abs/2612.16824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Less Is More: A Controlled Benchmark of Lightweight CNNs for Satellite Land-Cover Segmentation on DeepGlobe](https://arxiv.org/abs/2607.23024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Online Adaptation Hurts: Parameter-Frozen Test-Time Ensembling for Continual Medical Image Segmentation](https://arxiv.org/abs/2609.21412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When output replaces development: Rewarding the learning process in higher education assessment](https://doi.org/10.59197/38tqz494) | 2026 | Advancing Scholarship and Research in Higher Education | — | — | Metadata verified | metadata_api |
+| [When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer](https://arxiv.org/abs/2605.29190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies](https://arxiv.org/abs/2604.10996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2612.05319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which neural network layers have stable representations?](https://arxiv.org/abs/2612.24650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling](https://arxiv.org/abs/2612.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WiLoc: Massive Measured Dataset of Wi-Fi Channel State Information with Application to Machine-Learning Based Localization](https://doi.org/10.1109/infocom59046.2026.11571288) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Within-Family EfficientNet Scaling under Fixed-Resolution Transfer Learning for Spectral-Domain Optical Coherence Tomography Retinal Disease Classification](https://arxiv.org/abs/2611.06452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World Models in LLM-Based Agents: Substrates, Coupling, Consumption, and Evidence](https://doi.org/10.20944/preprints202612.1878.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -189,18 +204,3 @@
 | [Deepfake Detection of Face Images based on a Convolutional Neural Network](https://arxiv.org/abs/2503.11389) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Based Transfer Learning for Classification of Cassava Disease](https://doi.org/10.5753/eniac.2024.244378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Powered Classification of Thoracic Diseases in Chest X-Rays](https://arxiv.org/abs/2501.14279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Day-to-day Dynamic Tolling in Tradable Credit Schemes](https://arxiv.org/abs/2504.08074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Transfer $Q$-Learning for Offline Non-Stationary Reinforcement Learning](https://arxiv.org/abs/2501.04870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepVIVONet: Using deep neural operators to optimize sensor locations with application to vortex-induced vibrations](https://arxiv.org/abs/2501.04105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DELPHYNE: A Pre-Trained Model for General and Financial Time Series](https://arxiv.org/abs/2506.06288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Densely Connected Parameter-Efficient Tuning for Referring Image Segmentation](https://arxiv.org/abs/2501.08580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Depth Transfer: Learning to See Like a Simulator for Real-World Drone Navigation](https://arxiv.org/abs/2505.12428) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DES to HSC: Detecting low surface brightness galaxies in the Abell 194 cluster using transfer learning](https://doi.org/10.1051/0004-6361/202452934) | 2025 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detecting Cadastral Boundary from Satellite Images Using U-Net model](https://arxiv.org/abs/2502.11044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Glioma, Meningioma, and Pituitary Tumors, and Normal Brain Tissues based on Yolov11 and Yolov8 Deep Learning Models](https://arxiv.org/abs/2504.00189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Wildfire Flame and Smoke through Edge Computing using Transfer Learning Enhanced Deep Learning Models](https://arxiv.org/abs/2501.08639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detection and Classification of Acute Lymphoblastic Leukemia Utilizing Deep Transfer Learning](https://arxiv.org/abs/2501.14228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development of a WAZOBIA-Named Entity Recognition System](https://arxiv.org/abs/2505.07884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diagnosing COVID-19 Severity from Chest X-Ray Images Using ViT and CNN Architectures](https://arxiv.org/abs/2502.16622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diagnosis of Patients with Viral, Bacterial, and Non-Pneumonia Based on Chest X-Ray Images Using Convolutional Neural Networks](https://arxiv.org/abs/2503.02906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiCoRe: Enhancing Zero-shot Event Detection via Divergent-Convergent LLM Reasoning](https://arxiv.org/abs/2506.05128) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

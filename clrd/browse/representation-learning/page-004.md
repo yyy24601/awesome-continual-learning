@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL](https://arxiv.org/abs/2612.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds](https://arxiv.org/abs/2612.14268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning](https://doi.org/10.1109/iscc70364.2026.11740038) | 2026 | IEEE Symposium on Computers and Communications (ISCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Automated Segmentation and Tracking of Group Housed Pigs Using Foundation Models](https://arxiv.org/abs/2604.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Vulnerability Detection in Source Code Using Deep Representation Learning](https://doi.org/10.1109/ccwc60891.2024.10427574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automatic feature extraction from unlabeled data via self-supervised learning](https://doi.org/10.1117/12.3139601) | 2026 | International Conference on Electronics, Electrical and Information Engineering (ICEEIE) | — | — | Metadata verified | metadata_api |
+| [Automatic feature identification in least-squares policy iteration using the Koopman operator framework](https://arxiv.org/abs/2603.26464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automatic Modulation Classification via Green Machine Learning](https://arxiv.org/abs/2604.10317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous End-to-End SOH Prediction Services for Battery Systems via Temporal-Contrastive Representation Learning](https://arxiv.org/abs/2606.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoViVQA: A Large-Scale Automatically Constructed Dataset for Vietnamese Visual Question Answering](https://arxiv.org/abs/2603.09689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Avoiding Pooled Degeneracy and Modality Leakage in Cross Attentive Asymmetric Representation Learning](https://doi.org/10.5281/zenodo.25757977) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AV-Sim: a fully customizable Audio-Visual Simulator](https://arxiv.org/abs/2612.01479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Weakly Localized Anatomy-Guided Cross-Attention Network for Glaucoma Classification](https://doi.org/10.48084/etasr.20507) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | metadata_api |
 | [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Compatible by Construction: Bottom-Up Nonlinear Model Reduction without Interface Bases](https://arxiv.org/abs/2611.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complement Submodular Information Measures for Balanced and Robust Data Selection](https://arxiv.org/abs/2605.24779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Tells Intelligence: Visual Coding, Visual Token Technology, and the Unification](https://arxiv.org/abs/2601.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA](https://arxiv.org/abs/2612.26729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Computing the Metric Dimension of a Graph by Sparse ILP Formulation](https://arxiv.org/abs/2612.18294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Concept frustration: Aligning human concepts and machine representations](https://arxiv.org/abs/2603.29654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Concept Modulation Models: A Unified Framework for Identifiability and Extrapolation](https://arxiv.org/abs/2606.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConceptTracer: Interactive Analysis of Concept Saliency and Selectivity in Neural Representations](https://arxiv.org/abs/2604.07019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra](https://arxiv.org/abs/2612.04541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Polarization Guidance for Camouflaged Object Detection](https://arxiv.org/abs/2603.30008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conferencing Tokens: Learning Compact Human Representations for Video Communication](https://arxiv.org/abs/2612.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence-Aware Consensus-Guided Representation Learning for Single-Cell RNA-Sequencing Clustering](https://hal.science/hal-05883310v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
-| [Confusion-Aware Spectral Regularizer for Long-Tailed Recognition](https://arxiv.org/abs/2603.16732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConsisFormer: Compute-Efficient Transformer for Wireless Foundation Models Based on Channel Consistency](https://doi.org/10.1109/jstsp.2026.3753091) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/abs/2612.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraints Matrix Diffusion based Generative Neural Solver for Vehicle Routing Problems](https://arxiv.org/abs/2603.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

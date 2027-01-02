@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cancer Vaccine Adjuvant Name Recognition from Biomedical Literature using Large Language Models](https://arxiv.org/abs/2502.09659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Foundation Models Really Segment Tumors? A Benchmarking Odyssey in Lung CT Imaging](https://doi.org/10.1109/cbms65348.2025.00083) | 2025 | IEEE 38th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Can GPT tell us why these images are synthesized? Empowering Multimodal Large Language Models for Forensics](https://arxiv.org/abs/2504.11686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can LLMs Assist Annotators in Identifying Morality Frames? -- Case Study on Vaccination Debate on Social Media](https://doi.org/10.1145/3717867.3717902) | 2025 | Proceedings of the 17th ACM Web Science Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Can LLMs subtract numbers?](https://arxiv.org/abs/2511.02795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can We Simplify Slide-level Fine-tuning of Pathology Foundation Models?](https://arxiv.org/abs/2502.20823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capturing Symmetry and Antisymmetry in Language Models through Symmetry-Aware Training Objectives](https://arxiv.org/abs/2504.16312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CC-Time: Cross-Model and Cross-Modality Time Series Forecasting](https://arxiv.org/abs/2508.12235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [MarginSel : Max-Margin Demonstration Selection for LLMs](https://arxiv.org/abs/2506.06699) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MaTableGPT: GPT-based Table Data Extractor from Materials Science Literature](https://doi.org/10.1002/advs.202408221) | 2025 | Advanced Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mathematics of Digital Twins and Transfer Learning for PDE Models](https://arxiv.org/abs/2501.06400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-CALLM: Multi-level Context Aware LLM Framework for Group Interaction Prediction](https://arxiv.org/abs/2511.14661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers](https://doi.org/10.1609/aaai.v40i42.40895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanistic Fine-tuning for In-context Learning](https://arxiv.org/abs/2505.14233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations](https://arxiv.org/abs/2511.22697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis](https://arxiv.org/abs/2501.13277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

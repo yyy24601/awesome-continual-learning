@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to Search Effective Example Sequences for In-Context Learning](https://doi.org/10.18653/v1/2025.findings-naacl.342) | 2025 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging Information Retrieval to Enhance Spoken Language Understanding Prompts in Few-Shot Learning](https://doi.org/10.21437/interspeech.2025-175) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One Shot Learning for Edge Detection on Point Clouds](https://doi.org/10.1109/tvcg.2025.3542475) | 2025 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Learning for k-SAT](https://doi.org/10.1016/j.ic.2025.105385) | 2025 | Information and Computation | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -144,6 +145,7 @@
 | [P3DC-Shot: Prior-Driven Discrete Data Calibration for Nearest-Neighbor Few-Shot Classification](https://doi.org/10.1016/j.imavis.2023.104736) | 2023 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Learning for Data Scarcity in a Fatigue Damage Prognostic Problem](https://doi.org/10.1016/j.engappai.2023.105837) | 2023 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI-assisted security bug report prediction](https://doi.org/10.1016/j.simpa.2026.100888) | 2027 | Software Impacts | — | — | Metadata verified | metadata_api |
+| [MFSL-ML: A Multimodal Few-Shot Learning Framework for Fault Diagnosis of Aero-Engine Inter-Shaft Bearings with Enhanced Meta-Learning](https://doi.org/10.32604/cmc.2026.092635) | 2027 | Computers, Materials &amp; Continua | — | — | Metadata verified | metadata_api |
 | [One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators](https://doi.org/10.1016/j.cma.2026.119332) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABO-Med: Accelerated Bilevel Optimization for Few-Shot Medical Image Classification](https://arxiv.org/abs/2609.33176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abstracts or full text? Evaluating input scope and computational efficiency in biomedical lay summarization](https://arxiv.org/abs/2610.21690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Beyond Cropping and Rotation: Automated Evolution of Powerful Task-Specific Augmentations with Generative Models](https://arxiv.org/abs/2602.03123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Pairwise Repulsion: Collective Diversity via Determinant Maximization in Diffusion Sampling](https://arxiv.org/abs/2610.22267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Basics: Leveraging Large Language Model for Fine-Grained Medical Entity Recognition](https://arxiv.org/abs/2604.17214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews](https://doi.org/10.1080/23322039.2026.2778931) | 2026 | Cogent Economics &amp; Finance | — | — | Metadata verified | metadata_api |
-| [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

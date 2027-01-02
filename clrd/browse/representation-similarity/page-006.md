@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Representational Similarity Analysis (vRSA) for M/EEG](https://arxiv.org/abs/2511.01784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLM-Guided Visual Place Recognition for Planet-Scale Geo-Localization](https://arxiv.org/abs/2507.17455) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vocabulary embeddings organize linguistic structure early in language model training](https://arxiv.org/abs/2510.07613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [2D discrete Yang-Mills equations on the torus](https://doi.org/10.3390/sym16070823) | 2024 | Symmetry | — | — | Metadata verified | metadata_api |
+| [Adapting Large Multimodal Models to Distribution Shifts: The Role of In-Context Learning](https://arxiv.org/abs/2405.12217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Discrete Particle Swarm Optimizer for the Design of Cryptographic Boolean Functions](https://arxiv.org/abs/2401.04567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Academic Knowledge Retrieval via LLM-enhanced Representation Similarity Fusion](https://arxiv.org/abs/2410.10455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Security in AI Systems: A Novel Approach to Detecting Backdoors in Deep Neural Networks](https://doi.org/10.1109/icc51166.2024.10622312) | 2024 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adversarially Robust Deepfake Detection via Adversarial Feature Similarity Learning](https://doi.org/10.1007/978-3-031-53311-2_37) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Flexible Method for Behaviorally Measuring Alignment Between Human and Artificial Intelligence Using Representational Similarity Analysis](https://arxiv.org/abs/2412.00577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Framework for Standardizing Similarity Measures in a Rapidly Evolving Field](https://arxiv.org/abs/2409.18333) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning in a Compact Space: Contrastive Knowledge Distillation between Heterogeneous Architectures](https://arxiv.org/abs/2405.18524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Phone and speaker spatial organization in self-supervised speech representations](https://doi.org/10.1109/icasspw59220.2023.10193460) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Photometric determination of the mass accretion rates of pre-main sequence stars. VII. The low-density cluster NGC 376 in the Small Magellanic Cloud](https://doi.org/10.1051/0004-6361/202142838) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlantDet: A benchmark for Plant Detection in the Three-Rivers-Source Region](https://arxiv.org/abs/2304.04963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Plant species richness prediction from DESIS hyperspectral data: A comparison study on feature extraction procedures and regression models](https://doi.org/10.1016/j.isprsjprs.2022.12.028) | 2023 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PM 1-322: new variable planetary nebula](https://doi.org/10.1051/0004-6361/202346162) | 2023 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Policy-Induced Self-Supervision Improves Representation Finetuning in Visual RL](https://arxiv.org/abs/2302.06009) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PS-AAS: Portfolio Selection for Automated Algorithm Selection in Black-Box Optimization](https://arxiv.org/abs/2310.10685) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational constraints underlying similarity between task-optimized neural systems](https://arxiv.org/abs/2312.08545) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Deep Generalized Canonical Correlation Analysis](https://doi.org/10.1109/tsp.2023.3333212) | 2023 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Revisiting Hidden Representations in Transfer Learning for Medical Imaging](https://arxiv.org/abs/2302.08272) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCStory: Self-supervised and Continual Online Story Discovery](https://doi.org/10.1145/3543507.3583507) | 2023 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Selective Query Processing: a Risk-Sensitive Selection of System Configurations](https://doi.org/10.1145/3608474) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

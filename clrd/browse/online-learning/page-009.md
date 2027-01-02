@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ready, Bid, Go! On-Demand Delivery Using Fleets of Drones with Unknown, Heterogeneous Energy Storage Constraints](https://arxiv.org/abs/2504.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Realizing Hardware-Optimized General Tree-Based Data Structures for Heterogeneous System Classes](https://arxiv.org/abs/2501.17434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Peer-to-Peer Energy Trading for Multi-Microgrids: Improved Double Auction Mechanism and Prediction-Free Online Trading Approach](https://arxiv.org/abs/2510.02985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Performance Analysis of Multi-Fidelity Residual Physics-Informed Neural Process-Based State Estimation for Robotic Systems](https://arxiv.org/abs/2511.08231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recursive Inference for Heterogeneous Multi-Output GP State-Space Models with Arbitrary Moment Matching](https://arxiv.org/abs/2510.15390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Delayed Feedback in Online Non-Convex Optimization: A Non-Stationary Approach with Applications](https://arxiv.org/abs/2412.14506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dense Dynamics-Aware Reward Synthesis: Integrating Prior Experience with Demonstrations](https://arxiv.org/abs/2412.01114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Problems for Improved Instruction and Learning -- Linear Algebra](https://arxiv.org/abs/2402.06648) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Student Disengagement in Online Classes Using Deep Learning: A Review](https://arxiv.org/abs/2411.10464) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Developmental Predictive Coding Model for Early Infancy Mono and Bilingual Vocal Continual Learning](https://doi.org/10.1007/978-3-031-72350-6_2) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

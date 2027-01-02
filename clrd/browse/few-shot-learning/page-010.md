@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalizable Denoising of Microscopy Images using Generative Adversarial Networks and Contrastive Learning](https://arxiv.org/abs/2303.15214) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gestalt-Guided Image Understanding for Few-Shot Learning](https://arxiv.org/abs/2302.03922) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning](https://arxiv.org/abs/2304.06007) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HazardNet: Road Debris Detection by Augmentation of Synthetic Models](https://arxiv.org/abs/2303.07547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hebbian and Gradient-based Plasticity Enables Robust Memory and Rapid Learning in RNNs](https://arxiv.org/abs/2302.03235) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HMSN: Hyperbolic Self-Supervised Learning by Clustering with Ideal Prototypes](https://arxiv.org/abs/2305.10926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Images in Language Space: Exploring the Suitability of Large Language Models for Vision &amp; Language Tasks](https://arxiv.org/abs/2305.13782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction](https://arxiv.org/abs/2302.02055) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

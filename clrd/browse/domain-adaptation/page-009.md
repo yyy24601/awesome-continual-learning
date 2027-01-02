@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Translate-R1: Cost-Aware Translation Tool Use via Reinforcement Learning](https://arxiv.org/abs/2606.06835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Translating Under Pressure: Domain-Aware LLMs for Crisis Communication](https://arxiv.org/abs/2604.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows](https://arxiv.org/abs/2605.31452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tremerity-Fi: Non-Contact Daily-Life Tremor Severity Assessment by Commercial mmWave Radar](https://doi.org/10.1109/iwqos70441.2026.11661194) | 2026 | IEEE/ACM International Symposium on Quality of Service (IWQoS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trust-Aware Joint Feature-Prediction Discrepancy for Robust Domain Adaptation](https://arxiv.org/abs/2605.25119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trustworthiness Costs of Domain Adaptation in Small Language Models:A Cross-Architecture Empirical Study](https://arxiv.org/abs/2608.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A Unified Analysis of Generalization and Sample Complexity for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2507.22632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated MCQA Benchmarking at Scale: Evaluating Reasoning Traces as Retrieval Sources for Domain Adaptation of Small Language Models](https://arxiv.org/abs/2509.10744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated SNOMED CT Concept Annotation in Clinical Text Using Bi-GRU Neural Networks](https://doi.org/10.1145/3774976.3774989) | 2025 | Proceedings of the 12th International Conference on Bioinformatics Research and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Autonomous Source Knowledge Selection in Multi-Domain Adaptation](https://arxiv.org/abs/2512.14710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AyurParam: A State-of-the-Art Bilingual Language Model for Ayurveda](https://arxiv.org/abs/2511.02374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BARD10: A New Benchmark Reveals Significance of Bangla Stop-Words in Authorship Attribution](https://arxiv.org/abs/2511.08085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

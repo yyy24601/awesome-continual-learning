@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Autonomous Source Knowledge Selection in Multi-Domain Adaptation](https://arxiv.org/abs/2512.14710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AyurParam: A State-of-the-Art Bilingual Language Model for Ayurveda](https://arxiv.org/abs/2511.02374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BARD10: A New Benchmark Reveals Significance of Bangla Stop-Words in Authorship Attribution](https://arxiv.org/abs/2511.08085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BD Open LULC Map: High-resolution land use land cover mapping &amp; benchmarking for urban development in Dhaka, Bangladesh](https://doi.org/10.1109/icip55913.2025.11084396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BeetleVerse: A Study on Taxonomic Classification of Ground Beetles](https://arxiv.org/abs/2504.13393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BehaveGPT: A Foundation Model for Large-scale User Behavior Modeling](https://arxiv.org/abs/2505.17631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Domain Adaptation in Structural Health Monitoring of Civil Infrastructure: A Systematic Review](https://arxiv.org/abs/2512.18780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Method and Modality Gap Impact in Audio-Text Models for Prototypical Sound Classification](https://arxiv.org/abs/2506.04376) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Attention Heads for Zero-shot Anomaly Detection](https://arxiv.org/abs/2505.22259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of Drag Reduction Policy to Partial Measurements](https://arxiv.org/abs/2507.04309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation of Foundation LLMs for e-Commerce](https://arxiv.org/abs/2501.09706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain adaptation of large language models for geotechnical applications](https://arxiv.org/abs/2507.05613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

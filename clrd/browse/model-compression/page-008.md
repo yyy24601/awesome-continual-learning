@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SAFE-KD: Risk-Controlled Early-Exit Distillation for Vision Backbones](https://arxiv.org/abs/2602.03043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAFE-SVD: Sensitivity-Aware Fidelity-Enforcing SVD for Physics Foundation Models](https://arxiv.org/abs/2605.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Efficient Protected Vision-Language Inference on Smart Glasses](https://arxiv.org/abs/2610.14089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAM3-Assisted Training of Lightweight YOLO Models for Precision Pig Farming](https://doi.org/10.1109/sas70013.2026.11744191) | 2026 | IEEE Sensors Applications Symposium (SAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAM3-LiteText: An Anatomical Study of the SAM3 Text Encoder for Efficient Vision-Language Segmentation](https://doi.org/10.1145/3805622.3810586) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SatReg: Regression-based Neural Architecture Search for Lightweight Satellite Image Segmentation](https://arxiv.org/abs/2604.10306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Kronecker-Fisher Approximation: Efficient Hessian Analysis for Billion-Parameter Language Models Compression](https://arxiv.org/abs/2609.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ScaleResfusion: Residual Rectified Flow based on Residual Vector Field](https://arxiv.org/abs/2607.25275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scale-sensitive structured channel pruning for small object detection in UAV aerial imagery](https://doi.org/10.1117/12.3141191) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Scaling Laws for Task-Specific LLM Distillation](https://arxiv.org/abs/2606.24747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [scMomer: a pretraining framework for inferring robust cellular representations from single-cell transcriptomes](https://doi.org/10.1038/s41467-026-78811-3) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [SCORAS-MoE: Joint Compression and Resource-Adaptive Deployment of MoE-VLMs in LEO Satellite Networks](https://arxiv.org/abs/2609.36763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,7 +116,7 @@
 | [StrokeSeg2: Stroke Lesion Segmentation in Clinical Research Workflows](https://arxiv.org/abs/2607.19901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Strong Teacher Not Needed? On Distillation in LLM Pretraining](https://arxiv.org/abs/2605.23857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structurally Regularized Causal Networks for High-Dimensional Financial Time Series: A STIC×PCMCI Framework](https://doi.org/10.3390/math14162954) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
-| [Structure-Agnostic Prediction of the Electronic Density of States with a Chemical Language Model](https://arxiv.org/abs/2608.24513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-Agnostic Prediction of the Electronic Density of States with a Chemical Language Model](https://doi.org/10.1021/acs.jpclett.6c03104) | 2026 | The Journal of Physical Chemistry Letters | — | — | Metadata verified | metadata_api |
 | [Structure and Redundancy in Large Language Models: A Spectral Study via Random Matrix Theory](https://arxiv.org/abs/2602.22345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Channel Network Pruning with Bi-Sparse Matrix Factorization](https://arxiv.org/abs/2611.00566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Network Pruning and Width-Matched Training in Compact Neural Classifiers](https://doi.org/10.21203/rs.3.rs-12020344/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [ToolFG: Towards Well-Grounded Fine-Grained Image Classification](https://arxiv.org/abs/2606.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Too much of a good thing -- when knowledge distillation promotes overfitting, and how to avoid it](https://arxiv.org/abs/2608.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topological Sparsification via the Inverse Spielman–Srivastava Sieve: Cycle-Space Projections, Foster Duality](https://doi.org/10.5281/zenodo.23679362) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Toward Elastic Speech Inference: Training-Free Wake-Word Detection from Pretrained ASR](https://arxiv.org/abs/2610.01182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward High-Performance and Fine-Grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates](https://doi.org/10.1109/taslpro.2026.3759744) | 2026 | IEEE Transactions on Audio Speech and Language Processing | — | — | Metadata verified | metadata_api |
-| [Towards Compact Unified Multimodal Tracking: Synergizing Knowledge Distillation with Structural Pruning](https://arxiv.org/abs/2608.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Deployable Learned Receivers for Non-Terrestrial Networks](https://arxiv.org/abs/2611.37286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Efficient On-Device Amharic ASR](https://doi.org/10.20944/preprints202612.3002.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [Towards Efficient Robotic Manipulation Models with Self-Recursive Pruning](https://arxiv.org/abs/2610.08555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Fast and Disentangled Counterfactuals for Visual Foundation Models](https://arxiv.org/abs/2610.00895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Foundation Models on Hardware Accelerators for Particle Physics](https://arxiv.org/abs/2609.26899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates](https://doi.org/10.1109/taslpro.2026.3759744) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

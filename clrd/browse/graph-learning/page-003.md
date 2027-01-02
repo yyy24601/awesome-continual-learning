@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Graph Neural Networks for Optimal Substation Reconfiguration](https://doi.org/10.1016/j.epsr.2026.113609) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporal Graph Transformers with Multi-View Contrastive Pre-Training for Cross-Domain Fraud Detection](https://doi.org/10.32604/cmc.2026.085853) | 2027 | Computers, Materials &amp; Continua | — | — | Metadata verified | metadata_api |
+| [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D software compensation of hadronic showers in the CRILIN crystal calorimeter](https://doi.org/10.1088/1748-0221/21/11/p11018) | 2026 | Journal of Instrumentation | — | — | Metadata verified | metadata_api |
+| [3D Weighted Geometric Graph Neural Networks for Sheep Facial Pain Assessment](https://arxiv.org/abs/2608.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3-WL in Depth: Universal Graph Identification via Iterated Line Graph Transformation](https://arxiv.org/abs/2612.43306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A 25-$μ$s/inf Event-driven Graph Neural Network Processor with Spatiotemporal Caching and Spline Convolution for Ultra-low-latency AI at the Edge](https://doi.org/10.1109/esserc71398.2026.11782148) | 2026 | IEEE European Solid-State Electronics Research Conference (ESSERC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Ab initio parametrization of distributed polarizable force fields](https://arxiv.org/abs/2606.09647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Boolean Function-Theoretic Framework for Expressivity in GNNs with Applications to Fair Graph Mining](https://arxiv.org/abs/2601.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [About the Influence of Workflow Topology on Task Intensity Prediction through Graph Learning](https://doi.org/10.1109/ccgridw69005.2026.00044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cascaded Graph Neural Network for Joint Root Cause Localization and Analysis in Edge Computing Environments](https://arxiv.org/abs/2603.01447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,6 +46,7 @@
 | [ACuRe: Adaptive Curvature-Aware Rewiring for Heterophilic Node Classification](https://arxiv.org/abs/2612.10670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaKernel: Learning Adaptive Kernel Parameters for Spatiotemporal Graph Neural Networks](https://arxiv.org/abs/2606.01283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive attention routing multimodal expert graph neural network for drug-drug interaction prediction](https://arxiv.org/abs/2611.33200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Cognitive Graph Fusion Framework for Proactive APT Defense in Federated Edge Networks](https://doi.org/10.22266/ijies2026.1231.20) | 2026 | International journal of intelligent engineering and systems | — | — | Metadata verified | metadata_api |
 | [Adaptive Interaction Graphs for Particle Simulation](https://arxiv.org/abs/2609.30822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Learned Image Compression with Graph Neural Networks](https://arxiv.org/abs/2603.25316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive regularized temporal graph learning for robust network intrusion detection](https://doi.org/10.1038/s41598-026-81623-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
@@ -53,6 +62,7 @@
 | [Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment](https://doi.org/10.5281/zenodo.20695130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Edge Classification through High-Dimensional Causal Modeling of Node-Edge Interplay](https://doi.org/10.1145/3799682.3840593) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adversarial Attacks on Locally Private Graph Neural Networks](https://arxiv.org/abs/2603.20746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Graph Neural Diffusion for Zero-Day Network Anomaly Detection: A Controlled Evaluation](https://doi.org/10.22266/ijies2026.1231.07) | 2026 | International journal of intelligent engineering and systems | — | — | Metadata verified | metadata_api |
 | [Adversarial Graph Neural Network Benchmarks: Towards Practical and Fair Evaluation](https://arxiv.org/abs/2605.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASEHybrid: When Geometry Matters Beyond Homophily in Graph Neural Networks](https://arxiv.org/abs/2601.18912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Separation Principle for Adversarial Attacks and Defense of Graph Neural Networks](https://arxiv.org/abs/2610.38127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics](https://arxiv.org/abs/2612.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?](https://arxiv.org/abs/2611.26847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aspect-Aware MOOC Recommendation in a Heterogeneous Network](https://arxiv.org/abs/2602.05297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A spectral temporal graph neural network-based framework for daily soybean futures price forecasting](https://doi.org/10.1007/s44257-026-00105-1) | 2026 | Discover Analytics | — | — | Metadata verified | metadata_api |
-| [ASPIRE: Make Spectral Graph Collaborative Filtering Great Again via Adaptive Filter Learning](https://arxiv.org/abs/2604.22549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Assessing the Generalization of Graph Neural Networks for Fault Location Across Increasing Distributed Energy Resource Penetration Levels](https://doi.org/10.1109/smartgridcomm69338.2026.11801350) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs](https://arxiv.org/abs/2610.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Association-Aware GNN for Precoder Learning in Cell-Free Systems](https://doi.org/10.1109/tvt.2026.3728271) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization](https://arxiv.org/abs/2611.03382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Self-supervised Temporal Deep Learning Framework with Diffusion-based Rebalancing and Causal Explainability for Student Performance Prediction in Learning Analytics](https://doi.org/10.22266/ijies2026.1130.68) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Domain-Generalized Adaptive Semantic Communication for Collaborative Perception](https://doi.org/10.1109/iccc70295.2026.11680176) | 2026 | IEEE/CIC International Conference on Communications in China (ICCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Generalized Instance Segmentation Based on Appearance Domain Randomization and Shared-Prototype Boundary Auxiliary Supervision](https://doi.org/10.3390/s0004744922) | 2026 | Sensors | — | — | Metadata verified | metadata_api |
 | [Domain-Invariant Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2603.28555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRAFE: Domain-Robust Asymmetric Fusion of Heterogeneous Detection Transformers for Cross-City Fine-Grained Traffic Object Detection](https://arxiv.org/abs/2608.16632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning](https://doi.org/10.1145/3799902.3811114) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

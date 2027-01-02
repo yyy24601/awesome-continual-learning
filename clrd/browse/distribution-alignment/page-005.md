@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DualAnchor: Preserving Language Priors and Improving Lexical Fidelity in Gloss-Free Sign Language Translation](https://arxiv.org/abs/2607.27614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Ascent Dynamics for Optimal Transport: Continuum Limits and Convergence Rates](https://arxiv.org/abs/2612.18090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Attainment in Multi-Period Multi-Asset Martingale Optimal Transport and Its Computation](https://arxiv.org/abs/2602.02996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-guided Hierarchical Edge Localization for Large-scale Optimal Transport Across Dimensions](https://arxiv.org/abs/2609.13010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Information Projections and Unbounded Semi-Discrete Bregman–Wasserstein Optimal Transport: Boundary Phase Transitions from R_+^d to the SPD Cone S_{++}^m](https://doi.org/10.5281/zenodo.25438046) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Duality for a Martingale Transport Problem with Moment Constraints](https://arxiv.org/abs/2609.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Prototype-Conditioned Diffusion Model for Scalable Multi-Class Unsupervised Anomaly Detection in Large Category Spaces](https://arxiv.org/abs/2605.24402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Scale Anatomical Feature Alignment Network for Detecting Early-Stage Brainstem Abnormalities in MRI Scans](https://doi.org/10.65470/technexa.2026.030) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Dual-Space Modality Consistency Learning for Universal Cross-Modal Re-Identification](https://arxiv.org/abs/2608.06943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-StabNet: An Unsupervised Domain Adaptation Network for PET Image Segmentation via Dual Decoders and Stability-Guided Pseudo Labels](https://doi.org/10.1088/2057-1976/aece96) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
@@ -197,10 +204,3 @@
 | [Fused ultrametric Gromov-Wasserstein for Scenario Tree generation in Multistage Stochastic Programming](https://arxiv.org/abs/2609.36963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusionBERT: Multi-View Image--3D Retrieval via Attentive Visual Fusion and Normal-Aware 3D Encoder](https://arxiv.org/abs/2604.02583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG](https://arxiv.org/abs/2611.24206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GalSBI: Forward Modelling Galaxy Clustering and Population](https://arxiv.org/abs/2606.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAP-SAM: A Global Artifact Prior for Generalizable AI-Generated Image Manipulation Localization](https://arxiv.org/abs/2608.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Convolution, Internal Energies, and the Kneser--Poulsen Conjecture](https://arxiv.org/abs/2609.07041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GaussianDWM++: Language-Grounded 3D Gaussian Driving World Model for Unified Scene Understanding, Editing, and Multi-Modal Generation](https://arxiv.org/abs/2608.16234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian entropic transport and trajectory reconstruction in Hilbert space](https://arxiv.org/abs/2612.46966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian-Restricted Barycenters for KL-Unbalanced Optimal Transport: Variational Theory and Fixed-Point Convergence](https://arxiv.org/abs/2609.02870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAVAGAI: Referential Alignment for Infant-Scale Vision-Language Models via Balanced Optimal Transport](https://arxiv.org/abs/2611.00319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

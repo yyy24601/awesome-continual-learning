@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Agnostic Augmentations for Unknown Variations: Out-of-Distribution Generalisation in MRI Segmentation](https://arxiv.org/abs/2505.10223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://arxiv.org/abs/2512.16676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dealing with the Evil Twins: Improving Random Augmentation by Addressing Catastrophic Forgetting of Diverse Augmentations](https://arxiv.org/abs/2506.08240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEBATE, TRAIN, EVOLVE: Self Evolution of Language Model Reasoning](https://arxiv.org/abs/2505.15734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Domain Generalization with Style Sharing: Formal Model and Convergence Analysis](https://arxiv.org/abs/2504.06235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Integrating Frequency Guidance into Multi-source Domain Generalization for Bearing Fault Diagnosis](https://arxiv.org/abs/2502.00545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interleave-VLA: Enhancing Robot Manipulation with Interleaved Image-Text Instructions](https://arxiv.org/abs/2505.02152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intervening to Learn and Compose Causally Disentangled Representations](https://arxiv.org/abs/2507.04754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intrinsic Tensor Field Propagation in Large Language Models: A Novel Approach to Contextual Information Flow](https://arxiv.org/abs/2501.18957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Invariant Federated Learning for Edge Intelligence: Mitigating Heterogeneity and Asynchrony via Exit Strategy and Invariant Penalty](https://arxiv.org/abs/2503.06158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

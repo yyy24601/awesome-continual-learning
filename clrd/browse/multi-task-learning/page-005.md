@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian Kernel Regression for Functional Data](https://arxiv.org/abs/2503.13676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Centralization: Provable Communication Efficient Decentralized Multi-Task Learning](https://arxiv.org/abs/2512.22675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Discrete Categories: Multi-Task Valence-Arousal Modeling for Pet Vocalization Analysis](https://arxiv.org/abs/2510.12819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Static Scenes: Camera-controllable Background Generation for Human Motion](https://arxiv.org/abs/2504.02004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Yes or No: Predictive Compliance Monitoring Approaches for Quantifying the Magnitude of Compliance Violations](https://arxiv.org/abs/2502.01141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bias-Corrected Data Synthesis for Imbalanced Learning](https://arxiv.org/abs/2510.26046) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BigBang-Proton Technical Report: Next-Word-Prediction is Scientific Multitask Learner](https://arxiv.org/abs/2510.00129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BioMedGPT-Mol: Multi-task Learning for Molecular Understanding and Generation](https://arxiv.org/abs/2512.04629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiTAgent: A Task-Aware Modular Framework for Bidirectional Coupling between Multimodal Large Language Models and World Models](https://arxiv.org/abs/2512.04513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting the Accuracy of Stock Market Prediction via Multi-Layer Hybrid MTL Structure](https://arxiv.org/abs/2501.09760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoundarySeg:Boundary-Aware Multi-Task Learning for Semi-Supervised 3D Medical Image Segmentation with Limited Unlabeled Data](https://arxiv.org/abs/2505.09829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoundMatch: Boundary detection applied to semi-supervised segmentation](https://arxiv.org/abs/2503.23519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain Hematoma Marker Recognition Using Multitask Learning: SwinTransformer and Swin-Unet](https://arxiv.org/abs/2505.06185) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Knowledge-Aware Mamba for Joint Change Detection and Classification from MODIS Times Series](https://arxiv.org/abs/2510.09679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Decoupled Synergetic Learning: An MLLM based Collaborative Approach to Few-shot Multimodal Dialogue Intention Recognition](https://arxiv.org/abs/2503.04201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Extraction on Semi-Structured Content: Does It Remain Relevant for Question Answering in the Era of LLMs?](https://arxiv.org/abs/2509.25107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KongNet: A Multi-headed Deep Learning Model for Detection and Classification of Nuclei in Histopathology Images](https://arxiv.org/abs/2510.23559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KuaiLive: A Real-time Interactive Dataset for Live Streaming Recommendation](https://doi.org/10.1145/3805712.3808587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language-Conditioned Open-Vocabulary Mobile Manipulation with Pretrained Models](https://arxiv.org/abs/2507.17379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Connectome Model: An fMRI Foundation Model of Brain Connectomes Empowered by Brain-Environment Interaction in Multitask Learning Landscape](https://arxiv.org/abs/2510.18910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Scalable Cross-Domain Graph Neural Networks for Personalized Notification at LinkedIn](https://arxiv.org/abs/2506.12700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Late Fusion Multi-task Learning for Semiparametric Inference with Nuisance Parameters](https://arxiv.org/abs/2507.07941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Layer-Aware Task Arithmetic: Disentangling Task-Specific and Instruction-Following Knowledge](https://arxiv.org/abs/2502.20186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LDC-MTL: Balancing Multi-Task Learning through Scalable Loss Discrepancy Control](https://arxiv.org/abs/2502.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leader360V: The Large-scale, Real-world 360 Video Dataset for Multi-task Learning in Diverse Environment](https://arxiv.org/abs/2506.14271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning-Based Blockage-Resilient Beam Training in Near-Field Terahertz Communications](https://arxiv.org/abs/2510.25433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

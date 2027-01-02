@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Plant species richness prediction from DESIS hyperspectral data: A comparison study on feature extraction procedures and regression models](https://doi.org/10.1016/j.isprsjprs.2022.12.028) | 2023 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PM 1-322: new variable planetary nebula](https://doi.org/10.1051/0004-6361/202346162) | 2023 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Policy-Induced Self-Supervision Improves Representation Finetuning in Visual RL](https://arxiv.org/abs/2302.06009) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PS-AAS: Portfolio Selection for Automated Algorithm Selection in Black-Box Optimization](https://arxiv.org/abs/2310.10685) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational constraints underlying similarity between task-optimized neural systems](https://arxiv.org/abs/2312.08545) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Deep Generalized Canonical Correlation Analysis](https://doi.org/10.1109/tsp.2023.3333212) | 2023 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting Hidden Representations in Transfer Learning for Medical Imaging](https://arxiv.org/abs/2302.08272) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCStory: Self-supervised and Continual Online Story Discovery](https://doi.org/10.1145/3543507.3583507) | 2023 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Selective Query Processing: a Risk-Sensitive Selection of System Configurations](https://doi.org/10.1145/3608474) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimPLe: Similarity-Aware Propagation Learning for Weakly-Supervised Breast Cancer Segmentation in DCE-MRI](https://arxiv.org/abs/2306.16714) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous Dimensionality Reduction: A Data Efficient Approach for Multimodal Representations Learning](https://arxiv.org/abs/2310.04458) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Specific Beamforming for Multi-UAV Networks: A Dual Identity-based ISAC Approach](https://doi.org/10.1109/icc45041.2023.10279501) | 2023 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

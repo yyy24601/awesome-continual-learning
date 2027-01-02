@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Bayesian Framework for Multisource Domain Adaptation](https://arxiv.org/abs/2512.18553) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Multi-Positive Contrastive Learning for Patent Image Retrieval](https://arxiv.org/abs/2506.13496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HierDAMap: Towards Universal Domain Adaptive BEV Mapping via Hierarchical Perspective Priors](https://arxiv.org/abs/2503.06821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Fidelity Digital Twins for Bridging the Sim2Real Gap in LiDAR-Based ITS Perception](https://arxiv.org/abs/2509.02904) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Quality Pseudo-Label Generation Based on Visual Prompt Assisted Cloud Model Update](https://arxiv.org/abs/2504.00526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Hard Is Snow? A Paired Domain Adaptation Dataset for Clear and Snowy Weather: CADC+](https://arxiv.org/abs/2506.16531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [NeuroLex: A Lightweight Domain Language Model for EEG Report Understanding and Generation](https://arxiv.org/abs/2511.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroVascU-Net: A Unified Multi-Scale and Cross-Domain Adaptive Feature Fusion U-Net for Precise 3D Segmentation of Brain Vessels in Contrast-Enhanced T1 MRI](https://arxiv.org/abs/2511.18422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NMS: Efficient Edge DNN Training via Near-Memory Sampling on Manifolds](https://arxiv.org/abs/2508.02313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise May Contain Transferable Knowledge: Understanding Semi-supervised Heterogeneous Domain Adaptation from an Empirical Perspective](https://arxiv.org/abs/2502.13573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Retraining A Graph-based Recommender with Interests Disentanglement](https://arxiv.org/abs/2305.03624) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revisiting Class-Incremental Learning with Pre-Trained Models: Generalizability and Adaptivity are All You Need](https://arxiv.org/abs/2303.07338) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revisiting Softmax Masking: Stop Gradient for Enhancing Stability in Replay-based Continual Learning](https://arxiv.org/abs/2309.14808) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Re-Weighted Softmax Cross-Entropy to Control Forgetting in Federated Learning](https://arxiv.org/abs/2304.05260) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Deep learning via message passing algorithms based on belief propagation](https://doi.org/10.1088/2632-2153/ac7d3b) | 2022 | Machine Learning: Science and Technology | — | — | Metadata verified | metadata_api |
 | [Differentially Private Federated Continual Learning with Heterogeneous Cohort Privacy](https://doi.org/10.1109/bigdata55660.2022.10021082) | 2022 | IEEE International Conference on Big Data (Big Data) | — | — | Metadata verified | metadata_api |
 | [Don&#x27;t Stop Learning: Towards Continual Learning for the CLIP Model](https://arxiv.org/abs/2207.09248) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dualprompt: Complementary prompting for rehearsal-free continual learning](https://arxiv.org/abs/2204.04799) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

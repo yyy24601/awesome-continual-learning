@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-task Learning-based Joint CSI Prediction and Predictive Transmitter Selection for Security](https://arxiv.org/abs/2405.00345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Affect Analysis](https://arxiv.org/abs/2407.00679) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Fatigue Detection and Face Recognition of Drivers via Tree-Style Space-Channel Attention Fusion Network](https://arxiv.org/abs/2405.07845) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Features Extraction in Financial Annual Reports](https://arxiv.org/abs/2404.05281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Few-Shot Online Adaptation under Signal Temporal Logic Specifications](https://arxiv.org/abs/2407.21144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Front-End Text Processing in TTS](https://doi.org/10.1109/icassp48485.2024.10446241) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask learning for improved scour detection: A dynamic wave tank study](https://arxiv.org/abs/2408.16527) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Integrated Automated Contouring and Voxel-Based Dose Prediction in Radiotherapy](https://arxiv.org/abs/2411.18767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Learning for Joint Re-identification, Team Affiliation, and Role Classification for Sports Visual Tracking](https://doi.org/10.1145/3606038.3616172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Lung sound &amp; Lung disease classification](https://arxiv.org/abs/2404.03908) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task learning for molecular electronic structure approaching coupled-cluster accuracy](https://arxiv.org/abs/2405.12229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning for Real-time Autonomous Driving Leveraging Task-adaptive Attention Generator](https://arxiv.org/abs/2403.03468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for Routing Problem with Cross-Problem Zero-Shot Generalization](https://arxiv.org/abs/2402.16891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Prompt Guided Transformer for Multi-Task Dense Prediction](https://arxiv.org/abs/2307.15362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Level Weighting for Multi-Task Learning with Auxiliary Tasks](https://arxiv.org/abs/2306.04519) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalarization for Multi-Task and Multi-Domain Learning at Scale](https://arxiv.org/abs/2310.08910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scale-specific auxiliary multi-task contrastive learning for deep liver vessel segmentation](https://doi.org/10.1109/isbi53787.2023.10230364) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [tasksource: A Dataset Harmonization Framework for Streamlined NLP Multi-Task Learning and Evaluation](https://arxiv.org/abs/2301.05948) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [WAY: Estimation of Vessel Destination in Worldwide AIS Trajectory](https://doi.org/10.1109/taes.2023.3269729) | 2023 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Generalist Agent](https://arxiv.org/abs/2205.06175) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Evolutionary Approach to Dynamic Introduction of Tasks in Large-scale Multitask Learning Systems](https://arxiv.org/abs/2205.12755) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Tree-Structured Multi-Task Model Recommender](https://arxiv.org/abs/2203.05092) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auto-Lambda: Disentangling Dynamic Task Relationships](https://arxiv.org/abs/2202.03091) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective](https://arxiv.org/abs/2211.13723) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Combining Modular Skills in Multitask Learning](https://arxiv.org/abs/2202.13914) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Composite Learning for Robust and Effective Dense Predictions](https://arxiv.org/abs/2210.07239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scalable Variational Inference for Multinomial Probit Models under Large Choice Sets and Sample Sizes](https://doi.org/10.1007/s11222-025-10789-2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Implicit Variational Inference via Kernelized Path Gradient Descent](https://arxiv.org/abs/2506.05088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Bayesian parameter-state estimation in dynamical systems with noisy and incomplete observations via a variational framework](https://arxiv.org/abs/2512.25056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Function-Space Variational Inference via Gaussian Mixture Approximation](https://arxiv.org/abs/2503.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shell quenching in nuclear charge radii based on Monte Carlo dropout Bayesian neural network](https://doi.org/10.1016/j.physletb.2025.139662) | 2025 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Emotion-aware Personalized Music Recommendation with a Heterogeneity-aware Deep Bayesian Network](https://arxiv.org/abs/2406.14090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes for Dynamic Bayesian Networks Using Generalized Variational Inference](https://arxiv.org/abs/2406.17831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Bayesian Neural Networks with Functional Priors through Anchored Ensembling for Mechanics Surrogate Modeling Applications](https://doi.org/10.1016/j.cma.2024.117645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

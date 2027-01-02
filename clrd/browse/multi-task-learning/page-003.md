@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COVA-MTL: Counterfactual Value-Aware Modality Acquisition for Efficient and Robust Multi-Task Driving Perception](https://doi.org/10.3390/math14244606) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
+| [Cross-talk based multi-task learning for fault classification of machine system influenced by multiple variables](https://arxiv.org/abs/2602.05146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CycloneMAE: A Scalable Multi-Task Learning Model for Global Tropical Cyclone Probabilistic Forecasting](https://arxiv.org/abs/2604.12180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Driven Multi-Resolution Multi-Task Learning for Joint SOC, SOH, and RUL Estimation from Tri-Modal EV Telemetry](https://doi.org/10.3390/e28121389) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
 | [Data from: Deep multi-task learning via multi-objective optimisation for joint entity recognition and linking of diagnoses in bilingual primary care notes](https://doi.org/10.5281/zenodo.25384361) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data splits, predictions, and evaluation results for MSF-Net on QM9S](https://doi.org/10.5281/zenodo.25155112) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Synthesis and Parameter-Efficient Fine-Tuning for Low-Resource NMT: A Case Study on Q&#x27;eqchi&#x27; Mayan](https://doi.org/10.1007/978-3-032-37249-9_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,6 +79,7 @@
 | [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Species to Medicinal Properties: A Systematic Review of Deep Learning for Medicinal Plant Recognition](https://doi.org/10.33395/sinkron.v11i1.16955) | 2026 | SinkrOn | — | — | Metadata verified | metadata_api |
 | [From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training](https://arxiv.org/abs/2612.13159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FSRNet: Frequency-guided multi-task network for meniscus segmentation and injury recognition](https://doi.org/10.1117/12.3144019) | 2026 | International Conference on Biomedical Imaging, Signal Processing (ICBSP) | — | — | Metadata verified | metadata_api |
 | [FUN: A Focal U-Net Combining Reconstruction and Object Detection for Snapshot Spectral Imaging](https://arxiv.org/abs/2604.27653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,6 +130,7 @@
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Inference of Trip Purpose and Travel Mode via Origin–Destination Semantic Modeling and Frequency-Enhanced Multitask Learning](https://doi.org/10.3390/sym18122105) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
 | [Joint Interference Detection and Identification via Adversarial Multi-task Learning](https://doi.org/10.1109/ojcoms.2026.3751098) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Joint Lane and Traffic Sign Detection Based on Multi-Task Learning](https://doi.org/10.33142/mes.v8i2.21264) | 2026 | Mechanical Engineering Science | — | — | Metadata verified | metadata_api |
 | [KAD-Net: Kinematics-Aware Decoupled Learning for Robust 3D Hand Pose Estimation from a Single Depth Image](https://arxiv.org/abs/2609.12559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Klasifikasi Multi-Task Penyakit Daun Jagung Menggunakan Hybrid MobileNetV2 dan Vision Transformer (MobileNetV2-ViT)](https://doi.org/10.26760/mindjournal.v11i2.203-218) | 2026 | MIND Journal | — | — | Metadata verified | metadata_api |
 | [Knowledge-Guided Geospatial Representation Learning](https://doi.org/10.21203/rs.3.rs-11556926/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -155,6 +162,7 @@
 | [MAJIC: Leveraging Articulatory Motion for Speech-based Emotion Recognition](https://arxiv.org/abs/2606.18228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Malaria Parasite Segmentation and Classification With Morphology-Consistent Multitask Learning](https://doi.org/10.29207/resti.v10i6.7904) | 2026 | Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi) | — | — | Metadata verified | metadata_api |
 | [MDF++: Visuo-Tactile World Action Model with End-to-end Representation Learning](https://arxiv.org/abs/2611.09293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Social Media Campaign Effectiveness Using Graph Neural Networks for Business Performance](https://doi.org/10.58346/jowua.2026.i4.110) | 2026 | Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications | — | — | Metadata verified | metadata_api |
 | [MEDAL: Multi-Equation Discovery via Weak-form and Multi-task Learning](https://arxiv.org/abs/2612.42834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFFF: A Novel Hierarchical Feature Fusion Framework Integrating Multi‐Task Learning for Multi‐Sensor Fault Diagnosis Under Small Samples](https://doi.org/10.1002/qre.70536) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Mind the Gap: Bridging Behavioral Silos with LLMs in Multi-Vertical Recommendations](https://arxiv.org/abs/2606.06779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,7 +170,7 @@
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/abs/2612.08664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Modular Multi-Task Learning for Chemical Reaction Prediction](https://arxiv.org/abs/2602.10404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mono-Hydra++: Real-Time Monocular Scene Graph Construction with Multi-Task Learning for 3D Indoor Mapping](https://arxiv.org/abs/2605.17661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mono-Hydra++: Real-Time Monocular Scene Graph Construction with Multi-Task Learning for 3D Indoor Mapping](https://doi.org/10.1016/j.isprsjprs.2026.12.019) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | metadata_api |
 | [Monroe: A Molecular Foundation Model for In-Context Probabilistic Inference](https://arxiv.org/abs/2608.18982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON: Multi-Objective OrthoNormalized Updates for Multitask Learning](https://arxiv.org/abs/2608.11749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morphology-constrained and multi-task learning for data-efficient identification of oversized lumps in the crushing process](https://doi.org/10.1016/j.mineng.2026.111178) | 2026 | Minerals Engineering | — | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [Multi-task learning for the automatic grading of enlarged perivascular space burden using MRI](https://arxiv.org/abs/2609.37387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning is Not Enough: Representational Entanglement in Dual-output Second Language Speech Recognition](https://arxiv.org/abs/2606.06065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task learning of a lightweight neural network for continuous facial affect estimation](https://doi.org/10.17586/2226-1494-2026-26-6-1233-1240) | 2026 | Scientific and technical journal of information technologies, mechanics and optics | — | — | Metadata verified | metadata_api |
-| [Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](https://arxiv.org/abs/2609.35429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task learning on partially labeled datasets via invariant/equivariant semi-supervised learning](https://arxiv.org/abs/2605.17624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Additive U-Net for Image Denoising and Classification](https://arxiv.org/abs/2602.12649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask learning with semiempirical orbital charges enables sample-efficient MLIPs](https://arxiv.org/abs/2605.24073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask LQG Control: Performance and Generalization Bounds](https://arxiv.org/abs/2604.16730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task spatio-temporal learning for unmanned aerial vehicle intrusion detection and power consumption estimation](https://doi.org/10.1016/j.vehcom.2026.101103) | 2026 | Vehicular Communications | — | — | Metadata verified | metadata_api |
-| [Multi-Task Transformers for Semantic and Theological Alignment in Islamic Texts](https://doi.org/10.29207/resti.v10i6.8001) | 2026 | Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi) | — | — | Metadata verified | metadata_api |
-| [MUSE: Unlocking Timestep as Native Task Steering for One-Step Dense Prediction](https://arxiv.org/abs/2606.30370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ML-driven advances in Hadronic Tau Lepton Reconstruction and Identification with the CMS experiment](https://doi.org/10.22323/1.544.0838) | 2026 | International Conference on High Energy Physics (ICHEP) | — | — | Metadata verified | metadata_api |
+| [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modalities Should Talk to Each Other: Dual-Stream Multimodal Learning for Long-Horizon Influenza Forecasting](https://arxiv.org/abs/2608.23373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Agnostic Online Certificate-Driven Calibration for Time Series Forecasting Under Distribution Shift](https://arxiv.org/abs/2609.31960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-agnostic Retrieval-Augmented Extended Forecasting for time series](https://arxiv.org/abs/2608.14054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Models for Map-Guided Curriculum Domain Adaptation and Uncertainty-Aware Evaluation for Semantic Nighttime Image Segmentation](https://doi.org/10.3929/ethz-c-000811116) | 2026 | ETH Zürich Research Collection | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [RexBERT: Domain Adapted Encoders for Product Understanding and Relevance Ranking in E-commerce](https://arxiv.org/abs/2602.04605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding](https://arxiv.org/abs/2611.23410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiLM: Parameter-Efficient Language Modeling via Geodesic Decoding](https://arxiv.org/abs/2609.10305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RISE: Roadside Infrastructure Sequence Understanding across 3D Tracking and Structured Vision-Language Reasoning](https://arxiv.org/abs/2608.16480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robotic Policy Adaptation via Weight-Space Meta-Learning](https://arxiv.org/abs/2606.07217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Building Damage Detection in Cross-Disaster Settings Using Domain Adaptation](https://doi.org/10.1109/ichms69701.2026.11602370) | 2026 | IEEE International Conference on Human-Machine Systems (ICHMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

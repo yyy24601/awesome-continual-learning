@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference](https://arxiv.org/abs/2612.35431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Soft Bayesian Context Tree Models for Real-Valued Time Series](https://doi.org/10.1109/isit62367.2026.11653977) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sophisticated Policies from Epistemic Priors](https://arxiv.org/abs/2607.19518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Bayesian Neural Networks via Sticky Piecewise Deterministic Markov Processes](https://arxiv.org/abs/2610.32753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,6 +109,7 @@
 | [Width Can Connect Posterior Means Without Connecting Bayesian Predictions](https://arxiv.org/abs/2611.40572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width Improves Posterior Sampling in Bayesian Neural Networks](https://arxiv.org/abs/2611.38578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Width-Robust Learnability in Mean-Field Bayesian Neural Networks](https://arxiv.org/abs/2607.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Математичне моделювання функціонування комплексної системи протиповітряної оборони та радіоелектронної боротьби з адаптивними алгоритмами штучного інтелекту](https://sit.nuou.org.ua/article/view/367507) | 2026 | The Scientific Issues of Ternopil Volodymyr Hnatiuk National Pedagogical University. Series: pedagogy | — | — | Metadata verified | metadata_api |
 | [3D Bayesian Variational Surface Wave Tomography and Application to the Southwest China](https://arxiv.org/abs/2511.03278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A2 Copula-Driven Spatial Bayesian Neural Network For Modeling Non-Gaussian Dependence: A Simulation Study](https://arxiv.org/abs/2505.24006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A 65 nm Bayesian Neural Network Accelerator with 360 fJ/Sample In-Word GRNG for AI Uncertainty Estimation](https://arxiv.org/abs/2501.04577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Constrained Variational Inference via Safe Particle Flow](https://arxiv.org/abs/2509.10356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context Representation via Action-Free Transformer encoder-decoder for Meta Reinforcement Learning](https://arxiv.org/abs/2512.14057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Human-in-the-Loop Optimization](https://doi.org/10.1145/3706598.3713603) | 2025 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Co-SIVI: A Correlated Semi-Implicit Variational Approach for Spatial Models](https://arxiv.org/abs/2510.19722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Free Personalization via Information-Geometric Projection in Bayesian Federated Learning](https://arxiv.org/abs/2509.10132) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

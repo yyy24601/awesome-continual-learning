@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Statistical Inference on Gradient Flows](https://arxiv.org/abs/2606.01257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Tapers for Correlation-Based Localization in Ensemble Data Assimilation](https://arxiv.org/abs/2605.29922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Trajectory Influence Functions for LQR: Joint Sensitivity Through Dynamics and Noise Covariance](https://arxiv.org/abs/2603.21539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streaming robust covariance estimation and sequential outlier detection](https://arxiv.org/abs/2601.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Exposure and Subsequent Neighborhood Stability in Temporal Networks: Evidence and Limits of Generalizability](https://arxiv.org/abs/2610.40838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Outlier-robust Mean Estimation near the Breakdown Point via Sum-of-Squares](https://arxiv.org/abs/2411.14305) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Specific Bias Diagnostics in Random-Effects Panel Data Models](https://arxiv.org/abs/2412.20555) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEP-GS: Perceptually-Enhanced Precise Structured 3D Gaussians for View-Adaptive Rendering](https://arxiv.org/abs/2411.05731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Portfolio Optimization with Robust Covariance and Conditional Value-at-Risk Constraints](https://arxiv.org/abs/2406.00610) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Randomization-based Z-estimation for evaluating average and individual treatment effects](https://arxiv.org/abs/2411.11737) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DuoFuse: Communication-Efficient Graph-Attention Fusion for Federated Cyberbullying Detection in Code-Mixed Memes](https://doi.org/10.3390/math14244574) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
+| [Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction](https://arxiv.org/abs/2608.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation](https://doi.org/10.1145/3799682.3841023) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns](https://arxiv.org/abs/2604.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Meta-Layer Aggregation for Byzantine-Robust Federated Learning](https://arxiv.org/abs/2603.16846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dysco: Dynamic Subspace Boosting to Mitigate LoRA Interference in Federated Learning](https://arxiv.org/abs/2607.14367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Prediction of the Final Infarct and Functional Outcome from Admission CT in Acute Stroke Using Federated Deep Learning](https://doi.org/10.3390/diagnostics16244308) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
+| [Eavesdropping on Federated RF Fingerprinting: Leaking Transmitter Presence from Model Updates](https://arxiv.org/abs/2612.16021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ECLIPSE: Embedding-Centered Foundation-Model Federated Knowledge Transfer for Data-Free Edge Intelligence](https://arxiv.org/abs/2611.31527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge ai for 6g wireless communication](https://doi.org/10.5281/zenodo.25037800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Edge-Cloud Collaborative Pothole Detection via Onboard Event Screening and Federated Temporal Segmentation](https://arxiv.org/abs/2605.10055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection](https://arxiv.org/abs/2604.14663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Enhanced Federated Learning for Resource-Constrained IoT Networks: A Scalable and Privacy-Preserving Approach](https://doi.org/10.21203/rs.3.rs-10893628/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [EdgeFaaS: A Function-based Framework for Edge Computing](https://doi.org/10.1109/edge72783.2026.00012) | 2026 | IEEE International Conference on Edge Computing and Communications (EDGE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +204,3 @@
 | [Federated Learning Algorithms, Optimization Techniques, and System Architectures](https://doi.org/10.1201/9781003766612-3) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Federated Learning and Blockchain for Privacy-Preserving Healthcare Data Management](https://doi.org/10.1201/9781779644671-9) | 2026 | Apple Academic Press eBooks | — | — | Metadata verified | metadata_api |
 | [Federated Learning and Class Imbalances](https://arxiv.org/abs/2601.06348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning and LLM-Driven Threat Intelligence for Zero Trust IoT Architecture](https://doi.org/10.1109/milcom67113.2026.11820218) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning and Privacy-Preserving AI for Smart Infrastructure and Environmental Systems](https://doi.org/10.1201/9781042014118-10) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [Federated Learning and Privacy-Preserving Digital Twins: Distributed Intelligence and Secure Computing](https://egnitronscientificpress.com/index.php/IJDTSC/article/view/57) | 2026 | International Journal of Digital Twin Systems and Computing | — | — | Metadata verified | metadata_api |
-| [Federated Learning and Unlearning for Recommendation with Personalized Data Sharing](https://arxiv.org/abs/2603.11610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Applications in Healthcare: Empowering Wellness](https://doi.org/10.1201/9781003766612) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [Federated Learning Architecture: Data Privacy and System Security Approaches](https://arxiv.org/abs/2607.09391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning-Assisted Optimization of Mobile Transmission with Digital Twins](https://arxiv.org/abs/2602.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning at the Edge Reducing Data Transfer to Central Data Centers](https://doi.org/10.5281/zenodo.25255190) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Federated Learning at the Forefront of Fairness: A Multifaceted Perspective](https://arxiv.org/abs/2602.00718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning backdoor attack detection with persistence diagram](https://doi.org/10.1016/j.cose.2023.103557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning-Based IoT Glucose Monitoring](https://doi.org/10.1201/9781003717324-14) | 2026 | Auerbach Publications eBooks | — | — | Metadata verified | metadata_api |

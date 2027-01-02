@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Detection of Autism Spectrum Disorder in Children Using Transfer Learning and Explainable Deep Learning](https://doi.org/10.84143/je0y6g96) | 2026 | Unknown | — | — | Metadata verified | — |
+| [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge AI Detecção e Contagem de Troncos](https://doi.org/10.5281/zenodo.25350035) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Edible and Ornamental Flowers Dataset: Balanced Top-View and Front-View Images of Eight Classes from the Philippines](https://doi.org/10.17632/vwdsc772j9) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [EDM-ARS: A Domain-Specific Multi-Agent System for Automated Educational Data Mining Research](https://arxiv.org/abs/2603.18273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EduPluginBench: Executable Assurance for AI-Generated Educational Plugins](https://arxiv.org/abs/2608.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEG-Based Emotion Recognition Using CWT Scalograms and MobileNetV2 Transfer Learning](https://doi.org/10.55041/ijsmt.v2i12.030) | 2026 | International Journal of Science Strategic Management and Technology | — | — | Metadata verified | metadata_api |
 | [EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification](https://doi.org/10.3389/fnhum.2026.1971412) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | metadata_api |
 | [Effective-dimension estimation of a minimal turbulent channel flow via IRMAE-WD](https://arxiv.org/abs/2611.25631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of different types of feedback on text-based learning with practice tests.](https://doi.org/10.1037/edu0001120) | 2026 | Journal of Educational Psychology | — | — | Metadata verified | metadata_api |
@@ -82,6 +91,7 @@
 | [FedCGR: Federated Cross-Domain Generative Recommendation](https://doi.org/10.1145/3799682.3840895) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedeKD: Energy-Based Gating for Robust Federated Knowledge Distillation under Heterogeneous Settings](https://arxiv.org/abs/2605.05553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedMed-LoRA: a federated parameter-efficient fine-tuning framework with dual lora for medical multi-organ segmentation](https://doi.org/10.1007/s40747-026-02548-1) | 2026 | Complex &amp; Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedWorld: Scope-Aware Federation of Agent World Models](https://arxiv.org/abs/2608.01561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware](https://arxiv.org/abs/2604.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +127,7 @@
 | [From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Regional to Global: Transfer Learning for Atmospheric Transport Emulators](https://arxiv.org/abs/2609.23838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From residual long short-term memory networks to continuous-time dynamics with memory](https://arxiv.org/abs/2612.07321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Scene-Level to Fine-Grained Classification: A Multi-Staged Convolutional Neural Network for Heterogeneous Land-Use and Land-Cover Mapping](https://doi.org/10.51459/jostir.2026.2.3.0222) | 2026 | Journal of Science, Technology and Innovation Research | — | — | Metadata verified | metadata_api |
 | [From Sinhala to Dhivehi: Cross-Lingual Transfer Learning for Low-Resource Speech Recognition](https://doi.org/10.1109/mercon71835.2026.11691501) | 2026 | Moratuwa Engineering Research Conference (MERCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning](https://arxiv.org/abs/2603.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model](https://doi.org/10.3389/fnhum.2026.1809976) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning](https://arxiv.org/abs/2612.19398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hybrid and Multi-Chemistry Energy Storage for Electric Drives and Propulsion in Road Vehicles and Vessels: Architectures, Drive-Aware Energy Management and Cross-Domain Transfer](https://doi.org/10.3390/machines0004753389) | 2026 | Machines | — | — | Metadata verified | metadata_api |
-| [Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits](https://doi.org/10.32604/cmes.2026.082712) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning](https://doi.org/10.1002/qj.70200) | 2026 | Quarterly Journal of the Royal Meteorological Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid quantum-classical neural network for sentiment analysis](https://arxiv.org/abs/2607.01943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Topological and Deep Feature Fusion for Accurate MRI-Based Alzheimer&#x27;s Disease Severity Classification](https://arxiv.org/abs/2602.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HYBRID VERIFICATION OF TARGET POSITIONING IN A CAMERA FRAME USING YOLOV8 AND CONTOUR GEOMETRY](https://doi.org/10.26577/jpcsit20540126) | 2026 | Journal of problem in computer science and information technologies | — | — | Metadata verified | metadata_api |
-| [Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs](https://arxiv.org/abs/2611.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperspherical Forward-Forward with Prototypical Representations](https://arxiv.org/abs/2605.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IAT: Instance-As-Token Compression for Historical User Sequence Modeling in Industrial Recommender Systems](https://arxiv.org/abs/2604.08933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models](https://doi.org/10.3390/jimaging12120658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SABER: Switchable and Balanced Training for Efficient LLM Reasoning](https://arxiv.org/abs/2508.10026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains](https://arxiv.org/abs/2512.02369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Saving for the future: Enhancing generalization via partial logic regularization](https://arxiv.org/abs/2508.15317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-free Characteristics of Multilingual Legal Texts and the Limitations of LLMs](https://doi.org/10.1007/978-3-032-02551-7_10) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics](https://arxiv.org/abs/2511.02996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Person Re-identification from a Projection-on-Prototypes Perspective](https://arxiv.org/abs/2308.10717) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Transductive Few-shot Learning via Joint Message Passing and Prototype-based Soft-label Propagation](https://arxiv.org/abs/2311.17096) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAMN: A Sample Attention Memory Network Combining SVM and NN in One Architecture](https://arxiv.org/abs/2309.13930) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-aware and Cross-sample Prototypical Learning for Semi-supervised Medical Image Segmentation](https://arxiv.org/abs/2305.16214) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Distillation Prototypes Network: Learning Robust Speaker Representations without Supervision](https://arxiv.org/abs/2308.02774) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Source-Free Domain Adaptation for Medical Image Segmentation via Prototype-Anchored Feature Alignment and Contrastive Learning](https://arxiv.org/abs/2307.09769) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Steering Graph Neural Networks with Pinning Control](https://arxiv.org/abs/2303.01265) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sub-action Prototype Learning for Point-level Weakly-supervised Temporal Action Localization](https://arxiv.org/abs/2309.09060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Pulsar Wind Nebulae contribution to gamma-rays](https://doi.org/10.22323/1.417.0021) | 2023 | Proceedings of 7th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy — PoS(Gamma2022) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Automated Detection of Microbleeds with Anatomical Scale Localization: A Complete Clinical Diagnosis Support Using Deep Learning](https://arxiv.org/abs/2306.13020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Open-set Gesture Recognition via Feature Activation Enhancement and Orthogonal Prototype Learning](https://arxiv.org/abs/2312.02535) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

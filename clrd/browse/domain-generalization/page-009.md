@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Intrinsic Tensor Field Propagation in Large Language Models: A Novel Approach to Contextual Information Flow](https://arxiv.org/abs/2501.18957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariant Federated Learning for Edge Intelligence: Mitigating Heterogeneity and Asynchrony via Exit Strategy and Invariant Penalty](https://arxiv.org/abs/2503.06158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Graph Transformer for Out-of-Distribution Generalization](https://arxiv.org/abs/2508.00304) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Learning with Annotation-free Environments](https://arxiv.org/abs/2504.15686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](https://arxiv.org/abs/2508.14764) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [RobustSurg: Tackling domain generalisation for out-of-distribution surgical scene segmentation](https://arxiv.org/abs/2512.02188) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoGA: Towards Generalizable Deepfake Detection through Robust Gradient Alignment](https://arxiv.org/abs/2505.20653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-Adaptive Point Cloud Domain Generalization via Intricate Orientation Learning](https://doi.org/10.1109/tpami.2025.3535230) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SABER: Switchable and Balanced Training for Efficient LLM Reasoning](https://arxiv.org/abs/2508.10026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains](https://arxiv.org/abs/2512.02369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

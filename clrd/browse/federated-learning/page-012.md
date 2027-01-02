@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TinyGuard:A lightweight Byzantine Defense for Resource-Constrained Federated Learning via Statistical Update Fingerprints](https://arxiv.org/abs/2602.02615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TinyML for On-Device and Edge Analytics in Wireless Networks: A Survey of Deployments, Opportunities, and Concept-Drift Mitigation](https://arxiv.org/abs/2606.30843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIP: Resisting Gradient Inversion via Targeted Interpretable Perturbation in Federated Learning](https://arxiv.org/abs/2602.11633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TITAN-FedAnil+: Trust-Based Adaptive Blockchain Federated Learning for Resource-Constrained Intelligent Enterprises](https://arxiv.org/abs/2606.04388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TOFD: Target-Oriented Feature Decoupling against Poisoning Attacks in Split Federated Learning](https://doi.org/10.1145/3767308.3835033) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Two-Stage Federated Learning via Proxy Models for Sub-THz Heterogeneous LEO Communications](https://arxiv.org/abs/2605.04512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Totoro$^+$: An Adaptive and Scalable Edge Federated Learning System](https://doi.org/10.1109/tpds.2026.3696917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward a Sustainable Federated Learning Ecosystem: A Practical Least Core Mechanism for Payoff Allocation](https://arxiv.org/abs/2602.03387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Individual Fairness Without Centralized Data: Selective Counterfactual Consistency for Vertical Federated Learning](https://doi.org/10.1145/3805689.3812242) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward privacy-preserving federated language models at the edge: a survey and taxonomy](https://doi.org/10.51354/mjen.1867842) | 2026 | MANAS Journal of Engineering | — | — | Metadata verified | metadata_api |
 | [Toward Production-Ready Federated Learning in Healthcare: Privacy, Orchestration, and Governance in MLOps](https://arxiv.org/abs/2607.10467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [A Two-Stage CAE-Based Federated Learning Framework for Efficient Jamming Detection in 5G Networks](https://doi.org/10.1109/icc52391.2025.11162114) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AugFL: Augmenting Federated Learning with Pretrained Models](https://doi.org/10.1109/ton.2025.3548277) | 2025 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AugMixCloak: A Defense against Membership Inference Attacks via Image Transformation](https://arxiv.org/abs/2505.07149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Benchmark of Federated Learning with Kolmogorov-Arnold Networks for Medical Imaging](https://arxiv.org/abs/2504.19639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoDFL: A Scalable and Automated Reputation-Aware Decentralized Federated Learning](https://doi.org/10.1109/noms57970.2025.11073578) | 2025 | NOMS - IEEE Network Operations and Management Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Automated Archival Descriptions with Federated Intelligence of LLMs](https://arxiv.org/abs/2504.05711) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bad-PFL: Exploring Backdoor Attacks against Personalized Federated Learning](https://arxiv.org/abs/2501.12736) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Client Participation in Federated Learning Using AoI](https://arxiv.org/abs/2505.05099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Battery-aware Cyclic Scheduling in Energy-harvesting Federated Learning](https://arxiv.org/abs/2504.12181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Federated Cause-of-Death Classification and Quantification Under Distribution Shift](https://arxiv.org/abs/2505.02257) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Federated Learning for Continual Training](https://arxiv.org/abs/2504.15328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Robust Aggregation for Federated Learning](https://arxiv.org/abs/2505.02490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BDPFL: Backdoor Defense for Personalized Federated Learning via Explainable Distillation](https://arxiv.org/abs/2503.06554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Federated Machine Unlearning methods for Tabular Data](https://arxiv.org/abs/2504.00921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

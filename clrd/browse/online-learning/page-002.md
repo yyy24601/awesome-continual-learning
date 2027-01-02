@@ -78,6 +78,7 @@
 | [On-device Online Learning and Semantic Management of TinyML Systems](https://doi.org/10.1145/3665278) | 2024 | ACM Transactions on Embedded Computing Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Endpointing with Deep Contextual Multi-armed Bandits](https://doi.org/10.1109/icassp49357.2023.10097142) | 2023 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantile Online Learning for Semiconductor Failure Analysis](https://doi.org/10.1109/icassp49357.2023.10097116) | 2023 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Differentially Private Bandit Decentralized Online Optimization with Privacy- and Network-Independent Leading Regret](https://doi.org/10.1109/jiot.2026.3769832) | 2027 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [A framework for realisable data-driven active flow control using model predictive control applied to a simplified truck wake](https://doi.org/10.1016/j.engappai.2026.115580) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Knowledge-Based Multi-Agent Framework for Security Control Recommendation](https://doi.org/10.1016/j.knosys.2026.116558) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [AUGUSTE: Online-Learning dApp for Predictive URLLC Scheduling](https://doi.org/10.1109/milcom67113.2026.11820190) | 2026 | IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | metadata_api |
 | [A Universal Policy Wrapper With Guarantees](https://doi.org/10.1109/access.2026.3747895) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autistic students and online higher education: an investigation into equity and inclusion within a non-autistic majority group paradigm](https://doi.org/10.21954/ou.ro.00113354) | 2026 | Open Research Online (The Open University) | — | — | Metadata verified | metadata_api |
-| [Autodeleveraging as Online Learning](https://arxiv.org/abs/2602.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

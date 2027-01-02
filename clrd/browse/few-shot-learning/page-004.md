@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews](https://doi.org/10.1080/23322039.2026.2778931) | 2026 | Cogent Economics &amp; Finance | — | — | Metadata verified | metadata_api |
+| [BiCLIP: Domain Canonicalization via Structured Geometric Transformation](https://arxiv.org/abs/2603.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BigCell: Generating Gigapixel Whole-Slide Images](https://arxiv.org/abs/2610.14261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation](https://arxiv.org/abs/2605.15736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BnBERT-iPET: Sparse Few-Shot Language Modeling for Bengali via Lottery Ticket Pruning](https://arxiv.org/abs/2608.05104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,6 +73,7 @@
 | [ESP Fault Diagnosis: Multi-Paradigm AI Benchmark on ESPset](https://doi.org/10.5281/zenodo.25173602) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Evaluating 2D and 3D-Aware Vision Foundation Models for Vehicle Attribute Recognition](https://doi.org/10.1109/sibgrapi72550.2026.11799090) | 2026 | 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluation code for balanced transductive few-shot classification under support label noise and out-of-distribution queries](https://doi.org/10.5281/zenodo.24314180) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Evaluation of blood vessel segmentation methods on hard-to-detect vascular structures](https://doi.org/10.1016/j.compbiomed.2026.112186) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | metadata_api |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Example-based Robust Abnormality Detection with Minimal Annotations using Exemplar Med-DETR](https://arxiv.org/abs/2608.24281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting DINOv3-Based Self-Supervised Features for Robust Few-Shot Medical Image Segmentation](https://doi.org/10.1088/2632-2153/ae6eb9) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -109,6 +112,7 @@
 | [Few-Shot VLM-Based G-Code and HMI Verification in CNC Machining](https://doi.org/10.1115/msec2026-182189) | 2026 | Volume 2: Manufacturing Equipment and Automation; Manufacturing Processes; Manufacturing Systems; Nano/Micro/Meso Manufacturing; Quality and Reliability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology](https://arxiv.org/abs/2609.27710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLARE: Few-shot Learning-based Adaptive Reflective Engine](https://arxiv.org/abs/2608.02919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Navigation of an SNN-Based Neuro-AI Agent with Integration of Temporal and Rate Coding](https://doi.org/10.1016/j.rineng.2026.114962) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
 | [FORESTLLM: Large Language Models Make Random Forest Great on Few-shot Tabular Learning](https://arxiv.org/abs/2601.11311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2612.22116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fractional Memory–driven Velvet Worm Optimized Prototype Networks for Few-shot Indian Script Recognition](https://doi.org/10.5614/itbj.ict.res.appl.2027.21.1.5) | 2026 | Journal of ICT Research and Applications | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [MuellerPT: Decomposition Driven Pretraining for Dense Learning in Mueller Polarimetry](https://arxiv.org/abs/2605.23840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Cooperative Learning for Robust Vision-Language Alignment under OOD Concepts](https://arxiv.org/abs/2601.09746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiModal Fine-tuning with Synthetic Captions](https://arxiv.org/abs/2601.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Model for Computational Pathology:Representation Learning and Image Compression](https://arxiv.org/abs/2603.18660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Prototypical Few‐shot Learning For Dementia Detection From Speech Signal](https://doi.org/10.1002/alz71971_013622) | 2026 | Alzheimer&#x27;s &amp; Dementia | — | — | Metadata verified | metadata_api |
-| [Multiscale Lempel-Ziv Complexity and Sparse Prototype Alignment Mechanism for Cross-Condition and Cross-Device Fault Diagnosis](https://doi.org/10.3390/e28121425) | 2026 | Entropy | — | — | Metadata verified | metadata_api |
-| [NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification](https://doi.org/10.1109/ton.2026.3734044) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

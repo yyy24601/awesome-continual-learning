@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Scores: A Modular RAG-Based System for Automatic Short Answer Scoring with Feedback](https://doi.org/10.1109/access.2024.3508747) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bilingual Sexism Classification: Fine-Tuned XLM-RoBERTa and GPT-3.5 Few-Shot Learning](https://arxiv.org/abs/2406.07287) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&amp;A](https://arxiv.org/abs/2412.12358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Block Expanded DINORET: Adapting Natural Domain Foundation Models for Retinal Imaging Without Catastrophic Forgetting](https://arxiv.org/abs/2409.17332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification](https://arxiv.org/abs/2403.17530) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting keyword spotting through on-device learnable user speech characteristics](https://arxiv.org/abs/2403.07802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainWave: A Brain Signal Foundation Model for Clinical Applications](https://arxiv.org/abs/2402.10251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [MatchSeg: Towards Better Segmentation via Reference Image Matching](https://doi.org/10.1109/bibm62325.2024.10822622) | 2024 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Measuring Sustainability Intention of ESG Fund Disclosure using Few-Shot Learning](https://arxiv.org/abs/2407.06893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedConceptsQA: Open Source Medical Concepts QA Benchmark](https://doi.org/10.1016/j.compbiomed.2024.109089) | 2024 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-DM: Applications of Diffusion Models on Few-Shot Learning](https://doi.org/10.1109/icip51287.2024.10647300) | 2024 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MetaGAD: Meta Representation Adaptation for Few-Shot Graph Anomaly Detection](https://doi.org/10.1109/dsaa61799.2024.10722838) | 2024 | IEEE 11th International Conference on Data Science and Advanced Analytics (DSAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-learning approaches for few-shot learning: A survey of recent advances](https://doi.org/10.1145/3659943) | 2024 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Meta-Learning Neural Procedural Biases](https://arxiv.org/abs/2406.07983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Task: A Method-Agnostic Framework for Learning to Regularize in Few-Shot Learning](https://arxiv.org/abs/2402.18599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

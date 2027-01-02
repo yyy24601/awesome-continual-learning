@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Elastic Speech Inference: Training-Free Wake-Word Detection from Pretrained ASR](https://arxiv.org/abs/2610.01182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward High-Performance and Fine-Grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates](https://doi.org/10.1109/taslpro.2026.3759744) | 2026 | IEEE Transactions on Audio Speech and Language Processing | — | — | Metadata verified | metadata_api |
+| [Towards Compact Unified Multimodal Tracking: Synergizing Knowledge Distillation with Structural Pruning](https://arxiv.org/abs/2608.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Deployable Learned Receivers for Non-Terrestrial Networks](https://arxiv.org/abs/2611.37286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Efficient On-Device Amharic ASR](https://doi.org/10.20944/preprints202612.3002.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Towards Efficient Robotic Manipulation Models with Self-Recursive Pruning](https://arxiv.org/abs/2610.08555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fast and Disentangled Counterfactuals for Visual Foundation Models](https://arxiv.org/abs/2610.00895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Foundation Models on Hardware Accelerators for Particle Physics](https://arxiv.org/abs/2609.26899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates](https://doi.org/10.1109/taslpro.2026.3759744) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Video Anomaly Detection from Event Streams: A Baseline and Benchmark Datasets](https://arxiv.org/abs/2603.24991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TraceNAS: Zero-shot LLM Pruning via Gradient Trace Correlation](https://arxiv.org/abs/2602.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trading Parameters for Accuracy in MambaVision for Chest Radiograph Classification](https://arxiv.org/abs/2611.20103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Inference in Location-Scale Families: Exact Recovery of the Mean and Correlation Matrix](https://arxiv.org/abs/2410.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational inference of effective range parameters for ${}^3$He-${}^4$He scattering](https://arxiv.org/abs/2408.13250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference of Parameters in Opinion Dynamics Models](https://arxiv.org/abs/2403.05358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference on the Boolean Hypercube with the Quantum Entropy](https://arxiv.org/abs/2411.03759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference Using Material Point Method](https://arxiv.org/abs/2407.20287) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

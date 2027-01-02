@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Image to Image Translation for Domain Adaptation](https://arxiv.org/abs/1712.00479) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incremental Adversarial Domain Adaptation for Continually Changing Environments](https://arxiv.org/abs/1712.07436) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Person Transfer GAN to Bridge Domain Gap for Person Re-Identification](https://arxiv.org/abs/1711.08565) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent Advances in Transfer Learning for Cross-Dataset Visual Recognition: A Problem-Oriented Perspective](https://arxiv.org/abs/1705.04396) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Parameter Transfer for Deep Domain Adaptation](https://arxiv.org/abs/1711.07714) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation with Similarity Learning](https://arxiv.org/abs/1711.08995) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](https://arxiv.org/abs/2609.35429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task learning on partially labeled datasets via invariant/equivariant semi-supervised learning](https://arxiv.org/abs/2605.17624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with Additive U-Net for Image Denoising and Classification](https://arxiv.org/abs/2602.12649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask learning with semiempirical orbital charges enables sample-efficient MLIPs](https://arxiv.org/abs/2605.24073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask LQG Control: Performance and Generalization Bounds](https://arxiv.org/abs/2604.16730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task spatio-temporal learning for unmanned aerial vehicle intrusion detection and power consumption estimation](https://doi.org/10.1016/j.vehcom.2026.101103) | 2026 | Vehicular Communications | — | — | Metadata verified | metadata_api |
+| [Multi-Task Transformers for Semantic and Theological Alignment in Islamic Texts](https://doi.org/10.29207/resti.v10i6.8001) | 2026 | Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi) | — | — | Metadata verified | metadata_api |
+| [MUSE: Unlocking Timestep as Native Task Steering for One-Step Dense Prediction](https://arxiv.org/abs/2606.30370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mydriasis-induced spatial dynamics of the pupil center relative to the corneal vertex: an SS-OCT and multi-task learning study](https://doi.org/10.1007/s00417-026-07660-z) | 2026 | Graefe s Archive for Clinical and Experimental Ophthalmology | — | — | Metadata verified | metadata_api |
 | [Nash Gradient Aggregation as Risk Budgeting](https://arxiv.org/abs/2611.35897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network Knowledge Prior Guided Learning for Data-Efficient Surface Defect Detection](https://arxiv.org/abs/2605.17780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,8 +39,10 @@
 | [PCOV-KWS: Multi-task Learning for Personalized Customizable Open Vocabulary Keyword Spotting](https://arxiv.org/abs/2603.18023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pedestrian attribute recognition in the era of multi-modal multi-task neural networks](https://doi.org/10.3389/frai.2026.2003903) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [PEML: Parameter-efficient Multi-Task Learning with Optimized Continuous Prompts](https://arxiv.org/abs/2605.14055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Performance comparison of BERT-based models for joint aspect extraction and sentiment classification on SemEval-2014 Datasets](https://doi.org/10.35784/jcsi.10057) | 2026 | Journal of Computer Sciences Institute | — | — | Metadata verified | metadata_api |
 | [Personalized Task Dependency Graphs for Mitigating Signal Erosion in Multi-Task Recommendation](https://doi.org/10.1145/3799682.3839876) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phase–frequency consistency-regularized multi-task learning for BDS-3 satellite clock-bias prediction and PPP validation](https://doi.org/10.1186/s40623-026-02595-5) | 2026 | Earth Planets and Space | — | — | Metadata verified | metadata_api |
+| [Photography-based dental plaque detection and report generation among preschool children using PlaqueSAM](https://doi.org/10.1038/s41746-026-03385-9) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Masked Multi-Task Network for Edge-Friendly Battery Health Diagnostics from Sto-chastically Fragmented Charging Profiles](https://arxiv.org/abs/2607.18330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and load demand forecasting in microgrids](https://doi.org/10.1038/s41598-026-84571-3) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Physics-informed multi-task neural network for fatigue-life prediction of high-strength bolts](https://doi.org/10.1088/1361-651x/aecaed) | 2026 | Modelling and Simulation in Materials Science and Engineering | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [Balancing Semantic Relevance and Engagement in Related Video Recommendations](https://arxiv.org/abs/2507.09403) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BandiK: Efficient Multi-Task Decomposition Using a Multi-Bandit Framework](https://arxiv.org/abs/2512.24708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BASIC: Semi-supervised Multi-organ Segmentation with Balanced Subclass Regularization and Semantic-conflict Penalty](https://arxiv.org/abs/2501.03580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Kernel Regression for Functional Data](https://arxiv.org/abs/2503.13676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Centralization: Provable Communication Efficient Decentralized Multi-Task Learning](https://arxiv.org/abs/2512.22675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Discrete Categories: Multi-Task Valence-Arousal Modeling for Pet Vocalization Analysis](https://arxiv.org/abs/2510.12819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Static Scenes: Camera-controllable Background Generation for Human Motion](https://arxiv.org/abs/2504.02004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Yes or No: Predictive Compliance Monitoring Approaches for Quantifying the Magnitude of Compliance Violations](https://arxiv.org/abs/2502.01141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bias-Corrected Data Synthesis for Imbalanced Learning](https://arxiv.org/abs/2510.26046) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BigBang-Proton Technical Report: Next-Word-Prediction is Scientific Multitask Learner](https://arxiv.org/abs/2510.00129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioMedGPT-Mol: Multi-task Learning for Molecular Understanding and Generation](https://arxiv.org/abs/2512.04629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiTAgent: A Task-Aware Modular Framework for Bidirectional Coupling between Multimodal Large Language Models and World Models](https://arxiv.org/abs/2512.04513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting the Accuracy of Stock Market Prediction via Multi-Layer Hybrid MTL Structure](https://arxiv.org/abs/2501.09760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

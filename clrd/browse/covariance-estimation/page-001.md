@@ -112,6 +112,7 @@
 | [Calibrated Order-Randomized Rosenblatt Tests](https://arxiv.org/abs/2609.37477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration of robust covariance estimation under heavy tails](https://arxiv.org/abs/2610.34622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CalibTrack: Exploring Learned Heteroscedastic Covariance for Robust Multi-Camera Pedestrian Tracking](https://arxiv.org/abs/2611.32500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Candela (TCS-1): A Weightless, Arbitrage-Free, Multi-Resolution Tokenization Standard for 1D-4D Financial Charts](https://doi.org/10.5281/zenodo.25840263) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Cellwise and Casewise Robust Multivariate Regression with Inference](https://arxiv.org/abs/2605.08002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certifying Reward Alignment in Portfolio Reinforcement Learning](https://arxiv.org/abs/2610.34153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Change-point detection in variance-covariance matrix](https://arxiv.org/abs/2605.12881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Fingerprint Analysis for Climate Change Detection and Attribution under a Latent Factor Model](https://arxiv.org/abs/2609.13488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Length Interference Statistics and Key Budget for Code-Division Multiplexed Continuous-Variable Quantum Key Distribution](https://doi.org/10.21203/rs.3.rs-11864314/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Finite Mixtures of Expectile Regression Models](https://arxiv.org/abs/2612.44299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-sample-calibrated age-aware innovation trust for resilient multi-agent control under delayed and adversarial communication](https://doi.org/10.21203/rs.3.rs-11986859/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

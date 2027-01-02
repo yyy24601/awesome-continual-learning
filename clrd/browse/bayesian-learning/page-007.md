@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Variational Inference for Acceleration of SN Ia Photometric Distance Estimation with BayeSN](https://arxiv.org/abs/2405.06013) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational inference for correlated gravitational wave detector network noise](https://arxiv.org/abs/2409.13224) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Uncertainty Quantification: an Analysis of Trade-offs](https://arxiv.org/abs/2403.13748) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Inference in Location-Scale Families: Exact Recovery of the Mean and Correlation Matrix](https://arxiv.org/abs/2410.11067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational inference of effective range parameters for ${}^3$He-${}^4$He scattering](https://arxiv.org/abs/2408.13250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disentangling Dialect from Social Bias via Multitask Learning to Improve Fairness](https://arxiv.org/abs/2406.09977) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Multi-Task Learning for Stochastic Bandits with Context Distribution and Stage-wise Constraints](https://arxiv.org/abs/2401.11563) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Networked Multi-task Learning](https://arxiv.org/abs/2410.03403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distribution Matching for Multi-Task Learning of Classification Tasks: a Large-Scale Study on Faces &amp; Beyond](https://arxiv.org/abs/2401.01219) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Divide and Conquer: Grounding a Bleeding Areas in Gastrointestinal Image with Two-Stage Model](https://arxiv.org/abs/2412.16723) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DKE-Research at SemEval-2024 Task 2: Incorporating Data Augmentation with Generative Models and Biomedical Knowledge to Enhance Inference Robustness](https://arxiv.org/abs/2404.09206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DLM-VMTL:A Double Layer Mapper for heterogeneous data video Multi-task prompt learning](https://arxiv.org/abs/2408.16195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Aware Multi-Task Pretraining of 3D Swin Transformer for T1-weighted Brain MRI](https://arxiv.org/abs/2410.00410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization for In-Orbit 6D Pose Estimation](https://doi.org/10.2514/1.i011498) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROP: Decouple Re-Identification and Human Parsing with Task-specific Features for Occluded Person Re-identification](https://arxiv.org/abs/2401.18032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DTN: Deep Multiple Task-specific Feature Interactions Network for Multi-Task Recommendation](https://arxiv.org/abs/2408.11611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Attention Frequency Fusion at Multi-Scale for Joint Segmentation and Deformable Medical Image Registration](https://arxiv.org/abs/2409.19658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Domain Coarse-to-Fine Progressive Estimation Network for Simultaneous Denoising, Limited-View Reconstruction, and Attenuation Correction of Cardiac SPECT](https://arxiv.org/abs/2401.13140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [MultiTask Learning AI system to assist BCC diagnosis with dual explanation](https://arxiv.org/abs/2407.00104) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning Approach for Intracranial Hemorrhage Prognosis](https://doi.org/10.1007/978-3-031-73290-4_2) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning as enabler for General-Purpose AI-native RAN](https://arxiv.org/abs/2404.15197) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Learning-based Joint CSI Prediction and Predictive Transmitter Selection for Security](https://arxiv.org/abs/2405.00345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Affect Analysis](https://arxiv.org/abs/2407.00679) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Fatigue Detection and Face Recognition of Drivers via Tree-Style Space-Channel Attention Fusion Network](https://arxiv.org/abs/2405.07845) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Features Extraction in Financial Annual Reports](https://arxiv.org/abs/2404.05281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Few-Shot Online Adaptation under Signal Temporal Logic Specifications](https://arxiv.org/abs/2407.21144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Front-End Text Processing in TTS](https://doi.org/10.1109/icassp48485.2024.10446241) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask learning for improved scour detection: A dynamic wave tank study](https://arxiv.org/abs/2408.16527) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Integrated Automated Contouring and Voxel-Based Dose Prediction in Radiotherapy](https://arxiv.org/abs/2411.18767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Learning for Joint Re-identification, Team Affiliation, and Role Classification for Sports Visual Tracking](https://doi.org/10.1145/3606038.3616172) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning for Lung sound &amp; Lung disease classification](https://arxiv.org/abs/2404.03908) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

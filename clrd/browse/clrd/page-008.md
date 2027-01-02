@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks](https://doi.org/10.1145/3534678.3539169) | 2022 | KDD | — | A&#42; | Metadata verified | metadata_api |
 | [Probabilistic Bilevel Coreset Selection](https://proceedings.mlr.press/v162/zhou22h.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Probing representation forgetting in supervised and unsupervised continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Davari_Probing_Representation_Forgetting_in_Supervised_and_Unsupervised_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Proving Theorems using Incremental Learning and Hindsight Experience Replay](https://proceedings.mlr.press/v162/aygun22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -128,8 +129,10 @@
 | [Learning to Solve NLP Tasks in an Incremental Number of Languages](https://doi.org/10.18653/v1/2021.acl-short.106) | 2021 | ACL | A | A&#42; | Metadata verified | metadata_api |
 | [Learning where to learn: Gradient sparsity in meta and continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/2a10665525774fa2501c2c8c4985ce61-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning with Selective Forgetting](https://doi.org/10.24963/ijcai.2021/137) | 2021 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Lifelong and Continual Learning Dialogue Systems: Learning during Conversation](https://doi.org/10.1609/aaai.v35i17.17768) | 2021 | AAAI | A | A&#42; | Conflict | metadata_api |
 | [Lifelong Infinite Mixture Model Based on Knowledge-Driven Dirichlet Process](https://openaccess.thecvf.com/content/ICCV2021/html/Ye_Lifelong_Infinite_Mixture_Model_Based_on_Knowledge-Driven_Dirichlet_Process_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Person Re-Identification via Adaptive Knowledge Accumulation](https://openaccess.thecvf.com/content/CVPR2021/html/Pu_Lifelong_Person_Re-Identification_via_Adaptive_Knowledge_Accumulation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Lipschitz Lifelong Reinforcement Learning](https://doi.org/10.1609/aaai.v35i9.17006) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Memory replay with data compression for continual learning](https://arxiv.org/abs/2202.06592) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Model zoo: A growing brain that learns continually](https://arxiv.org/abs/2106.03027) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Natural continual learning: success is a journey, not (just) a destination](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ec5aa0b7846082a2415f0902f0da88f2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -178,7 +181,6 @@
 | Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Generative vs. Discriminative: Rethinking The Meta-Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b4e267d84075f66ebd967d95331fcc03-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Learning continual compatible representation for re-indexing free lifelong person re-identification](https://openaccess.thecvf.com/content/CVPR2024/papers/Cui_Learning_Continual_Compatible_Representation_for_Re-indexing_Free_Lifelong_Person_Re-identification_CVPR_2024_paper.pdf) | 2021 | CVPR | A | A&#42; | Conflict | curated_label |
-| [Lifelong and Continual Learning Dialogue Systems: Learning during Conversation](https://arxiv.org/abs/2211.06553) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
 | [Lifelong Domain Adaptation via Consolidated Internal Distribution](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5caf41d62364d5b41a893adc1a9dd5d4-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Mitigating Forgetting in Online Continual Learning with Neuron Calibration](https://arxiv.org/abs/2211.05347) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Prototype Augmentation and Self-Supervision for Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Prototype_Augmentation_and_Self-Supervision_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Continual Learning of Control Primitives: Skill Discovery via Reset-Games](https://proceedings.neurips.cc/paper_files/paper/2020/hash/3472ab80b6dff70c54758fd6dfc800c2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with extended kronecker-factored approximate curvature](https://arxiv.org/abs/2004.07507) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Model-Based Reinforcement Learning with Hypernetworks](https://arxiv.org/abs/2009.11997) | 2020 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://doi.org/10.18653/v1/2020.acl-main.573) | 2020 | ACL | A | A&#42; | Metadata verified | metadata_api |
-| [Continuous Adaptation for Interactive Object Segmentation by Learning from Corrections](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2599_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
