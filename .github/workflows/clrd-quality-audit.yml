@@ -1,0 +1,40 @@
+name: CLRD cross-catalog quality audit
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/related/quality_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Count verified nonconflicting works
+        run: python clrd/related/quality_counts.py
+      - name: Save snapshot report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/related/data/quality_counts.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record cross-catalog identity audit'
+            git fetch origin clrd-automation
+            git rebase FETCH_HEAD
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cross-catalog-quality-report
+          path: clrd/related/data/quality_counts.json
+          retention-days: 14

@@ -1,0 +1,93 @@
+[
+  {
+    "repo": "WeihongLi-ac/Awesome-Multi-Task-Learning",
+    "topic": "multi-task-learning",
+    "blob": "dc632cb6c7c557a545dd2af5e8eb55052daa0190",
+    "id_occurrences": 155,
+    "unique_ids": 152
+  },
+  {
+    "repo": "Pengxin-Guo/Awesome-Multi-Task-Learning",
+    "topic": "multi-task-learning",
+    "blob": "84a1f580b73a110e813263153a47d83c18dff0ef",
+    "id_occurrences": 0,
+    "unique_ids": 0
+  },
+  {
+    "repo": "zhjohnchan/awesome-multi-task-learning-in-nlp",
+    "topic": "multi-task-learning",
+    "blob": "409ad59e3f936e3b8f9208e36444b025ffc44b84",
+    "id_occurrences": 0,
+    "unique_ids": 0
+  },
+  {
+    "repo": "wutong8023/Awesome_Few_Shot_Learning",
+    "topic": "few-shot-learning",
+    "blob": "9cc892f70a585125154ab5fd07e7f4372e91853a",
+    "id_occurrences": 33,
+    "unique_ids": 28
+  },
+  {
+    "repo": "CSer-Tang-hao/Awesome-Fine-Grained-Few-Shot-Learning",
+    "topic": "few-shot-learning",
+    "blob": "8c31e00deeaea8ca69891cb453c9640d76113978",
+    "id_occurrences": 11,
+    "unique_ids": 11
+  },
+  {
+    "repo": "WenchuLiu/Awesome-Few-Shot-Learning",
+    "topic": "few-shot-learning",
+    "blob": "9304211a923d8b89d26813b3aad940ff2e1a479c",
+    "id_occurrences": 48,
+    "unique_ids": 47
+  },
+  {
+    "repo": "zhjohnchan/awesome-few-shot-learning-in-nlp",
+    "topic": "few-shot-learning",
+    "blob": "0f677684d832254cb31e466c15da578b8568caed",
+    "id_occurrences": 0,
+    "unique_ids": 0
+  },
+  {
+    "repo": "XixuHu/awesome-domain-generalization",
+    "topic": "domain-generalization",
+    "blob": "aabf9eb76051787a13c8bf6387cc2e855eae4065",
+    "id_occurrences": 2,
+    "unique_ids": 2
+  },
+  {
+    "repo": "innovation-cat/Awesome-Federated-Machine-Learning",
+    "topic": "federated-learning",
+    "blob": "f0e6b7741b02d52cd8cd53c8526dafd0c76f9d8c",
+    "id_occurrences": 421,
+    "unique_ids": 368
+  },
+  {
+    "repo": "weimingwill/awesome-federated-learning",
+    "topic": "federated-learning",
+    "blob": "899f1183f2b397c0e20fb7cfc5de0e633bbf89cd",
+    "id_occurrences": 13,
+    "unique_ids": 13
+  },
+  {
+    "repo": "Clin0212/Awesome-Federated-LLM-Learning",
+    "topic": "federated-learning",
+    "blob": "db65fd2732bcf21e68ff24788a1ff8cfdfd2dc85",
+    "id_occurrences": 241,
+    "unique_ids": 227
+  },
+  {
+    "repo": "Meta-Learning/Awesome-Meta-Learning",
+    "topic": "meta-learning",
+    "blob": "6295c7a5e1e51020431673168d783b83f55ef30d",
+    "id_occurrences": 0,
+    "unique_ids": 0
+  },
+  {
+    "repo": "WeiChengTseng/awesome-meta-learning",
+    "topic": "meta-learning",
+    "blob": "a316a16b2f694f5980f43a315ad2f78469cd12de",
+    "id_occurrences": 0,
+    "unique_ids": 0
+  }
+]

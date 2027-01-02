@@ -1,0 +1,34 @@
+name: CLRD paper browser
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/related/browser_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Generate topic-based paper tables
+        run: python clrd/related/build_browser.py
+      - name: Publish generated tables
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/browse
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish topic-based bibliography browser'
+            git fetch origin clrd-automation
+            git rebase FETCH_HEAD
+            git push origin HEAD:refs/heads/clrd-automation
+          fi

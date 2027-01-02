@@ -1,0 +1,5 @@
+{
+  "requested": "2026-12-13",
+  "version": "2.0",
+  "purpose": "Recover V1 audit, authoritative source ID recovery and 100-page multi-domain bulk bootstrap"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "junkunyuan/Awesome-Domain-Generalization",
+    "topic": "domain-generalization",
+    "blob": "087fdffb763e2a1ad66cb57ce497ec168758b362",
+    "lines": 558
+  },
+  {
+    "repo": "tinyzqh/awesome-reinforcement-learning",
+    "topic": "reinforcement-learning",
+    "blob": "abfe3704bd9ada319d120d91e4f87aa77451f41e",
+    "lines": 138
+  },
+  {
+    "repo": "TrustAGI-Lab/Awesome-Graph-Neural-Networks",
+    "topic": "graph-learning",
+    "blob": "570e798ec4e743efa5256e1144783c93735bd07f",
+    "lines": 482
+  },
+  {
+    "repo": "jason718/awesome-self-supervised-learning",
+    "topic": "self-supervised-learning",
+    "blob": "6812b2631aab80eea00d673f83ed31b8e6895361",
+    "lines": 1441
+  },
+  {
+    "repo": "indussky8/awesome-few-shot-learning",
+    "topic": "few-shot-learning",
+    "blob": "6c84376103806bcf751a383c458b4bde94abd76f",
+    "lines": 284
+  },
+  {
+    "repo": "johnnyasd12/awesome-few-shot-meta-learning",
+    "topic": "meta-learning",
+    "blob": "0700576c5e8345913f6b8120d5c9b0f5ae339c70",
+    "lines": 936
+  },
+  {
+    "repo": "alohays/awesome-visual-representation-learning-with-transformers",
+    "topic": "representation-learning",
+    "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
+    "lines": 200
+  },
+  {
+    "repo": "zhangxiaoya/Awesome-Uncertainty-Estimation",
+    "topic": "uncertainty-estimation",
+    "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
+    "lines": 43
+  },
+  {
+    "repo": "qdrant/awesome-metric-learning",
+    "topic": "metric-learning",
+    "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
+    "lines": 411
+  }
+]

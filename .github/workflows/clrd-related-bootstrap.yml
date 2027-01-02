@@ -1,0 +1,53 @@
+name: RRL and Mechanism Library V2 bulk bootstrap
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/related/request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.repository == 'yyy24601/awesome-continual-learning'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate V2
+        run: python -m unittest discover -s clrd/related -p 'test_*.py' -v
+      - name: Re-run prior audit and checkpoint
+        run: |
+          python clrd/related/bulk.py --pages 0 --seconds 0 --verify 450 --crossref-verify 35
+          bash clrd/related/sync.sh 'Recover initial audit in V2 catalog'
+      - name: Recover unparsed source identifiers
+        run: |
+          python clrd/related/recover_sources.py
+          python clrd/related/bulk.py --pages 0 --seconds 0
+          bash clrd/related/sync.sh 'Import source identifier recovery'
+      - name: Large multi-topic discovery batch
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python clrd/related/bulk.py --pages 100 --seconds 1200 --verify 150 --crossref-verify 25
+          bash clrd/related/sync.sh 'V2 bulk bibliography discovery'
+      - name: Preserve generated results even if Git sync fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: related-v2-checkpoint
+          path: |
+            clrd/related/data/catalog_shards/
+            clrd/related/data/catalog_index.json
+            clrd/related/data/pages/
+            clrd/related/data/*status.json
+            clrd/related/data/*state.json
+            clrd/related/data/source_recovery.jsonl
+            clrd/related/COVERAGE.md
+          retention-days: 14

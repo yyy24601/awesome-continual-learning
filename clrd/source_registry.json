@@ -1,0 +1,251 @@
+{
+  "version": "0.2",
+  "policy": {
+    "scope": "Continual, lifelong, incremental learning and forgetting across disciplines, including adjacent mechanisms. Search across all venues; no minimum prestige, citation count, open-access or language filter. Preserve unranked and preprints.",
+    "ccf": "A/B/C and unlisted",
+    "icore": "A*/A/B/C, other and unranked",
+    "rank_use": "Optional descriptive metadata only; never a discovery or inclusion filter."
+  },
+  "official_rank_sources": [
+    {
+      "scheme": "CCF",
+      "edition": "2026 seventh edition",
+      "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+      "status": "reference only; full machine-readable snapshot not yet imported"
+    },
+    {
+      "scheme": "ICORE",
+      "edition": "ICORE2026",
+      "url": "https://portal.core.edu.au/conf-ranks/?by=all",
+      "status": "reference only; full machine-readable snapshot not yet imported"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "OpenAlex",
+      "url": "https://api.openalex.org/works",
+      "method": "topic search across venues; optional API key"
+    },
+    {
+      "name": "Crossref",
+      "url": "https://api.crossref.org/works",
+      "method": "metadata lookup and bounded discovery"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://export.arxiv.org/api/query",
+      "method": "date-window topic search"
+    },
+    {
+      "name": "DBLP",
+      "url": "https://dblp.org/search/publ/api",
+      "method": "topic search across CS venues"
+    },
+    {
+      "name": "Semantic Scholar",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/search/bulk",
+      "method": "topic search across fields; token pagination; optional API key"
+    },
+    {
+      "name": "OpenReview",
+      "url": "https://api2.openreview.net/notes/search",
+      "method": "public submissions; bounded topic search"
+    },
+    {
+      "name": "CVF Open Access",
+      "url": "https://openaccess.thecvf.com/",
+      "method": "cross-indexed discovery; direct proceedings adapter pending"
+    },
+    {
+      "name": "PMLR",
+      "url": "https://proceedings.mlr.press/",
+      "method": "cross-indexed discovery; direct proceedings adapter pending"
+    },
+    {
+      "name": "ACL Anthology",
+      "url": "https://aclanthology.org/",
+      "method": "cross-indexed discovery; direct adapter pending"
+    },
+    {
+      "name": "NeurIPS Proceedings",
+      "url": "https://proceedings.neurips.cc/",
+      "method": "cross-indexed discovery; direct adapter pending"
+    },
+    {
+      "name": "Scopus/WoS",
+      "method": "optional institutional exports; not automated"
+    }
+  ],
+  "additional_upstreams": [
+    {
+      "repo": "prprbr/awesome-lifelong-continual-learning",
+      "scope": "general",
+      "path": "README.md"
+    },
+    {
+      "repo": "Ghy0501/Awesome-Continual-Learning-in-Generative-Models",
+      "scope": "generative",
+      "path": "README.md"
+    },
+    {
+      "repo": "LucyDYu/Awesome-Multimodal-Continual-Learning",
+      "scope": "multimodal",
+      "path": "README.md"
+    },
+    {
+      "repo": "jhairgallardo/awesome-continual-self-supervised-learning",
+      "scope": "self-supervised",
+      "path": "README.md"
+    },
+    {
+      "repo": "Sen1553/Awesome-Continual-Reinforcement-Learning",
+      "scope": "reinforcement",
+      "path": "README.md"
+    },
+    {
+      "repo": "Wang-ML-Lab/llm-continual-learning-survey",
+      "scope": "LLM",
+      "path": "README.md"
+    },
+    {
+      "repo": "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs",
+      "scope": "graph",
+      "path": "README.md"
+    },
+    {
+      "repo": "PepperJao/Survey-for-Continual-Learning-with-Domain-Shift",
+      "scope": "domain shift",
+      "path": "README.md"
+    },
+    {
+      "repo": "OSU-MLB/awesome-continual-learning-robotics-embodied-ai",
+      "scope": "robotics",
+      "path": "README.md"
+    },
+    {
+      "repo": "RenaissanceT/Continual_Learning_for_Time_Series_Survey_and_Evaluation",
+      "scope": "time series",
+      "path": "README.md"
+    },
+    {
+      "repo": "swagshaw/Awesome-Speech-and-Audio-Continual-Learning",
+      "scope": "speech/audio",
+      "path": "README.md"
+    },
+    {
+      "repo": "lucaznguyen/Awesome-Federated-Continual-Learning",
+      "scope": "federated",
+      "path": "README.md"
+    },
+    {
+      "repo": "erfanMhi/awesome-continual-representation-learning",
+      "scope": "representation",
+      "path": "README.md"
+    },
+    {
+      "repo": "LouisDo2108/Awesome-Continual-Learning-for-Information-Retrieval",
+      "scope": "retrieval",
+      "path": "README.md"
+    },
+    {
+      "repo": "Songlin-Dong/Awesome-Embodied-Continual-Learning",
+      "scope": "embodied",
+      "path": "README.md"
+    },
+    {
+      "repo": "WilliamYi96/awesome-continual-zero-shot-learning",
+      "scope": "zero-shot",
+      "path": "README.md"
+    },
+    {
+      "repo": "rezahabibi96/awesome-general-continual-learning",
+      "scope": "general",
+      "path": "README.md"
+    }
+  ],
+  "priority_venue_audit": {
+    "conferences": [
+      "CVPR",
+      "ICCV",
+      "ECCV",
+      "WACV",
+      "BMVC",
+      "NeurIPS",
+      "ICML",
+      "ICLR",
+      "AAAI",
+      "IJCAI",
+      "AISTATS",
+      "UAI",
+      "COLT",
+      "CoLLAs",
+      "KDD",
+      "ICDM",
+      "SDM",
+      "ECML PKDD",
+      "PAKDD",
+      "CIKM",
+      "SIGIR",
+      "WWW",
+      "WSDM",
+      "ACM MM",
+      "ACL",
+      "EMNLP",
+      "NAACL",
+      "EACL",
+      "COLING",
+      "ICPR",
+      "IJCNN",
+      "ICONIP",
+      "ICANN",
+      "ECAI",
+      "ICRA",
+      "IROS",
+      "RSS",
+      "CoRL",
+      "ICASSP",
+      "INTERSPEECH",
+      "ACCV",
+      "ACML",
+      "ACM SAC",
+      "IEEE BigData",
+      "ICMLA",
+      "ICIP",
+      "PRICAI",
+      "AAMAS"
+    ],
+    "journals": [
+      "TPAMI",
+      "TNNLS",
+      "Neural Networks",
+      "Neurocomputing",
+      "JMLR",
+      "TMLR",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "AIJ",
+      "JAIR",
+      "CSUR",
+      "ACM TIST",
+      "Pattern Recognition",
+      "Pattern Recognition Letters",
+      "Information Fusion",
+      "Information Sciences",
+      "Knowledge-Based Systems",
+      "Expert Systems with Applications",
+      "IEEE TAI",
+      "IEEE TCSVT",
+      "IEEE TIP",
+      "IEEE TMM",
+      "IEEE TKDE",
+      "IEEE TSMC Systems",
+      "Nature Machine Intelligence",
+      "Nature Communications",
+      "Scientific Reports",
+      "PLOS ONE",
+      "Frontiers in Neuroscience",
+      "IEEE Access"
+    ],
+    "note": "Non-exhaustive priority list for auditing omissions, never a whitelist or a statement of CCF/ICORE rank."
+  }
+}
